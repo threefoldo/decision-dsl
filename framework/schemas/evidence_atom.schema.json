@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "framework/schemas/evidence_atom.schema.json",
+  "title": "EvidenceAtom",
+  "description": "One measured, validity-recorded observation appended to a line's execution/beliefs/evidence.jsonl. Append-only; verdicts are recomputed views (P-GATE). Provenance is mandatory (P-PROV/C7) so shared-skill evolution never silently invalidates old evidence.",
+  "type": "object",
+  "required": ["id", "claim_id", "kind", "round", "loop", "measurement", "value", "validity", "provenance"],
+  "additionalProperties": true,
+  "properties": {
+    "id": { "type": "string", "description": "unique atom id, e.g. <round>.<loop>.<seq>" },
+    "claim_id": { "type": "string", "description": "the claim this atom bears on (dotted id from claims file)" },
+    "kind": { "type": "string", "description": "atom kind, e.g. decode_auc | null_floor | intervention_effect | positive_control | coverage" },
+    "round": { "type": "string" },
+    "loop": { "type": "integer", "minimum": 0 },
+    "measurement": { "type": "string", "description": "what was measured, operationally (instrument + observable)" },
+    "value": { "description": "the measured value(s); number or structured object", "type": ["number", "object", "array", "string", "boolean"] },
+    "floors": { "type": "object", "description": "the null/floor values measured alongside (e.g. {shuffled_p95, random_subspace_p95, placebo_p95})", "additionalProperties": { "type": ["number", "string", "boolean"] } },
+    "op": { "type": "object", "description": "operating point / cell identifiers (layer, pooling, condition...)", "additionalProperties": true },
+    "validity": {
+      "type": "object",
+      "description": "the recorded validity checks from the pre-registration; EVERY check pass/fail. No record => not admitted (V1).",
+      "additionalProperties": { "enum": ["pass", "fail"] },
+      "minProperties": 1
+    },
+    "adversarial_class": { "type": "string", "description": "set ONLY when this atom is a survived falsification attempt (verify skill); gates V5 SUPPORTED-STRONG" },
+    "provenance": {
+      "type": "object",
+      "required": ["skill", "tools", "lattice_v", "gate_rules_v"],
+      "properties": {
+        "skill": { "type": "string", "pattern": "^[a-z0-9_-]+@[0-9]+(\\.[0-9]+)*$", "description": "producing skill, name@version" },
+        "tools": { "type": "array", "items": { "type": "string" }, "description": "line tools invoked (name or name@rev), with configs recorded in the run dir" },
+        "lattice_v": { "type": "string", "description": "macro_lattice version in force, e.g. v2" },
+        "gate_rules_v": { "type": "string", "description": "gate_rules version in force, e.g. v1" },
+        "run_dir": { "type": "string", "description": "execution/runs/<round>_<loop>/ path holding artifacts + configs + seeds" }
+      },
+      "additionalProperties": true
+    },
+    "notes": { "type": "string" }
+  }
+}

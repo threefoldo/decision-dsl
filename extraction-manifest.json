@@ -1,0 +1,152 @@
+{
+  "source_project": "llm-research",
+  "extracted_on": "2026-09-07",
+  "source_head": "ebfadf0aa595fcec70c0a6f6c3f3652d9b91ede5",
+  "provenance_note": "Copied from the local working tree, which may differ from source HEAD. SHA-256 values identify the actual extracted bytes. All listed files are unchanged copies. Packaging files are new.",
+  "files": [
+    {
+      "path": "meta/operating_model.md",
+      "source_path": "meta/operating_model.md",
+      "sha256": "fcb8ef557441a9d41bb9c5d5ecaf0526f2af92c420b28aaf8d1fc6ebcb54abf0",
+      "modified": false
+    },
+    {
+      "path": "meta/verdict_layer.md",
+      "source_path": "meta/verdict_layer.md",
+      "sha256": "80a3f3a6b91a6a4c161ffe0b77d01ddf5f44bb6ba98e6b77a8a4a0d5119e6d34",
+      "modified": false
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/SOLVEIT.md",
+      "source_path": "learning/notebooks/decision-dsl/SOLVEIT.md",
+      "sha256": "ad6d206360b47dc6ee825fb71d144315fdfee0299086691d2319e0637046eb9b",
+      "modified": false
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/solveit.rkt",
+      "source_path": "learning/notebooks/decision-dsl/solveit.rkt",
+      "sha256": "57b81525dd4fe96742bd70e1610567f8a629ee7eb31b3197b183b96dfdfaf2a4",
+      "modified": false
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/interpretation-notebook-lang.rkt",
+      "source_path": "learning/notebooks/decision-dsl/interpretation-notebook-lang.rkt",
+      "sha256": "b52aaf51b0b78b2a74f745cd711668e661fe1b1bf8777644e687c8b741c6e8ac",
+      "modified": false
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/94_numeric_answer_boundary.ipynb",
+      "source_path": "learning/notebooks/decision-dsl/94_numeric_answer_boundary.ipynb",
+      "sha256": "3c8ae8fb6aa6259dc40fe0373423a44b345104a9206ccb6de4235d3a5ee2368f",
+      "modified": false
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/workflow-v2/1235_DT093_semantic_acceptance.ipynb",
+      "source_path": "learning/notebooks/decision-dsl/workflow-v2/1235_DT093_semantic_acceptance.ipynb",
+      "sha256": "14b393f715ca21f0ffcdeaebacddf1c6224fd92a61241ac1f6128bf33e777a1c",
+      "modified": false
+    },
+    {
+      "path": "lib/representation/decision-choice-r10-candidate/core.rkt",
+      "source_path": "lib/representation/decision-choice-r10-candidate/core.rkt",
+      "sha256": "7bdf581649272bb1f6e0b4e940c14501ede1506981d4d5e6bcf0efdfbff96a69",
+      "modified": false
+    },
+    {
+      "path": "lib/representation/decision-choice-r10-candidate/signatures.rkt",
+      "source_path": "lib/representation/decision-choice-r10-candidate/signatures.rkt",
+      "sha256": "664a82a6965d4962805e6a53d27c813daaafa01ec7df5fb0696a27e03f5ff68c",
+      "modified": false
+    },
+    {
+      "path": "lib/representation/decision-choice-r10-candidate/GRAMMAR.md",
+      "source_path": "lib/representation/decision-choice-r10-candidate/GRAMMAR.md",
+      "sha256": "b2bdc7aebffb251a087e08a0bbb6a3956ddee2e9dd3ab93e593a1846673ef1b9",
+      "modified": false
+    },
+    {
+      "path": "data_processing/experiments/decision-workflow-v2/gate.rkt",
+      "source_path": "data_processing/experiments/decision-workflow-v2/gate.rkt",
+      "sha256": "8c6efb140e952b730f680e06684dbcab85b4a4c4fe0ea5f2e1ad1974cb0c31fa",
+      "modified": false
+    },
+    {
+      "path": "framework/orchestrator/LOOP.md",
+      "source_path": "framework/orchestrator/LOOP.md",
+      "sha256": "1526265aeac0018dadf6197e33aa3b5d3be914e528070b31cb735c40877effff",
+      "modified": false
+    },
+    {
+      "path": "framework/orchestrator/ROUND.md",
+      "source_path": "framework/orchestrator/ROUND.md",
+      "sha256": "c4570bf688347b728d301666e936746b4fe653f80fa350c157dcdb01e8058c1b",
+      "modified": false
+    },
+    {
+      "path": "framework/orchestrator/gate_eval.py",
+      "source_path": "framework/orchestrator/gate_eval.py",
+      "sha256": "cc43e0b3e438f60d0d735d8f46cc74a9f05f16a26bc0287af566f04fe8724f90",
+      "modified": false
+    },
+    {
+      "path": "framework/schemas/README.md",
+      "source_path": "framework/schemas/README.md",
+      "sha256": "c00933f8e2bb80af334834ad447e4cdfb411ca4a0fd5ea3fef4f0c922abd4582",
+      "modified": false
+    },
+    {
+      "path": "framework/schemas/evidence_atom.schema.json",
+      "source_path": "framework/schemas/evidence_atom.schema.json",
+      "sha256": "769f289ccf2c43ecf20fba7fae6d6cc52ff34efb626bfa756d3ee5d019f5a1b4",
+      "modified": false
+    },
+    {
+      "path": "framework/schemas/pre_registration.schema.json",
+      "source_path": "framework/schemas/pre_registration.schema.json",
+      "sha256": "a14c3002f09a932f3d5dd4db1c48e9b6362dfb7588ef5aa71d9ec150831fa07b",
+      "modified": false
+    },
+    {
+      "path": "framework/skills/README.md",
+      "source_path": "framework/skills/README.md",
+      "sha256": "4420ee427d3d3845788c55bb55e86318f961c360547caf1457e346470a9721ef",
+      "modified": false
+    },
+    {
+      "path": "framework/skills/decompose/SKILL.md",
+      "source_path": "framework/skills/decompose/SKILL.md",
+      "sha256": "5cde1db31abd6e57569a89e555187d68beeedfb40c8ed8bbc16da873de302c11",
+      "modified": false
+    },
+    {
+      "path": "framework/skills/design_null/SKILL.md",
+      "source_path": "framework/skills/design_null/SKILL.md",
+      "sha256": "95cafef645bc7155fd8b3e7fec02d7cf53a2a42459882d1059c51ddd88ad3aec",
+      "modified": false
+    },
+    {
+      "path": "framework/skills/run_measurement/SKILL.md",
+      "source_path": "framework/skills/run_measurement/SKILL.md",
+      "sha256": "7abf1ffae37d24ac66a5aacbb723c98c37014f8cd7604c25f45c2746949ec04b",
+      "modified": false
+    },
+    {
+      "path": "framework/skills/synthesize/SKILL.md",
+      "source_path": "framework/skills/synthesize/SKILL.md",
+      "sha256": "ffad6428148bfbf10f15b7fb06b0183bccb6513ee7f6bd88fb33d253b0da45a6",
+      "modified": false
+    },
+    {
+      "path": "framework/skills/triage_feedback/SKILL.md",
+      "source_path": "framework/skills/triage_feedback/SKILL.md",
+      "sha256": "32503b8d7c6c688cd4b72aa36c610bf66e84f0af4d3e672846baad0fb24a962a",
+      "modified": false
+    },
+    {
+      "path": "framework/skills/verify/SKILL.md",
+      "source_path": "framework/skills/verify/SKILL.md",
+      "sha256": "abf537ac10c23787033668844ef69f0556eae5cc98cddf07670da30cc2cc6286",
+      "modified": false
+    }
+  ]
+}

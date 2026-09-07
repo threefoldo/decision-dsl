@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "framework/schemas/pre_registration.schema.json",
+  "title": "PreRegistration",
+  "description": "A loop's pre-declared plan (decompose + design_null), written before WORK runs. The decision rule makes CONFIRM/REFUTE/NULL all first-class; the null battery makes the measurement admissible.",
+  "type": "object",
+  "required": ["round", "loop", "macro", "claims", "probe", "nulls", "positive_control", "decision_rule", "tools", "spec_versions"],
+  "additionalProperties": true,
+  "properties": {
+    "round": { "type": "string" },
+    "loop": { "type": "integer", "minimum": 0 },
+    "macro": { "type": "string", "description": "the ONE lattice macro (or lattice clause) this round advances (C1)" },
+    "claims": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "status"],
+        "properties": {
+          "id": { "type": "string" },
+          "status": { "enum": ["existing", "candidate"] },
+          "revisit_justification": { "type": "string", "description": "REQUIRED if the claim is currently REFUTED/CONTESTED: the strictly-stronger instrument + the new reason" }
+        }
+      }
+    },
+    "probe": { "type": "object", "required": ["description", "why_cheapest_decisive"], "properties": { "description": { "type": "string" }, "why_cheapest_decisive": { "type": "string" }, "alternatives_considered": { "type": "array", "items": { "type": "string" } } } },
+    "nulls": {
+      "type": "array", "minItems": 1,
+      "items": { "type": "object", "required": ["name", "family", "pass_condition"], "properties": { "name": { "type": "string" }, "family": { "type": "string", "description": "shuffled_label | random_subspace | matched_placebo_multidraw | matched_capacity_random | selection_spanning | other" }, "pass_condition": { "type": "string", "description": "machine-decidable condition, gate_rules vocabulary" }, "power": { "type": "string", "description": "N per cell + why discriminative at that N" }, "saturation_guard": { "type": "string" } } }
+    },
+    "positive_control": { "type": "object", "required": ["planted_signal", "must_recover", "must_reject"], "properties": { "planted_signal": { "type": "string" }, "must_recover": { "type": "string" }, "must_reject": { "type": "string" } } },
+    "decision_rule": {
+      "type": "object", "required": ["confirm", "refute", "null_flat"],
+      "properties": { "confirm": { "type": "string" }, "refute": { "type": "string" }, "null_flat": { "type": "string" } },
+      "description": "what each branch means for the named claims — ALL first-class"
+    },
+    "expected_atoms": { "type": "array", "items": { "type": "string" }, "description": "atom kinds this loop should emit" },
+    "tools": { "type": "array", "items": { "type": "string" } },
+    "spec_versions": { "type": "object", "required": ["lattice_v", "gate_rules_v"], "properties": { "lattice_v": { "type": "string" }, "gate_rules_v": { "type": "string" } } }
+  }
+}
