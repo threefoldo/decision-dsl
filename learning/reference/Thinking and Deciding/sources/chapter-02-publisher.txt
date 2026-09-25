@@ -1,0 +1,14 @@
+URL: https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/the-study-of-thinking/0ABEBB26389B42BB263BED7192FBBE49
+Retrieved: 2026-09-22
+Chapter 2: The study of thinking
+pp. 33-66
+
+Here is a problem: “All families with six children in a city were surveyed. In seventy-two families, the
+exact order
+of births of boys (
+B
+) and girls (
+G
+) was G B G B B G. What is your estimate of the number of families surveyed in which the
+exact order
+of births was B G B B B B?”

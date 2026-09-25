@@ -1,0 +1,13 @@
+{
+  "status": "hypothesis",
+  "basis": "illustrative policy probe; not observed in the survey row",
+  "essential_bills_paid": true,
+  "interruption_months": 4,
+  "reserve_months": 2,
+  "process_steps": [
+    "Check whether essential household bills are paid.",
+    "Use the longest remembered harmful interruption as the coverage benchmark.",
+    "Compare reserve months with interruption months.",
+    "If reserve covers the benchmark, choose pretty-well; otherwise choose more-or-less."
+  ]
+}

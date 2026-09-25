@@ -1,0 +1,373 @@
+{
+ "record": "TD-P453",
+ "base": [
+  {
+   "query": "saved-if-a",
+   "status": "ok",
+   "value": {
+    "interpretation": "deaths",
+    "provenance": [],
+    "role": "point",
+    "unit": "death",
+    "value": 5
+   },
+   "reason": false
+  },
+  {
+   "query": "saved-if-b-best",
+   "status": "ok",
+   "value": {
+    "interpretation": "deaths",
+    "provenance": [],
+    "role": "point",
+    "unit": "death",
+    "value": 4
+   },
+   "reason": false
+  },
+  {
+   "query": "saved-if-b-upper",
+   "status": "ok",
+   "value": {
+    "interpretation": "deaths",
+    "provenance": [],
+    "role": "point",
+    "unit": "death",
+    "value": 8
+   },
+   "reason": false
+  },
+  {
+   "query": "best-guess-choice",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [
+     {
+      "expected": "greater",
+      "judgment": "greater",
+      "rule": "a-saves-more",
+      "status": "ok"
+     }
+    ],
+    "decision": "by-best-guess",
+    "meaning": [
+     "option",
+     "fund-a",
+     [
+      "answer",
+      [
+       "interpreted",
+       {
+        "interpretation": "target",
+        "provenance": [],
+        "role": "value",
+        "unit": false,
+        "value": "risk-a"
+       }
+      ]
+     ]
+    ],
+    "occurred": false,
+    "option": "fund-a",
+    "policy": {
+     "source": "Baron p.505: go by the best guess; assumes best guesses for unknown risks are unbiased",
+     "status": "reported"
+    },
+    "reason": false,
+    "status": "resolved"
+   },
+   "reason": false
+  },
+  {
+   "query": "upper-bound-choice",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [
+     {
+      "expected": "greater",
+      "judgment": "less",
+      "rule": "a-saves-more",
+      "status": "ok"
+     }
+    ],
+    "decision": "by-upper-bound",
+    "meaning": [
+     "option",
+     "fund-b",
+     [
+      "answer",
+      [
+       "interpreted",
+       {
+        "interpretation": "target",
+        "provenance": [],
+        "role": "value",
+        "unit": false,
+        "value": "risk-b"
+       }
+      ]
+     ]
+    ],
+    "occurred": false,
+    "option": "fund-b",
+    "policy": {
+     "source": "Baron p.505: government practice of using the upper 95 percent bound",
+     "status": "reported"
+    },
+    "reason": false,
+    "status": "resolved"
+   },
+   "reason": false
+  },
+  {
+   "query": "expected-loss-of-upper-bound-rule",
+   "status": "ok",
+   "value": {
+    "interpretation": "deaths",
+    "provenance": [],
+    "role": "difference",
+    "unit": "death",
+    "value": 1
+   },
+   "reason": false
+  }
+ ],
+ "probes": [
+  {
+   "id": "x1",
+   "change": "B's best guess rises from 8 to 12.",
+   "results": [
+    {
+     "query": "saved-if-a",
+     "status": "ok",
+     "value": {
+      "interpretation": "deaths",
+      "provenance": [],
+      "role": "point",
+      "unit": "death",
+      "value": 5
+     },
+     "reason": false
+    },
+    {
+     "query": "saved-if-b-best",
+     "status": "ok",
+     "value": {
+      "interpretation": "deaths",
+      "provenance": [],
+      "role": "point",
+      "unit": "death",
+      "value": 6
+     },
+     "reason": false
+    },
+    {
+     "query": "saved-if-b-upper",
+     "status": "ok",
+     "value": {
+      "interpretation": "deaths",
+      "provenance": [],
+      "role": "point",
+      "unit": "death",
+      "value": 8
+     },
+     "reason": false
+    },
+    {
+     "query": "best-guess-choice",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": "greater",
+        "judgment": "less",
+        "rule": "a-saves-more",
+        "status": "ok"
+       }
+      ],
+      "decision": "by-best-guess",
+      "meaning": [
+       "option",
+       "fund-b",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "target",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "risk-b"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "fund-b",
+      "policy": {
+       "source": "Baron p.505: go by the best guess; assumes best guesses for unknown risks are unbiased",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "upper-bound-choice",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": "greater",
+        "judgment": "less",
+        "rule": "a-saves-more",
+        "status": "ok"
+       }
+      ],
+      "decision": "by-upper-bound",
+      "meaning": [
+       "option",
+       "fund-b",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "target",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "risk-b"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "fund-b",
+      "policy": {
+       "source": "Baron p.505: government practice of using the upper 95 percent bound",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "expected-loss-of-upper-bound-rule",
+     "status": "ok",
+     "value": {
+      "interpretation": "deaths",
+      "provenance": [],
+      "role": "difference",
+      "unit": "death",
+      "value": -1
+     },
+     "reason": false
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "change": "Delete B's upper bound.",
+   "results": [
+    {
+     "query": "saved-if-a",
+     "status": "ok",
+     "value": {
+      "interpretation": "deaths",
+      "provenance": [],
+      "role": "point",
+      "unit": "death",
+      "value": 5
+     },
+     "reason": false
+    },
+    {
+     "query": "saved-if-b-best",
+     "status": "ok",
+     "value": {
+      "interpretation": "deaths",
+      "provenance": [],
+      "role": "point",
+      "unit": "death",
+      "value": 4
+     },
+     "reason": false
+    },
+    {
+     "query": "saved-if-b-upper",
+     "status": "unknown",
+     "value": false,
+     "reason": "The applicable value is unknown."
+    },
+    {
+     "query": "best-guess-choice",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": "greater",
+        "judgment": "greater",
+        "rule": "a-saves-more",
+        "status": "ok"
+       }
+      ],
+      "decision": "by-best-guess",
+      "meaning": [
+       "option",
+       "fund-a",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "target",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "risk-a"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "fund-a",
+      "policy": {
+       "source": "Baron p.505: go by the best guess; assumes best guesses for unknown risks are unbiased",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "upper-bound-choice",
+     "status": "blocked",
+     "value": false,
+     "reason": "Operand is unknown: The applicable value is unknown."
+    },
+    {
+     "query": "expected-loss-of-upper-bound-rule",
+     "status": "ok",
+     "value": {
+      "interpretation": "deaths",
+      "provenance": [],
+      "role": "difference",
+      "unit": "death",
+      "value": 1
+     },
+     "reason": false
+    }
+   ]
+  }
+ ]
+}

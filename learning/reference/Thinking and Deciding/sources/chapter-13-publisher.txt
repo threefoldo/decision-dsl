@@ -1,0 +1,6 @@
+URL: https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/choice-under-certainty/A6D738ECC2EBD20E2AF0E6E4442593CB
+Retrieved: 2026-09-22
+Chapter 13: Choice under certainty
+pp. 295-314
+
+This chapter and the next are concerned with decisions made under certainty, that is, decisions that we can analyze as if we knew what the outcomes would be, without assigning probabilities. Many of these decisions can be analyzed normatively by multiattribute utility theory (MAUT), to be discussed later (p. 339). We shall find heuristics and biases in these decisions, too.

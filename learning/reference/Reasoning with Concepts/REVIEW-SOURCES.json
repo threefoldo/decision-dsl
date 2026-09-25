@@ -1,0 +1,367 @@
+{
+  "review_date": "2026-09-19",
+  "scope": "Review the user-provided book, including bounded implications for Decision DSL; no wider literature survey or implementation.",
+  "skill": "/home/norman/.codex/skills/literature-research/SKILL.md",
+  "book": {
+    "title": "Reasoning with Concepts: Conceptual Spaces as a Framework",
+    "authors": [
+      "Peter Gärdenfors",
+      "Matías Osta-Vélez"
+    ],
+    "publisher": "MIT Press",
+    "publication_date": "2026-05-26",
+    "pdf_isbn": "9780262053419",
+    "paperback_isbn": "9780262053402",
+    "doi": "10.7551/mitpress/15931.001.0001"
+  },
+  "coverage": {
+    "local_chapter_files": 11,
+    "local_pdf_pages_total": 220,
+    "main_text_printed_span": [
+      1,
+      198
+    ],
+    "access_limitations": [
+      "Separate front matter, endnotes, bibliography, and index were absent from this directory.",
+      "Empirical studies cited by the book were considered through the book's reports; they were not independently reviewed in full or replicated.",
+      "Text extraction reported font-weight and annotation warnings; equations central to the formal criticism were visually checked.",
+      "The review does not claim to exhaustively audit every proof, equation, or cited result."
+    ]
+  },
+  "research_log": [
+    {
+      "action": "local discovery",
+      "queries": [
+        "rg --files with Reason/reason/Concept/concept patterns",
+        "rg --files learning/reference"
+      ],
+      "result": "Found eleven chapter PDFs under the user-indicated reference directory; reused these files."
+    },
+    {
+      "action": "web identity verification",
+      "query": "site.mitpress.mit.edu \"Reasoning with Concepts\" Gärdenfors Osta-Velez",
+      "selected_url": "https://mitpress.mit.edu/9780262053402/reasoning-with-concepts/",
+      "status": "publisher landing page read; identity, publisher, and publication date verified",
+      "acquired_new_pdfs": 0
+    },
+    {
+      "action": "exclusions",
+      "result": "Other search results, including the similarly named 2023 article, were not added to this single-book review. No claims are made from their full text."
+    },
+    {
+      "action": "extraction",
+      "method": "pdftotext -layout on each local PDF; whitespace/soft-hyphen cleanup for reading; original PDFs unchanged",
+      "temporary_directory": "/tmp/decision-dsl-reasoning-with-concepts-review"
+    },
+    {
+      "action": "visual verification",
+      "method": "pdftoppm + view_image",
+      "printed_pages": [
+        "chapter 2 p. 30",
+        "chapter 7 p. 110",
+        "chapter 9 p. 166"
+      ],
+      "result": "Verified diagnosticity, induction-score, and coherence formulas against rendered pages."
+    },
+    {
+      "action": "reviewer calculations",
+      "artifact": "REVIEW-CHECKS.py",
+      "result": "Constructed algebraic/numerical counterexamples; these are not empirical findings or complete model replications.",
+      "validation": "Ran python3 learning/reference/Reasoning with Concepts/REVIEW-CHECKS.py successfully; all three counterexample assertions passed."
+    },
+    {
+      "action": "representation-focused revision after user feedback",
+      "date": "2026-09-19",
+      "skill": "/home/norman/.codex/skills/search-inference/SKILL.md",
+      "evidence": "Compared chapter 2 definitions with the available choice-r10 grammar, parser, signatures, and SATFIN example. The V6 grammar path linked from DESIGN.md is absent in this checkout.",
+      "finding": "The current grammar supports nominal dimension declarations but lacks structured domains, property regions, and cross-domain kind-concept representations.",
+      "result": "Revised REVIEW.md to make concept representation the central architectural recommendation; retained separate criticisms of inference measures. No grammar or runtime changes."
+    },
+    {
+      "action": "conceptual design follow-through",
+      "date": "2026-09-19",
+      "authorization": "User said go after the recommendation to make concept representation a foundational design task.",
+      "artifacts": [
+        "CONCEPT-MODEL.md",
+        "design/concepts-v0.1/OBJECT-REVIEWS.md",
+        "design/concepts-v0.1/EXAMPLES.md"
+      ],
+      "result": "Created a provisional semantic design, six individual author reviews, and three worked examples; integrated the foundation into DESIGN.md and README.md. Corrected the prior V6 references to describe the available r10/Racket implementation.",
+      "validation": "Documentation links and whitespace checked; worked semantic expectations are direct reasoning, not execution tests. No grammar/runtime implementation or empirical validation claimed."
+    }
+  ],
+  "project_context_read": [
+    "README.md",
+    "DESIGN.md",
+    "RESEARCH-STRATEGY.md",
+    "R01-concrete-program-abstraction-discovery-20260916.md",
+    "lib/representation/decision-choice-r10-candidate/GRAMMAR.md",
+    "lib/representation/decision-choice-r10-candidate/core.rkt",
+    "lib/representation/decision-choice-r10-candidate/signatures.rkt",
+    "lib/representation/r01-process-trace.rkt",
+    "learning/notebooks/decision-dsl/programs/P0001.rkt",
+    "learning/notebooks/decision-dsl/rules/satfin-rules.rkt"
+  ],
+  "sources": [
+    {
+      "chapter": 1,
+      "title": "Introduction",
+      "local_path": "learning/reference/Reasoning with Concepts/c000400_9780262053419.pdf",
+      "sha256": "76100fafc1a956ce1efaaad7c58b1ad4c2c1c1c28654f171d66857efa3c73047",
+      "bytes": 328115,
+      "pdf_pages": 14,
+      "printed_page_span": [
+        1,
+        12
+      ],
+      "printed_page_mapping": "printed page = one-based PDF page + 0 (main-text pages only)",
+      "source_pdf_url_from_download_footer": "https://direct.mit.edu/books/oa-monograph/chapter-pdf/2602576/c000400_9780262053419.pdf",
+      "book_doi": "10.7551/mitpress/15931.001.0001",
+      "access": "existing local PDF; all pages extracted successfully with pdftotext -layout",
+      "review_status": "read selected substantive sections; not a line-by-line audit",
+      "review_focus_printed_pages": [
+        "1-8"
+      ],
+      "rendered_pages_inspected": []
+    },
+    {
+      "chapter": 2,
+      "title": "Conceptual Spaces as a Framework",
+      "local_path": "learning/reference/Reasoning with Concepts/Conceptual Spaces as a Framework.pdf",
+      "sha256": "2173dff38ffdb265477d23cb00d807bfcedef8cde0f39c226e503ee6bd1c0a26",
+      "bytes": 504265,
+      "pdf_pages": 26,
+      "printed_page_span": [
+        13,
+        36
+      ],
+      "printed_page_mapping": "printed page = one-based PDF page + 12 (main-text pages only)",
+      "source_pdf_url_from_download_footer": "https://direct.mit.edu/books/oa-monograph/chapter-pdf/2602577/c001100_9780262053419.pdf",
+      "book_doi": "10.7551/mitpress/15931.001.0001",
+      "access": "existing local PDF; all pages extracted successfully with pdftotext -layout",
+      "review_status": "read selected substantive sections; not a line-by-line audit",
+      "review_focus_printed_pages": [
+        "13-15",
+        "17-35"
+      ],
+      "rendered_pages_inspected": [
+        30
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "Lexical Entailment in Conceptual Spaces",
+      "local_path": "learning/reference/Reasoning with Concepts/c002200_9780262053419.pdf",
+      "sha256": "51885b2855212467e0dc921019ad15365c7766d5f29b041be27753b489503ba7",
+      "bytes": 388792,
+      "pdf_pages": 16,
+      "printed_page_span": [
+        37,
+        50
+      ],
+      "printed_page_mapping": "printed page = one-based PDF page + 36 (main-text pages only)",
+      "source_pdf_url_from_download_footer": "https://direct.mit.edu/books/oa-monograph/chapter-pdf/2602578/c002200_9780262053419.pdf",
+      "book_doi": "10.7551/mitpress/15931.001.0001",
+      "access": "existing local PDF; all pages extracted successfully with pdftotext -layout",
+      "review_status": "read selected substantive sections; not a line-by-line audit",
+      "review_focus_printed_pages": [
+        "42-45",
+        "49"
+      ],
+      "rendered_pages_inspected": []
+    },
+    {
+      "chapter": 4,
+      "title": "Induction as Knowledge-What",
+      "local_path": "learning/reference/Reasoning with Concepts/c002600_9780262053419.pdf",
+      "sha256": "a05e33f1d233ef53ab9a7d920402da87eff0440ef8f6f02224f82617757295f5",
+      "bytes": 340129,
+      "pdf_pages": 14,
+      "printed_page_span": [
+        51,
+        62
+      ],
+      "printed_page_mapping": "printed page = one-based PDF page + 50 (main-text pages only)",
+      "source_pdf_url_from_download_footer": "https://direct.mit.edu/books/oa-monograph/chapter-pdf/2602579/c002600_9780262053419.pdf",
+      "book_doi": "10.7551/mitpress/15931.001.0001",
+      "access": "existing local PDF; all pages extracted successfully with pdftotext -layout",
+      "review_status": "read selected substantive sections; not a line-by-line audit",
+      "review_focus_printed_pages": [
+        "55-57",
+        "59-61"
+      ],
+      "rendered_pages_inspected": []
+    },
+    {
+      "chapter": 5,
+      "title": "Reasoning Based on Expectations",
+      "local_path": "learning/reference/Reasoning with Concepts/c003300_9780262053419.pdf",
+      "sha256": "f614737dcfed70125e24731b0e444e398d0410fb36ebc15b612fbdb3d7f93ee9",
+      "bytes": 436171,
+      "pdf_pages": 24,
+      "printed_page_span": [
+        63,
+        84
+      ],
+      "printed_page_mapping": "printed page = one-based PDF page + 62 (main-text pages only)",
+      "source_pdf_url_from_download_footer": "https://direct.mit.edu/books/oa-monograph/chapter-pdf/2602580/c003300_9780262053419.pdf",
+      "book_doi": "10.7551/mitpress/15931.001.0001",
+      "access": "existing local PDF; all pages extracted successfully with pdftotext -layout",
+      "review_status": "read selected substantive sections; not a line-by-line audit",
+      "review_focus_printed_pages": [
+        "63-78",
+        "80-84"
+      ],
+      "rendered_pages_inspected": []
+    },
+    {
+      "chapter": 6,
+      "title": "Generics",
+      "local_path": "learning/reference/Reasoning with Concepts/c004300_9780262053419.pdf",
+      "sha256": "4741d9f7db0fe79470c0e06423ac94db22e7a87ca9575ab7bea9001f55720e51",
+      "bytes": 375194,
+      "pdf_pages": 20,
+      "printed_page_span": [
+        85,
+        102
+      ],
+      "printed_page_mapping": "printed page = one-based PDF page + 84 (main-text pages only)",
+      "source_pdf_url_from_download_footer": "https://direct.mit.edu/books/oa-monograph/chapter-pdf/2602581/c004300_9780262053419.pdf",
+      "book_doi": "10.7551/mitpress/15931.001.0001",
+      "access": "existing local PDF; all pages extracted successfully with pdftotext -layout",
+      "review_status": "read selected substantive sections; not a line-by-line audit",
+      "review_focus_printed_pages": [
+        "86-87",
+        "90-97"
+      ],
+      "rendered_pages_inspected": []
+    },
+    {
+      "chapter": 7,
+      "title": "Category-Based Induction",
+      "local_path": "learning/reference/Reasoning with Concepts/c005100_9780262053419.pdf",
+      "sha256": "5fa1a6d38490de10daf3909344ccefee282c3fdd5cbc6c00394130eb945b309c",
+      "bytes": 631031,
+      "pdf_pages": 32,
+      "printed_page_span": [
+        103,
+        132
+      ],
+      "printed_page_mapping": "printed page = one-based PDF page + 102 (main-text pages only)",
+      "source_pdf_url_from_download_footer": "https://direct.mit.edu/books/oa-monograph/chapter-pdf/2602582/c005100_9780262053419.pdf",
+      "book_doi": "10.7551/mitpress/15931.001.0001",
+      "access": "existing local PDF; all pages extracted successfully with pdftotext -layout",
+      "review_status": "read selected substantive sections; not a line-by-line audit",
+      "review_focus_printed_pages": [
+        "109-122",
+        "129-131"
+      ],
+      "rendered_pages_inspected": [
+        110
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "Analogies",
+      "local_path": "learning/reference/Reasoning with Concepts/c005800_9780262053419.pdf",
+      "sha256": "b25db65a01b3ae549c36bfd53a61172d788da8f3b91e48de0fc9a6b9c3f7b0bc",
+      "bytes": 460859,
+      "pdf_pages": 24,
+      "printed_page_span": [
+        133,
+        154
+      ],
+      "printed_page_mapping": "printed page = one-based PDF page + 132 (main-text pages only)",
+      "source_pdf_url_from_download_footer": "https://direct.mit.edu/books/oa-monograph/chapter-pdf/2602583/c005800_9780262053419.pdf",
+      "book_doi": "10.7551/mitpress/15931.001.0001",
+      "access": "existing local PDF; all pages extracted successfully with pdftotext -layout",
+      "review_status": "read selected substantive sections; not a line-by-line audit",
+      "review_focus_printed_pages": [
+        "134-136",
+        "138",
+        "140-142",
+        "146",
+        "148",
+        "152"
+      ],
+      "rendered_pages_inspected": []
+    },
+    {
+      "chapter": 9,
+      "title": "Coherence",
+      "local_path": "learning/reference/Reasoning with Concepts/c006800_9780262053419.pdf",
+      "sha256": "f583319b40e6e18a4f36ff5c48c2ba367998fff24f654b3e2601ccee807b3dd2",
+      "bytes": 492020,
+      "pdf_pages": 24,
+      "printed_page_span": [
+        155,
+        176
+      ],
+      "printed_page_mapping": "printed page = one-based PDF page + 154 (main-text pages only)",
+      "source_pdf_url_from_download_footer": "https://direct.mit.edu/books/oa-monograph/chapter-pdf/2602584/c006800_9780262053419.pdf",
+      "book_doi": "10.7551/mitpress/15931.001.0001",
+      "access": "existing local PDF; all pages extracted successfully with pdftotext -layout",
+      "review_status": "read selected substantive sections; not a line-by-line audit",
+      "review_focus_printed_pages": [
+        "155-156",
+        "160-169",
+        "171",
+        "174-175"
+      ],
+      "rendered_pages_inspected": [
+        166
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "Essences",
+      "local_path": "learning/reference/Reasoning with Concepts/c007400_9780262053419.pdf",
+      "sha256": "4596a65d585b35c6b3de65cbabacd656c9f4b851383efb17a773f2c06425db3e",
+      "bytes": 365486,
+      "pdf_pages": 18,
+      "printed_page_span": [
+        177,
+        192
+      ],
+      "printed_page_mapping": "printed page = one-based PDF page + 176 (main-text pages only)",
+      "source_pdf_url_from_download_footer": "https://direct.mit.edu/books/oa-monograph/chapter-pdf/2602585/c007400_9780262053419.pdf",
+      "book_doi": "10.7551/mitpress/15931.001.0001",
+      "access": "existing local PDF; all pages extracted successfully with pdftotext -layout",
+      "review_status": "read selected substantive sections; not a line-by-line audit",
+      "review_focus_printed_pages": [
+        "177",
+        "179-184",
+        "186-187",
+        "189",
+        "191-192"
+      ],
+      "rendered_pages_inspected": []
+    },
+    {
+      "chapter": 11,
+      "title": "Conclusion",
+      "local_path": "learning/reference/Reasoning with Concepts/c008200_9780262053419.pdf",
+      "sha256": "b0a7cae89f7f39aba5a4ab8c3015da23a6be4d65a3810aca0934e9096cac45b0",
+      "bytes": 294239,
+      "pdf_pages": 8,
+      "printed_page_span": [
+        193,
+        198
+      ],
+      "printed_page_mapping": "printed page = one-based PDF page + 192 (main-text pages only)",
+      "source_pdf_url_from_download_footer": "https://direct.mit.edu/books/oa-monograph/chapter-pdf/2602586/c008200_9780262053419.pdf",
+      "book_doi": "10.7551/mitpress/15931.001.0001",
+      "access": "existing local PDF; all pages extracted successfully with pdftotext -layout",
+      "review_status": "read selected substantive sections; not a line-by-line audit",
+      "review_focus_printed_pages": [
+        "193-198"
+      ],
+      "rendered_pages_inspected": []
+    }
+  ],
+  "deliverables": [
+    "REVIEW.md",
+    "REVIEW-SOURCES.json",
+    "REVIEW-CHECKS.py"
+  ]
+}

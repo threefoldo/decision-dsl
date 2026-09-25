@@ -1,0 +1,6 @@
+URL: https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/hypothesis-testing/2CCD64B0572E6EE03FD5FB806E9D5754
+Retrieved: 2026-09-22
+Chapter 7: Hypothesis testing
+pp. 163-182
+
+A hypothesis is a proposition that we evaluate, or test, by gathering evidence concerning its truth or, more generally, its probability. A physician trying to explain a patient’s illness forms hypotheses about the patient’s disease and then tests these hypotheses by asking the patient questions and ordering various tests.

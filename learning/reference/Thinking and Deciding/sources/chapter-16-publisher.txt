@@ -1,0 +1,6 @@
+URL: https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/quantitative-judgment/754D6BE8B7BE62778ACB18E60930A739
+Retrieved: 2026-09-22
+Chapter 16: Quantitative judgment
+pp. 359-378
+
+Quantitative judgment is the evaluation of cases on the basis of a set of cues (attributes, evidence) with respect to a set of criteria, or a single criterion. It differs from decision making in that the response represents a certain kind of value of each case, not, by itself, a choice. Some judgments involve assigning numbers: for example, assigning grades to students’ essays, salaries to employees, sentences to convicted criminals, ratings to figure skaters, or probabilities to future events.

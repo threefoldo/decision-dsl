@@ -1,0 +1,711 @@
+{
+  "access_date": "2026-09-22",
+  "book": {
+    "title": "Thinking and Deciding",
+    "authors": [
+      "Jonathan Baron"
+    ],
+    "edition": 4,
+    "publisher": "Cambridge University Press",
+    "copyright_year": 2008,
+    "first_print_publication_year": 2007,
+    "date_note": "Both dates are explicitly present on PDF page 6. PDF production dates are not publication dates.",
+    "hardback_isbn": "9780521862073",
+    "netlibrary_ebook_isbn": "9780511464874"
+  },
+  "summary": "CHAPTER-SUMMARIES.md",
+  "coverage": {
+    "numbered_chapters": 20,
+    "full_chapters_available": 20,
+    "chapters_with_opening_and_conclusion_read": 20,
+    "summary_status": "Framework-level summaries based on contents, chapter openings and conclusions, plus recorded selected passages; not exhaustive full-chapter reading or complete problem extraction."
+  },
+  "page_mapping": {
+    "scope": "Arabic-numbered main text",
+    "one_based_pdf_page_equals_printed_page_plus": 16
+  },
+  "acquired_sources": [
+    {
+      "title": "Thinking and Deciding, fourth edition — complete user upload",
+      "provenance": "User supplied in book directory; no download URL asserted",
+      "access_date": "2026-09-22",
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "bytes": 2266008,
+      "sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+      "pdf_pages": 600,
+      "status": "available; text extracted with pdftotext -layout; selected sections read"
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "What is thinking?",
+      "printed_page_span": [
+        5,
+        30
+      ],
+      "pdf_page_span": [
+        21,
+        46
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          5,
+          6
+        ],
+        "conclusion_printed_pages": [
+          29,
+          29
+        ],
+        "additional_printed_page_spans": [
+          [
+            5,
+            9
+          ]
+        ]
+      },
+      "fifth_edition_corresponding_topic_chapter": 1,
+      "fifth_edition_corresponding_title": "What is thinking?"
+    },
+    {
+      "chapter": 2,
+      "title": "The study of thinking",
+      "printed_page_span": [
+        31,
+        60
+      ],
+      "pdf_page_span": [
+        47,
+        76
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          31,
+          32
+        ],
+        "conclusion_printed_pages": [
+          58,
+          59
+        ],
+        "additional_printed_page_spans": []
+      },
+      "fifth_edition_corresponding_topic_chapter": 2,
+      "fifth_edition_corresponding_title": "The study of thinking"
+    },
+    {
+      "chapter": 3,
+      "title": "Rationality",
+      "printed_page_span": [
+        61,
+        76
+      ],
+      "pdf_page_span": [
+        77,
+        92
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          61,
+          62
+        ],
+        "conclusion_printed_pages": [
+          74,
+          75
+        ],
+        "additional_printed_page_spans": [
+          [
+            64,
+            64
+          ]
+        ]
+      },
+      "fifth_edition_corresponding_topic_chapter": 3,
+      "fifth_edition_corresponding_title": "Rationality"
+    },
+    {
+      "chapter": 4,
+      "title": "Logic",
+      "printed_page_span": [
+        77,
+        98
+      ],
+      "pdf_page_span": [
+        93,
+        114
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          77,
+          78
+        ],
+        "conclusion_printed_pages": [
+          97,
+          97
+        ],
+        "additional_printed_page_spans": [
+          [
+            78,
+            78
+          ],
+          [
+            88,
+            89
+          ]
+        ]
+      },
+      "fifth_edition_corresponding_topic_chapter": 4,
+      "fifth_edition_corresponding_title": "Logic"
+    },
+    {
+      "chapter": 5,
+      "title": "Normative theory of probability",
+      "printed_page_span": [
+        103,
+        136
+      ],
+      "pdf_page_span": [
+        119,
+        152
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          103,
+          104
+        ],
+        "conclusion_printed_pages": [
+          134,
+          135
+        ],
+        "additional_printed_page_spans": [
+          [
+            118,
+            118
+          ],
+          [
+            121,
+            123
+          ]
+        ]
+      },
+      "fifth_edition_corresponding_topic_chapter": 5,
+      "fifth_edition_corresponding_title": "Normative theory of probability"
+    },
+    {
+      "chapter": 6,
+      "title": "Descriptive theory of probability judgment",
+      "printed_page_span": [
+        137,
+        160
+      ],
+      "pdf_page_span": [
+        153,
+        176
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          137,
+          138
+        ],
+        "conclusion_printed_pages": [
+          159,
+          160
+        ],
+        "additional_printed_page_spans": []
+      },
+      "fifth_edition_corresponding_topic_chapter": 6,
+      "fifth_edition_corresponding_title": "Descriptive theory of probability judgment"
+    },
+    {
+      "chapter": 7,
+      "title": "Hypothesis testing",
+      "printed_page_span": [
+        161,
+        182
+      ],
+      "pdf_page_span": [
+        177,
+        198
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          161,
+          162
+        ],
+        "conclusion_printed_pages": [
+          182,
+          182
+        ],
+        "additional_printed_page_spans": [
+          [
+            169,
+            169
+          ],
+          [
+            171,
+            171
+          ],
+          [
+            177,
+            180
+          ]
+        ]
+      },
+      "fifth_edition_corresponding_topic_chapter": 7,
+      "fifth_edition_corresponding_title": "Hypothesis testing"
+    },
+    {
+      "chapter": 8,
+      "title": "Judgment of correlation and contingency",
+      "printed_page_span": [
+        183,
+        198
+      ],
+      "pdf_page_span": [
+        199,
+        214
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          183,
+          184
+        ],
+        "conclusion_printed_pages": [
+          198,
+          198
+        ],
+        "additional_printed_page_spans": []
+      },
+      "fifth_edition_corresponding_topic_chapter": 8,
+      "fifth_edition_corresponding_title": "Judgment of correlation and contingency"
+    },
+    {
+      "chapter": 9,
+      "title": "Actively open-minded thinking",
+      "printed_page_span": [
+        199,
+        228
+      ],
+      "pdf_page_span": [
+        215,
+        244
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          199,
+          200
+        ],
+        "conclusion_printed_pages": [
+          226,
+          227
+        ],
+        "additional_printed_page_spans": []
+      },
+      "fifth_edition_corresponding_topic_chapter": 9,
+      "fifth_edition_corresponding_title": "Actively open-minded thinking (AOT)"
+    },
+    {
+      "chapter": 10,
+      "title": "Normative theory of choice under uncertainty",
+      "printed_page_span": [
+        233,
+        256
+      ],
+      "pdf_page_span": [
+        249,
+        272
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          233,
+          234
+        ],
+        "conclusion_printed_pages": [
+          255,
+          256
+        ],
+        "additional_printed_page_spans": []
+      },
+      "fifth_edition_corresponding_topic_chapter": 10,
+      "fifth_edition_corresponding_title": "Choice under uncertainty: Normative theory"
+    },
+    {
+      "chapter": 11,
+      "title": "Descriptive theory of choice under uncertainty",
+      "printed_page_span": [
+        257,
+        288
+      ],
+      "pdf_page_span": [
+        273,
+        304
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          257,
+          258
+        ],
+        "conclusion_printed_pages": [
+          286,
+          287
+        ],
+        "additional_printed_page_spans": [
+          [
+            262,
+            263
+          ],
+          [
+            267,
+            267
+          ]
+        ]
+      },
+      "fifth_edition_corresponding_topic_chapter": 11,
+      "fifth_edition_corresponding_title": "Choice under uncertainty: Descriptive theory"
+    },
+    {
+      "chapter": 12,
+      "title": "Choice under certainty",
+      "printed_page_span": [
+        289,
+        310
+      ],
+      "pdf_page_span": [
+        305,
+        326
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          289,
+          290
+        ],
+        "conclusion_printed_pages": [
+          308,
+          309
+        ],
+        "additional_printed_page_spans": []
+      },
+      "fifth_edition_corresponding_topic_chapter": 13,
+      "fifth_edition_corresponding_title": "Choice under certainty"
+    },
+    {
+      "chapter": 13,
+      "title": "Utility measurement",
+      "printed_page_span": [
+        311,
+        340
+      ],
+      "pdf_page_span": [
+        327,
+        356
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          311,
+          312
+        ],
+        "conclusion_printed_pages": [
+          339,
+          340
+        ],
+        "additional_printed_page_spans": []
+      },
+      "fifth_edition_corresponding_topic_chapter": 14,
+      "fifth_edition_corresponding_title": "Utility measurement"
+    },
+    {
+      "chapter": 14,
+      "title": "Decision analysis and values",
+      "printed_page_span": [
+        341,
+        362
+      ],
+      "pdf_page_span": [
+        357,
+        378
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          341,
+          342
+        ],
+        "conclusion_printed_pages": [
+          361,
+          361
+        ],
+        "additional_printed_page_spans": [
+          [
+            349,
+            351
+          ]
+        ]
+      },
+      "fifth_edition_corresponding_topic_chapter": 15,
+      "fifth_edition_corresponding_title": "Decision analysis and values"
+    },
+    {
+      "chapter": 15,
+      "title": "Quantitative judgment",
+      "printed_page_span": [
+        363,
+        388
+      ],
+      "pdf_page_span": [
+        379,
+        404
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          363,
+          364
+        ],
+        "conclusion_printed_pages": [
+          387,
+          387
+        ],
+        "additional_printed_page_spans": []
+      },
+      "fifth_edition_corresponding_topic_chapter": 16,
+      "fifth_edition_corresponding_title": "Quantitative judgment"
+    },
+    {
+      "chapter": 16,
+      "title": "Moral judgment and choice",
+      "printed_page_span": [
+        389,
+        416
+      ],
+      "pdf_page_span": [
+        405,
+        432
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          389,
+          390
+        ],
+        "conclusion_printed_pages": [
+          415,
+          416
+        ],
+        "additional_printed_page_spans": []
+      },
+      "fifth_edition_corresponding_topic_chapter": 17,
+      "fifth_edition_corresponding_title": "Moral judgment and choice"
+    },
+    {
+      "chapter": 17,
+      "title": "Fairness and justice",
+      "printed_page_span": [
+        417,
+        440
+      ],
+      "pdf_page_span": [
+        433,
+        456
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          417,
+          418
+        ],
+        "conclusion_printed_pages": [
+          440,
+          440
+        ],
+        "additional_printed_page_spans": []
+      },
+      "fifth_edition_corresponding_topic_chapter": 18,
+      "fifth_edition_corresponding_title": "Fairness and justice"
+    },
+    {
+      "chapter": 18,
+      "title": "Social dilemmas: Cooperation versus defection",
+      "printed_page_span": [
+        441,
+        470
+      ],
+      "pdf_page_span": [
+        457,
+        486
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          441,
+          442
+        ],
+        "conclusion_printed_pages": [
+          468,
+          469
+        ],
+        "additional_printed_page_spans": []
+      },
+      "fifth_edition_corresponding_topic_chapter": 19,
+      "fifth_edition_corresponding_title": "Social dilemmas: Cooperation vs. defection"
+    },
+    {
+      "chapter": 19,
+      "title": "Decisions about the future",
+      "printed_page_span": [
+        471,
+        496
+      ],
+      "pdf_page_span": [
+        487,
+        512
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          471,
+          472
+        ],
+        "conclusion_printed_pages": [
+          496,
+          496
+        ],
+        "additional_printed_page_spans": [
+          [
+            478,
+            480
+          ],
+          [
+            482,
+            482
+          ]
+        ]
+      },
+      "fifth_edition_corresponding_topic_chapter": 20,
+      "fifth_edition_corresponding_title": "Decisions about the future"
+    },
+    {
+      "chapter": 20,
+      "title": "Risk",
+      "printed_page_span": [
+        497,
+        526
+      ],
+      "pdf_page_span": [
+        513,
+        542
+      ],
+      "full_chapter_available": true,
+      "local_path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "coverage": "full text available; selected reading",
+      "reading": {
+        "contents_read": true,
+        "opening": "Up to the first 4,800 characters from the first two printed pages, supplemented by the separately recorded passages.",
+        "opening_printed_pages": [
+          497,
+          498
+        ],
+        "conclusion_printed_pages": [
+          524,
+          525
+        ],
+        "additional_printed_page_spans": []
+      },
+      "fifth_edition_corresponding_topic_chapter": 12,
+      "fifth_edition_corresponding_title": "Risk"
+    }
+  ],
+  "previous_edition_research": {
+    "edition": 5,
+    "summary": "CHAPTER-SUMMARIES-5E-PREVIEW.md",
+    "manifest": "SOURCES-5E-PREVIEW.json",
+    "status": "archived public-preview research; retained without treating it as fourth-edition evidence"
+  }
+}

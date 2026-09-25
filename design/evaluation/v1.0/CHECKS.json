@@ -1,0 +1,19 @@
+{
+  "protocol_version": "1.0",
+  "status": "failed",
+  "scope": "Artifact consistency, exact reference/checker controls, local links and preservation only.",
+  "prepared_drafts": 10,
+  "meaning_items": 54,
+  "preparation_records": 648,
+  "independently_admitted": 0,
+  "dsl_cases_evaluated": 0,
+  "source_blind_translations": 0,
+  "comparison_runs": 0,
+  "preserved_files": 538,
+  "unchanged_notebooks": 111,
+  "local_links_checked": 81,
+  "errors": [
+    "inputs: EVALUATION-REVIEW.md",
+    "preserved_files: EVALUATION-REVIEW.md"
+  ]
+}

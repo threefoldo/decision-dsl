@@ -1,0 +1,163 @@
+{
+ "record": "TD-P327",
+ "base": [
+  {
+   "query": "lives-saved-if-redirected",
+   "status": "ok",
+   "value": 6000,
+   "reason": false
+  },
+  {
+   "query": "physician-result",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [
+     {
+      "expected": true,
+      "judgment": false,
+      "rule": "redirect-if-feasible",
+      "status": "ok"
+     }
+    ],
+    "decision": "spend-six-million",
+    "meaning": [
+     "option",
+     "heroic-procedure",
+     [
+      "answer",
+      [
+       "interpreted",
+       {
+        "interpretation": "use",
+        "provenance": [],
+        "role": "value",
+        "unit": false,
+        "value": "procedure"
+       }
+      ]
+     ]
+    ],
+    "occurred": false,
+    "option": "heroic-procedure",
+    "policy": {
+     "source": "Baron p.358: redirecting is surely better if feasible, other things equal; if not feasible, spending on one life is not necessarily wrong",
+     "status": "reported"
+    },
+    "reason": false,
+    "status": "resolved"
+   },
+   "reason": false
+  }
+ ],
+ "probes": [
+  {
+   "id": "x1",
+   "change": "Redirection becomes possible (a government rather than a private physician).",
+   "results": [
+    {
+     "query": "lives-saved-if-redirected",
+     "status": "ok",
+     "value": 6000,
+     "reason": false
+    },
+    {
+     "query": "physician-result",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": true,
+        "judgment": true,
+        "rule": "redirect-if-feasible",
+        "status": "ok"
+       }
+      ],
+      "decision": "spend-six-million",
+      "meaning": [
+       "option",
+       "vaccinate",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "use",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "vaccination"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "vaccinate",
+      "policy": {
+       "source": "Baron p.358: redirecting is surely better if feasible, other things equal; if not feasible, spending on one life is not necessarily wrong",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "change": "Vaccination costs $6,000 per life.",
+   "results": [
+    {
+     "query": "lives-saved-if-redirected",
+     "status": "ok",
+     "value": 1000,
+     "reason": false
+    },
+    {
+     "query": "physician-result",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": true,
+        "judgment": false,
+        "rule": "redirect-if-feasible",
+        "status": "ok"
+       }
+      ],
+      "decision": "spend-six-million",
+      "meaning": [
+       "option",
+       "heroic-procedure",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "use",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "procedure"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "heroic-procedure",
+      "policy": {
+       "source": "Baron p.358: redirecting is surely better if feasible, other things equal; if not feasible, spending on one life is not necessarily wrong",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    }
+   ]
+  }
+ ]
+}

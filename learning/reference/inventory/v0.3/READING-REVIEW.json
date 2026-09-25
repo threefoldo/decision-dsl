@@ -1,0 +1,1413 @@
+{
+  "inventory_version": "0.3",
+  "foundation_version": "1.0",
+  "source_scope_version": "local-literature-v1",
+  "date": "2026-09-22",
+  "scope": "Full chapter-2 source reading and candidate discovery for DQ and Baron 4e, plus bounded review of selected inherited chapter-1 records. Earlier reading dispositions are carried forward.",
+  "reader": "Codex assistant in this session",
+  "independent_review": false,
+  "methods": {
+    "prior_pass": "v0.2/READING-REVIEW.json preserves the complete chapter-1 methods; their dispositions and source issues are retained below.",
+    "dq": "Read all of EPUB member index_split_009.html, including both endnotes; inspected images/00031.jpg (Figure 2.1) and images/00032.jpg (Figure 2.2).",
+    "baron": "Read all extracted text of PDF pages 47–76, printed 31–60, including footnotes, table, exercises and blank last page.",
+    "visual_inspection_pdf_pages": [
+      51,
+      72,
+      73
+    ],
+    "rendering": "pdftoppm to temporary PNGs; EPUB images extracted to temporary files. Original sources unchanged.",
+    "prior_record_review": "Compared selected v0.2 candidate operation contracts and case accounts with the new chapter evidence. This is same-author bounded review, not independent admission or a complete re-extraction of chapter 1."
+  },
+  "source_reading_state": "full_unit_draft_pending_review",
+  "inventory_completeness_claim": false,
+  "content_dispositions": [
+    {
+      "unit_id": "DQ-CH01",
+      "location": {
+        "epub_member": "index_split_008.html",
+        "section_or_passage": "Opening, satisficing, biases, and advisor dialogue"
+      },
+      "topic": "Opening, satisficing, biases, and advisor dialogue",
+      "concept_ids": [
+        "DQ-C005",
+        "DQ-C006",
+        "DQ-C007",
+        "DQ-C008",
+        "DQ-C009",
+        "DQ-C010"
+      ],
+      "problem_ids": [
+        "DQ-P13"
+      ],
+      "disposition": "Candidate distinctions and a dialogue account retained. Broad claims about human tendencies and value improvement remain attributed; they do not become independently validated model mechanisms."
+    },
+    {
+      "unit_id": "DQ-CH01",
+      "location": {
+        "epub_member": "index_split_008.html",
+        "section_or_passage": "Decision Quality: A Framework for Better Decisions"
+      },
+      "topic": "Decision Quality: A Framework for Better Decisions",
+      "concept_ids": [
+        "DQ-C011"
+      ],
+      "problem_ids": [],
+      "disposition": "The six-requirement framework is announced but not defined here. Keep the reference to later chapters; do not substitute a completed six-part account into chapter 1."
+    },
+    {
+      "unit_id": "DQ-CH01",
+      "location": {
+        "epub_member": "index_split_008.html",
+        "section_or_passage": "Decision Skills Can Be Learned"
+      },
+      "topic": "Decision Skills Can Be Learned",
+      "concept_ids": [
+        "DQ-C011"
+      ],
+      "problem_ids": [],
+      "disposition": "Training, experience, decision support, and competence claims retained as conceptual material. No specific trainee decision or measured intervention is invented."
+    },
+    {
+      "unit_id": "DQ-CH01",
+      "location": {
+        "epub_member": "index_split_008.html",
+        "section_or_passage": "Decisions versus Outcomes: principle and drug example"
+      },
+      "topic": "Decisions versus Outcomes: principle and drug example",
+      "concept_ids": [
+        "DQ-C001",
+        "DQ-C002",
+        "DQ-C003",
+        "DQ-C004"
+      ],
+      "problem_ids": [
+        "DQ-P08"
+      ],
+      "disposition": "Re-read in full context; preserve original seed identity and attribution of the author-level reasoning."
+    },
+    {
+      "unit_id": "DQ-CH01",
+      "location": {
+        "epub_member": "index_split_008.html",
+        "section_or_passage": "External shocks, implementation, luck, and texting example"
+      },
+      "topic": "External shocks, implementation, luck, and texting example",
+      "concept_ids": [
+        "DQ-C001",
+        "DQ-C012"
+      ],
+      "problem_ids": [
+        "DQ-P10",
+        "DQ-P11"
+      ],
+      "disposition": "Short explanatory counterexamples retained despite sparse decision detail; no invented real case identities."
+    },
+    {
+      "unit_id": "DQ-CH01",
+      "location": {
+        "epub_member": "index_split_008.html",
+        "section_or_passage": "R&D failures and failing quickly"
+      },
+      "topic": "R&D failures and failing quickly",
+      "concept_ids": [
+        "DQ-C014"
+      ],
+      "problem_ids": [
+        "DQ-P12"
+      ],
+      "disposition": "Retain the qualified failure-rate assertion and the resource-saving rationale; no default probability or stopping rule is inferred."
+    },
+    {
+      "unit_id": "DQ-CH01",
+      "location": {
+        "epub_member": "index_split_008.html",
+        "section_or_passage": "Carl’s Reflections on a Personal Decision"
+      },
+      "topic": "Carl’s Reflections on a Personal Decision",
+      "concept_ids": [
+        "DQ-C001",
+        "DQ-C002",
+        "DQ-C003",
+        "DQ-C013"
+      ],
+      "problem_ids": [
+        "DQ-P09"
+      ],
+      "disposition": "Whole sidebar read, including deliberation, timing, personal probability, imagined lineup, reported survival, and counterfactual appraisal."
+    },
+    {
+      "unit_id": "DQ-CH01",
+      "location": {
+        "epub_member": "index_split_008.html",
+        "section_or_passage": "Closing discussion and Key Points to Remember"
+      },
+      "topic": "Closing discussion and Key Points to Remember",
+      "concept_ids": [
+        "DQ-C001",
+        "DQ-C005",
+        "DQ-C009",
+        "DQ-C011"
+      ],
+      "problem_ids": [],
+      "disposition": "Repeated claims linked to existing candidates rather than counted again. Daily-life decision-type lists illustrate breadth but instantiate no additional particular decision account."
+    },
+    {
+      "unit_id": "DQ-CH01",
+      "location": {
+        "epub_member": "index_split_008.html",
+        "section_or_passage": "Endnotes 1–4"
+      },
+      "topic": "Endnotes 1–4",
+      "concept_ids": [
+        "DQ-C005"
+      ],
+      "problem_ids": [],
+      "disposition": "The bounded-rationality/satisficing attribution is retained. Smart Choices, the Howard interview, and quote-attribution notes are bibliographic context, not newly admitted full texts or additional decision problems."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          5,
+          5
+        ],
+        "pdf_pages": [
+          21,
+          21
+        ]
+      },
+      "topic": "Opening: rationality and descriptive/normative comparison",
+      "concept_ids": [
+        "TD4-C005",
+        "TD4-C029"
+      ],
+      "problem_ids": [],
+      "disposition": "Keep the author’s goal-based standard and its explicit compatibility with emotions/desires; the epigraph adds no separate case."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          6,
+          6
+        ],
+        "pdf_pages": [
+          22,
+          22
+        ]
+      },
+      "topic": "Types of thinking: action, belief, and personal goal",
+      "concept_ids": [
+        "TD4-C005",
+        "TD4-C006",
+        "TD4-C007",
+        "TD4-C008"
+      ],
+      "problem_ids": [
+        "TD-P13",
+        "TD-P14"
+      ],
+      "disposition": "Umbrella and career illustrations retained. Laughter and inborn-state examples mark a boundary to deliberation; vague government-response and school-problem mentions are category illustrations, not fully instantiated new cases."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          7,
+          8
+        ],
+        "pdf_pages": [
+          23,
+          24
+        ]
+      },
+      "topic": "Course choice and analysis of search/inference",
+      "concept_ids": [
+        "TD4-C001",
+        "TD4-C002",
+        "TD4-C003",
+        "TD4-C004",
+        "TD4-C009",
+        "TD4-C010",
+        "TD4-C011"
+      ],
+      "problem_ids": [
+        "TD-P04"
+      ],
+      "disposition": "Re-read complete passage and following analysis; add contextual dependencies while preserving the existing problem identity."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          8,
+          10
+        ],
+        "pdf_pages": [
+          24,
+          26
+        ]
+      },
+      "topic": "Apartment search, evidence weight, and car comparison",
+      "concept_ids": [
+        "TD4-C009",
+        "TD4-C011",
+        "TD4-C013"
+      ],
+      "problem_ids": [
+        "TD-P15",
+        "TD-P16"
+      ],
+      "disposition": "Read the goal/evidence/possibility diagram visually. Distinguish a reported weight from the update actually made; the source gives no numerical scoring model."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          10,
+          11
+        ],
+        "pdf_pages": [
+          26,
+          27
+        ]
+      },
+      "topic": "Executive expense-account dilemma and commentary",
+      "concept_ids": [
+        "TD4-C003",
+        "TD4-C010",
+        "TD4-C013",
+        "TD4-C016",
+        "TD4-C029"
+      ],
+      "problem_ids": [
+        "TD-P17"
+      ],
+      "disposition": "Retain the executive’s considered choices, attributed arguments, uncertainty, composite final plan, and the author’s separate compromise assessment."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          11,
+          12
+        ],
+        "pdf_pages": [
+          27,
+          28
+        ]
+      },
+      "topic": "Personal goals, creative planning, and nested plans",
+      "concept_ids": [
+        "TD4-C005",
+        "TD4-C011"
+      ],
+      "problem_ids": [
+        "TD-P14"
+      ],
+      "disposition": "Creative domains and Saturday-night/math plans illustrate levels and deferred action. They give no further concrete options or selected solutions to reconstruct."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          12,
+          13
+        ],
+        "pdf_pages": [
+          28,
+          29
+        ]
+      },
+      "topic": "Belief, knowledge, diagnosis, and science",
+      "concept_ids": [
+        "TD4-C014",
+        "TD4-C030"
+      ],
+      "problem_ids": [
+        "TD-P18",
+        "TD-P19"
+      ],
+      "disposition": "Keep inquiry limitations and attribution of historical scientific inference. Diagnostic targets and questions about tides are examples of question types without additional supplied cases or answers."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          13,
+          13
+        ],
+        "pdf_pages": [
+          29,
+          29
+        ]
+      },
+      "topic": "Reflection, insight, prediction, and footnote hints",
+      "concept_ids": [
+        "TD4-C014",
+        "TD4-C016",
+        "TD4-C017",
+        "TD4-C028"
+      ],
+      "problem_ids": [
+        "TD-P20",
+        "TD-P21",
+        "TD-P22"
+      ],
+      "disposition": "The divisibility question includes all four hints but no complete proof. Generic president/market questions illustrate prediction; the student analogy supplies the concrete predictive relation retained here."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          14,
+          14
+        ],
+        "pdf_pages": [
+          30,
+          30
+        ]
+      },
+      "topic": "Behavioral learning and learning by observation",
+      "concept_ids": [
+        "TD4-C011",
+        "TD4-C014",
+        "TD4-C015"
+      ],
+      "problem_ids": [
+        "TD-P23",
+        "TD-P24"
+      ],
+      "disposition": "Preserve immediate-reward versus learning purposes, acquired strategies, goal formation, and the distinction between observation and active experimentation."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          15,
+          15
+        ],
+        "pdf_pages": [
+          31,
+          31
+        ]
+      },
+      "topic": "Search direction, external aids, knowledge, and rules",
+      "concept_ids": [
+        "TD4-C012",
+        "TD4-C016"
+      ],
+      "problem_ids": [
+        "TD-P25",
+        "TD-P17"
+      ],
+      "disposition": "External resources and recalled rules are part of the search account. The author’s libraries, explorer, repair, and physics-formula illustrations support these concepts without adding a fully specified decision or new answered problem."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          16,
+          17
+        ],
+        "pdf_pages": [
+          32,
+          33
+        ]
+      },
+      "topic": "Analogy and changing standards",
+      "concept_ids": [
+        "TD4-C017",
+        "TD4-C028"
+      ],
+      "problem_ids": [
+        "TD-P26",
+        "TD-P27",
+        "TD-P28",
+        "TD-P29",
+        "TD-P30"
+      ],
+      "disposition": "Retain the prompts, mappings, adaptations, and attributed contrasts; a named analogy is not treated as a guaranteed valid conclusion."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          17,
+          18
+        ],
+        "pdf_pages": [
+          33,
+          34
+        ]
+      },
+      "topic": "Naive astronomy and radical restructuring",
+      "concept_ids": [
+        "TD4-C018",
+        "TD4-C019"
+      ],
+      "problem_ids": [
+        "TD-P31"
+      ],
+      "disposition": "Keep the distinct children, their accommodations, and the author’s concept/relation/explanatory-scope account. Claims about historical science remain reported comparisons, not independently rechecked histories."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          18,
+          20
+        ],
+        "pdf_pages": [
+          34,
+          36
+        ]
+      },
+      "topic": "Naive physical theories and diagrams",
+      "concept_ids": [
+        "TD4-C017",
+        "TD4-C018",
+        "TD4-C019",
+        "TD4-C025"
+      ],
+      "problem_ids": [
+        "TD-P32",
+        "TD-P33",
+        "TD-P34",
+        "TD-P35",
+        "TD-P36",
+        "TD-P37"
+      ],
+      "disposition": "Inspected pendulum, tube, pivot bars, and rolling-ball figures. Preserve mistaken answers, comparison answers, idealized contexts, and unresolved psychological explanations."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          21,
+          22
+        ],
+        "pdf_pages": [
+          37,
+          38
+        ]
+      },
+      "topic": "Thermostat theories and causal cautions",
+      "concept_ids": [
+        "TD4-C018",
+        "TD4-C019",
+        "TD4-C020",
+        "TD4-C021"
+      ],
+      "problem_ids": [
+        "TD-P38"
+      ],
+      "disposition": "Retain respondent disagreement, physical-account qualifications, and the limitation on inferring why a theory persists. The text’s later caution about on-the-spot physics answers also qualifies earlier cases."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          22,
+          24
+        ],
+        "pdf_pages": [
+          38,
+          40
+        ]
+      },
+      "topic": "Understanding and transfer of the area formula",
+      "concept_ids": [
+        "TD4-C022",
+        "TD4-C023",
+        "TD4-C025",
+        "TD4-C026"
+      ],
+      "problem_ids": [
+        "TD-P30",
+        "TD-P39"
+      ],
+      "disposition": "Inspected rotation and A/B figures and transcribed the numerical table. Distinguish valid transfer, inappropriate transfer, sample fit, and explanation through invariants."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          25,
+          25
+        ],
+        "pdf_pages": [
+          41,
+          41
+        ]
+      },
+      "topic": "Opaque formula and matchstick example",
+      "concept_ids": [
+        "TD4-C024",
+        "TD4-C025",
+        "TD4-C026"
+      ],
+      "problem_ids": [
+        "TD-P40",
+        "TD-P41"
+      ],
+      "disposition": "Inspected the printed formula and matchstick arrangement; recorded two source issues instead of silently repairing them."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          26,
+          26
+        ],
+        "pdf_pages": [
+          42,
+          42
+        ]
+      },
+      "topic": "Recall comparison, carrying, and partial understanding",
+      "concept_ids": [
+        "TD4-C026",
+        "TD4-C027",
+        "TD4-C028"
+      ],
+      "problem_ids": [
+        "TD-P42",
+        "TD-P43"
+      ],
+      "disposition": "Inspected the digit-string line break. Preserve the difference between an assigned label, internal structure, and the purposes served by a procedure."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          27,
+          28
+        ],
+        "pdf_pages": [
+          43,
+          44
+        ]
+      },
+      "topic": "Perkins: structure, purposes, designs, and arguments",
+      "concept_ids": [
+        "TD4-C026",
+        "TD4-C028"
+      ],
+      "problem_ids": [
+        "TD-P30",
+        "TD-P43",
+        "TD-P44",
+        "TD-P45"
+      ],
+      "disposition": "Retain subsidiary arguments, incomplete prompts, changing evidence standards, and the source-attributed counterexample. Buttons/forks/hands and rocks/rainbows illustrate the stated design category; no specific new choice is supplied."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          29,
+          29
+        ],
+        "pdf_pages": [
+          45,
+          45
+        ]
+      },
+      "topic": "Critique of mnemonic relationships and conclusion",
+      "concept_ids": [
+        "TD4-C026",
+        "TD4-C028",
+        "TD4-C029"
+      ],
+      "problem_ids": [],
+      "disposition": "The comparison with Ausubel and the chapter synthesis contribute requirements about justification and purpose; recurring area examples are linked rather than duplicated."
+    },
+    {
+      "unit_id": "TD4-CH01",
+      "location": {
+        "printed_pages": [
+          30,
+          30
+        ],
+        "pdf_pages": [
+          46,
+          46
+        ]
+      },
+      "topic": "Blank final page",
+      "concept_ids": [],
+      "problem_ids": [],
+      "disposition": "The available page is blank; no requirement or problem was omitted from it."
+    },
+    {
+      "unit_id": "DQ-CH02",
+      "location": {
+        "epub_member": "index_split_009.html",
+        "section": "Opening and six-link chain",
+        "passage": "Decision basis, six requirements, Figure 2.1"
+      },
+      "topic": "Decision basis and six-link chain",
+      "concept_ids": [
+        "DQ-C015",
+        "DQ-C025"
+      ],
+      "problem_ids": [],
+      "disposition": "Read opening and inspected Figure 2.1. Six requirements are a quality framework, not a restriction on which partial decision texts may be represented."
+    },
+    {
+      "unit_id": "DQ-CH02",
+      "location": {
+        "epub_member": "index_split_009.html",
+        "section": "Appropriate Frame",
+        "anchor": "filepos85560"
+      },
+      "topic": "Frame and two scope examples",
+      "concept_ids": [
+        "DQ-C016"
+      ],
+      "problem_ids": [
+        "DQ-P14"
+      ],
+      "disposition": "Retain purpose, scope, perspective, participants and appropriateness rather than a unique right frame."
+    },
+    {
+      "unit_id": "DQ-CH02",
+      "location": {
+        "epub_member": "index_split_009.html",
+        "section": "Creative Alternatives",
+        "anchor": "filepos87707"
+      },
+      "topic": "Simple and compound alternatives; Quebec proposal",
+      "concept_ids": [
+        "DQ-C006",
+        "DQ-C017"
+      ],
+      "problem_ids": [
+        "DQ-P15",
+        "DQ-P24"
+      ],
+      "disposition": "Keep the detailed proposal, incomplete alternative set, and comparison-process recommendation distinct; no final selection supplied."
+    },
+    {
+      "unit_id": "DQ-CH02",
+      "location": {
+        "epub_member": "index_split_009.html",
+        "section": "Relevant and Reliable Information",
+        "anchor": "filepos90420"
+      },
+      "topic": "Information relevance, reliability, and timely technology forecast",
+      "concept_ids": [
+        "DQ-C018",
+        "DQ-C019"
+      ],
+      "problem_ids": [
+        "DQ-P16"
+      ],
+      "disposition": "70% is an attributed probability of the complete deadline-scoped event, not an outcome, quality score or derived expert average."
+    },
+    {
+      "unit_id": "DQ-CH02",
+      "location": {
+        "epub_member": "index_split_009.html",
+        "section": "Clear Values and Tradeoffs",
+        "anchor": "filepos92510"
+      },
+      "topic": "Nonfinancial values, conflicts, and ethical frame limits",
+      "concept_ids": [
+        "DQ-C021",
+        "DQ-C022"
+      ],
+      "problem_ids": [
+        "DQ-P17",
+        "DQ-P18"
+      ],
+      "disposition": "The ethical-exclusion rule is DQ-specific. No universal utility function or ethical rule is supplied."
+    },
+    {
+      "unit_id": "DQ-CH02",
+      "location": {
+        "epub_member": "index_split_009.html",
+        "section": "Sound Reasoning",
+        "anchor": "filepos94378"
+      },
+      "topic": "Reasoned comparison and named tools",
+      "concept_ids": [
+        "DQ-C015",
+        "DQ-C023"
+      ],
+      "problem_ids": [
+        "DQ-P19"
+      ],
+      "disposition": "Retain qualitative argument. Queueing, stock and product-success prompts motivate tools but provide no defined instances or solutions; decision trees and tornado diagrams are deferred introductions."
+    },
+    {
+      "unit_id": "DQ-CH02",
+      "location": {
+        "epub_member": "index_split_009.html",
+        "section": "Commitment to Action",
+        "anchor": "filepos95828"
+      },
+      "topic": "Intention, implementers, authority and resources",
+      "concept_ids": [
+        "DQ-C012",
+        "DQ-C024"
+      ],
+      "problem_ids": [
+        "DQ-P20"
+      ],
+      "disposition": "Preserve the authors’ practical-action requirement without collapsing approval, commitment, implementation and realized value."
+    },
+    {
+      "unit_id": "DQ-CH02",
+      "location": {
+        "epub_member": "index_split_009.html",
+        "section": "Judging the Quality of a Decision",
+        "anchor": "filepos97266"
+      },
+      "topic": "Weakest link, improvement threshold and rating disagreement",
+      "concept_ids": [
+        "DQ-C025",
+        "DQ-C026",
+        "DQ-C027",
+        "DQ-C005"
+      ],
+      "problem_ids": [
+        "DQ-P21",
+        "DQ-P22",
+        "DQ-P23"
+      ],
+      "disposition": "Inspected Figure 2.2, including six 0–100% scales. No actual ratings plotted. The 100% threshold concerns worthwhile improvement, not probability or perfect knowledge."
+    },
+    {
+      "unit_id": "DQ-CH02",
+      "location": {
+        "epub_member": "index_split_009.html",
+        "section": "Key Points",
+        "anchor": "filepos101935"
+      },
+      "topic": "Chapter synthesis",
+      "concept_ids": [
+        "DQ-C015",
+        "DQ-C025",
+        "DQ-C026"
+      ],
+      "problem_ids": [],
+      "disposition": "Repetitions consolidate earlier concepts, not additional source cases."
+    },
+    {
+      "unit_id": "DQ-CH02",
+      "location": {
+        "epub_member": "index_split_009.html",
+        "section": "Endnotes",
+        "anchor": "filepos103301",
+        "passage": "Endnote 2"
+      },
+      "topic": "Endnotes: framework history and uncertainty qualification",
+      "concept_ids": [
+        "DQ-C020",
+        "DQ-C028"
+      ],
+      "problem_ids": [
+        "DQ-P16"
+      ],
+      "disposition": "History citations do not acquire new sources. Endnote 2 permits vagueness when elicitation effort is not worthwhile and scopes the book’s uncertainty terminology."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          31,
+          34
+        ],
+        "pdf_pages": [
+          47,
+          50
+        ],
+        "section": "Three model roles"
+      },
+      "topic": "Birth orders and descriptive/normative/prescriptive models",
+      "concept_ids": [
+        "TD4-C031",
+        "TD4-C032",
+        "TD4-C033"
+      ],
+      "problem_ids": [
+        "TD-P01",
+        "TD-P46"
+      ],
+      "disposition": "Enriched the existing birth-sequence seed without changing ID. Keep multiplication assumptions and prescriptive calculation costs. Generic moral/analogy/style heuristics and musician feedback illustrate model roles rather than supplied complete cases."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          34,
+          35
+        ],
+        "pdf_pages": [
+          50,
+          51
+        ],
+        "section": "Observation and initial tracing methods"
+      },
+      "topic": "Observational goals and gaze trace",
+      "concept_ids": [
+        "TD4-C035",
+        "TD4-C036"
+      ],
+      "problem_ids": [
+        "TD-P47",
+        "TD-P48"
+      ],
+      "disposition": "Distinguish observed play or looking from inferred goals and elimination rules."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          35,
+          37
+        ],
+        "pdf_pages": [
+          51,
+          53
+        ],
+        "section": "Matrix protocol",
+        "figure_pdf_pages": [
+          51
+        ]
+      },
+      "topic": "Matrix, nested episodes and analysis units",
+      "concept_ids": [
+        "TD4-C034",
+        "TD4-C035",
+        "TD4-C010",
+        "TD4-C011"
+      ],
+      "problem_ids": [
+        "TD-P49"
+      ],
+      "disposition": "Visually transcribed the eight given cells. Preserve ten moves, revised answer and theory-relative multi-role annotations; language/time segmentation alternatives are retained in the requirement."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          37,
+          38
+        ],
+        "pdf_pages": [
+          53,
+          54
+        ],
+        "section": "Protocol limitations and footnote 2"
+      },
+      "topic": "Verbalization limits and causal explanation",
+      "concept_ids": [
+        "TD4-C003",
+        "TD4-C019",
+        "TD4-C035"
+      ],
+      "problem_ids": [
+        "TD-P50",
+        "TD-P51"
+      ],
+      "disposition": "Preserve inaccessible/fast processes, possible reactivity, the television’s competing policies, nightgown causal alternatives and the footnote qualification. Multiple methods can check each other without proving a latent mechanism."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          38,
+          40
+        ],
+        "pdf_pages": [
+          54,
+          56
+        ],
+        "section": "Interviews, archives and scenarios"
+      },
+      "topic": "Interviews, archival complexity and hypothetical decisions",
+      "concept_ids": [
+        "TD4-C036",
+        "TD4-C037"
+      ],
+      "problem_ids": [
+        "TD-P52"
+      ],
+      "disposition": "Follow-ups may clarify and influence; records such as Bay of Pigs motivate archival methods without supplying that decision’s full account. Preserve three rubric levels, not a completed 1–7 scoring algorithm. Hypothetical answers may concern should-do rather than will-do."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          41,
+          41
+        ],
+        "pdf_pages": [
+          57,
+          57
+        ],
+        "section": "Individual differences"
+      },
+      "topic": "Numeracy, reflection and heterogeneous bias",
+      "concept_ids": [
+        "TD4-C038",
+        "TD4-C039"
+      ],
+      "problem_ids": [
+        "TD-P53",
+        "TD-P54",
+        "TD-P55",
+        "TD-P56"
+      ],
+      "disposition": "Bat/ball and infection prompts have no supplied worked solutions. Jelly-bean preference and aggregate-bias illustrations do contain conclusions. Correlational individual/cultural differences do not identify causes."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          42,
+          44
+        ],
+        "pdf_pages": [
+          58,
+          60
+        ],
+        "section": "Training and debiasing, footnotes 3–4"
+      },
+      "topic": "Training methods, transfer and causal critiques",
+      "concept_ids": [
+        "DQ-C011",
+        "TD4-C039",
+        "TD4-C040"
+      ],
+      "problem_ids": [
+        "TD-P57",
+        "TD-P58",
+        "TD-P59",
+        "TD-P60",
+        "TD-P61"
+      ],
+      "disposition": "Keep transfer contexts, study designs and skill-specific reported outcomes. Regression explanations remain possible alongside nonstatistical explanations. Footnotes contain the intended causal critiques."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          44,
+          44
+        ],
+        "pdf_pages": [
+          60,
+          60
+        ],
+        "section": "Experimental economics"
+      },
+      "topic": "Incentives and other-regarding preferences",
+      "concept_ids": [
+        "TD4-C051",
+        "TD4-C007"
+      ],
+      "problem_ids": [
+        "TD-P62"
+      ],
+      "disposition": "Economic theory’s universal descriptive scope is an attributed hypothesis, not established by using monetary rewards. Self-interest is an optional simplifying goal assumption."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          45,
+          46
+        ],
+        "pdf_pages": [
+          61,
+          62
+        ],
+        "section": "Physiological measurements"
+      },
+      "topic": "Neural measures and explanatory levels",
+      "concept_ids": [
+        "TD4-C041",
+        "TD4-C035"
+      ],
+      "problem_ids": [
+        "TD-P63",
+        "TD-P64"
+      ],
+      "disposition": "Preserve reported trolley responses, neural evidence, attributed emotional interpretation and critique. Lie detection and biological therapies are examples of possible uses, not validated results or project directions."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          46,
+          47
+        ],
+        "pdf_pages": [
+          62,
+          63
+        ],
+        "section": "Computer models and artificial intelligence"
+      },
+      "topic": "Program-as-theory versus task performance",
+      "concept_ids": [
+        "TD4-C042"
+      ],
+      "problem_ids": [
+        "TD-P65"
+      ],
+      "disposition": "No DSL or LLM superiority follows from the distinction; imperfect methods can inform improvement without identifying the actual human mechanism."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          47,
+          49
+        ],
+        "pdf_pages": [
+          63,
+          65
+        ],
+        "section": "Within-subject versus between"
+      },
+      "topic": "Outcome bias, inference, counterbalancing and randomization",
+      "concept_ids": [
+        "DQ-C001",
+        "TD4-C031",
+        "TD4-C043"
+      ],
+      "problem_ids": [
+        "TD-P66",
+        "TD-P67",
+        "TD-P68"
+      ],
+      "disposition": "Keep outcome information fixed in the illustrative normative comparison; ratings and standards remain separate. Record the sign-probability sidedness issue and preserve order/carryover qualifications."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          49,
+          50
+        ],
+        "pdf_pages": [
+          65,
+          66
+        ],
+        "section": "Sampling and incentives"
+      },
+      "topic": "Population scope and laboratory/field inference",
+      "concept_ids": [
+        "TD4-C036",
+        "TD4-C044"
+      ],
+      "problem_ids": [],
+      "disposition": "Representative prevalence sampling differs from finding an effect in a convenience sample. Future humans illustrate an impossible literal population sample. The assertion that real/hypothetical studies never reverse effect existence is source-attributed historical reporting, not verified current knowledge."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          50,
+          53
+        ],
+        "pdf_pages": [
+          66,
+          69
+        ],
+        "section": "Development of normative models"
+      },
+      "topic": "Endorsement, reflective equilibrium and imposed frameworks",
+      "concept_ids": [
+        "TD4-C045",
+        "TD4-C031"
+      ],
+      "problem_ids": [
+        "TD-P69",
+        "TD-P70"
+      ],
+      "disposition": "Retain competing justifications and the author’s preference for applicability arguments. The slavery example challenges majority authority, not a newly verified historical dataset. Separate disagreement over a standard from behavior violating it."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          53,
+          54
+        ],
+        "pdf_pages": [
+          69,
+          70
+        ],
+        "section": "Heuristics and prescriptive design"
+      },
+      "topic": "Related problems and intervention targets",
+      "concept_ids": [
+        "TD4-C046",
+        "TD4-C047"
+      ],
+      "problem_ids": [
+        "TD-P71"
+      ],
+      "disposition": "Retain the supplied substitution but no complete solution. Named nonlinear probability transformations refer forward without specifying a function. Training, computer aids and institutional procedures are different prescriptive targets."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          54,
+          57
+        ],
+        "pdf_pages": [
+          70,
+          73
+        ],
+        "section": "Bias classification and Table 2.1",
+        "figure_pdf_pages": [
+          72,
+          73
+        ]
+      },
+      "topic": "Provisional bias table and attention examples",
+      "concept_ids": [
+        "TD4-C048"
+      ],
+      "problem_ids": [
+        "TD-P72",
+        "TD-P73",
+        "TD-P74"
+      ],
+      "disposition": "All 53 table rows are indexed separately in BIAS-INDEX.json with page, normative standard and explanation. They are named mentions awaiting detailed meaning extraction, not 53 completed requirements or cases. Dynamic inconsistency has two rows and is not deduplicated into one mechanism."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          58,
+          58
+        ],
+        "pdf_pages": [
+          74,
+          74
+        ],
+        "section": "Motivation, adaptive preferences and psychophysics"
+      },
+      "topic": "Influence direction and subjective transformations",
+      "concept_ids": [
+        "TD4-C049",
+        "TD4-C050",
+        "DQ-C008"
+      ],
+      "problem_ids": [
+        "TD-P75",
+        "TD-P76",
+        "TD-P77",
+        "TD-P78",
+        "TD-P79"
+      ],
+      "disposition": "Keep tentative motivation mechanisms, unclear normative status of adaptive preferences, and three distinct attribute examples; invent no fitted functions."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          58,
+          59
+        ],
+        "pdf_pages": [
+          74,
+          75
+        ],
+        "section": "Conclusion"
+      },
+      "topic": "Limits of empirical science as a source of norms",
+      "concept_ids": [
+        "TD4-C031",
+        "TD4-C045",
+        "TD4-C047"
+      ],
+      "problem_ids": [],
+      "disposition": "The conclusion assigns a continuing role to philosophical justification and design; it does not derive what ought to be done from observed behavior."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          59,
+          59
+        ],
+        "pdf_pages": [
+          75,
+          75
+        ],
+        "section": "Exercise and footnote 6"
+      },
+      "topic": "Four think-aloud tasks",
+      "concept_ids": [
+        "TD4-C034",
+        "TD4-C035"
+      ],
+      "problem_ids": [
+        "TD-P80",
+        "TD-P81",
+        "TD-P82",
+        "TD-P83"
+      ],
+      "disposition": "Record all four alternatives and common protocol instructions. Their source contains neither answers nor actual protocols; a later solver must distinguish its own work from supplied reasoning."
+    },
+    {
+      "unit_id": "TD4-CH02",
+      "location": {
+        "printed_pages": [
+          60,
+          60
+        ],
+        "pdf_pages": [
+          76,
+          76
+        ],
+        "section": "Blank final page"
+      },
+      "topic": "Blank final page",
+      "concept_ids": [],
+      "problem_ids": [],
+      "disposition": "PDF page 76 is blank; no additional chapter content omitted."
+    }
+  ],
+  "source_issues": [
+    {
+      "id": "SRC-TD4-CH01-01",
+      "problem_id": "TD-P40",
+      "printed_page": 25,
+      "pdf_page": 41,
+      "kind": "unstated_expression_domain",
+      "source_statement": "The displayed quotient is offered as reducing to the simple area formula.",
+      "reviewer_analysis": "For nonzero b and h with b != h, algebraic cancellation yields b*h. At b=h the original expression has zero denominator, even for valid positive lengths. The chapter supplies no qualification for this case.",
+      "disposition": "Retain the formula and source claim; require an explicit domain or recorded source qualification before an unqualified equivalence/replay claim.",
+      "dsl_gap_claim": false
+    },
+    {
+      "id": "SRC-TD4-CH01-02",
+      "problem_id": "TD-P41",
+      "printed_page": 25,
+      "pdf_page": 41,
+      "kind": "ambiguous_solution_placement",
+      "source_statement": "The text proposes a new square on top of the second while also using the second square’s bottom as the new square’s top.",
+      "reviewer_analysis": "The verbal vertical placement and stated shared edge suggest opposite locations. The picture supplies the initial arrangement, not a resolved final move sequence.",
+      "disposition": "Preserve the puzzle and both textual constraints; keep a literal solution replay unresolved. Any later proposed repair or independently derived solution must be labeled as such.",
+      "dsl_gap_claim": false
+    },
+    {
+      "id": "SRC-TD4-CH02-01",
+      "problem_id": "TD-P67",
+      "printed_page": 48,
+      "pdf_page": 64,
+      "kind": "implicit_directional_probability_assumptions",
+      "source_statement": "Five non-tied judgments in the success-favoring direction, none in the other, are assigned probability 2^-5, approximately .031.",
+      "reviewer_analysis": "For five independent fair signs the probability of all favoring a specified direction is 1/32=.03125; all favoring either direction has probability 2/32=.0625. The source does not explicitly state sidedness. This qualifies the interpretation rather than refuting the displayed arithmetic.",
+      "disposition": "Preserve the source calculation; annotate the required null/sign and direction conditions. Do not silently substitute a two-sided test or claim an unconditional significance result.",
+      "dsl_gap_claim": false
+    }
+  ],
+  "same_author_review_corrections": [
+    "Retained the executive’s consideration of persuasion only in the author’s appraisal; did not assert that she considered it herself.",
+    "Separated a requested derivation with hints from replay of a fully supplied proof.",
+    "Recorded the digit-string hyphen as a line-wrapping transcription choice.",
+    "Distinguished source formulas and proposed solutions from reviewer-identified restrictions and ambiguities.",
+    "Kept exact-sequence TD-P01 under its existing ID, enriching the seed rather than adding a duplicate.",
+    "Separated source-provided transformations, requested solutions, reported findings and unresolved mechanisms.",
+    "Removed a misleading link between infection expected counts and independent joint-sequence multiplication.",
+    "Marked the sign-test assumptions as reviewer analysis rather than source-stated assumptions.",
+    "Retained the uncertainty endnote’s effort qualification and the subjective meaning of DQ 100%."
+  ],
+  "overlap_review_pending": [
+    "A complete cross-source identity/atomicity review remains open; the bounded dispositions above do not settle an ontology.",
+    "Recurrent examples grouped into variants (such as training or regression accounts) may need finer case boundaries before admission.",
+    "Table 2.1 labels need their later detailed passages before complete operation requirements can be claimed."
+  ],
+  "remaining_reviews": [
+    "Candidate completeness and atomicity in all four fully read chapters",
+    "Independent source-account fidelity and case admission",
+    "Detailed follow-up for named bias-table entries",
+    "Complete inventories of remaining reading units",
+    "Later DSL representation, source-blind back-translation and applicable execution evaluation under a separate versioned stage"
+  ],
+  "excluded_new_acquisitions": "Citations to studies, books, interviews, and other chapters are locators and context; they do not add unavailable full text to the source scope.",
+  "experiments_executed": false,
+  "prior_reading_review": "learning/reference/inventory/v0.2/READING-REVIEW.json",
+  "bounded_prior_record_review": [
+    {
+      "ids": [
+        "DQ-C001",
+        "DQ-C012",
+        "TD4-C020"
+      ],
+      "finding": "Shared need to separate appraisals, but different targets: decision-time quality, contributions to outcomes, and conceptual correctness versus practical benefit.",
+      "disposition": "Retain all three; no merger. TD-P66 reuses DQ-C001 for the fixed-information outcome comparison.",
+      "review_limit": "Meaning comparison; no new full source reading of chapter 1."
+    },
+    {
+      "ids": [
+        "DQ-C005",
+        "DQ-C026",
+        "TD4-C032"
+      ],
+      "finding": "Accepting an adequate option, deciding when further decision work is worth its cost, and choosing a thinking method are related but distinct stopping questions.",
+      "disposition": "Add the chapter-2 guard and source reference to DQ-C005 in v0.3 only; keep separate requirements.",
+      "review_limit": "DQ and Baron chapter-2 passages read fully."
+    },
+    {
+      "ids": [
+        "TD4-C003",
+        "TD4-C035",
+        "TD-P50"
+      ],
+      "finding": "A local qualitative rejection does not identify a universal threshold or complete tradeoff policy.",
+      "disposition": "Add an explicit generalization limit and television source reference to TD4-C003.",
+      "review_limit": "Chapter-2 contrast; chapter-1 record reviewed."
+    },
+    {
+      "ids": [
+        "TD4-C018",
+        "RWC-C003"
+      ],
+      "finding": "Both involve conceptual change, but taxonomy correction is narrower than restructuring concepts, relations and explanatory scope.",
+      "disposition": "Retain source-specific candidates with a proposed shared change/history relation; defer deciding a common semantic object.",
+      "review_limit": "Comparison of previously source-checked candidate records; RWC passages were not reread in this pass."
+    },
+    {
+      "ids": [
+        "TD-P30",
+        "TD-P39",
+        "TD-P40"
+      ],
+      "finding": "Area context recurs but operations differ: transfer through invariant transformations, distinguish competing rules by examples, and assess expression equivalence on a domain.",
+      "disposition": "Keep three cases; common subject matter is not duplicate problem identity. Preserve both prior source issues.",
+      "review_limit": "Reviewed prior accounts and operation references, not a new diagram or proof audit."
+    },
+    {
+      "ids": [
+        "TD4-C029",
+        "TD4-C031",
+        "TD4-C045"
+      ],
+      "finding": "Attributed goal-based appraisal is narrower than the three roles and different from justifying/applying a normative framework.",
+      "disposition": "Retain distinctions; semantic atomicity and shared composition remain provisional.",
+      "review_limit": "Meaning comparison against chapter 2."
+    },
+    {
+      "ids": [
+        "TD4-C019",
+        "TD4-C035",
+        "TD4-C042"
+      ],
+      "finding": "An observed answer, a reported process and a program’s output each underdetermine a human causal mechanism.",
+      "disposition": "Retain evidence-specific distinctions; do not use successful source replay as a mechanism claim.",
+      "review_limit": "Concept comparison, not an empirical test."
+    }
+  ]
+}

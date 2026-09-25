@@ -1,0 +1,2264 @@
+{
+  "protocol_version": "1.0",
+  "date": "2026-09-24",
+  "foundation_version": "1.0",
+  "source_scope": "local-literature-v1",
+  "inventory_version": "0.6",
+  "status": "evaluation_protocol_and_preparation_not_coverage_result",
+  "inputs": [
+    {
+      "path": "EVALUATION-REVIEW.md",
+      "sha256": "fed46c2a849a81d914d86bd285b447667bfddae521daab050f5bdf12be3a1f63"
+    },
+    {
+      "path": "FOUNDATION-v1.0.md",
+      "sha256": "fe05b753105585815ea918dc470b7cae5e3455ca93a7b411a3ab468d9af19c4e"
+    },
+    {
+      "path": "learning/reference/LOCAL-LITERATURE-v1.json",
+      "sha256": "35246da99d34805eebfaa91be9977b796e3c3f2d93772fcbb72b5d7803b7c1a3"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/MANIFEST.json",
+      "sha256": "2a59ac13940ac964cad96ea2bbfe177f5f52e86ee455175e8356bda6d80a654f"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/SOURCES.json",
+      "sha256": "1cd6787a9d3b2689668b585b134c945f5444f322a7cda647a51f734f6a942ec0"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/CONCEPTS.json",
+      "sha256": "4984ce6b4485cbcb65f477989b9a388528f3c447430819494bb3cb56f3e966d3"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/PROBLEMS.json",
+      "sha256": "cee771691b4402381c7a7901077aef3b507f58e2bf8c01ad59009afa226a0734"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/READING-REVIEW.json",
+      "sha256": "cc3374253bb43aeca460e346267357172dd874d663ef63856137cbc6a3366cbc"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "design/evaluation/v1.0/AUDIT.json",
+      "sha256": "ed3213251a40b0e781daef715d3d2acc425e3438a2a17ad3e20b38891cfded5a"
+    },
+    {
+      "path": "design/evaluation/v1.0/COMPARISON.json",
+      "sha256": "72e9d386bc2428c27ce0cc4f5b68142c296794bf76cc491bca4aacb33be86019"
+    },
+    {
+      "path": "design/evaluation/v1.0/PILOT-CARDS.json",
+      "sha256": "124008441432914103226e9507967db729bb8ef144c02a5698d8814d11a39fd5"
+    },
+    {
+      "path": "design/evaluation/v1.0/PREPARATION.json",
+      "sha256": "20d49d629609b27eb57bc91f65ef013bb7a84a431c7d868af27fa19264917f01"
+    },
+    {
+      "path": "design/evaluation/v1.0/PROTOCOL.md",
+      "sha256": "cae7188862c9bc8028931b6de7459d652eeae623bb57033d6c5b10203264a5dd"
+    },
+    {
+      "path": "design/evaluation/v1.0/REFERENCE-CHECKS.json",
+      "sha256": "5a06988769b03b40d36aeffcbdd1ec183d8beb323f3a5f87b794b3df6986df2c"
+    },
+    {
+      "path": "design/evaluation/v1.0/REVIEW-RESPONSE.md",
+      "sha256": "d75e17ed9cfada31aa930ed81aeaaca588f978e52fa46c07988458b1f589781c"
+    },
+    {
+      "path": "design/evaluation/v1.0/SCHEMA.json",
+      "sha256": "fe146d9d363ca6b926af9e99c59fa1ae916d0250948560667409ac8bd4a605f9"
+    },
+    {
+      "path": "design/evaluation/v1.0/SPLIT.json",
+      "sha256": "e0c193464ab70d10588e71a34f408f72ddbce01210daa349621ce9a9d0e6d954"
+    },
+    {
+      "path": "design/evaluation/v1.0/audit.py",
+      "sha256": "4998f3fd21d18c12804bb9b33d7976b464d8b866d34685754edd4968b57387fd"
+    },
+    {
+      "path": "design/evaluation/v1.0/reference_checks.py",
+      "sha256": "99ac2ad77629e5ea4897023638050efbb627a603b3079e764d76d343e334df3d"
+    },
+    {
+      "path": "design/evaluation/v1.0/verify.py",
+      "sha256": "4bdb85073f8295b2b2130d16fce660dc13cc8f857596c9497f5905f4b4f5401f"
+    },
+    {
+      "path": "EVALUATION.md",
+      "sha256": "0eade298d004dc46da08395beca3badf47d4e48e71523103741ae1b525234ca3"
+    }
+  ],
+  "preserved_files": [
+    {
+      "path": ".gitignore",
+      "sha256": "7205b58ac6a0ed5bd4186cc704297827d13601946fb550c86a1645375a40d6fe"
+    },
+    {
+      "path": "CONCEPT-MODEL.md",
+      "sha256": "acfecaa7e72d0ce9ba1fc22607d47aeee0102197b9bd1799033252d471e42b04"
+    },
+    {
+      "path": "DESIGN.md",
+      "sha256": "871f4610f14ee8aaee52047c523870217ec090d834a7daacc3f923ba0026eee9"
+    },
+    {
+      "path": "EVALUATION-REVIEW.md",
+      "sha256": "fed46c2a849a81d914d86bd285b447667bfddae521daab050f5bdf12be3a1f63"
+    },
+    {
+      "path": "FOUNDATION-v1.0.md",
+      "sha256": "fe05b753105585815ea918dc470b7cae5e3455ca93a7b411a3ab468d9af19c4e"
+    },
+    {
+      "path": "FOUNDATION.md",
+      "sha256": "fe05b753105585815ea918dc470b7cae5e3455ca93a7b411a3ab468d9af19c4e"
+    },
+    {
+      "path": "PERSPECTIVES-REVIEW.md",
+      "sha256": "7432aa9753531c0d71d0ae3f990bab781060d4caba9778e09352f0364bb1ee07"
+    },
+    {
+      "path": "R01-concrete-program-abstraction-discovery-20260916.md",
+      "sha256": "5097656430d18fd89331289c0c21b83ab327763fa36c92550e4e52af8561a58e"
+    },
+    {
+      "path": "RESEARCH-STRATEGY.md",
+      "sha256": "13f85c8d9be53087943f8fad027d7db940d0bb32966d0394c27879d4c7a56ef3"
+    },
+    {
+      "path": "corpus/R01/round-01/STATUS.md",
+      "sha256": "347a42f0d5321cbdf169637e5309b27038f44842293d1b9b47cfbf9108836716"
+    },
+    {
+      "path": "corpus/R01/round-01/answers-heldout.jsonl",
+      "sha256": "c4730a93f93d2ed399ae24dbdf826ae6f69604300ac10707b3afc94c43311111"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0000.json",
+      "sha256": "41843877783512170da2d1ab819b7ae4c5ab52ec74479dd0ca1e797275a38710"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0001.json",
+      "sha256": "5dd02915828be07a483a139447e0bae273037ee9a600fef0ab550908872670b4"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0002.json",
+      "sha256": "66b2a7e78557329dfacf38328133adcb2f85c681ca89690192292fa20df35f3a"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0003.json",
+      "sha256": "fc44b14b0242ae866662bb4282ae28ac6b9a31a886e61aea5b88152b1079a595"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0004.json",
+      "sha256": "b46cd805a6d4765cd1446844911c64e34f4378aadddf69853c4b0f9af3bb9dd8"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0005.json",
+      "sha256": "3d626f3e828c8f47cfebfdc53ea59b937743d7d2e2f1354148a884f76970f7ff"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0006.json",
+      "sha256": "6a2d015c01fda850e408167e0cc51ccebd5f0280270d391d07b61c3dcae6c792"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0007.json",
+      "sha256": "40e5b3eee56753fd5e35ecd808a4fcfcf78c0bd8fe74fddb9822381cde8adad4"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0008.json",
+      "sha256": "b7ce350b95caf3357ce1ff87d133afdbf859c93969344d0621055e22ffd8106b"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0009.json",
+      "sha256": "3805aded7f6f749b3707ae2db835e9c5f7137d676c38075ea570cfc71578d698"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0010.json",
+      "sha256": "b1948a077dd9fda5c6ecd502dfd3b4fc16c51f023ee3090aa1ff858fff6eb873"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0011.json",
+      "sha256": "62ed2d3bfe1b44e555dda7dda40c69006730aaddd93b8ee811cf351be17354d4"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0012.json",
+      "sha256": "a1aab2852aab27e9973a1c29f2ecef1b27b3f5dbf49e5a76a444d2e5ae645b63"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0013.json",
+      "sha256": "b32265647ec9cf5941c72d8f94e8b31d46ff31e2c7ca8e561da99c6bdc75aa3d"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0014.json",
+      "sha256": "2c38a17330447c4a4522dd9047092db1d9824d49e67a9fa163afb389492c5f90"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0015.json",
+      "sha256": "bf006ba92f0c17285778f2c8cf472fe5ad85698aa3db7d4ce592e737f36dc3f4"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0016.json",
+      "sha256": "04a8ee11b66a6fecd6ae3ac5fce019e73ec8b75efaef97fc584d0df7773bfe8a"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0017.json",
+      "sha256": "c8f7c2a8b3cf71f877a1d1156c269ba9e2c3499a17805e2d6346ae8d4433bffb"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0018.json",
+      "sha256": "1e5d0d23efac3ddc90a33c07a5220542e7da4cfa8b85cb754229acfd0dca1a0f"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0019.json",
+      "sha256": "ee23cd432ea9f6361ed58e8e3cc02818ac69394367e1279ef46f62d9438fa076"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0020.json",
+      "sha256": "995de907847bdfba7402080bc581f6352f8a725665e450a81f81d4dd4f154fc2"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0021.json",
+      "sha256": "2b17b6c995c9d9445094e98634e48a5f9c0c05009d5c4db5ec39465e99c7c02a"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0022.json",
+      "sha256": "30c9d0034e3a05a4a0aa89143b26ee1dbbd64f436c6cd7e60794bb08bc3e9968"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0023.json",
+      "sha256": "030b5ca736320ce1f79a8ec33ced35067a98fc2748f9cbbb58941673de035be0"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0024.json",
+      "sha256": "e0462991358cc4a67267583a9d4369f6d1791441526904145a8d7ce480eb153c"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0029.json",
+      "sha256": "42e4a33454ebb5d82285b208a039445fa153a25a56b8c60c743cf593977c8d13"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0030.json",
+      "sha256": "7c521d56f78f1bd36ba9d1ccd136abcbb3e26d153acb42d0c5c54ac190dbe114"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0032.json",
+      "sha256": "591c29bfc71890b4ec5fab4895a4ee29ffc25b7e0c2de7ce746e8f15360a47e0"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0034.json",
+      "sha256": "0082169aa1e2c495f8c67440216cdaf36b559e7976357198c0b85715173bcb5b"
+    },
+    {
+      "path": "corpus/R01/round-01/cases/P0036.json",
+      "sha256": "aac54aae96b0040ba7b4b4395d4a99f831cbd83feff753cbd5de987e42a1a5f7"
+    },
+    {
+      "path": "corpus/R01/round-01/manifest.json",
+      "sha256": "932293dc7e7c4ea7855f40e8efc55a6ed28e574364307f741784ab2f896f166b"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0000.json",
+      "sha256": "07e7d6b2a2193c7514e442baab9f1220b43a25e8e4e6f27988b91bd0e44059dd"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0001.json",
+      "sha256": "5190391263fba93a34d1e913873c1f9e0be1b58425494b23749e3e1690d76e1c"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0002.json",
+      "sha256": "1714b979bb43e3818af70b77120ceca8e6d39eed7257c7d13ad9891314658a1f"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0003.json",
+      "sha256": "fba3b1cc9b13aa85664cf2adcfe6f2e19168f914989cde4003c36daecddcf10f"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0004.json",
+      "sha256": "247d3debdbca5eeea87d10cd6665f59f1b371cb469e6785321c745673d1b6654"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0005.json",
+      "sha256": "5ed57da21d0afe6ecc3080e71e421115b8ee2df7908b77c7e3fb59fc6cdfa0fe"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0006.json",
+      "sha256": "f553a044f014f8170ea7abe0ea0e577498254db3b0a058decc70000816ffcf70"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0007.json",
+      "sha256": "9cbaeaf7c161c568e2fea4060c1eb87ef93e612abd71bbca0937bf8b572c3891"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0008.json",
+      "sha256": "c80f2d72d0ee7bc41ca8c46dbc9d4e970960a07e4eb364d8059e03a7abe3b344"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0009.json",
+      "sha256": "0ae5b4db4747d09903c245c6b933a65be6ed46dccb890087c834f0c43fb8db26"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0010.json",
+      "sha256": "eabcf4ac571a6b4a5a7680a8a1639ee799b1f1c83529cf3828c1ebf072326e22"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0011.json",
+      "sha256": "6d10b45cf903e86234232b40b44eb968c3100ae6286c874b8aaa34b1c2cb1472"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0012.json",
+      "sha256": "e4763b26f0026245577c580e796a52659ca86c1cde6b530c43a96cff8b7805b9"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0013.json",
+      "sha256": "9e94968112b545de7e5c1b7794bb04a7e441e93346fbcc3967c4ec7476e750f5"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0014.json",
+      "sha256": "8b706a22a257f0e51aea7b3a5e6b7dbfcff2d366ad855596b162072a19c42c00"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0015.json",
+      "sha256": "3410f0272fc72b83d1dcfe544409243ea923ed4e1937ce7d29f0b2db898209b0"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0016.json",
+      "sha256": "ab685357d64dcde9d269b7c5a27a5e01c4bd9cec79198e8da1e5385671db2ff7"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0017.json",
+      "sha256": "2d17da1fcbf13485c2e6f7b92d9c93ad41ffe62a788ef146a3de1aa8d8c89e64"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0018.json",
+      "sha256": "d79b7428c11fe28163890257232b1dce3216ed87f2f58807e541f915e460723c"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0019.json",
+      "sha256": "1e59f1f3048deb4f3ab2b699706c18fdfc3d3d3124d820a49508d3d1df7e22de"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0020.json",
+      "sha256": "5848492999464ea3ba31ce8f872a50abae2ea439195d2fed8091fb607434fe4c"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0021.json",
+      "sha256": "f8fa5b5dd7ff2587b869b532c3456ed0cf70a40d787e135b62f751e7641149ab"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0022.json",
+      "sha256": "dd3f01b201e2d1f18567e55cd6853267a9d5c5121f4b05a37903c26aa52d6960"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0023.json",
+      "sha256": "a2f44104d201c3a688035f8e23dae76cdcba1ca1bd4b712c4faf32a9d2d90dcb"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0024.json",
+      "sha256": "52e4a5d718dd87f0b8677f5c6a559ca24de1a8bc0ae1566dac8f682f97e2cb0f"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0029.json",
+      "sha256": "e4975fde3ab92ef439d421c39ee1fb7457108a3188715689c928d6e930f5a51e"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0030.json",
+      "sha256": "c5c0042e2885781273a98ffa7c3aa60a3a43dec5f46ed80478364a4a9bde6dfc"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0032.json",
+      "sha256": "b659b61793286e7cf843b19d98f63fffdc322dfec6589c5ae9d49f7566d8b694"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0034.json",
+      "sha256": "19c4e6fd794bfa096e33f04ca15e0fd7be623974b7eb8e7509a8fb37ee7999d5"
+    },
+    {
+      "path": "corpus/R01/round-01/process-records/P0036.json",
+      "sha256": "f0a04944db2243910c2ec7a317920cfdfa0841ed97574656198b46e5b339e2b6"
+    },
+    {
+      "path": "corpus/R01/round-01/selection-audit.json",
+      "sha256": "ea4f79221b4239f5211daa9ebb717a7381e370925bd93d69edbd4cf5160ce99e"
+    },
+    {
+      "path": "corpus/decision-v0.2/README.md",
+      "sha256": "a21cd618c942f234ad4c76404585b7617b757203da3bde19e84a3ea796ff926b"
+    },
+    {
+      "path": "corpus/decision-v0.2/concepts/apple.dsl",
+      "sha256": "23c40d1affba75b0319d69ebfabe31f773030e80fc909a468be9f50a7bc84caf"
+    },
+    {
+      "path": "corpus/decision-v0.2/concepts/birds.dsl",
+      "sha256": "d81f3b8be1dc520ee0dc5f5b196e32fea7871c73b4bac0be112bf1d910bcfc60"
+    },
+    {
+      "path": "corpus/decision-v0.2/concepts/color.dsl",
+      "sha256": "198dc30d7e4ada76c0b3e519787b44c3389e5489cfeefdfe05defdb2f49bd3ab"
+    },
+    {
+      "path": "corpus/decision-v0.2/concepts/composition.dsl",
+      "sha256": "9791d102041a7b2e07bbfb826fc4e1c3df6fbc70b656ecdf1455a4ace04b4e82"
+    },
+    {
+      "path": "corpus/decision-v0.2/concepts/fruit.dsl",
+      "sha256": "f67a69ae359acee62d7f92882999598d47ebfc356338f71a81a5f8e349464935"
+    },
+    {
+      "path": "corpus/decision-v0.2/concepts/hue.dsl",
+      "sha256": "89e8f69f589b5798b4198a729a4228dd543a084807977a52b5be3f071f3d19a6"
+    },
+    {
+      "path": "corpus/decision-v0.2/concepts/reserves.dsl",
+      "sha256": "dbc4ff3063fa9e33f01a457fa666f11f81618569e687fcc9a4ed4555c2ae58e4"
+    },
+    {
+      "path": "corpus/decision-v0.2/concepts/temperature.dsl",
+      "sha256": "22d8a2415acb407195a7d402fd982c27eb374010a2ac310cccf43b2f3c9fe381"
+    },
+    {
+      "path": "corpus/decision-v0.2/concepts/transfer.dsl",
+      "sha256": "5c1fbe7d811a3443518f70ae7e7c856f1c6902ca6b12d430f52c2cb439c55a69"
+    },
+    {
+      "path": "corpus/decision-v0.2/controls/action-scope.dsl",
+      "sha256": "2637e9a12d1659f802c2faf303fbd9c16800308f620be7a0f24d594e61f99db9"
+    },
+    {
+      "path": "corpus/decision-v0.2/controls/ordinal-choice.dsl",
+      "sha256": "5e70ce4edba9911771082bd057ca6d4d806cc6196f10cb63420f88e97515da99"
+    },
+    {
+      "path": "corpus/decision-v0.2/controls/satfin-hypothesis.dsl",
+      "sha256": "a987b1d1d4de34ed039be8dbd6a7f15af908acd97bf8d866345cb12c1b5c420f"
+    },
+    {
+      "path": "corpus/decision-v0.2/controls/typed-uncertainty.dsl",
+      "sha256": "f786465ca03b9e1fb56797a321abaeef2f41f4233e75a293c351eace33d6ad70"
+    },
+    {
+      "path": "corpus/decision-v0.2/manifest.json",
+      "sha256": "684c8ee1441799094369d3354ce1ec23cfe27f92b835e0f9440b40c7d00541eb"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0000.dsl",
+      "sha256": "a171ff7e0c1fe0e1f9588c3f707fdf1cbab1c3e338528d7837e226cd110dca45"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0000.result.json",
+      "sha256": "078a59b37f2d761f853dfe11136f6ab9cc6f321585225990df74e3749bee55f0"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0001.dsl",
+      "sha256": "65fe5273407202f5702148cc515b01505dfe99b5e9c300cf4eab7f898a6338b0"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0001.result.json",
+      "sha256": "368e856064d346e19a8aa77264593181ad1ed71e45d89850b1264c59bbeaa284"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0002.dsl",
+      "sha256": "64ef1c156df47791558391a4e700169f1969dcc1d93b0adf2d913fd4b5cb1df6"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0002.result.json",
+      "sha256": "732ba354a8f9ab706d0e61909a82698fca512b3e31581f9aeb39527e56937089"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0003.dsl",
+      "sha256": "9cccdc2d89b6653dd335eafe8b3c9fcc55e3623477cdfe65be555768429b544b"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0003.result.json",
+      "sha256": "79a81ba7b911ef8b9f40dcad0351205ee7bce7eb5f918f64191834b51e74411f"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0004.dsl",
+      "sha256": "dab194ad8d26a10ff9184014bff61c2b8139f4aff2bd6e223bcacc376b4d6b8a"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0004.result.json",
+      "sha256": "9fbf7fbe7fbfdf6523680da442a2d9fedf4f83cd6012f120d3a507af7841f681"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0005.dsl",
+      "sha256": "d11455fec05a433177df209a95ebbcafb407669ab66e2a0416a153e7db1f4d20"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0005.result.json",
+      "sha256": "a37073e2aafbc1b9e2ad65f634bb6d1f8c8a4c56e3af95578dbecbfeacc4645c"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0006.dsl",
+      "sha256": "5ce13bd6e73c809e76d8c49ff4124fb614c0d87d0b87f788711ab0c723c5ef35"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0006.result.json",
+      "sha256": "91dab0b0062877b0ea4cb70e3a99a0c1ff4caf9773b0f22bca8d1dd18aabe65c"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0007.dsl",
+      "sha256": "1db74327dae508b22fc92051b55082da97fa2b94630bcc07e281380a23ea6886"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0007.result.json",
+      "sha256": "1266e4faf94acdaa72b9caa67a5b22cd41af81c19ebf8a3db6a64d92ad8c5cc1"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0008.dsl",
+      "sha256": "7e230f56377575ef5c88bf945bd0b4beb488bb6cf3fd80f0bbc0f59cfa847fb4"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0008.result.json",
+      "sha256": "6462e231d5f2797ac46de89c2f2ffa92b207a51b2f162a7f584bed471441b16b"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0009.dsl",
+      "sha256": "933f4f1dc6566da106ec288f712e0dfabffdd11f4af93fb7c357cc916f60df42"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0009.result.json",
+      "sha256": "ea342388db36ff918ec83ca55d7e878afb3296fb0294cf817a9bff13f1baceeb"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0010.dsl",
+      "sha256": "0d4316044a4c55de86f0c0abb3a489fc4e3179df3bd94b0f40e505f2a4b4fcab"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0010.result.json",
+      "sha256": "68366e464d87b72bca77503ea576d6d9bcb5227cb93095b92b89e3ba2857cf0a"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0011.dsl",
+      "sha256": "552277f54d852a4e62940b63f08cb84279eb55e2d04592756ed59886fd7f135e"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0011.result.json",
+      "sha256": "34acc2d725ffe5e65c8c21f9dd2a7e1ce0c4dcf31395f41e4769579c4490e39a"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0012.dsl",
+      "sha256": "5f05a9dbef8e5290c9c2914acaf6a30ddca0e499297648522775e71ef91534af"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0012.result.json",
+      "sha256": "2777ce4d64aec29759c6493b8d08750d02ee719e72536bb9a221db735d2cd76f"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0013.dsl",
+      "sha256": "2cb9de12258f8613c33cc64502834ff99e1b78af7f60316dd9ccd57153a01aa1"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0013.result.json",
+      "sha256": "18fbafebf2546c0750e770519e0e57a43900eac74410157ec57ff08dc71df3ba"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0014.dsl",
+      "sha256": "77a4743fc8787c488acb74e0498983a2406ea7915e52e61350a5906ab2bae045"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0014.result.json",
+      "sha256": "e5f2f87c6b0da44d8622136e26df152db43fa8ac9e71ca412b38ef7c54852800"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0015.dsl",
+      "sha256": "0e5abc75ede4d75038dcef9a159c9f45e4ce7dada7484c33956786be3e53a411"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0015.result.json",
+      "sha256": "5dedfbdb632caf3c915f06951906eda362a15bb4d60079a9dd48e9da9cbaa75d"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0016.dsl",
+      "sha256": "692fd66aaabfb377f61436809e45513ea432530a8fabee080b77bb74abf58cf9"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0016.result.json",
+      "sha256": "a5c5f32d7160e4a3053fbb522af1ac432ba589fe7dfe69ac6cc0e0f844ae5484"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0017.dsl",
+      "sha256": "f10145cc21951c7681c3848095c4df80a08be7404ca7e266ad2cfc54fd2d7c19"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0017.result.json",
+      "sha256": "6f59d8bdac5ef9b9c3d23bb45d8975463343c2e314ed77361e79f7db65e34931"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0018.dsl",
+      "sha256": "26a83c8a0aec073bc1cf2c9f6cb930757a638bf2b3a169bfabdf9c3c9f50b08f"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0018.result.json",
+      "sha256": "cfc4c672506a2333debe186d7c16b740826da560d4f8b5fbb52e2d20730ae0e2"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0019.dsl",
+      "sha256": "4efb97c138970b0a759994a5b3dcd057a22363c040ef178118a2b97236915d66"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0019.result.json",
+      "sha256": "28e93c497db2fe37370b78fba74a901b95a7b6713f436dc62704367c04a6b143"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0020.dsl",
+      "sha256": "82d9c8981c3325d8a7a0e05b25fff803b18d4f13a1232914a6de0c22e2c7835d"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0020.result.json",
+      "sha256": "0b37d17001ff3d04af4a1e82288ee3db6e02b588e78b45f7b2907b89426c652f"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0021.dsl",
+      "sha256": "e586a8743c04b8c3e4b8d6e04c3494241ba422e5ca68d7b713d6bff4cecb1f79"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0021.result.json",
+      "sha256": "e8d164e36edf07db06dacf21a2a17d038a517f16ba537e4dcab1987f2b428231"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0022.dsl",
+      "sha256": "a936adf1817cc5dbd28dd3f6a9aca649dd0be9f9da77f28e750861aa3ddbae5f"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0022.result.json",
+      "sha256": "8286b1cbf2d00c09f845e6bc8347a4bdbdd92a0b249e7458bd9b7aaa84ecdd39"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0023.dsl",
+      "sha256": "801ef4960a473582cdad5d5017b627b3438f0058dada22504784c90510e60c99"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0023.result.json",
+      "sha256": "473a5c12e4baa74eecb5f3858d8c687d6ef830f8717f173730c1aa24a664142e"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0024.dsl",
+      "sha256": "5a371f710424fcfd9592643ac23c3abedec8aa7caab1ee6757a2d9eca84cbac0"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0024.result.json",
+      "sha256": "2af8c4db7d5129787dcc9b3247d9d000466f6512f6ff8a2f0b7bb0074e6532fa"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0029.dsl",
+      "sha256": "74a268ceafdcfbf89b6e690dd261884ab289a16a0ad8a6d9d7382cf5bce12c47"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0029.result.json",
+      "sha256": "f1dd21590c147263399447b3771a43fb1588fd4f0bf19dfe49a64ccbbca574db"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0030.dsl",
+      "sha256": "b5a1115dc4b642a4df4e1fd394b86cc34eca342e60b8c86695dd80ca8b1bd75d"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0030.result.json",
+      "sha256": "bf352a1eea2243129be7441bd5b23fd2aa9de869b969eb7800a38b533d848457"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0032.dsl",
+      "sha256": "a3428b24abafd1954826e5b5f2779b8d1da949bd56a816ac18c0e30bb201a778"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0032.result.json",
+      "sha256": "8235fb1c27637e9bb97b4473418d7d590631d94a79a5e809d8f5450ca567cbee"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0034.dsl",
+      "sha256": "e15147b052da274e2239a6855389b9f23dce02ca1e8c669824aa213a9a09f825"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0034.result.json",
+      "sha256": "698764baf60ed8251c894a9d7bac8acf4dfead5ec490de2cdb2df31268723845"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0036.dsl",
+      "sha256": "673e587d993f7d9575217b50a3e72fcdf610cab8902a276faecf7efa745eb48b"
+    },
+    {
+      "path": "corpus/decision-v0.2/survey/P0036.result.json",
+      "sha256": "0fda4dc74dac7c64649fd65706169c64d06fbf732bb9b7d15a70b9088684b1c6"
+    },
+    {
+      "path": "corpus/psych-101/README.md",
+      "sha256": "4043340f16238e1e74a09d70133f581c76456017e67abb7aa78e72acb504d535"
+    },
+    {
+      "path": "corpus/psych-101/experiments.csv",
+      "sha256": "30ac7101cb0c652f0008c32eb0bee6fb8d47c8dc80f66b8c7caebf0860750c6c"
+    },
+    {
+      "path": "corpus/psych-101/manifest.json",
+      "sha256": "525738878087d85591a6907caea689a2d33e23e3e4ce1c88cbc65cc524d529b4"
+    },
+    {
+      "path": "corpus/psych-101/metadata/Psych-101-test.json",
+      "sha256": "b0cab2d07ec8e9085d343c09fd46e8355ec87e251e405288347b276b041b99c5"
+    },
+    {
+      "path": "corpus/psych-101/metadata/Psych-101.json",
+      "sha256": "efffdf6db69c0fb20a7ad61f756253775a29ba55a83b20d69377b4e0d8623e05"
+    },
+    {
+      "path": "corpus/psych-101/raw/train/.gitattributes",
+      "sha256": "1899e21c91327b956a71b86361c5ea788e3bf745156160f833522ce220f0ea86"
+    },
+    {
+      "path": "corpus/psych-101/raw/train/README.md",
+      "sha256": "eca55b69e152bcf5e955df84b38c2ec1421b0a0620743644f758d5f84dd687a0"
+    },
+    {
+      "path": "corpus/psych-101/raw/train/prompts_training.jsonl",
+      "sha256": "7a370a94084acd6f73f20d6559214683cfadcab8a1f69e369df285ba75ccef01"
+    },
+    {
+      "path": "corpus/psych-101/validation.json",
+      "sha256": "a9f65c9fd334332b1d88469892eab35c52646180b40e802475758b2c409fd195"
+    },
+    {
+      "path": "data_processing/experiments/decision-workflow-v2/gate.rkt",
+      "sha256": "8c6efb140e952b730f680e06684dbcab85b4a4c4fe0ea5f2e1ad1974cb0c31fa"
+    },
+    {
+      "path": "data_processing/notebooks/build_concept_operations.py",
+      "sha256": "f1c4304d9240dadd47aa4f1993962e5a595f3568cd837745d6829ff0cd68887f"
+    },
+    {
+      "path": "data_processing/notebooks/build_concept_showcases.py",
+      "sha256": "bbc0321b70e1a5438d4819e64f6c8653271b50b0af9c9edf4ce835e405ed948e"
+    },
+    {
+      "path": "data_processing/notebooks/build_conceptual_foundation.py",
+      "sha256": "ef681eff53cec661d24174d14f35fea5bbca120abce197896167dbdded1c6406"
+    },
+    {
+      "path": "data_processing/notebooks/build_decision_operations.py",
+      "sha256": "7ac84c1f43cb870c4a241c031d20434b63ab629217e0a59969ed31a690d42cbc"
+    },
+    {
+      "path": "data_processing/notebooks/build_grammar_lessons.py",
+      "sha256": "99ae6baf61ea0513399c4863d3ad264c22d63af4979f6a3a886eff5655aa1802"
+    },
+    {
+      "path": "data_processing/notebooks/build_r01_p0001.py",
+      "sha256": "22d4e7718ef311ec8e0d167af9cc25ca562b368af2893b169c92441d4a175f3c"
+    },
+    {
+      "path": "data_processing/notebooks/build_theory_coverage.py",
+      "sha256": "dffdc8658425ede68f2c0988406c74ace1dff3d8b4dcf2d0cc17de76e1138e6b"
+    },
+    {
+      "path": "data_processing/notebooks/concept_operations.py",
+      "sha256": "5bbd9a3c89249fa7d9b8fe9c910371f4eaf9c139214eeb954ff0bc49e4c11c30"
+    },
+    {
+      "path": "data_processing/notebooks/concept_showcase.py",
+      "sha256": "9182a033a739cf656aafc472e4211507b28d6ca08383996a321e59d49a028190"
+    },
+    {
+      "path": "data_processing/notebooks/coverage_cases_common.py",
+      "sha256": "6676419e4a9ab38a7fdb76aeaec0bd8fb108be8f6a2f019c9a019045f51381f4"
+    },
+    {
+      "path": "data_processing/notebooks/coverage_cases_dq.py",
+      "sha256": "766d9f955304bda27efe2d2b74d14f839622e6631fb9035dd9be8976f2303205"
+    },
+    {
+      "path": "data_processing/notebooks/coverage_cases_rwc.py",
+      "sha256": "66b595016bd1ac31c2e8d7274cdacd9079874985084f7532d4d570bd3e5127ea"
+    },
+    {
+      "path": "data_processing/notebooks/coverage_cases_td.py",
+      "sha256": "57246fd730412a94aad016f458c800e61f66b3968c4822b8dac92b6b9661a467"
+    },
+    {
+      "path": "data_processing/notebooks/decision_operations.py",
+      "sha256": "25a719281c3361a5d04afaf550f725a190579bcfe443a580e8acf6caeece604d"
+    },
+    {
+      "path": "data_processing/notebooks/grammar_lessons.py",
+      "sha256": "58e4a9bbef95a2d1136ca8edb2a18820988578ae39207c5334ebc69e0f234ffb"
+    },
+    {
+      "path": "data_processing/notebooks/grammar_notebook.py",
+      "sha256": "c8a64714a6864765e58996022d4d7dcfc3b1b3d48fd2133dd1d080d76e6bf414"
+    },
+    {
+      "path": "data_processing/notebooks/grammar_teaching.py",
+      "sha256": "1ec07b675bc5eb2336d6cfd038501e20daffdee3fc3a4706c3ce817e51b3d271"
+    },
+    {
+      "path": "data_processing/notebooks/r01_review.py",
+      "sha256": "4d56f2777adb78591d44f3539b2b882519d0fe814542d73f0da53ed077d6c74b"
+    },
+    {
+      "path": "data_processing/notebooks/theory_coverage.py",
+      "sha256": "34d8c285f09955d5a18b0550fff479aea0c246f7266bba7ee3dc00f12881b072"
+    },
+    {
+      "path": "data_processing/notebooks/validate_theory_coverage.py",
+      "sha256": "99a6c8910312decff3580820d883592d2ae54d654fba436e6b53009533485b2a"
+    },
+    {
+      "path": "data_processing/samples/apply_decision_v02.rkt",
+      "sha256": "5fd59b81de52e49b5cd99413d05fcb86f7469081b9137b3328dcbdd9b63837ec"
+    },
+    {
+      "path": "design/concepts-v0.1/EXAMPLES.md",
+      "sha256": "38c62fde334f9ac7e6da53faea3948f5f9ff7cfa21968d69dc1164c52deaf3cb"
+    },
+    {
+      "path": "design/concepts-v0.1/OBJECT-REVIEWS.md",
+      "sha256": "4fc5d739da9c32b33d6eb7522aa7c0f49c0e26348cee421e85e9f98f86526b53"
+    },
+    {
+      "path": "design/concepts-v0.2/BOOK-REVIEW.md",
+      "sha256": "87b1016633f996435e047a3c8d336ad2320d7e297c58ae5a7ca1c2f01cf152cf"
+    },
+    {
+      "path": "design/concepts-v0.2/IMPLEMENTATION.md",
+      "sha256": "310bc8533340b75ca651dd35b46eb9c55e26d19758e9db423760c9da67cca68f"
+    },
+    {
+      "path": "design/concepts-v0.2/NOTEBOOK-REVIEWS.md",
+      "sha256": "3dfa0979d85b7f374ea1dca23a87d68ef13d2d6e0ab6ea31c13d73280f42bc03"
+    },
+    {
+      "path": "design/concepts-v0.2/OBJECT-REVIEWS.md",
+      "sha256": "07bf97c824939d9383bbea0cf6034b8ebfc7763a694255497b0f793284a93a18"
+    },
+    {
+      "path": "design/concepts-v0.2/PROPOSAL.md",
+      "sha256": "07701c0257739585f3dd19db732d08e1ab277d778cb993a40a37980d60439e45"
+    },
+    {
+      "path": "design/concepts-v0.2/SOURCES.json",
+      "sha256": "fb13063d98023d856b1f9617229f185dfab68d4b9642d863b6b758f86fb338e1"
+    },
+    {
+      "path": "design/decision-v0.2/REVIEW.md",
+      "sha256": "cc60ab9830468ced419b3a28b56e404991685d33d9dcd54de1b245d8a1f72ce7"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/DQ-P01-ch04.txt",
+      "sha256": "4a4b38f447725b726991c6415a4d6d138ecc61336e23764e59857eb1eee8d684"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/RWC-P45-ch05.txt",
+      "sha256": "d7c9da8e66ad60d83f8ef55b4232b9a7857f26c942d00458f84597d5c6d8c48f"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/RWC-P45-ch09.txt",
+      "sha256": "c535406e5c43575edfaeaa6f00f907421ea2d261ae24b8ac2e2bad59b86995db"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/TD-P03.txt",
+      "sha256": "01fd68b1c34221c3dcfcfba505c14b2a97576131a7f5339cd3d6541a9064b257"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/TD-P05.txt",
+      "sha256": "30b422c7c3938d6bfb7e7d57ab7567888ff2f9e02043463a2f8d0f2cfd973828"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/TD-P08.txt",
+      "sha256": "fb47bdacd18821134e72d86a349f35c742f7700faf8a437b68beac87ee039e0a"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/TD-P12.txt",
+      "sha256": "6f3c77122c8a6f4cd4012d389132cfc486d7a62f1d6e63fc30f173cab524c7f1"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/TD-P170-linda.txt",
+      "sha256": "fa82fcf09a6cd19763d39ab47792d5d0b2cf180e1295d43690b8b3a08fbae3d3"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/TD-P195.txt",
+      "sha256": "0c9df537bd08ab2433299c26c3c028433e73950f83c42c12a240e4268ebc20c9"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/TD-P327.txt",
+      "sha256": "317e5a02f3b9d473e251001d3cca1ca71b251fcf60298823fbbd4aeacd5dfd44"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/TD-P441.txt",
+      "sha256": "a33d89b935c8c1ea14029eaacbe0c4899d27ece78cfea112dacee102e6f0b48d"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/TD-P443.txt",
+      "sha256": "6ca0f9b6ee24c57474673de1b965903962156ca31b9783eb289bb00519224268"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/TD-P453.txt",
+      "sha256": "f8232fa69e65c362ebe228ae222a59018d437c6f5c41fc676bf7184fecda6170"
+    },
+    {
+      "path": "design/evaluation-pilot/v0.1/source/TD-P465.txt",
+      "sha256": "77cd12ecc9f0a8fd709d432f820056ba371938ecfa06bb4d9381894471c2b1d6"
+    },
+    {
+      "path": "design/foundation/README.md",
+      "sha256": "372ba0a6c312930dfdc2d72fd0ff40604e767216d8abba2fe539d13fe4c299ce"
+    },
+    {
+      "path": "design/foundation/v1.0/DOCUMENT-ALIGNMENT.json",
+      "sha256": "bbf47d50e3e52794cfc755cbd949af4f051c17620721565584e30dc4bb76f0e6"
+    },
+    {
+      "path": "design/foundation/v1.0/DOCUMENT-ALIGNMENT.md",
+      "sha256": "2896c39e496cd6b8aa4c0789d9062339ff18fba304768fb9c6a40af6f65c563a"
+    },
+    {
+      "path": "design/foundation/v1.0/MANIFEST.json",
+      "sha256": "d24e4d5ec9610c85330e342d70e0dc738b456608205e99ef4bfeb9918732746e"
+    },
+    {
+      "path": "design/foundation/v1.0/VERIFICATION.json",
+      "sha256": "7dbae9ec4c39041df0fb15888084b3613c4282c2da9a9d630193b8154e790371"
+    },
+    {
+      "path": "extraction-manifest.json",
+      "sha256": "6b6bbbc97334c24ab302f3f1438220c6113b4320cc30b7579b5d09e948cdff1f"
+    },
+    {
+      "path": "framework/orchestrator/LOOP.md",
+      "sha256": "1526265aeac0018dadf6197e33aa3b5d3be914e528070b31cb735c40877effff"
+    },
+    {
+      "path": "framework/orchestrator/ROUND.md",
+      "sha256": "c4570bf688347b728d301666e936746b4fe653f80fa350c157dcdb01e8058c1b"
+    },
+    {
+      "path": "framework/orchestrator/gate_eval.py",
+      "sha256": "cc43e0b3e438f60d0d735d8f46cc74a9f05f16a26bc0287af566f04fe8724f90"
+    },
+    {
+      "path": "framework/schemas/README.md",
+      "sha256": "c00933f8e2bb80af334834ad447e4cdfb411ca4a0fd5ea3fef4f0c922abd4582"
+    },
+    {
+      "path": "framework/schemas/evidence_atom.schema.json",
+      "sha256": "769f289ccf2c43ecf20fba7fae6d6cc52ff34efb626bfa756d3ee5d019f5a1b4"
+    },
+    {
+      "path": "framework/schemas/pre_registration.schema.json",
+      "sha256": "a14c3002f09a932f3d5dd4db1c48e9b6362dfb7588ef5aa71d9ec150831fa07b"
+    },
+    {
+      "path": "framework/skills/README.md",
+      "sha256": "4420ee427d3d3845788c55bb55e86318f961c360547caf1457e346470a9721ef"
+    },
+    {
+      "path": "framework/skills/decompose/SKILL.md",
+      "sha256": "5cde1db31abd6e57569a89e555187d68beeedfb40c8ed8bbc16da873de302c11"
+    },
+    {
+      "path": "framework/skills/design_null/SKILL.md",
+      "sha256": "95cafef645bc7155fd8b3e7fec02d7cf53a2a42459882d1059c51ddd88ad3aec"
+    },
+    {
+      "path": "framework/skills/run_measurement/SKILL.md",
+      "sha256": "7abf1ffae37d24ac66a5aacbb723c98c37014f8cd7604c25f45c2746949ec04b"
+    },
+    {
+      "path": "framework/skills/synthesize/SKILL.md",
+      "sha256": "ffad6428148bfbf10f15b7fb06b0183bccb6513ee7f6bd88fb33d253b0da45a6"
+    },
+    {
+      "path": "framework/skills/triage_feedback/SKILL.md",
+      "sha256": "32503b8d7c6c688cd4b72aa36c610bf66e84f0af4d3e672846baad0fb24a962a"
+    },
+    {
+      "path": "framework/skills/verify/SKILL.md",
+      "sha256": "abf537ac10c23787033668844ef69f0556eae5cc98cddf07670da30cc2cc6286"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/.ipynb_checkpoints/01_satfin_choice_r10-checkpoint.ipynb",
+      "sha256": "58788d62490dab67b590fb49d6c8b5cd52327b92c8fa65db90c50daeedd70050"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/01_satfin_choice_r10.ipynb",
+      "sha256": "e1959d1d8e2200a51c00974504b9bf34a70a4a12334ffde597686b5e2767cf2a"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/02_conceptual_foundation.ipynb",
+      "sha256": "3ad2ca5dedc348be60c0c0201dd7352d8e20e1eaf9adf97041aa6843e9b33f39"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/94_numeric_answer_boundary.ipynb",
+      "sha256": "3c8ae8fb6aa6259dc40fe0373423a44b345104a9206ccb6de4235d3a5ee2368f"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/SOLVEIT.md",
+      "sha256": "ad6d206360b47dc6ee825fb71d144315fdfee0299086691d2319e0637046eb9b"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/.ipynb_checkpoints/01_color_regions-checkpoint.ipynb",
+      "sha256": "a37a05ce0ba5b92cfc32d54752376452891dfab7568879a974d74e861e944397"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/.ipynb_checkpoints/02_fruit_similarity-checkpoint.ipynb",
+      "sha256": "23b61a2bc9dff9dd1b0ce1c3cbe5bbffb7c2a51a5430c1edeacce140ddbce717"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/.ipynb_checkpoints/03_concept_composition-checkpoint.ipynb",
+      "sha256": "1aba6ebcf5261233a238e9249d074331a46de0788aca8ea23b30dc7a779386cd"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/.ipynb_checkpoints/04_birds_expectations-checkpoint.ipynb",
+      "sha256": "72d1d89e63346f3a8990c3a238541b6bd5e45492d977312011f37ec6108d70c2"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/01_color_regions.ipynb",
+      "sha256": "a37a05ce0ba5b92cfc32d54752376452891dfab7568879a974d74e861e944397"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/02_fruit_similarity.ipynb",
+      "sha256": "23b61a2bc9dff9dd1b0ce1c3cbe5bbffb7c2a51a5430c1edeacce140ddbce717"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/03_concept_composition.ipynb",
+      "sha256": "1aba6ebcf5261233a238e9249d074331a46de0788aca8ea23b30dc7a779386cd"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/04_birds_expectations.ipynb",
+      "sha256": "72d1d89e63346f3a8990c3a238541b6bd5e45492d977312011f37ec6108d70c2"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/README.md",
+      "sha256": "69f92ee13f65ebe4b31e071173cff75e2cd0f76827284f3bb594fb9c39230ec4"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/birds.concept",
+      "sha256": "52d11813b0963725cd2a58d488bce99794d684d0b9a14c85160b04febe0fe800"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/color.concept",
+      "sha256": "199b871ca4d95324bcab8cdcaedf825839c09d5c7cad3d07084b4477a329e655"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/composition.concept",
+      "sha256": "20e09a5b13071961f96a8c63b45c8a0f74d7f287e56554ca1a61fc4e90e44382"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/fruit.concept",
+      "sha256": "08333a5917738deb9d4a1dbb38f5b9a2c4059a37423099f5b8cee9b3c3a3a083"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/.ipynb_checkpoints/01_hue_operations-checkpoint.ipynb",
+      "sha256": "0a7182c6576e85886257bc0f3e4ac997925e6b03837ee418ea22062b75c4ec12"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/.ipynb_checkpoints/09_bird_expectations-checkpoint.ipynb",
+      "sha256": "9c5b281786b70cd4ce9b45e36a3b3ad4e82b8d27354a127a4565256776b408c3"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/01_hue_operations.ipynb",
+      "sha256": "0a7182c6576e85886257bc0f3e4ac997925e6b03837ee418ea22062b75c4ec12"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/02_affine_temperature.ipynb",
+      "sha256": "968b1c555a11e6420e15e61dd3e45b918b6406c3b4423aa96b854f092a42da87"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/03_volume_process.ipynb",
+      "sha256": "70af7782d2ac0a3b5b226480cf55236d01ecea745be48266090d15ef2d61cfe6"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/04_apple_expectations.ipynb",
+      "sha256": "6ad08341c36348f0d02e71ead5a257580f71d5a904916639c091ad753c47286b"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/05_contextual_properties.ipynb",
+      "sha256": "7366d2ae4e0fc563f381f9dbacbe3d73d4db3881b724108f2af46e8f2e1d2c2a"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/06_color_regions.ipynb",
+      "sha256": "1db4474ae3ed06149db0959130c06ee6995eb978b383b4173ae8e3868cbd36a6"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/07_fruit_similarity.ipynb",
+      "sha256": "d14b86a09e7af66970112a26b458e14258a934936f970d94786a3d67b8a9cbe8"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/08_concept_composition.ipynb",
+      "sha256": "1ea3d4f92fe160dc2e5d1631f2ab55aaadc61cfb2a0665a31db0eb56cf65d575"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/09_bird_expectations.ipynb",
+      "sha256": "9c5b281786b70cd4ce9b45e36a3b3ad4e82b8d27354a127a4565256776b408c3"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/README.md",
+      "sha256": "903ffe86697fdc0661ef6cebe475cbefb56ce3cce49a8040ed8d1bd86b7ef4b8"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/apple.concept",
+      "sha256": "9ea0e0ae4cac3b8bec859129298b18a71352a4ee0d0fcbf32617d2f1d1534642"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/birds.concept",
+      "sha256": "d0e09158536fa5ca66ba1dde442e9aead1b271d036364fda2daf2c6f8c19423c"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/color.concept",
+      "sha256": "50627c69bba518d5ec0dd63006bca78b3dc3ee03a6e00c9a72b7211032ebe886"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/composition.concept",
+      "sha256": "5b7ff2fd53593a5918de35431f5c72a0327dd3c76fbab36e262396db5cc7d6ab"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/fruit.concept",
+      "sha256": "dfd2b8f8e73b068982f181bb8c3fbb6abcee8925f64298cbd79214c0c5ed780e"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/hue.concept",
+      "sha256": "daca28c2a7a7e0f957dc069e91ad673f621f25a53eb85047e28aa94e3d06b1b4"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/reserves.concept",
+      "sha256": "d4f78f275671a8e1322897268d04a9758f479977e3a923b5436766f8a6af2a24"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/temperature.concept",
+      "sha256": "d409e97653ff3fbab264282fcd70bd29e294fadfccedbdc83019a42e9c137fbc"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/transfer.concept",
+      "sha256": "bbc3d21a47b758cdedd14b178b14aed0bee64acedf96f12ae96663283b83f171"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/data/P0001-generated.json",
+      "sha256": "abee2ade0eac42c98cb7608ad7090682cf7571047dfd1a6689e2a917eadd5559"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/data/P0001.json",
+      "sha256": "8c2113acacf14cc46cb10fa993022ef5fcd6a71c43be836dd5168dca023e6b81"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/data/satfin-question.json",
+      "sha256": "a2c813ea093225d851c813c0fc5e9b08c65d2134820218ad85ba4e64a50c4795"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/01_hue_operations.ipynb",
+      "sha256": "f42123fd06b900db7da89a047bab7ad499c3dde2dc83ae86b15d7033a306514e"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/02_affine_temperature.ipynb",
+      "sha256": "3bfaabf7369e046d5ff97dc02ff8c7dfe53db7e3eb83106d795513f992922d07"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/03_volume_process.ipynb",
+      "sha256": "a72ccc1b0dc8e666fc2f281feb0d2c8f4f70110aa4c6e3ea7ce19079bd704240"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/04_apple_expectations.ipynb",
+      "sha256": "93878bf87e29d50a63cd5d2cb20e00d9d9dc8741ed525113b9aaa4462aaaf803"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/05_contextual_properties.ipynb",
+      "sha256": "f0b689abe2e520fe6436bd17d0daa7b6246f0cb72bd7ae559f59ca1c23f8b2f0"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/06_color_regions.ipynb",
+      "sha256": "6e2bcc12b41294ac8b4d3332bfffe542b6c65ed17fdf3e99f98b29a17e8400cb"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/07_fruit_similarity.ipynb",
+      "sha256": "38a3b4f4b30704702482213e5ec7ab0d5b15daa27fdd25fb9ddf21ec6154f167"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/08_concept_composition.ipynb",
+      "sha256": "fb206f467489140042911228d1ddceb4dea4cb5533900219724de54d26668d1c"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/09_bird_expectations.ipynb",
+      "sha256": "f948b7fd93e136c5c3b2547d6a87c8781622d5ad77abe34a7e5b0b91f884ea33"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/10_survey_profile.ipynb",
+      "sha256": "d116473e1b7d410b80ce206d4da2bad4018c105b54da83db85a117727b71f477"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/11_satfin_policy.ipynb",
+      "sha256": "2dd42b516d7e339936e44f1d19c4f5a01681aa231cd9940ce8b32c4a1b772f40"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/12_action_scope.ipynb",
+      "sha256": "4bd500740aadcf04b3d2a314de0c54952e75f6229288252579c06fabcd9f8905"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/13_typed_uncertainty.ipynb",
+      "sha256": "6933ba877fd76c098cebf8046a2636e936359218cc6aaaba3ce7770f23413d51"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/README.md",
+      "sha256": "2836c28a42172cbc08f83731f7e9628916e851d794089ef4024cbe580e64e202"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/.ipynb_checkpoints/01_model_and_calls-checkpoint.ipynb",
+      "sha256": "2fefde0af9cec91b12d91eb59c255f7031d3c18199b62c5f7964632690a4fdfc"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/.ipynb_checkpoints/README-checkpoint.md",
+      "sha256": "8e5126808629c29629d1d081345dc5fa207a31fd03abbb5b9fa565842836b424"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/01_model_and_calls.ipynb",
+      "sha256": "c77e0e8c494cb52ba621428e43a998266f6e035dc2dc942984265a52e414b8ba"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/02_qualities_and_roles.ipynb",
+      "sha256": "96b0c608cefb4f71723b0a7294c709c8a37429fe14bad7a56bf0a7860048628a"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/03_domains_and_states.ipynb",
+      "sha256": "90b95cb724b24002d68fcfcd9a1cdce17276ca2361ce6bd169345b7598ab7f73"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/04_properties_and_evidence.ipynb",
+      "sha256": "f2d183dd435cf68cbd3d0ce6cf02ed914ab566858a0207c466c89e8fd2212aea"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/05_region_composition.ipynb",
+      "sha256": "ccb17b0e359c50dc1ad79e61dffd23d78d2affd887462d5f397ecb49fbffb589"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/06_categories_and_expectations.ipynb",
+      "sha256": "84dc623baafda9b26e282930e8bdc2f47ee42923c7259ef67afdb9c1b7cc735d"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/07_geometry_and_prototypes.ipynb",
+      "sha256": "52dd246568aeeb4b03011465369cabf52e1a9e8e8b6ae0b680bcf8c470c4a19d"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/08_relations_and_context.ipynb",
+      "sha256": "d06091868e69d3c0bb600ed10b9cf9b8f59f490ee1a168ed12568c1396d2b17b"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/09_process_predictions.ipynb",
+      "sha256": "f3db43d18fb4fca7123f3732351193a59b1954b00d14709e8a135fc97bab84b5"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/10_observations_and_records.ipynb",
+      "sha256": "69f5658304d0dcbaae31e15b6db1a6c901d503d2f1c6534a2e6dd421b89de4dc"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/11_decision_content.ipynb",
+      "sha256": "d43609fa4f128d6560919c049167c7e83f6ee8b6bb9129588b1e8e5a1a227292"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/12_actions_reasons_and_scope.ipynb",
+      "sha256": "d66a44e30451cdb6916a45ed97a3a65b5675b6bfe327ec91ab34e08aff6f4db2"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/13_uncertainty_and_probability.ipynb",
+      "sha256": "fddf7416fe036d0014d8f0f8d3dc10009715f5bde912fb3cfc63dc98f2ee3bce"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/14_policies_and_resolution.ipynb",
+      "sha256": "a6a369fd74f1855a56b4dfe8d74d2ca85fc58fdb3bdc6fb5529ae583dd8876e5"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/README.md",
+      "sha256": "a15b8eac5e2e6df1bca6179d13991a3f2a4aebb83b1f3956e4747aacc7e0a8f2"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/VALIDATION.md",
+      "sha256": "523e90f4d53844839e7527309c9b3dc9e6d66f25a678e19a480390061fb6ab5e"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/interpretation-notebook-lang.rkt",
+      "sha256": "b52aaf51b0b78b2a74f745cd711668e661fe1b1bf8777644e687c8b741c6e8ac"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/programs/.ipynb_checkpoints/P0001-checkpoint.rkt",
+      "sha256": "7c027beeae573ab3c3864e19624f6fd98cf0145291d64062a00e69fffef8f604"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/programs/P0001.rkt",
+      "sha256": "2b71d0937b821b9b1fb21b7e8816a5905494addb9411892bc108d03b81fe1a7c"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/r01-samples/.ipynb_checkpoints/P0000-verify-checkpoint.ipynb",
+      "sha256": "fc3a5e731f633747b3b3799f72b298bce15d731ecca14dae78db1744f46fdf5f"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/r01-samples/.ipynb_checkpoints/P0001-verify-checkpoint.ipynb",
+      "sha256": "4c32f4647e676384e1c36f03ee375ace2d36892132844a070fb63982766ce30c"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/r01-samples/.ipynb_checkpoints/P0002-verify-checkpoint.ipynb",
+      "sha256": "e02e161056c6afbefe7c78ef3d80509c089ad0fbed1cd4362884430e36b572fe"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/r01-samples/.ipynb_checkpoints/README-checkpoint.md",
+      "sha256": "27024057c1a66963bcdd67238e35ae6019bec8b2343c14082d4f5d5949e16604"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/r01-samples/P0000-verify.ipynb",
+      "sha256": "efc1d27ccae96b48ee8fa61b7476f6cd28090c755108d66473028c67ef256ca5"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/r01-samples/P0001-verify.ipynb",
+      "sha256": "21b97577f817b2313d507a36b40650736530a85b4cb785b95f6b698c8aaf2eb4"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/r01-samples/P0002-verify.ipynb",
+      "sha256": "478ea9502190274884a74cd5317983256d5597f0fd9c5a1151971013f3e14453"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/r01-samples/README.md",
+      "sha256": "01935e5e5f773e1fccce97a329602feb0a3be256b926f30fad2e494730022f92"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/rules/satfin-rules.rkt",
+      "sha256": "ac43676c101eb8825cc0078a2249bdb68db907a4c6c2268f8f0201e111fd5db4"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/solveit.rkt",
+      "sha256": "57b81525dd4fe96742bd70e1610567f8a629ee7eb31b3197b183b96dfdfaf2a4"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/CHAPTER-MATRIX.md",
+      "sha256": "e244c85fcb9e03b51d4d607f9f232e583f39fdcc2d6aa7c20e8d9fe7409fc7d0"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/FRAMEWORK-TRACE.md",
+      "sha256": "334e83550de512c922dde2848a06a389323ca8c422133ea4f2ae12aa51ea72a4"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/FROZEN-BASELINE.json",
+      "sha256": "b3996f903c7484857009ca6711fbf772a74a58f2dc2848c6aafc284627d16230"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/README.md",
+      "sha256": "32d9f5e73d4def1fd0fb17c05b823e1e5b753009847dba9151e498aa0ba56b79"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/VALIDATION.json",
+      "sha256": "19db8da7652710e900c48072e74a8886905f9b13a9e4534fe9e1ebc3b4b53747"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/coverage.csv",
+      "sha256": "5ba381f11b656110c37bcb2a56f9a5acef72f1c7320a64cdebae8875b50d0af9"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/coverage.json",
+      "sha256": "f7a8a3aaf4ddf01234ce1f602a262fcb63671d819c1713f648670e950f2a01db"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/01_the_power_of_decisions.ipynb",
+      "sha256": "4f330f3a27319576f6e9186e114b8bcacf922cc31510bed9c3f4222a852fba30"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/02_the_requirements_for_decision_quality.ipynb",
+      "sha256": "335e3e92c1b66f22f0e762cc4608134a8f5c3e4051612bf496e5a4e8815b3715"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/03_getting_to_decision_quality.ipynb",
+      "sha256": "ef1863ade03a9388a042a7b10833ccefa6cc367de44ba6cb44f8c5b17d0f7420"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/04_the_appropriate_frame.ipynb",
+      "sha256": "7c81e9bb5c04e8ecc244d0f113c68e9fa7f5e83028194087a867d05f5f6a082d"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/05_creative_alternatives.ipynb",
+      "sha256": "b92dcb5288088583f93731037223b60cdb1b1dd42bf6d39fb0e1998b6dbdfb51"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/06_relevant_and_reliable_information.ipynb",
+      "sha256": "fd184e752b13ae16ac0bf4e21b1b5b450fd855194a7b4ec5b75980abb74cf98d"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/07_clear_values_and_tradeoffs.ipynb",
+      "sha256": "187a96d69493a72e7276f5dab75263a853ec183f641a3a19cda5b6c147fbfbdf"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/08_sound_reasoning.ipynb",
+      "sha256": "61a25d6764bf10d88afadf9f03dda78e348a416674dd3da744a2db15adff42ad"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/09_commitment_to_action.ipynb",
+      "sha256": "e7abbac8ac429407afafa0183b3e064c450a99f8be685724c21facc7f858979e"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/10_biases_and_traps_in_decision_making.ipynb",
+      "sha256": "956bde10c00d9d0eb52e6f784ac77e348011f4f8d38464d891be15105a2c6a04"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/11_megabiases_that_undermine_dq.ipynb",
+      "sha256": "2f0a48dba31e3013ab235fbaec199a858f50f685c06903844869604b3d612688"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/12_achieving_quality_in_strategic_decisions.ipynb",
+      "sha256": "d2745351280aa47df683d607ecebd5d1b5adbd160fb2f8ddfbc7126924a2e3e8"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/13_achieving_quality_in_significant_decisions.ipynb",
+      "sha256": "1526d33d775391cfc63b707c5944bf01a71ba7509200ab3aff410afa5cd24cc4"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/14_the_amoco_unleaded_gasoline_decision.ipynb",
+      "sha256": "e0482ae3ff5c33e9792fd3463bed016bb4ab6c2bcf836033cd0a40c0ed661d14"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/15_building_organizational_decision_quality.ipynb",
+      "sha256": "5b5afa67833c18f49f1c0f71068dc4084a8ac2a25d9e6673cbd2a4c46fd2aa53"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/decision-quality/16_embarking_on_the_dq_journey.ipynb",
+      "sha256": "c3139c7840ff53eaa27123a891029c45db317168f362ec01c917caae5da49ae2"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/execution-results.json",
+      "sha256": "7d2c12244521cabb4e5572b0db2369ada300e793dc848cff907f313a49059283"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/reasoning-with-concepts/01_introduction.ipynb",
+      "sha256": "28833b848b84c461560f02b383ad34a6a1b6790d2401642fbd8be2695f95dd6e"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/reasoning-with-concepts/02_conceptual_spaces_as_a_framework.ipynb",
+      "sha256": "c6a8591f6f5b2bbd46d0176b901fabea6d4c2f200f305ae27b7e8ab27311eee5"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/reasoning-with-concepts/03_lexical_entailment_in_conceptual_spaces.ipynb",
+      "sha256": "47e544cbe1184f767a1f6608d149cd4552d88fda65ea78672e603f42ef3331aa"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/reasoning-with-concepts/04_induction_as_knowledge_what.ipynb",
+      "sha256": "fe1c60e1081999d2260ec254e315cd73de8aac6d82862841fa92ff9f41bf30a3"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/reasoning-with-concepts/05_reasoning_based_on_expectations.ipynb",
+      "sha256": "6eeb639ecff4f0e733b518da7928d860862e6f1036673574b61f69ba59d89f78"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/reasoning-with-concepts/06_generics.ipynb",
+      "sha256": "e58ba8aabf6e45ab4002362a462348f57a2e244c1ccf1942a22b09a68da20a18"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/reasoning-with-concepts/07_category_based_induction.ipynb",
+      "sha256": "8cead9df5c69c3c19a32361076e45f99da01478b41b12da171dabe49d02e3a9c"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/reasoning-with-concepts/08_analogies.ipynb",
+      "sha256": "f3a99bfd0159b2b12a29c3b439fa044439749a228a0c5e201acecd8ef212c328"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/reasoning-with-concepts/09_coherence.ipynb",
+      "sha256": "838636734e75482bc576b1d18706eab091bdcdd890948fd59718f87f1f02631e"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/reasoning-with-concepts/10_essences.ipynb",
+      "sha256": "4826c09c924473741c30908bc8e5cbd67fc1ec0855b51455483d6290f514814e"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/reasoning-with-concepts/11_conclusion.ipynb",
+      "sha256": "5011214ce9b756bbd0dcf42bdf168cf04485a11e1963ad183c70bc5c649a17ea"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/01_what_is_thinking.ipynb",
+      "sha256": "5cddedf26c7ae46dd198f5648811eaa4c92dc6e7e57d46aea6d809c8d1ba29af"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/02_the_study_of_thinking.ipynb",
+      "sha256": "3b5729c6bd9b83edaf7f61e21270522b6c9fefda5a532f7f08a0b3b8b80f6eb6"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/03_rationality.ipynb",
+      "sha256": "42fbe5d307a289277e16ae778089f5475875eadc1c56c53a929c4cb3478e0f6e"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/04_logic.ipynb",
+      "sha256": "49dd0e47a62ed9f1d27b19a5020484f1c63796effc2d966bf36ae0aadd085410"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/05_normative_theory_of_probability.ipynb",
+      "sha256": "87fddc75324f23929bfeac71392a04ed6ed3de19005554df1d6ad8055e644504"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/06_descriptive_theory_of_probability_judgment.ipynb",
+      "sha256": "a2c1a10ccb08ec709eceb1f03461f68788ab94ddeec5daa7b247ce24d842b161"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/07_hypothesis_testing.ipynb",
+      "sha256": "6587fb63226c7351486ea8d7757a74fa90c8b4c31a3594af67c0ecdfcf0013db"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/08_judgment_of_correlation_and_contingency.ipynb",
+      "sha256": "a9c09ddb0e294220b813ee280f92d700bbbca1c0c90b6c7ee870497368857df0"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/09_actively_open_minded_thinking.ipynb",
+      "sha256": "bf2c018f8a55bfe1d3a47c28918b322a3bda241010dd36fef35540894f91f1c9"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/10_normative_theory_of_choice_under_uncertainty.ipynb",
+      "sha256": "8e288b63774b551cca82d24d7c8b5cef59d9474cb6efa6b9d9230ab4a13e8ab3"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/11_descriptive_theory_of_choice_under_uncertainty.ipynb",
+      "sha256": "6a209f057a9e194c57fef5e2756df8fcf0c4dcd90b5833f0d8c8b9fe7c405ad3"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/12_choice_under_certainty.ipynb",
+      "sha256": "66bbd57072ea3f3c7a894b333b0002c902005326ff859050b78792eab45393db"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/13_utility_measurement.ipynb",
+      "sha256": "b7645197f76fcac70e5f0ea39f5b02408c5064080c19acdab9fd8cbe46382f68"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/14_decision_analysis_and_values.ipynb",
+      "sha256": "f2464df24b7ac9c011a1c7e96c10aebc245b06521616667e577c704720197c05"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/15_quantitative_judgment.ipynb",
+      "sha256": "7c858964b654385a37506c829ebf4237b00f7908a4f58b4e388d30d78e21e8a2"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/16_moral_judgment_and_choice.ipynb",
+      "sha256": "e4c40cfe17bd11faaa39158fec9e3cb6302aae2b9c39043e731ee2239328cfe3"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/17_fairness_and_justice.ipynb",
+      "sha256": "ee84b077ac8d48e913044697acc3af03d4e78f4930fa34e0b40e8d4b1fae63ef"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/18_social_dilemmas_cooperation_versus_defection.ipynb",
+      "sha256": "5aefee431fd8199e106d457823a456adb110ad541fe33e9a9ed6dc1795d24f49"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/19_decisions_about_the_future.ipynb",
+      "sha256": "1a701f1f5fdc740ef1dd430a1429ecccb009d8764c318b11dbe61f9aae1a3c5d"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/thinking-and-deciding/20_risk.ipynb",
+      "sha256": "484692d4295628600472c5ec7c995dee5d5c74111e12f4f180b6cfc2a5b95c02"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/workflow-v2/1235_DT093_semantic_acceptance.ipynb",
+      "sha256": "14b393f715ca21f0ffcdeaebacddf1c6224fd92a61241ac1f6128bf33e777a1c"
+    },
+    {
+      "path": "learning/reference/.ipynb_checkpoints/A foundation model to predict and capture human cognition-checkpoint.pdf",
+      "sha256": "5428a577578b46b384cf24bac38925337b381134b50186ac2388513eeb7beede"
+    },
+    {
+      "path": "learning/reference/A foundation model to predict and capture human cognition.pdf",
+      "sha256": "5428a577578b46b384cf24bac38925337b381134b50186ac2388513eeb7beede"
+    },
+    {
+      "path": "learning/reference/BOOK-PROBLEMS.md",
+      "sha256": "8f60f2f43bb5d3dfeca792e2960f11de724d12f78854ecd20709bfa6b6ba5ed9"
+    },
+    {
+      "path": "learning/reference/CHAPTER-COVERAGE-REPORT.md",
+      "sha256": "5313f4b9dc4e0fa446f89070e7a70b5db0a9bea8bac594588523c9e575774b55"
+    },
+    {
+      "path": "learning/reference/Concept operations/Bechberger-Kuehnberger-2018.pdf",
+      "sha256": "28544dead5069b74d52113fa090f46b5f7286bec0342b34afe44f01837a2a504"
+    },
+    {
+      "path": "learning/reference/Concept operations/SOURCE-NOTES.md",
+      "sha256": "6219c9d522f8debcf33a1e6bed6767a6a5da4d3c154363ffa91dfb0684783b4a"
+    },
+    {
+      "path": "learning/reference/Concept operations/SOURCES.json",
+      "sha256": "c9ff8fa544268ab6c046dc924344399e3eaacf7d24799f91cdc7014f991cf5eb"
+    },
+    {
+      "path": "learning/reference/DSL-COVERAGE-CHECKLIST.md",
+      "sha256": "bef503d2f758935e53e003edadd368dc4f7fb689a0565992b30cce8cc21c9064"
+    },
+    {
+      "path": "learning/reference/Decision Quality/CHAPTER-SUMMARIES.md",
+      "sha256": "73eeeed8e2b91fe275dbb308d0b291192ad988a651159d4d501a68c60d0bb994"
+    },
+    {
+      "path": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+      "sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307"
+    },
+    {
+      "path": "learning/reference/Decision Quality/Decision_Quality_Fundamentals_Booklet.pdf",
+      "sha256": "b76d1f3716f150b43b34fe16c7b1cf13b93e137e06b5287255f7472fc6aefe5b"
+    },
+    {
+      "path": "learning/reference/Decision Quality/FUNDAMENTALS-NOTES.md",
+      "sha256": "e4f05599e4161e1c9892eba8972c2048912cc2de6fc0a9fa496384dd52002620"
+    },
+    {
+      "path": "learning/reference/Decision Quality/SOURCES.json",
+      "sha256": "87e8f331bd468aac92154472d6aac049ea27fdb76ee30ae93b1e5155acff6f54"
+    },
+    {
+      "path": "learning/reference/Decision Quality/sources/audiobook-companion.pdf",
+      "sha256": "34f8302c2a98a728b39ec3e0e48a84b30f8fd707eff2b4ea0ef7c99da480f0a7"
+    },
+    {
+      "path": "learning/reference/Decision Quality/sources/chapter-01-excerpt.pdf",
+      "sha256": "1d2a4302a575cb3b18019d6fff84e96da2acd9c63cb7f86af8780dd960978f8d"
+    },
+    {
+      "path": "learning/reference/Decision Quality/sources/closing-the-decision-quality-gap.pdf",
+      "sha256": "a299c2bafd098c56e7157cb2a051fa028161122e42d8e554ef17986fde07026d"
+    },
+    {
+      "path": "learning/reference/Decision Quality/the-fundamentals-of-making-good-decisions.pdf",
+      "sha256": "7baf9ff1954dee491e601dcee8f1513c2e11fa905ddb178c8ba43521a3ff084d"
+    },
+    {
+      "path": "learning/reference/FOUNDATIONS.bib",
+      "sha256": "59321cef9519165475616277a7f6727c4ddbefc8e70baed59d59dc8a7aff6063"
+    },
+    {
+      "path": "learning/reference/FRAMEWORK-OPERATIONS.md",
+      "sha256": "39c9b2773922f2aef2ea56e89f49dee351e86fe8d8321a89af8a626fc1d41eb9"
+    },
+    {
+      "path": "learning/reference/INFORMATION-THEORY.md",
+      "sha256": "e4a0c73dd8c0de5c6a902086de28ab576fa153bbb3578aa4e49c59cd5b2cf97b"
+    },
+    {
+      "path": "learning/reference/LOCAL-LITERATURE-v1.json",
+      "sha256": "35246da99d34805eebfaa91be9977b796e3c3f2d93772fcbb72b5d7803b7c1a3"
+    },
+    {
+      "path": "learning/reference/LOCAL-LITERATURE.md",
+      "sha256": "adb9e649468cb44ce7ffe1ea8790eb485929eb65566ac67bd7fea6b96a21ad55"
+    },
+    {
+      "path": "learning/reference/RESEARCH-LOG.md",
+      "sha256": "d8565e6b0cad80fff64003c1e9988418204636dea363159c8c56445cae0bf5e2"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/CHAPTER-SUMMARIES.md",
+      "sha256": "e48d11bffbee8cb50a984891e2558e398abc512be7ac4f4ab2520a271c05eec1"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/Conceptual Spaces as a Framework.pdf",
+      "sha256": "2173dff38ffdb265477d23cb00d807bfcedef8cde0f39c226e503ee6bd1c0a26"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/REVIEW-CHECKS.py",
+      "sha256": "eebd1b885f3e0f350d316098ff1be34006c28f291606107038978435e3900583"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/REVIEW-SOURCES.json",
+      "sha256": "7a145864a66496d9eb6a26e5f7b0425a05a88a929f62555898b61394861b835a"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/REVIEW.md",
+      "sha256": "5ce127ed4fb8a078c71c664c1d2e02f17e157aafa23cc8fc9c008c0575c2d189"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/SOURCES.json",
+      "sha256": "4a29afe35561719725ca0fc66c187ff1ab9e1b57791daefb87573cd91a757364"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/c000400_9780262053419.pdf",
+      "sha256": "76100fafc1a956ce1efaaad7c58b1ad4c2c1c1c28654f171d66857efa3c73047"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/c002200_9780262053419.pdf",
+      "sha256": "51885b2855212467e0dc921019ad15365c7766d5f29b041be27753b489503ba7"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/c002600_9780262053419.pdf",
+      "sha256": "a05e33f1d233ef53ab9a7d920402da87eff0440ef8f6f02224f82617757295f5"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/c003300_9780262053419.pdf",
+      "sha256": "f614737dcfed70125e24731b0e444e398d0410fb36ebc15b612fbdb3d7f93ee9"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/c004300_9780262053419.pdf",
+      "sha256": "4741d9f7db0fe79470c0e06423ac94db22e7a87ca9575ab7bea9001f55720e51"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/c005100_9780262053419.pdf",
+      "sha256": "5fa1a6d38490de10daf3909344ccefee282c3fdd5cbc6c00394130eb945b309c"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/c005800_9780262053419.pdf",
+      "sha256": "b25db65a01b3ae549c36bfd53a61172d788da8f3b91e48de0fc9a6b9c3f7b0bc"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/c006800_9780262053419.pdf",
+      "sha256": "f583319b40e6e18a4f36ff5c48c2ba367998fff24f654b3e2601ccee807b3dd2"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/c007400_9780262053419.pdf",
+      "sha256": "4596a65d585b35c6b3de65cbabacd656c9f4b851383efb17a773f2c06425db3e"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/c008200_9780262053419.pdf",
+      "sha256": "b0a7cae89f7f39aba5a4ab8c3015da23a6be4d65a3810aca0934e9096cac45b0"
+    },
+    {
+      "path": "learning/reference/THEORETICAL-FOUNDATIONS.md",
+      "sha256": "52de12e2e67b9a13f07efaad84feea34aa03172ef0ab1dac4a084c892136df46"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/.ipynb_checkpoints/thinking-and-deciding-fourth-edition-checkpoint.pdf",
+      "sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/CHAPTER-SUMMARIES-5E-PREVIEW.md",
+      "sha256": "e07d560390dfe2ba057bb64fb29124e49c9cc5c428807ac4ae1aeeacdc27b85d"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/CHAPTER-SUMMARIES.md",
+      "sha256": "d3bf074fea566d0d8e8536956bb3a7402830b4bff196a330f47c02b478ab299a"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/SOURCES-5E-PREVIEW.json",
+      "sha256": "1da5587295997822df2dfffa5ef38bc860a4593ca4e7f6cf438418fa5fb95392"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/SOURCES.json",
+      "sha256": "f6c53e5034b1ecf53df7f28d84dd7f5c1d2188fba8c18be85e3d3857efc8f4c6"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-01-publisher.txt",
+      "sha256": "b825d4c5286ce74cdc8ecd91bd38b6ad566b2a7c2d7d536a0889e652c8a2b743"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-02-publisher.txt",
+      "sha256": "65f6fe35b6ae373bf85737e072ae667fca6bfc541f5cf13380e3b661e30df509"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-03-publisher.txt",
+      "sha256": "5983de69b5fee5a35134cea0f8cb92036dbc007a8996133533ccc2dd1a2eb563"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-04-publisher.txt",
+      "sha256": "6bd1feaa30a4c64a2e1eb3f5f07e60e963a2d3d434d6dd22e779a298b911a134"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-05-publisher.txt",
+      "sha256": "a3ddb4b1f774a923215266352bc7eba5f06733d44ac58ee3df2c9a76294cd0e1"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-06-publisher.txt",
+      "sha256": "f31761455cd22c6ca2d7c10d433361346cd8ed6a06e0fc9839eb95cf95f59bb8"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-07-publisher.txt",
+      "sha256": "d173f2e4fd1ea886dd520c70927dea100bd5cdd2b4765636b7a6f5021bb9c3e0"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-08-publisher.txt",
+      "sha256": "54f5113ae7b0c7d007ad7618b8482f3f076acee0c1dd811ea943e2e6345d2497"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-09-publisher.txt",
+      "sha256": "f70ccb612f47d2d154adac8d23bb9431748c4810c7b2fef6475a07fa0550416b"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-10-publisher.txt",
+      "sha256": "7c82b6fe915689f10062f9c2f08a3867737ca5cb401cea03fc36bc626bb125cb"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-11-publisher.txt",
+      "sha256": "2eb4247d4930609a2847708ee239364662d1d14dc9721f8d01ec9b39aedd6cd0"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-12-publisher.txt",
+      "sha256": "79f401d38114418cad3f25465f79ce5b675efd8bd4e930307646cf9e119f0188"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-13-publisher.txt",
+      "sha256": "d56812dde3c7463f6e15d3c82e11e17928edb34f718c71a47f4f2e43f8816831"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-14-publisher.txt",
+      "sha256": "f40ebbe9a3a55cfcf1378d26c4b8c4e07fb6fb04bc036c0b7fe21147613712ad"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-15-publisher.txt",
+      "sha256": "d0ac8c85942fcbcfe46167a0fd0a30674c3ed50a10dfc357a67779cf36d75d55"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-16-publisher.txt",
+      "sha256": "d098b60e2affb3384c5f41fdb3de4cdc956eeaec3b8f8a94c3e37004b299166a"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-17-publisher.txt",
+      "sha256": "35bc90b05f38e1b32b67f513655beb54f777d39521623bd1c89f0ff0ab31327d"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-18-publisher.txt",
+      "sha256": "ad9d4a3b720f896083abd4670d665efab76c1a04252ce4a03f92bcfee479a26c"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-19-publisher.txt",
+      "sha256": "089771c92090cf3898610066da102cb662d8fa66566b193dd345e82003b5f6fd"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-20-publisher.txt",
+      "sha256": "506da39ed334a0af58aca0bcf02f79b7289c89bcaaa3b2e8c208ace75d54c24a"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315"
+    },
+    {
+      "path": "learning/reference/centaur-review/REVIEW.md",
+      "sha256": "a39eefc6c6d65e77813e2485bff65564cc5e2e237f1a8e16f4eac737ad2ab301"
+    },
+    {
+      "path": "learning/reference/centaur-review/code/camera_ready__fig5.py",
+      "sha256": "f60b9a72889181ca7842f8fc795d76622ecd238a1d8238b9bb85f2df60bdd39b"
+    },
+    {
+      "path": "learning/reference/centaur-review/code/ceiling__no_history.py",
+      "sha256": "526593e78d8acebe668b08ead960a6cf9cd1ab7ae60f0a49a6ed6d6f7fdbec2e"
+    },
+    {
+      "path": "learning/reference/centaur-review/research-log.md",
+      "sha256": "243ae1f9f0b4d9317345fdc771dacae48f7e261d3388561817942d79fddad8b0"
+    },
+    {
+      "path": "learning/reference/centaur-review/review-checks.json",
+      "sha256": "b02c72f301b6610f96768db6ed4e2f57a9d5d7d0b7ba674f62a0b03699bd961e"
+    },
+    {
+      "path": "learning/reference/centaur-review/review_checks.py",
+      "sha256": "0483efd68de62710147017d01b0e1e6ae431867d40753876dc602e65a4be8c67"
+    },
+    {
+      "path": "learning/reference/centaur-review/sources.json",
+      "sha256": "4923fc6e66e88e45c078ecf59f3d2c0f5c9694b6b0c7889a084fb42ab95f917f"
+    },
+    {
+      "path": "learning/reference/inventory/CURRENT.md",
+      "sha256": "7983e1cfb944e7b2970abf586c2749b732c0b8a0f1b0c20f4c67527318e4ed33"
+    },
+    {
+      "path": "learning/reference/inventory/README.md",
+      "sha256": "030a759d742fb1e2d9d5430e2f2cdf04a31cb2c06087f5425a2f06cb2a9ffc84"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/CHECKS.json",
+      "sha256": "e5713a82838ea0a7c7e668c60419a0d345e926d4db5da6cfdfe5d34545f170d0"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/CONCEPTS.json",
+      "sha256": "32760003ebaffd9256df32ac289e8eff8214b37d5f105e7d164f876367f066ab"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/INVENTORY.md",
+      "sha256": "fe6c40156fe0595fc09ed78c81f8090a3b47592001965a7e1fce7479f726c917"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/MANIFEST.json",
+      "sha256": "42bf5bef6f7b578f3a5b0c79460f81f34c0435a7a11f3f605a73965058fae2ec"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/PROBLEMS.json",
+      "sha256": "5e8297283fb14f684185106f4519f1bb33156f3151c35fa584f6a7287347e459"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/SOURCES.json",
+      "sha256": "1f362e5f205cf11c4161579d257e93722b951415a518841b25cfa27e7fa8a949"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/CHECKS.json",
+      "sha256": "3633369e13e082103eeb659121e8f8fac4bb0de74f4ec75eb26bed5138100114"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/CONCEPTS.json",
+      "sha256": "56d739b9804e2b817e811d0ac5715c4c298c67334ec210db195b5e0c545d6a57"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/INVENTORY.md",
+      "sha256": "6341fce37aea085d6b11aadea723e3baf757e1f66d50a409ea1564eb3269113b"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/MANIFEST.json",
+      "sha256": "ce6ddb6c067d0f5634a09eafcd719e352ccf2382e1ade9caf8c2446f0b1fe46e"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/PROBLEMS.json",
+      "sha256": "c0c03a94b97a5eaaaa69a7d77428e99ab0dceaf0786a31fabe92e54dfaed2c08"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/READING-REVIEW.json",
+      "sha256": "d41b384922bbba3540cbed2388003f1c9a7a1452520bda978a71c2102e2e9009"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/SOURCES.json",
+      "sha256": "cc1363d87a7bdcdd7f38eb32f2af8fab017fcb65958e13c3dcb8aae530c52c00"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/BIAS-INDEX.json",
+      "sha256": "6ccfe2c7dd880e6ce589cf4f1f7d94c1f4e5b2e73bdb95e10886b1fd78a1cba0"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/CHECKS.json",
+      "sha256": "175366a5689c766c754498e870470bdce08974914cc7825388129eaa84f987f7"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/CONCEPTS.json",
+      "sha256": "cad2e07b1570a2847cdf5aa4933303d2657206784a1cbc765318e8492b3082cb"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/INVENTORY.md",
+      "sha256": "45618e08fc401865f6694c15ce7d7a29b3b9cb3e46072c9812764a91dceec3a5"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/MANIFEST.json",
+      "sha256": "cce46b9f77fe4332d5230ffc4213e8624c1816dfdc98841f462f384281590ce6"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/PROBLEMS.json",
+      "sha256": "125703e2700447642018226bedf600b949dedfd6aff9c947a7b1952fe91c249a"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/READING-REVIEW.json",
+      "sha256": "b81d4e934c5456366d68f6c086139e83bf00e4085e69490604b2e2989e652426"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/SOURCES.json",
+      "sha256": "8b9583a64263c45c08e885136f93a6a8a4c8f13dde163d9ad808f4acefeff760"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/BIAS-INDEX.json",
+      "sha256": "20231ee5c880e1cff76653d56ef7924140ca8b7d548377cd82052d15ab392f42"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/CHECKS.json",
+      "sha256": "96986b28b8c35a795873a410e5c2bed04585dfdcd1e2677ec360b840cdd1b359"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/CONCEPTS.json",
+      "sha256": "ad4ae938f59b29db53034fe3ae5e909bb2c4a56600726d072c172c5dcfa822d5"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/INVENTORY.md",
+      "sha256": "1c85eda8070214c6ab54f5acd46d459943721b61bbca710dd1abedf0f062a7d3"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/MANIFEST.json",
+      "sha256": "441766847314cb19b1355d8688033b1d1ca40545e84a6994b498de999150fb44"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/PROBLEMS.json",
+      "sha256": "926c1f44d09df350c24797548f9add672130930594af0bbae2b1b78b041c24bc"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/READING-REVIEW.json",
+      "sha256": "0c0dbe8c59806c8852f40c41438245697c3103b06b1ecab2f1f8476204200f9d"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/SOURCES.json",
+      "sha256": "98d42854e9e46bb94d47c54501375146559e0cac5e17ae929701e4fb41de4f3c"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/BIAS-INDEX.json",
+      "sha256": "291c9bd67d334b4c1c72e96e4ba262d5dbbeeed0965a4b865f90a8f9861a44eb"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/CHECKS.json",
+      "sha256": "617f5b4794550c2fbb510494e4e836781b8767c4232069f6c32db6431d0e6518"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/CONCEPTS.json",
+      "sha256": "309e89ced519fde5a9abfc425f58200c06a71a70331c67c9a15e3369e5b6d916"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/INVENTORY.md",
+      "sha256": "f8efc7b31c17ae7b72514032d56cd3914f684245b0db31187fb4715a3c8dd877"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/MANIFEST.json",
+      "sha256": "c1860ea4d4386090890e9b7619a3ab5df378782c8681d22d4d68cbad89984212"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/PROBLEMS.json",
+      "sha256": "47824e7e0e2daf31187447e29fe371ae071d07a558dfd48711910268cadc34f4"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/READING-REVIEW.json",
+      "sha256": "c3233d1e385da6f7378b9cf87083c2997e7048a806761e61dc643c3af7696c04"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/SOURCES.json",
+      "sha256": "117ae24da7ddced5ff7dc9bb3b5171af1e4ff99f9c21be2bdfdba6ba4409fe21"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/BIAS-INDEX.json",
+      "sha256": "f46b28932e52257fe28abc273b528c8b1cdfa8e98e3018cd5a21c977ab974994"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/CHECKS.json",
+      "sha256": "fbcee6b26f7ebff84853dd88c2c4b599a85254764f3cfeba84c7bae900c59f83"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/CONCEPTS.json",
+      "sha256": "4984ce6b4485cbcb65f477989b9a388528f3c447430819494bb3cb56f3e966d3"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/INVENTORY.md",
+      "sha256": "53f9d067757bc5601b9e35b5a400fe3a1ae5e7e15eb1dad239f3bb439a8ea1f7"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/MANIFEST.json",
+      "sha256": "2a59ac13940ac964cad96ea2bbfe177f5f52e86ee455175e8356bda6d80a654f"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/PROBLEMS.json",
+      "sha256": "cee771691b4402381c7a7901077aef3b507f58e2bf8c01ad59009afa226a0734"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/READING-REVIEW.json",
+      "sha256": "cc3374253bb43aeca460e346267357172dd874d663ef63856137cbc6a3366cbc"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/SOURCES.json",
+      "sha256": "1cd6787a9d3b2689668b585b134c945f5444f322a7cda647a51f734f6a942ec0"
+    },
+    {
+      "path": "learning/try/.ipynb_checkpoints/generate_screenshots-checkpoint.ipynb",
+      "sha256": "a639916d21682cee7f65bff2ee4ff0114e39aeb1ee695f3e485eb8f12061c805"
+    },
+    {
+      "path": "learning/try/.ipynb_checkpoints/recreate_screenshots-Copy1-checkpoint.ipynb",
+      "sha256": "291e8d319a4d95bf273e5b349ce17e1e88bf823d87e7b6950e721e67a394c353"
+    },
+    {
+      "path": "learning/try/.ipynb_checkpoints/recreate_screenshots-checkpoint.ipynb",
+      "sha256": "116d0281b1801dd577b70c4e44628b004e1c71557c45e0827b35a5a1b7794280"
+    },
+    {
+      "path": "learning/try/.ipynb_checkpoints/sample2-checkpoint.jpg",
+      "sha256": "29a20f357f6b6d315e8d359d5ca242edb819f289e9ef57a71375c133687aaa14"
+    },
+    {
+      "path": "learning/try/generate_screenshots.ipynb",
+      "sha256": "913a7d264fa6198227e7f55cbd551e7c93f60a60b8bb7f24ded4414e3b1c56f6"
+    },
+    {
+      "path": "learning/try/generated/.ipynb_checkpoints/sample1-checkpoint.jpg",
+      "sha256": "ccec7cb0188ee2338bd4a16ea1e649ad0113cbf7d48c56d2cd952d4d15b1c28a"
+    },
+    {
+      "path": "learning/try/generated/.ipynb_checkpoints/sample2-checkpoint.jpg",
+      "sha256": "046640fd5879c37631c763a91303c13a136837c22950606b6101220a4f1a0832"
+    },
+    {
+      "path": "learning/try/generated/sample1.jpg",
+      "sha256": "92ca232df3537556032f92f8f7a1ffd9e765a0f8848e0b7b9243b2dcfaa7b0ca"
+    },
+    {
+      "path": "learning/try/generated/sample1.png",
+      "sha256": "7f0af09b2ba394015276f6f48391a6d3e442b80e3fcaedcafb6b5a3a683bca62"
+    },
+    {
+      "path": "learning/try/generated/sample2.jpg",
+      "sha256": "046640fd5879c37631c763a91303c13a136837c22950606b6101220a4f1a0832"
+    },
+    {
+      "path": "learning/try/generated/sample2.png",
+      "sha256": "774bd1de49deff43f4bcd8585290449b96b149b2a20b20a850f8db7fb4f6451b"
+    },
+    {
+      "path": "learning/try/recreate_screenshots-Copy1.ipynb",
+      "sha256": "291e8d319a4d95bf273e5b349ce17e1e88bf823d87e7b6950e721e67a394c353"
+    },
+    {
+      "path": "learning/try/recreate_screenshots.ipynb",
+      "sha256": "291e8d319a4d95bf273e5b349ce17e1e88bf823d87e7b6950e721e67a394c353"
+    },
+    {
+      "path": "learning/try/recreated/.ipynb_checkpoints/sample2-checkpoint.jpg",
+      "sha256": "7383af025530501e582bf841912e01b52d0011b6e4c96b9781a876643c2d32ed"
+    },
+    {
+      "path": "learning/try/recreated/sample1.jpg",
+      "sha256": "0aac346f74b6ea115b58876b73c8194507f67c0084574f4b73138785c7d4e935"
+    },
+    {
+      "path": "learning/try/recreated/sample1.png",
+      "sha256": "63fb8a02bb93e5dc3445acdc6350146ecfd3f00fede2cf2dd8b7f1a1ad198e52"
+    },
+    {
+      "path": "learning/try/recreated/sample1.svg",
+      "sha256": "e8f30d5e28c20ea9b555f71df6f2223e2ff66e7a951fb2240a16e1c2b0893fb2"
+    },
+    {
+      "path": "learning/try/recreated/sample2.jpg",
+      "sha256": "7383af025530501e582bf841912e01b52d0011b6e4c96b9781a876643c2d32ed"
+    },
+    {
+      "path": "learning/try/recreated/sample2.png",
+      "sha256": "e9ca5b844ffcb594999e815b12da76187223501b25591375d191103c9a682c9e"
+    },
+    {
+      "path": "learning/try/recreated/sample2.svg",
+      "sha256": "e8426ea0fc82725a913fb243264ce8dde43a097adf14f082573d245a835f5889"
+    },
+    {
+      "path": "learning/try/recreated/verification.json",
+      "sha256": "cc9ade2da01e049012ae60c0740c1ffa34ffcb2bc192cf0d4512c8f26ee514a1"
+    },
+    {
+      "path": "learning/try/sample1.jpg",
+      "sha256": "891395c4155255784d17721a2e97f242690f033c5d4c1fe933f1b015f268a15d"
+    },
+    {
+      "path": "learning/try/sample2.jpg",
+      "sha256": "29a20f357f6b6d315e8d359d5ca242edb819f289e9ef57a71375c133687aaa14"
+    },
+    {
+      "path": "learning/try/screenshot_assets.zip",
+      "sha256": "0dc566e9c2956604c97b3f3ada66aef53ad7e6e893cf02cc5dceeaa2200fd09d"
+    },
+    {
+      "path": "lib/representation/concepts-v0.1/GRAMMAR.md",
+      "sha256": "e6e6e69e89cc96ad7c1850388046fd5cf812508418e94347d5847e599e7071ee"
+    },
+    {
+      "path": "lib/representation/concepts-v0.1/core.rkt",
+      "sha256": "4a914e2b2f320d1fca5f06d5d77f6616997703c4cd15e6570c7b43fa06d0bde1"
+    },
+    {
+      "path": "lib/representation/concepts-v0.1/run.rkt",
+      "sha256": "08e4d44c2ea6ab7225e30801546c8d8f5efe3b1b0707e2b4ff77560f5b19b18a"
+    },
+    {
+      "path": "lib/representation/concepts-v0.1/tests.rkt",
+      "sha256": "7bcb8bb1e198138079103973e01f710848fcae32e6aa5e398e3915c812db2a2f"
+    },
+    {
+      "path": "lib/representation/concepts-v0.2/GRAMMAR.md",
+      "sha256": "f82c8d9cef1716914be3b124830f8ce5286c2a87d11dd629cfeccdf908a28e3e"
+    },
+    {
+      "path": "lib/representation/concepts-v0.2/accounts.rkt",
+      "sha256": "fc6678eee4d47f987afe6dc7be1771308fe074feebdaaebb8653bbb7209c4c3d"
+    },
+    {
+      "path": "lib/representation/concepts-v0.2/core.rkt",
+      "sha256": "4f8fea0aca6f6a3bd4d2dd7a68bb9bd4946c42814bf863fb1a7f0f4540f40dbf"
+    },
+    {
+      "path": "lib/representation/concepts-v0.2/run.rkt",
+      "sha256": "08e4d44c2ea6ab7225e30801546c8d8f5efe3b1b0707e2b4ff77560f5b19b18a"
+    },
+    {
+      "path": "lib/representation/concepts-v0.2/sample-tests.rkt",
+      "sha256": "ccb08a919bd01a060c013d05994c3ee33b3e35cb437243dee4d2a6f1fe2097ac"
+    },
+    {
+      "path": "lib/representation/concepts-v0.2/spaces.rkt",
+      "sha256": "315034a5c453671212c74f5f3e2b694f62935f7dc9e6ef60178be477e5b79ccf"
+    },
+    {
+      "path": "lib/representation/concepts-v0.2/tests.rkt",
+      "sha256": "f8bf85de0c57217ec51c731e21ba6ad36725b88d0de2cc6128050f77f3c04a46"
+    },
+    {
+      "path": "lib/representation/decision-choice-r10-candidate/GRAMMAR.md",
+      "sha256": "b2bdc7aebffb251a087e08a0bbb6a3956ddee2e9dd3ab93e593a1846673ef1b9"
+    },
+    {
+      "path": "lib/representation/decision-choice-r10-candidate/core.rkt",
+      "sha256": "7bdf581649272bb1f6e0b4e940c14501ede1506981d4d5e6bcf0efdfbff96a69"
+    },
+    {
+      "path": "lib/representation/decision-choice-r10-candidate/signatures.rkt",
+      "sha256": "664a82a6965d4962805e6a53d27c813daaafa01ec7df5fb0696a27e03f5ff68c"
+    },
+    {
+      "path": "lib/representation/decision-v0.2/.ipynb_checkpoints/GRAMMAR-checkpoint.md",
+      "sha256": "3f8093bb577b617371b11982b87469012d257088887f25c10892edffb971188b"
+    },
+    {
+      "path": "lib/representation/decision-v0.2/CONTENT.md",
+      "sha256": "2e92d6467a050f9a34ef443c92aebeaa0855863d908cd2a2116c105a21846fdc"
+    },
+    {
+      "path": "lib/representation/decision-v0.2/GRAMMAR.md",
+      "sha256": "3f8093bb577b617371b11982b87469012d257088887f25c10892edffb971188b"
+    },
+    {
+      "path": "lib/representation/decision-v0.2/content.rkt",
+      "sha256": "5b7696d57a96a6ff10e246e97fe894ff3d1b9264fef4360c9e6ab0f045466149"
+    },
+    {
+      "path": "lib/representation/decision-v0.2/core.rkt",
+      "sha256": "af493bf338994bc548994e4b8381988e975ec43663b07b960c76a69b4070a464"
+    },
+    {
+      "path": "lib/representation/decision-v0.2/data.rkt",
+      "sha256": "216cd7542c648a08c2fc24478e2c00d6f3daffc243a9127b0fbb06a1c051fcf0"
+    },
+    {
+      "path": "lib/representation/decision-v0.2/decisions.rkt",
+      "sha256": "20460d518ec796e431324e7a7881ba99983d568a2c698a5c4b5e3c107e52a0f2"
+    },
+    {
+      "path": "lib/representation/decision-v0.2/run.rkt",
+      "sha256": "5f42966b2d824295c1c608ca9da6084a5bdbbade400159b5ca5c7877f2279e93"
+    },
+    {
+      "path": "lib/representation/decision-v0.2/signatures.rkt",
+      "sha256": "4c0f235bba433cd6093aa4c4a7676e287592ceb115f77148599f79657128b535"
+    },
+    {
+      "path": "lib/representation/decision-v0.2/tests.rkt",
+      "sha256": "7028448063c4c82167aff0df48b9c71bf26acd93ffe712ce986b208adf030077"
+    },
+    {
+      "path": "lib/representation/r01-process-trace.rkt",
+      "sha256": "06dab8164b84af569beb7f984aefbebba5af2593dd8e267910b7c13fa59f5d65"
+    },
+    {
+      "path": "lib/representation/run.rkt",
+      "sha256": "242ffc737d9c5f3d21954b952e7815a842d3a9d9df81a28c43a1d2d376518df9"
+    },
+    {
+      "path": "meta/operating_model.md",
+      "sha256": "d58c8dc8103944d5c37cfd07577a325dff420394f8b768b99a205f22a6ea5e75"
+    },
+    {
+      "path": "meta/verdict_layer.md",
+      "sha256": "80a3f3a6b91a6a4c161ffe0b77d01ddf5f44bb6ba98e6b77a8a4a0d5119e6d34"
+    },
+    {
+      "path": "requirements-demo.txt",
+      "sha256": "0e074e410f899f6cad28a4148666fe7fc71d5fb4d7c6ae212d0ad4bfbe06b182"
+    },
+    {
+      "path": "scripts/verify_demo.py",
+      "sha256": "977378b2c3e1f5c4cec6c9d132cbd161a99501a018b7251c06df4627d1778cc6"
+    }
+  ],
+  "modified_navigation": [
+    "README.md",
+    "learning/reference/README.md"
+  ],
+  "markdown_checked": [
+    "EVALUATION.md",
+    "README.md",
+    "learning/reference/README.md",
+    "design/evaluation/v1.0/PROTOCOL.md",
+    "design/evaluation/v1.0/REVIEW-RESPONSE.md"
+  ],
+  "checks": "design/evaluation/v1.0/CHECKS.json",
+  "execution_scope": "Only local evaluation audit, reference arithmetic and checker controls. No prior experiment or notebook rerun; no DSL or LLM comparison run.",
+  "independent_semantic_review": false
+}

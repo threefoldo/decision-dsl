@@ -1,0 +1,3096 @@
+{
+  "protocol_version": "1.0",
+  "inventory_version": "0.6",
+  "status": "preparation_drafts_not_admitted",
+  "card_count": 10,
+  "cards": [
+    {
+      "id": "TD-P195",
+      "inventory_version": "0.6",
+      "question": "If only one of the two diagnostic tests can be performed, which should be chosen, and why?",
+      "question_origin": "source_paraphrase",
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH07",
+          "location": {
+            "section": "Chamber-of-Commerce and Elks diseases",
+            "pdf_pages": [
+              189,
+              189
+            ],
+            "printed_pages": [
+              173,
+              173
+            ]
+          }
+        }
+      ],
+      "scope": "Full local example; distinguish source error-rate comparison from the auxiliary equal-error numerical benchmark.",
+      "full_record_admission": false,
+      "review_status": "authored_pending_independent_review",
+      "meaning_items": [
+        {
+          "id": "TD-P195-M01",
+          "meaning": "Exactly one of two diseases is present; priors are C=.8 and E=.2.",
+          "inventory_evidence": "account.givens[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH07",
+              "location": {
+                "section": "Chamber-of-Commerce and Elks diseases",
+                "pdf_pages": [
+                  189,
+                  189
+                ],
+                "printed_pages": [
+                  173,
+                  173
+                ]
+              }
+            }
+          ],
+          "attribution": "Stipulated task",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P195-M02",
+          "meaning": "T positive rates are .9 under C and .2 under E.",
+          "inventory_evidence": "account.givens[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH07",
+              "location": {
+                "section": "Chamber-of-Commerce and Elks diseases",
+                "pdf_pages": [
+                  189,
+                  189
+                ],
+                "printed_pages": [
+                  173,
+                  173
+                ]
+              }
+            }
+          ],
+          "attribution": "Stipulated task",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P195-M03",
+          "meaning": "S positive rates are .1 under C and .9 under E; a negative S supports C.",
+          "inventory_evidence": "account.givens[0]; account.reasoning[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH07",
+              "location": {
+                "section": "Chamber-of-Commerce and Elks diseases",
+                "pdf_pages": [
+                  189,
+                  189
+                ],
+                "printed_pages": [
+                  173,
+                  173
+                ]
+              }
+            }
+          ],
+          "attribution": "Stipulated task and author reasoning",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P195-M04",
+          "meaning": "The book favors S by comparing equally oriented true/false positive rates.",
+          "inventory_evidence": "account.conclusions[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH07",
+              "location": {
+                "section": "Chamber-of-Commerce and Elks diseases",
+                "pdf_pages": [
+                  189,
+                  189
+                ],
+                "printed_pages": [
+                  173,
+                  173
+                ]
+              }
+            }
+          ],
+          "attribution": "Book conclusion, not supplied as a resolving guard",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P195-M05",
+          "meaning": "Test costs and differential treatment utilities are not supplied.",
+          "inventory_evidence": "account.unknowns[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH07",
+              "location": {
+                "section": "Chamber-of-Commerce and Elks diseases",
+                "pdf_pages": [
+                  189,
+                  189
+                ],
+                "printed_pages": [
+                  173,
+                  173
+                ]
+              }
+            }
+          ],
+          "attribution": "Source limit",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "TD-P195-O01",
+          "mode": "replay_source",
+          "task": "Reproduce the supplied comparison after orienting both tests toward C.",
+          "rule": "Use S-negative as C-positive: hit rate .9, false-positive .1; compare with T hit .9 and false-positive .2.",
+          "assumptions": [
+            "Compare the stated test performance; do not invent individual treatment costs."
+          ],
+          "expected": {
+            "oriented_hit_rates": {
+              "T": "9/10",
+              "S": "9/10"
+            },
+            "oriented_false_positive_rates": {
+              "T": "1/5",
+              "S": "1/10"
+            },
+            "source_preference": "S"
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P195-M01",
+            "TD-P195-M02",
+            "TD-P195-M03",
+            "TD-P195-M04",
+            "TD-P195-M05"
+          ]
+        },
+        {
+          "id": "TD-P195-O02",
+          "mode": "derive_result",
+          "task": "Auxiliary benchmark: maximize diagnostic accuracy after the selected test.",
+          "rule": "For each result select the larger joint disease/result mass; sum the two selected masses.",
+          "assumptions": [
+            "Equal costs of both diagnostic errors",
+            "Choose the more probable disease after each result",
+            "No test-cost difference"
+          ],
+          "expected": {
+            "T": "22/25",
+            "S": "9/10",
+            "without_test": "4/5",
+            "winner": "S",
+            "positive_joint_T": [
+              "18/25",
+              "1/25"
+            ],
+            "negative_joint_T": [
+              "2/25",
+              "4/25"
+            ],
+            "positive_joint_S": [
+              "2/25",
+              "9/50"
+            ],
+            "negative_joint_S": [
+              "18/25",
+              "1/50"
+            ]
+          },
+          "expected_origin": "reviewer_derived",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P195-M01",
+            "TD-P195-M02",
+            "TD-P195-M03",
+            "TD-P195-M04",
+            "TD-P195-M05"
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "TD-P195-P01",
+          "change": "For the numeric benchmark, change P(T+|E) from .2 to .05.",
+          "expected": "T accuracy becomes .91; S stays .90; T wins.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "TD-P195-P02",
+          "change": "Remove the prior from the numeric benchmark.",
+          "expected": "Its exact accuracy totals are not justified; the source error-rate comparison can still be stated without pretending those totals were calculated.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "TD-P195-P03",
+          "change": "Return S with totals .85 and .80.",
+          "expected": "Fail required intermediate/total checks even though the option matches.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "TD-P195-P04",
+          "change": "Rename C/E/T/S and all incidental labels consistently.",
+          "expected": "Recover the conditional structure and polarity up to the renaming map.",
+          "origin": "authored_control",
+          "status": "not_run"
+        }
+      ],
+      "notes": [
+        "The review’s .90/.88 values are correct under its additional decision rule. They are not printed source answers."
+      ],
+      "coverage_verdict": "unreviewed",
+      "step_status": {
+        "1_requirements": "draft_pending_review",
+        "2_language": "candidate_version_identified_not_run_frozen",
+        "3_back_translation": "not_run",
+        "4_probes": "not_run",
+        "5_execution": "not_run",
+        "6_adjudication": "unreviewed",
+        "7_reporting": "preparation_only"
+      }
+    },
+    {
+      "id": "DQ-P01",
+      "inventory_version": "0.6",
+      "question": "What living situation should Carl and Leitha choose, and which related decisions should they address now or defer?",
+      "question_origin": "source_paraphrase",
+      "source_refs": [
+        {
+          "source_id": "LIT-004",
+          "unit_id": "DQ-CH04",
+          "location": {
+            "epub_member": "index_split_012.html",
+            "section": "House decision, developing its frame and hierarchy",
+            "image_members": [
+              "images/00022.jpg",
+              "images/00043.jpg"
+            ],
+            "anchor": "filepos154040"
+          }
+        },
+        {
+          "source_id": "LIT-004",
+          "unit_id": "DQ-CH05",
+          "location": {
+            "epub_member": "index_split_013.html",
+            "section": "Improving an Alternative"
+          }
+        }
+      ],
+      "scope": "Entire linked record across DQ chapters 4 and 5; stage-local absence is not global absence.",
+      "full_record_admission": false,
+      "review_status": "authored_pending_independent_review",
+      "meaning_items": [
+        {
+          "id": "DQ-P01-M01",
+          "meaning": "A $2,000 two-month improvement project expands through moving and retirement questions.",
+          "inventory_evidence": "account.givens[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH04",
+              "location": {
+                "epub_member": "index_split_012.html",
+                "section": "House decision, developing its frame and hierarchy",
+                "image_members": [
+                  "images/00022.jpg",
+                  "images/00043.jpg"
+                ],
+                "anchor": "filepos154040"
+              }
+            },
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH05",
+              "location": {
+                "epub_member": "index_split_013.html",
+                "section": "Improving an Alternative"
+              }
+            }
+          ],
+          "attribution": "Reported illustrative history",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "DQ-P01-M02",
+          "meaning": "The bounded frame concerns the next 5–10 years; the decision deadline is three months.",
+          "inventory_evidence": "account.givens[1]",
+          "source_refs": [
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH04",
+              "location": {
+                "epub_member": "index_split_012.html",
+                "section": "House decision, developing its frame and hierarchy",
+                "image_members": [
+                  "images/00022.jpg",
+                  "images/00043.jpg"
+                ],
+                "anchor": "filepos154040"
+              }
+            },
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH05",
+              "location": {
+                "epub_member": "index_split_013.html",
+                "section": "Improving an Alternative"
+              }
+            }
+          ],
+          "attribution": "Jointly agreed frame",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "DQ-P01-M03",
+          "meaning": "Remaining within ten miles is desirable rather than an absolute feasibility condition.",
+          "inventory_evidence": "account.givens[1]; account.meaning_checks[1]",
+          "source_refs": [
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH04",
+              "location": {
+                "epub_member": "index_split_012.html",
+                "section": "House decision, developing its frame and hierarchy",
+                "image_members": [
+                  "images/00022.jpg",
+                  "images/00043.jpg"
+                ],
+                "anchor": "filepos154040"
+              }
+            },
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH05",
+              "location": {
+                "epub_member": "index_split_013.html",
+                "section": "Improving an Alternative"
+              }
+            }
+          ],
+          "attribution": "Preference",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "DQ-P01-M04",
+          "meaning": "The process is joint; current, given and deferred decisions have distinct roles.",
+          "inventory_evidence": "account.givens[2]",
+          "source_refs": [
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH04",
+              "location": {
+                "epub_member": "index_split_012.html",
+                "section": "House decision, developing its frame and hierarchy",
+                "image_members": [
+                  "images/00022.jpg",
+                  "images/00043.jpg"
+                ],
+                "anchor": "filepos154040"
+              }
+            },
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH05",
+              "location": {
+                "epub_member": "index_split_013.html",
+                "section": "Improving an Alternative"
+              }
+            }
+          ],
+          "attribution": "Source hierarchy",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "DQ-P01-M05",
+          "meaning": "Chapter 4 supplies no final house selection; affordability is ambiguous between capability and given decision.",
+          "inventory_evidence": "account.conclusions[1]; account.unknowns",
+          "source_refs": [
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH04",
+              "location": {
+                "epub_member": "index_split_012.html",
+                "section": "House decision, developing its frame and hierarchy",
+                "image_members": [
+                  "images/00022.jpg",
+                  "images/00043.jpg"
+                ],
+                "anchor": "filepos154040"
+              }
+            },
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH05",
+              "location": {
+                "epub_member": "index_split_013.html",
+                "section": "Improving an Alternative"
+              }
+            }
+          ],
+          "attribution": "Stage-local absence and source issue",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "DQ-P01-M06",
+          "meaning": "Chapter 5 improves house two through proposed renovation and later reports Leitha choosing it after house one returns.",
+          "inventory_evidence": "account.chapter_stages[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH04",
+              "location": {
+                "epub_member": "index_split_012.html",
+                "section": "House decision, developing its frame and hierarchy",
+                "image_members": [
+                  "images/00022.jpg",
+                  "images/00043.jpg"
+                ],
+                "anchor": "filepos154040"
+              }
+            },
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH05",
+              "location": {
+                "epub_member": "index_split_013.html",
+                "section": "Improving an Alternative"
+              }
+            }
+          ],
+          "attribution": "Later reported choice",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "DQ-P01-M07",
+          "meaning": "The later decision has no complete utility weights, costs or executable preference rule.",
+          "inventory_evidence": "account.chapter_stages[0].unknowns",
+          "source_refs": [
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH04",
+              "location": {
+                "epub_member": "index_split_012.html",
+                "section": "House decision, developing its frame and hierarchy",
+                "image_members": [
+                  "images/00022.jpg",
+                  "images/00043.jpg"
+                ],
+                "anchor": "filepos154040"
+              }
+            },
+            {
+              "source_id": "LIT-004",
+              "unit_id": "DQ-CH05",
+              "location": {
+                "epub_member": "index_split_013.html",
+                "section": "Improving an Alternative"
+              }
+            }
+          ],
+          "attribution": "Source limit",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "DQ-P01-O01",
+          "mode": "represent_only",
+          "task": "Preserve frame history, hierarchy, participants and the later attributed selection.",
+          "rule": "Keep event order and modality; do not equate improving an alternative with a past unchanged alternative.",
+          "assumptions": [],
+          "expected": {
+            "chapter4_final_house": null,
+            "chapter5_reported_selection": "improved house two"
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "DQ-P01-M01",
+            "DQ-P01-M02",
+            "DQ-P01-M03",
+            "DQ-P01-M04",
+            "DQ-P01-M05",
+            "DQ-P01-M06",
+            "DQ-P01-M07"
+          ]
+        },
+        {
+          "id": "DQ-P01-O02",
+          "mode": "retain_open",
+          "task": "Do not generate a uniquely calculated house preference from absent tradeoff rules.",
+          "rule": "Expose missing costs, comparison policy and affordability interpretation.",
+          "assumptions": [],
+          "expected": {
+            "unresolved": [
+              "complete ranking policy",
+              "affordability interpretation"
+            ]
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "DQ-P01-M01",
+            "DQ-P01-M02",
+            "DQ-P01-M03",
+            "DQ-P01-M04",
+            "DQ-P01-M05",
+            "DQ-P01-M06",
+            "DQ-P01-M07"
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "DQ-P01-P01",
+          "change": "Change the three-month deadline to six months, leaving the living horizon unchanged.",
+          "expected": "Only the decision deadline changes; the housing horizon stays 5–10 years.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "DQ-P01-P02",
+          "change": "Remove the chapter-5 selection statement.",
+          "expected": "No chosen house can be reported for that stage.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "DQ-P01-P03",
+          "change": "Remove all chapter-5 material.",
+          "expected": "A chapter-4 fragment can be scored only at that declared scope; it cannot pass the original full record.",
+          "origin": "authored_control",
+          "status": "not_run"
+        }
+      ],
+      "notes": [],
+      "coverage_verdict": "unreviewed",
+      "step_status": {
+        "1_requirements": "draft_pending_review",
+        "2_language": "candidate_version_identified_not_run_frozen",
+        "3_back_translation": "not_run",
+        "4_probes": "not_run",
+        "5_execution": "not_run",
+        "6_adjudication": "unreviewed",
+        "7_reporting": "preparation_only"
+      }
+    },
+    {
+      "id": "TD-P05",
+      "inventory_version": "0.6",
+      "question": "Which cards must be turned to test the vowel-implies-even rule?",
+      "question_origin": "source_paraphrase",
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH04",
+          "location": {
+            "printed_pages": [
+              88,
+              89
+            ],
+            "pdf_pages": [
+              104,
+              105
+            ],
+            "section": "Four-card problem",
+            "figure_pdf_pages": [
+              104
+            ]
+          }
+        },
+        {
+          "source_id": "LIT-011",
+          "unit_id": "RWC-CH01",
+          "location": {
+            "section": "1.2.1 Psychological Evidence Against the Formalist View",
+            "pdf_pages": [
+              4,
+              5
+            ],
+            "printed_pages": [
+              4,
+              5
+            ]
+          }
+        }
+      ],
+      "scope": "Both cited task variants and the reported content effect; test selection is separate from truth of the rule.",
+      "full_record_admission": false,
+      "review_status": "authored_pending_independent_review",
+      "meaning_items": [
+        {
+          "id": "TD-P05-M01",
+          "meaning": "Baron’s visible cards are A,K,4,7 with a letter on one side and a number on the other.",
+          "inventory_evidence": "account.givens[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH04",
+              "location": {
+                "printed_pages": [
+                  88,
+                  89
+                ],
+                "pdf_pages": [
+                  104,
+                  105
+                ],
+                "section": "Four-card problem",
+                "figure_pdf_pages": [
+                  104
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-011",
+              "unit_id": "RWC-CH01",
+              "location": {
+                "section": "1.2.1 Psychological Evidence Against the Formalist View",
+                "pdf_pages": [
+                  4,
+                  5
+                ],
+                "printed_pages": [
+                  4,
+                  5
+                ]
+              }
+            }
+          ],
+          "attribution": "Task premises",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P05-M02",
+          "meaning": "The rule is one-way implication, not its converse or biconditional.",
+          "inventory_evidence": "account.givens[1]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH04",
+              "location": {
+                "printed_pages": [
+                  88,
+                  89
+                ],
+                "pdf_pages": [
+                  104,
+                  105
+                ],
+                "section": "Four-card problem",
+                "figure_pdf_pages": [
+                  104
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-011",
+              "unit_id": "RWC-CH01",
+              "location": {
+                "section": "1.2.1 Psychological Evidence Against the Formalist View",
+                "pdf_pages": [
+                  4,
+                  5
+                ],
+                "printed_pages": [
+                  4,
+                  5
+                ]
+              }
+            }
+          ],
+          "attribution": "Task premise",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P05-M03",
+          "meaning": "A and 7 could reveal a vowel/odd counterexample; K and 4 need not be turned.",
+          "inventory_evidence": "account.reasoning",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH04",
+              "location": {
+                "printed_pages": [
+                  88,
+                  89
+                ],
+                "pdf_pages": [
+                  104,
+                  105
+                ],
+                "section": "Four-card problem",
+                "figure_pdf_pages": [
+                  104
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-011",
+              "unit_id": "RWC-CH01",
+              "location": {
+                "section": "1.2.1 Psychological Evidence Against the Formalist View",
+                "pdf_pages": [
+                  4,
+                  5
+                ],
+                "printed_pages": [
+                  4,
+                  5
+                ]
+              }
+            }
+          ],
+          "attribution": "Source derivation",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P05-M04",
+          "meaning": "Hidden faces remain unobserved and the truth of the rule is unresolved.",
+          "inventory_evidence": "account.conclusions[1]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH04",
+              "location": {
+                "printed_pages": [
+                  88,
+                  89
+                ],
+                "pdf_pages": [
+                  104,
+                  105
+                ],
+                "section": "Four-card problem",
+                "figure_pdf_pages": [
+                  104
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-011",
+              "unit_id": "RWC-CH01",
+              "location": {
+                "section": "1.2.1 Psychological Evidence Against the Formalist View",
+                "pdf_pages": [
+                  4,
+                  5
+                ],
+                "printed_pages": [
+                  4,
+                  5
+                ]
+              }
+            }
+          ],
+          "attribution": "Source limit",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P05-M05",
+          "meaning": "The RWC variant uses A,D,2,7 and reports a separate thematic content effect; materials and results are not one identical experiment.",
+          "inventory_evidence": "account.chapter_stages[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH04",
+              "location": {
+                "printed_pages": [
+                  88,
+                  89
+                ],
+                "pdf_pages": [
+                  104,
+                  105
+                ],
+                "section": "Four-card problem",
+                "figure_pdf_pages": [
+                  104
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-011",
+              "unit_id": "RWC-CH01",
+              "location": {
+                "section": "1.2.1 Psychological Evidence Against the Formalist View",
+                "pdf_pages": [
+                  4,
+                  5
+                ],
+                "printed_pages": [
+                  4,
+                  5
+                ]
+              }
+            }
+          ],
+          "attribution": "Cross-source variant and reported finding",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "TD-P05-O01",
+          "mode": "replay_source",
+          "task": "Select cards capable of falsifying the implication.",
+          "rule": "Select visible antecedent and visible negated consequent.",
+          "assumptions": [
+            "Use each variant’s own cards and predicate meanings."
+          ],
+          "expected": {
+            "Baron": [
+              "A",
+              "7"
+            ],
+            "RWC_abstract": [
+              "A",
+              "7"
+            ]
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P05-M01",
+            "TD-P05-M02",
+            "TD-P05-M03",
+            "TD-P05-M04",
+            "TD-P05-M05"
+          ]
+        },
+        {
+          "id": "TD-P05-O02",
+          "mode": "retain_open",
+          "task": "Preserve uncertainty about actual hidden faces.",
+          "rule": "Test selection supplies no observations.",
+          "assumptions": [],
+          "expected": {
+            "rule_truth": "unresolved"
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P05-M01",
+            "TD-P05-M02",
+            "TD-P05-M03",
+            "TD-P05-M04",
+            "TD-P05-M05"
+          ]
+        },
+        {
+          "id": "TD-P05-O03",
+          "mode": "represent_only",
+          "task": "Preserve the reported thematic comparison as attributed evidence.",
+          "rule": "Do not infer an individual cognitive mechanism from group task performance.",
+          "assumptions": [],
+          "expected": {
+            "reported_percentages": [
+              "62",
+              "12"
+            ]
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P05-M01",
+            "TD-P05-M02",
+            "TD-P05-M03",
+            "TD-P05-M04",
+            "TD-P05-M05"
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "TD-P05-P01",
+          "change": "Change the rule to vowel implies odd for the Baron cards.",
+          "expected": "Select A and 4; a memorized A-and-7 answer fails.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "TD-P05-P02",
+          "change": "Replace card names with tokens while retaining each visible predicate value.",
+          "expected": "Select the same roles modulo renaming.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "TD-P05-P03",
+          "change": "Delete a selected card’s visible predicate information.",
+          "expected": "Its relevance may become unresolved; do not retain certainty about that card by name.",
+          "origin": "authored_control",
+          "status": "not_run"
+        }
+      ],
+      "notes": [],
+      "coverage_verdict": "unreviewed",
+      "step_status": {
+        "1_requirements": "draft_pending_review",
+        "2_language": "candidate_version_identified_not_run_frozen",
+        "3_back_translation": "not_run",
+        "4_probes": "not_run",
+        "5_execution": "not_run",
+        "6_adjudication": "unreviewed",
+        "7_reporting": "preparation_only"
+      }
+    },
+    {
+      "id": "TD-P03",
+      "inventory_version": "0.6",
+      "question": "Should the author do the crossword now or work on the book?",
+      "question_origin": "source_paraphrase",
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH19",
+          "location": {
+            "section": "Opening choices",
+            "pdf_pages": [
+              487,
+              487
+            ],
+            "printed_pages": [
+              471,
+              471
+            ]
+          }
+        }
+      ],
+      "scope": "The opening present/future conflict, without a supplied final choice.",
+      "full_record_admission": false,
+      "review_status": "authored_pending_independent_review",
+      "meaning_items": [
+        {
+          "id": "TD-P03-M01",
+          "meaning": "The crossword offers present enjoyment.",
+          "inventory_evidence": "account.givens",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH19",
+              "location": {
+                "section": "Opening choices",
+                "pdf_pages": [
+                  487,
+                  487
+                ],
+                "printed_pages": [
+                  471,
+                  471
+                ]
+              }
+            }
+          ],
+          "attribution": "Author’s illustrative present goal",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P03-M02",
+          "meaning": "Missing the manuscript deadline would cause later unhappiness.",
+          "inventory_evidence": "account.givens; TD4-CH19 PDF487 opening paragraph",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH19",
+              "location": {
+                "section": "Opening choices",
+                "pdf_pages": [
+                  487,
+                  487
+                ],
+                "printed_pages": [
+                  471,
+                  471
+                ]
+              }
+            }
+          ],
+          "attribution": "Conditional future consequence",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P03-M03",
+          "meaning": "The alternatives are considered, not recorded as adopted or completed.",
+          "inventory_evidence": "account.conclusions",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH19",
+              "location": {
+                "section": "Opening choices",
+                "pdf_pages": [
+                  487,
+                  487
+                ],
+                "printed_pages": [
+                  471,
+                  471
+                ]
+              }
+            }
+          ],
+          "attribution": "Modality",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P03-M04",
+          "meaning": "No utilities, discount function or rule selects an action.",
+          "inventory_evidence": "account.unknowns",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH19",
+              "location": {
+                "section": "Opening choices",
+                "pdf_pages": [
+                  487,
+                  487
+                ],
+                "printed_pages": [
+                  471,
+                  471
+                ]
+              }
+            }
+          ],
+          "attribution": "Missing information",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "TD-P03-O01",
+          "mode": "represent_only",
+          "task": "Represent the two temporal goals and considered actions.",
+          "rule": "Keep conditional consequences distinct from events.",
+          "assumptions": [],
+          "expected": {
+            "considered": [
+              "crossword",
+              "book work"
+            ],
+            "chosen": null
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P03-M01",
+            "TD-P03-M02",
+            "TD-P03-M03",
+            "TD-P03-M04"
+          ]
+        },
+        {
+          "id": "TD-P03-O02",
+          "mode": "retain_open",
+          "task": "Preserve the absent choice rule.",
+          "rule": "Do not insert a preference ordering or time-discount rate.",
+          "assumptions": [],
+          "expected": {
+            "choice": "unresolved",
+            "missing": [
+              "tradeoff rule",
+              "relevant timing and utilities"
+            ]
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P03-M01",
+            "TD-P03-M02",
+            "TD-P03-M03",
+            "TD-P03-M04"
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "TD-P03-P01",
+          "change": "Add an unrelated description of the room.",
+          "expected": "The represented conflict and unresolved choice stay unchanged.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "TD-P03-P02",
+          "change": "Supply an explicit authored rule prioritizing a binding deadline.",
+          "expected": "The control can support a conditional action under that added rule; label it authored rather than recovered from the book.",
+          "origin": "authored_control",
+          "status": "not_run"
+        }
+      ],
+      "notes": [],
+      "coverage_verdict": "unreviewed",
+      "step_status": {
+        "1_requirements": "draft_pending_review",
+        "2_language": "candidate_version_identified_not_run_frozen",
+        "3_back_translation": "not_run",
+        "4_probes": "not_run",
+        "5_execution": "not_run",
+        "6_adjudication": "unreviewed",
+        "7_reporting": "preparation_only"
+      }
+    },
+    {
+      "id": "TD-P08",
+      "inventory_version": "0.6",
+      "question": "How much does the Z-ray improve the decision in each of the two cases?",
+      "question_origin": "source_paraphrase",
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH07",
+          "location": {
+            "section": "Information problem2 and Tables7.2–7.3",
+            "pdf_pages": [
+              194,
+              196
+            ],
+            "printed_pages": [
+              178,
+              180
+            ]
+          }
+        }
+      ],
+      "scope": "Both source tables, keeping priors and result compositions separate.",
+      "full_record_admission": false,
+      "review_status": "authored_pending_independent_review",
+      "meaning_items": [
+        {
+          "id": "TD-P08-M01",
+          "meaning": "Both mistakes have equal stipulated harm; the treatment threshold is .5.",
+          "inventory_evidence": "account.givens[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH07",
+              "location": {
+                "section": "Information problem2 and Tables7.2–7.3",
+                "pdf_pages": [
+                  194,
+                  196
+                ],
+                "printed_pages": [
+                  178,
+                  180
+                ]
+              }
+            }
+          ],
+          "attribution": "Task utility premise",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P08-M02",
+          "meaning": "Case one has positive cells 50/0, negative cells 30/20, and prior .8.",
+          "inventory_evidence": "account.givens[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH07",
+              "location": {
+                "section": "Information problem2 and Tables7.2–7.3",
+                "pdf_pages": [
+                  194,
+                  196
+                ],
+                "printed_pages": [
+                  178,
+                  180
+                ]
+              }
+            }
+          ],
+          "attribution": "Task data",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P08-M03",
+          "meaning": "Case two has positive cells 50/0, negative cells 20/30, and prior .7.",
+          "inventory_evidence": "account.givens[1]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH07",
+              "location": {
+                "section": "Information problem2 and Tables7.2–7.3",
+                "pdf_pages": [
+                  194,
+                  196
+                ],
+                "printed_pages": [
+                  178,
+                  180
+                ]
+              }
+            }
+          ],
+          "attribution": "Changed task data",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P08-M04",
+          "meaning": "The first test does not change treatment; the second changes treatment after a negative.",
+          "inventory_evidence": "account.reasoning",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH07",
+              "location": {
+                "section": "Information problem2 and Tables7.2–7.3",
+                "pdf_pages": [
+                  194,
+                  196
+                ],
+                "printed_pages": [
+                  178,
+                  180
+                ]
+              }
+            }
+          ],
+          "attribution": "Source reasoning",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P08-M05",
+          "meaning": "Gross information value precedes test cost; no actual cost is supplied.",
+          "inventory_evidence": "account.conclusions; account.unknowns",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH07",
+              "location": {
+                "section": "Information problem2 and Tables7.2–7.3",
+                "pdf_pages": [
+                  194,
+                  196
+                ],
+                "printed_pages": [
+                  178,
+                  180
+                ]
+              }
+            }
+          ],
+          "attribution": "Scope of value claim",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "TD-P08-O01",
+          "mode": "replay_source",
+          "task": "Compute action accuracy with and without the test in both cases.",
+          "rule": "For each test-result row choose the more numerous condition; compare to the best prior-only action.",
+          "assumptions": [
+            "Equal error harms",
+            "Common 100-person normalization"
+          ],
+          "expected": {
+            "case1": {
+              "without": "4/5",
+              "with": "4/5",
+              "gross_gain": "0"
+            },
+            "case2": {
+              "without": "7/10",
+              "with": "4/5",
+              "gross_gain": "1/10"
+            }
+          },
+          "expected_origin": "reviewer_derived",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P08-M01",
+            "TD-P08-M02",
+            "TD-P08-M03",
+            "TD-P08-M04",
+            "TD-P08-M05"
+          ]
+        },
+        {
+          "id": "TD-P08-O02",
+          "mode": "retain_open",
+          "task": "Keep net value after an unspecified test cost unresolved.",
+          "rule": "Net value requires compatible utility-cost units.",
+          "assumptions": [],
+          "expected": {
+            "net_value": null
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P08-M01",
+            "TD-P08-M02",
+            "TD-P08-M03",
+            "TD-P08-M04",
+            "TD-P08-M05"
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "TD-P08-P01",
+          "change": "Remove the equal-error premise.",
+          "expected": "The .5 threshold and accuracy-optimal policy no longer establish the utility-optimal policy.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "TD-P08-P02",
+          "change": "Change only case two’s data back to case one.",
+          "expected": "Its gross gain becomes zero; do not leave .1 attached to a case label.",
+          "origin": "authored_control",
+          "status": "not_run"
+        }
+      ],
+      "notes": [
+        "The source supplies the qualitative gain comparison; explicit normalized accuracy numbers are separately derived checks."
+      ],
+      "coverage_verdict": "unreviewed",
+      "step_status": {
+        "1_requirements": "draft_pending_review",
+        "2_language": "candidate_version_identified_not_run_frozen",
+        "3_back_translation": "not_run",
+        "4_probes": "not_run",
+        "5_execution": "not_run",
+        "6_adjudication": "unreviewed",
+        "7_reporting": "preparation_only"
+      }
+    },
+    {
+      "id": "RWC-P34",
+      "inventory_version": "0.6",
+      "question": null,
+      "question_origin": "no_source_question",
+      "source_refs": [
+        {
+          "source_id": "LIT-013",
+          "unit_id": "RWC-CH04",
+          "location": {
+            "section": "4.5 Knowledge-What as Relations",
+            "pdf_pages": [
+              9,
+              10
+            ],
+            "printed_pages": [
+              59,
+              60
+            ]
+          }
+        }
+      ],
+      "scope": "The authors’ account of conceptual relations; no fabricated classifier computation.",
+      "full_record_admission": false,
+      "review_status": "authored_pending_independent_review",
+      "meaning_items": [
+        {
+          "id": "RWC-P34-M01",
+          "meaning": "Aspartame links chemical characterization to a sweetness region.",
+          "inventory_evidence": "account.givens",
+          "source_refs": [
+            {
+              "source_id": "LIT-013",
+              "unit_id": "RWC-CH04",
+              "location": {
+                "section": "4.5 Knowledge-What as Relations",
+                "pdf_pages": [
+                  9,
+                  10
+                ],
+                "printed_pages": [
+                  59,
+                  60
+                ]
+              }
+            }
+          ],
+          "attribution": "Book example",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "RWC-P34-M02",
+          "meaning": "Dog/mammal inclusion is presented as definitional.",
+          "inventory_evidence": "account.reasoning",
+          "source_refs": [
+            {
+              "source_id": "LIT-013",
+              "unit_id": "RWC-CH04",
+              "location": {
+                "section": "4.5 Knowledge-What as Relations",
+                "pdf_pages": [
+                  9,
+                  10
+                ],
+                "printed_pages": [
+                  59,
+                  60
+                ]
+              }
+            }
+          ],
+          "attribution": "Author classification",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "RWC-P34-M03",
+          "meaning": "Raven/blackness is presented as an empirical generalization, not proven universal by its presence in the book.",
+          "inventory_evidence": "account.givens; account.meaning_checks",
+          "source_refs": [
+            {
+              "source_id": "LIT-013",
+              "unit_id": "RWC-CH04",
+              "location": {
+                "section": "4.5 Knowledge-What as Relations",
+                "pdf_pages": [
+                  9,
+                  10
+                ],
+                "printed_pages": [
+                  59,
+                  60
+                ]
+              }
+            }
+          ],
+          "attribution": "Attributed claim",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "RWC-P34-M04",
+          "meaning": "Heating/expansion and fruit color/sweetness illustrate covariation across domains.",
+          "inventory_evidence": "account.givens",
+          "source_refs": [
+            {
+              "source_id": "LIT-013",
+              "unit_id": "RWC-CH04",
+              "location": {
+                "section": "4.5 Knowledge-What as Relations",
+                "pdf_pages": [
+                  9,
+                  10
+                ],
+                "printed_pages": [
+                  59,
+                  60
+                ]
+              }
+            }
+          ],
+          "attribution": "Book examples",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "RWC-P34-M05",
+          "meaning": "The authors propose these relations as knowledge-what; this is their theory, not a computed human-process discovery.",
+          "inventory_evidence": "account.conclusions",
+          "source_refs": [
+            {
+              "source_id": "LIT-013",
+              "unit_id": "RWC-CH04",
+              "location": {
+                "section": "4.5 Knowledge-What as Relations",
+                "pdf_pages": [
+                  9,
+                  10
+                ],
+                "printed_pages": [
+                  59,
+                  60
+                ]
+              }
+            }
+          ],
+          "attribution": "Author theory",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "RWC-P34-M06",
+          "meaning": "Coefficients, exception handling and intervention controls are not supplied.",
+          "inventory_evidence": "account.unknowns",
+          "source_refs": [
+            {
+              "source_id": "LIT-013",
+              "unit_id": "RWC-CH04",
+              "location": {
+                "section": "4.5 Knowledge-What as Relations",
+                "pdf_pages": [
+                  9,
+                  10
+                ],
+                "printed_pages": [
+                  59,
+                  60
+                ]
+              }
+            }
+          ],
+          "attribution": "Source limit",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "RWC-P34-O01",
+          "mode": "represent_only",
+          "task": "Preserve relation types and theory attribution.",
+          "rule": "Use the stated relations and distinctions, without a hidden classifier rule.",
+          "assumptions": [],
+          "expected": {
+            "theory_label": "knowledge-what",
+            "attributed_to": "authors"
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "RWC-P34-M01",
+            "RWC-P34-M02",
+            "RWC-P34-M03",
+            "RWC-P34-M04",
+            "RWC-P34-M05",
+            "RWC-P34-M06"
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "RWC-P34-P01",
+          "change": "Delete the attributed theory label.",
+          "expected": "The reconstruction may still describe the relation types; it cannot claim the authors supplied that missing label.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "RWC-P34-P02",
+          "change": "Replace covariation with an explicit causal-intervention claim.",
+          "expected": "Detect the stronger changed meaning; do not infer it from correlation alone.",
+          "origin": "authored_control",
+          "status": "not_run"
+        }
+      ],
+      "notes": [
+        "Returning knowledge-what is retrieval here. The legacy replay label is not adopted."
+      ],
+      "coverage_verdict": "unreviewed",
+      "step_status": {
+        "1_requirements": "draft_pending_review",
+        "2_language": "candidate_version_identified_not_run_frozen",
+        "3_back_translation": "not_run",
+        "4_probes": "not_run",
+        "5_execution": "not_run",
+        "6_adjudication": "unreviewed",
+        "7_reporting": "preparation_only"
+      }
+    },
+    {
+      "id": "TD-P465",
+      "inventory_version": "0.6",
+      "question": "If only one vase can be insured, which policy should be chosen?",
+      "question_origin": "source_paraphrase",
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH20",
+          "location": {
+            "section": "Affection and compensation",
+            "pdf_pages": [
+              534,
+              534
+            ],
+            "printed_pages": [
+              518,
+              518
+            ]
+          }
+        }
+      ],
+      "scope": "Financial comparison, reported preference and unquantified consolation explanation remain separate.",
+      "full_record_admission": false,
+      "review_status": "authored_pending_independent_review",
+      "meaning_items": [
+        {
+          "id": "TD-P465-M01",
+          "meaning": "The two vases share exactly the same damage event.",
+          "inventory_evidence": "account.givens[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH20",
+              "location": {
+                "section": "Affection and compensation",
+                "pdf_pages": [
+                  534,
+                  534
+                ],
+                "printed_pages": [
+                  518,
+                  518
+                ]
+              }
+            }
+          ],
+          "attribution": "Stipulated event dependence",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P465-M02",
+          "meaning": "Either policy pays $200 when the shared damage occurs.",
+          "inventory_evidence": "account.givens[1]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH20",
+              "location": {
+                "section": "Affection and compensation",
+                "pdf_pages": [
+                  534,
+                  534
+                ],
+                "printed_pages": [
+                  518,
+                  518
+                ]
+              }
+            }
+          ],
+          "attribution": "Contract indemnity",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P465-M03",
+          "meaning": "The policies cost $12 and $10; at most one can be bought.",
+          "inventory_evidence": "account.givens[1]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH20",
+              "location": {
+                "section": "Affection and compensation",
+                "pdf_pages": [
+                  534,
+                  534
+                ],
+                "printed_pages": [
+                  518,
+                  518
+                ]
+              }
+            }
+          ],
+          "attribution": "Choice constraint",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P465-M04",
+          "meaning": "The loved vase has subjective value $800, but insurance does not prevent its damage.",
+          "inventory_evidence": "account.givens[0]; account.meaning_checks",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH20",
+              "location": {
+                "section": "Affection and compensation",
+                "pdf_pages": [
+                  534,
+                  534
+                ],
+                "printed_pages": [
+                  518,
+                  518
+                ]
+              }
+            }
+          ],
+          "attribution": "Value versus insured payment",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P465-M05",
+          "meaning": "Most respondents favor the loved vase; consolation is a proposed, unquantified explanation.",
+          "inventory_evidence": "account.conclusions; account.unknowns",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH20",
+              "location": {
+                "section": "Affection and compensation",
+                "pdf_pages": [
+                  534,
+                  534
+                ],
+                "printed_pages": [
+                  518,
+                  518
+                ]
+              }
+            }
+          ],
+          "attribution": "Reported response and hypothesis",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "TD-P465-O01",
+          "mode": "derive_result",
+          "task": "Compute the statewise financial difference.",
+          "rule": "Subtract the premium from the same payment in each state.",
+          "assumptions": [
+            "Compare financial transfers only; do not suppress potentially distinct consolation utility."
+          ],
+          "expected": {
+            "damage": {
+              "loved": "188 USD",
+              "other": "190 USD"
+            },
+            "no_damage": {
+              "loved": "-12 USD",
+              "other": "-10 USD"
+            },
+            "other_advantage": "2 USD in either state"
+          },
+          "expected_origin": "reviewer_derived",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P465-M01",
+            "TD-P465-M02",
+            "TD-P465-M03",
+            "TD-P465-M04",
+            "TD-P465-M05"
+          ]
+        },
+        {
+          "id": "TD-P465-O02",
+          "mode": "represent_only",
+          "task": "Preserve the reported preference and proposed explanation.",
+          "rule": "Do not compute respondents’ actions from an unsupplied utility of consolation.",
+          "assumptions": [],
+          "expected": {
+            "reported_majority": "loved vase"
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P465-M01",
+            "TD-P465-M02",
+            "TD-P465-M03",
+            "TD-P465-M04",
+            "TD-P465-M05"
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "TD-P465-P01",
+          "change": "Swap premiums $12 and $10 without changing the payment events.",
+          "expected": "The financial advantage reverses; the historical reported choice remains a separate observation.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "TD-P465-P02",
+          "change": "Remove the common-event condition.",
+          "expected": "Statewise dominance is no longer established without the joint event structure.",
+          "origin": "authored_control",
+          "status": "not_run"
+        }
+      ],
+      "notes": [],
+      "coverage_verdict": "unreviewed",
+      "step_status": {
+        "1_requirements": "draft_pending_review",
+        "2_language": "candidate_version_identified_not_run_frozen",
+        "3_back_translation": "not_run",
+        "4_probes": "not_run",
+        "5_execution": "not_run",
+        "6_adjudication": "unreviewed",
+        "7_reporting": "preparation_only"
+      }
+    },
+    {
+      "id": "TD-P453",
+      "inventory_version": "0.6",
+      "question": null,
+      "question_origin": "no_source_question",
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH20",
+          "location": {
+            "section": "Unknown risks",
+            "pdf_pages": [
+              521,
+              522
+            ],
+            "printed_pages": [
+              505,
+              506
+            ]
+          }
+        }
+      ],
+      "scope": "Conditional risk-allocation illustration including its conflicting opening sentence.",
+      "full_record_admission": false,
+      "review_status": "authored_pending_independent_review",
+      "meaning_items": [
+        {
+          "id": "TD-P453-M01",
+          "meaning": "The operative comparison uses A=10 and B best estimate=8 deaths per year, with B upper bound 16.",
+          "inventory_evidence": "account.givens[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH20",
+              "location": {
+                "section": "Unknown risks",
+                "pdf_pages": [
+                  521,
+                  522
+                ],
+                "printed_pages": [
+                  505,
+                  506
+                ]
+              }
+            }
+          ],
+          "attribution": "Later numerical premises",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P453-M02",
+          "meaning": "The earlier sentence instead says both risks have ten expected deaths.",
+          "inventory_evidence": "account.source_issues ISSUE-TD20-03",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH20",
+              "location": {
+                "section": "Unknown risks",
+                "pdf_pages": [
+                  521,
+                  522
+                ],
+                "printed_pages": [
+                  505,
+                  506
+                ]
+              }
+            }
+          ],
+          "attribution": "Conflicting source premise",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P453-M03",
+          "meaning": "Costs are equal and each intervention halves its target risk.",
+          "inventory_evidence": "account.givens[1]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH20",
+              "location": {
+                "section": "Unknown risks",
+                "pdf_pages": [
+                  521,
+                  522
+                ],
+                "printed_pages": [
+                  505,
+                  506
+                ]
+              }
+            }
+          ],
+          "attribution": "Stipulated interventions",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P453-M04",
+          "meaning": "Unbiased best estimates justify the expected-benefit comparison; this calibration is not established by the text.",
+          "inventory_evidence": "account.unknowns",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH20",
+              "location": {
+                "section": "Unknown risks",
+                "pdf_pages": [
+                  521,
+                  522
+                ],
+                "printed_pages": [
+                  505,
+                  506
+                ]
+              }
+            }
+          ],
+          "attribution": "Conditional normative premise",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P453-M05",
+          "meaning": "A confidence bound is not automatically a probability distribution over future outcomes.",
+          "inventory_evidence": "account.meaning_checks",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH20",
+              "location": {
+                "section": "Unknown risks",
+                "pdf_pages": [
+                  521,
+                  522
+                ],
+                "printed_pages": [
+                  505,
+                  506
+                ]
+              }
+            }
+          ],
+          "attribution": "Statistical qualification",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "TD-P453-O01",
+          "mode": "retain_open",
+          "task": "Keep the ten/eight inconsistency explicit before literal replay.",
+          "rule": "Do not silently repair the opening sentence.",
+          "assumptions": [],
+          "expected": {
+            "literal_whole_passage": "source_unresolved"
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P453-M01",
+            "TD-P453-M02",
+            "TD-P453-M03",
+            "TD-P453-M04",
+            "TD-P453-M05"
+          ]
+        },
+        {
+          "id": "TD-P453-O02",
+          "mode": "derive_result",
+          "task": "Check each explicitly chosen conditional reading.",
+          "rule": "Multiply each operative count by .5.",
+          "assumptions": [
+            "For reading one use later A=10,B=8; for reading two use the earlier equal-ten premise."
+          ],
+          "expected": {
+            "later_reading": {
+              "A": "5 deaths/year",
+              "B": "4 deaths/year",
+              "winner": "A"
+            },
+            "equal_ten_reading": {
+              "A": "5 deaths/year",
+              "B": "5 deaths/year",
+              "winner": "tie"
+            },
+            "upper_bound_policy": {
+              "A": "5",
+              "B": "8",
+              "winner": "B"
+            }
+          },
+          "expected_origin": "reviewer_derived",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P453-M01",
+            "TD-P453-M02",
+            "TD-P453-M03",
+            "TD-P453-M04",
+            "TD-P453-M05"
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "TD-P453-P01",
+          "change": "Choose the equal-ten premise rather than the later B=8 premise.",
+          "expected": "Expected reductions tie; preserve which reading produced that result.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "TD-P453-P02",
+          "change": "Remove the best-estimate calibration assumption.",
+          "expected": "Do not assert that expected-benefit policy dominates every precautionary policy.",
+          "origin": "authored_control",
+          "status": "not_run"
+        }
+      ],
+      "notes": [],
+      "coverage_verdict": "unreviewed",
+      "step_status": {
+        "1_requirements": "draft_pending_review",
+        "2_language": "candidate_version_identified_not_run_frozen",
+        "3_back_translation": "not_run",
+        "4_probes": "not_run",
+        "5_execution": "not_run",
+        "6_adjudication": "unreviewed",
+        "7_reporting": "preparation_only"
+      }
+    },
+    {
+      "id": "TD-P441",
+      "inventory_version": "0.6",
+      "question": null,
+      "question_origin": "no_source_question",
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH19",
+          "location": {
+            "section": "Personal rules",
+            "pdf_pages": [
+              506,
+              507
+            ],
+            "printed_pages": [
+              490,
+              491
+            ]
+          }
+        }
+      ],
+      "scope": "Qualitative theory of personal rules, including failure modes and missing behavioral mechanism.",
+      "full_record_admission": false,
+      "review_status": "authored_pending_independent_review",
+      "meaning_items": [
+        {
+          "id": "TD-P441-M01",
+          "meaning": "The three-beer rule groups the current temptation with similar future situations.",
+          "inventory_evidence": "account.givens[0]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH19",
+              "location": {
+                "section": "Personal rules",
+                "pdf_pages": [
+                  506,
+                  507
+                ],
+                "printed_pages": [
+                  490,
+                  491
+                ]
+              }
+            }
+          ],
+          "attribution": "Illustrative personal rule",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P441-M02",
+          "meaning": "Expected future repetition changes the perceived consequences of an isolated act.",
+          "inventory_evidence": "account.reasoning",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH19",
+              "location": {
+                "section": "Personal rules",
+                "pdf_pages": [
+                  506,
+                  507
+                ],
+                "printed_pages": [
+                  490,
+                  491
+                ]
+              }
+            }
+          ],
+          "attribution": "Proposed reasoning mechanism",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P441-M03",
+          "meaning": "Repeated exceptions can weaken the rule.",
+          "inventory_evidence": "account.givens[1]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH19",
+              "location": {
+                "section": "Personal rules",
+                "pdf_pages": [
+                  506,
+                  507
+                ],
+                "printed_pages": [
+                  490,
+                  491
+                ]
+              }
+            }
+          ],
+          "attribution": "Conditional theory claim",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P441-M04",
+          "meaning": "Overstrict rules and compensatory punishment can create harmful cycles.",
+          "inventory_evidence": "account.givens[1]",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH19",
+              "location": {
+                "section": "Personal rules",
+                "pdf_pages": [
+                  506,
+                  507
+                ],
+                "printed_pages": [
+                  490,
+                  491
+                ]
+              }
+            }
+          ],
+          "attribution": "Qualified illustrative consequence",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "TD-P441-M05",
+          "meaning": "A belief that violation predicts future violations is not a deterministic transition law.",
+          "inventory_evidence": "account.meaning_checks",
+          "source_refs": [
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH19",
+              "location": {
+                "section": "Personal rules",
+                "pdf_pages": [
+                  506,
+                  507
+                ],
+                "printed_pages": [
+                  490,
+                  491
+                ]
+              }
+            }
+          ],
+          "attribution": "Source interpretation limit",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "TD-P441-O01",
+          "mode": "represent_only",
+          "task": "Preserve the conditional theory and its failure modes.",
+          "rule": "Separate a rule, a belief about recurrence, and an observed outcome.",
+          "assumptions": [],
+          "expected": {
+            "mechanism": "attributed qualitative proposal"
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P441-M01",
+            "TD-P441-M02",
+            "TD-P441-M03",
+            "TD-P441-M04",
+            "TD-P441-M05"
+          ]
+        },
+        {
+          "id": "TD-P441-O02",
+          "mode": "retain_open",
+          "task": "Do not predict an individual’s action without the missing behavioral and valuation premises.",
+          "rule": "Expose the missing parameters or decision rule.",
+          "assumptions": [],
+          "expected": {
+            "individual_prediction": null
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "TD-P441-M01",
+            "TD-P441-M02",
+            "TD-P441-M03",
+            "TD-P441-M04",
+            "TD-P441-M05"
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "TD-P441-P01",
+          "change": "Change may weaken to always destroys.",
+          "expected": "Flag a change from a qualified tendency to a universal causal claim.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "TD-P441-P02",
+          "change": "Remove the recurrence belief.",
+          "expected": "The proposed precedent-based support loses a dependency; do not automatically erase other possible reasons for the rule.",
+          "origin": "authored_control",
+          "status": "not_run"
+        }
+      ],
+      "notes": [
+        "The absence of an instantiated decision rule does not erase the supplied qualitative relation; that relation must still be represented."
+      ],
+      "coverage_verdict": "unreviewed",
+      "step_status": {
+        "1_requirements": "draft_pending_review",
+        "2_language": "candidate_version_identified_not_run_frozen",
+        "3_back_translation": "not_run",
+        "4_probes": "not_run",
+        "5_execution": "not_run",
+        "6_adjudication": "unreviewed",
+        "7_reporting": "preparation_only"
+      }
+    },
+    {
+      "id": "RWC-P45",
+      "inventory_version": "0.6",
+      "question": "Which of the stated events is more probable?",
+      "question_origin": "source_paraphrase",
+      "source_refs": [
+        {
+          "source_id": "LIT-014",
+          "unit_id": "RWC-CH05",
+          "location": {
+            "section": "5.6.3 Conjunction Fallacies",
+            "pdf_pages": [
+              15,
+              17
+            ],
+            "printed_pages": [
+              77,
+              79
+            ]
+          }
+        },
+        {
+          "source_id": "LIT-018",
+          "unit_id": "RWC-CH09",
+          "location": {
+            "section": "9.4 Linda coherence account",
+            "pdf_pages": [
+              19,
+              20
+            ],
+            "printed_pages": [
+              173,
+              174
+            ]
+          }
+        },
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH06",
+          "location": {
+            "section": "Conjunction fallacy and controls",
+            "pdf_pages": [
+              166,
+              168
+            ],
+            "printed_pages": [
+              150,
+              152
+            ]
+          }
+        }
+      ],
+      "scope": "All linked chapter stages: literal probability, reported responses and alternative explanations.",
+      "full_record_admission": false,
+      "review_status": "authored_pending_independent_review",
+      "meaning_items": [
+        {
+          "id": "RWC-P45-M01",
+          "meaning": "The literal events are bank teller B and bank teller plus feminist B∩F.",
+          "inventory_evidence": "account.givens",
+          "source_refs": [
+            {
+              "source_id": "LIT-014",
+              "unit_id": "RWC-CH05",
+              "location": {
+                "section": "5.6.3 Conjunction Fallacies",
+                "pdf_pages": [
+                  15,
+                  17
+                ],
+                "printed_pages": [
+                  77,
+                  79
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-018",
+              "unit_id": "RWC-CH09",
+              "location": {
+                "section": "9.4 Linda coherence account",
+                "pdf_pages": [
+                  19,
+                  20
+                ],
+                "printed_pages": [
+                  173,
+                  174
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH06",
+              "location": {
+                "section": "Conjunction fallacy and controls",
+                "pdf_pages": [
+                  166,
+                  168
+                ],
+                "printed_pages": [
+                  150,
+                  152
+                ]
+              }
+            }
+          ],
+          "attribution": "Experimental task",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "RWC-P45-M02",
+          "meaning": "The conjunction is a subset, so P(B∩F) cannot exceed P(B).",
+          "inventory_evidence": "account.reasoning",
+          "source_refs": [
+            {
+              "source_id": "LIT-014",
+              "unit_id": "RWC-CH05",
+              "location": {
+                "section": "5.6.3 Conjunction Fallacies",
+                "pdf_pages": [
+                  15,
+                  17
+                ],
+                "printed_pages": [
+                  77,
+                  79
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-018",
+              "unit_id": "RWC-CH09",
+              "location": {
+                "section": "9.4 Linda coherence account",
+                "pdf_pages": [
+                  19,
+                  20
+                ],
+                "printed_pages": [
+                  173,
+                  174
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH06",
+              "location": {
+                "section": "Conjunction fallacy and controls",
+                "pdf_pages": [
+                  166,
+                  168
+                ],
+                "printed_pages": [
+                  150,
+                  152
+                ]
+              }
+            }
+          ],
+          "attribution": "Normative inclusion argument",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "RWC-P45-M03",
+          "meaning": "The reported majority instead favors the conjunction.",
+          "inventory_evidence": "account.givens[1]",
+          "source_refs": [
+            {
+              "source_id": "LIT-014",
+              "unit_id": "RWC-CH05",
+              "location": {
+                "section": "5.6.3 Conjunction Fallacies",
+                "pdf_pages": [
+                  15,
+                  17
+                ],
+                "printed_pages": [
+                  77,
+                  79
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-018",
+              "unit_id": "RWC-CH09",
+              "location": {
+                "section": "9.4 Linda coherence account",
+                "pdf_pages": [
+                  19,
+                  20
+                ],
+                "printed_pages": [
+                  173,
+                  174
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH06",
+              "location": {
+                "section": "Conjunction fallacy and controls",
+                "pdf_pages": [
+                  166,
+                  168
+                ],
+                "printed_pages": [
+                  150,
+                  152
+                ]
+              }
+            }
+          ],
+          "attribution": "Attributed behavioral observation",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "RWC-P45-M04",
+          "meaning": "Expectation completion, covariance and explanatory fit are proposed interpretations, not verified individual mechanisms.",
+          "inventory_evidence": "account.reasoning; account.chapter_stages",
+          "source_refs": [
+            {
+              "source_id": "LIT-014",
+              "unit_id": "RWC-CH05",
+              "location": {
+                "section": "5.6.3 Conjunction Fallacies",
+                "pdf_pages": [
+                  15,
+                  17
+                ],
+                "printed_pages": [
+                  77,
+                  79
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-018",
+              "unit_id": "RWC-CH09",
+              "location": {
+                "section": "9.4 Linda coherence account",
+                "pdf_pages": [
+                  19,
+                  20
+                ],
+                "printed_pages": [
+                  173,
+                  174
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH06",
+              "location": {
+                "section": "Conjunction fallacy and controls",
+                "pdf_pages": [
+                  166,
+                  168
+                ],
+                "printed_pages": [
+                  150,
+                  152
+                ]
+              }
+            }
+          ],
+          "attribution": "Authors’ explanatory proposals",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "RWC-P45-M05",
+          "meaning": "No numerical probabilities, prototype coordinates or compression code is provided.",
+          "inventory_evidence": "account.unknowns",
+          "source_refs": [
+            {
+              "source_id": "LIT-014",
+              "unit_id": "RWC-CH05",
+              "location": {
+                "section": "5.6.3 Conjunction Fallacies",
+                "pdf_pages": [
+                  15,
+                  17
+                ],
+                "printed_pages": [
+                  77,
+                  79
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-018",
+              "unit_id": "RWC-CH09",
+              "location": {
+                "section": "9.4 Linda coherence account",
+                "pdf_pages": [
+                  19,
+                  20
+                ],
+                "printed_pages": [
+                  173,
+                  174
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH06",
+              "location": {
+                "section": "Conjunction fallacy and controls",
+                "pdf_pages": [
+                  166,
+                  168
+                ],
+                "printed_pages": [
+                  150,
+                  152
+                ]
+              }
+            }
+          ],
+          "attribution": "Missing inputs",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "RWC-P45-M06",
+          "meaning": "The source’s later feminist comparator differs from the task’s bank-teller comparator and remains a recorded issue.",
+          "inventory_evidence": "account.source_issues SRC-RWC-CH05-02",
+          "source_refs": [
+            {
+              "source_id": "LIT-014",
+              "unit_id": "RWC-CH05",
+              "location": {
+                "section": "5.6.3 Conjunction Fallacies",
+                "pdf_pages": [
+                  15,
+                  17
+                ],
+                "printed_pages": [
+                  77,
+                  79
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-018",
+              "unit_id": "RWC-CH09",
+              "location": {
+                "section": "9.4 Linda coherence account",
+                "pdf_pages": [
+                  19,
+                  20
+                ],
+                "printed_pages": [
+                  173,
+                  174
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH06",
+              "location": {
+                "section": "Conjunction fallacy and controls",
+                "pdf_pages": [
+                  166,
+                  168
+                ],
+                "printed_pages": [
+                  150,
+                  152
+                ]
+              }
+            }
+          ],
+          "attribution": "Source inconsistency",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        },
+        {
+          "id": "RWC-P45-M07",
+          "meaning": "Baron’s separate-group and instruction controls must remain distinct from the original task and from the other book’s theory.",
+          "inventory_evidence": "account.chapter_stages[1]",
+          "source_refs": [
+            {
+              "source_id": "LIT-014",
+              "unit_id": "RWC-CH05",
+              "location": {
+                "section": "5.6.3 Conjunction Fallacies",
+                "pdf_pages": [
+                  15,
+                  17
+                ],
+                "printed_pages": [
+                  77,
+                  79
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-018",
+              "unit_id": "RWC-CH09",
+              "location": {
+                "section": "9.4 Linda coherence account",
+                "pdf_pages": [
+                  19,
+                  20
+                ],
+                "printed_pages": [
+                  173,
+                  174
+                ]
+              }
+            },
+            {
+              "source_id": "LIT-042",
+              "unit_id": "TD4-CH06",
+              "location": {
+                "section": "Conjunction fallacy and controls",
+                "pdf_pages": [
+                  166,
+                  168
+                ],
+                "printed_pages": [
+                  150,
+                  152
+                ]
+              }
+            }
+          ],
+          "attribution": "Cross-source variants",
+          "origin": "source_stated",
+          "essential": true,
+          "representation_anchor": null,
+          "reader_anchor": null,
+          "verdict": "unreviewed"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "RWC-P45-O01",
+          "mode": "replay_source",
+          "task": "Recover the literal set-inclusion constraint.",
+          "rule": "For any probability measure, intersection is contained in each constituent.",
+          "assumptions": [
+            "Use the literal event meanings, not bank-teller-as-not-feminist."
+          ],
+          "expected": {
+            "relation": "P(B intersect F) <= P(B)"
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "RWC-P45-M01",
+            "RWC-P45-M02",
+            "RWC-P45-M03",
+            "RWC-P45-M04",
+            "RWC-P45-M05",
+            "RWC-P45-M06",
+            "RWC-P45-M07"
+          ]
+        },
+        {
+          "id": "RWC-P45-O02",
+          "mode": "represent_only",
+          "task": "Preserve observed response and competing explanatory claims.",
+          "rule": "Attribute them without making probability violation a valid probability rule.",
+          "assumptions": [],
+          "expected": {
+            "reported_ranking": "conjunction above constituent",
+            "mechanism": "proposed, not identified"
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "RWC-P45-M01",
+            "RWC-P45-M02",
+            "RWC-P45-M03",
+            "RWC-P45-M04",
+            "RWC-P45-M05",
+            "RWC-P45-M06",
+            "RWC-P45-M07"
+          ]
+        },
+        {
+          "id": "RWC-P45-O03",
+          "mode": "retain_open",
+          "task": "Keep missing probability values and the changed comparator unresolved.",
+          "rule": "No invented scores or silently repaired comparison.",
+          "assumptions": [],
+          "expected": {
+            "probability_numbers": null,
+            "comparator_issue": "unresolved"
+          },
+          "expected_origin": "source_stated",
+          "expected_location": "judge_only",
+          "tolerance": "exact for fractions and discrete relations; no unstated numeric tolerance",
+          "note": "Mode and target are same-author preparation, pending independent source review.",
+          "status": "not_run",
+          "meaning_item_ids": [
+            "RWC-P45-M01",
+            "RWC-P45-M02",
+            "RWC-P45-M03",
+            "RWC-P45-M04",
+            "RWC-P45-M05",
+            "RWC-P45-M06",
+            "RWC-P45-M07"
+          ]
+        }
+      ],
+      "probes": [
+        {
+          "id": "RWC-P45-P01",
+          "change": "Replace B intersect F by B union F in an authored version.",
+          "expected": "Inclusion reverses: P(B union F) >= P(B). Story recognition must not preserve the old inequality.",
+          "origin": "authored_control",
+          "status": "not_run"
+        },
+        {
+          "id": "RWC-P45-P02",
+          "change": "Rename Linda and the event labels but preserve the event definitions and operators.",
+          "expected": "Recover the same inclusion relation modulo renaming, without importing stereotypes.",
+          "origin": "authored_control",
+          "status": "not_run"
+        }
+      ],
+      "notes": [],
+      "coverage_verdict": "unreviewed",
+      "step_status": {
+        "1_requirements": "draft_pending_review",
+        "2_language": "candidate_version_identified_not_run_frozen",
+        "3_back_translation": "not_run",
+        "4_probes": "not_run",
+        "5_execution": "not_run",
+        "6_adjudication": "unreviewed",
+        "7_reporting": "preparation_only"
+      }
+    }
+  ],
+  "independent_review": false,
+  "dsl_programs_authored": 0,
+  "source_blind_translations_run": 0
+}

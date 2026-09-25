@@ -1,0 +1,2113 @@
+{
+  "inventory_version": "0.1",
+  "status": "working_draft",
+  "foundation_version": "1.0",
+  "source_scope_version": "local-literature-v1",
+  "date": "2026-09-22",
+  "source_files": [
+    {
+      "id": "LIT-001",
+      "path": "learning/reference/.ipynb_checkpoints/A foundation model to predict and capture human cognition-checkpoint.pdf",
+      "sha256": "5428a577578b46b384cf24bac38925337b381134b50186ac2388513eeb7beede",
+      "bytes": 7639742,
+      "format": "pdf",
+      "available_extent": "Local PDF document; this snapshot adds no claim of complete reading.",
+      "identical_copy_of": "LIT-002",
+      "unit_ids": [
+        "COGNITION-PAPER"
+      ]
+    },
+    {
+      "id": "LIT-002",
+      "path": "learning/reference/A foundation model to predict and capture human cognition.pdf",
+      "sha256": "5428a577578b46b384cf24bac38925337b381134b50186ac2388513eeb7beede",
+      "bytes": 7639742,
+      "format": "pdf",
+      "available_extent": "Local PDF document; this snapshot adds no claim of complete reading.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "COGNITION-PAPER"
+      ]
+    },
+    {
+      "id": "LIT-003",
+      "path": "learning/reference/Concept operations/Bechberger-Kuehnberger-2018.pdf",
+      "sha256": "28544dead5069b74d52113fa090f46b5f7286bec0342b34afe44f01837a2a504",
+      "bytes": 799102,
+      "format": "pdf",
+      "available_extent": "Local PDF document; this snapshot adds no claim of complete reading.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "CO-PAPER"
+      ]
+    },
+    {
+      "id": "LIT-004",
+      "path": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+      "sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+      "bytes": 2431489,
+      "format": "epub",
+      "available_extent": "Local complete book EPUB.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "DQ-CH01",
+        "DQ-CH02",
+        "DQ-CH03",
+        "DQ-CH04",
+        "DQ-CH05",
+        "DQ-CH06",
+        "DQ-CH07",
+        "DQ-CH08",
+        "DQ-CH09",
+        "DQ-CH10",
+        "DQ-CH11",
+        "DQ-CH12",
+        "DQ-CH13",
+        "DQ-CH14",
+        "DQ-CH15",
+        "DQ-CH16",
+        "DQ-OTHER"
+      ]
+    },
+    {
+      "id": "LIT-005",
+      "path": "learning/reference/Decision Quality/Decision_Quality_Fundamentals_Booklet.pdf",
+      "sha256": "b76d1f3716f150b43b34fe16c7b1cf13b93e137e06b5287255f7472fc6aefe5b",
+      "bytes": 2441979,
+      "format": "pdf",
+      "available_extent": "Local PDF document; this snapshot adds no claim of complete reading.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "DQF-COPY-A"
+      ]
+    },
+    {
+      "id": "LIT-006",
+      "path": "learning/reference/Decision Quality/sources/audiobook-companion.pdf",
+      "sha256": "34f8302c2a98a728b39ec3e0e48a84b30f8fd707eff2b4ea0ef7c99da480f0a7",
+      "bytes": 3289665,
+      "format": "pdf",
+      "available_extent": "Local companion document; not the complete book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "DQ-COMPANION"
+      ]
+    },
+    {
+      "id": "LIT-007",
+      "path": "learning/reference/Decision Quality/sources/chapter-01-excerpt.pdf",
+      "sha256": "1d2a4302a575cb3b18019d6fff84e96da2acd9c63cb7f86af8780dd960978f8d",
+      "bytes": 59775,
+      "format": "pdf",
+      "available_extent": "Local chapter excerpt.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "DQ-EXCERPT"
+      ]
+    },
+    {
+      "id": "LIT-008",
+      "path": "learning/reference/Decision Quality/sources/closing-the-decision-quality-gap.pdf",
+      "sha256": "a299c2bafd098c56e7157cb2a051fa028161122e42d8e554ef17986fde07026d",
+      "bytes": 492789,
+      "format": "pdf",
+      "available_extent": "Local PDF document; this snapshot adds no claim of complete reading.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "DQ-GAP"
+      ]
+    },
+    {
+      "id": "LIT-009",
+      "path": "learning/reference/Decision Quality/the-fundamentals-of-making-good-decisions.pdf",
+      "sha256": "7baf9ff1954dee491e601dcee8f1513c2e11fa905ddb178c8ba43521a3ff084d",
+      "bytes": 1066474,
+      "format": "pdf",
+      "available_extent": "Local PDF document; this snapshot adds no claim of complete reading.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "DQF-COPY-B"
+      ]
+    },
+    {
+      "id": "LIT-010",
+      "path": "learning/reference/Reasoning with Concepts/Conceptual Spaces as a Framework.pdf",
+      "sha256": "2173dff38ffdb265477d23cb00d807bfcedef8cde0f39c226e503ee6bd1c0a26",
+      "bytes": 504265,
+      "format": "pdf",
+      "available_extent": "Locally supplied chapter PDF; consult the book source manifest for chapter identity.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "RWC-CH02"
+      ]
+    },
+    {
+      "id": "LIT-011",
+      "path": "learning/reference/Reasoning with Concepts/c000400_9780262053419.pdf",
+      "sha256": "76100fafc1a956ce1efaaad7c58b1ad4c2c1c1c28654f171d66857efa3c73047",
+      "bytes": 328115,
+      "format": "pdf",
+      "available_extent": "Locally supplied chapter PDF; consult the book source manifest for chapter identity.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "RWC-CH01"
+      ]
+    },
+    {
+      "id": "LIT-012",
+      "path": "learning/reference/Reasoning with Concepts/c002200_9780262053419.pdf",
+      "sha256": "51885b2855212467e0dc921019ad15365c7766d5f29b041be27753b489503ba7",
+      "bytes": 388792,
+      "format": "pdf",
+      "available_extent": "Locally supplied chapter PDF; consult the book source manifest for chapter identity.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "RWC-CH03"
+      ]
+    },
+    {
+      "id": "LIT-013",
+      "path": "learning/reference/Reasoning with Concepts/c002600_9780262053419.pdf",
+      "sha256": "a05e33f1d233ef53ab9a7d920402da87eff0440ef8f6f02224f82617757295f5",
+      "bytes": 340129,
+      "format": "pdf",
+      "available_extent": "Locally supplied chapter PDF; consult the book source manifest for chapter identity.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "RWC-CH04"
+      ]
+    },
+    {
+      "id": "LIT-014",
+      "path": "learning/reference/Reasoning with Concepts/c003300_9780262053419.pdf",
+      "sha256": "f614737dcfed70125e24731b0e444e398d0410fb36ebc15b612fbdb3d7f93ee9",
+      "bytes": 436171,
+      "format": "pdf",
+      "available_extent": "Locally supplied chapter PDF; consult the book source manifest for chapter identity.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "RWC-CH05"
+      ]
+    },
+    {
+      "id": "LIT-015",
+      "path": "learning/reference/Reasoning with Concepts/c004300_9780262053419.pdf",
+      "sha256": "4741d9f7db0fe79470c0e06423ac94db22e7a87ca9575ab7bea9001f55720e51",
+      "bytes": 375194,
+      "format": "pdf",
+      "available_extent": "Locally supplied chapter PDF; consult the book source manifest for chapter identity.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "RWC-CH06"
+      ]
+    },
+    {
+      "id": "LIT-016",
+      "path": "learning/reference/Reasoning with Concepts/c005100_9780262053419.pdf",
+      "sha256": "5fa1a6d38490de10daf3909344ccefee282c3fdd5cbc6c00394130eb945b309c",
+      "bytes": 631031,
+      "format": "pdf",
+      "available_extent": "Locally supplied chapter PDF; consult the book source manifest for chapter identity.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "RWC-CH07"
+      ]
+    },
+    {
+      "id": "LIT-017",
+      "path": "learning/reference/Reasoning with Concepts/c005800_9780262053419.pdf",
+      "sha256": "b25db65a01b3ae549c36bfd53a61172d788da8f3b91e48de0fc9a6b9c3f7b0bc",
+      "bytes": 460859,
+      "format": "pdf",
+      "available_extent": "Locally supplied chapter PDF; consult the book source manifest for chapter identity.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "RWC-CH08"
+      ]
+    },
+    {
+      "id": "LIT-018",
+      "path": "learning/reference/Reasoning with Concepts/c006800_9780262053419.pdf",
+      "sha256": "f583319b40e6e18a4f36ff5c48c2ba367998fff24f654b3e2601ccee807b3dd2",
+      "bytes": 492020,
+      "format": "pdf",
+      "available_extent": "Locally supplied chapter PDF; consult the book source manifest for chapter identity.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "RWC-CH09"
+      ]
+    },
+    {
+      "id": "LIT-019",
+      "path": "learning/reference/Reasoning with Concepts/c007400_9780262053419.pdf",
+      "sha256": "4596a65d585b35c6b3de65cbabacd656c9f4b851383efb17a773f2c06425db3e",
+      "bytes": 365486,
+      "format": "pdf",
+      "available_extent": "Locally supplied chapter PDF; consult the book source manifest for chapter identity.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "RWC-CH10"
+      ]
+    },
+    {
+      "id": "LIT-020",
+      "path": "learning/reference/Reasoning with Concepts/c008200_9780262053419.pdf",
+      "sha256": "b0a7cae89f7f39aba5a4ab8c3015da23a6be4d65a3810aca0934e9096cac45b0",
+      "bytes": 294239,
+      "format": "pdf",
+      "available_extent": "Locally supplied chapter PDF; consult the book source manifest for chapter identity.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "RWC-CH11"
+      ]
+    },
+    {
+      "id": "LIT-021",
+      "path": "learning/reference/Thinking and Deciding/.ipynb_checkpoints/thinking-and-deciding-fourth-edition-checkpoint.pdf",
+      "sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+      "bytes": 2266008,
+      "format": "pdf",
+      "available_extent": "Local complete fourth-edition book PDF.",
+      "identical_copy_of": "LIT-042",
+      "unit_ids": [
+        "TD4-CH01",
+        "TD4-CH02",
+        "TD4-CH03",
+        "TD4-CH04",
+        "TD4-CH05",
+        "TD4-CH06",
+        "TD4-CH07",
+        "TD4-CH08",
+        "TD4-CH09",
+        "TD4-CH10",
+        "TD4-CH11",
+        "TD4-CH12",
+        "TD4-CH13",
+        "TD4-CH14",
+        "TD4-CH15",
+        "TD4-CH16",
+        "TD4-CH17",
+        "TD4-CH18",
+        "TD4-CH19",
+        "TD4-CH20",
+        "TD4-OTHER"
+      ]
+    },
+    {
+      "id": "LIT-022",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-01-publisher.txt",
+      "sha256": "b825d4c5286ce74cdc8ecd91bd38b6ad566b2a7c2d7d536a0889e652c8a2b743",
+      "bytes": 554,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT01"
+      ]
+    },
+    {
+      "id": "LIT-023",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-02-publisher.txt",
+      "sha256": "65f6fe35b6ae373bf85737e072ae667fca6bfc541f5cf13380e3b661e30df509",
+      "bytes": 517,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT02"
+      ]
+    },
+    {
+      "id": "LIT-024",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-03-publisher.txt",
+      "sha256": "5983de69b5fee5a35134cea0f8cb92036dbc007a8996133533ccc2dd1a2eb563",
+      "bytes": 534,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT03"
+      ]
+    },
+    {
+      "id": "LIT-025",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-04-publisher.txt",
+      "sha256": "6bd1feaa30a4c64a2e1eb3f5f07e60e963a2d3d434d6dd22e779a298b911a134",
+      "bytes": 647,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT04"
+      ]
+    },
+    {
+      "id": "LIT-026",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-05-publisher.txt",
+      "sha256": "a3ddb4b1f774a923215266352bc7eba5f06733d44ac58ee3df2c9a76294cd0e1",
+      "bytes": 585,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT05"
+      ]
+    },
+    {
+      "id": "LIT-027",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-06-publisher.txt",
+      "sha256": "f31761455cd22c6ca2d7c10d433361346cd8ed6a06e0fc9839eb95cf95f59bb8",
+      "bytes": 792,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT06"
+      ]
+    },
+    {
+      "id": "LIT-028",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-07-publisher.txt",
+      "sha256": "d173f2e4fd1ea886dd520c70927dea100bd5cdd2b4765636b7a6f5021bb9c3e0",
+      "bytes": 553,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT07"
+      ]
+    },
+    {
+      "id": "LIT-029",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-08-publisher.txt",
+      "sha256": "54f5113ae7b0c7d007ad7618b8482f3f076acee0c1dd811ea943e2e6345d2497",
+      "bytes": 620,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT08"
+      ]
+    },
+    {
+      "id": "LIT-030",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-09-publisher.txt",
+      "sha256": "f70ccb612f47d2d154adac8d23bb9431748c4810c7b2fef6475a07fa0550416b",
+      "bytes": 480,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT09"
+      ]
+    },
+    {
+      "id": "LIT-031",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-10-publisher.txt",
+      "sha256": "7c82b6fe915689f10062f9c2f08a3867737ca5cb401cea03fc36bc626bb125cb",
+      "bytes": 611,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT10"
+      ]
+    },
+    {
+      "id": "LIT-032",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-11-publisher.txt",
+      "sha256": "2eb4247d4930609a2847708ee239364662d1d14dc9721f8d01ec9b39aedd6cd0",
+      "bytes": 633,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT11"
+      ]
+    },
+    {
+      "id": "LIT-033",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-12-publisher.txt",
+      "sha256": "79f401d38114418cad3f25465f79ce5b675efd8bd4e930307646cf9e119f0188",
+      "bytes": 564,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT12"
+      ]
+    },
+    {
+      "id": "LIT-034",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-13-publisher.txt",
+      "sha256": "d56812dde3c7463f6e15d3c82e11e17928edb34f718c71a47f4f2e43f8816831",
+      "bytes": 611,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT13"
+      ]
+    },
+    {
+      "id": "LIT-035",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-14-publisher.txt",
+      "sha256": "f40ebbe9a3a55cfcf1378d26c4b8c4e07fb6fb04bc036c0b7fe21147613712ad",
+      "bytes": 547,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT14"
+      ]
+    },
+    {
+      "id": "LIT-036",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-15-publisher.txt",
+      "sha256": "d0ac8c85942fcbcfe46167a0fd0a30674c3ed50a10dfc357a67779cf36d75d55",
+      "bytes": 632,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT15"
+      ]
+    },
+    {
+      "id": "LIT-037",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-16-publisher.txt",
+      "sha256": "d098b60e2affb3384c5f41fdb3de4cdc956eeaec3b8f8a94c3e37004b299166a",
+      "bytes": 734,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT16"
+      ]
+    },
+    {
+      "id": "LIT-038",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-17-publisher.txt",
+      "sha256": "35bc90b05f38e1b32b67f513655beb54f777d39521623bd1c89f0ff0ab31327d",
+      "bytes": 599,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT17"
+      ]
+    },
+    {
+      "id": "LIT-039",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-18-publisher.txt",
+      "sha256": "ad9d4a3b720f896083abd4670d665efab76c1a04252ce4a03f92bcfee479a26c",
+      "bytes": 613,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT18"
+      ]
+    },
+    {
+      "id": "LIT-040",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-19-publisher.txt",
+      "sha256": "089771c92090cf3898610066da102cb662d8fa66566b193dd345e82003b5f6fd",
+      "bytes": 649,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT19"
+      ]
+    },
+    {
+      "id": "LIT-041",
+      "path": "learning/reference/Thinking and Deciding/sources/chapter-20-publisher.txt",
+      "sha256": "506da39ed334a0af58aca0bcf02f79b7289c89bcaaa3b2e8c208ace75d54c24a",
+      "bytes": 595,
+      "format": "txt",
+      "available_extent": "Saved publisher excerpt only; not a full chapter or book.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD5-EXCERPT20"
+      ]
+    },
+    {
+      "id": "LIT-042",
+      "path": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+      "bytes": 2266008,
+      "format": "pdf",
+      "available_extent": "Local complete fourth-edition book PDF.",
+      "identical_copy_of": null,
+      "unit_ids": [
+        "TD4-CH01",
+        "TD4-CH02",
+        "TD4-CH03",
+        "TD4-CH04",
+        "TD4-CH05",
+        "TD4-CH06",
+        "TD4-CH07",
+        "TD4-CH08",
+        "TD4-CH09",
+        "TD4-CH10",
+        "TD4-CH11",
+        "TD4-CH12",
+        "TD4-CH13",
+        "TD4-CH14",
+        "TD4-CH15",
+        "TD4-CH16",
+        "TD4-CH17",
+        "TD4-CH18",
+        "TD4-CH19",
+        "TD4-CH20",
+        "TD4-OTHER"
+      ]
+    }
+  ],
+  "reading_units": [
+    {
+      "id": "DQ-CH01",
+      "source_id": "LIT-004",
+      "title": "The Power of Decisions",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_008.html"
+        ]
+      },
+      "inventory_state": "selected_passages_only",
+      "concept_requirement_ids": [
+        "DQ-C001",
+        "DQ-C002",
+        "DQ-C003",
+        "DQ-C004"
+      ],
+      "problem_ids": [
+        "DQ-P08"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH02",
+      "source_id": "LIT-004",
+      "title": "The Requirements for Decision Quality",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_009.html"
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH03",
+      "source_id": "LIT-004",
+      "title": "Getting to Decision Quality",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_010.html"
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH04",
+      "source_id": "LIT-004",
+      "title": "The Appropriate Frame",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_012.html"
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "DQ-P01"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH05",
+      "source_id": "LIT-004",
+      "title": "Creative Alternatives",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_013.html"
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "DQ-P02"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH06",
+      "source_id": "LIT-004",
+      "title": "Relevant and Reliable Information",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_014.html"
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "DQ-P03"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH07",
+      "source_id": "LIT-004",
+      "title": "Clear Values and Tradeoffs",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_015.html"
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "DQ-P03"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH08",
+      "source_id": "LIT-004",
+      "title": "Sound Reasoning",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_016.html"
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "DQ-P03"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH09",
+      "source_id": "LIT-004",
+      "title": "Commitment to Action",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_017.html"
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH10",
+      "source_id": "LIT-004",
+      "title": "Biases and Traps in Decision Making",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_019.html"
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH11",
+      "source_id": "LIT-004",
+      "title": "Megabiases that Undermine DQ",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_020.html"
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "DQ-P06"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH12",
+      "source_id": "LIT-004",
+      "title": "Achieving Quality in Strategic Decisions",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_021.html"
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "DQ-P07"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH13",
+      "source_id": "LIT-004",
+      "title": "Achieving Quality in Significant Decisions",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_022.html"
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "DQ-P04"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH14",
+      "source_id": "LIT-004",
+      "title": "The Amoco Unleaded Gasoline Decision",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_024.html"
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "DQ-P05"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH15",
+      "source_id": "LIT-004",
+      "title": "Building Organizational Decision Quality",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_025.html"
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-CH16",
+      "source_id": "LIT-004",
+      "title": "Embarking on the DQ Journey",
+      "kind": "chapter",
+      "location": {
+        "epub_members": [
+          "index_split_026.html"
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-OTHER",
+      "source_id": "LIT-004",
+      "title": "Other local EPUB text, including front/back matter",
+      "kind": "other_available_text",
+      "location": {
+        "epub_members": [
+          "index_split_000.html",
+          "index_split_001.html",
+          "index_split_002.html",
+          "index_split_003.html",
+          "index_split_004.html",
+          "index_split_005.html",
+          "index_split_006.html",
+          "index_split_007.html",
+          "index_split_011.html",
+          "index_split_018.html",
+          "index_split_023.html",
+          "index_split_027.html",
+          "index_split_028.html",
+          "index_split_029.html",
+          "index_split_030.html",
+          "index_split_031.html",
+          "titlepage.xhtml"
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH01",
+      "source_id": "LIT-042",
+      "title": "What is thinking?",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          21,
+          46
+        ],
+        "printed_pages": [
+          5,
+          30
+        ]
+      },
+      "inventory_state": "selected_passages_only",
+      "concept_requirement_ids": [
+        "TD4-C001",
+        "TD4-C002",
+        "TD4-C003",
+        "TD4-C004"
+      ],
+      "problem_ids": [
+        "TD-P04"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH02",
+      "source_id": "LIT-042",
+      "title": "The study of thinking",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          47,
+          76
+        ],
+        "printed_pages": [
+          31,
+          60
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "TD-P01"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH03",
+      "source_id": "LIT-042",
+      "title": "Rationality",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          77,
+          92
+        ],
+        "printed_pages": [
+          61,
+          76
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH04",
+      "source_id": "LIT-042",
+      "title": "Logic",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          93,
+          114
+        ],
+        "printed_pages": [
+          77,
+          98
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "TD-P05"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH05",
+      "source_id": "LIT-042",
+      "title": "Normative theory of probability",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          119,
+          152
+        ],
+        "printed_pages": [
+          103,
+          136
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "TD-P06"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH06",
+      "source_id": "LIT-042",
+      "title": "Descriptive theory of probability judgment",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          153,
+          176
+        ],
+        "printed_pages": [
+          137,
+          160
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH07",
+      "source_id": "LIT-042",
+      "title": "Hypothesis testing",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          177,
+          198
+        ],
+        "printed_pages": [
+          161,
+          182
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "TD-P07",
+        "TD-P08"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH08",
+      "source_id": "LIT-042",
+      "title": "Judgment of correlation and contingency",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          199,
+          214
+        ],
+        "printed_pages": [
+          183,
+          198
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "TD-P11"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH09",
+      "source_id": "LIT-042",
+      "title": "Actively open-minded thinking",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          215,
+          244
+        ],
+        "printed_pages": [
+          199,
+          228
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH10",
+      "source_id": "LIT-042",
+      "title": "Normative theory of choice under uncertainty",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          249,
+          272
+        ],
+        "printed_pages": [
+          233,
+          256
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH11",
+      "source_id": "LIT-042",
+      "title": "Descriptive theory of choice under uncertainty",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          273,
+          304
+        ],
+        "printed_pages": [
+          257,
+          288
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "TD-P10"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH12",
+      "source_id": "LIT-042",
+      "title": "Choice under certainty",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          305,
+          326
+        ],
+        "printed_pages": [
+          289,
+          310
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH13",
+      "source_id": "LIT-042",
+      "title": "Utility measurement",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          327,
+          356
+        ],
+        "printed_pages": [
+          311,
+          340
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH14",
+      "source_id": "LIT-042",
+      "title": "Decision analysis and values",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          357,
+          378
+        ],
+        "printed_pages": [
+          341,
+          362
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "TD-P09"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH15",
+      "source_id": "LIT-042",
+      "title": "Quantitative judgment",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          379,
+          404
+        ],
+        "printed_pages": [
+          363,
+          388
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH16",
+      "source_id": "LIT-042",
+      "title": "Moral judgment and choice",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          405,
+          432
+        ],
+        "printed_pages": [
+          389,
+          416
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH17",
+      "source_id": "LIT-042",
+      "title": "Fairness and justice",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          433,
+          456
+        ],
+        "printed_pages": [
+          417,
+          440
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH18",
+      "source_id": "LIT-042",
+      "title": "Social dilemmas: Cooperation versus defection",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          457,
+          486
+        ],
+        "printed_pages": [
+          441,
+          470
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "TD-P02"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH19",
+      "source_id": "LIT-042",
+      "title": "Decisions about the future",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          487,
+          512
+        ],
+        "printed_pages": [
+          471,
+          496
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "TD-P03"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-CH20",
+      "source_id": "LIT-042",
+      "title": "Risk",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          513,
+          542
+        ],
+        "printed_pages": [
+          497,
+          526
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "TD-P12"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD4-OTHER",
+      "source_id": "LIT-042",
+      "title": "Other available pages, including introduction, dividers, references, and indexes",
+      "kind": "other_available_text",
+      "location": {
+        "pdf_page_ranges": [
+          [
+            1,
+            20
+          ],
+          [
+            115,
+            118
+          ],
+          [
+            245,
+            248
+          ],
+          [
+            543,
+            600
+          ]
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "RWC-CH01",
+      "source_id": "LIT-011",
+      "title": "Introduction",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          1,
+          14
+        ],
+        "printed_pages": [
+          1,
+          12
+        ],
+        "note": "Includes the whole local chapter file; publisher front/back pages must be dispositioned during review."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "RWC-CH02",
+      "source_id": "LIT-010",
+      "title": "Conceptual Spaces as a Framework",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          1,
+          26
+        ],
+        "printed_pages": [
+          13,
+          36
+        ],
+        "note": "Includes the whole local chapter file; publisher front/back pages must be dispositioned during review."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "RWC-CH03",
+      "source_id": "LIT-012",
+      "title": "Lexical Entailment in Conceptual Spaces",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          1,
+          16
+        ],
+        "printed_pages": [
+          37,
+          50
+        ],
+        "note": "Includes the whole local chapter file; publisher front/back pages must be dispositioned during review."
+      },
+      "inventory_state": "selected_passages_only",
+      "concept_requirement_ids": [
+        "RWC-C001",
+        "RWC-C002",
+        "RWC-C003"
+      ],
+      "problem_ids": [
+        "RWC-P01",
+        "RWC-P06"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "RWC-CH04",
+      "source_id": "LIT-013",
+      "title": "Induction as Knowledge-What",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          1,
+          14
+        ],
+        "printed_pages": [
+          51,
+          62
+        ],
+        "note": "Includes the whole local chapter file; publisher front/back pages must be dispositioned during review."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "RWC-CH05",
+      "source_id": "LIT-014",
+      "title": "Reasoning Based on Expectations",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          1,
+          24
+        ],
+        "printed_pages": [
+          63,
+          84
+        ],
+        "note": "Includes the whole local chapter file; publisher front/back pages must be dispositioned during review."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "RWC-CH06",
+      "source_id": "LIT-015",
+      "title": "Generics",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          1,
+          20
+        ],
+        "printed_pages": [
+          85,
+          102
+        ],
+        "note": "Includes the whole local chapter file; publisher front/back pages must be dispositioned during review."
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "RWC-P02"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "RWC-CH07",
+      "source_id": "LIT-016",
+      "title": "Category-Based Induction",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          1,
+          32
+        ],
+        "printed_pages": [
+          103,
+          132
+        ],
+        "note": "Includes the whole local chapter file; publisher front/back pages must be dispositioned during review."
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "RWC-P03"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "RWC-CH08",
+      "source_id": "LIT-017",
+      "title": "Analogies",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          1,
+          24
+        ],
+        "printed_pages": [
+          133,
+          154
+        ],
+        "note": "Includes the whole local chapter file; publisher front/back pages must be dispositioned during review."
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "RWC-P04"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "RWC-CH09",
+      "source_id": "LIT-018",
+      "title": "Coherence",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          1,
+          24
+        ],
+        "printed_pages": [
+          155,
+          176
+        ],
+        "note": "Includes the whole local chapter file; publisher front/back pages must be dispositioned during review."
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "RWC-P05"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "RWC-CH10",
+      "source_id": "LIT-019",
+      "title": "Essences",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          1,
+          18
+        ],
+        "printed_pages": [
+          177,
+          192
+        ],
+        "note": "Includes the whole local chapter file; publisher front/back pages must be dispositioned during review."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "RWC-CH11",
+      "source_id": "LIT-020",
+      "title": "Conclusion",
+      "kind": "chapter",
+      "location": {
+        "pdf_pages": [
+          1,
+          8
+        ],
+        "printed_pages": [
+          193,
+          198
+        ],
+        "note": "Includes the whole local chapter file; publisher front/back pages must be dispositioned during review."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "COGNITION-PAPER",
+      "source_id": "LIT-002",
+      "title": "A foundation model to predict and capture human cognition",
+      "kind": "paper_or_supplement",
+      "location": {
+        "pdf_pages": [
+          1,
+          22
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "CO-PAPER",
+      "source_id": "LIT-003",
+      "title": "A Comprehensive Implementation of Conceptual Spaces",
+      "kind": "paper_or_supplement",
+      "location": {
+        "pdf_pages": [
+          1,
+          14
+        ]
+      },
+      "inventory_state": "selected_passages_only",
+      "concept_requirement_ids": [
+        "CO-C001",
+        "CO-C002",
+        "CO-C003",
+        "CO-C004",
+        "CO-C005",
+        "CO-C006"
+      ],
+      "problem_ids": [
+        "CO-P01"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQF-COPY-A",
+      "source_id": "LIT-005",
+      "title": "Fundamentals booklet: uploaded PDF version",
+      "kind": "paper_or_supplement",
+      "location": {
+        "pdf_pages": [
+          1,
+          24
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-COMPANION",
+      "source_id": "LIT-006",
+      "title": "Decision Quality audiobook companion",
+      "kind": "paper_or_supplement",
+      "location": {
+        "pdf_pages": [
+          1,
+          38
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-EXCERPT",
+      "source_id": "LIT-007",
+      "title": "Decision Quality chapter 1 publisher excerpt",
+      "kind": "paper_or_supplement",
+      "location": {
+        "pdf_pages": [
+          1,
+          8
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQ-GAP",
+      "source_id": "LIT-008",
+      "title": "Closing the Decision Quality Gap",
+      "kind": "paper_or_supplement",
+      "location": {
+        "pdf_pages": [
+          1,
+          24
+        ]
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "DQF-COPY-B",
+      "source_id": "LIT-009",
+      "title": "Fundamentals booklet: 2009 copy used by existing notes",
+      "kind": "paper_or_supplement",
+      "location": {
+        "pdf_pages": [
+          1,
+          24
+        ]
+      },
+      "inventory_state": "existing_seeds_only",
+      "concept_requirement_ids": [],
+      "problem_ids": [
+        "DQF-P01",
+        "DQF-P02",
+        "DQF-P03"
+      ],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT01",
+      "source_id": "LIT-022",
+      "title": "What is thinking?",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT02",
+      "source_id": "LIT-023",
+      "title": "The study of thinking",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          14
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT03",
+      "source_id": "LIT-024",
+      "title": "Rationality",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT04",
+      "source_id": "LIT-025",
+      "title": "Logic",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT05",
+      "source_id": "LIT-026",
+      "title": "Normative theory of probability",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT06",
+      "source_id": "LIT-027",
+      "title": "Descriptive theory of probability judgment",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT07",
+      "source_id": "LIT-028",
+      "title": "Hypothesis testing",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT08",
+      "source_id": "LIT-029",
+      "title": "Judgment of correlation and contingency",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT09",
+      "source_id": "LIT-030",
+      "title": "Actively open-minded thinking (AOT)",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT10",
+      "source_id": "LIT-031",
+      "title": "Choice under uncertainty: Normative theory",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT11",
+      "source_id": "LIT-032",
+      "title": "Choice under uncertainty: Descriptive theory",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT12",
+      "source_id": "LIT-033",
+      "title": "Risk",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT13",
+      "source_id": "LIT-034",
+      "title": "Choice under certainty",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT14",
+      "source_id": "LIT-035",
+      "title": "Utility measurement",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          9
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT15",
+      "source_id": "LIT-036",
+      "title": "Decision analysis and values",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT16",
+      "source_id": "LIT-037",
+      "title": "Quantitative judgment",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT17",
+      "source_id": "LIT-038",
+      "title": "Moral judgment and choice",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT18",
+      "source_id": "LIT-039",
+      "title": "Fairness and justice",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT19",
+      "source_id": "LIT-040",
+      "title": "Social dilemmas: Cooperation vs. defection",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    },
+    {
+      "id": "TD5-EXCERPT20",
+      "source_id": "LIT-041",
+      "title": "Decisions about the future",
+      "kind": "publisher_excerpt",
+      "location": {
+        "text_lines": [
+          1,
+          6
+        ],
+        "available_extent": "Saved publisher opening only; not the full fifth-edition chapter."
+      },
+      "inventory_state": "not_started",
+      "concept_requirement_ids": [],
+      "problem_ids": [],
+      "closure_review": null,
+      "completeness_claim": false
+    }
+  ],
+  "closure_rule": "Every unit must have a complete content review, recorded requirements/problems or justified no-requirement disposition, and a review before a complete inventory can be frozen."
+}

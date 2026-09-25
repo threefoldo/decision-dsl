@@ -1,0 +1,62 @@
+{
+  "inventory_version": "0.6",
+  "date": "2026-09-24",
+  "status": "passed",
+  "checks_scope": "Metadata, source locators, reading-disposition references, local links, prior-draft integrity, and file preservation. No scientific or DSL acceptance verdict.",
+  "existing_files": 518,
+  "unchanged_existing_files": 516,
+  "changed_existing_files": [
+    "learning/reference/README.md",
+    "learning/reference/inventory/CURRENT.md"
+  ],
+  "new_files": [
+    "learning/reference/inventory/v0.6/BIAS-INDEX.json",
+    "learning/reference/inventory/v0.6/CHECKS.json",
+    "learning/reference/inventory/v0.6/CONCEPTS.json",
+    "learning/reference/inventory/v0.6/INVENTORY.md",
+    "learning/reference/inventory/v0.6/MANIFEST.json",
+    "learning/reference/inventory/v0.6/PROBLEMS.json",
+    "learning/reference/inventory/v0.6/READING-REVIEW.json",
+    "learning/reference/inventory/v0.6/SOURCES.json"
+  ],
+  "authored_new_files": [
+    "learning/reference/inventory/v0.6/BIAS-INDEX.json",
+    "learning/reference/inventory/v0.6/CHECKS.json",
+    "learning/reference/inventory/v0.6/CONCEPTS.json",
+    "learning/reference/inventory/v0.6/INVENTORY.md",
+    "learning/reference/inventory/v0.6/MANIFEST.json",
+    "learning/reference/inventory/v0.6/PROBLEMS.json",
+    "learning/reference/inventory/v0.6/READING-REVIEW.json",
+    "learning/reference/inventory/v0.6/SOURCES.json"
+  ],
+  "observed_external_additions": [],
+  "unchanged_notebooks": 111,
+  "source_files_checked": 42,
+  "reading_units": 76,
+  "unit_states": {
+    "full_unit_draft_pending_review": 47,
+    "not_started": 27,
+    "selected_passages_only": 1,
+    "existing_seeds_only": 1
+  },
+  "bias_table_occurrences": 53,
+  "concept_candidates": 343,
+  "problem_records": 648,
+  "problem_states": {
+    "source_checked_partial_account": 645,
+    "located_seed": 3
+  },
+  "reading_dispositions": 152,
+  "source_issues": 65,
+  "numbered_chapters_drafted": 47,
+  "remaining_numbered_chapter_passes": 0,
+  "other_registered_units": 29,
+  "complete_units_claimed": 0,
+  "local_links_checked": 52,
+  "prior_foundation_and_inventory_manifest_pins": "unchanged",
+  "frozen_experiment_dependencies_checked": 14,
+  "frozen_experiment_sources_checked": 13,
+  "experiments_executed": false,
+  "independent_semantic_review": false,
+  "errors": []
+}

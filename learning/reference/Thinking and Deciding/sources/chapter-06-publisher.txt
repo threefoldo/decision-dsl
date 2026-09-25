@@ -1,0 +1,6 @@
+URL: https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/descriptive-theory-of-probability-judgment/F0668BA1ECC3C0BD53A6C5BA2624213F
+Retrieved: 2026-09-22
+Chapter 6: Descriptive theory of probability judgment
+pp. 141-162
+
+How closely do most of us follow the normative model when we make probability judgments? Until the late 1960s, it was thought that even people with little experience did reasonably well at it intuitively (Peterson & Beach, 1967). Since then, psychologists have found that we do poorly at making probability judgments – in systematic ways. It is not just that our judgments are erroneous. Our judgments are erroneous because we attend to variables that we should ignore and ignore variables to which we should attend.

@@ -1,0 +1,507 @@
+{
+ "record": "TD-P05",
+ "base": [
+  {
+   "query": "turn-a",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [
+     {
+      "expected": true,
+      "judgment": true,
+      "rule": "could-falsify",
+      "status": "ok"
+     }
+    ],
+    "decision": "card-a",
+    "meaning": [
+     "option",
+     "yes",
+     [
+      "answer",
+      [
+       "interpreted",
+       {
+        "interpretation": "turning",
+        "provenance": [],
+        "role": "value",
+        "unit": false,
+        "value": "turn"
+       }
+      ]
+     ]
+    ],
+    "occurred": false,
+    "option": "yes",
+    "policy": {
+     "source": "Baron p.89: turn a card only if some hidden face could falsify the rule",
+     "status": "reported"
+    },
+    "reason": false,
+    "status": "resolved"
+   },
+   "reason": false
+  },
+  {
+   "query": "turn-k",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [
+     {
+      "expected": true,
+      "judgment": false,
+      "rule": "could-falsify",
+      "status": "ok"
+     }
+    ],
+    "decision": "card-k",
+    "meaning": [
+     "option",
+     "no",
+     [
+      "answer",
+      [
+       "interpreted",
+       {
+        "interpretation": "turning",
+        "provenance": [],
+        "role": "value",
+        "unit": false,
+        "value": "leave"
+       }
+      ]
+     ]
+    ],
+    "occurred": false,
+    "option": "no",
+    "policy": {
+     "source": "Baron p.89: turn a card only if some hidden face could falsify the rule",
+     "status": "reported"
+    },
+    "reason": false,
+    "status": "resolved"
+   },
+   "reason": false
+  },
+  {
+   "query": "turn-4",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [
+     {
+      "expected": true,
+      "judgment": false,
+      "rule": "could-falsify",
+      "status": "ok"
+     }
+    ],
+    "decision": "card-4",
+    "meaning": [
+     "option",
+     "no",
+     [
+      "answer",
+      [
+       "interpreted",
+       {
+        "interpretation": "turning",
+        "provenance": [],
+        "role": "value",
+        "unit": false,
+        "value": "leave"
+       }
+      ]
+     ]
+    ],
+    "occurred": false,
+    "option": "no",
+    "policy": {
+     "source": "Baron p.89: turn a card only if some hidden face could falsify the rule",
+     "status": "reported"
+    },
+    "reason": false,
+    "status": "resolved"
+   },
+   "reason": false
+  },
+  {
+   "query": "turn-7",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [
+     {
+      "expected": true,
+      "judgment": true,
+      "rule": "could-falsify",
+      "status": "ok"
+     }
+    ],
+    "decision": "card-7",
+    "meaning": [
+     "option",
+     "yes",
+     [
+      "answer",
+      [
+       "interpreted",
+       {
+        "interpretation": "turning",
+        "provenance": [],
+        "role": "value",
+        "unit": false,
+        "value": "turn"
+       }
+      ]
+     ]
+    ],
+    "occurred": false,
+    "option": "yes",
+    "policy": {
+     "source": "Baron p.89: turn a card only if some hidden face could falsify the rule",
+     "status": "reported"
+    },
+    "reason": false,
+    "status": "resolved"
+   },
+   "reason": false
+  }
+ ],
+ "probes": [
+  {
+   "id": "x1",
+   "change": "Converse rule (even implies vowel), changed only in card A's first clause to see whether the rule is a shared object.",
+   "results": [
+    {
+     "query": "turn-a",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": true,
+        "judgment": true,
+        "rule": "could-falsify",
+        "status": "ok"
+       }
+      ],
+      "decision": "card-a",
+      "meaning": [
+       "option",
+       "yes",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "turning",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "turn"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "yes",
+      "policy": {
+       "source": "Baron p.89: turn a card only if some hidden face could falsify the rule",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "turn-k",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": true,
+        "judgment": false,
+        "rule": "could-falsify",
+        "status": "ok"
+       }
+      ],
+      "decision": "card-k",
+      "meaning": [
+       "option",
+       "no",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "turning",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "leave"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "no",
+      "policy": {
+       "source": "Baron p.89: turn a card only if some hidden face could falsify the rule",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "turn-4",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": true,
+        "judgment": false,
+        "rule": "could-falsify",
+        "status": "ok"
+       }
+      ],
+      "decision": "card-4",
+      "meaning": [
+       "option",
+       "no",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "turning",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "leave"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "no",
+      "policy": {
+       "source": "Baron p.89: turn a card only if some hidden face could falsify the rule",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "turn-7",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": true,
+        "judgment": true,
+        "rule": "could-falsify",
+        "status": "ok"
+       }
+      ],
+      "decision": "card-7",
+      "meaning": [
+       "option",
+       "yes",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "turning",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "turn"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "yes",
+      "policy": {
+       "source": "Baron p.89: turn a card only if some hidden face could falsify the rule",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "change": "Card 7's visible face becomes unknown.",
+   "results": [
+    {
+     "query": "turn-a",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": true,
+        "judgment": true,
+        "rule": "could-falsify",
+        "status": "ok"
+       }
+      ],
+      "decision": "card-a",
+      "meaning": [
+       "option",
+       "yes",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "turning",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "turn"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "yes",
+      "policy": {
+       "source": "Baron p.89: turn a card only if some hidden face could falsify the rule",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "turn-k",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": true,
+        "judgment": false,
+        "rule": "could-falsify",
+        "status": "ok"
+       }
+      ],
+      "decision": "card-k",
+      "meaning": [
+       "option",
+       "no",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "turning",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "leave"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "no",
+      "policy": {
+       "source": "Baron p.89: turn a card only if some hidden face could falsify the rule",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "turn-4",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": true,
+        "judgment": false,
+        "rule": "could-falsify",
+        "status": "ok"
+       }
+      ],
+      "decision": "card-4",
+      "meaning": [
+       "option",
+       "no",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "turning",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "leave"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "no",
+      "policy": {
+       "source": "Baron p.89: turn a card only if some hidden face could falsify the rule",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "turn-7",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": true,
+        "judgment": "?",
+        "rule": "could-falsify",
+        "status": "ok"
+       }
+      ],
+      "decision": "card-7",
+      "meaning": false,
+      "occurred": false,
+      "option": false,
+      "policy": {
+       "source": "Baron p.89: turn a card only if some hidden face could falsify the rule",
+       "status": "reported"
+      },
+      "reason": "An earlier guard is unresolved; later rules and otherwise are not selected.",
+      "status": "unresolved"
+     },
+     "reason": false
+    }
+   ]
+  }
+ ]
+}

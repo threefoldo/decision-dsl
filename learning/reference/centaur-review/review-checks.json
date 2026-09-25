@@ -1,0 +1,32 @@
+{
+  "kind": "deterministic review calculations, not an empirical replication",
+  "score_equivalence_checks": 2816,
+  "example": {
+    "A": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "B": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "EW_favors": "B",
+    "TTB_favors": "A",
+    "mixed_score_favors_A_when_sigma_exceeds": "4/5",
+    "mixed_A_minus_B_at_sigma_9_over_10": "1/8"
+  },
+  "printed_table_exceptions": {
+    "Horizon task": {
+      "centaur_nll": 0.4032,
+      "cognitive_nll": 0.3595
+    },
+    "Grammar judgement": {
+      "centaur_nll": 1.4355,
+      "cognitive_nll": 1.4127
+    }
+  }
+}

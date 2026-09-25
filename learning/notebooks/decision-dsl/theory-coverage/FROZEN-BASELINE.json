@@ -1,0 +1,41 @@
+{
+  "version": "decision-v0.2",
+  "date": "2026-09-22",
+  "dependency_sha256": {
+    "lib/representation/run.rkt": "242ffc737d9c5f3d21954b952e7815a842d3a9d9df81a28c43a1d2d376518df9",
+    "lib/representation/decision-v0.2/CONTENT.md": "2e92d6467a050f9a34ef443c92aebeaa0855863d908cd2a2116c105a21846fdc",
+    "lib/representation/decision-v0.2/GRAMMAR.md": "3f8093bb577b617371b11982b87469012d257088887f25c10892edffb971188b",
+    "lib/representation/decision-v0.2/content.rkt": "5b7696d57a96a6ff10e246e97fe894ff3d1b9264fef4360c9e6ab0f045466149",
+    "lib/representation/decision-v0.2/core.rkt": "af493bf338994bc548994e4b8381988e975ec43663b07b960c76a69b4070a464",
+    "lib/representation/decision-v0.2/data.rkt": "216cd7542c648a08c2fc24478e2c00d6f3daffc243a9127b0fbb06a1c051fcf0",
+    "lib/representation/decision-v0.2/decisions.rkt": "20460d518ec796e431324e7a7881ba99983d568a2c698a5c4b5e3c107e52a0f2",
+    "lib/representation/decision-v0.2/run.rkt": "5f42966b2d824295c1c608ca9da6084a5bdbbade400159b5ca5c7877f2279e93",
+    "lib/representation/decision-v0.2/signatures.rkt": "4c0f235bba433cd6093aa4c4a7676e287592ceb115f77148599f79657128b535",
+    "lib/representation/concepts-v0.2/accounts.rkt": "fc6678eee4d47f987afe6dc7be1771308fe074feebdaaebb8653bbb7209c4c3d",
+    "lib/representation/concepts-v0.2/spaces.rkt": "315034a5c453671212c74f5f3e2b694f62935f7dc9e6ef60178be477e5b79ccf",
+    "lib/representation/concepts-v0.2/GRAMMAR.md": "f82c8d9cef1716914be3b124830f8ce5286c2a87d11dd629cfeccdf908a28e3e",
+    "lib/representation/decision-choice-r10-candidate/signatures.rkt": "664a82a6965d4962805e6a53d27c813daaafa01ec7df5fb0696a27e03f5ff68c",
+    "data_processing/notebooks/theory_coverage.py": "34d8c285f09955d5a18b0550fff479aea0c246f7266bba7ee3dc00f12881b072"
+  },
+  "sources": {
+    "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "learning/reference/Reasoning with Concepts/c000400_9780262053419.pdf": "76100fafc1a956ce1efaaad7c58b1ad4c2c1c1c28654f171d66857efa3c73047",
+    "learning/reference/Reasoning with Concepts/Conceptual Spaces as a Framework.pdf": "2173dff38ffdb265477d23cb00d807bfcedef8cde0f39c226e503ee6bd1c0a26",
+    "learning/reference/Reasoning with Concepts/c002200_9780262053419.pdf": "51885b2855212467e0dc921019ad15365c7766d5f29b041be27753b489503ba7",
+    "learning/reference/Reasoning with Concepts/c002600_9780262053419.pdf": "a05e33f1d233ef53ab9a7d920402da87eff0440ef8f6f02224f82617757295f5",
+    "learning/reference/Reasoning with Concepts/c003300_9780262053419.pdf": "f614737dcfed70125e24731b0e444e398d0410fb36ebc15b612fbdb3d7f93ee9",
+    "learning/reference/Reasoning with Concepts/c004300_9780262053419.pdf": "4741d9f7db0fe79470c0e06423ac94db22e7a87ca9575ab7bea9001f55720e51",
+    "learning/reference/Reasoning with Concepts/c005100_9780262053419.pdf": "5fa1a6d38490de10daf3909344ccefee282c3fdd5cbc6c00394130eb945b309c",
+    "learning/reference/Reasoning with Concepts/c005800_9780262053419.pdf": "b25db65a01b3ae549c36bfd53a61172d788da8f3b91e48de0fc9a6b9c3f7b0bc",
+    "learning/reference/Reasoning with Concepts/c006800_9780262053419.pdf": "f583319b40e6e18a4f36ff5c48c2ba367998fff24f654b3e2601ccee807b3dd2",
+    "learning/reference/Reasoning with Concepts/c007400_9780262053419.pdf": "4596a65d585b35c6b3de65cbabacd656c9f4b851383efb17a773f2c06425db3e",
+    "learning/reference/Reasoning with Concepts/c008200_9780262053419.pdf": "b0a7cae89f7f39aba5a4ab8c3015da23a6be4d65a3810aca0934e9096cac45b0"
+  },
+  "racket_version": "Welcome to Racket v9.2 [cs].",
+  "python_version": "3.12.13",
+  "notebook_kernel": "solveit",
+  "concurrent_notebook_workers": 3,
+  "dialogue": "Empty prompt and context adapter checked without a live backend request",
+  "review": "same-author; selective requirements in all numbered chapters; not independent semantic admission"
+}

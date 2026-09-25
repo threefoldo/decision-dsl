@@ -1,0 +1,278 @@
+{
+  "case-01": {
+    "X": {
+      "items": {
+        "m1": {"mark": "missing", "note": "No mention of the repaint/re-carpet origin or its growth into a life question."},
+        "m2": {"mark": "kept", "note": "5-10yr horizon (stay-in-area) and a desired (not required) 10-mile closeness are both present as reported desires."},
+        "m3": {"mark": "kept", "note": "Three decisions functionally map to given (stay-in-area, resolved), focus (living-situation, unresolved), deferred (paint-colour, explicitly deferred)."},
+        "m4": {"mark": "changed", "note": "The 3-month decide-by is stated and kept distinct from the 5-10yr horizon, but joint decision by consensus is not conveyed."},
+        "m5": {"mark": "missing", "note": "No mention that uncontrollable aspirations like future home value are excluded from givens."},
+        "m6": {"mark": "changed", "note": "No final choice is clearly conveyed for the focus decision, but the 5-10-year framing is attached to a separate decision, not to the focus itself."}
+      },
+      "invented": []
+    },
+    "Y": {
+      "items": {
+        "m1": {"mark": "missing", "note": "No mention of the repaint/re-carpet origin or its growth into a life question."},
+        "m2": {"mark": "missing", "note": "Distance unit and time horizon are fully anonymized, so '5-10 years' and 'miles' are not recoverable."},
+        "m3": {"mark": "kept", "note": "Three decisions structurally mirror given (resolved), focus (open, unresolved), deferred (contentless) even though unlabeled."},
+        "m4": {"mark": "missing", "note": "The three-month decide-by and consensus process are never mentioned."},
+        "m5": {"mark": "missing", "note": "No mention that uncontrollable aspirations like future home value are excluded from givens."},
+        "m6": {"mark": "changed", "note": "No-choice-made-yet on the focus decision is conveyed, but its link to the 5-10-year horizon is not."}
+      },
+      "invented": []
+    }
+  },
+  "case-02": {
+    "X": {
+      "items": {
+        "m1": {"mark": "missing", "note": "Linda's description is fully anonymized; the translation admits the subject matter cannot be recovered."},
+        "m2": {"mark": "kept", "note": "The subset relation (conjunction region inside single region) is explicitly shown by construction."},
+        "m3": {"mark": "changed", "note": "Instead of concluding the conjunction cannot be more probable, the probability query is reported as unsupported/fails."},
+        "m4": {"mark": "missing", "note": "No mention of the empirical finding that most participants rank the conjunction higher."},
+        "m5": {"mark": "missing", "note": "The expectation rule is described mechanically but never connected to explaining the conjunction fallacy."}
+      },
+      "invented": []
+    },
+    "Y": {
+      "items": {
+        "m1": {"mark": "kept", "note": "Linda is described as a philosophy graduate involved in anti-nuclear demonstrations and social justice, matching the source's core description."},
+        "m2": {"mark": "kept", "note": "feminist-teller is explicitly shown to be a subset of teller by construction."},
+        "m3": {"mark": "changed", "note": "The subset fact is confirmed, but the probability-order query fails as unsupported rather than concluding the conjunction can't be more probable."},
+        "m4": {"mark": "missing", "note": "No mention of the empirical finding that most participants rank the conjunction higher."},
+        "m5": {"mark": "kept", "note": "Explicitly attributes the expectation/pattern-completion account to the authors and marks it as not a probability."}
+      },
+      "invented": []
+    }
+  },
+  "case-03": {
+    "X": {
+      "items": {
+        "m1": {"mark": "missing", "note": "The two options are left fully unspecified/opaque; crossword vs. book content is not recoverable."},
+        "m2": {"mark": "missing", "note": "No relation is drawn between one option serving a present goal and the other avoiding future unhappiness."},
+        "m3": {"mark": "kept", "note": "The anticipated sadness is explicitly tied to an unstated qualifying condition, preserving conditionality over certainty."},
+        "m4": {"mark": "kept", "note": "The decision explicitly resolves as unresolved, leaving the conflict open."},
+        "m5": {"mark": "missing", "note": "No mention of the present-self-vs-future-self framing."}
+      },
+      "invented": []
+    },
+    "Y": {
+      "items": {
+        "m1": {"mark": "kept", "note": "Explicitly names the choice as crossword puzzle vs. working on a book/manuscript."},
+        "m2": {"mark": "changed", "note": "Ties anticipated sadness to the time after the manuscript deadline, but never states the puzzle serves a present goal, so only half the relation survives."},
+        "m3": {"mark": "kept", "note": "The anticipated sadness is explicitly conditional on an unstated (?) condition, not certain."},
+        "m4": {"mark": "kept", "note": "The decision explicitly resolves as unresolved, leaving the conflict open."},
+        "m5": {"mark": "missing", "note": "No mention of the present-self-vs-future-self framing."}
+      },
+      "invented": []
+    }
+  },
+  "case-04": {
+    "X": {
+      "items": {
+        "m1": {"mark": "missing", "note": "Cards, letters and numbers are fully anonymized; the translation admits the subject matter cannot be recovered."},
+        "m2": {"mark": "missing", "note": "No recognizable statement of the vowel-implies-even conditional rule."},
+        "m3": {"mark": "missing", "note": "The could-falsify logic is abstracted into anonymous comparisons never tied to 'card needed' or 'turning cards.'"},
+        "m4": {"mark": "missing", "note": "Anonymized labels prevent recovering which decisions correspond to A, K, 4, or 7."},
+        "m5": {"mark": "missing", "note": "No mention of the reported finding about subjects' typical answers."},
+        "m6": {"mark": "missing", "note": "Since the card/rule framing is never identified, the unknown-hidden-faces/unknown-rule-truth point is not stated."}
+      },
+      "invented": []
+    },
+    "Y": {
+      "items": {
+        "m1": {"mark": "kept", "note": "Explicitly describes the four cards (A, K, 4, 7) with visible letter/number faces."},
+        "m2": {"mark": "kept", "note": "States the rule as the conditional 'vowel implies even,' not a converse or biconditional."},
+        "m3": {"mark": "kept", "note": "Explicitly states the could-falsify rule: turn a card only if some hidden face could falsify the rule."},
+        "m4": {"mark": "kept", "note": "Explicitly concludes turn A and 7 (yes), leave K and 4 (no)."},
+        "m5": {"mark": "missing", "note": "No mention of the reported finding about subjects' typical answers."},
+        "m6": {"mark": "kept", "note": "Explicitly distinguishes the unresolved truth of the rule from the resolved turn-or-not questions."}
+      },
+      "invented": []
+    }
+  },
+  "case-05": {
+    "X": {
+      "items": {
+        "m1": {"mark": "changed", "note": "Gives the negative-test count (50/100) and posterior chances but not the full joint disease-by-result counts for either table."},
+        "m2": {"mark": "kept", "note": "States the reported rule: treat if post-test chance of umphitis exceeds the 1/2 threshold (equal error harms)."},
+        "m3": {"mark": "kept", "note": "Computes test value as expected correctness with test minus without test for both tables."},
+        "m4": {"mark": "kept", "note": "Table two's value of testing computes to 0, matching 'worthless.'"},
+        "m5": {"mark": "kept", "note": "Table three's value of testing computes to 0.1, matching the source."},
+        "m6": {"mark": "missing", "note": "No mention of the reported finding that many subjects wanted the test anyway (information bias)."},
+        "m7": {"mark": "missing", "note": "No statement that the values are gross of any test cost."}
+      },
+      "invented": []
+    },
+    "Y": {
+      "items": {
+        "m1": {"mark": "missing", "note": "Only two anonymized ratio amounts (100, 50) are given; no joint disease-by-result counts for either table."},
+        "m2": {"mark": "missing", "note": "Full anonymization removes any mention of treatment, disease, or the equal-error-harms rationale for the threshold rule."},
+        "m3": {"mark": "missing", "note": "The interpolation and comparison are presented as bare arithmetic, never framed as a test's expected-utility value."},
+        "m4": {"mark": "missing", "note": "The zero-difference result is never connected to 'the test is worthless' or to table 7.2."},
+        "m5": {"mark": "missing", "note": "The 0.1 difference is never connected to 'the test is worth .1' or to table 7.3."},
+        "m6": {"mark": "missing", "note": "No mention of the reported finding that many subjects wanted the test anyway."},
+        "m7": {"mark": "missing", "note": "No statement that the values are gross of any test cost."}
+      },
+      "invented": []
+    }
+  },
+  "case-06": {
+    "X": {
+      "items": {
+        "m1": {"mark": "missing", "note": "The risk-ladder numbers appear but are explicitly flagged as idle and unconnected to any risk-reduction ladder concept."},
+        "m2": {"mark": "missing", "note": "No cost concept appears at all; only two unknown ratio values are compared."},
+        "m3": {"mark": "changed", "note": "Shows two affine differences are equal regardless of position, but frames it as a general math fact, not tied to 'expected benefit is the same per point.'"},
+        "m4": {"mark": "missing", "note": "The stop-if-cost-exceeds-benefit rule is not stated; only an anonymous comparison of two unknowns."},
+        "m5": {"mark": "kept", "note": "Both unknown ratio inputs make the comparison unresolvable, so no stopping point is determined."}
+      },
+      "invented": []
+    },
+    "Y": {
+      "items": {
+        "m1": {"mark": "kept", "note": "Explicitly lists the precaution ladder (unlocked 20, locked 5, double-lock 3, alarm 2, weapon-or-sign 1, guard 0.1)."},
+        "m2": {"mark": "missing", "note": "Mentions cost and added dangers generically but never states that marginal cost rises with each further point."},
+        "m3": {"mark": "kept", "note": "Explicitly shows the 20->19 and 1->0 one-point reductions are equal in size, matching the source's risk-ladder point."},
+        "m4": {"mark": "kept", "note": "Explicitly states the rule: stop when the cost of the next percent exceeds its reduction in expected disutility."},
+        "m5": {"mark": "kept", "note": "Both next-cost and next-benefit are unspecified, so the decision is left unresolved with no stopping point determined."}
+      },
+      "invented": []
+    }
+  },
+  "case-07": {
+    "X": {
+      "items": {
+        "m1": {"mark": "kept", "note": "A two-outcome prior distribution with probabilities 4/5 and 1/5 is declared, matching the .8/.2 priors."},
+        "m2": {"mark": "missing", "note": "Five proportion readings are given but never mapped to which test/disease each conditional rate belongs to."},
+        "m3": {"mark": "missing", "note": "No statement that tests are compared by informativeness rather than by matching a favored hypothesis."},
+        "m4": {"mark": "changed", "note": "Instead of concluding the smear is better, the comparison fails with a type error and the decision cannot resolve."},
+        "m5": {"mark": "missing", "note": "No mention of the congruence-heuristic finding or its attribution to Baron, Beattie and Hershey."},
+        "m6": {"mark": "kept", "note": "The binary choice structure implies only one test can be selected."}
+      },
+      "invented": []
+    },
+    "Y": {
+      "items": {
+        "m1": {"mark": "kept", "note": "Explicitly names chamber/elks diseases with priors 4/5 and 1/5."},
+        "m2": {"mark": "kept", "note": "Explicitly states tetherscopy's and smear's positive rates conditional on each disease, matching the source figures."},
+        "m3": {"mark": "changed", "note": "Compares tests via false-positive rates (an informativeness proxy) but never contrasts this against the congruence-with-favored-hypothesis approach."},
+        "m4": {"mark": "changed", "note": "Instead of concluding the smear is better, both relevant queries fail with a type error and the decision cannot resolve."},
+        "m5": {"mark": "missing", "note": "No mention of the congruence-heuristic finding or its attribution to Baron, Beattie and Hershey."},
+        "m6": {"mark": "kept", "note": "The binary choice structure implies only one test can be selected."}
+      },
+      "invented": []
+    }
+  },
+  "case-08": {
+    "X": {
+      "items": {
+        "m1": {"mark": "kept", "note": "States the $6,000,000 budget for the heroic procedure versus $1,000 per-life vaccination cost."},
+        "m2": {"mark": "kept", "note": "The policy explicitly chooses vaccinate only if redirection is possible, otherwise the heroic procedure."},
+        "m3": {"mark": "kept", "note": "Computes 6,000 lives if redirected and resolves to heroic-procedure since redirection is impossible, with the 'not necessarily wrong' caveat quoted."},
+        "m4": {"mark": "kept", "note": "Explicitly quotes the policy's 'other things equal' caveat alongside the redirect-if-feasible rule."}
+      },
+      "invented": []
+    },
+    "Y": {
+      "items": {
+        "m1": {"mark": "missing", "note": "The ratio of 6,000,000 to 1,000 is computed but explicitly called an unrelated standalone calculation, never framed as two uses of money with different cost per life."},
+        "m2": {"mark": "kept", "note": "Resolution explicitly hinges on whether the bound value equals the 'possible' category, mirroring the redirect-dependency."},
+        "m3": {"mark": "missing", "note": "The 6,000 figure is explicitly said to play no role in the decision, so the redirect-would-save-more-lives conclusion is not conveyed, nor is the 'not necessarily wrong' caveat."},
+        "m4": {"mark": "missing", "note": "No mention of 'other things equal' or that consistency is not the only virtue."}
+      },
+      "invented": []
+    }
+  },
+  "case-09": {
+    "X": {
+      "items": {
+        "m1": {"mark": "kept", "note": "The drink-rule is described as a plan intended for 'similar future evenings,' matching a rule covering a class of occasions."},
+        "m2": {"mark": "changed", "note": "An expectation relating tonight and similar-nights is reported, but its specific violation-predicts-violation content is left unspecified rather than stated."},
+        "m3": {"mark": "missing", "note": "No statement that seeing the class rather than the single case can make moderation win."},
+        "m4": {"mark": "missing", "note": "No mention of the three responses to rule violation (exceptions, self-punishment cycles, defeat)."},
+        "m5": {"mark": "kept", "note": "Explicitly attributes the account to Ainslie and distinguishes it from this person's actual choice."}
+      },
+      "invented": []
+    },
+    "Y": {
+      "items": {
+        "m1": {"mark": "missing", "note": "The plan is described only as targeting 'the second time point,' without conveying it covers a repeating class of similar occasions."},
+        "m2": {"mark": "changed", "note": "An unspecified condition-to-condition expectation is reported, but the specific violation-predicts-violation content and 'belief not certainty' framing are not established."},
+        "m3": {"mark": "missing", "note": "No statement that seeing the class rather than the single case can make moderation win."},
+        "m4": {"mark": "missing", "note": "No mention of the three responses to rule violation."},
+        "m5": {"mark": "missing", "note": "No attribution to Ainslie or mention that this is not a clinical protocol."}
+      },
+      "invented": []
+    }
+  },
+  "case-10": {
+    "X": {
+      "items": {
+        "m1": {"mark": "missing", "note": "Only the candy/Halloween study is present; no mention of three studies or the other two examples."},
+        "m2": {"mark": "missing", "note": "No dinner-timing content appears anywhere."},
+        "m3": {"mark": "missing", "note": "No coupon/two-year-window content appears anywhere."},
+        "m4": {"mark": "changed", "note": "The variety-share numbers (1 vs 0.52) are computed, but the direct comparison query fails as invalid instead of stating simultaneous yields more variety."},
+        "m5": {"mark": "missing", "note": "No statement that which candy choice serves the children's goals is unknown or that diversification bias rests on an assumption."}
+      },
+      "invented": []
+    },
+    "Y": {
+      "items": {
+        "m1": {"mark": "missing", "note": "Only bare numbers from one study appear, with no indication there were three studies at all."},
+        "m2": {"mark": "missing", "note": "No dinner-timing content appears anywhere."},
+        "m3": {"mark": "missing", "note": "No coupon/two-year-window content appears anywhere."},
+        "m4": {"mark": "missing", "note": "The numbers are never connected to candy, children, or variety at all, and the direct comparison fails as invalid."},
+        "m5": {"mark": "missing", "note": "No statement about children's goals or the diversification-bias assumption, and no subject matter is identified at all."}
+      },
+      "invented": []
+    }
+  },
+  "case-11": {
+    "X": {
+      "items": {
+        "m1": {"mark": "missing", "note": "The numbers 10, 8, 16 appear but are not identified as a known risk versus an uncertain risk's best guess and upper bound."},
+        "m2": {"mark": "missing", "note": "No statement that it costs the same to halve either risk or that all funds go to one."},
+        "m3": {"mark": "changed", "note": "Two independently-sourced policies are noted, but not named as best-guess vs. upper-bound or tied to government practice."},
+        "m4": {"mark": "missing", "note": "Two decisions resolve differently and a difference of 1 is confirmed, but this is never tied to best-guess/upper-bound choices or lives per year."},
+        "m5": {"mark": "missing", "note": "No statement that the conclusion depends on the best guess being unbiased, which is untested."},
+        "m6": {"mark": "missing", "note": "No mention of the source's own inconsistency about the initial fatality figures."}
+      },
+      "invented": []
+    },
+    "Y": {
+      "items": {
+        "m1": {"mark": "kept", "note": "Explicitly states risk-a at 10 deaths/year, risk-b best guess 8 and upper bound 16."},
+        "m2": {"mark": "kept", "note": "States funds are allocated entirely to one risk, with an equal halving weight applied to both options."},
+        "m3": {"mark": "kept", "note": "Explicitly attributes the two policies to the best-guess-unbiased assumption versus the government's upper-95%-bound practice."},
+        "m4": {"mark": "kept", "note": "Explicitly resolves best-guess to fund-a, upper-bound to fund-b, and computes a 1 death/year loss for the upper-bound rule."},
+        "m5": {"mark": "missing", "note": "No statement that the conclusion depends on the best guess being unbiased, which is untested."},
+        "m6": {"mark": "missing", "note": "No mention of the source's own inconsistency about the initial fatality figures."}
+      },
+      "invented": []
+    }
+  },
+  "case-12": {
+    "X": {
+      "items": {
+        "m1": {"mark": "missing", "note": "No mention of vases, same purchase price, or perfectly correlated damage; fully anonymized."},
+        "m2": {"mark": "missing", "note": "The numbers 12, 10, 200 appear but are never identified as premiums or a payout, nor is an affordability constraint stated."},
+        "m3": {"mark": "missing", "note": "No mention of subjective values ($800/$200) or that they don't change the payout."},
+        "m4": {"mark": "kept", "note": "Shows the same option dominates before and after the shift, capturing that the cheaper option's ranking is preserved regardless of payout."},
+        "m5": {"mark": "missing", "note": "No mention of the reported finding that most subjects chose to insure the loved vase."},
+        "m6": {"mark": "missing", "note": "No mention of the consolation explanation."}
+      },
+      "invented": []
+    },
+    "Y": {
+      "items": {
+        "m1": {"mark": "changed", "note": "Correlated damage is conveyed (both vases damaged or not together), but the vases' equal purchase price ($200 each) is not stated and is conflated with the 'other' vase's subjective worth."},
+        "m2": {"mark": "kept", "note": "States both policies pay out $200 with premiums of $12 (loved) vs $10 (other), and the decision is framed as choosing one."},
+        "m3": {"mark": "kept", "note": "Explicitly notes the $800/$200 subjective worth figures play no role in the payout computation."},
+        "m4": {"mark": "kept", "note": "Explicitly resolves to insure-other, the cheaper $10-premium policy, under money dominance."},
+        "m5": {"mark": "missing", "note": "No mention of the reported finding that most subjects chose to insure the loved vase."},
+        "m6": {"mark": "missing", "note": "No mention of the consolation explanation."}
+      },
+      "invented": []
+    }
+  }
+}

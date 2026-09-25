@@ -1,0 +1,20 @@
+{
+  "notebooks": 47,
+  "executed_code_cells": 255,
+  "dsl_invocations": 94,
+  "reviewed_requirements": 104,
+  "families_linked": 26,
+  "local_links_checked": 362,
+  "verification": "Source/runtime digests, visible code/output integrity, independent arithmetic and semantic controls passed; not a semantic admission verdict",
+  "dialogue": {
+    "empty_prompt_no_call": true,
+    "live_preceding_cells_and_outputs": true,
+    "missing_context_refused": true,
+    "dispatch_backend": "mocked; no live call",
+    "configured_model": "gpt-5.6-sol",
+    "adapter_sha256": {
+      "solveit_kernel.py": "0f971bf05b4d5a45b53dd1e7843aaf45996ba4ba74670cbd7e9981c90890e71d",
+      "solveit_dialogue.py": "0dd2304ffafe2dd1d525a5a85f0dbf565342c96db985ef49dbf499d2887af8c3"
+    }
+  }
+}

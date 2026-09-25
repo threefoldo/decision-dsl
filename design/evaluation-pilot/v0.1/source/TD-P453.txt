@@ -1,0 +1,179 @@
+504                                                                               RISK
+
+and whether the acceptable level of the risk was higher or lower than its current level
+(and by what ratio); “acceptable” was defined as the point where further reductions
+in the risk would not be worth their cost. They were asked other questions about risk
+characteristics: voluntariness, immediacy of effect, knowledge that we have about
+the risk, controllability, newness, chronic versus catastrophic, common-dread, and
+severity of consequences. Each characteristic was described briefly. For example,
+chronic-catastrophic was described as, “Is this a risk that kills people one at a time
+(chronic risk) or a risk that kills large numbers of people at once (catastrophic risk)?”
+and common-dread was described as “Is this a risk that people have learned to live
+with and can think about reasonably calmly, or is one that people have great dread for
+— on the level of a gut reaction?” Each answer was on a 7-point scale, for example,
+from “risk assumed voluntarily” to “ risk assumed involuntarily.”
+    The answers to some of these questions correlated with each other across the
+risks. For example, risks that were rated as being unknown were also rated as being
+new, and the same risks tended to be rated as involuntary. Risks that were rated as
+“dread” also tended to be rated as “catastrophic.” These correlations were analyzed
+into factors. The idea of factor analysis is this: When a group of items correlate
+highly with each other, it is because they are all affected by the same underlying
+characteristic. This characteristic may be something like a sort of feeling or intuition
+about the risks in question. It need not correspond to any question that was asked.
+Factor analysis applies this assumption to a set of correlations (every question with
+every other question) and, making various assumptions, reports what the underly-
+ing characteristics, the factors, might be. Each factor is described in terms of its
+correlations with the original questions.
+    There were two main factors. Factor 1 was correlated highly with — and thus ex-
+plained the correlations among — unknown, new, involuntary, and delayed. Factor 2
+was correlated highly with severity of consequences (certainty of being fatal), dread,
+and catastrophic. Risks judged high on Factor 1 were food coloring, food preserva-
+tives, pesticides, spray cans, and nuclear power. (Recall, these studies were done in
+the U.S. in the early 1980s.) Low items were hunting, motorcycles, fire fighting, and
+mountain climbing. Risks high on Factor 2 were commercial aviation and nuclear
+power. Low items were power mowers and home appliances.
+    Factor 2 correlated most highly with the items concerning need for greater regu-
+lation. Factor 1 correlated with these items in one study that used more risk items.
+Many of the extra items were chemicals that were judged to be both unknown and
+needing more regulation. Need for more regulation did not correlate with the ac-
+tual magnitude of the risk. The single item that the subjects (except for the experts)
+thought needed the most additional regulation was nuclear power.
+
+Voluntary versus involuntary
+We spend a lot more money reducing involuntary risks than voluntary ones. We make
+laws to reduce the level of smoke in the air, but we do not ban cigarettes. Several
+studies have examined the economic benefits and risks of activities and have calcu-
+RISK REGULATION AND THE INTUITIONS THAT SUPPORT IT                                  505
+
+lated a ratio. The economic benefits are calculated either in terms of contributions
+to the average person’s income or in terms of how much the average person spends
+on it. The risks are the annual fatalities. Among the activities with high risk/benefit
+ratios were (when these studies were done) motorcycles, smoking, alcohol, hunting,
+swimming, and air travel (including private planes). For example, air travel (a typi-
+cal member of this group) had (in 1979) about 1,000 fatalities in return for benefits
+of about $3,000,000,000 (Fischhoff, Lichtenstein, Slovic, Derby, and Keeney, 1981,
+p. 85). Among the activities with low risk/benefit ratios were commercial air travel,
+nuclear power, large construction, home appliance, and railroads, with an average
+benefit of about $30,000,000,000 for every 1,000 fatalities. These estimates are very
+loose, of course, and they vary from study to study (Fischhoff et al., 1981). But the
+point is clear, we spend more money regulating involuntary risks.
+    In the psychometric study just described (Slovic et al., 1985), involuntary expo-
+sure, as judged by the subjects, was correlated with judged need for more stringent
+regulation, across risks. This seems at first to be a bias. We could save more lives by
+spending resources more equally on voluntary and involuntary risks.
+    But, on closer examination, it is not clearly a bias. People may differ in the value
+(utility) they place on their lives or health, relative to the value the place on other
+things, such as the excitement of skiing or riding a motorcycle, the cool image of the
+smoker, or the social benefits and good feeling that comes from alcohol. If this is true
+to some extent, then — to that extent — people who suffer or die from these activities
+are just getting what they bargained for. They accepted the risk as part of the deal. At
+least some of these people made a rational decision to ride a motorcycle, go skiing, or
+drink. If the decision was rational for them, then any government attempt to prevent
+them from doing these things would be a harm. By contrast, nobody gets any thrill
+from the risk of exposure to air pollution or bacteria in the water. Thus, our relative
+lack of concern for voluntary risks might be rational.
+    Of course, we might overdo it. Some of these activities affect others, if only
+because we could not bring ourselves to deny treatment and, if needed, lifetime care
+to someone who suffered brain damage from not wearing a motorcycle helmet, so
+we would end up paying for this. It is hard to tell, though, whether our concern with
+voluntary risk is too much, too little, or about right.
+
+
+Known versus unknown
+Recall that Factor 1 from the psychometric studies includes unknown risk. Most
+unknown risks are those of new technologies, such as new kinds of crops resulting
+from genetic engineering. In some studies, people think that risks should be more
+highly regulated when the level of the risk is unknown. This belief is related to the
+ambiguity effect discussed in Chapter 11. Ambiguity is the perception that missing
+information could change our probabilities. People tend to avoid ambiguous options.
+Attitudes toward risk regulation seem to be based on the idea that allowing the public
+to be exposed to an unknown risk is an option of this sort.
+506                                                                                  RISK
+
+    Government agencies often incorporate this attitude into their policies. When the
+U.S. government regulates toxic substances, it tries first to establish the frequency
+of effects (poisoning, death, and other health effects) resulting from each chemical.
+The frequency is equivalent to the probability for the average person. Each estimate
+has some uncertainty around it, and this is represented as a 95% confidence interval.
+For example, the best guess might be “ten cases per year” but the interval might be
+“a 95% chance that the number of cases will fall between five and twenty.” Govern-
+ment agencies typically use the upper bound of the 95% confidence interval as their
+estimate for policy purposes (Zeckhauser and Viscusi, 1990). In some cases, this
+policy leads to expensive cleanups that would not be done if the decision were based
+on the expected benefit (Viscusi, Hamilton, and Dockins, 1997).
+    Such responses to ambiguity can result in too many resources being spent on re-
+ducing ambiguous risks, when the same resources could do more good elsewhere.
+Suppose two risks have ten expected fatalities per year. For risk A (like auto acci-
+dents), we have had extensive experience and we know that this figure is accurate.
+For risk B, the best guess is eight, but the 95% confidence interval ranges as high
+as sixteen. If we think it is equally costly to reduce each risk by 50%, whatever its
+level, and if we must allocate funds between these two risks, we will allocate all the
+funds to B. If we go according to the best guess, we will allocate all the funds to A.
+If we allocate funds according to the upper bound, then we will — on the average,
+across many decisions of this type — do a little less well than we could do. On the
+average, we will cut the total fatality rate by four instead of five.
+    This argument depends on one crucial assumption. This is that the “best guess”
+is unbiased for unknown risks. If the best guess for unknown risks is systematically
+too low, then the strategy of using a safety factor is normatively correct. (Of course,
+it could be that the bias goes the other way.) To my knowledge, this assumption has
+not been tested.
+
+Catastrophic versus individual
+Slovic et al. (1984) found that people are more frightened of risks with potentially
+catastrophic outcomes, such as nuclear power-plant meltdowns, than of risks that are
+expected to cause greater harm at a predictable rate, such as air pollution from the
+burning of fossil fuels. This was also found in the psychometric research described
+earlier. Public reactions seem to follow the same principle. Every day in the United
+States, a dozen children are killed by guns, one at a time. The public and its represen-
+tatives were galvanized into action by a couple of well-publicized incidents in which
+several school children were shot at once. This was, as several observers noted, a
+“statistical blip” in the overall problem. But the fact that the deaths happened all
+at once made people more concerned. Can our concern with catastrophic risks be
+justified?
+     One possible justification is that the utility of a life lost increases with the number
+of lives already lost. A disaster that kills 10,000 people could be 100,000 times worse
+than an accident that kills ten. But, to a first approximation, the people who matter
+OTHER BIASES IN RISK JUDGMENTS                                                       507
+
+most are those at risk. To a person faced with death in an accident, or from a disease,
+the number of other people in the same situation at the same time would not seem to
+matter much.
+     There are, however, other effects. Catastrophic disasters cause great fear because
+they are well publicized. They may cause extra grief because of the loss of com-
+munities and institutions as well as individuals. Other factors work the other way,
+though. The loss of even a single life from an unexpected source, such as a grape
+laced with cyanide, can have great significance because of its “signal value” (Slovic
+et al., 1984), that is, the fact that it indicates a previously unknown threat. Additional
+deaths from the same source would not increase the resulting worry as much as the
+first death did. So the utility function would decrease with lives lost.
+     If we take the view that risk estimates are only approximate anyway, and the view
+that death is much more serious than fear or grief in those who are still alive, then it
+would make sense to ignore many of these factors and assume that lives are equally
+valuable.
+
+Benefit
+Alhakami and Slovic (1994) asked subjects about the risks and benefits of a number
+of technologies. In general, subjects thought that technologies with greater benefits
+had lower risks. If decisions to deploy technologies were normatively correct, the
+correlation would probably be positive rather than negative. Technologies with great
+benefits would be deployed despite their great risks, while those with small benefits
+would not be used unless their risks were small as well.
+    Alhakami and Slovic suggest that the observed negative correlation between risk
+and benefit judgments arises from affective reactions: when a technology seems
+“good,” people downplay its risks. Alternatively, the result is an example of belief
+overkill.
+
+
+Other biases in risk judgments
+Going beyond the three main issues raised by the psychometric approach — volun-
+tary, unknown, and catastrophic — other biases can help explain the misallocation
+of resources by governments, and also by individuals.
+
+Neglect of probability
+Perhaps the simplest of these bias to fail to consider probability at all. Baron,
+Granato, Spranca, and Teubal (1993) gave children the following question:
+
+      Susan and Jennifer are arguing about whether they should wear seat
+      belts when they ride in a car. Susan says that you should. Jennifer says
+      you shouldn’t. . . . Jennifer says that she heard of an accident where a car
+

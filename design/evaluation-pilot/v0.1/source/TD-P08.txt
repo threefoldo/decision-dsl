@@ -1,0 +1,185 @@
+THE PSYCHOLOGY OF HYPOTHESIS TESTING                                                 177
+
+the necessity or the sufficiency of some condition, in order to get a “point” toward
+their total score. For example, a rule about necessity was “I get a point only if the
+light goes through the shaded square.” Here, if the rule were true, going through the
+shaded square would be necessary in order to get a point. A rule about sufficiency
+was, “If the light goes through the shaded square, I get a point.” Here, going through
+the square is sufficient, but there may be some other way to get a point. Subjects
+in the rule condition did well at testing both kinds of rules. Subjects in the reward
+condition, however, did well at testing the rule about sufficiency but poorly at testing
+the rule about necessity. Statements about necessity require tests with sequences that
+do not move the light through the shaded square (to see whether there is any other
+way of getting the reward). Subjects in the rule condition made far fewer such tests
+than those in the reward condition, as though they were still interested in getting the
+reward.
+    These experiments probably are analogous to real situations — for example, in
+classrooms — in which people are induced to work for extrinsic rewards such as
+grades. The reward may be effective in encouraging the work in question, but it may
+reduce the commitment to other valuable goals — such as satisfying one’s curiosity
+— that could otherwise motivate the same behavior. Once students find a way of
+getting the reward of grades, they may be less inclined to try other ways of thinking
+that might teach them something about the real world that would ultimately enable
+them to obtain rewards much more important to them than good grades.
+
+Information bias and the value of information
+The value of relevant information can be calculated in advance, before we know what
+the answer to a question will be. A normative model of hypothesis testing can then
+be specified in these terms. The best test of the hypothesis is the one that yields the
+most relevant information.
+    In essence, what we want to calculate is the extent to which specific informa-
+tion that we have or can get will help us to decide correctly among actions, such as
+which disease should be treated or which scientific hypothesis should be accepted as
+a basis for further experimentation. Let me suggest how this might be done, in the
+context of some examples from medical diagnosis. Medical diagnosis is useful for
+this purpose because probability is obviously involved. Only rarely can a physician
+diagnose a disease with absolute certainty. Scientific reasoning, I have argued, is
+also probabilistic, but it is more difficult to analyze many scientific situations in this
+way, because it is more difficult to list the possible hypotheses.
+    Consider the following diagnostic problems (Baron, Beattie, and Hershey, 1988)
+for a group of fictional diseases:
+
+      1. A patient’s presenting symptoms and history suggest a diagnosis of
+         globoma, with about .8 probability. If it isn’t globoma, it’s either
+         popitis or flapemia. Each disease has its own treatment, which is
+         ineffective against the other two diseases. A test called the ET scan
+178                                                                     HYPOTHESIS TESTING
+
+            would certainly yield a positive result if the patient had popitis, and
+            a negative result if she has flapemia. If the patient has globoma, a
+            positive and negative result are equally likely. If the ET scan was the
+            only test you could do, should you do it? Why, or why not?
+       2. A [different] patient has a .8 probability of umphitis. A positive Z
+          ray result would confirm the diagnosis, but a negative result would
+          be inconclusive; if the result is negative, the probability would drop
+          to .6. The treatment for umphitis is unpleasant, and you feel it is just
+          as bad to give the treatment to a patient without the disease as to let
+          a patient with the disease go untreated. If the Z ray were the only
+          test you could do, should you do it? Why, or why not?
+In their answers to both problems, many subjects said that it would be worthwhile to
+perform the test in question, even if it was somewhat costly, and even though they
+understood that this test was the only one that could be done before a decision about
+treatment was made. (In the first problem, they also assumed that the three diseases
+were equally serious, and equally treatable, so that we would treat only the most
+likely disease.) In neither case, however, can the test affect the action to be taken. In
+the first problem, because the probability for globoma is so high (.8), we will treat
+globoma no matter what the test says; globoma will be the most likely disease before
+and after treatment. Likewise, in the second problem, we will treat the umphitis,
+no matter what the test says. The tests, which would give inconclusive results, are
+worthless for the purpose of deciding what to do. They cannot affect our decision.
+    Sometimes we want information because we are simply curious. In treating pa-
+tients, however, we clearly should not spend money or take risks simply to satisfy
+our own curiosity: Our goal is to help the patient get well. Subjects who feel that the
+tests are worth doing may be pursuing an inappropriate goal (satisfying their curios-
+ity or seeking information for its own sake), which, on reflection, they would decide
+not to pursue. In fact, when we interviewed and presented this argument to them, all
+of them admitted that the tests were worthless.11
+    We can think about these problems more formally in terms of the concept of
+“expected utility” (described in detail in Chapter 10). Utility is, in essence, a measure
+of the degree of achievement of goals. In these problems we have been considering,
+we can assume that there is some utility in treating the right disease (in problem 1)
+or making the correct decision (in problem 2), and no utility in treating the wrong
+disease or making the wrong decision. The units for measuring utility are arbitrary,
+so we can say (to allow us to calculate) that the utility of a correct decision is 1, and
+the utility of an incorrect decision is 0.
+   11 Anecdotes suggest that physicians make the same error. In one case, a physician wanted to do a
+
+CAT scan (an expensive test) for a woman with acute lower-back pain. An X ray had already been done
+and had ruled out essentially all of the likely conditions that would require any treatment other than bed
+rest. When the woman asked the physician why he wanted to do the CAT scan, he said that he wanted to
+“confirm a diagnostic impression.” When the woman asked whether any test result could possibly affect
+treatment, the physician could not think of any way in which it might. The test was not done, and the
+woman recovered. Reuben (1984) provides other anecdotes like this one.
+THE PSYCHOLOGY OF HYPOTHESIS TESTING                                                  179
+
+
+      Table 7.1: ET scan results and incidence of three diseases in 100 patients
+
+
+                 Test result           Globoma      Popitis    Flapemia
+                 Positive ET scan         40          10           0
+                 Negative ET scan         40           0          10
+                 All patients             80          10          10
+
+
+
+     Expected utility applies to a choice with probabilistic (uncertain) outcomes. It is
+the average utility we would obtain if we made the same choice repeatedly and the
+outcomes occurred with their respective probabilities. It is therefore the utility we
+can expect on the average. In these problems, there are two choices: test or no test.
+(There are also essentially two outcomes, correct treatment or incorrect treatment.)
+To calculate expected utility, we consider all of the outcomes of a given choice, such
+as not testing. We multiply the probability of each outcome (given the choice) by its
+utility, and we add up these numbers across the outcomes. For example, in problem
+1, for no test the probability of a correct treatment is .8 (assuming we treat globoma),
+and the probability of an incorrect treatment is .2. The utility of a correct treatment
+is (we have assumed) 1, and the utility of an incorrect treatment is 0. The expected
+utility of this choice (no test) is thus .8 · 1 + .2 · 0, or .8. Because we have defined
+the utility of a good outcome as 1 and the utility of a bad outcome as 0, the expected
+utility is equal to the probability of a good outcome.
+     Note that the utility of the other choice, testing, is the same. The probability of
+correct treatment is still .8, with or without doing the test. This is because doing the
+test cannot change the overall probability that the patient has globoma. Table 7.1
+may make this clear. The top two rows show ET scan test results for 100 patients,
+indicating how many patients with each disease had each test result. The bottom row,
+the sum of the other two rows, shows the overall prevalence of the three diseases. If
+no test is done, the figures in the row for “all patients” allow us to calculate the
+probability of the three diseases: .8 for globoma and .1 for each of the others. If the
+test is done and is positive, the top row indicates that the probability of globoma is
+still .8. The same is found for a negative result. Therefore the test outcome cannot
+affect our judgment of the probability of globoma, the most likely disease, and we
+should treat globoma with or without knowledge of the test result.
+     Table 7.2 gives similar information for problem 2. In this case, the test can affect
+the probability of the most likely disease, but it again cannot affect our decision about
+treatment. If we do not do the test, we will have an 80% chance of giving the correct
+treatment, so the expected utility of this choice would be .8 · 1 + .2 · 0, or .8. If we do
+the test and it is positive, the expected utility would be higher. Likewise, if the test
+is negative, the expected utility would be lower: but we must decide whether or not
+to do the test before we know what the outcome will be. Therefore, we must think
+180                                                         HYPOTHESIS TESTING
+
+
+       Table 7.2: Z ray test results and incidence of umphitis in 100 patients
+
+
+                     Test result        Umphitis     No umphitis
+                     Positive Z ray       50              0
+                     Negative Z ray       30             20
+                     All patients         80             20
+
+
+
+       Table 7.3: Z ray test results and incidence of umphitis in 100 patients
+
+
+                     Test result        Umphitis     No umphitis
+                     Positive Z ray       50              0
+                     Negative Z ray       20             30
+                     All patients         70             30
+
+
+
+of what we will do for each outcome of the test. We realize that, for either outcome,
+we will treat umphitis. Regardless of the outcome of the test, we will treat the same
+eighty patients correctly that we would have treated otherwise.
+     The test would have some value if the situation were as shown in Table 7.3. Here,
+if we do the test and it is positive, we would treat umphitis and be correct every time.
+If we do the test and it is negative, this time we would not treat umphitis, and we
+would be correct 60% of the time (30 out of 50 patients). Overall, if we do the test,
+we would treat 80 out of 100 patients correctly. If we do not do the test, however,
+we would treat umphitis, and we would be correct only 70% of the time; we would
+treat correctly only 70 out of 100 patients. Therefore, in a group of 100 patients, we
+would treat 70 correctly if we do not do the test, and we would treat 80 correctly
+if we do the test. This is because the test result makes a difference; it affects the
+action we would take. Overall, the expected utility of the test is .8 − .7, or .1. This
+corresponds to the 10 extra patients out of 100 who would be treated correctly only
+if the test is done.
+     In sum, a test has some expected utility only if it can affect the action we would
+take. Subjects in experiments, however, show a bias in which they seek information
+even when it cannot affect action. This information bias can occur elsewhere: in
+medical practice, in organizations, and in daily life. What is not worth knowing is
+not worth knowing.
+     We can apply the same kind of analysis to compute the relative value of different
+possible tests or questions. Consider the water example on p. 174, which showed a
+congruence bias, a preference for questions that yield a positive answer if the favored
+

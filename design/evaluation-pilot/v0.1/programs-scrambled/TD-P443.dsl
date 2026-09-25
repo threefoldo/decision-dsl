@@ -1,0 +1,1 @@
+(decision-model n1 (version "decision-v0.2") (dimension n2 "s1" (ratio (n3 1 0))) (bind n4 (value n2 13 n3)) (bind n5 (value n2 13 n3)) (bind n6 (value n2 25 n3)) (bind n7 (value n2 13 n3)) (bind n8 (call difference n6 n7)) (bind n9 (call ratio n5 n4)) (query n8 n8) (query n9 n9) (query n10 (call ratio n7 n6)) (query n11 (call compare n5 n8)))

@@ -1,9 +1,11 @@
 # The operating model — how the factory's power tools compose into one system
 
-This is the integrating document. Every other file in this repo is an instance of what this page
-declares. If a tool seems to overlap another, this page says which axis each is on and where they
-cross. **When a conflict appears between this page and a line's local habit, this page wins; if this
-page is wrong, that is a `project.principle` defect — route it through feedback, don't fork it.**
+**Scope under [Foundation v1.0](../FOUNDATION-v1.0.md):** this imported operating model describes
+omega-factory measurement infrastructure for research lines that explicitly adopt it. The
+[project foundation](../FOUNDATION.md) governs Decision DSL's purpose, source boundary, and acceptance;
+[DESIGN.md](../DESIGN.md) describes its active design approach. This page does not govern every file
+or override that foundation. Within an adopting line, it coordinates the mechanisms below; defects
+in those mechanisms follow that line's feedback process. Existing experiment contracts remain unchanged.
 
 ## 0. The one principle
 
@@ -42,10 +44,12 @@ PROJECT  (runtime — mechanism, no state)          LINE  (program + state)
 **`learning/` is the fourth place** — where the human comes to *understand* the LLM's output, in
 two session kinds: **chat** (a Claude Code session, talking directly with the LLM; kept as dated
 digests) and **notebook** (Jupyter; run experiments, review a line's real data hands-on). It
-produces no evidence, no deliverables, no verdicts — reading lines' state read-only, never a
-verification channel (an LLM answer is a study aid; a re-plot is comprehension, not measurement).
-A defect discovered while learning routes through the line's `feedback/` like any observation. It
-is the one place where human-readability beats agent-readability. See `../learning/README.md`.
+is a read-only understanding surface in the imported factory workflow: an LLM explanation or a
+re-plot does not become an admitted measurement merely by appearing there. Decision DSL also stores
+executable probes and recorded results under `learning/`; their evidence status depends on their
+methods, provenance, and review, not their directory. A notebook run can demonstrate computation
+without establishing semantic coverage. Lines using the factory gates still follow their own
+admission rules. A defect discovered while learning routes through the adopting line's `feedback/`.
 
 ## 1. The three axes (why six tools are not six overlapping things)
 

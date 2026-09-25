@@ -1,0 +1,86 @@
+{
+  "review_date": "2026-09-19",
+  "scope": "Bounded selection of familiar concept-operation examples; not a general literature survey.",
+  "sources": [
+    {
+      "id": "reasoning-with-concepts",
+      "title": "Reasoning with Concepts: Conceptual Spaces as a Framework",
+      "authors": [
+        "Peter Gärdenfors",
+        "Matías Osta-Vélez"
+      ],
+      "year": 2026,
+      "publisher": "MIT Press",
+      "doi": "10.7551/mitpress/15931.001.0001",
+      "acquisition": "Reused user-provided local chapter PDFs",
+      "read": "Chapter 2 pp.14–15,21–26; chapter 3 pp.39–40; chapter 5 pp.67,70–71",
+      "evidence": "Theoretical distinctions and familiar examples; no calibrated example coordinates."
+    },
+    {
+      "id": "bechberger-kuehnberger-implementation",
+      "title": "A Comprehensive Implementation of Conceptual Spaces",
+      "authors": [
+        "Lucas Bechberger",
+        "Kai-Uwe Kühnberger"
+      ],
+      "year": 2018,
+      "venue": "Proceedings of AIC 2017, CEUR-WS Vol.2090, pp.41–54",
+      "event_date": "2017-11-01/2017-11-03",
+      "publication_date": "2018-04-19",
+      "landing_url": "https://ceur-ws.org/Vol-2090/",
+      "pdf_url": "https://ceur-ws.org/Vol-2090/paper4.pdf",
+      "acquired": "2026-09-19",
+      "version": "Proceedings PDF",
+      "read": "Sections 2.1–2.3 and 4, PDF pages2–6 and9–12; operation definitions and illustrative fruit model.",
+      "extraction": "pdftotext -layout; annotation warnings did not prevent text extraction; no source formulas or parameter table copied into notebook models.",
+      "reuse": "Crisp operation examples are authored adaptations, not a reproduction of the fuzzy algorithm."
+    }
+  ],
+  "files": [
+    {
+      "path": "learning/reference/Reasoning with Concepts/Conceptual Spaces as a Framework.pdf",
+      "sha256": "2173dff38ffdb265477d23cb00d807bfcedef8cde0f39c226e503ee6bd1c0a26"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/c002200_9780262053419.pdf",
+      "sha256": "51885b2855212467e0dc921019ad15365c7766d5f29b041be27753b489503ba7"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/c003300_9780262053419.pdf",
+      "sha256": "f614737dcfed70125e24731b0e444e398d0410fb36ebc15b612fbdb3d7f93ee9"
+    },
+    {
+      "path": "learning/reference/Concept operations/Bechberger-Kuehnberger-2018.pdf",
+      "sha256": "28544dead5069b74d52113fa090f46b5f7286bec0342b34afe44f01837a2a504"
+    }
+  ],
+  "research_log": [
+    {
+      "action": "local search",
+      "query": "Concept examples and operation names across existing extracted chapter text",
+      "outcome": "Selected color, fruit salience, and bird expectation passages."
+    },
+    {
+      "action": "web discovery",
+      "queries": [
+        "Gärdenfors conceptual spaces apple tomato dates dessert similarity",
+        "Bechberger Kühnberger conceptual spaces fruit apple pear conceptual operations intersection projection"
+      ],
+      "selected": "https://ceur-ws.org/Vol-2090/paper4.pdf"
+    },
+    {
+      "action": "metadata verification",
+      "source": "https://ceur-ws.org/Vol-2090/",
+      "outcome": "AIC 2017 proceedings; published April19 2018; paper pp.41–54."
+    },
+    {
+      "action": "scope-only source",
+      "source": "https://arxiv.org/abs/1706.06366",
+      "status": "abstract read; full text not used"
+    },
+    {
+      "action": "source review",
+      "status": "same-author; no independent fidelity or ontology admission"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+#lang racket
+(require rackunit racket/runtime-path "core.rkt")
+(define-runtime-path examples "../../../learning/notebooks/decision-dsl/concepts-v0.1")
+(define (source name) (file->string (build-path examples (string-append name ".concept"))))
+(define (run s) (run-model (read-model (open-input-string s))))
+(define (answer result id)
+  (hash-ref (for/first ([q (hash-ref result 'queries)] #:when (eq? (hash-ref q 'id) id)) q) 'result))
+(define (status result id) (hash-ref (answer result id) 'status))
+(define (rejected? s) (check-exn exn:fail? (lambda () (run s))))
+
+(module+ test
+  (define color (run (source "color")))
+  (check-equal? (status color 'west-red) 'included)
+  (check-equal? (status color 'east-red) 'included)
+  (check-equal? (status color 'missing-red) 'unresolved)
+  (check-equal? (status color 'arc-red) 'included)
+  (check-equal? (status color 'measured-red) 'included)
+  (check-= (hash-ref (answer color 'separation) 'distance) (/ 2 180 (sqrt 3)) 1e-12)
+  (check-equal? (hash-ref (hash-ref (answer color 'retained-description) 'values) 'saturation) '((0.2 1)))
+  (define geometry-missing (run (string-replace (source "color") "(metric euclidean)" "(metric none)")))
+  (check-equal? (status geometry-missing 'separation) 'metric-unavailable)
+  (check-equal? (status geometry-missing 'west-red) 'included)
+  (rejected? (string-replace (source "color") "(saturation (one 0.7))" "(saturation (one 0))"))
+  (rejected? (string-replace (source "color") "(hue (arc 345 15))" "(hue (interval 345 15))"))
+  (rejected? (string-replace (source "color") "(hue 1/3)" "(hue -1/3)"))
+  (rejected? (string-append (source "color") "\n(extra datum)"))
+  (check-exn exn:fail? (lambda () (read-model (open-input-string "#reader racket\n42"))))
+
+  (define fruit (run (source "fruit")))
+  (check-true (< (hash-ref (answer fruit 'tomato-appearance) 'distance)
+                 (hash-ref (answer fruit 'date-appearance) 'distance)))
+  (check-true (> (hash-ref (answer fruit 'tomato-dessert) 'distance)
+                 (hash-ref (answer fruit 'date-dessert) 'distance)))
+  (check-equal? (status fruit 'attributed-apple) 'included)
+  (check-equal? (status fruit 'geometric-apple) 'boundary-unavailable)
+  (check-equal? (status fruit 'recipe-class) 'excluded)
+  (check-equal? (status fruit 'sweetness-expectation) 'defeated)
+  (rejected? (string-replace (source "fruit") "(property sweet taste (box (sweetness (interval 0.6 1))))"
+                           "(property sweet taste (box (sweetness (interval 0.6 1)) (hue (arc 0 15))))"))
+  (define fruit-partial (run (string-replace (source "fruit") "(sweetness (one 0.2))" "(sweetness ?)")))
+  (check-equal? (status fruit-partial 'tomato-appearance) 'unresolved)
+
+  (define combination (run (source "composition")))
+  (check-equal? (status combination 'green-member) 'included)
+  (check-equal? (status combination 'specialization) 'subset)
+  (check-equal? (hash-ref (answer combination 'empty-intersection) 'boxes) '())
+  (check-equal? (status combination 'failed-conjunction) 'excluded)
+  (check-equal? (status combination 'purple-repaired) 'included)
+  (check-equal? (status combination 'changed-class) 'not-subset)
+  (check-equal? (status combination 'hull-error) 'excluded)
+  (check-equal? (hash-ref (hash-ref (answer combination 'observations-preserved) 'values) 'hue) '((285 285)))
+  (rejected? (string-replace (source "composition") "(project banana-template shape taste)"
+                           "(project banana-template roundness taste)"))
+
+  (define birds (run (source "birds")))
+  (check-equal? (hash-ref (answer birds 'bird-default) 'expected) 'yes)
+  (check-equal? (hash-ref (answer birds 'penguin-default) 'expected) 'no)
+  (check-equal? (status birds 'remains-animal) 'included)
+  (check-equal? (status birds 'observation-defeats-default) 'defeated)
+  (check-equal? (status birds 'observed-still-bird) 'included)
+  (check-equal? (status birds 'conflicting-evidence) 'inconsistent)
+  (check-equal? (hash-ref (hash-ref (answer birds 'original-unchanged) 'values) 'flight-capability) '(yes no))
+  (define conflict-source
+    (string-replace
+     (string-replace (source "birds") "(instance initial"
+                     "(concept glider kind ? (parents animal) (typical (flying yes)))\n(instance initial")
+     "(claims penguin)" "(claims penguin glider)"))
+  (check-equal? (status (run conflict-source) 'penguin-default) 'unresolved)
+  (rejected? (string-replace (source "birds") "(parents animal)" "(parents penguin)"))
+
+  ;; A union can cover an uncertain instance even when neither disjunct alone does.
+  ;; This specifically catches a naive three-valued OR implementation.
+  (define union-source
+    "(concept-model union-test (version \"concepts-v0.1\") (evidence \"authored test\")
+      (dimension x index (linear 0 1) 1 \"ordered test quality\")
+      (domain d (dimensions x) (metric none) (basis \"test\")) (space s d)
+      (property low d (box (x (interval 0 0.5))))
+      (property high d (box (x (interval 0.5 1))))
+      (derive total (or low high)) (derive none (and (box (x (one 0))) (box (x (one 1)))))
+      (instance i (about \"sample\" \"t0\" \"test\") (claims) (values (x ?)))
+      (query a (assess i total)) (query b (assess i low)) (query c (subset none low)))")
+  (check-equal? (status (run union-source) 'a) 'included)
+  (check-equal? (status (run union-source) 'b) 'unresolved)
+  (check-equal? (status (run union-source) 'c) 'subset)
+  (rejected? (string-replace union-source "(derive total (or low high))"
+                           "(concept parent class low (parents) (typical)) (concept total class high (parents parent) (typical))"))
+  (rejected? (string-replace union-source "(query a (assess i total))" "(query low (assess i total))")))

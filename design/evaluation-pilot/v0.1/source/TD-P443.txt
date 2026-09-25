@@ -1,0 +1,178 @@
+492                                             DECISIONS ABOUT THE FUTURE
+
+Emotions and time
+Ainslie explains violations of delay-independence in terms of the steepness of the
+discounting curve when a reward is available soon. This is a purely mathematical ac-
+count, like the economic theories it opposes. Loewenstein (1987) has suggested that
+several emotional factors play a role in our decisions concerning time, particularly
+the emotions we feel when we wait for some outcome to occur. Some of these emo-
+tions can explain the steepness of the discounting curve, but Loewenstein’s theory
+makes other predictions as well.
+    When we look forward to pleasant outcomes, we experience what Loewenstein
+calls “savoring.” This emotion is positive, like the experience of the outcome itself.
+The corresponding emotion for bad outcomes is “dread.” Other emotions are derived
+from the contrast between our current state and a future outcome. When we are un-
+happy because an expected improvement has not occurred yet, we experience “impa-
+tience.” When we are impatient, we want to get our current deprived state over with
+as quickly as possible. (There is a corresponding emotion of being happy because an
+expected bad outcome has not yet occurred, but it has no common name, perhaps be-
+cause it is rare compared to the emotion of dread.) Impatience causes impulsiveness,
+but sometimes, Loewenstein suggests, we avoid impulsiveness through the positive
+emotion of savoring rather than through self-control. We put off a pleasant outcome,
+such as a vacation, so that we can gain the pleasure of looking forward to it in ad-
+dition to the pleasure of experiencing the outcome itself. Conversely, when subjects
+are given a choice of a painful electric shock immediately or the same shock some
+time later (minutes, or days), most subjects choose the immediate shock (Loewen-
+stein, 1987). According to Loewenstein, this is because they want to avoid the dread
+of the shock, in addition to avoiding the shock itself.
+    In short, some of our emotions are caused by our expectations about outcomes,
+and we have goals concerning these emotions as well as concerning the outcomes
+themselves. By Loewenstein’s account, these emotions would be absent in decisions
+we made for other people who would not know what outcomes would occur until the
+outcomes did occur. The situation is similar to that concerning the emotions of regret
+and disappointment (discussed in Chapter 11): These emotions are real consequences
+of our choices, but sometimes we would do well to try to suppress them (or even to
+make them stronger, as when we use savoring as a means of self-control).
+    Emotions also come about from our looking back on good or bad outcomes after
+they occur, and still other emotions are connected with uncertain future outcomes,
+as well as certain ones (“fear” for negative outcomes, “hope” for positive ones).
+Loewenstein and Linville (1986) proposed that some of these emotions provide in-
+centives for us to deceive ourselves about the probability of an uncertain future out-
+come, such as whether we will get a good grade on an examination or whether our
+application for a job will be accepted. Two desires are in conflict: our desire to avoid
+disappointment if our expectations are too high and the good outcome does not oc-
+cur, and our desire to savor the outcome before it occurs, which we can do only if
+our expectations are high enough. When a good future outcome is far away in time,
+ADAPTATION, CONTRAST, AND HEURISTICS                                                 493
+
+we are better off if we believe that it is likely to occur, because we can savor it for a
+long time, but when the outcome is imminent we have little time to savor it, and our
+main concern is to avoid disappointment, so we are better off if we believe it is not
+likely to occur — if we “don’t get our hopes up.”
+    Loewenstein and Linville tested this account by giving subjects a test that the
+subjects thought was related to intelligence. Half of the subjects were told that they
+would receive their scores immediately after the session, and the other half were
+told that they would receive their scores in two weeks. As the researchers predicted,
+the first group of subjects had lower expectations about their scores than the second
+group, and, as the end of the session approached, the expectations of subjects in
+the first group fell even more. (The experimenters did not ask the subjects in the
+second group about their expectations after the session.) In sum, this experiment
+suggests that we have desires concerning our hopes and disappointments and that we
+manipulate our expectations (deceive ourselves) to maximize the utility we derive
+from them. (Gilovich, Kerr, and Medvec, 1993, report similar results.)
+    Although this experiment does not concern decision making, it does show that
+we have emotions concerning future outcomes and that we are concerned with these
+emotions as well as with the outcomes themselves. Some of these emotions, partic-
+ularly the impatience that results from the contrast between our present state and a
+better state that we could choose to have very soon, could cause us to neglect our
+futures irrationally.
+
+
+Adaptation, contrast, and heuristics
+Psychologists have known for some time that experience establishes a reference
+point, against which future experiences are compared (Helson, 1964). This works
+for such sensations as that of heat and cold — a piece of metal at room temperature
+will feel warm to the touch of a hand just removed from ice water — and it seems to
+work for pleasure and displeasure as well. Most of us know about this, so we take
+care not to “ruin” the experience of going to our favorite restaurants or listening to
+our favorite pieces of music by doing these things repeatedly in quick succession. So
+we try to spread out good experiences.
+    Because of the same adaptation effect, we also benefit more from improvement
+than from slow decline, given the same total level of pleasure averaged over time.
+With improvement, we benefit from the continuous pleasure to be derived from the
+contrast of our current state to the preceding state. Thus, although we discount future
+experiences, most people tend to want to get bad experiences over with. This might
+be a matter of avoiding dread, but it might also be a matter of preferring improve-
+ment.
+    These two heuristics — spreading good outcomes out and preferring improve-
+ment over decline — are like other heuristics in that they are used even when they
+do not serve their purpose of maximizing the total utility of experiences. They gen-
+erate some interesting framing effects, as shown by Loewenstein and Prelec (1993).
+494                                           DECISIONS ABOUT THE FUTURE
+
+Given a choice of “dinner at a fancy French restaurant on Friday in one month” and
+“dinner at the French restaurant on Friday in two months,” most subjects preferred
+the former, presumably because of the usual discounting of the future. But when
+the choice was between “dinner at the French restaurant on Friday in one month and
+dinner at a local Greek restaurant on Friday in two months” and the reverse order,
+most subjects now preferred to delay the French dinner. Interestingly, most subjects
+also preferred to delay the French dinner when the choice was between “dinner at
+the French restaurant on Friday in one month and dinner at home on Friday in two
+months” and the reverse order. For most subjects, this choice was probably identi-
+cal to the first choice, in which no dinner at home was mentioned. When subjects
+thought about the dinner at home, they used the heuristic of preferring improvement.
+    The heuristic of spreading out good things is also affected by framing. Subjects
+were asked when they would use two $100 coupons to their favorite restaurants. A
+third of the subjects were given no time constraints; a third were told that they must
+use the coupons in the next four months; and a third were given two years. The two-
+year group preferred longer delays than either of the other groups. They wanted to
+spread out the dinners over the whole interval. Of course, the first group had an even
+longer interval, but it was not brought to their attention.
+    Related to the heuristic of spreading out good things is that of seeking variety.
+Variety seeking is also a way of avoiding adaptation effects. Because we know this,
+we take it into account in our planning. But perhaps we overdo it. When we plan our
+choices in advance, we seek more variety than when we make them in succession
+(Read and Loewenstein, 1995). For example, in one study, children who were going
+from house to house for “trick or treat” on Halloween were offered a choice between
+two kinds of candy bars, Three Musketeers and Milky Way. In one condition, they
+chose one candy bar at each of two neighboring houses. In the other condition, the
+children chose two at once. All thirteen children who chose two at once picked
+one candy bar of each kind, thus seeking variety. But thirteen of the twenty-five
+children who chose one at a time picked the same candy bar. It is difficult to know
+which group of children made the better choices in terms of achievement of their own
+goals. However, on the assumption that at least some variety seeking is excessive,
+this effect has come to be known as diversification bias.
+    The more general problem of how to control our experiences so as to avoid the
+harmful effects of adaptation is an important one (discussed thoughtfully by Ainslie,
+1992). It has been argued that improvements in the consumer economy do not re-
+ally make people happier, because they quickly adapt to whatever new goods are
+introduced (Brickman and Campbell, 1971), and, indeed, national differences in self-
+rated “happiness” are small for countries that provide basic subsistence to most of
+their citizens, even though the differences are large in whether people can afford
+video recorders or the latest fashions (Strack, Argyle, and Schwarz, 1991). (Self-
+rated happiness is lower in countries in which nutrition is poor and early death is
+common.) We must remember, though, that these studies concern only the utility
+derived from experiences. Other aspects of our goals need not show the same kinds
+of adaptation effects. We turn now to these other issues.
+MORALITY AND PRUDENCE                                                               495
+
+Morality and prudence
+
+Parfit (1984) makes an interesting argument concerning the relation between concern
+about our future and concern about others. Does it make sense, Parfit asks, to care
+about your own future — the future “you” who is a different person from the present
+“you” — but not about someone else’s present? Is there a relevant difference? In
+either case, our concern goes beyond our own immediate welfare. Let us look at an
+example.
+     Consider three people: Jill-1, Jill-2, and Jack. Now it just so happens that Jill-2
+is Jill-1 as she will be in the future, say ten years from now. Why should Jill-1 care
+more about Jill-2 than about Bill? Is it because Jill-2 will share memories with Jill-
+1? Probably not. Imagine that Jill-2 is amnesic (forgot her past), or that Jill-1 could
+transfer all of her memories to Bill. Would this change Jill-1’s reasons for caring
+about Jill-2?
+     What about the fact that Jill-1 makes plans for Jill-2? Would this justify her
+caring about Jill-2? Again, this does not seem relevant. Jill-2 could change the plans
+that Jill-1 makes, or Jill-1 might neglect to make any, and it would not seem to matter.
+In fact, Parfit argues, it is difficult to think of any reason why anyone ought to care
+about herself in the distant future that does not also apply to caring about someone
+else in the present (or future), at least to some degree.
+     The question “Why be moral?” occurs to many people, but the question “Why
+care about one’s own future?” occurs to few. By showing the similarity of these
+questions, Parfit suggests that it may not be any more difficult to care about other
+people than it is to care about our future selves.
+     The virtues connected with caring about one’s own future are often called pru-
+dence, and prudential judgments are those concerned with one’s long-term interest
+(just as certain moral judgments are those involving the interests of others). Both
+prudence and morality require that we put aside immediate temptation for the sake
+of some distant good — our own future, or the interests of others. Therefore, self-
+control is a virtue required for both morality and prudence.
+     Moreover, prudent behavior and moral behavior usually reinforce one another
+(as most of our parents told us). If we are good to other people, if we respect their
+concerns and interests, if we keep our commitments to them, then we, in turn, will
+benefit in the future, for others will be obliged (usually) to treat us the same way.
+Similarly, concern for one’s own long-term future is likely to motivate certain behav-
+ior that turns out to benefit others. For example, the hard work required to become a
+physician pays off not only in terms of the respect and tangible rewards that physi-
+cians earn but also in terms of the good works that physicians accomplish on behalf
+of others: curing their illnesses.
+

@@ -1,0 +1,80 @@
+{
+  "inventory_version": "0.2",
+  "date": "2026-09-22",
+  "status": "working_draft_not_acceptance_freeze",
+  "foundation_version": "1.0",
+  "source_scope_version": "local-literature-v1",
+  "previous_draft": "0.1",
+  "input_documents": [
+    {
+      "path": "FOUNDATION-v1.0.md",
+      "sha256": "fe05b753105585815ea918dc470b7cae5e3455ca93a7b411a3ab468d9af19c4e"
+    },
+    {
+      "path": "learning/reference/LOCAL-LITERATURE-v1.json",
+      "sha256": "35246da99d34805eebfaa91be9977b796e3c3f2d93772fcbb72b5d7803b7c1a3"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/MANIFEST.json",
+      "sha256": "42bf5bef6f7b578f3a5b0c79460f81f34c0435a7a11f3f605a73965058fae2ec"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/SOURCES.json",
+      "sha256": "1f362e5f205cf11c4161579d257e93722b951415a518841b25cfa27e7fa8a949"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/CONCEPTS.json",
+      "sha256": "32760003ebaffd9256df32ac289e8eff8214b37d5f105e7d164f876367f066ab"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/PROBLEMS.json",
+      "sha256": "5e8297283fb14f684185106f4519f1bb33156f3151c35fa584f6a7287347e459"
+    },
+    {
+      "path": "learning/reference/inventory/README.md",
+      "sha256": "030a759d742fb1e2d9d5430e2f2cdf04a31cb2c06087f5425a2f06cb2a9ffc84"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "learning/reference/inventory/v0.2/SOURCES.json",
+      "sha256": "cc1363d87a7bdcdd7f38eb32f2af8fab017fcb65958e13c3dcb8aae530c52c00"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/CONCEPTS.json",
+      "sha256": "56d739b9804e2b817e811d0ac5715c4c298c67334ec210db195b5e0c545d6a57"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/PROBLEMS.json",
+      "sha256": "c0c03a94b97a5eaaaa69a7d77428e99ab0dceaf0786a31fabe92e54dfaed2c08"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/READING-REVIEW.json",
+      "sha256": "d41b384922bbba3540cbed2388003f1c9a7a1452520bda978a71c2102e2e9009"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/INVENTORY.md",
+      "sha256": "6341fce37aea085d6b11aadea723e3baf757e1f66d50a409ea1564eb3269113b"
+    }
+  ],
+  "mutable_navigation": [
+    "learning/reference/inventory/CURRENT.md",
+    "learning/reference/README.md"
+  ],
+  "source_hash_register": "learning/reference/inventory/v0.2/SOURCES.json",
+  "checks": "learning/reference/inventory/v0.2/CHECKS.json",
+  "new_full_reading_units": [
+    "DQ-CH01",
+    "TD4-CH01"
+  ],
+  "grammar_and_library_versions_evaluated": [],
+  "completeness_claim": false,
+  "independent_review": false,
+  "experiment_policy": "No experiment, notebook, source, data, grammar, runtime, frozen foundation, or v0.1 draft changed or executed.",
+  "unresolved": [
+    "Candidate completeness, identity, and atomicity review",
+    "Cross-source overlap",
+    "Two recorded source issues",
+    "Whole-source inventories and later DSL acceptance evaluation"
+  ]
+}

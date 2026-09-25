@@ -1,0 +1,93 @@
+{
+ "record": "TD-P12",
+ "base": [
+  {
+   "query": "steps-equal",
+   "status": "ok",
+   "value": "equal",
+   "reason": false
+  },
+  {
+   "query": "next-step",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [
+     {
+      "expected": "greater",
+      "judgment": false,
+      "rule": "too-costly",
+      "status": "unknown"
+     }
+    ],
+    "decision": "precaution",
+    "meaning": false,
+    "occurred": false,
+    "option": false,
+    "policy": {
+     "source": "Baron p.499: stop when the cost of the next percent exceeds its reduction in expected disutility",
+     "status": "reported"
+    },
+    "reason": "An earlier guard is unresolved; later rules and otherwise are not selected.",
+    "status": "unresolved"
+   },
+   "reason": false
+  }
+ ],
+ "probes": [
+  {
+   "id": "x1",
+   "change": "Supply values: next step costs 3 units, its benefit is 1 unit.",
+   "results": [
+    {
+     "query": "steps-equal",
+     "status": "ok",
+     "value": "equal",
+     "reason": false
+    },
+    {
+     "query": "next-step",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": "greater",
+        "judgment": "greater",
+        "rule": "too-costly",
+        "status": "ok"
+       }
+      ],
+      "decision": "precaution",
+      "meaning": [
+       "option",
+       "stop",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "action",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "stop"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "stop",
+      "policy": {
+       "source": "Baron p.499: stop when the cost of the next percent exceeds its reduction in expected disutility",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    }
+   ]
+  }
+ ]
+}

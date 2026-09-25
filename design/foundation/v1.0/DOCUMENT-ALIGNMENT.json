@@ -1,0 +1,549 @@
+{
+  "foundation_version": "1.0",
+  "date": "2026-09-22",
+  "source_scope_version": "local-literature-v1",
+  "review_scope": "Purpose, authority, source boundary, milestones, acceptance, and evidence claims in all 67 existing Markdown documents; not a scientific re-review or rerun.",
+  "discovery": "Repository-wide rg --files --hidden --no-ignore; excluded .git, .venv, node_modules, __pycache__, compiled. Included notebook checkpoints.",
+  "counts": {
+    "preserved": 54,
+    "updated": 13
+  },
+  "documents": [
+    {
+      "path": "CONCEPT-MODEL.md",
+      "role": "historical design or review",
+      "disposition": "preserved",
+      "alignment_note": "Retain the proposal/review for its named candidate. “Current” and implementation-status claims refer to that review, not the project foundation.",
+      "before_sha256": "acfecaa7e72d0ce9ba1fc22607d47aeee0102197b9bd1799033252d471e42b04",
+      "after_sha256": "acfecaa7e72d0ce9ba1fc22607d47aeee0102197b9bd1799033252d471e42b04"
+    },
+    {
+      "path": "DESIGN.md",
+      "role": "active guidance",
+      "disposition": "updated",
+      "alignment_note": "Pinned v1.0; generalized source-account principles and isolated survey-specific person, fitting, and input-format assumptions.",
+      "before_sha256": "e151839f388e0a13f4dd620a31b674a188604ea7bf844bde19fdbf4ef62affae",
+      "after_sha256": "871f4610f14ee8aaee52047c523870217ec090d834a7daacc3f923ba0026eee9"
+    },
+    {
+      "path": "FOUNDATION.md",
+      "role": "active guidance",
+      "disposition": "updated",
+      "alignment_note": "Versioned the adopted contract, established document precedence and immutable release rules, and corrected Matías Osta-Vélez’s name.",
+      "before_sha256": "c5a4b18d262e02ba88a5ea08aafc25742ae4ed176d27e17b7d1109e938ca4a53",
+      "after_sha256": "fe05b753105585815ea918dc470b7cae5e3455ca93a7b411a3ab468d9af19c4e"
+    },
+    {
+      "path": "PERSPECTIVES-REVIEW.md",
+      "role": "active guidance",
+      "disposition": "updated",
+      "alignment_note": "Pinned the direction review to v1.0; retained the open architecture and distinct evidence claims.",
+      "before_sha256": "681f9fdde002a31d83f4e61abbae2d8c346721c87354ef5f4d8914a43cfc2ec7",
+      "after_sha256": "7432aa9753531c0d71d0ae3f990bab781060d4caba9778e09352f0364bb1ee07"
+    },
+    {
+      "path": "R01-concrete-program-abstraction-discovery-20260916.md",
+      "role": "frozen experiment contract",
+      "disposition": "preserved",
+      "alignment_note": "R01 retains its original survey objective, grammar, gates, and authorization history; it is not v1.0 acceptance.",
+      "before_sha256": "5097656430d18fd89331289c0c21b83ab327763fa36c92550e4e52af8561a58e",
+      "after_sha256": "5097656430d18fd89331289c0c21b83ab327763fa36c92550e4e52af8561a58e"
+    },
+    {
+      "path": "README.md",
+      "role": "active guidance",
+      "disposition": "updated",
+      "alignment_note": "Linked the adopted version and review; limited factory infrastructure to adopting rounds.",
+      "before_sha256": "1dd1f26c06fb2ea24adbfefb320252da94cef67a6d83b79a560c31a1d218f92b",
+      "after_sha256": "a36bb612632d9f342e5b00feafaef185b4ffff427ed2f6498d21d1bfcab4e1aa"
+    },
+    {
+      "path": "RESEARCH-STRATEGY.md",
+      "role": "historical proposal with active scope notice",
+      "disposition": "updated",
+      "alignment_note": "Added a scope wrapper around the unchanged historical proposal; its next experiment and architecture are not current commitments.",
+      "before_sha256": "a88fca10cf5668a5ef6ae3acde26d430514c5d65a1a72c2f80516d092f16c7bc",
+      "after_sha256": "13f85c8d9be53087943f8fad027d7db940d0bb32966d0394c27879d4c7a56ef3"
+    },
+    {
+      "path": "corpus/R01/round-01/STATUS.md",
+      "role": "corpus or experiment documentation",
+      "disposition": "preserved",
+      "alignment_note": "Retain acquisition, sample, migration, or run status. Survey/population objectives apply to the documented application, not the whole project.",
+      "before_sha256": "347a42f0d5321cbdf169637e5309b27038f44842293d1b9b47cfbf9108836716",
+      "after_sha256": "347a42f0d5321cbdf169637e5309b27038f44842293d1b9b47cfbf9108836716"
+    },
+    {
+      "path": "corpus/decision-v0.2/README.md",
+      "role": "corpus or experiment documentation",
+      "disposition": "preserved",
+      "alignment_note": "Retain acquisition, sample, migration, or run status. Survey/population objectives apply to the documented application, not the whole project.",
+      "before_sha256": "a21cd618c942f234ad4c76404585b7617b757203da3bde19e84a3ea796ff926b",
+      "after_sha256": "a21cd618c942f234ad4c76404585b7617b757203da3bde19e84a3ea796ff926b"
+    },
+    {
+      "path": "corpus/psych-101/README.md",
+      "role": "corpus or experiment documentation",
+      "disposition": "preserved",
+      "alignment_note": "Retain acquisition, sample, migration, or run status. Survey/population objectives apply to the documented application, not the whole project.",
+      "before_sha256": "4043340f16238e1e74a09d70133f581c76456017e67abb7aa78e72acb504d535",
+      "after_sha256": "4043340f16238e1e74a09d70133f581c76456017e67abb7aa78e72acb504d535"
+    },
+    {
+      "path": "corpus/psych-101/raw/train/README.md",
+      "role": "publisher dataset documentation",
+      "disposition": "preserved",
+      "alignment_note": "External dataset description is retained as acquired; it does not define project acceptance or reveal an unobserved human process.",
+      "before_sha256": "eca55b69e152bcf5e955df84b38c2ec1421b0a0620743644f758d5f84dd687a0",
+      "after_sha256": "eca55b69e152bcf5e955df84b38c2ec1421b0a0620743644f758d5f84dd687a0"
+    },
+    {
+      "path": "design/concepts-v0.1/EXAMPLES.md",
+      "role": "historical design or review",
+      "disposition": "preserved",
+      "alignment_note": "Retain the proposal/review for its named candidate. “Current” and implementation-status claims refer to that review, not the project foundation.",
+      "before_sha256": "38c62fde334f9ac7e6da53faea3948f5f9ff7cfa21968d69dc1164c52deaf3cb",
+      "after_sha256": "38c62fde334f9ac7e6da53faea3948f5f9ff7cfa21968d69dc1164c52deaf3cb"
+    },
+    {
+      "path": "design/concepts-v0.1/OBJECT-REVIEWS.md",
+      "role": "historical design or review",
+      "disposition": "preserved",
+      "alignment_note": "Retain the proposal/review for its named candidate. “Current” and implementation-status claims refer to that review, not the project foundation.",
+      "before_sha256": "4fc5d739da9c32b33d6eb7522aa7c0f49c0e26348cee421e85e9f98f86526b53",
+      "after_sha256": "4fc5d739da9c32b33d6eb7522aa7c0f49c0e26348cee421e85e9f98f86526b53"
+    },
+    {
+      "path": "design/concepts-v0.2/BOOK-REVIEW.md",
+      "role": "historical design or review",
+      "disposition": "preserved",
+      "alignment_note": "Retain the proposal/review for its named candidate. “Current” and implementation-status claims refer to that review, not the project foundation.",
+      "before_sha256": "87b1016633f996435e047a3c8d336ad2320d7e297c58ae5a7ca1c2f01cf152cf",
+      "after_sha256": "87b1016633f996435e047a3c8d336ad2320d7e297c58ae5a7ca1c2f01cf152cf"
+    },
+    {
+      "path": "design/concepts-v0.2/IMPLEMENTATION.md",
+      "role": "historical design or review",
+      "disposition": "preserved",
+      "alignment_note": "Retain the proposal/review for its named candidate. “Current” and implementation-status claims refer to that review, not the project foundation.",
+      "before_sha256": "310bc8533340b75ca651dd35b46eb9c55e26d19758e9db423760c9da67cca68f",
+      "after_sha256": "310bc8533340b75ca651dd35b46eb9c55e26d19758e9db423760c9da67cca68f"
+    },
+    {
+      "path": "design/concepts-v0.2/NOTEBOOK-REVIEWS.md",
+      "role": "historical design or review",
+      "disposition": "preserved",
+      "alignment_note": "Retain the proposal/review for its named candidate. “Current” and implementation-status claims refer to that review, not the project foundation.",
+      "before_sha256": "3dfa0979d85b7f374ea1dca23a87d68ef13d2d6e0ab6ea31c13d73280f42bc03",
+      "after_sha256": "3dfa0979d85b7f374ea1dca23a87d68ef13d2d6e0ab6ea31c13d73280f42bc03"
+    },
+    {
+      "path": "design/concepts-v0.2/OBJECT-REVIEWS.md",
+      "role": "historical design or review",
+      "disposition": "preserved",
+      "alignment_note": "Retain the proposal/review for its named candidate. “Current” and implementation-status claims refer to that review, not the project foundation.",
+      "before_sha256": "07bf97c824939d9383bbea0cf6034b8ebfc7763a694255497b0f793284a93a18",
+      "after_sha256": "07bf97c824939d9383bbea0cf6034b8ebfc7763a694255497b0f793284a93a18"
+    },
+    {
+      "path": "design/concepts-v0.2/PROPOSAL.md",
+      "role": "historical design or review",
+      "disposition": "preserved",
+      "alignment_note": "Retain the proposal/review for its named candidate. “Current” and implementation-status claims refer to that review, not the project foundation.",
+      "before_sha256": "07701c0257739585f3dd19db732d08e1ab277d778cb993a40a37980d60439e45",
+      "after_sha256": "07701c0257739585f3dd19db732d08e1ab277d778cb993a40a37980d60439e45"
+    },
+    {
+      "path": "design/decision-v0.2/REVIEW.md",
+      "role": "historical design or review",
+      "disposition": "preserved",
+      "alignment_note": "Retain the proposal/review for its named candidate. “Current” and implementation-status claims refer to that review, not the project foundation.",
+      "before_sha256": "cc60ab9830468ced419b3a28b56e404991685d33d9dcd54de1b245d8a1f72ce7",
+      "after_sha256": "cc60ab9830468ced419b3a28b56e404991685d33d9dcd54de1b245d8a1f72ce7"
+    },
+    {
+      "path": "framework/orchestrator/LOOP.md",
+      "role": "imported infrastructure contract",
+      "disposition": "preserved",
+      "alignment_note": "Applies to rounds that explicitly adopt the factory mechanisms. Factory-local authority and ledger rules do not override Foundation v1.0.",
+      "before_sha256": "1526265aeac0018dadf6197e33aa3b5d3be914e528070b31cb735c40877effff",
+      "after_sha256": "1526265aeac0018dadf6197e33aa3b5d3be914e528070b31cb735c40877effff"
+    },
+    {
+      "path": "framework/orchestrator/ROUND.md",
+      "role": "imported infrastructure contract",
+      "disposition": "preserved",
+      "alignment_note": "Applies to rounds that explicitly adopt the factory mechanisms. Factory-local authority and ledger rules do not override Foundation v1.0.",
+      "before_sha256": "c4570bf688347b728d301666e936746b4fe653f80fa350c157dcdb01e8058c1b",
+      "after_sha256": "c4570bf688347b728d301666e936746b4fe653f80fa350c157dcdb01e8058c1b"
+    },
+    {
+      "path": "framework/schemas/README.md",
+      "role": "imported infrastructure contract",
+      "disposition": "preserved",
+      "alignment_note": "Applies to rounds that explicitly adopt the factory mechanisms. Factory-local authority and ledger rules do not override Foundation v1.0.",
+      "before_sha256": "c00933f8e2bb80af334834ad447e4cdfb411ca4a0fd5ea3fef4f0c922abd4582",
+      "after_sha256": "c00933f8e2bb80af334834ad447e4cdfb411ca4a0fd5ea3fef4f0c922abd4582"
+    },
+    {
+      "path": "framework/skills/README.md",
+      "role": "imported infrastructure contract",
+      "disposition": "preserved",
+      "alignment_note": "Applies to rounds that explicitly adopt the factory mechanisms. Factory-local authority and ledger rules do not override Foundation v1.0.",
+      "before_sha256": "4420ee427d3d3845788c55bb55e86318f961c360547caf1457e346470a9721ef",
+      "after_sha256": "4420ee427d3d3845788c55bb55e86318f961c360547caf1457e346470a9721ef"
+    },
+    {
+      "path": "framework/skills/decompose/SKILL.md",
+      "role": "imported infrastructure contract",
+      "disposition": "preserved",
+      "alignment_note": "Applies to rounds that explicitly adopt the factory mechanisms. Factory-local authority and ledger rules do not override Foundation v1.0.",
+      "before_sha256": "5cde1db31abd6e57569a89e555187d68beeedfb40c8ed8bbc16da873de302c11",
+      "after_sha256": "5cde1db31abd6e57569a89e555187d68beeedfb40c8ed8bbc16da873de302c11"
+    },
+    {
+      "path": "framework/skills/design_null/SKILL.md",
+      "role": "imported infrastructure contract",
+      "disposition": "preserved",
+      "alignment_note": "Applies to rounds that explicitly adopt the factory mechanisms. Factory-local authority and ledger rules do not override Foundation v1.0.",
+      "before_sha256": "95cafef645bc7155fd8b3e7fec02d7cf53a2a42459882d1059c51ddd88ad3aec",
+      "after_sha256": "95cafef645bc7155fd8b3e7fec02d7cf53a2a42459882d1059c51ddd88ad3aec"
+    },
+    {
+      "path": "framework/skills/run_measurement/SKILL.md",
+      "role": "imported infrastructure contract",
+      "disposition": "preserved",
+      "alignment_note": "Applies to rounds that explicitly adopt the factory mechanisms. Factory-local authority and ledger rules do not override Foundation v1.0.",
+      "before_sha256": "7abf1ffae37d24ac66a5aacbb723c98c37014f8cd7604c25f45c2746949ec04b",
+      "after_sha256": "7abf1ffae37d24ac66a5aacbb723c98c37014f8cd7604c25f45c2746949ec04b"
+    },
+    {
+      "path": "framework/skills/synthesize/SKILL.md",
+      "role": "imported infrastructure contract",
+      "disposition": "preserved",
+      "alignment_note": "Applies to rounds that explicitly adopt the factory mechanisms. Factory-local authority and ledger rules do not override Foundation v1.0.",
+      "before_sha256": "ffad6428148bfbf10f15b7fb06b0183bccb6513ee7f6bd88fb33d253b0da45a6",
+      "after_sha256": "ffad6428148bfbf10f15b7fb06b0183bccb6513ee7f6bd88fb33d253b0da45a6"
+    },
+    {
+      "path": "framework/skills/triage_feedback/SKILL.md",
+      "role": "imported infrastructure contract",
+      "disposition": "preserved",
+      "alignment_note": "Applies to rounds that explicitly adopt the factory mechanisms. Factory-local authority and ledger rules do not override Foundation v1.0.",
+      "before_sha256": "32503b8d7c6c688cd4b72aa36c610bf66e84f0af4d3e672846baad0fb24a962a",
+      "after_sha256": "32503b8d7c6c688cd4b72aa36c610bf66e84f0af4d3e672846baad0fb24a962a"
+    },
+    {
+      "path": "framework/skills/verify/SKILL.md",
+      "role": "imported infrastructure contract",
+      "disposition": "preserved",
+      "alignment_note": "Applies to rounds that explicitly adopt the factory mechanisms. Factory-local authority and ledger rules do not override Foundation v1.0.",
+      "before_sha256": "abf537ac10c23787033668844ef69f0556eae5cc98cddf07670da30cc2cc6286",
+      "after_sha256": "abf537ac10c23787033668844ef69f0556eae5cc98cddf07670da30cc2cc6286"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/SOLVEIT.md",
+      "role": "experiment or notebook documentation",
+      "disposition": "preserved",
+      "alignment_note": "Describes the associated version, course, probe, or result. Execution evidence remains bounded; it does not establish complete v1.0 coverage or blind back-translation.",
+      "before_sha256": "ad6d206360b47dc6ee825fb71d144315fdfee0299086691d2319e0637046eb9b",
+      "after_sha256": "ad6d206360b47dc6ee825fb71d144315fdfee0299086691d2319e0637046eb9b"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.1/README.md",
+      "role": "experiment or notebook documentation",
+      "disposition": "preserved",
+      "alignment_note": "Describes the associated version, course, probe, or result. Execution evidence remains bounded; it does not establish complete v1.0 coverage or blind back-translation.",
+      "before_sha256": "69f92ee13f65ebe4b31e071173cff75e2cd0f76827284f3bb594fb9c39230ec4",
+      "after_sha256": "69f92ee13f65ebe4b31e071173cff75e2cd0f76827284f3bb594fb9c39230ec4"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/concepts-v0.2/README.md",
+      "role": "experiment or notebook documentation",
+      "disposition": "preserved",
+      "alignment_note": "Describes the associated version, course, probe, or result. Execution evidence remains bounded; it does not establish complete v1.0 coverage or blind back-translation.",
+      "before_sha256": "903ffe86697fdc0661ef6cebe475cbefb56ce3cce49a8040ed8d1bd86b7ef4b8",
+      "after_sha256": "903ffe86697fdc0661ef6cebe475cbefb56ce3cce49a8040ed8d1bd86b7ef4b8"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/decision-v0.2/README.md",
+      "role": "experiment or notebook documentation",
+      "disposition": "preserved",
+      "alignment_note": "Describes the associated version, course, probe, or result. Execution evidence remains bounded; it does not establish complete v1.0 coverage or blind back-translation.",
+      "before_sha256": "2836c28a42172cbc08f83731f7e9628916e851d794089ef4024cbe580e64e202",
+      "after_sha256": "2836c28a42172cbc08f83731f7e9628916e851d794089ef4024cbe580e64e202"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/.ipynb_checkpoints/README-checkpoint.md",
+      "role": "experiment or notebook documentation",
+      "disposition": "preserved",
+      "alignment_note": "Describes the associated version, course, probe, or result. Execution evidence remains bounded; it does not establish complete v1.0 coverage or blind back-translation.",
+      "before_sha256": "8e5126808629c29629d1d081345dc5fa207a31fd03abbb5b9fa565842836b424",
+      "after_sha256": "8e5126808629c29629d1d081345dc5fa207a31fd03abbb5b9fa565842836b424"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/README.md",
+      "role": "experiment or notebook documentation",
+      "disposition": "preserved",
+      "alignment_note": "Describes the associated version, course, probe, or result. Execution evidence remains bounded; it does not establish complete v1.0 coverage or blind back-translation.",
+      "before_sha256": "a15b8eac5e2e6df1bca6179d13991a3f2a4aebb83b1f3956e4747aacc7e0a8f2",
+      "after_sha256": "a15b8eac5e2e6df1bca6179d13991a3f2a4aebb83b1f3956e4747aacc7e0a8f2"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/grammar-v0.2/VALIDATION.md",
+      "role": "experiment or notebook documentation",
+      "disposition": "preserved",
+      "alignment_note": "Describes the associated version, course, probe, or result. Execution evidence remains bounded; it does not establish complete v1.0 coverage or blind back-translation.",
+      "before_sha256": "523e90f4d53844839e7527309c9b3dc9e6d66f25a678e19a480390061fb6ab5e",
+      "after_sha256": "523e90f4d53844839e7527309c9b3dc9e6d66f25a678e19a480390061fb6ab5e"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/r01-samples/.ipynb_checkpoints/README-checkpoint.md",
+      "role": "experiment or notebook documentation",
+      "disposition": "preserved",
+      "alignment_note": "Describes the associated version, course, probe, or result. Execution evidence remains bounded; it does not establish complete v1.0 coverage or blind back-translation.",
+      "before_sha256": "27024057c1a66963bcdd67238e35ae6019bec8b2343c14082d4f5d5949e16604",
+      "after_sha256": "27024057c1a66963bcdd67238e35ae6019bec8b2343c14082d4f5d5949e16604"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/r01-samples/README.md",
+      "role": "experiment or notebook documentation",
+      "disposition": "preserved",
+      "alignment_note": "Describes the associated version, course, probe, or result. Execution evidence remains bounded; it does not establish complete v1.0 coverage or blind back-translation.",
+      "before_sha256": "01935e5e5f773e1fccce97a329602feb0a3be256b926f30fad2e494730022f92",
+      "after_sha256": "01935e5e5f773e1fccce97a329602feb0a3be256b926f30fad2e494730022f92"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/CHAPTER-MATRIX.md",
+      "role": "experiment or notebook documentation",
+      "disposition": "preserved",
+      "alignment_note": "Describes the associated version, course, probe, or result. Execution evidence remains bounded; it does not establish complete v1.0 coverage or blind back-translation.",
+      "before_sha256": "e244c85fcb9e03b51d4d607f9f232e583f39fdcc2d6aa7c20e8d9fe7409fc7d0",
+      "after_sha256": "e244c85fcb9e03b51d4d607f9f232e583f39fdcc2d6aa7c20e8d9fe7409fc7d0"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/FRAMEWORK-TRACE.md",
+      "role": "experiment or notebook documentation",
+      "disposition": "preserved",
+      "alignment_note": "Describes the associated version, course, probe, or result. Execution evidence remains bounded; it does not establish complete v1.0 coverage or blind back-translation.",
+      "before_sha256": "334e83550de512c922dde2848a06a389323ca8c422133ea4f2ae12aa51ea72a4",
+      "after_sha256": "334e83550de512c922dde2848a06a389323ca8c422133ea4f2ae12aa51ea72a4"
+    },
+    {
+      "path": "learning/notebooks/decision-dsl/theory-coverage/README.md",
+      "role": "experiment or notebook documentation",
+      "disposition": "preserved",
+      "alignment_note": "Describes the associated version, course, probe, or result. Execution evidence remains bounded; it does not establish complete v1.0 coverage or blind back-translation.",
+      "before_sha256": "32d9f5e73d4def1fd0fb17c05b823e1e5b753009847dba9151e498aa0ba56b79",
+      "after_sha256": "32d9f5e73d4def1fd0fb17c05b823e1e5b753009847dba9151e498aa0ba56b79"
+    },
+    {
+      "path": "learning/reference/BOOK-PROBLEMS.md",
+      "role": "active guidance",
+      "disposition": "updated",
+      "alignment_note": "Pinned v1.0; retained discovery seed IDs and added the source-fidelity and conditional execution obligations for later review.",
+      "before_sha256": "143b86ada18322e48436ca175a256939307f202e5e444927139bc4a260dcd204",
+      "after_sha256": "8f60f2f43bb5d3dfeca792e2960f11de724d12f78854ecd20709bfa6b6ba5ed9"
+    },
+    {
+      "path": "learning/reference/CHAPTER-COVERAGE-REPORT.md",
+      "role": "recorded experiment result",
+      "disposition": "preserved",
+      "alignment_note": "Keep the 47-chapter/104-requirement findings and original wording. Its checklist boundary and “most” target are superseded for current work; no results were regraded.",
+      "before_sha256": "5313f4b9dc4e0fa446f89070e7a70b5db0a9bea8bac594588523c9e575774b55",
+      "after_sha256": "5313f4b9dc4e0fa446f89070e7a70b5db0a9bea8bac594588523c9e575774b55"
+    },
+    {
+      "path": "learning/reference/Concept operations/SOURCE-NOTES.md",
+      "role": "supporting source guide",
+      "disposition": "preserved",
+      "alignment_note": "Retain source identity, edition, reading limits, and project interpretations. This is supporting material, not a complete requirement inventory or admission verdict.",
+      "before_sha256": "6219c9d522f8debcf33a1e6bed6767a6a5da4d3c154363ffa91dfb0684783b4a",
+      "after_sha256": "6219c9d522f8debcf33a1e6bed6767a6a5da4d3c154363ffa91dfb0684783b4a"
+    },
+    {
+      "path": "learning/reference/DSL-COVERAGE-CHECKLIST.md",
+      "role": "active guidance",
+      "disposition": "updated",
+      "alignment_note": "Pinned v1.0 and identified the checklist as an unfinished three-book subset, not the complete acceptance inventory.",
+      "before_sha256": "5d34ac8370919311d3d4c2d819cb4c679f2b47db2dec4c7de0faa50efce44613",
+      "after_sha256": "bef503d2f758935e53e003edadd368dc4f7fb689a0565992b30cce8cc21c9064"
+    },
+    {
+      "path": "learning/reference/Decision Quality/CHAPTER-SUMMARIES.md",
+      "role": "supporting source guide",
+      "disposition": "preserved",
+      "alignment_note": "Retain source identity, edition, reading limits, and project interpretations. This is supporting material, not a complete requirement inventory or admission verdict.",
+      "before_sha256": "73eeeed8e2b91fe275dbb308d0b291192ad988a651159d4d501a68c60d0bb994",
+      "after_sha256": "73eeeed8e2b91fe275dbb308d0b291192ad988a651159d4d501a68c60d0bb994"
+    },
+    {
+      "path": "learning/reference/Decision Quality/FUNDAMENTALS-NOTES.md",
+      "role": "supporting source guide",
+      "disposition": "preserved",
+      "alignment_note": "Retain source identity, edition, reading limits, and project interpretations. This is supporting material, not a complete requirement inventory or admission verdict.",
+      "before_sha256": "e4f05599e4161e1c9892eba8972c2048912cc2de6fc0a9fa496384dd52002620",
+      "after_sha256": "e4f05599e4161e1c9892eba8972c2048912cc2de6fc0a9fa496384dd52002620"
+    },
+    {
+      "path": "learning/reference/FRAMEWORK-OPERATIONS.md",
+      "role": "active guidance",
+      "disposition": "updated",
+      "alignment_note": "Pinned v1.0 and separated draft operation contracts, implementation, and source-case acceptance.",
+      "before_sha256": "a323a9c437603ff374308e65dcfe85e5ee841ae562ec63c5d6aefb1fdf6af6bc",
+      "after_sha256": "39c9b2773922f2aef2ea56e89f49dee351e86fe8d8321a89af8a626fc1d41eb9"
+    },
+    {
+      "path": "learning/reference/INFORMATION-THEORY.md",
+      "role": "active guidance",
+      "disposition": "updated",
+      "alignment_note": "Pinned v1.0 and removed external interchange from the current conclusion; no impossibility or superiority claim was added.",
+      "before_sha256": "a91bed5aa94a141a5b431027d82060ff6b47a96ec989021cf2bc112974916bf1",
+      "after_sha256": "e4a0c73dd8c0de5c6a902086de28ab576fa153bbb3578aa4e49c59cd5b2cf97b"
+    },
+    {
+      "path": "learning/reference/LOCAL-LITERATURE.md",
+      "role": "active guidance",
+      "disposition": "updated",
+      "alignment_note": "Linked the unchanged source snapshot to v1.0 and distinguished fixed membership from unfinished requirements.",
+      "before_sha256": "1566ee2ecdc43f574b6af9cc7d607c4c579e9a37fb1b5070eb961eb2d2ab1223",
+      "after_sha256": "adb9e649468cb44ce7ffe1ea8790eb485929eb65566ac67bd7fea6b96a21ad55"
+    },
+    {
+      "path": "learning/reference/README.md",
+      "role": "active guidance",
+      "disposition": "updated",
+      "alignment_note": "Pinned v1.0 and marked chapter probes/report as preserved evidence that has not passed the new acceptance checks.",
+      "before_sha256": "3164e8cb26dbaf3f0b57111ed8cb7c6048a754edbdf689b7e2bce0d913ce7d4f",
+      "after_sha256": "1cf8df086ad931943a0140924f8240d392698c1aff325c51ff099ee150a5a9bb"
+    },
+    {
+      "path": "learning/reference/RESEARCH-LOG.md",
+      "role": "historical research log",
+      "disposition": "preserved",
+      "alignment_note": "Dated acquisition, reading, and review history remains intact. Earlier access limitations and scope statements are not current policy.",
+      "before_sha256": "d8565e6b0cad80fff64003c1e9988418204636dea363159c8c56445cae0bf5e2",
+      "after_sha256": "d8565e6b0cad80fff64003c1e9988418204636dea363159c8c56445cae0bf5e2"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/CHAPTER-SUMMARIES.md",
+      "role": "supporting source guide",
+      "disposition": "preserved",
+      "alignment_note": "Retain source identity, edition, reading limits, and project interpretations. This is supporting material, not a complete requirement inventory or admission verdict.",
+      "before_sha256": "e48d11bffbee8cb50a984891e2558e398abc512be7ac4f4ab2520a271c05eec1",
+      "after_sha256": "e48d11bffbee8cb50a984891e2558e398abc512be7ac4f4ab2520a271c05eec1"
+    },
+    {
+      "path": "learning/reference/Reasoning with Concepts/REVIEW.md",
+      "role": "historical source and candidate review",
+      "disposition": "preserved",
+      "alignment_note": "Its “current implementation” explicitly means choice-r10. Retain the source analysis and historical candidate assessment; v1.0 has broader source scope.",
+      "before_sha256": "5ce127ed4fb8a078c71c664c1d2e02f17e157aafa23cc8fc9c008c0575c2d189",
+      "after_sha256": "5ce127ed4fb8a078c71c664c1d2e02f17e157aafa23cc8fc9c008c0575c2d189"
+    },
+    {
+      "path": "learning/reference/THEORETICAL-FOUNDATIONS.md",
+      "role": "active guidance",
+      "disposition": "updated",
+      "alignment_note": "Pinned v1.0 and identified the synthesis as support for the framework milestone, not a coverage verdict.",
+      "before_sha256": "8e4dcf348df938fff9ae14d49c69540cd479994163d8908f59e74560f366a0a8",
+      "after_sha256": "52de12e2e67b9a13f07efaad84feea34aa03172ef0ab1dac4a084c892136df46"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/CHAPTER-SUMMARIES-5E-PREVIEW.md",
+      "role": "supporting source guide",
+      "disposition": "preserved",
+      "alignment_note": "Retain source identity, edition, reading limits, and project interpretations. This is supporting material, not a complete requirement inventory or admission verdict.",
+      "before_sha256": "e07d560390dfe2ba057bb64fb29124e49c9cc5c428807ac4ae1aeeacdc27b85d",
+      "after_sha256": "e07d560390dfe2ba057bb64fb29124e49c9cc5c428807ac4ae1aeeacdc27b85d"
+    },
+    {
+      "path": "learning/reference/Thinking and Deciding/CHAPTER-SUMMARIES.md",
+      "role": "supporting source guide",
+      "disposition": "preserved",
+      "alignment_note": "Retain source identity, edition, reading limits, and project interpretations. This is supporting material, not a complete requirement inventory or admission verdict.",
+      "before_sha256": "d3bf074fea566d0d8e8536956bb3a7402830b4bff196a330f47c02b478ab299a",
+      "after_sha256": "d3bf074fea566d0d8e8536956bb3a7402830b4bff196a330f47c02b478ab299a"
+    },
+    {
+      "path": "learning/reference/centaur-review/REVIEW.md",
+      "role": "bounded paper review",
+      "disposition": "preserved",
+      "alignment_note": "Retain the paper-specific evidence and suggested follow-ups; these do not settle the LLM/Jev–DSL architecture or become current acceptance criteria.",
+      "before_sha256": "a39eefc6c6d65e77813e2485bff65564cc5e2e237f1a8e16f4eac737ad2ab301",
+      "after_sha256": "a39eefc6c6d65e77813e2485bff65564cc5e2e237f1a8e16f4eac737ad2ab301"
+    },
+    {
+      "path": "learning/reference/centaur-review/research-log.md",
+      "role": "historical research log",
+      "disposition": "preserved",
+      "alignment_note": "Dated acquisition, reading, and review history remains intact. Earlier access limitations and scope statements are not current policy.",
+      "before_sha256": "243ae1f9f0b4d9317345fdc771dacae48f7e261d3388561817942d79fddad8b0",
+      "after_sha256": "243ae1f9f0b4d9317345fdc771dacae48f7e261d3388561817942d79fddad8b0"
+    },
+    {
+      "path": "lib/representation/concepts-v0.1/GRAMMAR.md",
+      "role": "versioned language contract",
+      "disposition": "preserved",
+      "alignment_note": "Authoritative for the named grammar/library version only. A specified or executable construct is not evidence of all literature requirements being met.",
+      "before_sha256": "e6e6e69e89cc96ad7c1850388046fd5cf812508418e94347d5847e599e7071ee",
+      "after_sha256": "e6e6e69e89cc96ad7c1850388046fd5cf812508418e94347d5847e599e7071ee"
+    },
+    {
+      "path": "lib/representation/concepts-v0.2/GRAMMAR.md",
+      "role": "versioned language contract",
+      "disposition": "preserved",
+      "alignment_note": "Authoritative for the named grammar/library version only. A specified or executable construct is not evidence of all literature requirements being met.",
+      "before_sha256": "f82c8d9cef1716914be3b124830f8ce5286c2a87d11dd629cfeccdf908a28e3e",
+      "after_sha256": "f82c8d9cef1716914be3b124830f8ce5286c2a87d11dd629cfeccdf908a28e3e"
+    },
+    {
+      "path": "lib/representation/decision-choice-r10-candidate/GRAMMAR.md",
+      "role": "versioned language contract",
+      "disposition": "preserved",
+      "alignment_note": "Authoritative for the named grammar/library version only. A specified or executable construct is not evidence of all literature requirements being met.",
+      "before_sha256": "b2bdc7aebffb251a087e08a0bbb6a3956ddee2e9dd3ab93e593a1846673ef1b9",
+      "after_sha256": "b2bdc7aebffb251a087e08a0bbb6a3956ddee2e9dd3ab93e593a1846673ef1b9"
+    },
+    {
+      "path": "lib/representation/decision-v0.2/.ipynb_checkpoints/GRAMMAR-checkpoint.md",
+      "role": "versioned language contract",
+      "disposition": "preserved",
+      "alignment_note": "Authoritative for the named grammar/library version only. A specified or executable construct is not evidence of all literature requirements being met.",
+      "before_sha256": "3f8093bb577b617371b11982b87469012d257088887f25c10892edffb971188b",
+      "after_sha256": "3f8093bb577b617371b11982b87469012d257088887f25c10892edffb971188b"
+    },
+    {
+      "path": "lib/representation/decision-v0.2/CONTENT.md",
+      "role": "versioned language contract",
+      "disposition": "preserved",
+      "alignment_note": "Authoritative for the named grammar/library version only. A specified or executable construct is not evidence of all literature requirements being met.",
+      "before_sha256": "2e92d6467a050f9a34ef443c92aebeaa0855863d908cd2a2116c105a21846fdc",
+      "after_sha256": "2e92d6467a050f9a34ef443c92aebeaa0855863d908cd2a2116c105a21846fdc"
+    },
+    {
+      "path": "lib/representation/decision-v0.2/GRAMMAR.md",
+      "role": "versioned language contract",
+      "disposition": "preserved",
+      "alignment_note": "Authoritative for the named grammar/library version only. A specified or executable construct is not evidence of all literature requirements being met.",
+      "before_sha256": "3f8093bb577b617371b11982b87469012d257088887f25c10892edffb971188b",
+      "after_sha256": "3f8093bb577b617371b11982b87469012d257088887f25c10892edffb971188b"
+    },
+    {
+      "path": "meta/operating_model.md",
+      "role": "scoped infrastructure guidance",
+      "disposition": "updated",
+      "alignment_note": "Removed repository-wide authority; scoped factory mechanisms to adopting lines and recognized notebook evidence according to method and provenance.",
+      "before_sha256": "8227ea6ebc8666a72e956b6afd0e2901dac326c7cd3271fab7df8e728981a291",
+      "after_sha256": "d58c8dc8103944d5c37cfd07577a325dff420394f8b768b99a205f22a6ea5e75"
+    },
+    {
+      "path": "meta/verdict_layer.md",
+      "role": "imported infrastructure contract",
+      "disposition": "preserved",
+      "alignment_note": "Applies to rounds that explicitly adopt the factory mechanisms. Factory-local authority and ledger rules do not override Foundation v1.0.",
+      "before_sha256": "80a3f3a6b91a6a4c161ffe0b77d01ddf5f44bb6ba98e6b77a8a4a0d5119e6d34",
+      "after_sha256": "80a3f3a6b91a6a4c161ffe0b77d01ddf5f44bb6ba98e6b77a8a4a0d5119e6d34"
+    }
+  ]
+}

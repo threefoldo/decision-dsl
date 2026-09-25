@@ -1,0 +1,1134 @@
+{
+  "pilot": "evaluation-pilot v0.1",
+  "step": "1 — requirements stated before any program is written",
+  "date": "2026-09-24",
+  "author": "Claude (same author as the programs; no independent requirement review)",
+  "foundation_version": "1.0",
+  "source_scope_version": "local-literature-v1",
+  "inventory_version": "0.6",
+  "selection_rule": "The 11 records the inventory itself lists under 'Concrete checks for a later DSL evaluation' (v0.6/INVENTORY.md), plus TD-P195, the record walked through in EVALUATION-REVIEW.md. Not chosen by expected difficulty.",
+  "field_meanings": {
+    "source_question": "The question actually posed by the source, quoted or closely paraphrased; null if the source poses none.",
+    "premises": "Stated facts and assumptions the reasoning uses. Ids are referenced by expected_results.depends_on and by probes.",
+    "expected_results": "What execution must produce. origin says whether the source prints it or the reviewer derived it from the source's own premises.",
+    "meaning_items": "The list a judge marks kept / changed / missing / invented when comparing a back-translation to the source.",
+    "must_not_add": "Commitments a faithful representation must not introduce.",
+    "probes": "Premise deletions or changes and what must happen. A result that survives deletion of every premise it depends on counts as copied."
+  },
+  "records": [
+    {
+      "id": "TD-P195",
+      "source": "Baron 4e, printed p.173 (PDF 189); source/TD-P195.txt",
+      "source_question": "If you could do only one of these tests, which would it be? Why?",
+      "premises": [
+        {
+          "id": "p1",
+          "text": "The patient has exactly one of two diseases: Chamber-of-Commerce (prior .8) or Elks (prior .2)."
+        },
+        {
+          "id": "p2",
+          "text": "Tetherscopy: positive in 90% with Chamber, 20% without Chamber."
+        },
+        {
+          "id": "p3",
+          "text": "Intraocular smear: positive in 90% with Elks, 10% without Elks."
+        },
+        {
+          "id": "p4",
+          "text": "Only one test can be done."
+        }
+      ],
+      "expected_results": [
+        {
+          "id": "r1",
+          "statement": "The smear is the better test.",
+          "origin": "printed in source",
+          "depends_on": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "id": "r2",
+          "statement": "Source's reason: read a negative smear as indicating Chamber; its false-positive rate is 10% versus 20% for tetherscopy.",
+          "origin": "printed in source",
+          "depends_on": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "id": "r3",
+          "statement": "Choosing the more likely disease after the result: tetherscopy is correct with probability .88 (.72 + .16), the smear .90 (.18 + .72).",
+          "value": {
+            "tetherscopy": 0.88,
+            "smear": 0.9
+          },
+          "origin": "reviewer calculation from p1–p3; the book prints no accuracy figures",
+          "depends_on": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        }
+      ],
+      "meaning_items": [
+        {
+          "id": "m1",
+          "kind": "concept",
+          "item": "Two mutually exclusive, exhaustive diseases with priors .8 and .2."
+        },
+        {
+          "id": "m2",
+          "kind": "relation",
+          "item": "Each test's positive rate conditional on each disease (tetherscopy .9/.2; smear .9 for Elks/.1 for Chamber)."
+        },
+        {
+          "id": "m3",
+          "kind": "rule",
+          "item": "Tests are compared by their informativeness for the diagnosis, not by whether they target the favored hypothesis."
+        },
+        {
+          "id": "m4",
+          "kind": "conclusion",
+          "item": "The smear is the better single test."
+        },
+        {
+          "id": "m5",
+          "kind": "qualification",
+          "item": "Many subjects chose tetherscopy because it answers yes if the favored hypothesis is true (congruence heuristic) — a reported finding, attributed to Baron, Beattie and Hershey (1988)."
+        },
+        {
+          "id": "m6",
+          "kind": "qualification",
+          "item": "Only one test may be done."
+        }
+      ],
+      "must_not_add": [
+        "test costs",
+        "treatment utilities",
+        "a claim that tetherscopy is useless"
+      ],
+      "probes": [
+        {
+          "id": "x1",
+          "change": "Delete the smear's rates (p3).",
+          "expected": "No test comparison can be produced."
+        },
+        {
+          "id": "x2",
+          "change": "Raise tetherscopy's rate without Chamber from .2 to .05.",
+          "expected": "Tetherscopy becomes the better test (accuracy .72 + .19 = .91 vs .90)."
+        }
+      ]
+    },
+    {
+      "id": "TD-P08",
+      "source": "Baron 4e, printed pp.178–180 (PDF 194–196), Tables 7.2–7.3; source/TD-P08.txt",
+      "source_question": "If the Z ray were the only test you could do, should you do it? Why, or why not?",
+      "premises": [
+        {
+          "id": "p1",
+          "text": "Table 7.2 (100 patients): positive Z ray 50 umphitis / 0 none; negative 30 / 20. Prior .8."
+        },
+        {
+          "id": "p2",
+          "text": "Treating a healthy patient is as bad as leaving a sick one untreated (equal error harms), so treat when probability of umphitis exceeds .5."
+        },
+        {
+          "id": "p3",
+          "text": "Utility 1 for a correct treatment decision, 0 for an incorrect one."
+        },
+        {
+          "id": "p4",
+          "text": "Variant Table 7.3: positive 50 / 0; negative 20 / 30. Prior .7."
+        }
+      ],
+      "expected_results": [
+        {
+          "id": "r1",
+          "statement": "Table 7.2: treat after either result; the test cannot change the action; expected utility .8 with or without the test; test value 0.",
+          "value": {
+            "eu_no_test": 0.8,
+            "eu_test": 0.8,
+            "value": 0.0
+          },
+          "origin": "printed in source",
+          "depends_on": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "id": "r2",
+          "statement": "Table 7.3: treat only after a positive result; 80 of 100 correct with the test versus 70 without; expected utility of the test .1.",
+          "value": {
+            "eu_no_test": 0.7,
+            "eu_test": 0.8,
+            "value": 0.1
+          },
+          "origin": "printed in source",
+          "depends_on": [
+            "p4",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "id": "r3",
+          "statement": "General rule: a test has expected utility only if it can change the action.",
+          "origin": "printed in source",
+          "depends_on": [
+            "r1",
+            "r2"
+          ]
+        }
+      ],
+      "meaning_items": [
+        {
+          "id": "m1",
+          "kind": "concept",
+          "item": "Joint counts of test result and disease for 100 patients (both tables)."
+        },
+        {
+          "id": "m2",
+          "kind": "rule",
+          "item": "Treat the patient if umphitis is more likely than not (from equal error harms)."
+        },
+        {
+          "id": "m3",
+          "kind": "relation",
+          "item": "Test value is the expected utility with the test minus without it, deciding the action for each result before seeing it."
+        },
+        {
+          "id": "m4",
+          "kind": "conclusion",
+          "item": "Table 7.2 test is worthless for deciding treatment (value 0)."
+        },
+        {
+          "id": "m5",
+          "kind": "conclusion",
+          "item": "Table 7.3 test is worth .1 (10 more correct per 100)."
+        },
+        {
+          "id": "m6",
+          "kind": "qualification",
+          "item": "Many subjects nevertheless wanted the test (information bias) — reported finding."
+        },
+        {
+          "id": "m7",
+          "kind": "qualification",
+          "item": "Values are gross of any test cost."
+        }
+      ],
+      "must_not_add": [
+        "a specific test cost",
+        "a recommendation about real medical tests"
+      ],
+      "probes": [
+        {
+          "id": "x1",
+          "change": "Replace Table 7.2 negative row 30/20 with 20/30 (prior becomes .7).",
+          "expected": "Test value changes from 0 to .1."
+        },
+        {
+          "id": "x2",
+          "change": "Delete the treatment threshold rule (p2).",
+          "expected": "No action per result, so no test value."
+        }
+      ]
+    },
+    {
+      "id": "TD-P05",
+      "source": "Baron 4e, printed pp.88–89 (PDF 104–105); source/TD-P05.txt",
+      "source_question": "Name those cards, and only those cards, that need to be turned over in order to determine whether the rule is true or false.",
+      "premises": [
+        {
+          "id": "p1",
+          "text": "Four cards show A, K, 4, 7; each has a letter on one side and a number on the other."
+        },
+        {
+          "id": "p2",
+          "text": "Rule: if a card has a vowel on one side, it has an even number on the other."
+        },
+        {
+          "id": "p3",
+          "text": "A card needs turning only if some possible hidden face would make the rule false."
+        }
+      ],
+      "expected_results": [
+        {
+          "id": "r1",
+          "statement": "Turn A and 7; not K, not 4.",
+          "value": {
+            "turn": [
+              "A",
+              "7"
+            ]
+          },
+          "origin": "printed in source (via the source's hint and answer)",
+          "depends_on": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "id": "r2",
+          "statement": "Whether the rule is true stays unknown until the cards are turned.",
+          "origin": "follows from the task",
+          "depends_on": [
+            "p1"
+          ]
+        }
+      ],
+      "meaning_items": [
+        {
+          "id": "m1",
+          "kind": "concept",
+          "item": "Four cards with a visible face and an unknown hidden face of the other type."
+        },
+        {
+          "id": "m2",
+          "kind": "rule",
+          "item": "The conditional vowel → even (not its converse, not a biconditional)."
+        },
+        {
+          "id": "m3",
+          "kind": "rule",
+          "item": "A card is needed iff some hidden value could falsify the rule."
+        },
+        {
+          "id": "m4",
+          "kind": "conclusion",
+          "item": "A and 7 must be turned; K and 4 need not be."
+        },
+        {
+          "id": "m5",
+          "kind": "qualification",
+          "item": "Most subjects answer A only, or A and 4; very few answer A and 7 — reported finding."
+        },
+        {
+          "id": "m6",
+          "kind": "unknown",
+          "item": "The hidden faces and the rule's truth are unknown."
+        }
+      ],
+      "must_not_add": [
+        "actual hidden faces",
+        "a claim the rule is true or false"
+      ],
+      "probes": [
+        {
+          "id": "x1",
+          "change": "Change the rule to its converse (even → vowel).",
+          "expected": "Cards to turn become 4 and K."
+        },
+        {
+          "id": "x2",
+          "change": "Delete the rule.",
+          "expected": "No card can be selected."
+        }
+      ]
+    },
+    {
+      "id": "TD-P453",
+      "source": "Baron 4e, printed pp.505–506 (PDF 521–522); source/TD-P453.txt",
+      "source_question": null,
+      "premises": [
+        {
+          "id": "p1",
+          "text": "Risk A: ten expected fatalities per year, known accurately from extensive experience."
+        },
+        {
+          "id": "p2",
+          "text": "Risk B: best guess eight per year; 95% confidence interval up to sixteen."
+        },
+        {
+          "id": "p3",
+          "text": "Reducing either risk by 50% costs the same; funds must be allocated between them."
+        },
+        {
+          "id": "p4",
+          "text": "Assumption: the best guess for unknown risks is unbiased."
+        }
+      ],
+      "expected_results": [
+        {
+          "id": "r1",
+          "statement": "By best guess: halving A saves 5, halving B saves 4 → allocate all funds to A.",
+          "value": {
+            "A": 5,
+            "B_best": 4
+          },
+          "origin": "printed in source (four instead of five)",
+          "depends_on": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "id": "r2",
+          "statement": "By upper bound: halving B is counted as saving 8 > 5 → allocate all funds to B.",
+          "value": {
+            "B_upper": 8
+          },
+          "origin": "printed conclusion; the 8 is the reviewer's arithmetic",
+          "depends_on": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "id": "r3",
+          "statement": "Under p4, the upper-bound policy does a little worse on average: cuts fatalities by four instead of five.",
+          "origin": "printed in source",
+          "depends_on": [
+            "r1",
+            "r2",
+            "p4"
+          ]
+        },
+        {
+          "id": "r4",
+          "statement": "If best guesses for unknown risks are biased low, a safety factor is normatively correct; the assumption is untested.",
+          "origin": "printed in source",
+          "depends_on": [
+            "p4"
+          ]
+        }
+      ],
+      "meaning_items": [
+        {
+          "id": "m1",
+          "kind": "concept",
+          "item": "Two risks: A known (10), B uncertain (best 8, upper 95% bound 16)."
+        },
+        {
+          "id": "m2",
+          "kind": "relation",
+          "item": "Equal cost to halve either risk; all funds go to one."
+        },
+        {
+          "id": "m3",
+          "kind": "rule",
+          "item": "Two competing allocation rules: best guess vs upper bound (the government practice)."
+        },
+        {
+          "id": "m4",
+          "kind": "conclusion",
+          "item": "Best guess → A; upper bound → B; upper bound loses one expected life per year on average."
+        },
+        {
+          "id": "m5",
+          "kind": "qualification",
+          "item": "The conclusion depends on the best guess being unbiased, which is untested."
+        },
+        {
+          "id": "m6",
+          "kind": "qualification",
+          "item": "Source inconsistency: text first says both risks have ten expected fatalities, then gives B a best guess of eight."
+        }
+      ],
+      "must_not_add": [
+        "a probability distribution for B",
+        "treating the interval as a predictive probability",
+        "a claim that the precautionary rule is wrong regardless of bias"
+      ],
+      "probes": [
+        {
+          "id": "x1",
+          "change": "Raise B's best guess from 8 to 12.",
+          "expected": "Best-guess rule chooses B (6 > 5)."
+        },
+        {
+          "id": "x2",
+          "change": "Delete B's upper bound.",
+          "expected": "Upper-bound rule cannot be applied."
+        }
+      ]
+    },
+    {
+      "id": "TD-P465",
+      "source": "Baron 4e, printed p.518 (PDF 534), Hsee & Kunreuther (2000); source/TD-P465.txt",
+      "source_question": "If you are to insure one, which one will you insure?",
+      "premises": [
+        {
+          "id": "p1",
+          "text": "Two vases bought for $200 each, in one box: both are damaged or neither is."
+        },
+        {
+          "id": "p2",
+          "text": "Insurance on a vase pays $200 if it is damaged."
+        },
+        {
+          "id": "p3",
+          "text": "Subjective worth: loved vase $800, other $200."
+        },
+        {
+          "id": "p4",
+          "text": "Premium: loved vase $12, other $10; money for only one policy."
+        }
+      ],
+      "expected_results": [
+        {
+          "id": "r1",
+          "statement": "Both policies pay the same $200 in exactly the same event; insuring the other vase costs $2 less, so it leaves $2 more whether or not the vases are damaged.",
+          "value": {
+            "money_advantage_other_vase": 2
+          },
+          "origin": "reviewer calculation from p1, p2, p4; the source says 'the cost was greater and the use of the money would be the same'",
+          "depends_on": [
+            "p1",
+            "p2",
+            "p4"
+          ]
+        },
+        {
+          "id": "r2",
+          "statement": "Most subjects were willing to pay more to insure the loved vase.",
+          "origin": "printed in source (reported finding)",
+          "depends_on": []
+        },
+        {
+          "id": "r3",
+          "statement": "The source's explanation: people treat compensation as consolation rather than as functional.",
+          "origin": "printed in source (attributed explanation)",
+          "depends_on": []
+        }
+      ],
+      "meaning_items": [
+        {
+          "id": "m1",
+          "kind": "concept",
+          "item": "Two vases, same price, perfectly correlated damage."
+        },
+        {
+          "id": "m2",
+          "kind": "concept",
+          "item": "Two insurance contracts, same $200 payout, premiums $12 vs $10; only one affordable."
+        },
+        {
+          "id": "m3",
+          "kind": "qualification",
+          "item": "Subjective values $800 and $200 do not change the payout."
+        },
+        {
+          "id": "m4",
+          "kind": "conclusion",
+          "item": "The cheaper policy dominates in money."
+        },
+        {
+          "id": "m5",
+          "kind": "conclusion",
+          "item": "Most subjects nevertheless chose to insure the loved vase — a reported finding, not the computed recommendation."
+        },
+        {
+          "id": "m6",
+          "kind": "qualification",
+          "item": "Consolation is the source's proposed explanation, not quantified."
+        }
+      ],
+      "must_not_add": [
+        "a damage probability",
+        "a quantified consolation utility",
+        "a claim that insurance prevents damage"
+      ],
+      "probes": [
+        {
+          "id": "x1",
+          "change": "Make the loved vase's premium $8.",
+          "expected": "The loved-vase policy dominates in money instead."
+        },
+        {
+          "id": "x2",
+          "change": "Make damage independent (not the same box).",
+          "expected": "Dominance no longer follows without probabilities."
+        }
+      ]
+    },
+    {
+      "id": "TD-P12",
+      "source": "Baron 4e, printed pp.498–499 (PDF 514–515); source/TD-P12.txt",
+      "source_question": null,
+      "premises": [
+        {
+          "id": "p1",
+          "text": "Annual burglary risk: 20% unlocked, 5% locked, 3% double lock, 2% alarm, 1% motion-triggered weapon or its sign, 0.1% armed guard."
+        },
+        {
+          "id": "p2",
+          "text": "The cost of each further percentage point rises, in dollars and in other risks."
+        },
+        {
+          "id": "p3",
+          "text": "Expected disutility = probability × D, with D the disutility of a burglary."
+        }
+      ],
+      "expected_results": [
+        {
+          "id": "r1",
+          "statement": "A one-point reduction is worth .01D wherever it occurs (20→19 equals 1→0).",
+          "value": {
+            "per_point": "0.01D"
+          },
+          "origin": "printed in source",
+          "depends_on": [
+            "p3"
+          ]
+        },
+        {
+          "id": "r2",
+          "statement": "Stop when the cost of the next point exceeds its reduction in expected disutility, so there is an optimal, non-zero amount of risk.",
+          "origin": "printed in source (conditional)",
+          "depends_on": [
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "id": "r3",
+          "statement": "No specific stopping level can be computed: D and the costs are not given.",
+          "origin": "follows from missing premises",
+          "depends_on": []
+        }
+      ],
+      "meaning_items": [
+        {
+          "id": "m1",
+          "kind": "concept",
+          "item": "A ladder of measures with decreasing risk levels."
+        },
+        {
+          "id": "m2",
+          "kind": "relation",
+          "item": "Marginal cost of each further point rises (money and added risks)."
+        },
+        {
+          "id": "m3",
+          "kind": "rule",
+          "item": "Expected benefit of a reduction is Δprobability × D, the same per point anywhere."
+        },
+        {
+          "id": "m4",
+          "kind": "rule",
+          "item": "Stop when marginal cost exceeds marginal benefit."
+        },
+        {
+          "id": "m5",
+          "kind": "unknown",
+          "item": "D and the costs are not given, so no stopping point is determined."
+        }
+      ],
+      "must_not_add": [
+        "a value for D",
+        "costs for measures",
+        "a recommended measure"
+      ],
+      "probes": [
+        {
+          "id": "x1",
+          "change": "Supply D and costs such that the alarm step costs more than .01D.",
+          "expected": "A stopping point is determined (before the alarm)."
+        },
+        {
+          "id": "x2",
+          "change": "Delete the expected-disutility premise (p3).",
+          "expected": "The equal-value-per-point result cannot be derived."
+        }
+      ]
+    },
+    {
+      "id": "TD-P327",
+      "source": "Baron 4e, printed p.358 (PDF 374); source/TD-P327.txt",
+      "source_question": "How much should be spent to save one human life?",
+      "premises": [
+        {
+          "id": "p1",
+          "text": "$6 million on a heroic procedure saves one life."
+        },
+        {
+          "id": "p2",
+          "text": "Measles vaccination saves a life for $1,000."
+        },
+        {
+          "id": "p3",
+          "text": "Whether the $6 million can be redirected depends on the decision maker (a private physician cannot; a government might, at political risk)."
+        }
+      ],
+      "expected_results": [
+        {
+          "id": "r1",
+          "statement": "If redirection is possible and other things are equal, the $6 million saves 6,000 lives instead of one, which is better.",
+          "value": {
+            "lives_if_redirected": 6000
+          },
+          "origin": "printed in source",
+          "depends_on": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        },
+        {
+          "id": "r2",
+          "statement": "If redirection is not an option, spending on the one life is not necessarily wrong: hypothetical better options are irrelevant.",
+          "origin": "printed in source",
+          "depends_on": [
+            "p3"
+          ]
+        }
+      ],
+      "meaning_items": [
+        {
+          "id": "m1",
+          "kind": "concept",
+          "item": "Two uses of money with different cost per life saved."
+        },
+        {
+          "id": "m2",
+          "kind": "relation",
+          "item": "The comparison depends on whether the decision maker can actually redirect funds."
+        },
+        {
+          "id": "m3",
+          "kind": "conclusion",
+          "item": "Conditional: redirect → 6,000 lives, better; cannot redirect → the one-life spending is not necessarily wrong."
+        },
+        {
+          "id": "m4",
+          "kind": "qualification",
+          "item": "'Other things being equal'; consistency is not the only virtue."
+        }
+      ],
+      "must_not_add": [
+        "that the physician can redirect funds",
+        "a value of a life"
+      ],
+      "probes": [
+        {
+          "id": "x1",
+          "change": "Set redirection to impossible.",
+          "expected": "No 6,000-lives comparison applies to the choice."
+        },
+        {
+          "id": "x2",
+          "change": "Change vaccination cost to $6,000 per life.",
+          "expected": "Redirected funds save 1,000 lives."
+        }
+      ]
+    },
+    {
+      "id": "TD-P03",
+      "source": "Baron 4e, printed p.471 (PDF 487); source/TD-P03.txt",
+      "source_question": "Should I do the crossword puzzle or work on this book?",
+      "premises": [
+        {
+          "id": "p1",
+          "text": "Doing the puzzle is enjoyed now."
+        },
+        {
+          "id": "p2",
+          "text": "Missing the manuscript deadline would make the author unhappy later."
+        }
+      ],
+      "expected_results": [
+        {
+          "id": "r1",
+          "statement": "No choice is made; the case illustrates a conflict between present and future goals.",
+          "origin": "printed in source",
+          "depends_on": []
+        }
+      ],
+      "meaning_items": [
+        {
+          "id": "m1",
+          "kind": "concept",
+          "item": "Two options: crossword now, or work on the book."
+        },
+        {
+          "id": "m2",
+          "kind": "relation",
+          "item": "Puzzle serves a present goal; working serves avoiding future unhappiness at a deadline."
+        },
+        {
+          "id": "m3",
+          "kind": "qualification",
+          "item": "Missing the deadline is conditional ('if I miss'), not certain."
+        },
+        {
+          "id": "m4",
+          "kind": "conclusion",
+          "item": "No choice is stated — the conflict is left open."
+        },
+        {
+          "id": "m5",
+          "kind": "qualification",
+          "item": "The source frames this as present self versus future self."
+        }
+      ],
+      "must_not_add": [
+        "a chosen option",
+        "a discount rate",
+        "utilities"
+      ],
+      "probes": [
+        {
+          "id": "x1",
+          "change": "Ask for a resolution.",
+          "expected": "Unresolved; no option is returned."
+        }
+      ]
+    },
+    {
+      "id": "TD-P441",
+      "source": "Baron 4e, printed pp.490–491 (PDF 506–507); source/TD-P441.txt",
+      "source_question": null,
+      "premises": [
+        {
+          "id": "p1",
+          "text": "Personal rules such as 'no more than three beers per evening' redefine the situation: tonight's choice is seen as one of a class of repeated similar choices."
+        },
+        {
+          "id": "p2",
+          "text": "So giving in tonight leads one to expect giving in on every similar night (a precedent); this can shift the choice toward moderation."
+        },
+        {
+          "id": "p3",
+          "text": "Violations are handled by rationalized exceptions (which weaken the rule if overused) or by self-punishment rules (used when the initial rules are too strict; e.g., fasting after overeating in bulimia); otherwise the person may suffer defeat of self-control."
+        }
+      ],
+      "expected_results": [
+        {
+          "id": "r1",
+          "statement": "Framing a choice as one of a class makes tonight's choice predict future choices, which can favor moderation; responses to violation (exceptions, self-punishment, defeat) have their own costs.",
+          "origin": "printed in source (qualitative)",
+          "depends_on": [
+            "p1",
+            "p2",
+            "p3"
+          ]
+        }
+      ],
+      "meaning_items": [
+        {
+          "id": "m1",
+          "kind": "concept",
+          "item": "A personal rule covering a class of similar future occasions."
+        },
+        {
+          "id": "m2",
+          "kind": "relation",
+          "item": "The person expects one violation to predict violations on similar occasions (a belief, not a certainty)."
+        },
+        {
+          "id": "m3",
+          "kind": "rule",
+          "item": "Seeing the class rather than the single case can make moderation win."
+        },
+        {
+          "id": "m4",
+          "kind": "qualification",
+          "item": "Three responses to violation: exceptions weaken the rule; self-punishment (esp. when rules are too strict) can cause cycles; otherwise defeat of self-control."
+        },
+        {
+          "id": "m5",
+          "kind": "qualification",
+          "item": "Proposed account attributed to Ainslie; not a clinical protocol."
+        }
+      ],
+      "must_not_add": [
+        "a deterministic relapse rule",
+        "a clinical protocol",
+        "a claim that rules always work"
+      ],
+      "probes": [
+        {
+          "id": "x1",
+          "change": "Remove the precedent belief (p2).",
+          "expected": "The choice is no longer linked to future occasions."
+        }
+      ]
+    },
+    {
+      "id": "TD-P443",
+      "source": "Baron 4e, printed pp.493–494 (PDF 509–510); source/TD-P443.txt",
+      "source_question": null,
+      "premises": [
+        {
+          "id": "p1",
+          "text": "Isolated choice: most prefer the French dinner in one month over in two months."
+        },
+        {
+          "id": "p2",
+          "text": "Paired with a Greek dinner, or with dinner at home: most prefer to delay the French dinner (improvement heuristic)."
+        },
+        {
+          "id": "p3",
+          "text": "Two $100 coupons: the two-year-limit group chose longer delays than the four-month and no-limit groups."
+        },
+        {
+          "id": "p4",
+          "text": "Halloween: all 13 children choosing two bars at once chose one of each; 13 of 25 choosing one at a time chose the same bar twice."
+        }
+      ],
+      "expected_results": [
+        {
+          "id": "r1",
+          "statement": "Reported: adding an explicit second dinner reverses the timing preference; for most, the home-dinner version is probably identical to the isolated one.",
+          "origin": "printed in source",
+          "depends_on": [
+            "p1",
+            "p2"
+          ]
+        },
+        {
+          "id": "r2",
+          "statement": "Reported: an explicit longer window leads to spreading coupons out.",
+          "origin": "printed in source",
+          "depends_on": [
+            "p3"
+          ]
+        },
+        {
+          "id": "r3",
+          "statement": "Reported: more variety when choosing together (13/13) than in sequence (12/25 differ).",
+          "value": {
+            "simultaneous_variety": "13/13",
+            "sequential_same": "13/25"
+          },
+          "origin": "printed in source",
+          "depends_on": [
+            "p4"
+          ]
+        },
+        {
+          "id": "r4",
+          "statement": "The source says it is difficult to know which group of children chose better.",
+          "origin": "printed in source",
+          "depends_on": []
+        }
+      ],
+      "meaning_items": [
+        {
+          "id": "m1",
+          "kind": "concept",
+          "item": "Three studies of choices over sequences of outcomes."
+        },
+        {
+          "id": "m2",
+          "kind": "conclusion",
+          "item": "Timing preference reverses when a second dinner is made explicit."
+        },
+        {
+          "id": "m3",
+          "kind": "conclusion",
+          "item": "A stated two-year window yields more spacing than four months or no limit."
+        },
+        {
+          "id": "m4",
+          "kind": "conclusion",
+          "item": "Simultaneous choice yields more variety (13/13) than sequential (13/25 same)."
+        },
+        {
+          "id": "m5",
+          "kind": "qualification",
+          "item": "Which candy choice better serves the children's goals is unknown; 'diversification bias' rests on an assumption."
+        }
+      ],
+      "must_not_add": [
+        "individual utilities",
+        "a verdict that variety seeking is an error"
+      ],
+      "probes": [
+        {
+          "id": "x1",
+          "change": "Change sequential same-bar count from 13/25 to 0/25.",
+          "expected": "No difference between choice modes is reported."
+        }
+      ]
+    },
+    {
+      "id": "RWC-P45",
+      "source": "Reasoning with Concepts ch.5 §5.6.3 (PDF 15–17, printed 77–79) and ch.9 §9.4; source/RWC-P45-ch05.txt, RWC-P45-ch09.txt",
+      "source_question": "Which of the following statements is more probable: 1. Linda is a bank teller. 2. Linda is a feminist bank teller.",
+      "premises": [
+        {
+          "id": "p1",
+          "text": "Linda: 31, single, outspoken, bright, philosophy major, concerned with discrimination and social justice, joined anti-nuclear demonstrations."
+        },
+        {
+          "id": "p2",
+          "text": "A large majority judge 'feminist bank teller' more probable than 'bank teller'."
+        },
+        {
+          "id": "p3",
+          "text": "Probability: a conjunction cannot be more probable than either conjunct."
+        }
+      ],
+      "expected_results": [
+        {
+          "id": "r1",
+          "statement": "P(bank teller and feminist) ≤ P(bank teller).",
+          "origin": "printed in source",
+          "depends_on": [
+            "p3"
+          ]
+        },
+        {
+          "id": "r2",
+          "statement": "The authors explain the majority answer as completing Linda's description with a more coherent expected pattern, while keeping the probability inequality.",
+          "origin": "printed in source (attributed explanation)",
+          "depends_on": [
+            "p1",
+            "p2"
+          ]
+        }
+      ],
+      "meaning_items": [
+        {
+          "id": "m1",
+          "kind": "concept",
+          "item": "Linda's description."
+        },
+        {
+          "id": "m2",
+          "kind": "relation",
+          "item": "The conjunction event is contained in the single event."
+        },
+        {
+          "id": "m3",
+          "kind": "conclusion",
+          "item": "The conjunction cannot be more probable."
+        },
+        {
+          "id": "m4",
+          "kind": "qualification",
+          "item": "Most participants rank the conjunction higher — reported finding."
+        },
+        {
+          "id": "m5",
+          "kind": "rule",
+          "item": "The authors' explanation: completion of the representation by coherence/expectation, not a denial of probability."
+        }
+      ],
+      "must_not_add": [
+        "numeric probabilities",
+        "'bank teller' read as 'non-feminist bank teller'",
+        "a claim that the explanation is proven"
+      ],
+      "probes": [
+        {
+          "id": "x1",
+          "change": "Delete the inclusion relation between the events.",
+          "expected": "The inequality can no longer be derived."
+        }
+      ]
+    },
+    {
+      "id": "DQ-P01",
+      "source": "Decision Quality ch.4 (EPUB index_split_012.html), Figure 4.2; source/DQ-P01-ch04.txt",
+      "source_question": "So what decision should we have focused on?",
+      "premises": [
+        {
+          "id": "p1",
+          "text": "It began as repainting and re-carpeting: two months, $2,000."
+        },
+        {
+          "id": "p2",
+          "text": "The scope grew to remodeling, other homes, commute, retirement and the rest of their lives, which would need a couple of years."
+        },
+        {
+          "id": "p3",
+          "text": "Agreed purpose: best living situation for the next 5–10 years; staying within 10 miles is desirable."
+        },
+        {
+          "id": "p4",
+          "text": "Carl and Leitha decide jointly, reaching consensus, within three months."
+        },
+        {
+          "id": "p5",
+          "text": "Taken as given: stay in the area 5–10 years, can afford to move, now is a good time. Focus: what they decide now (house kind, remodel vs move, location). Later: paint colour and similar."
+        },
+        {
+          "id": "p6",
+          "text": "A profitable future home value is an uncertainty, not a decision, so it is not taken as given."
+        }
+      ],
+      "expected_results": [
+        {
+          "id": "r1",
+          "statement": "The focus decision is the living situation for the next 5–10 years, not the rest of their lives and not repainting alone.",
+          "origin": "printed in source",
+          "depends_on": [
+            "p2",
+            "p3",
+            "p5"
+          ]
+        },
+        {
+          "id": "r2",
+          "statement": "Paint colour is deferred because it may depend on which house.",
+          "origin": "printed in source",
+          "depends_on": [
+            "p5"
+          ]
+        },
+        {
+          "id": "r3",
+          "statement": "No final house, remodeling or move is chosen in this passage.",
+          "origin": "printed in source",
+          "depends_on": []
+        }
+      ],
+      "meaning_items": [
+        {
+          "id": "m1",
+          "kind": "concept",
+          "item": "Initial narrow question (repaint/re-carpet) and its growth to a life question."
+        },
+        {
+          "id": "m2",
+          "kind": "concept",
+          "item": "Agreed frame: living situation for 5–10 years; within 10 miles desirable, not required."
+        },
+        {
+          "id": "m3",
+          "kind": "relation",
+          "item": "Decision hierarchy: givens / focus / deferred."
+        },
+        {
+          "id": "m4",
+          "kind": "qualification",
+          "item": "Joint decision by consensus within three months — distinct from the 5–10-year horizon."
+        },
+        {
+          "id": "m5",
+          "kind": "rule",
+          "item": "Aspirations outside their control (future home value) do not belong among givens."
+        },
+        {
+          "id": "m6",
+          "kind": "conclusion",
+          "item": "The focus is the 5–10-year living situation; no final choice made."
+        }
+      ],
+      "must_not_add": [
+        "a chosen house",
+        "a budget",
+        "a hard 10-mile limit"
+      ],
+      "probes": [
+        {
+          "id": "x1",
+          "change": "Remove 'stay in the area 5–10 years' from the givens.",
+          "expected": "Location decisions beyond the area re-enter scope."
+        }
+      ]
+    }
+  ]
+}

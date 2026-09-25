@@ -1,0 +1,62 @@
+{
+ "case-01": {
+  "record": "DQ-P01",
+  "X": "named",
+  "Y": "scrambled"
+ },
+ "case-02": {
+  "record": "RWC-P45",
+  "X": "scrambled",
+  "Y": "named"
+ },
+ "case-03": {
+  "record": "TD-P03",
+  "X": "scrambled",
+  "Y": "named"
+ },
+ "case-04": {
+  "record": "TD-P05",
+  "X": "scrambled",
+  "Y": "named"
+ },
+ "case-05": {
+  "record": "TD-P08",
+  "X": "named",
+  "Y": "scrambled"
+ },
+ "case-06": {
+  "record": "TD-P12",
+  "X": "scrambled",
+  "Y": "named"
+ },
+ "case-07": {
+  "record": "TD-P195",
+  "X": "scrambled",
+  "Y": "named"
+ },
+ "case-08": {
+  "record": "TD-P327",
+  "X": "named",
+  "Y": "scrambled"
+ },
+ "case-09": {
+  "record": "TD-P441",
+  "X": "named",
+  "Y": "scrambled"
+ },
+ "case-10": {
+  "record": "TD-P443",
+  "X": "named",
+  "Y": "scrambled"
+ },
+ "case-11": {
+  "record": "TD-P453",
+  "X": "scrambled",
+  "Y": "named"
+ },
+ "case-12": {
+  "record": "TD-P465",
+  "X": "scrambled",
+  "Y": "named"
+ }
+}

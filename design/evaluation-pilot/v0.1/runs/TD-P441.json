@@ -1,0 +1,93 @@
+{
+ "record": "TD-P441",
+ "base": [
+  {
+   "query": "result",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [],
+    "decision": "fourth-beer",
+    "meaning": false,
+    "occurred": false,
+    "option": false,
+    "policy": {
+     "source": "Baron pp.490-491 describe the mechanism, Ainslie's account, not this person's choice",
+     "status": "unknown"
+    },
+    "reason": "No source-grounded resolver is supplied.",
+    "status": "unresolved"
+   },
+   "reason": false
+  },
+  {
+   "query": "stated-context",
+   "status": "ok",
+   "value": [
+    [
+     "intends",
+     [
+      "entity",
+      "drinker",
+      "person",
+      "person with a personal rule"
+     ],
+     [
+      "plan",
+      "?"
+     ],
+     [
+      "time",
+      "similar future evenings"
+     ]
+    ],
+    [
+     "expects",
+     [
+      "entity",
+      "drinker",
+      "person",
+      "person with a personal rule"
+     ],
+     [
+      "under",
+      [
+       "at",
+       [
+        "time",
+        "tonight"
+       ],
+       "?"
+      ],
+      [
+       "at",
+       [
+        "time",
+        "similar future evenings"
+       ],
+       "?"
+      ]
+     ]
+    ],
+    [
+     "emotion",
+     [
+      "entity",
+      "drinker",
+      "person",
+      "person with a personal rule"
+     ],
+     "guilt",
+     "?",
+     [
+      "decision-ref",
+      "fourth-beer"
+     ],
+     "anticipated"
+    ]
+   ],
+   "reason": false
+  }
+ ],
+ "probes": []
+}

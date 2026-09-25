@@ -1,0 +1,48 @@
+{
+  "inventory_version": "0.3",
+  "date": "2026-09-22",
+  "status": "passed",
+  "checks_scope": "Metadata, source locators, reading-disposition references, local links, prior-draft integrity, and file preservation. No scientific or DSL acceptance verdict.",
+  "existing_files": 493,
+  "unchanged_existing_files": 491,
+  "changed_existing_files": [
+    "learning/reference/README.md",
+    "learning/reference/inventory/CURRENT.md"
+  ],
+  "new_files": [
+    "learning/reference/inventory/v0.3/BIAS-INDEX.json",
+    "learning/reference/inventory/v0.3/CHECKS.json",
+    "learning/reference/inventory/v0.3/CONCEPTS.json",
+    "learning/reference/inventory/v0.3/INVENTORY.md",
+    "learning/reference/inventory/v0.3/MANIFEST.json",
+    "learning/reference/inventory/v0.3/PROBLEMS.json",
+    "learning/reference/inventory/v0.3/READING-REVIEW.json",
+    "learning/reference/inventory/v0.3/SOURCES.json"
+  ],
+  "unchanged_notebooks": 111,
+  "source_files_checked": 42,
+  "reading_units": 76,
+  "unit_states": {
+    "full_unit_draft_pending_review": 4,
+    "not_started": 47,
+    "existing_seeds_only": 23,
+    "selected_passages_only": 2
+  },
+  "bias_table_occurrences": 53,
+  "concept_candidates": 88,
+  "problem_records": 117,
+  "problem_states": {
+    "located_seed": 25,
+    "source_checked_partial_account": 92
+  },
+  "reading_dispositions": 58,
+  "source_issues": 3,
+  "complete_units_claimed": 0,
+  "local_links_checked": 53,
+  "prior_foundation_and_inventory_manifest_pins": "unchanged",
+  "frozen_experiment_dependencies_checked": 14,
+  "frozen_experiment_sources_checked": 13,
+  "experiments_executed": false,
+  "independent_semantic_review": false,
+  "errors": []
+}

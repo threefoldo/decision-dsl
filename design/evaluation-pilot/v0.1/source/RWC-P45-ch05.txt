@@ -1,0 +1,166 @@
+                 This is a portion of the eBook at doi:10.7551/mitpress/15931.001.0001
+
+
+
+                    Reasoning Based on Expectations                                                                              77
+
+
+
+                    is more or less expected. ­There is, however, another group of reasoning
+                    “fallacies” that involve trying to predict category membership or corre-
+                    lated properties from given information about an individual. The most
+                    well known is the so-­called conjunction fallacy in which p
+                                                                              ­ eople judge
+                    a conjunction of two events as more probable than one of its constitu-
+                    ent events alone, violating the laws of probability (in par­tic­ul­ar, that for
+                    any two events A and B, P(A ∩ B) ≤ P(A), and P(A ∩ B) ≤ P(B)). The classic
+                    demonstration of this fallacy is the “Linda prob­lem” (Tversky and Kahne-
+                    man 1983), where subjects w
+                                              ­ ere given the following information: Linda is
+                    thirty-­one years old, single, out­spoken, and very bright. She has a degree
+                    in philosophy, and while studying, she participated in anti-­nuclear dem-
+                    onstrations and was involved with issues of discrimination and social jus-
+                    tice. Afterward, subjects w
+                                              ­ ere asked which of the following statements is
+                    more probable:
+
+                    1. Linda is a bank teller.
+                    2. Linda is a feminist bank teller.
+
+                    A large majority of the subjects answered that sentence (2) is more likely,
+                    although by the laws of probability, (1) is at least as probable as (2).
+                        Several accounts have been proposed to explain the conjunction fallacy.
+                    Tversky and Kahneman (1983) originally attributed it to using the repre-
+                    sentativeness. However, multiple probabilistic solutions to the fallacy have
+                    been put forward a
+                                     ­ fter that. ­These include averaging models, where p
+                                                                                         ­ eople
+                    are thought to average the probabilities of the constituent events instead
+                    of multiplying them (Fantino et al. 1997), and more complex rules, such
+                    as multiplicative models with configural weighting (Birnbaum et al. 1990).
+                        Alternative explanations have also been proposed, such as the idea
+                    that the fallacy arises from random variation in probability judgments
+                    (Costello 2009) or considerations of source reliability in a Bayesian frame-
+                    work (Bovens and Hartmann 2003). In recent years, more psychologically
+                    plausible models have been advanced. Tentori et al. (2013) proposed a
+                    confirmation-­theoretic approach in which the key determinant of the con-
+                    junction fallacy is not the perceived probability of the added conjunct but
+                    rather the degree to which the available evidence inductively confirms or
+                    supports it.
+                        We propose a new way of analyzing the conjunction fallacy that relates
+                    to both the confirmatory approach and to Tversky and Kahneman’s
+
+
+
+
+Downloaded from direct.​mit.​edu/​books/​oa-monograph/​chapter-pdf/​2602580/​c003300_9780262053419.​pdf by guest on 19 September 2026
+                 This is a portion of the eBook at doi:10.7551/mitpress/15931.001.0001
+
+
+
+                    78                                                                                                 Chapter 5
+
+
+
+                    representativeness heuristic (see also Shafir et al. 1990). The fundamental
+                    idea ­behind our approach is that p
+                                                      ­ eople perceive the task as a prob­lem
+                    of partial information and pattern completion. The information given to
+                    subjects at the beginning of the task induces a partial repre­sen­ta­tion of
+                    Linda. According to our framework, this corresponds to the construction
+                    of a partial vector in a multidimensional person space: Linda = <­woman, . . . ,
+                    young, . . . ​, out­spoken, . . . ​, studied_philosophy, . . . ​, socially_aware, . . . ​,
+                    bright, . . .>. The ellipses in the vector stand for the domains of the person-­
+                    space we do not have information about (we cannot assign a “value” to
+                    them). Subjects then form expectations about t­ hese uncertain values on the
+                    basis of some pos­si­ble pattern suggested by the previous information and
+                    their own background knowledge. When presented with the alternatives of
+                    new information about Linda, ­people evaluate it in terms of how well they
+                    align with and complete the pattern established by their expectations and
+                    the given partial information.7
+                         In the Linda scenario, the conjunction of properties “feminist bank
+                    teller” is preferred over “bank-­teller” b
+                                                             ­ ecause it provides a simpler and more
+                    coherent completion of the pattern suggested by the description of Linda
+                    (see chapter 9 for an analy­sis of the notion of coherence). It aligns better
+                    with the values expected for the unknown dimensions of Linda’s person
+                    vector, based on the given information and background knowledge about
+                    correlations between personal characteristics. Counterintuitively, this con-
+                    junction may be simpler in two ways: (1) It reinforces the established pat-
+                    tern, requiring fewer additional assumptions to reconcile with the given
+                    information. (2) In terms of information compression, it might allow for
+                    a shorter overall description of Linda by resolving implied uncertainties
+                    about her character. This suggests that p
+                                                            ­ eople are intuitively seeking the
+                    most efficient repre­sen­ta­tion of Linda, rather than strictly following prob-
+                    ability rules. As explained by Chater and Vitányi (2003, 21), “The more
+                    structure ­people can find in a stimulus, the easier they find it to ­process and
+                    remember and the less random it appears.”8
+                         The first to analyze the conjunction fallacy in terms of defaults or expec-
+                    tations seems to have been Veltman (1998). He defined a collection X of
+                    properties as more representative of the category A than of category B if
+                    (1) for some properties P in X, P is a “normal” property of A but only an
+                    exceptional property of B, and (2) no property P in X is a “normal” prop-
+                    erty of B but only an exceptional property of A. Given this definition, the
+
+
+
+
+Downloaded from direct.​mit.​edu/​books/​oa-monograph/​chapter-pdf/​2602580/​c003300_9780262053419.​pdf by guest on 19 September 2026
+                 This is a portion of the eBook at doi:10.7551/mitpress/15931.001.0001
+
+
+
+                    Reasoning Based on Expectations                                                                              79
+
+
+
+                    properties X ascribed to Linda are more representative of the category of
+                    feminist bank tellers than of the category of feminists. Veltman’s solution
+                    is similar to ours in that he also bases it on the typicality of properties for a
+                    category. However, he exploits neither conceptual spaces nor any form of
+                    distance ­measure.
+                        A related phenomenon, called the inverse conjunction fallacy, has been
+                    studied by Jönsson and Hampton (2006) in a series of experiments. Again,
+                    a generic (like “All candles are made of wax”) is compared to a modified
+                    generic containing a conjunction of properties (“All expensive purple can-
+                    dles are made of wax”). The experiments show that, on average, partici-
+                    pants judged the original generic acceptable more often than they judged
+                    the modified generic acceptable. Again, our model predicts this for the case
+                    where the prototype of the modified category EXPENSIVE PURPLE CANDLES is
+                    closer to the area of the conceptual space covering the property not made of
+                    wax than is the prototype of the unmodified category CANDLE.
+
+
+                    5.7 Inferential Strength
+
+
+                    When an inference is based on defeasible premises, a criterion for judging
+                    the strength of the inference is helpful. Deductive inferences, for instance,
+                    are considered maximally strong since they preserve truth. However, in
+                    everyday reasoning they can be analyzed as having dif­
+                                                                         fer­
+                                                                            ent strengths
+                    according to the “quality” of the information in the premises. In other
+                    words, while the structure of a deductive inference guarantees logical
+                    validity, it d
+                                 ­ oesn’t preclude variations in informativeness—­and ultimately
+                    ­“utility”—in everyday reasoning.9
+                        Unlike deductive inferences, inductive inferences are not certain; the
+                    premises never fully guarantee the conclusion, meaning that inferring the
+                    conclusion always involves some degree of risk (see Hacking 2001). Since
+                    Carnap, inductive logicians have developed vari­ous methods to m
+                                                                                   ­ easure
+                    the degree to which premises support a conclusion in inductive arguments.
+                    ­These methods, primarily based on probability theory, treat the strength of
+                    the inferential relationship as an objective feature of arguments, captured
+                    by the concept of “evidential support.”
+                        From a psychological perspective, the perceived strength of an inductive
+                    argument depends on vari­ous cognitive and contextual ­factors. ­These might
+                    include the salience and diversity of premises, as well as the conclusion’s
+
+
+
+
+Downloaded from direct.​mit.​edu/​books/​oa-monograph/​chapter-pdf/​2602580/​c003300_9780262053419.​pdf by guest on 19 September 2026
+

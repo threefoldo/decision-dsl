@@ -1,0 +1,136 @@
+INSURANCE AND PROTECTIVE BEHAVIOR                                                   517
+
+loss, the more this argument holds. For losses that are relatively small compared to
+lifetime expected wealth, the utility of money is approximately linear, and any small
+advantage to insurance is more than compensated by the profit made by the insurance
+company, in most cases. This is why you should not buy insurance for small losses,
+unless your risk for these losses is much greater than average. Because the insurance
+company makes a profit, the expected value of such insurance for average consumers
+is negative. Average drivers, then, should buy auto insurance with the highest possi-
+ble deductable amount. The same argument applies to maintenance contracts, which
+can be seen as a type of insurance against small losses. For the average user of an
+appliance, the cost of the contract is greater than the expected benefit.
+     In fact, most people prefer insurance that pays off more often, both in laboratory
+studies and real life (Kunreuther and Slovic, 1978). They often fail to buy insurance
+against rare events with very high disutility. Flood insurance in the United States is
+subsidized, so that its cost is below its expected value, yet many people who live in
+flood plains did not buy it, until they were required to do so in order to get federally
+insured mortgages. This requirement can be seen as a prescriptive solution to a
+departure from a normative model.
+     People also fail to take protective action against natural disasters such as earth-
+quakes and hurricanes. In California, only a minority of homeowners had taken
+any protective measures against earthquakes, even after the large Loma Prieta earth-
+quake of 1989 (Kunreuther, 1999). These measures include such inexpensive — and
+clearly cost-effective — steps as strapping water heaters with plumbers’ tape, which
+prevents heaters from toppling during an earthquake and thereby causing gas leaks
+and fires. The problem is not just that people forget or do not know. In a survey
+of hypothetical decisions, most subjects were unwilling to pay the expected value of
+protective measures that paid off over several years in reduced risk (such as bolting
+one’s house to its foundation), even assuming a 10% discount rate, and even when
+the expected savings were explicitly stated in the question ( Kunreuther et al., 1998).
+     Part of the problem is that people tend to think about low probabilities in one of
+two ways. Either they exaggerate the probability, thinking that “it could happen” or
+they treat the probability as if it were zero. McClelland, Schulze, and Coursey (1993)
+asked laboratory subjects how much they would pay for insurance against losses of
+$4 or $40 at various probabilities. At the lowest probability, .01, most subjects were
+willing to pay much more than the expected value ($0.04 or $0.40, respectively), but
+many subjects (25% for $4, 15% for $40) were willing to pay nothing at all. Few
+subjects were in between for low probabilities, although many more subjects offered
+approximately the expected value for higher probabilities.
+     A prescriptive solution for the problem of inadequate protective measures (such
+as taping water heaters or buying cars with air bags or other passive restraints) is to
+charge reduced insurance premiums for those who take them. Although this method
+is used, it is somewhat ineffective because of people’s tendency to integrate the sav-
+ing with the cost of the insurance (as described in Chapter 12), so that they see it
+as only a small reduction in the disutility of paying the premium. If, however, the
+saving is called a “rebate,” consumers seem to find it more attractive (Johnson, Her-
+518                                                                               RISK
+
+shey, Meszaros, and Kunreuther, 1993). Other prescriptive measures include laws
+and regulations. Failure of people to do what is clearly in their own self-interest may
+justify such regulations, but many failures affect others too, as when a fire or gas
+explosion affects nearby houses.
+    Willingness to pay for insurance depends on the vividness of the imagined event.
+This leads to inconsistencies. One study asked subjects (hospital employees) to
+imagine that they were planning a flight to London and had a chance to buy flight in-
+surance. The subjects were willing to pay an average of $14.12 for insurance against
+death from “any act of terrorism,” $10.31 for death from “any non-terrorism related
+mechanical failure,” and $12.03 for death from “any reason” (Johnson et al., 1993).
+Of course, “any reason” includes the other two causes, and more, so the willingness
+to pay for that should have been at least the sum of the other two. For similar rea-
+sons, purchases of earthquake insurance increase after a quake, even though another
+significant quake becomes less likely, and people often cancel their flood insurance
+after several years with no flood.
+    The desire for compensation from insurance also depends on factors other than
+the need for monetary compensation itself. For example, Hsee and Kunreuther
+(2000) presented the following scenario:
+      Suppose that you are visiting Europe now and bought two vases there
+      for $200 each. You ask a shipping company to ship the vases to your
+      home in the U.S. There is some chance that both vases will be damaged
+      in transit. Suppose that the two vases will be packed in the same box so
+      that if one vase is damaged, the other is also damaged, and if one is not
+      damaged, the other is also not damaged.
+      The shipping company offers insurance for individual items. If you buy
+      insurance for a given vase and if it is damaged in shipment, then you
+      will receive a check of $200 as compensation.
+      Of the two vases, you love one much more than the other. You feel that
+      the vase you love is worth $800 to you and the other one is worth only
+      $200 to you.
+      Suppose that the insurance premium for the vase you love is $12, and the
+      insurance premium for the vase you don’t love as much is $10. Suppose
+      also that you have enough money to insure only one vase. If you are to
+      insure one, which one will you insure?
+Most subjects were willing to pay more the insurance on the vase for which they had
+affection, even though the cost was greater and the use of the money would be the
+same. Subjects also thought they would be more willing to spend time collecting a
+payment when it was for something for which they had affection. People seem to
+think of compensation as consolation rather than as something that serves a func-
+tional purpose.
+    When loss probabilities are ambiguous, insurers adjust them upward, thus charg-
+ing higher premiums. This is the result of the effect of ambiguity on subjective prob-
+INVESTORS AND ENTREPRENEURS                                                         519
+
+ability, described in Chapter 11 (Einhorn and Hogarth, 1985). Specifically, when
+probabilities are ambiguous, people imagine that they could be higher or lower, and
+they adjust the probabilities by forming an average of what they imagine. As a result,
+the probabilities are adjusted toward some central point, such as .5. When probabili-
+ties are extreme (near 1 or 0), it is easier to think of ways to adjust them toward the
+middle than ways to make them even more extreme.
+    Insurance, by its nature, deals with low-probability events. When experts dis-
+agree about the probability of these events, or when the events are new and unfa-
+miliar, they are ambiguous, and people adjust them. Moreover, buyers and sellers of
+insurance have different incentives to think of probabilities that are higher than what
+would otherwise be the best guess. The seller must worry about having to pay for
+a claim, so the seller sees the bad event (for example, a fire) as a loss. The buyer
+is compensated if the bad event happens, but the premium paid is a loss. Because
+losses loom larger than gains (Chapter 11), the sellers imagine more ways that a bad
+event can happen, so, when the probability is ambiguous, they adjust it upward more
+than the buyers do. As a result, they demand very high premiums, much higher than
+expected value, whereas the buyers are willing to pay premiums that are only a little
+higher than expected value. The difference means that insurance will not be sold.
+The sellers, the insurers, will demand a higher price than the buyers are willing to
+pay. This effect has been found in questionnaire studies (Hogarth and Kunreuther,
+1989; Kunreuther, Hogarth, and Meszaros, 1993).
+    This effect may explain such real events as the breakdown of the market for
+environmental liability insurance in the United States in the 1980s, when many
+retroactive changes in the law had made the future uncertain for everyone (Huber,
+1988). People felt a sense of ambiguity because the missing information about fu-
+ture changes in the law was salient.
+
+
+Investors and entrepreneurs
+Normative theory argues that risky investments should pay a bit more than safe ones.
+Declining marginal utility makes people rationally risk averse, so they will demand
+greater expected return, a premium, for speculative investments. Some of this effect
+will be reduced if investments can be pooled in ways that reduce the risk. A fund
+made up of many different kinds of speculative investments might not itself be so
+speculative if some of its components make money while others crash. So this kind
+of pooling would make the expected premium smaller. It is thus a puzzle that the
+premium for stocks, equities, is huge. From 1889 to 1978, the annual real rate of
+return on stocks was about 7%, while it was about 1% on government bonds. (“Real”
+means after taking inflation into account.) Stocks did better over the long term (thirty
+years) even for people who bought stock before the 1929 stock market crash, so long
+as they held their stock and did not sell. This is called the “equity premium puzzle”
+(Mehra and Prescott, 1985). It is a puzzle because it cannot be explained in terms of
+any plausible story about declining marginal utility.
+

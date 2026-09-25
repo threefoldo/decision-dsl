@@ -1,0 +1,15 @@
+(decision-model td-p03 (version "decision-v0.2")
+(decision puzzle-or-book
+ (subject "crossword now or work on the book")
+ (question source-question (text "Should I do the crossword puzzle or work on this book?") (source "Baron 4e p.471"))
+ (entity author person "author")
+ (define now (time "now"))
+ (define later (time "after the manuscript deadline"))
+ (alternatives closed
+   (option puzzle ?)
+   (option work ?))
+ (context (expects (ref author) (under ? (at (ref later) (emotion (ref author) sadness (ref puzzle-or-book) (ref puzzle-or-book) anticipated)))))
+ (policy unknown (basis "Baron p.471 poses the conflict and gives no resolution")))
+(query result (call resolve puzzle-or-book))
+(query stated-context (call contexts puzzle-or-book))
+)

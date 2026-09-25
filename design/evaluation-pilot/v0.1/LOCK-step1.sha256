@@ -1,0 +1,15 @@
+67d772c7fd4068ca1a0dfa5c8b32236cb2b43d6639e420786512b5644a5ee36c  design/evaluation-pilot/v0.1/requirements.json
+5b7696d57a96a6ff10e246e97fe894ff3d1b9264fef4360c9e6ab0f045466149  lib/representation/decision-v0.2/content.rkt
+af493bf338994bc548994e4b8381988e975ec43663b07b960c76a69b4070a464  lib/representation/decision-v0.2/core.rkt
+216cd7542c648a08c2fc24478e2c00d6f3daffc243a9127b0fbb06a1c051fcf0  lib/representation/decision-v0.2/data.rkt
+20460d518ec796e431324e7a7881ba99983d568a2c698a5c4b5e3c107e52a0f2  lib/representation/decision-v0.2/decisions.rkt
+5f42966b2d824295c1c608ca9da6084a5bdbbade400159b5ca5c7877f2279e93  lib/representation/decision-v0.2/run.rkt
+4c0f235bba433cd6093aa4c4a7676e287592ceb115f77148599f79657128b535  lib/representation/decision-v0.2/signatures.rkt
+7028448063c4c82167aff0df48b9c71bf26acd93ffe712ce986b208adf030077  lib/representation/decision-v0.2/tests.rkt
+fc6678eee4d47f987afe6dc7be1771308fe074feebdaaebb8653bbb7209c4c3d  lib/representation/concepts-v0.2/accounts.rkt
+4f8fea0aca6f6a3bd4d2dd7a68bb9bd4946c42814bf863fb1a7f0f4540f40dbf  lib/representation/concepts-v0.2/core.rkt
+08e4d44c2ea6ab7225e30801546c8d8f5efe3b1b0707e2b4ff77560f5b19b18a  lib/representation/concepts-v0.2/run.rkt
+ccb08a919bd01a060c013d05994c3ee33b3e35cb437243dee4d2a6f1fe2097ac  lib/representation/concepts-v0.2/sample-tests.rkt
+315034a5c453671212c74f5f3e2b694f62935f7dc9e6ef60178be477e5b79ccf  lib/representation/concepts-v0.2/spaces.rkt
+f8bf85de0c57217ec51c731e21ba6ad36725b88d0de2cc6128050f77f3c04a46  lib/representation/concepts-v0.2/tests.rkt
+2026-09-24T14:01:21-04:00

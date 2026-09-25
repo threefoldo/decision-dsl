@@ -1,0 +1,178 @@
+SELF-CONTROL                                                                         489
+
+Why we need self-control
+It is clear from the examples just given that we take active steps to control ourselves.
+In a way, the idea of self-control is a paradox. We either want the fourth bottle of
+beer, or we do not. What could it possibly mean to want it but keep ourselves from
+having it because four would be too much? If we keep from having it, isn’t that
+because we do not really want it?
+     A familiar way of looking at this is to say that there are actually two people
+within each of us, locked in a perpetual struggle for control of our behavior: the id
+and the superego, the child and the parent, the foolish and the wise. Self-control
+occurs when the superego (parent, wise) wins. Indulgence occurs when it loses.
+     Whatever sense such an idea may make, we do not need it to explain the phe-
+nomenon of self-control. Ainslie (1975, 1992) has proposed an account of self-
+control based on the kind of dynamic inconsistency shown in Figure 19.2. The first
+reward, T1 represents the temptation, such as having the fourth beer of the evening;
+the second, fT2 represents some greater reward that would be received farther in
+the future, such as not having a hangover the next morning. Now if you make the
+choice at breakfast that morning (to the far left of the graph), notice that the utility
+of the second, greater reward (not having a hangover) is higher. As you approach
+the time at which the first reward (drunkenness) is available (the evening), however,
+its temptation increases, enough so that its utility surpasses that of the later reward.
+Therefore, if you make your choice in the morning, well before the temptation, you
+will choose (relative) sobriety, but if you make it when the temptation is at hand, you
+will (very likely) give in. Put another way, instead of two people, we can think of
+one person’s preferences at different times. In the morning, the person will decide
+against the beer; in the evening, the person will decide in favor. Knowing about the
+conflict, the “morning person” will try to bind the “evening person.” Of course, they
+are the same person, so what is really happening is that people try to bind themselves,
+to control their own future behavior. The paradigm case is Ulysses.
+
+
+Methods of self-control
+Ainslie (1982, 1992) suggests four general ways in which we solve the problem of
+binding ourselves.
+    Extrapsychic devices. One way is to remove the choice. We can throw away
+the bottle of scotch, or throw away the ice cream we are trying to avoid (so that
+when we want it late at night, it will not be there, and it will be too late to buy any).
+Christmas Clubs fall into this category. This and other mechanisms of forced saving
+help people avoid the temptation to spend money. Even some pigeons learn to peck
+a key to remove temptation: Given a choice between a small immediate reward and
+a large delayed reward, they choose the former, but if they are given a key that would
+simply eliminate the tempting smaller reward (earlier, before the choice was made),
+they often peck it (Ainslie, 1975, pp. 472–473).
+490                                                      DECISIONS ABOUT THE FUTURE
+
+    We can also make contracts with other people. We can agree, for example, to pay
+a friend $100 if she catches us smoking, thus raising the cost. Some people rely on
+the sunk-cost effect as a means of self-control, paying large amounts of money for
+a “cure” of some bad habit (a smoking or alcohol clinic, a “fat farm,” a psychother-
+apist), so that they are then motivated to maintain their new self-control in order to
+make sure that “all the money does not go to waste.” (The additional cost of the
+self-denial may be integrated with the money already spent, as described earlier.)
+    Control of attention. One can try to manipulate one’s attention so that one is not
+reminded of the availability of a temptation. A person at a party who is also on a
+diet may become deeply engrossed in conversation when the hors d’oeuvre tray is
+passed around. A person who does not want to be sexually tempted may focus on
+other things, avoiding the issue.9 Attention control can be revoked at any time, so
+it may require continued effort (unlike extrapsychic devices, which operate on their
+own once they are put into effect).
+    Mischel and his colleagues have examined the use of attention-control strategies
+in children (Mischel, 1984; Mischel and Mischel, 1983). In a typical experiment, a
+child is told that she can receive two marshmallows when the experimenter returns,
+or she can request and receive one marshmallow at any time before that. At issue
+is how long the child waits before requesting the single marshmallow. Waiting is
+easier when the marshmallow is covered up than when it is in view, and when the
+child thinks about such things as the fluffiness of the marshmallow rather than about
+the taste. Older children (and children with higher IQs) know these things and make
+use of these attention-control strategies to help themselves wait. Preschool children
+choose to keep the marshmallow in view and to think about its taste, almost guaran-
+teeing their failure.
+    Control of emotion. People can cultivate emotions incompatible with the emotion
+associated with giving in to the temptation. A person who is afraid of getting angry
+may cultivate friendliness. (If he is a poor actor, he will be perceived as “sickly
+sweet.”) A woman afraid of being seduced may start a quarrel. Or a person may
+simply refuse to let an emotion develop.10
+    Personal rules. The most interesting mechanism is to make up rules for our-
+selves: no more than three beers per evening; no more than one scoop of ice cream
+per day, and so forth. The effect of these rules is to redefine the situation. Instead of
+seeing a conflict between a fourth beer tonight and a clear head tomorrow morning,
+we see a conflict between these two choices repeated over and over for the indefinite
+future. By defining the situation this way, we ensure that our behavior tonight will
+set a precedent for future behavior in situations that we have defined as the same, as
+members of the same class. Therefore, if we give in to temptation tonight, we can
+expect to give in on every other similar night. If we remember this rule when we are
+    9 Such efforts at attention control correspond to various “defense mechanisms” postulated by psycho-
+
+analytic theory, such as repression, suppression, and denial. These defense mechanisms can be understood
+as attempts at self-control. Indeed, Freudians would see them in similar terms, as the ego’s ways of medi-
+ating the battle between superego and id.
+   10 These mechanisms correspond to the Freudian defenses of reaction-formation and isolation of affect.
+SELF-CONTROL                                                                         491
+
+offered the fourth beer, we will see it not as a single choice but as a choice for a long
+string of similar occasions. Because all of the future occasions are far away in time,
+the utility of not having the beer (on these future occasions) considerably outweighs
+the utility of having it. This difference in favor of moderation may be large enough
+to outweigh the difference in favor of indulgence that would otherwise be present.11
+    To some extent, this mechanism can operate even without the conscious formu-
+lation of rules. As we noted earlier, each decision we make sets a precedent for
+making the same decision in similar situations in the future. When we decide to have
+the fourth beer (the first time we have the opportunity), we are likely to have four
+beers on similar occasions in the future. If we simply recognize this fact the first
+time that the decision is presented to us, we may make the decision differently, with
+more awareness of distant consequences, than if we see the decision as applying to
+a single case. It is possible that many bad habits, such as smoking, begin in this
+way, with an apparently isolated decision that sets a precedent. If I try a cigarette
+that someone offers me at a party, I am likely to make the same decision (to accept
+one) again later, and soon I will be hooked. What is critical, then, in order for this
+mechanism to work, is the recognition that single decisions establish patterns over
+the indefinite future.
+    We respond to our own violation of our personal rules in two ways. We can
+rationalize the violations by making up exceptions. The alcoholic trying to reform
+suddenly discovers an old buddy whom he has not seen for years — a situation that
+requires a drink — or else it is his half-birthday, or his second cousin’s wedding
+anniversary. If this mechanism is relied upon too much, the rule itself is weakened,
+but it may never be totally destroyed in the person’s mind, even though an external
+observer would surely think it was. Rationalization of this sort is an example of
+wishful thinking (Chapter 9).
+    If we do not rationalize the violation but feel guilty, we may try to compensate for
+the violations by inventing some sort of self-punishment — in essence, the piling up
+of rules (concerning penalties) on rules (concerning behavior). The bulimic woman
+may force herself to fast totally after a day of overeating, leading to the cycles of
+fasting and overeating that characterize this disorder. This mechanism is often used
+when the initial rules are too strict.
+    If personal rules are violated and one of these mechanisms is not used, the person
+may suffer defeat: A temporary or more permanent inability to exercise self-control
+(in some area, or in general) may result. In view of the need for self-control, for the
+sake of both personal welfare (for example, smoking) and making contributions to
+society (for example, doing one’s job responsibly), these topics are of great impor-
+tance for future research.
+  11 This mechanism corresponds to the defenses used by compulsives.
+492                                             DECISIONS ABOUT THE FUTURE
+
+Emotions and time
+Ainslie explains violations of delay-independence in terms of the steepness of the
+discounting curve when a reward is available soon. This is a purely mathematical ac-
+count, like the economic theories it opposes. Loewenstein (1987) has suggested that
+several emotional factors play a role in our decisions concerning time, particularly
+the emotions we feel when we wait for some outcome to occur. Some of these emo-
+tions can explain the steepness of the discounting curve, but Loewenstein’s theory
+makes other predictions as well.
+    When we look forward to pleasant outcomes, we experience what Loewenstein
+calls “savoring.” This emotion is positive, like the experience of the outcome itself.
+The corresponding emotion for bad outcomes is “dread.” Other emotions are derived
+from the contrast between our current state and a future outcome. When we are un-
+happy because an expected improvement has not occurred yet, we experience “impa-
+tience.” When we are impatient, we want to get our current deprived state over with
+as quickly as possible. (There is a corresponding emotion of being happy because an
+expected bad outcome has not yet occurred, but it has no common name, perhaps be-
+cause it is rare compared to the emotion of dread.) Impatience causes impulsiveness,
+but sometimes, Loewenstein suggests, we avoid impulsiveness through the positive
+emotion of savoring rather than through self-control. We put off a pleasant outcome,
+such as a vacation, so that we can gain the pleasure of looking forward to it in ad-
+dition to the pleasure of experiencing the outcome itself. Conversely, when subjects
+are given a choice of a painful electric shock immediately or the same shock some
+time later (minutes, or days), most subjects choose the immediate shock (Loewen-
+stein, 1987). According to Loewenstein, this is because they want to avoid the dread
+of the shock, in addition to avoiding the shock itself.
+    In short, some of our emotions are caused by our expectations about outcomes,
+and we have goals concerning these emotions as well as concerning the outcomes
+themselves. By Loewenstein’s account, these emotions would be absent in decisions
+we made for other people who would not know what outcomes would occur until the
+outcomes did occur. The situation is similar to that concerning the emotions of regret
+and disappointment (discussed in Chapter 11): These emotions are real consequences
+of our choices, but sometimes we would do well to try to suppress them (or even to
+make them stronger, as when we use savoring as a means of self-control).
+    Emotions also come about from our looking back on good or bad outcomes after
+they occur, and still other emotions are connected with uncertain future outcomes,
+as well as certain ones (“fear” for negative outcomes, “hope” for positive ones).
+Loewenstein and Linville (1986) proposed that some of these emotions provide in-
+centives for us to deceive ourselves about the probability of an uncertain future out-
+come, such as whether we will get a good grade on an examination or whether our
+application for a job will be accepted. Two desires are in conflict: our desire to avoid
+disappointment if our expectations are too high and the good outcome does not oc-
+cur, and our desire to savor the outcome before it occurs, which we can do only if
+our expectations are high enough. When a good future outcome is far away in time,
+

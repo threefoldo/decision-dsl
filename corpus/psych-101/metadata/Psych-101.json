@@ -1,0 +1,64 @@
+{
+  "_id": "6718c7eb95693d6c54671278",
+  "id": "marcelbinz/Psych-101",
+  "author": "marcelbinz",
+  "sha": "611565c66395e2787cd7e3305149bb75dc138024",
+  "lastModified": "2024-11-02T16:43:37.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "language:en",
+    "license:apache-2.0",
+    "size_categories:10K<n<100K",
+    "format:json",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:mlcroissant",
+    "library:polars",
+    "arxiv:2410.20268",
+    "region:us",
+    "Psychology"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nPsych-101 is a data set of natural language transcripts from human psychological experiments. \nIt comprises trial-by-trial data from 160 psychological experiments and 60,092 participants, making 10,681,650 choices. \nHuman choices are encapsuled in \"<<\" and \">>\" tokens.\n\nPaper: Centaur: a foundation model of human cognition\nPoint of Contact: Marcel Binz\n\n\n\t\n\t\t\n\t\n\t\n\t\tExample Prompt\n\t\n\nYou will be presented with triplets of objects, which will be assigned to the\u2026 See the full description on the dataset page: https://huggingface.co/datasets/marcelbinz/Psych-101.",
+  "downloads": 2335,
+  "likes": 124,
+  "cardData": {
+    "license": "apache-2.0",
+    "language": [
+      "en"
+    ],
+    "tags": [
+      "Psychology"
+    ],
+    "pretty_name": "Psych-101",
+    "size_categories": [
+      "100B<n<1T"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "251d3767cce16fbdc983a8ccd27aa7d80f8f1c08",
+      "size": 2463
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "682a51f1e9cfd4dbf9e62c6eb597047c6f49cea7",
+      "size": 2743
+    },
+    {
+      "rfilename": "prompts_training.jsonl",
+      "blobId": "d22d797057612e3aa9c79efb3d4124237c9ab6f7",
+      "size": 859179475,
+      "lfs": {
+        "sha256": "7a370a94084acd6f73f20d6559214683cfadcab8a1f69e369df285ba75ccef01",
+        "size": 859179475,
+        "pointerSize": 134
+      }
+    }
+  ],
+  "createdAt": "2024-10-23T09:54:51.000Z",
+  "usedStorage": 990932107
+}

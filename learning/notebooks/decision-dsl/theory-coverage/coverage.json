@@ -1,0 +1,2060 @@
+[
+  {
+    "book": "DQ",
+    "chapter": 1,
+    "question": "Can a favorable belief, an adopted choice, and an actual outcome remain distinct?",
+    "source_location": "Chapter 1, Key Points to Remember and opening discussion of decisions versus outcomes",
+    "account": "The book separates decision quality from the outcome that follows. This control concerns an investor accepting an offer: adoption is reported, success is only believed, and no execution report is supplied. These people and this offer are authored, not a case from the book.",
+    "requirements": [
+      {
+        "meaning": "Keep adoption, belief, and occurrence separate",
+        "verdict": "represented",
+        "mapping": "selected / believes / occurs; adoption and actual-events queries",
+        "gap": "No inference from adoption to execution",
+        "id": "DQ-01.R1"
+      },
+      {
+        "meaning": "Evaluate decision-time quality independently of outcome",
+        "verdict": "partially represented",
+        "mapping": "Unknown policy preserves absent reasoning",
+        "gap": "No complete six-requirement appraisal or causal account of outcomes",
+        "id": "DQ-01.R2"
+      }
+    ],
+    "prediction": "Will actual-events contain the occurrence nested inside the belief?",
+    "walk": "No. The belief retains its nested event, while actual-events is empty because occurrences inspects outer scope only. Adoption is separately retained. Resolution stays unresolved: a reported selection does not supply its reasoning.",
+    "feedback": "Now an occurrence is explicitly reported, so actual-events gains one entry. This is a changed source claim, not a correction inferred from confidence.",
+    "baseline": "A typed record with separate adopted, believed, and occurred fields is sufficient for this narrow distinction; the DSL adds scoped nesting and a reusable outer-scope query.",
+    "review": "The control preserves the chapter’s central temporal distinction. It supplies neither a good-quality judgment nor actual financial success. The adopted action is not a realized investment payoff. A full case needs the decision-time alternatives, evidence, values, and execution account; no outcome-based quality score is justified.",
+    "families": [
+      "D08"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": "actual-events",
+    "title": "The Power of Decisions",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-01",
+    "notebook": "decision-quality/01_the_power_of_decisions.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_008.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "30a266ffa4ceb4cc208776841bcc88e9816795e316a2e49329b4f56acc0dc437"
+  },
+  {
+    "book": "DQ",
+    "chapter": 2,
+    "question": "Can a weak requirement stop closure even when the others are sufficient?",
+    "source_location": "Chapter 2, Key Points to Remember",
+    "account": "DQ requires all six requirements to be developed until more effort is not worthwhile. In this authored control, five appraisals are sufficient and alternatives still need work. The two-level scale is our simplifying interpretation, not the book’s percentage slider.",
+    "requirements": [
+      {
+        "meaning": "Preserve all six separate appraisals",
+        "verdict": "represented",
+        "mapping": "Six interpreted values and six ordered guards",
+        "gap": "The appraisals themselves are stipulated",
+        "id": "DQ-02.R1"
+      },
+      {
+        "meaning": "Prevent strong components from compensating for a weak one",
+        "verdict": "represented",
+        "mapping": "next-action resolves revise at check-alternatives",
+        "gap": "This tests a supplied closure rule, not the validity of appraisals",
+        "id": "DQ-02.R2"
+      },
+      {
+        "meaning": "Determine whether improvement is worth its cost",
+        "verdict": "not represented",
+        "mapping": "No assessment of marginal improvement cost/value",
+        "gap": "No supplied general appraisal or value-of-effort operation",
+        "id": "DQ-02.R3"
+      }
+    ],
+    "prediction": "Does five sufficient plus one improve permit stopping?",
+    "walk": "The first guard is false; check-alternatives is true and selects revise. Averaging ordinal labels returns unsupported. That protects the scale meaning but does not itself judge the quality of the alternatives.",
+    "feedback": "An unknown appraisal stops resolution as unresolved; the otherwise branch cannot silently count missing evidence as sufficient.",
+    "baseline": "A six-field record plus an explicit all-sufficient test is the simplest baseline. The DSL additionally exposes ordered checks and prevents averaging this ordinal account.",
+    "review": "All six named components survive as separate inputs. The cost-benefit stopping assessment is compressed into authored labels, so this is only a partial chapter account. Unknown handling is faithful to the absence of an appraisal; it is not the authors’ specified algorithm.",
+    "families": [
+      "D07"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": "next-action",
+    "title": "The Requirements for Decision Quality",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-02",
+    "notebook": "decision-quality/02_the_requirements_for_decision_quality.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_009.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "136a3a71dfcbecc8aaa099cfc25124c536631b0777b1553b2b9a3579bb323a52"
+  },
+  {
+    "book": "DQ",
+    "chapter": 3,
+    "question": "Can the effort chosen for a decision depend on an explicit diagnosis?",
+    "source_location": "Chapter 3, Designing the Decision Process through Diagnosis; Key Points to Remember",
+    "account": "The chapter diagnoses magnitude, organizational and analytical complexity, content challenges, and traps. This control isolates organizational complexity: a high-complexity case routes to dialogue. That one-rule policy is an authored teaching simplification; it is not the book’s complete process-selection prescription.",
+    "requirements": [
+      {
+        "meaning": "Attribute a diagnosis and select an explicit process",
+        "verdict": "represented",
+        "mapping": "complexity value, hypothesis policy, process query",
+        "gap": "Only one stipulated diagnostic dimension is demonstrated",
+        "id": "DQ-03.R1"
+      },
+      {
+        "meaning": "Represent a decision agenda with dependencies and effort costs",
+        "verdict": "not represented",
+        "mapping": "No agenda/scheduling object or operation",
+        "gap": "Other diagnosis dimensions and process suitability remain untested",
+        "id": "DQ-03.R2"
+      }
+    ],
+    "prediction": "Is choosing dialogue evidence that the runtime diagnosed complexity?",
+    "walk": "No. It compares an already supplied diagnosis and follows one explicit rule. diagnose is unsupported on this ordinal value. The result records a hypothetical policy and does not authorize the process.",
+    "feedback": "The guard becomes false and the short appraisal path is selected. Explain why this demonstrates conditional routing, not psychological diagnosis.",
+    "baseline": "A lookup table from supplied diagnosis to process works equally well here. A real agenda also needs decision dependencies, owners, and deadlines.",
+    "review": "The program preserves a diagnostic input and an attributed prescription. It omits four dimensions and every agenda dependency; the chapter is not covered by a single route. Retain the fragment and specify an agenda and diagnosis contract before adding an automatic process recommender.",
+    "families": [
+      "D07"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Getting to Decision Quality",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-03",
+    "notebook": "decision-quality/03_getting_to_decision_quality.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_010.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "d85e592162b7c67ad9fb726b05ea1611f0a6ce50515d9bbbfe2c32432d3e865a"
+  },
+  {
+    "book": "DQ",
+    "chapter": 4,
+    "question": "Can expanding the frame expose alternatives excluded by the first question?",
+    "source_location": "Chapter 4, The House Decision; Developing an Appropriate Frame; The Decision Hierarchy (figure 4.2)",
+    "account": "Carl and Leitha’s initial home-improvement problem broadens to the best living situation for the next five to ten years, within ten miles, with a joint decision within three months. The fragment retains two questions and the remodel/move distinction. It cannot give the geographic, horizon, joint-authority, and hierarchy relationships their full structure.",
+    "requirements": [
+      {
+        "meaning": "Retain differing questions and alternative sets",
+        "verdict": "represented",
+        "mapping": "Two decisions, question and alternatives inspection",
+        "gap": "Question text alone is not a structured frame",
+        "id": "DQ-04.R1"
+      },
+      {
+        "meaning": "Structure givens, focus decisions, and deferred decisions",
+        "verdict": "not represented",
+        "mapping": "hierarchy has no decision-owned contract",
+        "gap": "Joint authority, three-month deadline and ten-mile constraint omitted",
+        "id": "DQ-04.R2"
+      }
+    ],
+    "prediction": "Does an open list with one option claim that no other housing choices exist?",
+    "walk": "No. Open preserves incomplete enumeration. The broader question exposes remodel and move. hierarchy returns unsupported; naming two decisions does not encode their frame-refinement relationship.",
+    "feedback": "The narrow decision now rejects construction because a closed choice requires at least two options. Restore open; it accurately marks the fragment’s incomplete enumeration.",
+    "baseline": "A frame record with purpose, scope, joint owners, deadline, and given/current/deferred links is more faithful than a long question string.",
+    "review": "The book’s reframe is recognizable, but most frame constraints remain in this notebook’s source account, not in DSL operands. This is a source-grounded fragment, not a complete house-decision representation. Adding constraints as prose would conceal the same loss.",
+    "families": [
+      "D01",
+      "D02"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "The Appropriate Frame",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-04",
+    "notebook": "decision-quality/04_the_appropriate_frame.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_012.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "d201fa5f002eade717fb21ba4bb64f1c120b828b9ada9e661b5bd330d942792a"
+  },
+  {
+    "book": "DQ",
+    "chapter": 5,
+    "question": "Can a strategy table become a composed alternative instead of a suggestive label?",
+    "source_location": "Chapter 5, opening office-move case and The Strategy Table (figure 5.2)",
+    "account": "SDG compares remaining on Sand Hill Road, renovating downtown Palo Alto space, and moving to ready space in Foster City. The strategies combine location, renovation, and occupancy choices. This fragment retains whole alternative identities; it deliberately exposes the absence of composition and compatibility checks.",
+    "requirements": [
+      {
+        "meaning": "Enumerate distinct whole alternative identities",
+        "verdict": "represented",
+        "mapping": "Three typed strategy values",
+        "gap": "Labels do not contain renovation and occupancy commitments",
+        "id": "DQ-05.R1"
+      },
+      {
+        "meaning": "Compose compatible choices and assess meaningful diversity",
+        "verdict": "not represented",
+        "mapping": "compose-alternatives unsupported; no component links",
+        "gap": "Feasibility, cost changes, moving twice, and occupancy differences lost",
+        "id": "DQ-05.R2"
+      }
+    ],
+    "prediction": "Does recognizing three option names demonstrate that the strategy table is represented?",
+    "walk": "No. candidates exposes names and values only. Resolution stays unknown and composition is unsupported. The important difference is between alternative identity and its constituent commitments.",
+    "feedback": "The options stay the same but their scope becomes open: the model no longer claims that this is the complete set. This does not add the missing strategy components.",
+    "baseline": "A table of location × renovation × occupancy plus explicit incompatible combinations is the simplest adequate alternative.",
+    "review": "All three locations survive, but the point of the book’s table—combining related choices into executable courses—is missing. This is an inadequate full-case translation even though the parser accepts it. A strategy composition contract is required before claiming D02 coverage.",
+    "families": [
+      "D02"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Creative Alternatives",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-05",
+    "notebook": "decision-quality/05_creative_alternatives.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_013.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "be8b56ba21f071e8df895d5cbfcf25fca04d1d546b61cf25d13ded26e9501cf5"
+  },
+  {
+    "book": "DQ",
+    "chapter": 6,
+    "question": "Can a forecast remain attributed uncertainty rather than an observed fact?",
+    "source_location": "Chapter 6, Michael’s Job Choice; The Decision Tree; What Is Reliable?",
+    "account": "Michael assesses startup success at 0.70 and failure at 0.30. These are decision-time judgments. Further branches describe working hours conditional on success and return-to-work possibilities conditional on failure. The program represents only the first split and its attributed uncertainty.",
+    "requirements": [
+      {
+        "meaning": "Preserve finite possibilities and exact probability masses",
+        "verdict": "represented",
+        "mapping": "distribution, probability query",
+        "gap": "The probability table is a source-derived analyst definition, not a belief object",
+        "id": "DQ-06.R1"
+      },
+      {
+        "meaning": "Preserve holder-scoped uncertainty without asserting outcome",
+        "verdict": "represented",
+        "mapping": "uncertain context; observations is empty",
+        "gap": "Reliability is not established by a valid distribution",
+        "id": "DQ-06.R2"
+      },
+      {
+        "meaning": "Link conditional branches and elicited probabilities to provenance",
+        "verdict": "partially represented",
+        "mapping": "First split only; condition unsupported",
+        "gap": "No holder-scoped probabilistic tree, expert elicitation, or relevance assessment",
+        "id": "DQ-06.R3"
+      }
+    ],
+    "prediction": "Will querying 0.70 create an observation that the startup succeeded?",
+    "walk": "No. success-chance reads an exact mass, while observations remains empty. The finite distribution is exhaustive only over its declared first-level support. It does not incorporate the omitted conditional branches.",
+    "feedback": "Construction is rejected: masses total 0.90. Restoring 0.30 repairs mathematical coherence, not expert reliability.",
+    "baseline": "A probability tree with source and information-time annotations is more complete than this flat distribution.",
+    "review": "The numerical first split and uncertainty are preserved. Probability ownership, information boundary, and downstream dependence are not fully linked. The rejection protects normalization; it does not verify the forecast. Do not present this as Michael’s complete job decision.",
+    "families": [
+      "D03"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Relevant and Reliable Information",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-06",
+    "notebook": "decision-quality/06_relevant_and_reliable_information.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_014.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "4ba058098917a0b330e740d2c3dd0b101a8d7d879089c3941c0ab7bad9574beb"
+  },
+  {
+    "book": "DQ",
+    "chapter": 7,
+    "question": "Can cash, preference-equivalent income, time discounting, and risk treatment be distinguished?",
+    "source_location": "Chapter 7, Michael’s Values and Tradeoffs; Making Tradeoffs in Business Decisions",
+    "account": "Michael trades extra work time against income. Five additional weekly hours are offset by $15,000 in his stated preferences; ten by $30,000 and fifteen or more by $60,000. The book then uses a five-year horizon and 10% time preference. This specimen isolates the five-hour swap; the $105,000 value is the explicit arithmetic consequence of $120,000 less $15,000, not actual salary.",
+    "requirements": [
+      {
+        "meaning": "Keep actual pay and preference-equivalent value distinct",
+        "verdict": "represented",
+        "mapping": "Different quality identities; cross-quality comparison rejected",
+        "gap": "The conversion must be justified outside these accounts",
+        "id": "DQ-07.R1"
+      },
+      {
+        "meaning": "Apply an elicited tradeoff with its perspective and range",
+        "verdict": "partially represented",
+        "mapping": "Computed value can be stored in equivalent quality",
+        "gap": "No elicitation/indifference relation or even-swap contract",
+        "id": "DQ-07.R2"
+      },
+      {
+        "meaning": "Separate time and risk transformations",
+        "verdict": "not represented",
+        "mapping": "discount unsupported; no risk-preference transform",
+        "gap": "A shared dollar label cannot supply either operation",
+        "id": "DQ-07.R3"
+      }
+    ],
+    "prediction": "Can the runtime compare salary and valued-pay just because both concern dollars?",
+    "walk": "No. The quantities have different meanings. The value 105000 is retained but not derived by the DSL; even-swap and discount have no contract on these receivers.",
+    "feedback": "The retained value changes to the ten-extra-hours equivalent. Its derivation remains external. Merely changing this number supplies no machine-readable tradeoff rule.",
+    "baseline": "An attributed indifference table plus separate time and risk functions is the adequate baseline. Keep these functions explicit instead of hiding them inside one scalar score.",
+    "review": "The main strength is rejecting false cross-quality substitution. The source’s operation chain is still missing: the authored value is a result, not a represented computation. Neither the risk threshold discussed by the authors nor Michael’s discount rate is made a DSL default.",
+    "families": [
+      "D04"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Clear Values and Tradeoffs",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-07",
+    "notebook": "decision-quality/07_clear_values_and_tradeoffs.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_015.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "ca671e116aeacd5a7075930cbbd78f139d7d5e3729009b214ca73183ca4f681f"
+  },
+  {
+    "book": "DQ",
+    "chapter": 8,
+    "question": "Can the runtime reproduce a weighted comparison without claiming a general decision-tree solver?",
+    "source_location": "Chapter 8, Reasoning for Michael’s Job Decision, figure 8.3",
+    "account": "The book’s rounded present-equivalent income is $343k for the success branch and $293k for failure. With success probability 0.70, the startup mean is $328k, below staying at $334k. These are already transformed consequence values. We can compile this binary mean to affine interpolation, but the DSL does not consume a probability tree to derive it.",
+    "requirements": [
+      {
+        "meaning": "Compute this binary weighted mean on a declared affine scale",
+        "verdict": "represented",
+        "mapping": "interpolate gives 328; compare gives less",
+        "gap": "The weight is a supplied parameter, not read from a distribution",
+        "id": "DQ-08.R1"
+      },
+      {
+        "meaning": "Preserve and evaluate a decision tree with conditional chance/action stages",
+        "verdict": "partially represented",
+        "mapping": "Only one compiled weighted step survives",
+        "gap": "No tree object, probability linkage, or generic rollback; endpoint derivations omitted",
+        "id": "DQ-08.R2"
+      }
+    ],
+    "prediction": "Does the mean 328 promise that Michael will receive 328?",
+    "walk": "No. It summarizes two conditional equivalents. Interpolation computes 293 + 0.7 × (343 − 293) = 328; comparison returns less. The rollback query is unsupported. The earlier even swaps and time calculations are outside this fragment.",
+    "feedback": "At the counterfactual success probability 0.90, the mean is 338 and comparison becomes greater. This is sensitivity analysis under a changed assumption, not a revised fact from the book.",
+    "baseline": "A weighted sum in a spreadsheet is sufficient for this step. A complete tree representation must additionally retain conditional probabilities, available information, and who controls each action.",
+    "review": "The rounded book arithmetic is reproduced using an existing mathematical contract. The DSL has useful compositional computation, so claiming that it cannot compute any expected value would be too strong. What remains missing is the probability-aware meaning and reusable tree evaluation, plus Michael’s upstream transformations and negotiation alternatives.",
+    "families": [
+      "D05"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": "startup-value",
+    "title": "Sound Reasoning",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-08",
+    "notebook": "decision-quality/08_sound_reasoning.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_016.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "01a4a4c50619b03024315ef521e5ee572bec3db7ecd514bfa3cd6ec2ed4a9ad2"
+  },
+  {
+    "book": "DQ",
+    "chapter": 9,
+    "question": "Can commitment prescribe action without fabricating that the action occurred?",
+    "source_location": "Chapter 9, Conscious Commitment; Key Points to Remember",
+    "account": "Commitment connects an authorized choice to people prepared to act. In this control, a manager grants an employee permission to accept an offer, and the employee has a cue-response commitment. No acceptance event is reported. This is an authored instance of the chapter’s distinction, not a quoted business case.",
+    "requirements": [
+      {
+        "meaning": "Preserve authorization, commitment, and occurrence as different roles",
+        "verdict": "represented",
+        "mapping": "permission / implementation / response / occurrences",
+        "gap": "Cue truth is supplied externally; no institutional validation",
+        "id": "DQ-09.R1"
+      },
+      {
+        "meaning": "Represent complete implementation responsibility and resources",
+        "verdict": "partially represented",
+        "mapping": "One actor and response are retained",
+        "gap": "Resources, monitoring, shared ownership, and adjustment rationale absent",
+        "id": "DQ-09.R2"
+      }
+    ],
+    "prediction": "If the cue is true and a response is returned, has implementation happened?",
+    "walk": "No. prescribed returns the committed action. executed and selected remain empty. The permission is a reported scoped grant, not proof that the manager has institutional authority.",
+    "feedback": "The cue becomes unknown and the response cannot be triggered as if permission were established. An unknown cue is not a refusal.",
+    "baseline": "A responsibility record and event log suffice for this example. The DSL adds nested role checks and an explicit commitment-response operation.",
+    "review": "The distinction between deliberation and action survives. The model deliberately does not add an adoption or occurrence event. The fixed action vocabulary and absent resource model limit a complete business implementation account.",
+    "families": [
+      "D06"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Commitment to Action",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-09",
+    "notebook": "decision-quality/09_commitment_to_action.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_017.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "a9d7cb09c5defac1829fbffbf6fa34d4e836fb77e94de0c27c0e3613a83685e3"
+  },
+  {
+    "book": "DQ",
+    "chapter": 10,
+    "question": "Can a belief and its supporting reason be inspected without endorsing them?",
+    "source_location": "Chapter 10, Mechanisms of the Mind; Summing Up",
+    "account": "The chapter groups biases by mechanisms and introduces external tools and processes as System 3. This control records an analyst believing that an offer is attractive and treating that belief as a reason to accept. It does not infer a cognitive bias from the mere presence of a belief.",
+    "requirements": [
+      {
+        "meaning": "Keep a belief, a reason, and an asserted observation distinct",
+        "verdict": "represented",
+        "mapping": "Scoped believes/support; no outer measurement",
+        "gap": "A support link is not a sufficient choice rule",
+        "id": "DQ-10.R1"
+      },
+      {
+        "meaning": "Represent and evaluate bias mechanisms and external correction",
+        "verdict": "not represented",
+        "mapping": "debias unsupported; no causal cognitive mechanism",
+        "gap": "No System 1/2/3 processing model or intervention evidence",
+        "id": "DQ-10.R2"
+      }
+    ],
+    "prediction": "Does storing a reason prove that the analyst searched impartially?",
+    "walk": "No. reasons exposes what was offered as support; facts is empty. The runtime neither verifies the underlying claim nor diagnoses anchoring, confirmation, or another bias.",
+    "feedback": "The analyst now rejects the claim in one context while another context still cites acceptance as support. The DSL retains both reports rather than resolving the inconsistency or diagnosing its cause.",
+    "baseline": "An attributed argument graph is an adequate baseline. Diagnosing bias additionally needs the search history, an explicit standard, and evidence for a mechanism.",
+    "review": "This fragment preserves epistemic and reason scopes but cannot explain or correct a cognitive process. The variation exposes the lack of cross-context belief revision. No bias label is manufactured to make the case look evaluated.",
+    "families": [
+      "D03",
+      "D07"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Biases and Traps in Decision Making",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-10",
+    "notebook": "decision-quality/10_biases_and_traps_in_decision_making.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_019.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "e04f2a662f2e72eb89d0377f4f5ae90950de3d3d356e6ab654cdf334e79b389d"
+  },
+  {
+    "book": "DQ",
+    "chapter": 11,
+    "question": "Can agreement be preserved without turning it into evidence of decision quality?",
+    "source_location": "Chapter 11, The Agreement Trap and The Advocacy/Approval Myth",
+    "account": "The book distinguishes consensus and approval from the six requirements. Two colleagues in this authored control both prefer the same proposal. Their agreement is represented; no strong alternative set, impartial evidence, or complete appraisal is supplied. The other megabiases—narrow framing, illusion of DQ, and comfort zone—remain additional chapter obligations.",
+    "requirements": [
+      {
+        "meaning": "Preserve agreement without inferring a recommendation or quality",
+        "verdict": "represented",
+        "mapping": "Two prefer contexts; unknown policy",
+        "gap": "No implicit vote aggregation",
+        "id": "DQ-11.R1"
+      },
+      {
+        "meaning": "Explain all five process-level megabiases and corrective dialogue",
+        "verdict": "not represented",
+        "mapping": "decision-quality unsupported; no process defect model",
+        "gap": "Only agreement/approval pressure is probed; other three mechanisms not executed",
+        "id": "DQ-11.R2"
+      }
+    ],
+    "prediction": "Do two matching preferences cause resolve to choose adopt?",
+    "walk": "No. The preferences are reported attitudes; the policy remains unknown. quality-from-consensus is unsupported. A majority rule would be an additional attributed procedure, not the meaning of consensus.",
+    "feedback": "The disagreement becomes visible while resolution stays unknown. Neither agreement nor disagreement alone certifies quality.",
+    "baseline": "An attributed preference list preserves agreement adequately. A process review also needs frame, search, alternative generation, evidence selection, and appraisal history.",
+    "review": "The control resists the agreement trap at the representation boundary, but it does not implement a review of megabiases. All five patterns remain named theory obligations; this single pressure cannot stand for full chapter coverage.",
+    "families": [
+      "D07"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Megabiases that Undermine DQ",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-11",
+    "notebook": "decision-quality/11_megabiases_that_undermine_dq.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_020.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "646e303b11636878f5ac6970d1ab69039b75529405faa41d3f042616d82848c3"
+  },
+  {
+    "book": "DQ",
+    "chapter": 12,
+    "question": "Can analysis, intermediate authorization, and implementation remain distinct?",
+    "source_location": "Chapter 12, Four Phases of Dialogue; Advantages of the DDP, Full Speed Ahead",
+    "account": "The oil-sands narrative moves from repeated advocacy for extraction plus an on-site refinery to dialogue, revised alternatives, and authorization of a more modest project using outsourced refining. The fragment retains the two project identities and later adoption. It cannot express their engineering components or the four-phase review process.",
+    "requirements": [
+      {
+        "meaning": "Keep consideration, adoption, and execution distinct",
+        "verdict": "represented",
+        "mapping": "considered / selected / occurs inspection",
+        "gap": "Individual leader stands in for collective leadership; that is a loss",
+        "id": "DQ-12.R1"
+      },
+      {
+        "meaning": "Preserve board/team authority, four phases and intermediate agreements",
+        "verdict": "partially represented",
+        "mapping": "Stage labels only; dialogue-process unsupported",
+        "gap": "No team roles, phase links, budget constraint, or composition of alternatives",
+        "id": "DQ-12.R2"
+      }
+    ],
+    "prediction": "Does the third-meeting selection imply that the refinery was built?",
+    "walk": "No. Adoption is reported; execution is empty. The strategy label refers to outsourced refining, not building an on-site refinery. The leader entity is an explicit simplification of collective leadership.",
+    "feedback": "The timestamp label changes, but the interpreter cannot flag the violation of the book’s phase order. A time phrase supplies no inferred chronology.",
+    "baseline": "A staged workflow with board, team, approvals, and decision artifacts is the simplest adequate baseline. A flat selection record cannot replace it.",
+    "review": "The strategy and adoption fragment is source-grounded but lossy: collective authority is reduced to a person because selected takes a person, and timing is only labeled. Full representation requires reviewed group authority and workflow semantics. The altered timing is an intentional fidelity counterexample.",
+    "families": [
+      "D02",
+      "D06",
+      "D07"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Achieving Quality in Strategic Decisions",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-12",
+    "notebook": "decision-quality/12_achieving_quality_in_strategic_decisions.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_021.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "62d2b0c2accdd1103d293e43d13e7f00980e05e22e0453989b2a97a955d99201"
+  },
+  {
+    "book": "DQ",
+    "chapter": 13,
+    "question": "Can revised probabilities change a comparison while preserving later choices?",
+    "source_location": "Chapter 13, Robin’s Career Crossroads; figures 13.3–13.5 and subsequent probability revision",
+    "account": "Robin compares State U with a consortium. With later job search selected in unfavorable branches, the university score is 68.75. Consortium scores are 100, 80, and 10 with initial probabilities .35/.50/.15, pessimistic .25/.50/.25, then reconsidered .30/.50/.20. The code stores the three calculated means as distinct states; it does not derive their probabilities or the contingent search policy.",
+    "requirements": [
+      {
+        "meaning": "Keep distinct comparisons across information states",
+        "verdict": "partially represented",
+        "mapping": "Three means and comparisons",
+        "gap": "Probability ownership, evidence changes, and times are not bound to those values",
+        "id": "DQ-13.R1"
+      },
+      {
+        "meaning": "Represent subjective revision and contingent downstream job search",
+        "verdict": "not represented",
+        "mapping": "revise unsupported; tree/policy absent",
+        "gap": "No claim that reconsideration is Bayesian updating or a job outcome",
+        "id": "DQ-13.R2"
+      }
+    ],
+    "prediction": "Which comparison changes sign, and is that evidence of an observed job experience?",
+    "walk": "The initial comparison is greater, pessimistic less, and reconsidered greater. These are evaluations of revised beliefs, not three observed outcomes. The runtime compares already calculated means; the external calculation below makes that limitation inspectable.",
+    "feedback": "feared-comparison becomes unknown rather than being treated as zero or replaced with the final comparison.",
+    "baseline": "A versioned decision tree with probability assessments, utility rationale, and later actions is more complete. Three scalar means hide all of those relationships.",
+    "review": "The source’s numerical reversal is reproducible, but this fragment compresses away the very revision and contingent-choice structure the chapter teaches. The external weighted sums are arithmetic references only. A correct final preference does not make this a complete Robin program.",
+    "families": [
+      "D03",
+      "D05",
+      "D07",
+      "T08"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Achieving Quality in Significant Decisions",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-13",
+    "notebook": "decision-quality/13_achieving_quality_in_significant_decisions.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_022.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "dbeac4618592ac0d20520df4b2c8f29319d520379a05c09049a9039283d331bd"
+  },
+  {
+    "book": "DQ",
+    "chapter": 14,
+    "question": "Can an information-gathering strategy be distinguished from immediate full deployment?",
+    "source_location": "Chapter 14, Competing Reports; The Bottom Line, figure 14.6",
+    "account": "Amoco’s analysis adds a market test. The simplified tree has a 20% path leading to continued marketing with conditional expected value $360m and an 80% discontinuation path costing $10–20m. Using the midpoint loss $15m gives $60m projected value. The board authorizes the test; this is not a reported realized $60m profit. The detailed model behind $360m is not fully supplied.",
+    "requirements": [
+      {
+        "meaning": "Distinguish test alternative from immediate deployment",
+        "verdict": "partially represented",
+        "mapping": "Three strategy identities and projected value",
+        "gap": "Contingent continuation, test observations, and collective authorization are omitted",
+        "id": "DQ-14.R1"
+      },
+      {
+        "meaning": "Reproduce the reported simplified projected arithmetic",
+        "verdict": "represented",
+        "mapping": "Affine interpolation yields 60",
+        "gap": "Uses a stated midpoint approximation; not a realized benefit",
+        "id": "DQ-14.R2"
+      },
+      {
+        "meaning": "Compute general information value under downstream choices",
+        "verdict": "not represented",
+        "mapping": "value-of-information unsupported",
+        "gap": "Missing detailed conditional model is also a source limitation",
+        "id": "DQ-14.R3"
+      }
+    ],
+    "prediction": "Is projected-value an observation of Amoco’s eventual profit?",
+    "walk": "No. It is 0.2×360 + 0.8×(−15) = 60 under the simplified assumptions. observed-payoff is empty. The test alternative’s name does not encode the learn-then-act policy.",
+    "feedback": "Using the source’s upper cost endpoint makes the projection 56. This changes a modeling assumption within the stated range, not a realized outcome.",
+    "baseline": "A decision tree distinguishing test results, subsequent action choices, and payoffs is adequate. A scalar projection is useful but cannot explain test value by itself.",
+    "review": "The projection and option distinction survive. Expert disagreement, the president’s adopted probability judgment, and the board’s collective authorization do not. Preserve these omissions rather than claiming the 60 result reproduces the full strategic decision or a causal return on decision analysis.",
+    "families": [
+      "D02",
+      "D03",
+      "D05",
+      "D08",
+      "T04"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": "projected-value",
+    "title": "The Amoco Unleaded Gasoline Decision",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-14",
+    "notebook": "decision-quality/14_the_amoco_unleaded_gasoline_decision.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_024.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "ddea28c93be83b353b0a6478305fc3c9aac04434d9694007ed480011de6eba55"
+  },
+  {
+    "book": "DQ",
+    "chapter": 15,
+    "question": "Can a decision record establish an organization’s decision capability?",
+    "source_location": "Chapter 15, The Components of ODQ; Reaching ODQ",
+    "account": "Organizational DQ combines an agenda, competencies, roles, tools, processes, and culture. The control records a manager asking an analyst to prepare a choice and granting scoped permission. That is evidence of a described interaction, not proof that the organization consistently makes good decisions.",
+    "requirements": [
+      {
+        "meaning": "Retain distinct requester, actor, and scoped authorization",
+        "verdict": "represented",
+        "mapping": "requests and permission roles",
+        "gap": "No inference of legitimate institutional authority",
+        "id": "DQ-15.R1"
+      },
+      {
+        "meaning": "Represent organization-wide competence, agenda, and adoption",
+        "verdict": "not represented",
+        "mapping": "organizational-quality unsupported",
+        "gap": "No recurrent agenda, skill development, maturity, or outcome-evaluation model",
+        "id": "DQ-15.R2"
+      }
+    ],
+    "prediction": "Does a granted permission demonstrate organizational DQ?",
+    "walk": "No. roles shows two reported relationships only. Organizational quality has no supplied contract. Permission is also not evidence that the analyst performed the action.",
+    "feedback": "The permission becomes refused while the request remains. A request does not override a refusal or silently grant authority.",
+    "baseline": "A role-and-permission record handles this interaction. Organizational capability needs a broader process and competency model with evidence across decisions.",
+    "review": "The source’s role distinction is expressible, but a single interaction cannot represent organizational adoption or certify capability. The example deliberately leaves the project open and its process unknown. Organization-level quantities need separate semantic accounts.",
+    "families": [
+      "D06",
+      "D07"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Building Organizational Decision Quality",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-15",
+    "notebook": "decision-quality/15_building_organizational_decision_quality.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_025.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "8d634400f121ae9de4878a85538ceda2f9653b351512c38c73d7a79cfb64af97"
+  },
+  {
+    "book": "DQ",
+    "chapter": 16,
+    "question": "Can a practice commitment be represented without claiming that skill improved?",
+    "source_location": "Chapter 16, What Next?",
+    "account": "The authors recommend practicing on manageable significant decisions, then developing skills for more complex ones. This control commits a learner to reviewing an offer when a weekly cue occurs. A prescribed action is represented; a training history or measured competence gain is not.",
+    "requirements": [
+      {
+        "meaning": "Separate a practice intention and triggered response from execution",
+        "verdict": "represented",
+        "mapping": "intends / implementation / response; no occurrences",
+        "gap": "The specific acceptance exercise is an authored simplification",
+        "id": "DQ-16.R1"
+      },
+      {
+        "meaning": "Track learning, transfer, and improvement through repeated decisions",
+        "verdict": "not represented",
+        "mapping": "learn unsupported",
+        "gap": "No competency state, feedback update, or longitudinal evaluation",
+        "id": "DQ-16.R2"
+      }
+    ],
+    "prediction": "If the next action is returned, has the learner improved?",
+    "walk": "No. The cue selects a response from an already stated commitment. No exercise occurrence or skill measurement has been supplied, and learn has no contract.",
+    "feedback": "A false cue does not prescribe the response. The intention remains described; there is no automatic cancellation or learning event.",
+    "baseline": "A practice plan plus a separate evaluation log is sufficient. Skill improvement requires independent outcomes and a defined assessment procedure.",
+    "review": "The program covers intention and cue-response structure, not the chapter’s learning trajectory or transfer of competence. Correct execution is useful feedback on this contract but cannot demonstrate human learning. Retain the distinction when adding later practice notebooks.",
+    "families": [
+      "D06",
+      "D07",
+      "T08"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Embarking on the DQ Journey",
+    "book_title": "Decision Quality",
+    "edition": "2016",
+    "id": "DQ-16",
+    "notebook": "decision-quality/16_embarking_on_the_dq_journey.ipynb",
+    "source": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+    "internal_member": "index_split_026.html",
+    "source_sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "program_sha256": "4ed9adbf8befc47382eac9a8cd39570a8e8d0e503c6f297602f3696039897a2f"
+  },
+  {
+    "book": "TD",
+    "chapter": 1,
+    "question": "Can searching for a course preserve newly discovered evidence and an unfinished choice?",
+    "source_location": "Fourth edition, pp. 7–8, elective-course example; p. 29 conclusion",
+    "account": "A student hears about Soviet-American relations, learns of extensive reading and a twenty-page paper, and looks for another modern-history course. The workload of American history since World War II still needs checking. The book gives no final selection. This fragment preserves two considered options and the known-versus-unknown workload distinction.",
+    "requirements": [
+      {
+        "meaning": "Keep alternatives, evidence, missingness, and unfinished choice",
+        "verdict": "represented",
+        "mapping": "Open alternatives, measurements, unknown policy",
+        "gap": "Heavy is an authored ordinal compression of the described workload",
+        "id": "TD-01.R1"
+      },
+      {
+        "meaning": "Represent the search that discovers possibilities, evidence and goals",
+        "verdict": "partially represented",
+        "mapping": "considered and open scope retain fragments",
+        "gap": "No search state, discovered-goal links, or inquiry operation",
+        "id": "TD-01.R2"
+      }
+    ],
+    "prediction": "Should the unknown workload of the second course become light because the student hopes it will be easier?",
+    "walk": "No. evidence retains ?. resolve is unresolved; search is unsupported. The original text distinguishes the student’s tentative hope from evidence that still needs to be obtained.",
+    "feedback": "Now the second workload is stated as light, but the choice remains unresolved. This is a counterfactual new observation; it is not justified by the original passage.",
+    "baseline": "A search log connecting options, questions, evidence, and goals is the adequate baseline. A static option list cannot record the discovery process.",
+    "review": "The unfinished choice and workload uncertainty survive. The source of the suggestion, modern-history and interest goals, actual rejection of the first course, and subsequent information search are not fully encoded. This is a fragment of search, not a complete elective program.",
+    "families": [
+      "T01",
+      "D02",
+      "D03"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "What is thinking?",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-01",
+    "notebook": "thinking-and-deciding/01_what_is_thinking.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "c5d5c398708d163090ab02f2a42e270167b9d9a482a1364567842829ae0c6f22"
+  },
+  {
+    "book": "TD",
+    "chapter": 2,
+    "question": "Can equal probabilities coexist with a reported judgment that favors a more typical sequence?",
+    "source_location": "Fourth edition, pp. 31–32, exact birth-order sequences; pp. 58–59 conclusion",
+    "account": "The two exact six-birth sequences are GBGBBG and BGBBBB. With independent equally likely births, each has probability 1/64. If 72 families had the first sequence, the chapter’s best estimate for the second is also 72. The “other” state below aggregates the remaining 62 sequences; that aggregation is our explicit arithmetic, not an additional source category.",
+    "requirements": [
+      {
+        "meaning": "Preserve the two exact events and coherent equal masses",
+        "verdict": "represented",
+        "mapping": "Distinct nominal events, exact distribution",
+        "gap": "Independence and multiplication are not represented or derived",
+        "id": "TD-02.R1"
+      },
+      {
+        "meaning": "Distinguish normative, descriptive, and prescriptive models",
+        "verdict": "partially represented",
+        "mapping": "No human answer inferred from normative masses",
+        "gap": "No explicit model-role objects or theory-comparison operation",
+        "id": "TD-02.R2"
+      }
+    ],
+    "prediction": "Is BGBBBB less likely because it contains only one girl?",
+    "walk": "Both queries return 0.015625. A single exact sequence is not the whole class of sequences with one girl. The program stores the derived masses, so it has not reasoned from six independent births.",
+    "feedback": "The model rejects the unnormalized distribution. A coherent alternative judgment would also need a compensating change elsewhere and a stated interpretation.",
+    "baseline": "A probability table plus an explicit independent-birth generative model would retain more meaning. The table alone supports lookup, not a derivation or behavioral prediction.",
+    "review": "The two source events and mathematical result survive. The individual bias mechanism and any prescription are absent. The equality demonstrates one normative calculation only; it does not establish that people use or understand that calculation.",
+    "families": [
+      "T02",
+      "T03"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "The study of thinking",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-02",
+    "notebook": "thinking-and-deciding/02_the_study_of_thinking.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "2968434118f215ae4f61533104f19e4c48a3bb81a4eae729d9fb0dc801f84346"
+  },
+  {
+    "book": "TD",
+    "chapter": 3,
+    "question": "Can the cost of further thinking matter to a stopping rule?",
+    "source_location": "Fourth edition, pp. 61–62 and 74–75, rationality and goal achievement",
+    "account": "Baron evaluates thinking by its contribution to goals, including its costs. In this authored control, one more inquiry has an estimated benefit of 3 utility units and a cost of 2 on the same stipulated scale. The values are assumptions, not measured cognitive effort from the book.",
+    "requirements": [
+      {
+        "meaning": "Use goal-relative benefit and effort in a stopping decision",
+        "verdict": "represented",
+        "mapping": "Same-scale comparison and first-match policy",
+        "gap": "Scale commensurability and estimates are stipulated",
+        "id": "TD-03.R1"
+      },
+      {
+        "meaning": "Discover neglected goals and assess rationality under competing standards",
+        "verdict": "not represented",
+        "mapping": "goals unsupported; only supplied utility values",
+        "gap": "No general rationality assessment or search for goals",
+        "id": "TD-03.R2"
+      }
+    ],
+    "prediction": "Does rational thinking require continuing this search whatever it costs?",
+    "walk": "No. Here benefit exceeds cost by one unit, so continue is selected. The result is conditional on a stipulated common scale, not a claim that all thought is worth quantifying this way.",
+    "feedback": "Net benefit becomes −1 and the rule chooses finish. Stopping under these premises differs from asserting that every possibility has been examined.",
+    "baseline": "A two-number comparison is sufficient for this control; a useful real account additionally needs elicited goals and evidence for marginal search benefits.",
+    "review": "The cost-sensitive rule is representable, but it is an authored prescriptive control. It does not label actual participants irrational or implement Baron’s broader rationality argument. Changing omitted goals may reverse the judgment without changing arithmetic.",
+    "families": [
+      "T01",
+      "T02"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": "next-step",
+    "title": "Rationality",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-03",
+    "notebook": "thinking-and-deciding/03_rationality.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "43472a3e8add0b20c989a1b2bc8413ba5490137e9f247c122f66443e40ca8855"
+  },
+  {
+    "book": "TD",
+    "chapter": 4,
+    "question": "Can a counterexample to “vowel implies even” be separated from its converse?",
+    "source_location": "Fourth edition, pp. 88–89, four-card selection; p. 97 conclusion",
+    "account": "Cards show A, K, 4, and 7. A can hide an odd number and 7 can hide a vowel, which would violate the rule. K and 4 cannot create such a violation. The program constructs one hypothetical completion for each card and evaluates “vowel and not even.” It does not search all hidden faces by itself.",
+    "requirements": [
+      {
+        "meaning": "Evaluate a directional conditional’s concrete violation",
+        "verdict": "represented",
+        "mapping": "and / not Boolean witnesses",
+        "gap": "Truth values are supplied; the reader reconstructs the card roles",
+        "id": "TD-04.R1"
+      },
+      {
+        "meaning": "Represent cards, hidden-face possibilities, and select all necessary tests",
+        "verdict": "partially represented",
+        "mapping": "Witness definitions preserve only a truth-table fragment",
+        "gap": "No quantified rule, variable binding, or counterexample search",
+        "id": "TD-04.R2"
+      }
+    ],
+    "prediction": "Which of these four supplied completions violates the rule?",
+    "walk": "A and seven return true; K and four return false. This is not proof that turning 4 is useful: a vowel behind an even number is compatible with the rule. Discovering the witness is outside this evaluator.",
+    "feedback": "A’s new hypothetical completion is even, so it is no longer a violation. A still needs turning in the original task because another possible completion could violate the rule.",
+    "baseline": "A table of visible face, possible hidden faces, and whether each completion violates the rule is more adequate than four unbound Boolean expressions.",
+    "review": "The logical test is executable but the source’s epistemic search task is compressed away. A matching A/7 output is insufficient to claim a complete four-card representation. Preserve possible completions and quantify the search before making that claim.",
+    "families": [
+      "T02",
+      "T04"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Logic",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-04",
+    "notebook": "thinking-and-deciding/04_logic.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "b79b41d721366a910e43e21280e1904ad8b6fb20b13fbf49090b3703e6c0ab6f"
+  },
+  {
+    "book": "TD",
+    "chapter": 5,
+    "question": "Can a stored joint distribution produce a posterior without an external conditioning calculation?",
+    "source_location": "Fourth edition, pp. 121–123, mammography teaching example; pp. 134–135 conclusion",
+    "account": "The historical example assumes prevalence .10, sensitivity .90, and false-positive rate .20. Per 100 hypothetical cases: 9 have disease and a positive result, 1 disease and negative, 18 no disease and positive, 72 no disease and negative. These are the book’s teaching assumptions, not current clinical data. The posterior is 9/(9+18)=1/3.",
+    "requirements": [
+      {
+        "meaning": "Store coherent joint event masses",
+        "verdict": "represented",
+        "mapping": "Four support states and exact distribution",
+        "gap": "State components are encoded in labels, not structured event conjunctions",
+        "id": "TD-05.R1"
+      },
+      {
+        "meaning": "Condition on evidence and preserve conditioning direction",
+        "verdict": "partially represented",
+        "mapping": "Inputs survive; condition unsupported",
+        "gap": "No event algebra, conditionalization, or calibration collection",
+        "id": "TD-05.R2"
+      }
+    ],
+    "prediction": "Is true-positive-joint equal to the chance of disease given a positive test?",
+    "walk": "No. It is 0.09 for the joint event. The two positive-event masses sum to 0.27, yielding 1/3 after conditioning. That last step is not performed by the DSL query.",
+    "feedback": "Replacing the joint mass by sensitivity breaks normalization. The rejected program catches this particular confusion, but cannot by itself teach or infer the correct conditioning direction.",
+    "baseline": "A joint table with component events and a conditioning function is the adequate baseline. Naming states with hyphens does not supply compositional event semantics.",
+    "review": "The supplied masses and distinction between joint and posterior probability remain inspectable. The event products and Bayes operation are not represented. External arithmetic completes this exercise only as a reference, not as DSL capability or a clinical recommendation.",
+    "families": [
+      "T03"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Normative theory of probability",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-05",
+    "notebook": "thinking-and-deciding/05_normative_theory_of_probability.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "ef1a60512b4fb0cb025c99886261242765ea3b7db7733553aa45ba1ea3b75b6d"
+  },
+  {
+    "book": "TD",
+    "chapter": 6,
+    "question": "Can a judgment be compared with a normative value without diagnosing its psychological cause?",
+    "source_location": "Fourth edition, pp. 137–138 and 159–160, probability judgment and explanations of bias",
+    "account": "The chapter distinguishes observed errors from the mechanisms that might produce them. This authored control has a person judge an event at .80 when an analyst’s stipulated reference is .50. Two different quality identities keep the report and reference separate until an explicit shared calibration is supplied.",
+    "requirements": [
+      {
+        "meaning": "Preserve a report separately from an evaluator’s reference",
+        "verdict": "represented",
+        "mapping": "Distinct quality identities",
+        "gap": "This distinction is authored; it requires explicit alignment for comparison",
+        "id": "TD-06.R1"
+      },
+      {
+        "meaning": "Evaluate error and explain a heuristic or mechanism",
+        "verdict": "partially represented",
+        "mapping": "Values retained; no cross-quality calibration or bias contract",
+        "gap": "An error alone cannot identify availability, anchoring, or confirmation bias",
+        "id": "TD-06.R2"
+      }
+    ],
+    "prediction": "Does the numerical difference .30 prove a particular bias?",
+    "walk": "No. The current DSL first rejects the cross-quality gap. Even a justified common scale would only establish disagreement with the chosen standard, not its psychological cause.",
+    "feedback": "Under the explicit counterfactual assumption that both use the reported scale, gap becomes .30. Cognitive diagnosis remains unsupported. This change asserts comparability; it does not establish it empirically.",
+    "baseline": "An observation record with elicitation method, event, and an explicitly aligned reference supports error analysis. Causal attribution needs more evidence.",
+    "review": "The guard against accidental scale mixing is useful, but probability judgments need structured events, ownership, and elicitation conditions beyond dimension names. A numeric mismatch must not be promoted to an explanation of the person’s reasoning.",
+    "families": [
+      "T02",
+      "T03"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Descriptive theory of probability judgment",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-06",
+    "notebook": "thinking-and-deciding/06_descriptive_theory_of_probability_judgment.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "932e2e241946896e2b604492ea55da1294670dd8f4ff7b302f89bab40f6e8a60"
+  },
+  {
+    "book": "TD",
+    "chapter": 7,
+    "question": "Can information change a probability while leaving the treatment decision unchanged?",
+    "source_location": "Fourth edition, pp. 178–180, fictional umphitis/Z-ray example",
+    "account": "In the original umphitis example, the disease probability is .8, a positive test confirms disease, and a negative result lowers it to .6. Giving unnecessary treatment and withholding needed treatment are equally bad, so all three probabilities favor treatment. We encode that threshold rule as an explicitly derived teaching policy; no real medical claim is involved.",
+    "requirements": [
+      {
+        "meaning": "Reproduce unchanged action after an informative negative test",
+        "verdict": "represented",
+        "mapping": "0.6 > 0.5 selects treat",
+        "gap": "The threshold is derived under equal error costs; exact tie is an authored fallback",
+        "id": "TD-07.R1"
+      },
+      {
+        "meaning": "Evaluate a test over all possible results and its cost",
+        "verdict": "partially represented",
+        "mapping": "Single post-test decision executable; information-value unsupported",
+        "gap": "Test likelihoods, all contingent branches and cost not encoded",
+        "id": "TD-07.R2"
+      }
+    ],
+    "prediction": "Does learning a lower disease probability necessarily change treatment?",
+    "walk": "No. The probability falls but remains above the decision boundary, so the selected action remains treat. This explains why information gain and decision benefit differ.",
+    "feedback": "The pre-test .8 yields the same action. Try 1.0 for the positive result and then an authored .4 counterfactual: only .4 changes this rule’s action. The .4 is not the original source case.",
+    "baseline": "A contingent decision table with test-result probabilities, action losses, and test cost is sufficient to calculate information value.",
+    "review": "The source’s key action-invariance result is reproduced at the three stated probabilities. It does not show a generic value-of-information calculation or represent the complete test. Probability here is an explicitly bounded dimension, not a compositional probability model.",
+    "families": [
+      "T04",
+      "T05"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": "after-negative-test",
+    "title": "Hypothesis testing",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-07",
+    "notebook": "thinking-and-deciding/07_hypothesis_testing.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "1198bdd03136d382547962f0593c212d34cf50b8f3ff19f8c0b35ed3294ec726"
+  },
+  {
+    "book": "TD",
+    "chapter": 8,
+    "question": "Can paired measurements support association without becoming a causal claim?",
+    "source_location": "Fourth edition, pp. 183–184, table 8.1; p. 198 conclusion",
+    "account": "The book lists five children’s heights in inches and weights in pounds: A 48/45, B 43/35, C 51/55, D 46/44, E 45/40. Their correlation is approximately .98. The DSL stores paired interpreted records but supplies no dataset correlation operation. Prediction from these observations does not establish what changing height would cause.",
+    "requirements": [
+      {
+        "meaning": "Preserve paired measurements, units and attribution",
+        "verdict": "represented",
+        "mapping": "Five records; view and compare retain qualities",
+        "gap": "No sampling protocol or population inference asserted",
+        "id": "TD-08.R1"
+      },
+      {
+        "meaning": "Estimate association without asserting intervention effects",
+        "verdict": "partially represented",
+        "mapping": "Observations retained; correlation unsupported",
+        "gap": "No dataset, fitted predictive model, or causal model",
+        "id": "TD-08.R2"
+      }
+    ],
+    "prediction": "Can the DSL calculate .98 merely because it stores all ten numbers?",
+    "walk": "No. It can compare same-quality measurements and preserve pairings, but correlation is unsupported on record A. The external calculation below reproduces association, not a causal effect.",
+    "feedback": "Child A’s weight changes in the displayed record while height comparison stays the same. The external reference still uses the printed source table and must not be mistaken for recomputation from this edited DSL.",
+    "baseline": "A typed data table and an explicit Pearson-correlation function are sufficient. A causal inference requires additional assumptions or evidence.",
+    "review": "All five source pairs survive, unlike a name-only dataset. Numeric regression and correlation do not belong to the record account. The baseline is deliberately labeled as an independent source calculation; it cannot silently supply a missing DSL operation.",
+    "families": [
+      "T04",
+      "C10"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Judgment of correlation and contingency",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-08",
+    "notebook": "thinking-and-deciding/08_judgment_of_correlation_and_contingency.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "77715cd319c9c002151aa011fef42736d973105b9a67e28d7ec9f947f3f4e9f7"
+  },
+  {
+    "book": "TD",
+    "chapter": 9,
+    "question": "Can contrary evidence and an unchanged belief both remain visible?",
+    "source_location": "Fourth edition, pp. 199–200 and 226–227, actively open-minded thinking",
+    "account": "The chapter recommends actively seeking alternatives and counterevidence. This control gives an analyst a favorable belief about an offer plus an opposing reason. The existence of a recorded objection does not establish that the analyst weighed it or revised the belief.",
+    "requirements": [
+      {
+        "meaning": "Preserve beliefs and reasons for or against options",
+        "verdict": "represented",
+        "mapping": "believes and oppose retain different scopes",
+        "gap": "A reported reason is not independently established evidence",
+        "id": "TD-09.R1"
+      },
+      {
+        "meaning": "Model impartial search, evaluation, and belief revision",
+        "verdict": "not represented",
+        "mapping": "revise unsupported",
+        "gap": "No search history, neutral-evidence/order checks, or update rule",
+        "id": "TD-09.R2"
+      }
+    ],
+    "prediction": "Does the presence of counterevidence prove that thinking was open-minded?",
+    "walk": "No. Both belief and objection are retained, but there is no represented act of weighing them. revised-belief is not manufactured from the objection.",
+    "feedback": "The objection query becomes empty. The grammar accepts the negative appraisal being used as support; it cannot infer the missing warrant or judge that this reason is sensible.",
+    "baseline": "An argument-and-revision log with explicit warrants is adequate. Mere storage of pro and con statements is weaker.",
+    "review": "The distinction between contrary information and its use is visible. The source’s search and impartiality prescriptions are not implemented. The accepted counterfactual exposes a semantic review obligation beyond type checking: reason direction needs source justification.",
+    "families": [
+      "T01",
+      "T04"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Actively open-minded thinking",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-09",
+    "notebook": "thinking-and-deciding/09_actively_open_minded_thinking.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "2dd61658fa8122a02a6c9fb4cdb0f9880233dab6d590d31de54186da437813ed"
+  },
+  {
+    "book": "TD",
+    "chapter": 10,
+    "question": "Can equal expected money differ from expected utility?",
+    "source_location": "Fourth edition, pp. 233–234 and 255–256, expected utility and nonlinear valuation",
+    "account": "This authored control compares a certain $25 with a 50/50 lottery paying $0 or $100. Expected money favors the lottery ($50), but under the stipulated utility square root of dollars, both have utility 5. The book motivates nonlinear utility; these particular payoffs are a control, not an extracted experiment.",
+    "requirements": [
+      {
+        "meaning": "Compute a binary expected utility with a declared common scale",
+        "verdict": "represented",
+        "mapping": "interpolate and compare return 5 and equal",
+        "gap": "Utility mapping and probability are supplied independently",
+        "id": "TD-10.R1"
+      },
+      {
+        "meaning": "Bind probabilities, utilities, goals, and a generic optimal-choice rule",
+        "verdict": "partially represented",
+        "mapping": "Only compiled arithmetic retained",
+        "gap": "No elicitation, distribution-aware expectation, or general maximizer",
+        "id": "TD-10.R2"
+      }
+    ],
+    "prediction": "Must the larger expected monetary amount have larger expected utility?",
+    "walk": "No. The endpoints already encode a nonlinear utility interpretation. Interpolation averages utilities, so the result equals the certain outcome’s utility; it does not average dollars and then apply utility.",
+    "feedback": "The lottery utility becomes 7.5 and comparison becomes greater. Explain which assumption changed and why the certain utility did not.",
+    "baseline": "A payoff distribution, explicit utility function, and expectation suffice. A table of transformed values can reproduce one calculation but hides the function and its elicitation.",
+    "review": "The calculation is genuine DSL execution, not a hidden Python optimizer. The source’s goal-based normative interpretation is represented only through an authored quality description and transformed inputs. General utility and expected-choice semantics remain incomplete.",
+    "families": [
+      "T05",
+      "D04"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": "lottery-utility",
+    "title": "Normative theory of choice under uncertainty",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-10",
+    "notebook": "thinking-and-deciding/10_normative_theory_of_choice_under_uncertainty.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "81a468f6e9242c753dbc80d67c3188a0fb4b5a0326114a770bb529476409c9be"
+  },
+  {
+    "book": "TD",
+    "chapter": 11,
+    "question": "Can the certainty-effect preference pattern be retained without repairing it?",
+    "source_location": "Fourth edition, p. 263, certainty effect and the pi function",
+    "account": "The chapter describes preferring certain $30 to an 80% chance of $45, yet preferring a 20% chance of $45 to a 25% chance of $30. Remaining outcomes pay zero. These preferences cannot both follow the same simple expected-utility ordering under common scaling. The specimen preserves the pattern as reported; it does not replace it with an expected-money recommendation.",
+    "requirements": [
+      {
+        "meaning": "Retain two choice sets and their reported preference directions",
+        "verdict": "represented",
+        "mapping": "Separate decisions and prefer contexts",
+        "gap": "Cross-decision person identity is carried only by the source account",
+        "id": "TD-11.R1"
+      },
+      {
+        "meaning": "Preserve lotteries, reference values and probability weighting",
+        "verdict": "partially represented",
+        "mapping": "Lottery identities only; prospect-value unsupported",
+        "gap": "Amounts/probabilities embedded in labels; no pi function or expected-utility consistency operation",
+        "id": "TD-11.R2"
+      }
+    ],
+    "prediction": "Would choosing the higher expected-money lottery preserve the source’s first preference?",
+    "walk": "No. first-preference retains the stated preference for certainty. The options are only identifiers in this fragment: their suggestive names do not give the runtime lottery structure.",
+    "feedback": "The scaled preference reverses. The grammar accepts either pattern and does not diagnose expected-utility inconsistency; that requires a separate comparison model.",
+    "baseline": "A structured pair of lottery choice tasks, linked participant, and attributed valuation model is more adequate than four names.",
+    "review": "The visible preference pattern survives, but the payoffs and probabilities do not survive as structured operands. This is intentionally a rejected full-case translation. A model label or valuation weight alone would not implement prospect theory.",
+    "families": [
+      "T05",
+      "T06"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Descriptive theory of choice under uncertainty",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-11",
+    "notebook": "thinking-and-deciding/11_descriptive_theory_of_choice_under_uncertainty.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "b63432f16b20ac4fab96987816ea58df1edd6ca4dee914ae34e9f99e8e12480e"
+  },
+  {
+    "book": "TD",
+    "chapter": 12,
+    "question": "Can a noncompensatory threshold be represented without turning it into a weighted sum?",
+    "source_location": "Fourth edition, pp. 289–290 and 308–309, certain choice and heuristics",
+    "account": "Some choice strategies reject an option failing a threshold, regardless of strengths elsewhere. This authored control rejects a computer above a $1,000 budget. No compensating speed benefit is allowed by this particular policy. It illustrates a strategy discussed in the chapter, not a claim that the strategy is always best.",
+    "requirements": [
+      {
+        "meaning": "Represent an explicit noncompensatory threshold strategy",
+        "verdict": "represented",
+        "mapping": "Ordered guard and final otherwise",
+        "gap": "Equality buys; that tie behavior is explicitly authored",
+        "id": "TD-12.R1"
+      },
+      {
+        "meaning": "Model presentation, reference points and choice-set effects",
+        "verdict": "not represented",
+        "mapping": "framing-effect unsupported",
+        "gap": "No attention model, mental accounts, or dynamic option-set response",
+        "id": "TD-12.R2"
+      }
+    ],
+    "prediction": "Could more speed override this policy’s price rejection?",
+    "walk": "No. The declared rule only inspects price and selects decline at 1200. That is faithful to this noncompensatory control, not evidence that price should always dominate.",
+    "feedback": "At equality, too-costly is false and buy is selected. Changing the intended threshold from strict to inclusive would require a different explicit policy.",
+    "baseline": "A simple threshold rule is adequate here. Explaining context-sensitive preference reversals requires option-set and presentation semantics beyond this rule.",
+    "review": "The fixed strategy is expressible and inspectable. It covers one mechanism while leaving prominence, mental accounting, sunk costs and framing effects unmodeled. A resolved answer is not a proof of utility maximization.",
+    "families": [
+      "T06"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": "answer",
+    "title": "Choice under certainty",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-12",
+    "notebook": "thinking-and-deciding/12_choice_under_certainty.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "b5fb33acc6471869b828de87d1d6267b15af9d78de0ecd81c2f296fd05859764"
+  },
+  {
+    "book": "TD",
+    "chapter": 13,
+    "question": "Can two ratings of 80 remain incomparable when their anchors differ?",
+    "source_location": "Fourth edition, pp. 311–312 and 339–340, elicitation and inconsistent utility methods",
+    "account": "Utility measurement depends on the elicitation question, anchors, and respondent. In this control, a health rating uses worst/best health anchors and a financial rating uses a different outcome range. Both are encoded as 80; the numeric agreement does not make them the same quantity.",
+    "requirements": [
+      {
+        "meaning": "Prevent automatic comparison of distinct elicited scales",
+        "verdict": "represented",
+        "mapping": "Separate quality identities",
+        "gap": "Anchor details still reside in descriptions rather than structured outcomes",
+        "id": "TD-13.R1"
+      },
+      {
+        "meaning": "Represent elicitation questions, responses, anchors and inferred utility",
+        "verdict": "partially represented",
+        "mapping": "Can retain values but no standard-gamble operation",
+        "gap": "No structured instrument, calibration, or consistency analysis",
+        "id": "TD-13.R2"
+      }
+    ],
+    "prediction": "Should two 80s compare equal merely because both use a score unit?",
+    "walk": "No. false-comparability is invalid because the interpretation identities differ. The representation protects a boundary but does not supply a method for aligning the scales.",
+    "feedback": "The comparison becomes equal only after explicitly asserting the same interpretation. This would be a source distortion if the anchors actually remained different.",
+    "baseline": "An elicitation record with respondent, question, anchored outcomes and response is the adequate baseline. A quantity and method name alone lose the measurement conditions.",
+    "review": "Scale identity is handled usefully, but complete utility measurement is not. The accepted counterfactual demonstrates why successful execution after changing a type is not evidence that the semantic conversion is justified.",
+    "families": [
+      "T06"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Utility measurement",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-13",
+    "notebook": "thinking-and-deciding/13_utility_measurement.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "7abafca0e0da4f900bd3f56ec0902a33259425c763d38d2c32f06436fc49da97"
+  },
+  {
+    "book": "TD",
+    "chapter": 14,
+    "question": "Can a computer’s raw attributes be distinguished from their utilities and tradeoff weights?",
+    "source_location": "Fourth edition, pp. 349–351, computer MAUT example and table 14.1",
+    "account": "The table’s computer A has 64 KB memory, 100 MB disk and $500 price; B has 640 KB, 200 MB and $1,500. Their per-attribute utilities are A=(0,0,100), B=(100,50,50). C=(0,100,0), D=(100,50,0). Equal 0–100 endpoints do not align tradeoffs. The text uses a disk range worth half the price range and warns that memory–disk dependence can invalidate additivity.",
+    "requirements": [
+      {
+        "meaning": "Keep raw attributes and different utility scales distinct",
+        "verdict": "represented",
+        "mapping": "Four quality identities; same-quality comparisons",
+        "gap": "Only A/B memory and price are in this fragment",
+        "id": "TD-14.R1"
+      },
+      {
+        "meaning": "Align ranges, represent dependencies and aggregate multiattribute utility",
+        "verdict": "not represented",
+        "mapping": "weighted-sum unsupported; no cross-quality utility alignment",
+        "gap": "Disk values, C/D and independence/tradeoff relationships omitted",
+        "id": "TD-14.R2"
+      }
+    ],
+    "prediction": "Does B’s 100 memory utility automatically outweigh its 50 price utility?",
+    "walk": "No. Both are scores but their ranges represent different contributions to the evaluator’s goals. The DSL rejects direct comparison across these quality identities and has no weighted-sum account for them.",
+    "feedback": "The counterfactual B price becomes lower than A’s. B-pu remains 50 because no price-to-utility function connects them: this exposes a missing dependency, not a valid revised evaluation.",
+    "baseline": "A table containing raw attributes, utility functions, range-based tradeoffs, and independence conditions is adequate. Merely adding numeric fields would conceal the semantic obligations.",
+    "review": "This fragment directly tests operation-bearing dimensions but cannot represent the complete MAUT example. The external reference shows how an authored weight changes the ranking and explicitly refuses to attribute that weight to the book. A correct sum without independence and scale alignment is not coverage.",
+    "families": [
+      "T06",
+      "D04",
+      "C01",
+      "C02"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Decision analysis and values",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-14",
+    "notebook": "thinking-and-deciding/14_decision_analysis_and_values.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "0d48b779e2152125d229d6ce7bdf71e51d54166388802827888051f09158b098"
+  },
+  {
+    "book": "TD",
+    "chapter": 15,
+    "question": "Can a quantitative prediction remain separate from a hiring decision?",
+    "source_location": "Fourth edition, pp. 363–364 and 387, quantitative judgment",
+    "account": "Rating, ranking, classification and decision are different outputs. In this authored control, one candidate receives a predicted performance score of 80 and another 70 on the same declared scale. The comparison is computable; hiring criteria, uncertainty, and a choice rule are absent.",
+    "requirements": [
+      {
+        "meaning": "Distinguish a score comparison from a decision",
+        "verdict": "represented",
+        "mapping": "compare succeeds; resolve is unresolved",
+        "gap": "Scores are stipulated predictions, not observed performance",
+        "id": "TD-15.R1"
+      },
+      {
+        "meaning": "Represent cue combination, fitting, reliability and predictive validation",
+        "verdict": "not represented",
+        "mapping": "regress unsupported",
+        "gap": "No training cases, criterion, model fitting or performance measurements",
+        "id": "TD-15.R2"
+      }
+    ],
+    "prediction": "Must the highest predicted performance score be the hired candidate?",
+    "walk": "No. prediction-order is greater, but no rule connects that ordering to hiring. Other goals and constraints may matter. The runtime does not invent a maximizer.",
+    "feedback": "The ordering reverses while hiring remains unresolved. That is the correct boundary when prediction and policy are separate.",
+    "baseline": "A prediction table plus a separate choice policy is adequate. Claims about formula superiority additionally need repeated comparable cases and held-out outcomes.",
+    "review": "The prediction/choice distinction is well preserved. The chapter’s evidence about human versus model judgment is not replicated, and no accuracy result follows from comparing two authored scores.",
+    "families": [
+      "T06"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Quantitative judgment",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-15",
+    "notebook": "thinking-and-deciding/15_quantitative_judgment.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "e0d946a38a74a54dc589c07dcabb3c78c5d9aa7e54d7555f1ceb176ba8590437"
+  },
+  {
+    "book": "TD",
+    "chapter": 16,
+    "question": "Can competing moral evaluations be represented without installing one as the language default?",
+    "source_location": "Fourth edition, pp. 389–390 and 415–416, moral judgment and utilitarianism",
+    "account": "Baron endorses a utilitarian standard while recognizing competing principles. This control has two evaluators rank the same alternatives differently: one favors overall benefit, another a rule-based concern. These are authored people and alternatives; no substantive moral conclusion is asserted.",
+    "requirements": [
+      {
+        "meaning": "Preserve disagreement between attributed value judgments",
+        "verdict": "represented",
+        "mapping": "compare and prefer keep their holders",
+        "gap": "The actual normative justifications are omitted",
+        "id": "TD-16.R1"
+      },
+      {
+        "meaning": "Represent moral obligations and evaluate consequences under explicit standards",
+        "verdict": "partially represented",
+        "mapping": "Attributed rankings only; obligatory unsupported",
+        "gap": "Permission or preference cannot substitute for obligation or welfare aggregation",
+        "id": "TD-16.R2"
+      }
+    ],
+    "prediction": "Does a disagreement between evaluators make the program invalid?",
+    "walk": "No. The judgments concern different people and need not be collapsed. Resolution remains unknown; no ethical default is inferred from an operator name.",
+    "feedback": "The first evaluator’s comparison reverses without changing the second preference. The interpreter cannot infer whether either change is morally justified.",
+    "baseline": "An attributed standards-and-reasons account is adequate. Full evaluation needs the affected parties, consequences, rule scope, and any aggregation assumptions.",
+    "review": "The program preserves plural attributed evaluation. It does not encode utilitarianism or a rule-based moral theory merely by naming evaluators. Missing obligation and aggregation semantics must remain explicit; executing an ordered rule would not settle the normative debate.",
+    "families": [
+      "T02",
+      "T07"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Moral judgment and choice",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-16",
+    "notebook": "thinking-and-deciding/16_moral_judgment_and_choice.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "5f543e4cd0e3aa71ebfe43bcf513d85d9baf2c10bd2756e6ec76aaf2e53a427e"
+  },
+  {
+    "book": "TD",
+    "chapter": 17,
+    "question": "Can equal allocation and need-based allocation remain different policies?",
+    "source_location": "Fourth edition, pp. 417–418 and 440, distributive fairness and justification",
+    "account": "The chapter compares allocation principles and their justifications. In this authored control, ten units can be split 5/5 or 8/2 between two recipients. The numbers encode allocations, not the claim that either is fair. Individual records retain the amounts; there is no allocation-level resource conservation or fairness rule.",
+    "requirements": [
+      {
+        "meaning": "Retain recipient-specific quantities and compare allocations locally",
+        "verdict": "represented",
+        "mapping": "Records and same-quality comparisons",
+        "gap": "Field names stand in for recipients; no authority or needs supplied",
+        "id": "TD-17.R1"
+      },
+      {
+        "meaning": "Constrain resources and justify an allocation under a fairness standard",
+        "verdict": "not represented",
+        "mapping": "fairness unsupported; no total-resource constraint",
+        "gap": "Equality, need, contribution, and welfare rules are not encoded",
+        "id": "TD-17.R2"
+      }
+    ],
+    "prediction": "Does improving the first recipient’s share imply that the allocation is fairer?",
+    "walk": "No. The first receives more and the second less; the question needs a standard and relevant facts about the recipients. The runtime supplies neither.",
+    "feedback": "The edited allocation totals eleven units but still parses. The DSL record is not an allocation object with a ten-unit feasibility constraint. This is a meaningful false acceptance.",
+    "baseline": "A typed allocation with named recipients, total supply, needs and a conservation check is the simplest adequate baseline.",
+    "review": "Quantities survive but the resource boundary and fairness relationships do not. The accepted eleven-unit variant proves that a generic record does not enforce allocation feasibility. Retaining the record is reasonable only as a fragment.",
+    "families": [
+      "T07"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Fairness and justice",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-17",
+    "notebook": "thinking-and-deciding/17_fairness_and_justice.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "3a15b36c10d8b5bc74346d62016cce3855337f218ec08ef60bb8ef5df3ec2cfd"
+  },
+  {
+    "book": "TD",
+    "chapter": 18,
+    "question": "Can individual and collective incentives be distinguished in a joint-action problem?",
+    "source_location": "Fourth edition, pp. 441–442, viewer-funded television; pp. 468–469 conclusion",
+    "account": "Public television illustrates benefiting from a common good while having an individual incentive not to contribute. The source supplies no payoff matrix. We therefore keep the donation/no-donation distinction with reasons for and against contributing, and leave numerical payoffs and equilibrium unspecified.",
+    "requirements": [
+      {
+        "meaning": "Preserve individual alternatives without inventing payoffs",
+        "verdict": "represented",
+        "mapping": "Typed alternatives and unknown policy",
+        "gap": "Reason contents remain unknown in the DSL, not in the source narrative",
+        "id": "TD-18.R1"
+      },
+      {
+        "meaning": "Represent joint actions, public benefits, free riding and institutions",
+        "verdict": "not represented",
+        "mapping": "payoff-table unsupported; reason contents lost",
+        "gap": "No collective outcome function or rules for contributions",
+        "id": "TD-18.R2"
+      }
+    ],
+    "prediction": "Do question marks here mean that the book says nothing about motives?",
+    "walk": "No. The book gives intelligible individual/collective reasons, but this attempted program fails to structure them. The unknowns therefore mark translation loss, not absent source evidence.",
+    "feedback": "The reason target changes and parses, but the missing reason content makes substantive interpretation impossible. The altered relationship is visible even though a meaningful payoff model is absent.",
+    "baseline": "A qualitative joint-outcome table can preserve common benefit and individual cost without fabricated numerical payoffs.",
+    "review": "This is an inadequate representation of the actual dilemma: alternative identity is retained but essential incentive relationships are lost. A successful parser run must not count it as chapter coverage. A qualitative interaction model is needed before any strategic solver.",
+    "families": [
+      "T07"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Social dilemmas: Cooperation versus defection",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-18",
+    "notebook": "thinking-and-deciding/18_social_dilemmas_cooperation_versus_defection.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "8a21d79da6af7cabc62dc3a7bb60ceadbefbb5a7b78af4c358cfd8e42d15bac8"
+  },
+  {
+    "book": "TD",
+    "chapter": 19,
+    "question": "Can a future plan remain separate from execution and time preference?",
+    "source_location": "Fourth edition, pp. 471–472, crossword versus book writing; pp. 478–480, 482, discounting",
+    "account": "The chapter distinguishes current plans, later actions, recurring policies, and time preference. The crossword/book-writing example supplies that pressure. The DSL lacks generic write and solve actions, so this control uses accepting a study offer to demonstrate intention versus occurrence. It is explicitly not a translation of the crossword case.",
+    "requirements": [
+      {
+        "meaning": "Separate future intention from reported execution",
+        "verdict": "represented",
+        "mapping": "intends and outer occurrence queries",
+        "gap": "Time label does not create a calendar relation",
+        "id": "TD-19.R1"
+      },
+      {
+        "meaning": "Represent the actual actions, dated values, discounting and recurring policy",
+        "verdict": "partially represented",
+        "mapping": "Simplified action; discount unsupported",
+        "gap": "Fixed action vocabulary, no temporal utility transform or self-control model",
+        "id": "TD-19.R2"
+      }
+    ],
+    "prediction": "Does mentioning tomorrow make later-value discounted or the action completed?",
+    "walk": "No. Intention is retained, done is empty, and discount has no contract. The date phrase and numeric value are not linked by a temporal utility model.",
+    "feedback": "The source claim becomes a reported future-dated occurrence. The runtime retains the claim rather than checking a real clock; this does not make it verified evidence.",
+    "baseline": "A dated plan and distinct event log suffice for lifecycle; intertemporal choice additionally needs a named discount model and action vocabulary.",
+    "review": "The basic intention/event separation works. The concrete source example is not represented because writing and crossword-solving have no generic action constructor. An accept-offer stand-in cannot count as full fidelity. Temporal choice and recurring plans remain gaps.",
+    "families": [
+      "T08",
+      "D06"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Decisions about the future",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-19",
+    "notebook": "thinking-and-deciding/19_decisions_about_the_future.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "3658ede85bffec7f91eb50229fecba026bb6d147c4ab6f520db299ae0a28cb58"
+  },
+  {
+    "book": "TD",
+    "chapter": 20,
+    "question": "Can equal absolute risk reductions be separated from relative reduction and elimination?",
+    "source_location": "Fourth edition, p. 498, burglary-risk illustration; pp. 524–525 conclusion",
+    "account": "Baron compares reducing burglary probability from .20 to .19 and from .01 to zero. Both reduce probability by .01; relative changes differ, and only one eliminates the risk. Equal expected benefit additionally assumes the same loss valuation. Costs and introduced harms matter to choosing mitigation.",
+    "requirements": [
+      {
+        "meaning": "Compute absolute and relative change separately",
+        "verdict": "represented",
+        "mapping": "difference and ratio produce distinct meanings",
+        "gap": "Ratio account lacks probability upper-bound semantics",
+        "id": "TD-20.R1"
+      },
+      {
+        "meaning": "Choose mitigation using severity, affected parties, cost and displacement",
+        "verdict": "not represented",
+        "mapping": "optimize-risk unsupported",
+        "gap": "No loss valuation or marginal cost model",
+        "id": "TD-20.R2"
+      },
+      {
+        "meaning": "Enforce coherent probability support",
+        "verdict": "partially represented",
+        "mapping": "Nonnegative ratio quality only",
+        "gap": "Values above one are accepted; this is not a full probability account",
+        "id": "TD-20.R3"
+      }
+    ],
+    "prediction": "Are .20→.19 and .01→0 the same in every decision-relevant respect?",
+    "walk": "No. Both differences are .01, but the fractions remaining are .95 and 0. The ratio representation permits these operations yet fails to bound probabilities above by one. The source also requires consequence valuation before equating benefits.",
+    "feedback": "The invalid probability 1.20 is accepted by the ratio account. A bounded measured account would reject it but does not provide ratio/difference operations. This exposes a missing combined semantic contract.",
+    "baseline": "A bounded probability type with licensed differences/ratios plus a loss-and-cost model is adequate. A bare nonnegative number is weaker.",
+    "review": "The arithmetic distinction is demonstrated, but the model’s acceptance of 1.20 prevents calling it a sound general probability representation. Finite distribution masses elsewhere are bounded; this scalar ratio account is not. Mitigation choice remains outside the fragment.",
+    "families": [
+      "T05",
+      "T07",
+      "D04"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Risk",
+    "book_title": "Thinking and Deciding",
+    "edition": "fourth edition, copyright 2008",
+    "id": "TD-20",
+    "notebook": "thinking-and-deciding/20_risk.ipynb",
+    "source": "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+    "source_sha256": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "program_sha256": "a4d083a5171621eb01de3d964f188f35e29c0f446b513dc0e186f9a978523bfe"
+  },
+  {
+    "book": "RWC",
+    "chapter": 1,
+    "question": "Can similarity, category attribution, and inference be kept distinct?",
+    "source_location": "Chapter 1, §§1.1–1.6, especially four central quantities on pp. 8–12",
+    "account": "The book distinguishes similarity, typicality, diagnosticity and coherence. In this authored one-dimensional control, a known category member lies far from its supplied prototype. Distance is computable, but it does not cancel the category attribution or produce a probability. The coordinates are teaching assumptions, not human similarity measurements.",
+    "requirements": [
+      {
+        "meaning": "Separate geometric distance, attributed membership and unspecified boundary",
+        "verdict": "represented",
+        "mapping": "distance / is-a / assess return different answers",
+        "gap": "The metric is stipulated, not psychologically validated",
+        "id": "RWC-01.R1"
+      },
+      {
+        "meaning": "Compute typicality, diagnosticity, coherence and general ampliative inference",
+        "verdict": "partially represented",
+        "mapping": "Distance/prototype ingredients only; probability unsupported",
+        "gap": "No automatic conversion from proximity to these other quantities",
+        "id": "RWC-01.R2"
+      }
+    ],
+    "prediction": "Does being far from the prototype mean the object is not in the category?",
+    "walk": "No. Distance is 0.7 on the normalized teaching scale and the category attribution survives. An unspecified boundary cannot supply geometric membership. Probability has no meaning licensed by this description.",
+    "feedback": "Distance becomes zero while the membership claim stays the same. Zero distance still does not give a probability or a diagnosticity score.",
+    "baseline": "A point, a prototype, and a separate category assertion suffice for this distinction. A single similarity number cannot carry all three meanings.",
+    "review": "The distinction motivating the book is preserved in this narrow control. The full repertoire of inference quantities remains absent. Do not interpret the authored metric as a recovered human conceptual space or a proof of the book’s explanatory claims.",
+    "families": [
+      "C01",
+      "C03",
+      "C04"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": "distance",
+    "title": "Introduction",
+    "book_title": "Reasoning with Concepts",
+    "edition": "2026",
+    "id": "RWC-01",
+    "notebook": "reasoning-with-concepts/01_introduction.ipynb",
+    "source": "learning/reference/Reasoning with Concepts/c000400_9780262053419.pdf",
+    "source_sha256": "76100fafc1a956ce1efaaad7c58b1ad4c2c1c1c28654f171d66857efa3c73047",
+    "program_sha256": "60b86b1eb574820a2b7cf411f80cdd55ec8ebca25d583dffd22fcff7830ca52c"
+  },
+  {
+    "book": "RWC",
+    "chapter": 2,
+    "question": "Can a domain govern operations and joint applicability rather than merely group fields?",
+    "source_location": "Chapter 2, §§2.2–2.4, dimensions, domains and properties; pp. 14–16",
+    "account": "Color provides integral dimensions and circular hue. This authored control uses a chromatic/achromatic applicability flag: hue applies to chromatic states and is inapplicable for gray. The flag and numerical values are engineering controls inspired by the theory, not source observations. Joint validity and circular distance are tested separately.",
+    "requirements": [
+      {
+        "meaning": "Attach licensed operations and applicability to interpreted qualities",
+        "verdict": "represented",
+        "mapping": "Angular gap, domain requires, typed views",
+        "gap": "This is a bounded account, not a full color space",
+        "id": "RWC-02.R1"
+      },
+      {
+        "meaning": "Preserve integral domains with joint state constraints",
+        "verdict": "represented",
+        "mapping": "Invalid gray hue rejected; inapplicability retained",
+        "gap": "Integrality is attributed, not inferred by validation",
+        "id": "RWC-02.R2"
+      },
+      {
+        "meaning": "Support general geometry, dependencies, natural convex properties and learning",
+        "verdict": "partially represented",
+        "mapping": "Only conditional product state and angular account demonstrated",
+        "gap": "No color gamut, physical mixing, or learned domain construction",
+        "id": "RWC-02.R3"
+      }
+    ],
+    "prediction": "Is the gap from hue 359 to hue 1 equal to 358, and is gray’s hue merely unknown?",
+    "walk": "The circular gap is 2. Gray’s hue is inapplicable, not a missing measurement. Giving gray an ordinary hue yields invalid, and mixing requires a physical account this domain does not supply.",
+    "feedback": "The former gray state becomes a chromatic state with unknown hue. Its view can carry ?; numeric operations then lack required information. This is different from inapplicability.",
+    "baseline": "Typed coordinates plus joint constraints and receiver-owned operations are adequate for this control. An untyped numeric record would permit invalid hue arithmetic and impossible joint states.",
+    "review": "The central operational-domain requirement works in this bounded example. General conceptual spaces, correlations, prototype formation and psychologically warranted metrics are not established. No source claim that chroma is itself an integral dimension is introduced.",
+    "families": [
+      "C01",
+      "C02"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": "seam-gap",
+    "title": "Conceptual Spaces as a Framework",
+    "book_title": "Reasoning with Concepts",
+    "edition": "2026",
+    "id": "RWC-02",
+    "notebook": "reasoning-with-concepts/02_conceptual_spaces_as_a_framework.ipynb",
+    "source": "learning/reference/Reasoning with Concepts/Conceptual Spaces as a Framework.pdf",
+    "source_sha256": "2173dff38ffdb265477d23cb00d807bfcedef8cde0f39c226e503ee6bd1c0a26",
+    "program_sha256": "437335b8ab0cfa3e37c92a21925f81ed94a72e0f070ac72406dcecc9f78b3b1e"
+  },
+  {
+    "book": "RWC",
+    "chapter": 3,
+    "question": "Can a necessary region inclusion be distinguished from a defeasible expectation?",
+    "source_location": "Chapter 3, §§3.1–3.3, especially taxonomic/set relations and spatial prepositions on pp. 47–50",
+    "account": "Some lexical consequences follow from meaning, while expected features admit exceptions. In this authored control, tiny is defined as size 0–2 and small as size 0–5 on the same bounded scale. The necessary inclusion is a consequence of those definitions. These exact cutoffs are not the book’s psychological measurements.",
+    "requirements": [
+      {
+        "meaning": "Compute necessary inclusion under explicit region definitions",
+        "verdict": "represented",
+        "mapping": "subset and assess preserve the same space",
+        "gap": "Authored definitions, not learned word meanings",
+        "id": "RWC-03.R1"
+      },
+      {
+        "meaning": "Model relational lexical inference and spatial landmark reprofiling",
+        "verdict": "not represented",
+        "mapping": "reprofile unsupported",
+        "gap": "Finite boxes do not supply polar/landmark semantics or all lexical types",
+        "id": "RWC-03.R2"
+      }
+    ],
+    "prediction": "Could something satisfying the defined tiny boundary fail the defined small boundary?",
+    "walk": "Not with these intervals: every point in 0–2 lies in 0–5. subset supplies an exact result, unlike a default that could be defeated. Spatial relational inferences require additional structures.",
+    "feedback": "Now inclusion fails and the runtime can exhibit a counterexample beyond 5. The item at 1 remains in both; one agreeing example cannot prove universal inclusion.",
+    "baseline": "An interval-set inclusion check is sufficient here. Landmark relations require role-sensitive geometry, not a renamed interval.",
+    "review": "Necessary inclusion is faithfully illustrated and executed for finite regions. The actual spatial-preposition case and general lexical relation types remain outside the demonstration. This supports one mechanism, not coverage of lexical inference as a whole.",
+    "families": [
+      "C05"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": "entailment",
+    "title": "Lexical Entailment in Conceptual Spaces",
+    "book_title": "Reasoning with Concepts",
+    "edition": "2026",
+    "id": "RWC-03",
+    "notebook": "reasoning-with-concepts/03_lexical_entailment_in_conceptual_spaces.ipynb",
+    "source": "learning/reference/Reasoning with Concepts/c002200_9780262053419.pdf",
+    "source_sha256": "51885b2855212467e0dc921019ad15365c7766d5f29b041be27753b489503ba7",
+    "program_sha256": "cdf525c750f90f09d47bce118e4bbd3bfcd25bb004bd159082a13f7535ee25d9"
+  },
+  {
+    "book": "RWC",
+    "chapter": 4,
+    "question": "Does using a supplied association demonstrate that the DSL learned knowledge-what?",
+    "source_location": "Chapter 4, §§4.3–4.6, especially pp. 55–62",
+    "account": "The chapter treats knowledge of what kinds are like as structured relationships rather than isolated propositions. This control supplies a fruit association: ripe is expected to be sweet. It then distinguishes using that association from discovering it from repeated observations. Fruit labels and the rule are authored examples.",
+    "requirements": [
+      {
+        "meaning": "Use a declared relation to form a qualified expectation",
+        "verdict": "represented",
+        "mapping": "Nominal concept expectation with explicit warrant",
+        "gap": "No observed taste is written by expect",
+        "id": "RWC-04.R1"
+      },
+      {
+        "meaning": "Learn natural conceptual structure from observations and generalize",
+        "verdict": "not represented",
+        "mapping": "learn unsupported",
+        "gap": "No observation aggregation, convex generalization or empirical learning criterion",
+        "id": "RWC-04.R2"
+      }
+    ],
+    "prediction": "Does prediction change the observed taste from unknown to sweet?",
+    "walk": "No. The expectation says sweet while unchanged-observation retains ?. The rule was supplied before the example; its successful use is not evidence that the DSL induced it.",
+    "feedback": "The ripe-sweet trigger becomes inactive. This changes applicability, not the association’s learned strength or the fruit’s actual taste.",
+    "baseline": "A warranted conditional association plus an evidence record is sufficient for application. Learning needs a separate procedure and a collection of observations.",
+    "review": "Structured use of knowledge is represented, but acquisition of knowledge-what is not. The distinction between an authored association and a learned relation is preserved. The source’s claims about natural concepts cannot be established with a single stipulated rule.",
+    "families": [
+      "C03",
+      "C06",
+      "C08"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Induction as Knowledge-What",
+    "book_title": "Reasoning with Concepts",
+    "edition": "2026",
+    "id": "RWC-04",
+    "notebook": "reasoning-with-concepts/04_induction_as_knowledge_what.ipynb",
+    "source": "learning/reference/Reasoning with Concepts/c002600_9780262053419.pdf",
+    "source_sha256": "a05e33f1d233ef53ab9a7d920402da87eff0440ef8f6f02224f82617757295f5",
+    "program_sha256": "5eacf5d27ca3db01f94d5a69092389862af40fbc3e683a46e82e62e58e2e1c2a"
+  },
+  {
+    "book": "RWC",
+    "chapter": 5,
+    "question": "Can a more specific category defeat a default while preserving the earlier knowledge state?",
+    "source_location": "Chapter 5, §§5.2–5.5 and 5.9, expectation ordering and nonmonotonic inference",
+    "account": "Expectations can be withdrawn when more specific information arrives. This control attributes a bird, then identifies it as a penguin, and separately supplies evidence that it cannot fly. Bird and penguin defaults are authored categorical realizations; they do not implement the book’s typicality-derived ordering.",
+    "requirements": [
+      {
+        "meaning": "Preserve default, specific exception, observation and immutable predecessor",
+        "verdict": "represented",
+        "mapping": "identify / refine / expect / is-a",
+        "gap": "Specificity is the runtime policy, not a learned typicality ordering",
+        "id": "RWC-05.R1"
+      },
+      {
+        "meaning": "Derive graded expectation ordering and revise beliefs globally",
+        "verdict": "partially represented",
+        "mapping": "Qualitative defeat works; expectation-order unsupported",
+        "gap": "No general expectation ranking, strength or belief retraction",
+        "id": "RWC-05.R2"
+      }
+    ],
+    "prediction": "Does learning penguin mean the animal is no longer a bird?",
+    "walk": "No. The inherited category claim remains; the more specific flight default overrides the ancestor. Direct evidence separately defeats the original bird default. The original binding still has its original expectation.",
+    "feedback": "The specific default now agrees with the bird default, while the direct nonflight observation still defeats it. Changing a conceptual commitment is different from changing evidence.",
+    "baseline": "An explicit default hierarchy plus an evidence record handles this control. The book’s graded, content-derived expectation ordering needs richer semantics.",
+    "review": "Default specificity and observation precedence are genuinely executable. The example does not reproduce the book’s typicality-derived ordering, treatment of linguistic “but,” or general belief revision. This is partial coverage of the chapter’s mechanism, not the entire theory.",
+    "families": [
+      "C06"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": "specific-default",
+    "title": "Reasoning Based on Expectations",
+    "book_title": "Reasoning with Concepts",
+    "edition": "2026",
+    "id": "RWC-05",
+    "notebook": "reasoning-with-concepts/05_reasoning_based_on_expectations.ipynb",
+    "source": "learning/reference/Reasoning with Concepts/c003300_9780262053419.pdf",
+    "source_sha256": "f614737dcfed70125e24731b0e444e398d0410fb36ebc15b612fbdb3d7f93ee9",
+    "program_sha256": "09c7e9cd679917682efd9014fb70fbdaeddaa5df836ee212e90d6325b30d5146"
+  },
+  {
+    "book": "RWC",
+    "chapter": 6,
+    "question": "Can a generic survive exceptions without becoming a universal or a probability?",
+    "source_location": "Chapter 6, §§6.1–6.5 and 6.7, pp. 85–102; ducks laying eggs and diagnostic generics",
+    "account": "“Ducks lay eggs” illustrates why generic meaning is not simply an all-members claim. This attempted encoding treats egg laying as a typical duck property, then describes a duck that does not lay eggs. It can preserve membership and defeasible expectation, but loses the relevant subgroup, communicative context, and the distinction between property and diagnostic generics.",
+    "requirements": [
+      {
+        "meaning": "Allow an exception without deleting a category attribution",
+        "verdict": "represented",
+        "mapping": "is-a remains true; observed default is defeated",
+        "gap": "This is a default mechanism, not a full generic interpretation",
+        "id": "RWC-06.R1"
+      },
+      {
+        "meaning": "Represent generic, universal, statistical and normative claims distinctly",
+        "verdict": "partially represented",
+        "mapping": "Only a default proxy; no generic claim constructor",
+        "gap": "Relevant subgroup, kind-level claim and normative scope missing",
+        "id": "RWC-06.R2"
+      },
+      {
+        "meaning": "Evaluate diagnosticity relative to a contrast class",
+        "verdict": "not represented",
+        "mapping": "generic-strength/probability unsupported",
+        "gap": "No diagnostic contrast classes or graded generic account",
+        "id": "RWC-06.R3"
+      }
+    ],
+    "prediction": "Does this individual’s failure to lay eggs refute the category attribution or settle the generic?",
+    "walk": "Neither. It defeats the individual default and preserves duck membership. That result alone does not assess the kind-level generic or assign a prevalence.",
+    "feedback": "The individual default becomes confirmed. One confirming instance still does not establish the generic’s strength, prevalence or diagnosticity.",
+    "baseline": "A kind-level generic record with context, relevant subgroup and contrast class is more faithful than a default copied to every individual.",
+    "review": "The proxy is useful for teaching exceptions but fails as a complete generic translation. The source’s low-prevalence and diagnostic examples show why default application alone is insufficient. Do not treat either confirmation or defeat here as the book’s generic-acceptance judgment.",
+    "families": [
+      "C04",
+      "C07"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Generics",
+    "book_title": "Reasoning with Concepts",
+    "edition": "2026",
+    "id": "RWC-06",
+    "notebook": "reasoning-with-concepts/06_generics.ipynb",
+    "source": "learning/reference/Reasoning with Concepts/c004300_9780262053419.pdf",
+    "source_sha256": "4741d9f7db0fe79470c0e06423ac94db22e7a87ca9575ab7bea9001f55720e51",
+    "program_sha256": "495b57e82bca4cbf1685f02a37182af85b899b71faebfd6c4b62aea254d5f5fa"
+  },
+  {
+    "book": "RWC",
+    "chapter": 7,
+    "question": "Can exact region union substitute for the convex generalization used in induction?",
+    "source_location": "Chapter 7, §§7.4–7.5, especially p. 110 and pp. 129–131",
+    "account": "The chapter relates induction to premise diversity, similarity, and geometric coverage. This authored one-dimensional control has premise regions 0–1 and 3–4 and a target region 1.5–2.5 between them. Exact union leaves a gap; convex generalization would fill it. These coordinates are not the vase experiment’s data.",
+    "requirements": [
+      {
+        "meaning": "Preserve premise regions and distinguish union from interpolation",
+        "verdict": "represented",
+        "mapping": "Exact union and subset counterexample",
+        "gap": "Target coordinates and one-dimensional geometry are stipulated",
+        "id": "RWC-07.R1"
+      },
+      {
+        "meaning": "Compute convex generalization and property-specific induction strength",
+        "verdict": "not represented",
+        "mapping": "convex-hull and induction-strength unsupported",
+        "gap": "No projected property, premise aggregation or induction contract",
+        "id": "RWC-07.R2"
+      },
+      {
+        "meaning": "Adopt the exact derivation from equation 7.1 to 7.2",
+        "verdict": "source unresolved",
+        "mapping": "Earlier critical review records a derivation concern",
+        "gap": "No disputed formula is silently implemented or endorsed",
+        "id": "RWC-07.R3"
+      }
+    ],
+    "prediction": "Is a target between two premise regions necessarily inside their union?",
+    "walk": "No. The exact union retains two disjoint intervals, so containment fails. Filling the middle would require a different operation and a justification for generalization, not a fix to union.",
+    "feedback": "The new target is within the left premise and hence the union. This proves set inclusion under the control, not that an unspecified biological property can be inferred with certainty.",
+    "baseline": "A geometric induction record needs premise categories, projected property, target, distance/betweenness and an attributed strength rule. Exact sets alone are insufficient.",
+    "review": "The existing operation correctly refuses to fill an unobserved gap. The inductive step is missing, and the source’s exact score derivation has an unresolved review concern. A successful subset result must not become a numerical induction probability.",
+    "families": [
+      "C08"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": "contained",
+    "title": "Category-Based Induction",
+    "book_title": "Reasoning with Concepts",
+    "edition": "2026",
+    "id": "RWC-07",
+    "notebook": "reasoning-with-concepts/07_category_based_induction.ipynb",
+    "source": "learning/reference/Reasoning with Concepts/c005100_9780262053419.pdf",
+    "source_sha256": "5fa1a6d38490de10daf3909344ccefee282c3fdd5cbc6c00394130eb945b309c",
+    "program_sha256": "b297e9698b30341b2a3466587b8fd29287ce0502a1d72942e52fb2277d423363"
+  },
+  {
+    "book": "RWC",
+    "chapter": 8,
+    "question": "Can a part–whole analogy be computed from typed names alone?",
+    "source_location": "Chapter 8, pp. 133–135 and §§8.6–8.8; foot–leg and hand–arm illustration",
+    "account": "The source’s foot:leg :: hand:arm illustration depends on a part–whole relationship. A liver:stomach completion does not preserve that relation. The attempted DSL stores part and whole in named record fields. It exposes how that storage lacks a checked anatomical relation or an analogy-mapping operation.",
+    "requirements": [
+      {
+        "meaning": "Retain objects in distinguishable source/target role positions",
+        "verdict": "partially represented",
+        "mapping": "Record fields named part and whole",
+        "gap": "Names do not assert or validate a part–whole relation",
+        "id": "RWC-08.R1"
+      },
+      {
+        "meaning": "Search and verify a relation-preserving analogy",
+        "verdict": "not represented",
+        "mapping": "analogize unsupported",
+        "gap": "No structural mapping, projection, salience selection or domain correspondence",
+        "id": "RWC-08.R2"
+      }
+    ],
+    "prediction": "Does unequal object identity make foot-to-hand an invalid analogy?",
+    "walk": "No. object-equality is false because hand and foot differ. Analogy instead asks whether the relationship to leg/arm is preserved. That relationship is not implemented by naming record fields.",
+    "feedback": "The nonsensical hand–stomach candidate is still accepted as a record. It remains distinct data, but the runtime has no part–whole contract to reject it or compare analogical quality.",
+    "baseline": "A relation graph with typed roles and a mapping preserving edges is the simplest adequate baseline. Scalar equality and proximity cannot replace it.",
+    "review": "The objects and intended role labels survive, while the source’s decisive relational meaning is lost. This attempted program is rejected as a complete analogy representation despite successful parsing. General relation semantics are required before an analogy solver.",
+    "families": [
+      "C09"
+    ],
+    "kind": "book-example-fragment",
+    "trace_query": null,
+    "title": "Analogies",
+    "book_title": "Reasoning with Concepts",
+    "edition": "2026",
+    "id": "RWC-08",
+    "notebook": "reasoning-with-concepts/08_analogies.ipynb",
+    "source": "learning/reference/Reasoning with Concepts/c005800_9780262053419.pdf",
+    "source_sha256": "b25db65a01b3ae549c36bfd53a61172d788da8f3b91e48de0fc9a6b9c3f7b0bc",
+    "program_sha256": "6e57c594bc7d55e886d4535cf3ed75e0ba296c805cfe5942b1b4e867442b8a3f"
+  },
+  {
+    "book": "RWC",
+    "chapter": 9,
+    "question": "Can correlated properties become a coherence model merely by sharing a domain?",
+    "source_location": "Chapter 9, §§9.2–9.3, strawberry example pp. 163–166; conclusion pp. 175–176",
+    "account": "The strawberry example interprets correlated color, taste, and size through principal components. This control uses three authored paired points (1,1), (2,2), (3,3) to expose the covariance requirement. They are not recovered strawberry observations. Grouping coordinates or computing distance does not estimate covariance or establish a ripeness cause.",
+    "requirements": [
+      {
+        "meaning": "Preserve paired qualities and their interpretation",
+        "verdict": "represented",
+        "mapping": "Three joint states, attributed views",
+        "gap": "The grouping is authored, not inferred integrality",
+        "id": "RWC-09.R1"
+      },
+      {
+        "meaning": "Estimate covariance, principal components and conceptual coherence",
+        "verdict": "not represented",
+        "mapping": "covariance/coherence unsupported",
+        "gap": "No dataset, centering/scale convention, eigenstructure or learned transform",
+        "id": "RWC-09.R2"
+      },
+      {
+        "meaning": "Treat all proposed coherence consequences as established",
+        "verdict": "source unresolved",
+        "mapping": "Prior review records centering and stronger-claim concerns",
+        "gap": "Formula and causal interpretation need separate scrutiny",
+        "id": "RWC-09.R3"
+      }
+    ],
+    "prediction": "Has the domain declaration learned that color and taste covary?",
+    "walk": "No. It validates the stipulated coordinate meanings and groups each point. The external reference below computes a centered covariance matrix; the DSL cannot perform that operation.",
+    "feedback": "The last point changes, so a covariance estimator should change its result. The DSL still reports unsupported; the independently shown source-control calculation is not a hidden completion of that query.",
+    "baseline": "A dataset plus explicit centering, scaling, covariance and PCA operations is adequate. A domain declaration alone does not represent a statistical model.",
+    "review": "Coordinate storage works, but the chapter’s principal-component account does not. The covariance baseline is an authored mathematical control with stated conventions and no claim of causation. Existing concerns about the theory’s stronger claims remain unresolved.",
+    "families": [
+      "C02",
+      "C10"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Coherence",
+    "book_title": "Reasoning with Concepts",
+    "edition": "2026",
+    "id": "RWC-09",
+    "notebook": "reasoning-with-concepts/09_coherence.ipynb",
+    "source": "learning/reference/Reasoning with Concepts/c006800_9780262053419.pdf",
+    "source_sha256": "f583319b40e6e18a4f36ff5c48c2ba367998fff24f654b3e2601ccee807b3dd2",
+    "program_sha256": "d3acaf31e702c3dcffe2ddfd60c3a6c4668871fdc62381873978bfb9670afa13"
+  },
+  {
+    "book": "RWC",
+    "chapter": 10,
+    "question": "Can a category persist through surface variation without asserting a hidden essence as fact?",
+    "source_location": "Chapter 10, §§10.2–10.7, especially pp. 178–180 and 191–192",
+    "account": "Psychological essentialism concerns an agent treating a kind as having an underlying nature despite surface changes. The book proposes a latent-component account. This authored control preserves a dog attribution when appearance is atypical. It cannot represent the agent’s belief in an essence or infer a causal mechanism from that attribution.",
+    "requirements": [
+      {
+        "meaning": "Separate kind attribution from an atypical surface property",
+        "verdict": "represented",
+        "mapping": "is-a survives; expectation defeated",
+        "gap": "Attribution is supplied, not an inferred biological identity",
+        "id": "RWC-10.R1"
+      },
+      {
+        "meaning": "Represent perceived essence, latent structure and causal claims distinctly",
+        "verdict": "not represented",
+        "mapping": "essence unsupported",
+        "gap": "No essence placeholder belief, latent component or causal model",
+        "id": "RWC-10.R2"
+      }
+    ],
+    "prediction": "Does an unusual coat remove the dog attribution or establish a hidden cause?",
+    "walk": "Neither. The attribution remains and the ordinary-appearance expectation is defeated. There is no derivation of biological identity or latent structure.",
+    "feedback": "Without the source attribution, is-a can no longer establish dog membership from appearance alone. A category label was carrying knowledge, not reporting a discovered essence.",
+    "baseline": "A kind attribution with separately scoped agent beliefs and observed properties is adequate for the psychological claim. A latent statistical model is another distinct object.",
+    "review": "The surface/identity distinction is supported narrowly. The explanation of essentialist cognition and proposed principal components are missing. Replacing an essence with a named category would lose the central claim, so this notebook records a fragment rather than full chapter coverage.",
+    "families": [
+      "C03",
+      "C10"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Essences",
+    "book_title": "Reasoning with Concepts",
+    "edition": "2026",
+    "id": "RWC-10",
+    "notebook": "reasoning-with-concepts/10_essences.ipynb",
+    "source": "learning/reference/Reasoning with Concepts/c007400_9780262053419.pdf",
+    "source_sha256": "4596a65d585b35c6b3de65cbabacd656c9f4b851383efb17a773f2c06425db3e",
+    "program_sha256": "9705c98cecedfac001531405d21bb12fad765489102a53c6560313d75f314e09"
+  },
+  {
+    "book": "RWC",
+    "chapter": 11,
+    "question": "Does reusing one representation across operations demonstrate a unified reasoning system?",
+    "source_location": "Chapter 11, §§11.1–11.2, pp. 193–198",
+    "account": "The conclusion proposes common conceptual resources for multiple kinds of reasoning, while leaving implementations and empirical comparison open. This control uses one concept space for membership, a default, and a failed analogy request. It tests compositional reuse without treating shared data as evidence that every reasoning operation exists.",
+    "requirements": [
+      {
+        "meaning": "Reuse interpreted concepts and observations across compatible operations",
+        "verdict": "represented",
+        "mapping": "assess / is-a / expect share one description",
+        "gap": "These operations answer distinct questions",
+        "id": "RWC-11.R1"
+      },
+      {
+        "meaning": "Unify induction, analogy, generics, coherence and learning computationally",
+        "verdict": "not represented",
+        "mapping": "analogize/learn unsupported; earlier chapter gaps remain",
+        "gap": "Shared storage is not shared complete inference semantics",
+        "id": "RWC-11.R2"
+      },
+      {
+        "meaning": "Validate explanatory or predictive superiority to other models",
+        "verdict": "not represented",
+        "mapping": "No comparative empirical experiment",
+        "gap": "Runtime conformance and human prediction are different evidence",
+        "id": "RWC-11.R3"
+      }
+    ],
+    "prediction": "Does three successful queries mean the whole theoretical framework is implemented?",
+    "walk": "No. Membership, attribution and expectation are distinct supported operations; analogy and learning remain unsupported. The result says nothing about predictive superiority to Bayesian or neural alternatives.",
+    "feedback": "The property assessment changes and the default is defeated, while the attributed apple category remains. Explain why those results should disagree without being inconsistent.",
+    "baseline": "A typed shared description with independent, warranted functions is an adequate baseline. More functions need their own meanings, applicability and evidence.",
+    "review": "The reusable representation is a real strength, but this control confirms the book’s main implementation pressure rather than closing it. The existing DSL lacks several central operations and no human prediction experiment was run. Shared syntax alone is insufficient for the claimed unification.",
+    "families": [
+      "C01",
+      "C04",
+      "C06",
+      "C08",
+      "C09",
+      "C10"
+    ],
+    "kind": "theoretical-control",
+    "trace_query": null,
+    "title": "Conclusion",
+    "book_title": "Reasoning with Concepts",
+    "edition": "2026",
+    "id": "RWC-11",
+    "notebook": "reasoning-with-concepts/11_conclusion.ipynb",
+    "source": "learning/reference/Reasoning with Concepts/c008200_9780262053419.pdf",
+    "source_sha256": "b0a7cae89f7f39aba5a4ab8c3015da23a6be4d65a3810aca0934e9096cac45b0",
+    "program_sha256": "7126d6b5fc295ce6c3184aafe653a49d46eca456cbf3b12bc078597f60a2ef73"
+  }
+]

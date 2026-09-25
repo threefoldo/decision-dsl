@@ -1,0 +1,73 @@
+{
+ "record": "TD-P443",
+ "base": [
+  {
+   "query": "one-at-a-time-variety",
+   "status": "ok",
+   "value": {
+    "interpretation": "children",
+    "provenance": [],
+    "role": "difference",
+    "unit": "child",
+    "value": 12
+   },
+   "reason": false
+  },
+  {
+   "query": "together-variety-share",
+   "status": "ok",
+   "value": 1,
+   "reason": false
+  },
+  {
+   "query": "one-at-a-time-same-share",
+   "status": "ok",
+   "value": 0.52,
+   "reason": false
+  },
+  {
+   "query": "variety-comparison",
+   "status": "invalid",
+   "value": false,
+   "reason": "Expected quantity, received difference."
+  }
+ ],
+ "probes": [
+  {
+   "id": "x1",
+   "change": "Sequential same-bar count becomes 0 of 25.",
+   "results": [
+    {
+     "query": "one-at-a-time-variety",
+     "status": "ok",
+     "value": {
+      "interpretation": "children",
+      "provenance": [],
+      "role": "difference",
+      "unit": "child",
+      "value": 25
+     },
+     "reason": false
+    },
+    {
+     "query": "together-variety-share",
+     "status": "ok",
+     "value": 1,
+     "reason": false
+    },
+    {
+     "query": "one-at-a-time-same-share",
+     "status": "ok",
+     "value": 0,
+     "reason": false
+    },
+    {
+     "query": "variety-comparison",
+     "status": "invalid",
+     "value": false,
+     "reason": "Expected quantity, received difference."
+    }
+   ]
+  }
+ ]
+}

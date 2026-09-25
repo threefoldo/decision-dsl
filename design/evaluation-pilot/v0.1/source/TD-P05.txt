@@ -1,0 +1,185 @@
+MENTAL MODELS                                                                       87
+
+      Some B are A.
+      All B are C.
+
+many subjects say, “No valid conclusion,” even though “Some B are A” means the
+same as “Some A are B.” Those subjects who are correct in the second form are
+also more likely to state the conclusion as “Some C are A,” possibly because they
+have switched around the “arrows” in their mental model of the second premise. The
+figure seems to affect both the difficulty of the problem and the way in which the
+conclusion is expressed.
+     Ability to solve categorical syllogisms is affected both by the tendency to con-
+sider alternative models and by the figural effect. Subjects who have the greatest
+difficulty are often unable to put together even a single model, especially when the
+premises are not in the most convenient order (that is, A–B, B–C). These subjects
+find the problem particularly hard when one of the premises must be turned around.
+Other subjects do not find the problem hard when only a single model must be con-
+sidered, almost regardless of the figure, but do have trouble with multiple-model
+problems.
+     Galotti, Baron, and Sabini (1986) found support for this analysis. Subjects were
+selected according to their scores on a test of syllogistic reasoning. Subjects were
+asked to give an initial answer under time pressure, and a final answer without pres-
+sure. It was thought that the initial answer might be based on a single model of
+both premises, and that the final answer in good reasoners (high scorers) would re-
+sult from consideration of alternative models inconsistent with the initial conclusion.
+Good reasoners were in fact more likely to correct answers that were initially in-
+correct, especially on problems in which “nothing follows,” which always involved
+more than a single model. Good reasoners also took about twice as much time as
+poor reasoners between initial and final answers. (The two groups were about equal
+in the time spent on initial answers.) Apparently, those who were good at the task
+were more thorough in their search, and possibly more self-critical as well. They
+seemed (in think-aloud tasks) to search for models that were inconsistent with their
+initial conclusion.
+     The mental-model approach can be extended to both predicate logic and propo-
+sitional logic. Consider the following examples of predicate logic:
+     1.   None of the As is in the same place as any of the Bs.
+          All of the Bs are in the same place as all of the Cs.
+     2.   None of the As is in the same place as any of the Bs.
+          All of the Bs are in the same place as some of the Cs.
+Problem 1 easily leads to the conclusion “None of the As is in the same place as any
+of the Cs.” A single model is required for this: AAA / BBBCCC. (The slash separates
+the different places.) If a single model of the second problem is constructed, an
+incorrect conclusion might be drawn. Specifically, the model AAA / BBBCC / CC
+might yield the conclusion “None of the As is in the same place as any of the Cs.” The
+correct answer requires consideration of a second model, AAACC / BBBCC. The
+88                                                                                                LOGIC
+
+answer is, “None of the As is in the same place as some of the Cs.” Johnson-Laird,
+Byrne, and Tabossi (1989) found that subjects made more errors on predicate-logic
+problems requiring two models than on those requiring one model.
+   Propositional logic can also be analyzed with models (Johnson-Laird, Byrne, and
+Schaeken, 1992). Consider the following premises:
+
+        June is in Wales, or Charles is in Scotland, but not both.
+        Charles is in Scotland, or Kate is in Ireland, but not both.
+
+Each premise requires two models, but when the premises are combined only two
+models remain, one corresponding to “June is in Wales, and Kate is in Ireland,” the
+other to “Charles is in Scotland.” So the conclusion is “June is in Wales, and Kate
+is in Ireland, or Charles is in Scotland, but not both.” If the premises are changed so
+that “but not both” is changed to “or both,” then each premise has three models, and
+many more models are required for a conclusion.3 In general, problems that require
+more models are more difficult.
+
+
+Logical errors in hypothesis testing
+The four-card problem
+Suppose you are given the following four cards. You are told that each card has a
+letter on one side and a number on the other. Thus, the first two cards have numbers
+on the other side, and the last two have letters.
+
+
+               A                    K                    4                   7
+
+You are given the following rule, which may or may not be true of all four cards:
+
+   If a card has a vowel on one side, then it has an even number on the other side.
+
+Your task is “to name those cards, and only those cards, that need to be turned over
+in order to determine whether the rule is true or false” (Wason, 1968a). Think about
+this before going on.
+    Most subjects give as their answer A only, or A and 4. A few answer A, 4, and
+7. Very few answer A and 7. Can you discover the right answer on your own? Try
+it before reading on. Here is a hint: One set of subgoals is to find out whether each
+card is needed. How would you determine whether each card is needed?
+    You might think of the following idea: Imagine each possible result you could
+find by turning over each of the cards, and ask yourself whether the rule could be
+true if the result were found. For the first two cards you would ask, “Could the rule
+    3 A correct conclusion is that any two of the three statements (one about each person) could be true, or
+
+all three, or Charles could be in Wales.
+LOGICAL ERRORS IN HYPOTHESIS TESTING                                                     89
+
+be true if the number on the other side were even? If it were odd?” For the last two
+cards you would ask, “Could the rule be true if the letter on the other side were a
+vowel? What if it were a consonant?” If the rule could be true no matter what is on
+the other side, you do not need to turn over the card.
+     If you try this approach, you will find that you do need to turn over the A card,
+because if there is an odd number on the other side, the rule is false. You do not
+need to turn over the K. One surprise (for some) is that you do not need to turn over
+the 4. Whether the letter on the other side is a vowel or a consonant, the rule could
+still be true. (The rule does not say anything about what should happen when there
+is a consonant.) A second surprise (for some) is that you do need to turn over the 7.
+There could be a vowel on the other side, and then the rule would be false.
+     What has interested psychologists about this problem is that it seems easy, but it
+is actually hard. Subjects frequently give the wrong answer, while stating (if asked)
+that they are sure they are correct. Why is this problem so hard? What causes the
+errors? A large literature has grown up around this problem, and the results seem to
+illustrate some interesting facts about human thinking.
+
+
+The error as poor thinking
+
+First, some evidence suggests that the error here is in part a failure to search for
+evidence and subgoals — in particular (1) the subgoal of determining the relevance
+of each card; (2) the possibility of determining the relevance of each possible result
+of turning over each card; and (3) the evidence from whether these results could
+affect the truth of the rule. In sum, the error results from insufficient search. This
+hypothesis is supported by the finding that performance improves if subjects are
+asked to consider only the last two cards, the 4 and the 7. They are more likely to
+choose the 7 and less likely to choose the 4. When the task is made more manageable
+by cutting it down, the subjects are perhaps inclined to think more thoroughly about
+the two remaining cards (Johnson-Laird and Wason, 1970).
+     In an extension of this experiment, the same researchers gave subjects the task of
+testing the rule, “All triangles are black.” Each subject was assigned a stack of fifteen
+black shapes and fifteen white shapes. The subject could ask to inspect a black shape
+or a white shape on each trial, for up to thirty trials. After the subject selected a color,
+the experimenter told the subject whether or not it was a triangle. It is apparent here
+that the black shapes are not relevant, just as the 4 is not relevant in the card problem.
+If a black shape is selected, the rule (“All triangles are black”) could be true, whether
+the shape is a triangle or not.
+     All subjects selected all of the white shapes eventually: They realized that these
+shapes were indeed relevant. Also, most of the subjects stopped selecting black
+shapes (which were irrelevant) even before they found a black shape that was not a
+triangle. (A black shape that was not a triangle would make them realize that black
+shapes were irrelevant.) Very likely, the repeated trials gave the subjects a chance to
+think about their strategy, and they realized that black shapes were irrelevant even
+90                                                                                                 LOGIC
+
+before they were forced to this realization. No subject ended up selecting all of the
+black shapes.4
+
+Resistance to instruction
+Although subjects can be helped, there is also considerable evidence of resistance
+to instruction. Possibly this resistance is a result of subjects’ biased commitment to
+their initial answers. They ignore evidence against them because they want them to
+be correct. (A way to test this would be to give the instruction before the subject
+gives any answer; this has apparently not been tried.) For example, Wason (1977)
+reports an experiment in which subjects were faced with clear evidence that they had
+made an error, yet the subjects persisted in holding to their initial answer.
+    In the experiment, each card contained a circle or nothing in the middle, and a
+border or nothing around the edge. The rule to be evaluated was this: “Every card
+with a circle on it has a border around it.” Subjects were shown the following four
+cards:
+      1.     Circle in middle, edge covered up
+      2.     No circle in middle, edge covered up
+      3.     Border around edge, middle covered up
+      4.     No border around edge, middle covered up
+The question is to decide which cards must be uncovered in order to test the rule. The
+right answer here is cards 1 and 4. Card 4 must be looked at because the rule would
+be false if there were a circle. At a critical point in the experiment, the border of card
+4 is uncovered, and the subject sees that the card has a circle in the middle. Here
+is an example of what one subject, an undergraduate taking advanced mathematics,
+who had chosen cards 1 and 3, said to the experimenter about her choice:
+
+        Experimenter: Can you say anything about the truth or falsity of the rule
+            from this card [card 4, with the cover removed, revealing a circle]?
+        Subject: It tells me [the rule] is false.
+        E: Are you still happy about the choice of cards you needed to see?
+        S: Yes.
+        E: Well, you just said this one makes it false.
+        S: Well, it hasn’t got a . . . border on it, so it doesn’t matter.
+
+Several other subjects continued to deny that card 4 was relevant, even after they had
+admitted that it actually proved the rule false when it was uncovered. Apparently
+    4 An alternative account of the effect of cutting down the problem to two kinds of cards and of spreading
+
+it out over several trials is that these changes decrease the load on working memory. The problem as
+originally presented may simply be too complex to be thought about all at once. An argument against this
+account is that there is nothing to stop subjects from trying to overcome such memory limits by doing
+for themselves what the experimenters do for them, that is, thinking about cards one by one. In general,
+the limits imposed by working memory can be overcome by the use of more time-consuming strategies.
+Therefore, although performance might improve if working memory were larger, it might also improve if
+subjects simply thought more.
+

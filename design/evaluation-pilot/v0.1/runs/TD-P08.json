@@ -1,0 +1,401 @@
+{
+ "record": "TD-P08",
+ "base": [
+  {
+   "query": "t72-share-negative",
+   "status": "ok",
+   "value": 0.5,
+   "reason": false
+  },
+  {
+   "query": "t72-action-after-negative",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [
+     {
+      "expected": "greater",
+      "judgment": "greater",
+      "rule": "more-likely",
+      "status": "ok"
+     }
+    ],
+    "decision": "t72-after-negative-result",
+    "meaning": [
+     "option",
+     "give",
+     [
+      "answer",
+      [
+       "interpreted",
+       {
+        "interpretation": "action",
+        "provenance": [],
+        "role": "value",
+        "unit": false,
+        "value": "treat"
+       }
+      ]
+     ]
+    ],
+    "occurred": false,
+    "option": "give",
+    "policy": {
+     "source": "Baron p.179: equal error harms; treat the more likely state",
+     "status": "reported"
+    },
+    "reason": false,
+    "status": "resolved"
+   },
+   "reason": false
+  },
+  {
+   "query": "t72-expected-with-test",
+   "status": "ok",
+   "value": {
+    "interpretation": "correct",
+    "provenance": [],
+    "role": "point",
+    "unit": "util",
+    "value": 0.8
+   },
+   "reason": false
+  },
+  {
+   "query": "t72-test-value",
+   "status": "ok",
+   "value": {
+    "interpretation": "correct",
+    "provenance": [],
+    "role": "difference",
+    "unit": "util",
+    "value": 0
+   },
+   "reason": false
+  },
+  {
+   "query": "t73-action-after-negative",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [
+     {
+      "expected": "greater",
+      "judgment": "less",
+      "rule": "more-likely",
+      "status": "ok"
+     }
+    ],
+    "decision": "t73-after-negative-result",
+    "meaning": [
+     "option",
+     "skip",
+     [
+      "answer",
+      [
+       "interpreted",
+       {
+        "interpretation": "action",
+        "provenance": [],
+        "role": "value",
+        "unit": false,
+        "value": "withhold"
+       }
+      ]
+     ]
+    ],
+    "occurred": false,
+    "option": "skip",
+    "policy": {
+     "source": "Baron p.179: equal error harms; treat the more likely state",
+     "status": "reported"
+    },
+    "reason": false,
+    "status": "resolved"
+   },
+   "reason": false
+  },
+  {
+   "query": "t73-expected-with-test",
+   "status": "ok",
+   "value": {
+    "interpretation": "correct",
+    "provenance": [],
+    "role": "point",
+    "unit": "util",
+    "value": 0.8
+   },
+   "reason": false
+  },
+  {
+   "query": "t73-test-value",
+   "status": "ok",
+   "value": {
+    "interpretation": "correct",
+    "provenance": [],
+    "role": "difference",
+    "unit": "util",
+    "value": 0.1
+   },
+   "reason": false
+  }
+ ],
+ "probes": [
+  {
+   "id": "x1",
+   "change": "Table 7.2's negative row becomes 20 umphitis / 30 none, so after a negative result the chance of umphitis is .4.",
+   "results": [
+    {
+     "query": "t72-share-negative",
+     "status": "ok",
+     "value": 0.5,
+     "reason": false
+    },
+    {
+     "query": "t72-action-after-negative",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": "greater",
+        "judgment": "less",
+        "rule": "more-likely",
+        "status": "ok"
+       }
+      ],
+      "decision": "t72-after-negative-result",
+      "meaning": [
+       "option",
+       "skip",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "action",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "withhold"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "skip",
+      "policy": {
+       "source": "Baron p.179: equal error harms; treat the more likely state",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "t72-expected-with-test",
+     "status": "ok",
+     "value": {
+      "interpretation": "correct",
+      "provenance": [],
+      "role": "point",
+      "unit": "util",
+      "value": 0.8
+     },
+     "reason": false
+    },
+    {
+     "query": "t72-test-value",
+     "status": "ok",
+     "value": {
+      "interpretation": "correct",
+      "provenance": [],
+      "role": "difference",
+      "unit": "util",
+      "value": 0
+     },
+     "reason": false
+    },
+    {
+     "query": "t73-action-after-negative",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": "greater",
+        "judgment": "less",
+        "rule": "more-likely",
+        "status": "ok"
+       }
+      ],
+      "decision": "t73-after-negative-result",
+      "meaning": [
+       "option",
+       "skip",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "action",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "withhold"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "skip",
+      "policy": {
+       "source": "Baron p.179: equal error harms; treat the more likely state",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "t73-expected-with-test",
+     "status": "ok",
+     "value": {
+      "interpretation": "correct",
+      "provenance": [],
+      "role": "point",
+      "unit": "util",
+      "value": 0.8
+     },
+     "reason": false
+    },
+    {
+     "query": "t73-test-value",
+     "status": "ok",
+     "value": {
+      "interpretation": "correct",
+      "provenance": [],
+      "role": "difference",
+      "unit": "util",
+      "value": 0.1
+     },
+     "reason": false
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "change": "Delete the treatment threshold (premise p2).",
+   "results": [
+    {
+     "query": "t72-share-negative",
+     "status": "ok",
+     "value": 0.5,
+     "reason": false
+    },
+    {
+     "query": "t72-action-after-negative",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": "greater",
+        "judgment": false,
+        "rule": "more-likely",
+        "status": "unknown"
+       }
+      ],
+      "decision": "t72-after-negative-result",
+      "meaning": false,
+      "occurred": false,
+      "option": false,
+      "policy": {
+       "source": "Baron p.179: equal error harms; treat the more likely state",
+       "status": "reported"
+      },
+      "reason": "An earlier guard is unresolved; later rules and otherwise are not selected.",
+      "status": "unresolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "t72-expected-with-test",
+     "status": "ok",
+     "value": {
+      "interpretation": "correct",
+      "provenance": [],
+      "role": "point",
+      "unit": "util",
+      "value": 0.8
+     },
+     "reason": false
+    },
+    {
+     "query": "t72-test-value",
+     "status": "ok",
+     "value": {
+      "interpretation": "correct",
+      "provenance": [],
+      "role": "difference",
+      "unit": "util",
+      "value": 0
+     },
+     "reason": false
+    },
+    {
+     "query": "t73-action-after-negative",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": "greater",
+        "judgment": false,
+        "rule": "more-likely",
+        "status": "unknown"
+       }
+      ],
+      "decision": "t73-after-negative-result",
+      "meaning": false,
+      "occurred": false,
+      "option": false,
+      "policy": {
+       "source": "Baron p.179: equal error harms; treat the more likely state",
+       "status": "reported"
+      },
+      "reason": "An earlier guard is unresolved; later rules and otherwise are not selected.",
+      "status": "unresolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "t73-expected-with-test",
+     "status": "ok",
+     "value": {
+      "interpretation": "correct",
+      "provenance": [],
+      "role": "point",
+      "unit": "util",
+      "value": 0.8
+     },
+     "reason": false
+    },
+    {
+     "query": "t73-test-value",
+     "status": "ok",
+     "value": {
+      "interpretation": "correct",
+      "provenance": [],
+      "role": "difference",
+      "unit": "util",
+      "value": 0.1
+     },
+     "reason": false
+    }
+   ]
+  }
+ ]
+}

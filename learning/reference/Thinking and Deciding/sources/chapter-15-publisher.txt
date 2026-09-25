@@ -1,0 +1,6 @@
+URL: https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/decision-analysis-and-values/B376C934E4245FFF074F1362C42841F4
+Retrieved: 2026-09-22
+Chapter 15: Decision analysis and values
+pp. 339-358
+
+A promising approach to the problem of measuring utility and making difficult decisions is that of multiattribute utility theory (MAUT). The idea is to separate utility into attributes. Ideally, each attribute should correspond to a goal or value that is separate from those corresponding to the other attributes. This approach allows us to consider all relevant goals in the same way.

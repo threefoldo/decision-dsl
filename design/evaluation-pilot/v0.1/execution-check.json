@@ -1,0 +1,56 @@
+{
+  "step": "5 — execution checked against requirements.json expected_results, using runs/*.json",
+  "judge": "Claude (same author as requirements and programs)",
+  "rule": "A result passes only if (a) the program produces it and (b) it changes or disappears when a premise it depends on is changed or deleted. Produced but unaffected by its premises = copied. Not producible in the frozen language = language gap.",
+  "categories": ["derived", "copied", "not produced — language gap", "not produced — represented only as text", "not applicable (source supplies no computation)"],
+  "records": {
+    "TD-P195": {
+      "r1 smear is better": {"verdict": "not produced — language gap", "evidence": "chosen-test is invalid: the complement 1 − .9 is typed as a difference and cannot be compared with a stated proportion. Probe w1 reaches 'smear' only by comparing the stored P(positive smear | Chamber) = .1, a premise the source's reasoning does not use."},
+      "r2 source reason (10% vs 20%)": {"verdict": "not produced — language gap", "evidence": "The 10% is computed (gap = 0.1) but cannot enter the comparison."},
+      "r3 accuracy .90 vs .88": {"verdict": "not produced — language gap", "evidence": "condition is unsupported; the language has no multiplication or conditioning of a prior by test rates."},
+      "probes": "x1 (delete smear rates) blocks every result as required. x2 (tetherscopy .05) cannot be judged: comparison invalid in both runs."
+    },
+    "TD-P08": {
+      "r1 Table 7.2 test value 0": {"verdict": "copied", "evidence": "Output 0 matches. But probe x1 changed the post-negative probability to .4: the action flipped to withhold, yet the test value stayed 0 (should become .1). Probe x2 deleted the threshold: both actions became unknown, yet the test values 0 and .1 survived. The branch correct-rates are typed-in numbers that do not depend on the branch action."},
+      "r2 Table 7.3 test value .1": {"verdict": "copied", "evidence": "Same as r1: .1 survives deletion of the threshold that determines the branch action."},
+      "branch actions (treat / withhold after a negative result)": {"verdict": "derived", "evidence": "Threshold comparison selects treat (.6) and withhold (.4); x1 flips it; x2 makes it unknown."},
+      "r3 general rule": {"verdict": "not produced — represented only as text", "evidence": "Only in the policy basis strings."}
+    },
+    "TD-P05": {
+      "r1 turn A and 7": {"verdict": "derived", "evidence": "Each card's decision evaluates whether some hidden face could violate the rule. x2 (card 7 face unknown) makes card 7 unresolved."},
+      "r2 rule truth unknown": {"verdict": "derived", "evidence": "The hidden-face decision has an unknown policy and no observation is invented."},
+      "note": "The rule is written out separately for each card (8 copies). Probe x1 changed one copy and nothing else changed: the rule is not one shared object, so changing it means editing every copy."
+    },
+    "TD-P453": {
+      "r1 best guess → A (5 vs 4)": {"verdict": "derived", "evidence": "x1 (B best guess 12) flips the choice to B."},
+      "r2 upper bound → B (8 vs 5)": {"verdict": "derived", "evidence": "x2 (upper bound unknown) blocks the choice."},
+      "r3 upper-bound policy loses one expected death per year": {"verdict": "derived", "evidence": "difference 5 − 4 = 1."},
+      "r4 depends on unbiased best guesses; untested": {"verdict": "not produced — represented only as text", "evidence": "Only in the policy basis string; no construct marks the rule as conditional on an assumption."}
+    },
+    "TD-P465": {
+      "r1 cheaper policy leaves $2 more in both states": {"verdict": "derived", "evidence": "190 vs 188 if damaged, −10 vs −12 if intact; dominance true; x1 (premium $8) flips dominance and choice."},
+      "r2 most subjects insured the loved vase": {"verdict": "not produced — language gap", "evidence": "selected and prefer accept only a person; a group's reported choice cannot be stated. Removed from the program."},
+      "r3 consolation explanation": {"verdict": "not produced — language gap", "evidence": "No construct for an attributed explanation of a group's choice."}
+    },
+    "TD-P12": {
+      "r1 each point worth .01D anywhere": {"verdict": "derived (partly)", "evidence": "The steps 20→19 and 1→0 compare equal, but the multiplication by D cannot be written; only equal step sizes are derived, not equal expected benefit."},
+      "r2 stop when marginal cost exceeds marginal benefit": {"verdict": "derived", "evidence": "x1 supplies values and the rule selects stop."},
+      "r3 no stopping point without D and costs": {"verdict": "derived", "evidence": "Unknown values stop resolution as unresolved."}
+    },
+    "TD-P327": {
+      "r1 redirected funds save 6,000 lives": {"verdict": "derived", "evidence": "ratio gives 6000; x2 ($6,000 per life) gives 1000. The result is a bare number, not a count of lives."},
+      "r2 if redirection is impossible, spending on one life is not necessarily wrong": {"verdict": "changed meaning", "evidence": "A known policy must end in an otherwise choice, so the program returns 'heroic-procedure' as the resolution. The source only says it is not necessarily wrong; it does not choose it."}
+    },
+    "TD-P443": {
+      "r3 13/13 together vs 13/25 same one at a time": {"verdict": "derived (partly)", "evidence": "Shares 1 and .52 computed; x1 changes them. The comparison of variety counts is invalid: 25 − 13 = 12 is typed as a difference and cannot be compared with the count 13."},
+      "r1, r2 dinner and coupon findings": {"verdict": "not produced — not represented", "evidence": "Program covers only the candy study."}
+    },
+    "RWC-P45": {
+      "r1 P(feminist teller) ≤ P(teller)": {"verdict": "derived (partly)", "evidence": "Region inclusion is computed (subset; x1 breaks it). The probability order itself is unsupported on regions."},
+      "r2 completion explanation": {"verdict": "derived", "evidence": "The authors' expectation fires from Linda's activism; x2 (activism unknown) makes it unknown. It is labeled hypothetical and non-causal."}
+    },
+    "TD-P03": {"r1 no choice": {"verdict": "not applicable (source supplies no computation)", "evidence": "Policy unknown; resolution returns no option, as required."}},
+    "TD-P441": {"r1 qualitative account": {"verdict": "not applicable (source supplies no computation)", "evidence": "Representation only; the rule itself ('at most three beers') cannot be written: plan has no expressible content."}},
+    "DQ-P01": {"r1–r3 frame, deferral, no choice": {"verdict": "not applicable (source supplies no computation)", "evidence": "Resolutions are unknown as required. The joint decision had to be written as two individual selections because a group cannot select."}}
+  }
+}

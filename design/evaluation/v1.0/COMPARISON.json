@@ -1,0 +1,78 @@
+{
+  "protocol_version": "1.0",
+  "status": "specified_not_run",
+  "set_role": "development_diagnostic_not_confirmatory",
+  "pilot_ids": [
+    "TD-P195",
+    "DQ-P01",
+    "TD-P05",
+    "TD-P03",
+    "TD-P08",
+    "RWC-P34",
+    "TD-P465",
+    "TD-P453",
+    "TD-P441",
+    "RWC-P45"
+  ],
+  "comparison_ids": [
+    "TD-P195",
+    "DQ-P01",
+    "TD-P05",
+    "TD-P03",
+    "TD-P08",
+    "RWC-P34",
+    "TD-P465",
+    "TD-P453",
+    "TD-P441",
+    "RWC-P45",
+    "DQ-P40",
+    "TD-P177",
+    "TD-P189",
+    "TD-P196",
+    "TD-P203",
+    "TD-P217",
+    "RWC-P48",
+    "TD-P327",
+    "TD-P443",
+    "TD-P12"
+  ],
+  "conditions": [
+    "faithful_concise_prose",
+    "typed_json_with_same_semantics",
+    "decision_dsl_v0.2"
+  ],
+  "repeats_per_case_condition": 3,
+  "model": null,
+  "model_status": "must_freeze_before_run",
+  "prompt_hashes": null,
+  "seed_or_sampling_settings": null,
+  "token_limits": null,
+  "runtime_and_library_hashes": null,
+  "prerequisites": [
+    "Independently review source-grounded cards for each case; all essential meanings retained across conditions.",
+    "Freeze semantic definitions, authoring effort, model, sampling, prompts, resource limits and case/condition order.",
+    "Run source-blind reconstruction in isolated contexts and retain exact payloads and outputs.",
+    "Double-mark all ten pilot cases and at least the remaining comparison cases needed for independent admission."
+  ],
+  "condition_order": "Counterbalance the six permutations across cases; freeze the assignment before running.",
+  "controls": [
+    "neutral_identifier_renaming",
+    "relevant_premise_change",
+    "necessary_premise_removal",
+    "irrelevant_detail_or_paraphrase",
+    "copied_answer",
+    "wrong_intermediate_value",
+    "always_unknown"
+  ],
+  "measures": [
+    "Essential meaning items preserved/changed/missing; unsupported additions",
+    "Required operation output and dependency correctness",
+    "Explicit unresolved-information handling",
+    "UTF-8 bytes with case-specific and shared definitions accounted separately",
+    "Model token usage under a pinned tokenizer if available",
+    "Authoring and reading/inference cost reported separately"
+  ],
+  "success_policy": "No empirical superiority claim from this preparation release. Report paired case-level outcomes and failures without a coverage threshold invented after measurement. Partial does not pass. A later confirmatory claim needs a preregistered effect, uncertainty method and sample size.",
+  "dsl_acceptance_results": null,
+  "comparison_results": null
+}

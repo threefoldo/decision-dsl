@@ -1,0 +1,21 @@
+{
+  "foundation_version": "1.0",
+  "release_date": "2026-09-22",
+  "status": "adopted",
+  "snapshot": {
+    "path": "FOUNDATION-v1.0.md",
+    "sha256": "fe05b753105585815ea918dc470b7cae5e3455ca93a7b411a3ab468d9af19c4e"
+  },
+  "current_mirror": "FOUNDATION.md",
+  "source_scope": {
+    "version": "local-literature-v1",
+    "path": "learning/reference/LOCAL-LITERATURE-v1.json",
+    "sha256": "35246da99d34805eebfaa91be9977b796e3c3f2d93772fcbb72b5d7803b7c1a3"
+  },
+  "requirement_inventory_status": "Incomplete; no complete frozen acceptance inventory exists.",
+  "dsl_version_context": "decision-v0.2; unchanged, not upgraded or certified by this foundation release.",
+  "historical_evidence_policy": "Preserve original contracts and verdicts; no retrospective v1.0 acceptance claim.",
+  "supporting_documents_policy": "Relative links provide context; only the snapshot and source-scope manifest above are pinned normative release inputs.",
+  "alignment_register": "design/foundation/v1.0/DOCUMENT-ALIGNMENT.json",
+  "verification": "design/foundation/v1.0/VERIFICATION.json"
+}

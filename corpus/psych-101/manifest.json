@@ -1,0 +1,49 @@
+{
+  "download_date": "2026-09-21",
+  "source": "https://huggingface.co/datasets/marcelbinz/Psych-101",
+  "files": [
+    {
+      "split": "train",
+      "path": "raw/train/.gitattributes",
+      "source_url": "https://huggingface.co/datasets/marcelbinz/Psych-101/resolve/611565c66395e2787cd7e3305149bb75dc138024/.gitattributes",
+      "repository": "marcelbinz/Psych-101",
+      "revision": "611565c66395e2787cd7e3305149bb75dc138024",
+      "bytes": 2463,
+      "sha256": "1899e21c91327b956a71b86361c5ea788e3bf745156160f833522ce220f0ea86",
+      "source_sha256": null,
+      "source_git_blob_id": "251d3767cce16fbdc983a8ccd27aa7d80f8f1c08",
+      "verified": true
+    },
+    {
+      "split": "train",
+      "path": "raw/train/README.md",
+      "source_url": "https://huggingface.co/datasets/marcelbinz/Psych-101/resolve/611565c66395e2787cd7e3305149bb75dc138024/README.md",
+      "repository": "marcelbinz/Psych-101",
+      "revision": "611565c66395e2787cd7e3305149bb75dc138024",
+      "bytes": 2743,
+      "sha256": "eca55b69e152bcf5e955df84b38c2ec1421b0a0620743644f758d5f84dd687a0",
+      "source_sha256": null,
+      "source_git_blob_id": "682a51f1e9cfd4dbf9e62c6eb597047c6f49cea7",
+      "verified": true
+    },
+    {
+      "split": "train",
+      "path": "raw/train/prompts_training.jsonl",
+      "source_url": "https://huggingface.co/datasets/marcelbinz/Psych-101/resolve/611565c66395e2787cd7e3305149bb75dc138024/prompts_training.jsonl",
+      "repository": "marcelbinz/Psych-101",
+      "revision": "611565c66395e2787cd7e3305149bb75dc138024",
+      "bytes": 859179475,
+      "sha256": "7a370a94084acd6f73f20d6559214683cfadcab8a1f69e369df285ba75ccef01",
+      "source_sha256": "7a370a94084acd6f73f20d6559214683cfadcab8a1f69e369df285ba75ccef01",
+      "source_git_blob_id": "d22d797057612e3aa9c79efb3d4124237c9ab6f7",
+      "verified": true
+    }
+  ],
+  "test_access": {
+    "status": "not downloaded",
+    "http_status": 403,
+    "reason": "Gated repository; current authentication has no file access.",
+    "url": "https://huggingface.co/datasets/marcelbinz/Psych-101-test",
+    "access_request_submitted": false
+  }
+}

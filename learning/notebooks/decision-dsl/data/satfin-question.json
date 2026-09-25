@@ -1,0 +1,44 @@
+{
+  "question": {
+    "id": "satfin",
+    "text": "We are interested in how people are getting along financially these days. So far as you and your family are concerned, would you say that you are pretty well satisfied with your present financial situation, more or less satisfied, or not satisfied at all?",
+    "codes": [
+      1,
+      2,
+      3
+    ],
+    "labels": [
+      "Pretty well satisfied",
+      "More or less satisfied",
+      "Not satisfied at all"
+    ],
+    "legacy_2024_codebook_page": 237,
+    "source_pdf": "/home/norman/work/paper-copilot/data/persona-questionnaire-v1/reference/surveys/GSS-2021-Codebook.pdf",
+    "source_physical_pages": [
+      233
+    ]
+  },
+  "field_labels": {
+    "age": "Age of respondent",
+    "sex": "Respondents sex",
+    "educ": "Highest year of school completed",
+    "degree": "R's highest degree",
+    "marital": "Marital status",
+    "childs": "Number of children",
+    "wrkstat": "Labor force status",
+    "income16": "Total family income",
+    "region": "Region of interview",
+    "adults": "Household members 18 yrs and older (Household Roster)",
+    "hrs1": "Number of hours worked last week",
+    "hrs2": "Number of hours usually work a week",
+    "joblose": "Is R likely to lose job",
+    "jobfind": "Could R find equally good job",
+    "finalter": "Change in financial situation",
+    "socfrend": "Spend evening with friends",
+    "socrel": "Spend evening with relatives",
+    "babies": "Household members less than 6 yrs old",
+    "preteen": "Household members 6 thru 12 yrs old",
+    "teens": "Household members 13 thru 17 yrs old"
+  },
+  "source": "persona-questionnaire-v1/pilot/reverse-roundtrip-v1/inputs/questions.json and field-policy.json; local snapshot"
+}

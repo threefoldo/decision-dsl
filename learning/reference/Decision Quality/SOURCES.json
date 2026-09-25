@@ -1,0 +1,1448 @@
+{
+  "access_date": "2026-09-22",
+  "book": {
+    "title": "Decision Quality: Value Creation from Better Business Decisions",
+    "authors": [
+      "Carl Spetzler",
+      "Hannah Winter",
+      "Jennifer Meyer"
+    ],
+    "publisher": "Wiley",
+    "year": 2016,
+    "online_publication_date": "2016-03-07",
+    "doi": "10.1002/9781119176657",
+    "print_isbn": "9781119144670",
+    "online_isbn": "9781119176657",
+    "ebook_isbns_in_copyright_page": [
+      "9781119144687",
+      "9781119144694"
+    ],
+    "epub_package_date": "2016-02-15",
+    "epub_date_note": "Package metadata date differs from the recorded Wiley online date of 2016-03-07. Copyright page confirms 2016; no new edition inferred."
+  },
+  "publisher_url": "https://onlinelibrary.wiley.com/doi/book/10.1002/9781119176657",
+  "summary": "CHAPTER-SUMMARIES.md",
+  "coverage": {
+    "numbered_chapters": 16,
+    "full_chapter_texts_available": 16,
+    "summary_status": "All chapters available in the uploaded EPUB. Framework-level review of openings, chapter syntheses where present, and recorded substantive sections; not an exhaustive line-by-line review of all chapters.",
+    "pagination_note": "EPUB is reflowable and has no print page map in toc.ncx. Printed spans retained below come from prior Wiley records; new evidence uses chapter, internal member, section, and anchor."
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "The Power of Decisions",
+      "printed_page_span_wiley_record": [
+        1,
+        10
+      ],
+      "doi": "10.1002/9781119176657.ch01",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch01",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "sources/chapter-01-excerpt.pdf",
+          "printed_pages": "3–10 (chapter text, conclusion, and endnotes)"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_008.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt and listed substantive sections or concluding synthesis; remaining sections available but not claimed exhaustively read.",
+          "opening_excerpt_characters": 1800,
+          "sections_read_or_sampled": [
+            {
+              "title": "Key Points to Remember",
+              "location": "index_split_008.html#filepos78234"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_008.html",
+      "epub_section_index": [
+        {
+          "title": "1: The Power of Decisions",
+          "location": "index_split_008.html"
+        },
+        {
+          "title": "Decision Quality: A Framework for Better Decisions",
+          "location": "index_split_008.html#filepos66526"
+        },
+        {
+          "title": "Decision Skills Can Be Learned",
+          "location": "index_split_008.html#filepos67879"
+        },
+        {
+          "title": "Decisions versus Outcomes",
+          "location": "index_split_008.html#filepos69754"
+        },
+        {
+          "title": "Key Points to Remember",
+          "location": "index_split_008.html#filepos78234"
+        },
+        {
+          "title": "Endnotes",
+          "location": "index_split_008.html#filepos79976"
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "The Requirements for Decision Quality",
+      "printed_page_span_wiley_record": [
+        11,
+        20
+      ],
+      "doi": "10.1002/9781119176657.ch02",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch02",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "sources/audiobook-companion.pdf",
+          "printed_pages": [
+            18
+          ],
+          "access": "selected chapter pages only"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_009.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt and listed substantive sections or concluding synthesis; remaining sections available but not claimed exhaustively read.",
+          "opening_excerpt_characters": 1800,
+          "sections_read_or_sampled": [
+            {
+              "title": "Key Points to Remember",
+              "location": "index_split_009.html#filepos101935"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_009.html",
+      "epub_section_index": [
+        {
+          "title": "2: The Requirements for Decision Quality",
+          "location": "index_split_009.html"
+        },
+        {
+          "title": "The Appropriate Frame",
+          "location": "index_split_009.html#filepos85560"
+        },
+        {
+          "title": "Creative Alternatives",
+          "location": "index_split_009.html#filepos87707"
+        },
+        {
+          "title": "Relevant and Reliable Information",
+          "location": "index_split_009.html#filepos90420"
+        },
+        {
+          "title": "Clear Values and Tradeoffs",
+          "location": "index_split_009.html#filepos92510"
+        },
+        {
+          "title": "Sound Reasoning",
+          "location": "index_split_009.html#filepos94378"
+        },
+        {
+          "title": "Commitment to Action",
+          "location": "index_split_009.html#filepos95828"
+        },
+        {
+          "title": "Judging the Quality of a Decision",
+          "location": "index_split_009.html#filepos97266"
+        },
+        {
+          "title": "Key Points to Remember",
+          "location": "index_split_009.html#filepos101935"
+        },
+        {
+          "title": "Endnotes",
+          "location": "index_split_009.html#filepos103301"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "Getting to Decision Quality",
+      "printed_page_span_wiley_record": [
+        21,
+        34
+      ],
+      "doi": "10.1002/9781119176657.ch03",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch03",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "sources/audiobook-companion.pdf",
+          "printed_pages": [
+            28,
+            29,
+            31
+          ],
+          "access": "selected chapter pages only"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_010.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt, first 4,000 characters of the diagnosis section, and Key Points; remaining chapter available but not claimed exhaustively read.",
+          "opening_excerpt_characters": 1800,
+          "sections_read_or_sampled": [
+            {
+              "title": "Designing the Decision Process through Diagnosis",
+              "location": "index_split_010.html#filepos117995"
+            },
+            {
+              "title": "Key Points to Remember",
+              "location": "index_split_010.html#filepos135431"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_010.html",
+      "epub_section_index": [
+        {
+          "title": "3: Getting to Decision Quality",
+          "location": "index_split_010.html"
+        },
+        {
+          "title": "Declaring the Need for a Decision",
+          "location": "index_split_010.html#filepos107307"
+        },
+        {
+          "title": "Setting the Decision Agenda",
+          "location": "index_split_010.html#filepos110920"
+        },
+        {
+          "title": "Understanding the Destination of Decision Quality",
+          "location": "index_split_010.html#filepos112672"
+        },
+        {
+          "title": "Avoiding Decision Traps and Biases",
+          "location": "index_split_010.html#filepos114498"
+        },
+        {
+          "title": "Designing the Decision Process through Diagnosis",
+          "location": "index_split_010.html#filepos117995"
+        },
+        {
+          "title": "Tailoring to Fit the Decision",
+          "location": "index_split_010.html#filepos131922"
+        },
+        {
+          "title": "Key Points to Remember",
+          "location": "index_split_010.html#filepos135431"
+        },
+        {
+          "title": "Endnotes",
+          "location": "index_split_010.html#filepos137515"
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "The Appropriate Frame",
+      "printed_page_span_wiley_record": [
+        35,
+        50
+      ],
+      "doi": "10.1002/9781119176657.ch04",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch04",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "sources/audiobook-companion.pdf",
+          "printed_pages": [
+            44,
+            45
+          ],
+          "access": "selected chapter pages only"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_012.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt, sampled Key Components discussion, and the listed house, framing, hierarchy, and Key Points sections. Figure 4.2 visually inspected.",
+          "opening_excerpt_characters": 1800,
+          "sections_read_or_sampled": [
+            {
+              "title": "The Key Components of a Frame",
+              "location": "index_split_012.html#filepos145561"
+            },
+            {
+              "title": "An Extended Example: The House Decision",
+              "location": "index_split_012.html#filepos154040"
+            },
+            {
+              "title": "Developing an Appropriate Frame",
+              "location": "index_split_012.html#filepos156970"
+            },
+            {
+              "title": "The Decision Hierarchy: A Tool for Framing",
+              "location": "index_split_012.html#filepos160249"
+            },
+            {
+              "title": "Key Points to Remember",
+              "location": "index_split_012.html#filepos172079"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_012.html",
+      "epub_section_index": [
+        {
+          "title": "4: The Appropriate Frame",
+          "location": "index_split_012.html"
+        },
+        {
+          "title": "A Friday Afternoon Dilemma",
+          "location": "index_split_012.html#filepos142383"
+        },
+        {
+          "title": "The Key Components of a Frame",
+          "location": "index_split_012.html#filepos145561"
+        },
+        {
+          "title": "Framing the Friday Afternoon Dilemma",
+          "location": "index_split_012.html#filepos151746"
+        },
+        {
+          "title": "An Extended Example: The House Decision",
+          "location": "index_split_012.html#filepos154040"
+        },
+        {
+          "title": "Developing an Appropriate Frame",
+          "location": "index_split_012.html#filepos156970"
+        },
+        {
+          "title": "The Decision Hierarchy: A Tool for Framing",
+          "location": "index_split_012.html#filepos160249"
+        },
+        {
+          "title": "Things that Can Go Wrong",
+          "location": "index_split_012.html#filepos165012"
+        },
+        {
+          "title": "Judging the Quality of a Decision Frame",
+          "location": "index_split_012.html#filepos167332"
+        },
+        {
+          "title": "Key Points to Remember",
+          "location": "index_split_012.html#filepos172079"
+        },
+        {
+          "title": "Endnotes",
+          "location": "index_split_012.html#filepos173083"
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "Creative Alternatives",
+      "printed_page_span_wiley_record": [
+        51,
+        64
+      ],
+      "doi": "10.1002/9781119176657.ch05",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch05",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "sources/audiobook-companion.pdf",
+          "printed_pages": [
+            52,
+            57
+          ],
+          "access": "selected chapter pages only"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_013.html",
+          "access": "full chapter",
+          "reading_scope": "Entire opening office-move narrative and the listed sections; figure 5.2 visually inspected. Other chapter sections not claimed exhaustively read.",
+          "opening_excerpt_characters": 1800,
+          "sections_read_or_sampled": [
+            {
+              "title": "Characteristics of Good Alternatives",
+              "location": "index_split_013.html#filepos179498"
+            },
+            {
+              "title": "The Strategy Table: A Tool for Defining Alternatives",
+              "location": "index_split_013.html#filepos186787"
+            },
+            {
+              "title": "Key Points to Remember",
+              "location": "index_split_013.html#filepos204948"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_013.html",
+      "epub_section_index": [
+        {
+          "title": "5: Creative Alternatives",
+          "location": "index_split_013.html"
+        },
+        {
+          "title": "Characteristics of Good Alternatives",
+          "location": "index_split_013.html#filepos179498"
+        },
+        {
+          "title": "The Strategy Table: A Tool for Defining Alternatives",
+          "location": "index_split_013.html#filepos186787"
+        },
+        {
+          "title": "Things That Can Go Wrong",
+          "location": "index_split_013.html#filepos190116"
+        },
+        {
+          "title": "Judging the Quality of Alternatives",
+          "location": "index_split_013.html#filepos195881"
+        },
+        {
+          "title": "Key Points to Remember",
+          "location": "index_split_013.html#filepos204948"
+        },
+        {
+          "title": "Endnotes",
+          "location": "index_split_013.html#filepos206348"
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "Relevant and Reliable Information",
+      "printed_page_span_wiley_record": [
+        65,
+        80
+      ],
+      "doi": "10.1002/9781119176657.ch06",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch06",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "sources/audiobook-companion.pdf",
+          "printed_pages": [
+            69,
+            70,
+            71
+          ],
+          "access": "selected chapter pages only"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_014.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt and listed substantive sections or concluding synthesis; remaining sections available but not claimed exhaustively read.",
+          "opening_excerpt_characters": 1200,
+          "sections_read_or_sampled": [
+            {
+              "title": "An Extended Example: Michael's Job Choice",
+              "location": "index_split_014.html#filepos214468"
+            },
+            {
+              "title": "The Decision Tree: A Tool for Structuring a Decision",
+              "location": "index_split_014.html#filepos216974"
+            },
+            {
+              "title": "What Is Reliable?",
+              "location": "index_split_014.html#filepos224327"
+            },
+            {
+              "title": "Key Points to Remember",
+              "location": "index_split_014.html#filepos242156"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_014.html",
+      "epub_section_index": [
+        {
+          "title": "6: Relevant and Reliable Information",
+          "location": "index_split_014.html"
+        },
+        {
+          "title": "Information from a Decision Perspective",
+          "location": "index_split_014.html#filepos208411"
+        },
+        {
+          "title": "An Extended Example: Michael's Job Choice",
+          "location": "index_split_014.html#filepos214468"
+        },
+        {
+          "title": "Structuring the Relevant Information in a Decision",
+          "location": "index_split_014.html#filepos215941"
+        },
+        {
+          "title": "The Decision Tree: A Tool for Structuring a Decision",
+          "location": "index_split_014.html#filepos216974"
+        },
+        {
+          "title": "What Is Reliable?",
+          "location": "index_split_014.html#filepos224327"
+        },
+        {
+          "title": "Things That Can Go Wrong",
+          "location": "index_split_014.html#filepos231678"
+        },
+        {
+          "title": "Judging the Quality of Information",
+          "location": "index_split_014.html#filepos233753"
+        },
+        {
+          "title": "Key Points to Remember",
+          "location": "index_split_014.html#filepos242156"
+        },
+        {
+          "title": "Endnotes",
+          "location": "index_split_014.html#filepos243901"
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "Clear Values and Tradeoffs",
+      "printed_page_span_wiley_record": [
+        81,
+        92
+      ],
+      "doi": "10.1002/9781119176657.ch07",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch07",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "sources/audiobook-companion.pdf",
+          "printed_pages": [
+            87
+          ],
+          "access": "selected chapter pages only"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_015.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt and listed substantive sections or concluding synthesis; remaining sections available but not claimed exhaustively read.",
+          "opening_excerpt_characters": 1200,
+          "sections_read_or_sampled": [
+            {
+              "title": "Michael's Values and Tradeoffs",
+              "location": "index_split_015.html#filepos249238"
+            },
+            {
+              "title": "Making Tradeoffs in Business Decisions",
+              "location": "index_split_015.html#filepos260361"
+            },
+            {
+              "title": "Key Points to Remember",
+              "location": "index_split_015.html#filepos272396"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_015.html",
+      "epub_section_index": [
+        {
+          "title": "7: Clear Values and Tradeoffs",
+          "location": "index_split_015.html"
+        },
+        {
+          "title": "Values and Tradeoffs for Decisions",
+          "location": "index_split_015.html#filepos246480"
+        },
+        {
+          "title": "Michael's Values and Tradeoffs",
+          "location": "index_split_015.html#filepos249238"
+        },
+        {
+          "title": "Values in a Business Context",
+          "location": "index_split_015.html#filepos255810"
+        },
+        {
+          "title": "Making Tradeoffs in Business Decisions",
+          "location": "index_split_015.html#filepos260361"
+        },
+        {
+          "title": "Things That Can Go Wrong",
+          "location": "index_split_015.html#filepos265038"
+        },
+        {
+          "title": "Judging the Quality of Values",
+          "location": "index_split_015.html#filepos266856"
+        },
+        {
+          "title": "Key Points to Remember",
+          "location": "index_split_015.html#filepos272396"
+        },
+        {
+          "title": "Endnotes",
+          "location": "index_split_015.html#filepos273726"
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "Sound Reasoning",
+      "printed_page_span_wiley_record": [
+        93,
+        110
+      ],
+      "doi": "10.1002/9781119176657.ch08",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch08",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "sources/audiobook-companion.pdf",
+          "printed_pages": [
+            94,
+            95,
+            96,
+            98,
+            100,
+            101,
+            103,
+            108
+          ],
+          "access": "selected chapter pages only"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_016.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt and listed substantive sections or concluding synthesis; remaining sections available but not claimed exhaustively read.",
+          "opening_excerpt_characters": 1200,
+          "sections_read_or_sampled": [
+            {
+              "title": "Reasoning for Michael's Job Decision",
+              "location": "index_split_016.html#filepos277578"
+            },
+            {
+              "title": "Key Points to Remember",
+              "location": "index_split_016.html#filepos312803"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_016.html",
+      "epub_section_index": [
+        {
+          "title": "8: Sound Reasoning",
+          "location": "index_split_016.html"
+        },
+        {
+          "title": "Reasoning for Michael's Job Decision",
+          "location": "index_split_016.html#filepos277578"
+        },
+        {
+          "title": "Reasoning in More Complex Decisions",
+          "location": "index_split_016.html#filepos283983"
+        },
+        {
+          "title": "The Relevance Diagram: A Tool for Structuring Complex Decisions",
+          "location": "index_split_016.html#filepos285190"
+        },
+        {
+          "title": "The Decision Model: A Tool for Analyzing Complex Decisions",
+          "location": "index_split_016.html#filepos287266"
+        },
+        {
+          "title": "The Tornado Diagram: A Tool for Displaying the Relevance of Information",
+          "location": "index_split_016.html#filepos288834"
+        },
+        {
+          "title": "Flying Bars: A Tool for Displaying Overall Uncertainty",
+          "location": "index_split_016.html#filepos297369"
+        },
+        {
+          "title": "Things That Can Go Wrong",
+          "location": "index_split_016.html#filepos298980"
+        },
+        {
+          "title": "When to Get Help with Reasoning",
+          "location": "index_split_016.html#filepos301690"
+        },
+        {
+          "title": "The Power of Iterating from a Simple Start",
+          "location": "index_split_016.html#filepos303201"
+        },
+        {
+          "title": "Judging the Quality of Reasoning",
+          "location": "index_split_016.html#filepos304956"
+        },
+        {
+          "title": "Key Points to Remember",
+          "location": "index_split_016.html#filepos312803"
+        },
+        {
+          "title": "Endnotes",
+          "location": "index_split_016.html#filepos314893"
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "Commitment to Action",
+      "printed_page_span_wiley_record": [
+        111,
+        120
+      ],
+      "doi": "10.1002/9781119176657.ch09",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch09",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_017.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt and listed substantive sections or concluding synthesis; remaining sections available but not claimed exhaustively read.",
+          "opening_excerpt_characters": 1200,
+          "sections_read_or_sampled": [
+            {
+              "title": "Conscious Commitment",
+              "location": "index_split_017.html#filepos328824"
+            },
+            {
+              "title": "Key Points to Remember",
+              "location": "index_split_017.html#filepos338879"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_017.html",
+      "epub_section_index": [
+        {
+          "title": "9: Commitment to Action",
+          "location": "index_split_017.html"
+        },
+        {
+          "title": "Two Mindsets: Decision and Action",
+          "location": "index_split_017.html#filepos318465"
+        },
+        {
+          "title": "Commitment through Participation and Ownership",
+          "location": "index_split_017.html#filepos322740"
+        },
+        {
+          "title": "Conscious Commitment",
+          "location": "index_split_017.html#filepos328824"
+        },
+        {
+          "title": "Things That Can Go Wrong",
+          "location": "index_split_017.html#filepos330066"
+        },
+        {
+          "title": "Judging the Quality of Commitment to Action",
+          "location": "index_split_017.html#filepos333785"
+        },
+        {
+          "title": "Key Points to Remember",
+          "location": "index_split_017.html#filepos338879"
+        }
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "Biases and Traps in Decision Making",
+      "printed_page_span_wiley_record": [
+        121,
+        142
+      ],
+      "doi": "10.1002/9781119176657.ch10",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch10",
+      "full_chapter_available": true,
+      "publisher_summary_read": false,
+      "reading_sources": [
+        {
+          "file": "sources/audiobook-companion.pdf",
+          "printed_pages": [
+            124,
+            125,
+            139
+          ],
+          "access": "selected chapter pages only"
+        },
+        {
+          "url": "https://www.oreilly.com/library/view/decision-quality/9781119144670/c10.xhtml",
+          "access": "licensed opening and section list; full chapter not acquired"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_019.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt and listed substantive sections or concluding synthesis; remaining sections available but not claimed exhaustively read.",
+          "opening_excerpt_characters": 1000,
+          "sections_read_or_sampled": [
+            {
+              "title": "Mechanisms of the Mind",
+              "location": "index_split_019.html#filepos343117"
+            },
+            {
+              "title": "Summing Up",
+              "location": "index_split_019.html#filepos382691"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_019.html",
+      "epub_section_index": [
+        {
+          "title": "10: Biases and Traps in Decision Making",
+          "location": "index_split_019.html"
+        },
+        {
+          "title": "Mechanisms of the Mind",
+          "location": "index_split_019.html#filepos343117"
+        },
+        {
+          "title": "Protection of Mindset",
+          "location": "index_split_019.html#filepos348581"
+        },
+        {
+          "title": "Personality and Habits",
+          "location": "index_split_019.html#filepos354643"
+        },
+        {
+          "title": "Faulty Reasoning",
+          "location": "index_split_019.html#filepos360521"
+        },
+        {
+          "title": "Automatic Associations and Relative Thinking",
+          "location": "index_split_019.html#filepos368282"
+        },
+        {
+          "title": "Social Influences",
+          "location": "index_split_019.html#filepos377729"
+        },
+        {
+          "title": "Summing Up",
+          "location": "index_split_019.html#filepos382691"
+        },
+        {
+          "title": "Endnotes",
+          "location": "index_split_019.html#filepos384540"
+        }
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "Megabiases that Undermine DQ",
+      "printed_page_span_wiley_record": [
+        143,
+        156
+      ],
+      "doi": "10.1002/9781119176657.ch11",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch11",
+      "full_chapter_available": true,
+      "publisher_summary_read": false,
+      "reading_sources": [
+        {
+          "url": "https://www.oreilly.com/library/view/decision-quality/9781119144670/c11.xhtml",
+          "access": "licensed opening and section list; full chapter not acquired"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_020.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt and substantive passages from all five megabias discussions and their remedies, plus the listed general guidelines. A truncated first extraction was supplemented with the agreement-trap section and end of the illusion-of-DQ section.",
+          "opening_excerpt_characters": 1000,
+          "sections_read_or_sampled": [
+            {
+              "title": "DQ and Megabiases",
+              "location": "index_split_020.html#filepos391312"
+            },
+            {
+              "title": "Megabias #1: Narrow Framing",
+              "location": "index_split_020.html#filepos393644"
+            },
+            {
+              "title": "Megabias #2: The Illusion of DQ",
+              "location": "index_split_020.html#filepos400555"
+            },
+            {
+              "title": "Megabias #3: The Agreement Trap",
+              "location": "index_split_020.html#filepos405235"
+            },
+            {
+              "title": "Megabias #4: The Comfort Zone Megabias",
+              "location": "index_split_020.html#filepos408314"
+            },
+            {
+              "title": "Megabias #5: The Advocacy/Approval Myth",
+              "location": "index_split_020.html#filepos415805"
+            },
+            {
+              "title": "General Guidelines for Avoiding Megabiases",
+              "location": "index_split_020.html#filepos421000"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_020.html",
+      "epub_section_index": [
+        {
+          "title": "11: Megabiases that Undermine DQ",
+          "location": "index_split_020.html"
+        },
+        {
+          "title": "DQ and Megabiases",
+          "location": "index_split_020.html#filepos391312"
+        },
+        {
+          "title": "Megabias #1: Narrow Framing",
+          "location": "index_split_020.html#filepos393644"
+        },
+        {
+          "title": "Megabias #2: The Illusion of DQ",
+          "location": "index_split_020.html#filepos400555"
+        },
+        {
+          "title": "Megabias #3: The Agreement Trap",
+          "location": "index_split_020.html#filepos405235"
+        },
+        {
+          "title": "Megabias #4: The Comfort Zone Megabias",
+          "location": "index_split_020.html#filepos408314"
+        },
+        {
+          "title": "Megabias #5: The Advocacy/Approval Myth",
+          "location": "index_split_020.html#filepos415805"
+        },
+        {
+          "title": "General Guidelines for Avoiding Megabiases",
+          "location": "index_split_020.html#filepos421000"
+        },
+        {
+          "title": "Endnotes",
+          "location": "index_split_020.html#filepos421986"
+        }
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": "Achieving Quality in Strategic Decisions",
+      "printed_page_span_wiley_record": [
+        157,
+        168
+      ],
+      "doi": "10.1002/9781119176657.ch12",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch12",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "sources/audiobook-companion.pdf",
+          "printed_pages": [
+            158
+          ],
+          "access": "selected chapter pages only"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_021.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt and listed substantive sections or concluding synthesis; remaining sections available but not claimed exhaustively read.",
+          "opening_excerpt_characters": 1000,
+          "sections_read_or_sampled": [
+            {
+              "title": "Four Phases of Dialogue",
+              "location": "index_split_021.html#filepos433358"
+            },
+            {
+              "title": "Advantages of the DDP",
+              "location": "index_split_021.html#filepos443345"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_021.html",
+      "epub_section_index": [
+        {
+          "title": "12: Achieving Quality in Strategic Decisions",
+          "location": "index_split_021.html"
+        },
+        {
+          "title": "The Dialogue Decision Process",
+          "location": "index_split_021.html#filepos425115"
+        },
+        {
+          "title": "Four Phases of Dialogue",
+          "location": "index_split_021.html#filepos433358"
+        },
+        {
+          "title": "Every Decision Situation Is Different",
+          "location": "index_split_021.html#filepos441844"
+        },
+        {
+          "title": "Advantages of the DDP",
+          "location": "index_split_021.html#filepos443345"
+        }
+      ]
+    },
+    {
+      "chapter": 13,
+      "title": "Achieving Quality in Significant Decisions",
+      "printed_page_span_wiley_record": [
+        169,
+        188
+      ],
+      "doi": "10.1002/9781119176657.ch13",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch13",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "sources/audiobook-companion.pdf",
+          "printed_pages": [
+            171,
+            174,
+            180,
+            182,
+            183
+          ],
+          "access": "selected chapter pages only"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_022.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt, full Robin narrative and Summing Up; figures 13.3–13.5 visually inspected.",
+          "opening_excerpt_characters": 1000,
+          "sections_read_or_sampled": [
+            {
+              "title": "The DQ Appraisal Cycle in Action: Robin's Career Crossroads",
+              "location": "index_split_022.html#filepos469570"
+            },
+            {
+              "title": "Summing Up",
+              "location": "index_split_022.html#filepos495964"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_022.html",
+      "epub_section_index": [
+        {
+          "title": "13: Achieving Quality in Significant Decisions",
+          "location": "index_split_022.html"
+        },
+        {
+          "title": "The DQ Appraisal Cycle: Iterating Our Way to DQ",
+          "location": "index_split_022.html#filepos456653"
+        },
+        {
+          "title": "The DQ Appraisal Cycle in Action: Robin's Career Crossroads",
+          "location": "index_split_022.html#filepos469570"
+        },
+        {
+          "title": "Summing Up",
+          "location": "index_split_022.html#filepos495964"
+        }
+      ]
+    },
+    {
+      "chapter": 14,
+      "title": "The Amoco Unleaded Gasoline Decision",
+      "printed_page_span_wiley_record": [
+        189,
+        204
+      ],
+      "doi": "10.1002/9781119176657.ch14",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch14",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "sources/audiobook-companion.pdf",
+          "printed_pages": [
+            194,
+            195,
+            197,
+            198,
+            199,
+            201
+          ],
+          "access": "selected chapter pages only"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_024.html",
+          "access": "full chapter",
+          "reading_scope": "Complete chapter narrative, excluding the endnote; figure 14.6 visually inspected.",
+          "opening_excerpt_characters": 1000,
+          "sections_read_or_sampled": [
+            {
+              "title": "Getting Started on the Unleaded Decision",
+              "location": "index_split_024.html#filepos506463"
+            },
+            {
+              "title": "Seeking Greater Clarity on the Key Uncertainty",
+              "location": "index_split_024.html#filepos510576"
+            },
+            {
+              "title": "Competing Reports",
+              "location": "index_split_024.html#filepos515697"
+            },
+            {
+              "title": "The Bottom Line",
+              "location": "index_split_024.html#filepos521638"
+            },
+            {
+              "title": "Decades of Experience in Improving Value",
+              "location": "index_split_024.html#filepos524155"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_024.html",
+      "epub_section_index": [
+        {
+          "title": "14: The Amoco Unleaded Gasoline Decision",
+          "location": "index_split_024.html"
+        },
+        {
+          "title": "Getting Started on the Unleaded Decision",
+          "location": "index_split_024.html#filepos506463"
+        },
+        {
+          "title": "Seeking Greater Clarity on the Key Uncertainty",
+          "location": "index_split_024.html#filepos510576"
+        },
+        {
+          "title": "Competing Reports",
+          "location": "index_split_024.html#filepos515697"
+        },
+        {
+          "title": "The Bottom Line",
+          "location": "index_split_024.html#filepos521638"
+        },
+        {
+          "title": "Decades of Experience in Improving Value",
+          "location": "index_split_024.html#filepos524155"
+        },
+        {
+          "title": "Endnote",
+          "location": "index_split_024.html#filepos526368"
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "title": "Building Organizational Decision Quality",
+      "printed_page_span_wiley_record": [
+        205,
+        214
+      ],
+      "doi": "10.1002/9781119176657.ch15",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch15",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "sources/audiobook-companion.pdf",
+          "printed_pages": [
+            208,
+            210
+          ],
+          "access": "selected chapter pages only"
+        },
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_025.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt and listed substantive sections or concluding synthesis; remaining sections available but not claimed exhaustively read.",
+          "opening_excerpt_characters": 1000,
+          "sections_read_or_sampled": [
+            {
+              "title": "The Components of ODQ",
+              "location": "index_split_025.html#filepos534228"
+            },
+            {
+              "title": "Reaching ODQ",
+              "location": "index_split_025.html#filepos538632"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_025.html",
+      "epub_section_index": [
+        {
+          "title": "15: Building Organizational Decision Quality",
+          "location": "index_split_025.html"
+        },
+        {
+          "title": "Organizational DQ",
+          "location": "index_split_025.html#filepos532145"
+        },
+        {
+          "title": "The Components of ODQ",
+          "location": "index_split_025.html#filepos534228"
+        },
+        {
+          "title": "Reaching ODQ",
+          "location": "index_split_025.html#filepos538632"
+        },
+        {
+          "title": "Chevron's Journey to ODQ",
+          "location": "index_split_025.html#filepos544242"
+        },
+        {
+          "title": "Taking the First Step",
+          "location": "index_split_025.html#filepos549326"
+        },
+        {
+          "title": "Endnote",
+          "location": "index_split_025.html#filepos550722"
+        }
+      ]
+    },
+    {
+      "chapter": 16,
+      "title": "Embarking on the DQ Journey",
+      "printed_page_span_wiley_record": [
+        215,
+        218
+      ],
+      "doi": "10.1002/9781119176657.ch16",
+      "publisher_summary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119176657.ch16",
+      "full_chapter_available": true,
+      "publisher_summary_read": true,
+      "reading_sources": [
+        {
+          "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+          "member": "index_split_026.html",
+          "access": "full chapter",
+          "reading_scope": "Opening excerpt and listed substantive sections or concluding synthesis; remaining sections available but not claimed exhaustively read.",
+          "opening_excerpt_characters": 1000,
+          "sections_read_or_sampled": [
+            {
+              "title": "What Next?",
+              "location": "index_split_026.html#filepos555120"
+            }
+          ]
+        }
+      ],
+      "coverage": "Full chapter available in user-supplied EPUB; framework-level selected reading",
+      "epub_member": "index_split_026.html",
+      "epub_section_index": [
+        {
+          "title": "16: Embarking on the DQ Journey",
+          "location": "index_split_026.html"
+        },
+        {
+          "title": "What Next?",
+          "location": "index_split_026.html#filepos555120"
+        }
+      ]
+    }
+  ],
+  "acquired_sources": [
+    {
+      "title": "The Power of Decisions — publisher excerpt",
+      "authors": [
+        "Carl Spetzler",
+        "Hannah Winter",
+        "Jennifer Meyer"
+      ],
+      "source_url": "https://catalogimages.wiley.com/images/db/pdf/9781119144670.excerpt.pdf",
+      "access_date": "2026-09-22",
+      "status": "downloaded and parsed with pdftotext",
+      "reading": "substantive relevant pages read; companion is selected excerpts, not the full book",
+      "local_path": "learning/reference/Decision Quality/sources/chapter-01-excerpt.pdf",
+      "bytes": 59775,
+      "sha256": "1d2a4302a575cb3b18019d6fff84e96da2acd9c63cb7f86af8780dd960978f8d",
+      "pdf_pages": 8
+    },
+    {
+      "title": "Decision Quality — Gildan Media companion PDF",
+      "authors": [
+        "Carl Spetzler",
+        "Hannah Winter",
+        "Jennifer Meyer"
+      ],
+      "source_url": "https://gildan-bonus-content.s3.amazonaws.com/GIL2156_DecisionQuality/GIL2156_DecisionQuality_BonusPDF.pdf",
+      "access_date": "2026-09-22",
+      "status": "downloaded and parsed with pdftotext",
+      "reading": "substantive relevant pages read; companion is selected excerpts, not the full book",
+      "local_path": "learning/reference/Decision Quality/sources/audiobook-companion.pdf",
+      "bytes": 3289665,
+      "sha256": "34f8302c2a98a728b39ec3e0e48a84b30f8fd707eff2b4ea0ef7c99da480f0a7",
+      "pdf_pages": 38
+    },
+    {
+      "title": "Closing the Decision Quality Gap — author essay",
+      "authors": [
+        "Carl Spetzler",
+        "Hannah Winter",
+        "Jennifer Meyer"
+      ],
+      "source_url": "https://sdg.com/wp-content/uploads/2024/03/Closing-the-Decision-Quality-Gap_gn3.pdf",
+      "access_date": "2026-09-22",
+      "status": "downloaded and parsed with pdftotext",
+      "reading": "substantive relevant pages read; companion is selected excerpts, not the full book",
+      "local_path": "learning/reference/Decision Quality/sources/closing-the-decision-quality-gap.pdf",
+      "bytes": 492789,
+      "sha256": "a299c2bafd098c56e7157cb2a051fa028161122e42d8e554ef17986fde07026d",
+      "pdf_pages": 24
+    },
+    {
+      "title": "Decision Quality: The Fundamentals of Making Good Decisions",
+      "authors": [
+        "Tom Keelin",
+        "Paul Schoemaker",
+        "Carl Spetzler"
+      ],
+      "publisher": "Decision Education Foundation",
+      "cover_copyright_year": 2009,
+      "date_note": "2009 cover and interior copyright.",
+      "source_role": "Separate supplementary booklet, not the 2016 Spetzler/Winter/Meyer book. Two versions of the same booklet are not independent coverage cases.",
+      "provenance": "User supplied in book directory; no download URL asserted",
+      "access_date": "2026-09-22",
+      "local_path": "learning/reference/Decision Quality/the-fundamentals-of-making-good-decisions.pdf",
+      "bytes": 1066474,
+      "sha256": "7baf9ff1954dee491e601dcee8f1513c2e11fa905ddb178c8ba43521a3ff084d",
+      "pdf_pages": 24,
+      "page_mapping": "Printed page p is one-based PDF page p+1 for printed pp. 1–22.",
+      "status": "available; text extracted with pdftotext -layout",
+      "reading": "Contents and body printed pp. 2–22 read; group-process diagram on printed p. 21 rendered and visually checked.",
+      "notes": "FUNDAMENTALS-NOTES.md"
+    },
+    {
+      "title": "Decision Quality: The Fundamentals of Making Good Decisions",
+      "authors": [
+        "Tom Keelin",
+        "Paul Schoemaker",
+        "Carl Spetzler"
+      ],
+      "publisher": "Decision Education Foundation",
+      "cover_copyright_year": 2019,
+      "date_note": "Cover copyright 2019; interior retains 2009 copyright. Do not infer a separate formal edition or a 2019 first publication.",
+      "source_role": "Separate supplementary booklet, not the 2016 Spetzler/Winter/Meyer book. Two versions of the same booklet are not independent coverage cases.",
+      "provenance": "User supplied in book directory; no download URL asserted",
+      "access_date": "2026-09-22",
+      "local_path": "learning/reference/Decision Quality/Decision_Quality_Fundamentals_Booklet.pdf",
+      "bytes": 2441979,
+      "sha256": "b76d1f3716f150b43b34fe16c7b1cf13b93e137e06b5287255f7472fc6aefe5b",
+      "pdf_pages": 24,
+      "page_mapping": "Printed page p is one-based PDF page p+1 for printed pp. 1–22.",
+      "status": "available; text extracted with pdftotext -layout",
+      "reading": "Cover and contents read; selected printed pp. 5–6, 8–12, 14, 20–21 compared with the 2009 copy.",
+      "notes": "FUNDAMENTALS-NOTES.md"
+    },
+    {
+      "title": "Decision Quality: Value Creation from Better Business Decisions — complete uploaded EPUB",
+      "authors": [
+        "Carl Spetzler",
+        "Hannah Winter",
+        "Jennifer Meyer"
+      ],
+      "publisher": "Wiley",
+      "year": 2016,
+      "provenance": "User-supplied file identified after the user corrected the PDF-only acquisition review. No download URL asserted.",
+      "access_date": "2026-09-22",
+      "local_path": "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+      "bytes": 2431489,
+      "sha256": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+      "status": "ZIP container, OPF metadata, spine and NCX parsed; all 16 chapter members present and text-readable",
+      "reading": "Chapter openings, concluding syntheses where present, and selected substantive sections; chapter-level details below",
+      "pagination": "No fixed print-page mapping asserted."
+    }
+  ],
+  "visual_inspection": [
+    {
+      "file": "sources/audiobook-companion.pdf",
+      "one_based_pdf_page": 25,
+      "printed_page": 158,
+      "figure": "12.1",
+      "purpose": "Verify Dialogue Decision Process phase labels and board/project-team roles"
+    },
+    {
+      "file": "the-fundamentals-of-making-good-decisions.pdf",
+      "one_based_pdf_page": 22,
+      "printed_page": 21,
+      "purpose": "Verify distinct decision-maker and working-team roles, staged approvals, and iterative dialogue."
+    },
+    {
+      "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+      "epub_member": "index_split_012.html",
+      "figure": "4.2",
+      "image_member": "images/00043.jpg",
+      "purpose": "Inspect embedded diagram directly because extracted text omits graphical structure and branch values."
+    },
+    {
+      "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+      "epub_member": "index_split_013.html",
+      "figure": "5.2",
+      "image_member": "images/00034.jpg",
+      "purpose": "Inspect embedded diagram directly because extracted text omits graphical structure and branch values."
+    },
+    {
+      "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+      "epub_member": "index_split_016.html",
+      "figure": "8.3",
+      "image_member": "images/00041.jpg",
+      "purpose": "Inspect embedded diagram directly because extracted text omits graphical structure and branch values."
+    },
+    {
+      "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+      "epub_member": "index_split_024.html",
+      "figure": "14.6",
+      "image_member": "images/00012.jpg",
+      "purpose": "Inspect embedded diagram directly because extracted text omits graphical structure and branch values."
+    },
+    {
+      "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+      "epub_member": "index_split_022.html",
+      "figure": "13.3",
+      "anchor": "filepos482139",
+      "image_member": "images/00004.jpg",
+      "purpose": "Verify the initial action, chance outcomes, downstream controllable job-search choices, and the later addition of attributed scores and probabilities."
+    },
+    {
+      "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+      "epub_member": "index_split_022.html",
+      "figure": "13.4",
+      "anchor": "filepos483436",
+      "image_member": "images/00005.jpg",
+      "purpose": "Verify the initial action, chance outcomes, downstream controllable job-search choices, and the later addition of attributed scores and probabilities."
+    },
+    {
+      "file": "Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+      "epub_member": "index_split_022.html",
+      "figure": "13.5",
+      "anchor": "filepos484983",
+      "image_member": "images/00006.jpg",
+      "purpose": "Verify the initial action, chance outcomes, downstream controllable job-search choices, and the later addition of attributed scores and probabilities."
+    }
+  ],
+  "supplementary_coverage_note": "The booklets remain separate supplements. Full 2016 book availability is now established independently by the uploaded EPUB.",
+  "coverage_before_epub_review": {
+    "numbered_chapters": 16,
+    "full_chapter_texts_available": 1,
+    "other_chapters": "partial excerpts or official summaries; chapter 11 has only licensed opening and section list",
+    "pagination_note": "Wiley chapter spans sometimes include preceding part dividers; chapter text begins at p. 3 for chapter 1, p. 37 for chapter 4, p. 123 for chapter 10, and p. 191 for chapter 14."
+  }
+}

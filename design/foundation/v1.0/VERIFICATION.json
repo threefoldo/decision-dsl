@@ -1,0 +1,94 @@
+{
+  "foundation_version": "1.0",
+  "date": "2026-09-22",
+  "status": "passed",
+  "verification_kind": "Documentation, local-link, release-integrity, and file-preservation checks only; no experiments rerun.",
+  "existing_file_count": 472,
+  "reviewed_existing_markdown_count": 67,
+  "updated_guidance_count": 13,
+  "updated_guidance": [
+    "DESIGN.md",
+    "FOUNDATION.md",
+    "PERSPECTIVES-REVIEW.md",
+    "README.md",
+    "RESEARCH-STRATEGY.md",
+    "learning/reference/BOOK-PROBLEMS.md",
+    "learning/reference/DSL-COVERAGE-CHECKLIST.md",
+    "learning/reference/FRAMEWORK-OPERATIONS.md",
+    "learning/reference/INFORMATION-THEORY.md",
+    "learning/reference/LOCAL-LITERATURE.md",
+    "learning/reference/README.md",
+    "learning/reference/THEORETICAL-FOUNDATIONS.md",
+    "meta/operating_model.md"
+  ],
+  "unchanged_existing_file_count": 459,
+  "unchanged_inventory_sha256": "ffba9104e71b4d064378d2d4c896c251e8636d8917b7d92e6cb0ca84d055321b",
+  "new_release_files": [
+    "FOUNDATION-v1.0.md",
+    "design/foundation/README.md",
+    "design/foundation/v1.0/DOCUMENT-ALIGNMENT.json",
+    "design/foundation/v1.0/DOCUMENT-ALIGNMENT.md",
+    "design/foundation/v1.0/MANIFEST.json",
+    "design/foundation/v1.0/VERIFICATION.json"
+  ],
+  "deleted_files": [],
+  "unchanged_notebooks": 111,
+  "existing_notebooks": 111,
+  "protected_groups": {
+    "notebooks_and_results": {
+      "files": 167,
+      "same_membership": true,
+      "before_sha256": "af5e338ce2c2ea2dab661d8e442155d8b3ea26695d724bd42877da9f4164512b",
+      "after_sha256": "af5e338ce2c2ea2dab661d8e442155d8b3ea26695d724bd42877da9f4164512b"
+    },
+    "corpora_and_data": {
+      "files": 148,
+      "same_membership": true,
+      "before_sha256": "0147736cb8adcaeeda0ef6ba4ebe2b0ac43bb5176f86481b41456abb264e033d",
+      "after_sha256": "0147736cb8adcaeeda0ef6ba4ebe2b0ac43bb5176f86481b41456abb264e033d"
+    },
+    "runtime_and_grammars": {
+      "files": 26,
+      "same_membership": true,
+      "before_sha256": "15d2d5d8d02f84e6691deff7654092462d14b8edc745e3abb1aa2478fb710c59",
+      "after_sha256": "15d2d5d8d02f84e6691deff7654092462d14b8edc745e3abb1aa2478fb710c59"
+    },
+    "experiment_generators_and_processing": {
+      "files": 22,
+      "same_membership": true,
+      "before_sha256": "26654281b88a9d4617e2c187b56f0eb3a12b369d1b63089d3bcbe80ed2f90035",
+      "after_sha256": "26654281b88a9d4617e2c187b56f0eb3a12b369d1b63089d3bcbe80ed2f90035"
+    },
+    "historical_versioned_designs": {
+      "files": 9,
+      "same_membership": true,
+      "before_sha256": "7dc3904b610ccd16ed51bf65178fd296d877bd4e0f043c40ead50efb5b1e5ef1",
+      "after_sha256": "7dc3904b610ccd16ed51bf65178fd296d877bd4e0f043c40ead50efb5b1e5ef1"
+    },
+    "factory_mechanisms": {
+      "files": 13,
+      "same_membership": true,
+      "before_sha256": "544789e1dd5bb58aaa0d3b16b7a39427316973cae5f86f92598a1410a7e31ede",
+      "after_sha256": "544789e1dd5bb58aaa0d3b16b7a39427316973cae5f86f92598a1410a7e31ede"
+    }
+  },
+  "foundation_mirror_matches_snapshot": true,
+  "release_snapshot_and_source_manifest_hashes_match": true,
+  "literature_sources_checked": 42,
+  "literature_hash_failures": [],
+  "frozen_chapter_dependencies_checked": 14,
+  "frozen_chapter_sources_checked": 13,
+  "frozen_chapter_hash_failures": [],
+  "markdown_documents_link_checked": 16,
+  "local_links_checked": 320,
+  "local_section_links_checked": 17,
+  "external_links_checked": false,
+  "preserved_historical_strategy_body": true,
+  "errors": [],
+  "inventory_hash_method": "SHA-256 of UTF-8 json.dumps(path_to_sha256, sort_keys=True, separators=(comma, colon)); before inventory predates this task’s edits.",
+  "limits": [
+    "Historical document links were not repaired.",
+    "Documentation alignment is not an experiment, independent semantic review, or foundation acceptance result.",
+    "Previously existing working-tree changes were preserved; comparison is against the task-start snapshot, not Git HEAD."
+  ]
+}

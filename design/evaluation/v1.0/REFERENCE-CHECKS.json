@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "scope": "Same-author reviewer-derived reference arithmetic and checker controls only; not DSL execution, source-blind reconstruction, or independent validation.",
+  "assumptions": [
+    "Equal diagnostic error costs",
+    "Choose the more probable disease after each result",
+    "No test-cost difference"
+  ],
+  "source_result": "The source favors S by its error-rate comparison; it does not print these accuracy totals.",
+  "base": {
+    "status": "computed",
+    "winner": "S",
+    "without_test_accuracy": "4/5",
+    "tests": {
+      "T": {
+        "positive_joint_mass": [
+          "18/25",
+          "1/25"
+        ],
+        "negative_joint_mass": [
+          "2/25",
+          "4/25"
+        ],
+        "positive_choice": "C",
+        "negative_choice": "E",
+        "accuracy": "22/25"
+      },
+      "S": {
+        "positive_joint_mass": [
+          "2/25",
+          "9/50"
+        ],
+        "negative_joint_mass": [
+          "18/25",
+          "1/50"
+        ],
+        "positive_choice": "E",
+        "negative_choice": "C",
+        "accuracy": "9/10"
+      }
+    }
+  },
+  "changed_premise": {
+    "status": "computed",
+    "winner": "T",
+    "without_test_accuracy": "4/5",
+    "tests": {
+      "T": {
+        "positive_joint_mass": [
+          "18/25",
+          "1/100"
+        ],
+        "negative_joint_mass": [
+          "2/25",
+          "19/100"
+        ],
+        "positive_choice": "C",
+        "negative_choice": "E",
+        "accuracy": "91/100"
+      },
+      "S": {
+        "positive_joint_mass": [
+          "2/25",
+          "9/50"
+        ],
+        "negative_joint_mass": [
+          "18/25",
+          "1/50"
+        ],
+        "positive_choice": "E",
+        "negative_choice": "C",
+        "accuracy": "9/10"
+      }
+    }
+  },
+  "missing_prior": {
+    "status": "insufficient_inputs",
+    "winner": null
+  },
+  "checks": {
+    "base_matches_exact_branch_and_total_targets": true,
+    "changed_false_positive_rate_changes_winner": true,
+    "missing_prior_blocks_this_numeric_benchmark": true,
+    "missing_likelihood_blocks_this_numeric_benchmark": true,
+    "correct_evidence_accepted": true,
+    "constant_answer_control_rejected": true,
+    "right_option_wrong_numbers_control_rejected": true,
+    "always_unknown_control_rejected": true
+  },
+  "dsl_evaluated": false,
+  "independent_review": false
+}

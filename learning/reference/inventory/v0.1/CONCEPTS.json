@@ -1,0 +1,1077 @@
+{
+  "inventory_version": "0.1",
+  "status": "working_draft",
+  "foundation_version": "1.0",
+  "source_scope_version": "local-literature-v1",
+  "date": "2026-09-22",
+  "family_status_note": "Inherited broad families are navigation aids, not atomic requirements or a denominator. New source-checked candidates are project interpretations awaiting review.",
+  "families": [
+    {
+      "id": "D01",
+      "meaning": "Purpose, perspective, scope, and which decisions are given, current, or deferred",
+      "authored_contrast": "Selecting a supplier differs from deciding how to obtain a capability",
+      "existing_source_note": "Ch. 4; F. B p. 6",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "D02",
+      "meaning": "Alternatives as possible courses of action, including combinations of related choices",
+      "authored_contrast": "A strategy combines location and staffing; these are not competing whole strategies by themselves",
+      "existing_source_note": "Ch. 5; F. B p. 8",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "D03",
+      "meaning": "Information connecting actions to consequences; relevance, reliability, source, and uncertainty",
+      "authored_contrast": "An expert forecast differs from an observation, and may be irrelevant to the choice",
+      "existing_source_note": "Ch. 6; F. B p. 9",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "D04",
+      "meaning": "Values, whose values they are, consequences, and tradeoffs; distinct transformations for equivalent value, time, and risk",
+      "authored_contrast": "A salary-equivalent value of free time is not cash received; discounting it does not establish its risk treatment",
+      "existing_source_note": "Ch. 7; F. B p. 7",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "D05",
+      "meaning": "A comparison or recommendation and the information, values, and reasoning supporting it",
+      "authored_contrast": "Averaging over uncertain events differs from selecting a controllable action",
+      "existing_source_note": "Ch. 8; F. B p. 10",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "D06",
+      "meaning": "Decision authority, commitment, resources, implementation responsibility, and action",
+      "authored_contrast": "A favored proposal has not yet been authorized or implemented",
+      "existing_source_note": "Ch. 9, 12, 15; F. B pp. 11, 20–21",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "D07",
+      "meaning": "Quality appraisal and improvement of a decision process; different effort for different problems; confidence, consensus, and approval distinguished from quality",
+      "authored_contrast": "Agreement on one proposal does not establish that strong alternatives were considered",
+      "existing_source_note": "Ch. 2–3, 10–13, 15–16; F, including all five megabiases. B pp. 4–5, 12–14, 17–19",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "D08",
+      "meaning": "Decision-time quality, subsequent execution, and realized outcome",
+      "authored_contrast": "The same justified decision can lead to different outcomes",
+      "existing_source_note": "Ch. 1, 14; F. B pp. 5, 19",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "T01",
+      "meaning": "Search for possibilities, goals, and evidence, distinguished from inference over what has been found",
+      "authored_contrast": "A new option changes the problem before any scoring rule changes",
+      "existing_source_note": "Ch. 1, 3, 9; pp. 6–9, 61–62, 199–200; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "T02",
+      "meaning": "Descriptive, normative, and prescriptive accounts; the standard under which reasoning is judged",
+      "authored_contrast": "Predicting a person's answer differs from recommending that answer",
+      "existing_source_note": "Ch. 2–4; pp. 31–32, 74–75, 88–89, 97; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "T03",
+      "meaning": "Belief, uncertain possibilities, conditional probability judgments, their holder and evidential basis; coherence versus forecast calibration",
+      "authored_contrast": "A possible event is not thereby a probable event, and neither is an observed event",
+      "existing_source_note": "Ch. 5–6; pp. 103–104, 118, 121–123, 159–160; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "T04",
+      "meaning": "Competing hypotheses, tests, new evidence, and belief revision; association versus causal interpretation",
+      "authored_contrast": "A confirming observation may fit several explanations and distinguish none",
+      "existing_source_note": "Ch. 7–9; pp. 161–162, 177–180, 183–184, 199–200; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "T05",
+      "meaning": "Uncertain consequences and risk; normative comparison versus observed choice; probability versus decision weight and reference-dependent value",
+      "authored_contrast": "Equal expected money need not imply equal value or identical risk",
+      "existing_source_note": "Ch. 10–11, 20; pp. 233–234, 258, 262–263, 267, 497–498; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "T06",
+      "meaning": "Preference and utility elicitation; attribute scales, ranges, tradeoffs, and dependencies; judgment versus action selection",
+      "authored_contrast": "A performance rating does not by itself choose a project",
+      "existing_source_note": "Ch. 12–15; pp. 289–290, 311–312, 341–342, 349–351, 363–364; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "T07",
+      "meaning": "Moral considerations, allocation, affected parties, and conflicts between individual and collective interests",
+      "authored_contrast": "A personally beneficial action can undermine a shared benefit",
+      "existing_source_note": "Ch. 16–18; pp. 389–390, 417–418, 441–442; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "T08",
+      "meaning": "Present and future goals, temporal consequences, plans, and later choices",
+      "authored_contrast": "An intention now differs from what is chosen or done later",
+      "existing_source_note": "Ch. 19; pp. 471–472, 478–480, 482; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "C01",
+      "meaning": "Meaningful dimensions and the comparisons or transformations their structures license",
+      "authored_contrast": "Hue wraps around; length does not. Ordered labels do not automatically permit averaging",
+      "existing_source_note": "Ch. 2–3; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "C02",
+      "meaning": "Domains, joint structure, integrality/separability, and relations across domains",
+      "authored_contrast": "A jointly constrained state differs from a bag of independent attributes",
+      "existing_source_note": "Ch. 2; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "C03",
+      "meaning": "Properties, object concepts, kinds/classes, and partial descriptions of instances",
+      "authored_contrast": "A task-defined class need not be a natural kind; missing information is not exclusion",
+      "existing_source_note": "Ch. 2, 4; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "C04",
+      "meaning": "Category membership, prototypes, similarity, typicality, diagnosticity, and relevant context",
+      "authored_contrast": "An atypical member remains a member; a common feature may not distinguish its category",
+      "existing_source_note": "Ch. 2, 6; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "C05",
+      "meaning": "Entailment supported by conceptual relations, with operations appropriate to those relations",
+      "authored_contrast": "Taxonomic inclusion and a spatial relation need different semantic structures",
+      "existing_source_note": "Ch. 3; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "C06",
+      "meaning": "Defeasible expectations, exceptions, specificity, and updates to knowledge",
+      "authored_contrast": "A new observation defeats an expectation without changing the earlier observation",
+      "existing_source_note": "Ch. 5; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "C07",
+      "meaning": "Generic claims, characteristic properties, contrast classes, and their difference from universals",
+      "authored_contrast": "A kind-level generic does not assert that every individual has the property",
+      "existing_source_note": "Ch. 6; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "C08",
+      "meaning": "Learning relations among concepts/properties and projecting properties from premises to a target",
+      "authored_contrast": "Two premise categories can provide different coverage from two repetitions of one",
+      "existing_source_note": "Ch. 4, 7; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "C09",
+      "meaning": "Analogical correspondences over concepts, properties, events, and part-whole structures",
+      "authored_contrast": "A hand-to-arm analogy differs from an object-to-color analogy",
+      "existing_source_note": "Ch. 8; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    },
+    {
+      "id": "C10",
+      "meaning": "Cross-property dependence, conceptual coherence, and attributed or hypothesized essence",
+      "authored_contrast": "A learned statistical component does not automatically establish a cause or necessary property",
+      "existing_source_note": "Ch. 9–10; F",
+      "status": "inherited_family_candidate",
+      "atomic_inventory_complete": false,
+      "origin": "learning/reference/DSL-COVERAGE-CHECKLIST.md"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "TD4-C001",
+      "title": "Search distinguishes possibilities, evidence, and goals",
+      "family_ids": [
+        "T01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              7,
+              8
+            ],
+            "pdf_pages": [
+              23,
+              24
+            ],
+            "passage": "Elective-course example and analysis in The Search-Inference Framework"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "Baron distinguishes possible courses, information about them, and the goals used to assess them; all three can emerge during thinking.",
+      "proposed_framework_requirement": "Retain what is discovered and its role instead of reducing every update to a new option or score.",
+      "operation_contract": {
+        "inputs": [
+          "Current question",
+          "Known possibilities, evidence, and goals",
+          "New attributed information"
+        ],
+        "operation": "Extend the appropriate part of the account during search",
+        "result_meaning": "A revised account identifying which possibility, evidence, or goal was added",
+        "applicability": [
+          "Do not imply that every goal or alternative was known initially."
+        ]
+      },
+      "authored_contrast": "Discovering that manageable workload matters is different from discovering a second course.",
+      "problem_ids": [
+        "TD-P04"
+      ],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD4-C002",
+      "title": "Attributed evidence differs from an unverified expectation",
+      "family_ids": [
+        "T01",
+        "D03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              7,
+              8
+            ],
+            "pdf_pages": [
+              23,
+              24
+            ],
+            "passage": "Elective-course example and analysis in The Search-Inference Framework"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "The friend reports the first course’s reading and paper requirements; the student only thinks the second course may require less work.",
+      "proposed_framework_requirement": "Preserve speaker, epistemic status, and the difference between testimony and a possibility motivating inquiry.",
+      "operation_contract": {
+        "inputs": [
+          "Reported course requirements",
+          "Student’s expectation about the second course"
+        ],
+        "operation": "Compare the support for two workload assessments",
+        "result_meaning": "A supported report and a separately qualified expectation",
+        "applicability": [
+          "The source supplies no verified workload for the second course."
+        ]
+      },
+      "authored_contrast": "A belief that a course might be easier must not become an observed workload comparison.",
+      "problem_ids": [
+        "TD-P04"
+      ],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD4-C003",
+      "title": "Qualitative reasons support a rejection without numerical thresholds",
+      "family_ids": [
+        "T01",
+        "D04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              7,
+              8
+            ],
+            "pdf_pages": [
+              23,
+              24
+            ],
+            "passage": "Elective-course example and analysis in The Search-Inference Framework"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "The student wants an interesting modern-history course but rejects the first because its workload conflicts with a manageable term.",
+      "proposed_framework_requirement": "Represent the stated qualitative reason and rejection without inventing utility weights, a maximum workload, or a universal student policy.",
+      "operation_contract": {
+        "inputs": [
+          "Student’s goals",
+          "First-course workload report",
+          "Existing computer-science workload",
+          "Source’s judgment that the added work is too hard"
+        ],
+        "operation": "Apply the source-stated reason to the first option",
+        "result_meaning": "Rejection of that option in this account",
+        "applicability": [
+          "The rule is bounded to the source context; no numeric preference model is supplied."
+        ]
+      },
+      "authored_contrast": "A workload number invented to reproduce the rejection changes the meaning.",
+      "problem_ids": [
+        "TD-P04"
+      ],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD4-C004",
+      "title": "Intermediate conclusions remain executable in an unfinished decision",
+      "family_ids": [
+        "T01",
+        "T08"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              7,
+              8
+            ],
+            "pdf_pages": [
+              23,
+              24
+            ],
+            "passage": "Elective-course example and analysis in The Search-Inference Framework"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "The account gives a rejection and an attempt to find someone familiar with the second course, but stops before a final course choice.",
+      "proposed_framework_requirement": "Track supported conclusions by stage; require execution of stated reasoning at those stages without manufacturing final selection.",
+      "operation_contract": {
+        "inputs": [
+          "Ordered consideration, rejection, recall, and inquiry steps"
+        ],
+        "operation": "Advance the partial reasoning account",
+        "result_meaning": "First course rejected; information sought about the second; final selection absent",
+        "applicability": [
+          "No final selection or enrollment is supplied."
+        ]
+      },
+      "authored_contrast": "Treating the whole account as non-executable loses the supplied rejection; selecting the second course invents a conclusion.",
+      "problem_ids": [
+        "TD-P04"
+      ],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "DQ-C001",
+      "title": "Decision-time quality is distinct from later outcomes",
+      "family_ids": [
+        "D08"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-004",
+          "unit_id": "DQ-CH01",
+          "location": {
+            "epub_member": "index_split_008.html",
+            "section": "Decisions versus Outcomes",
+            "passage": "Drug-company investment and the discussion immediately before and after it"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "The drug investment first has favorable outcomes, then serious harms and litigation; the authors reject rating decision quality from those outcomes alone.",
+      "proposed_framework_requirement": "Keep the choice, decision-time account, and time-indexed outcomes separate.",
+      "operation_contract": {
+        "inputs": [
+          "Recorded investment",
+          "Later reported benefits and harms",
+          "Available decision-time evidence"
+        ],
+        "operation": "Assess what the outcomes establish about the original decision",
+        "result_meaning": "Outcomes alone are insufficient to establish decision quality",
+        "applicability": [
+          "Do not invent the information or analysis used by management."
+        ]
+      },
+      "authored_contrast": "Changing an outcome from favorable to harmful does not by itself revise what management knew at the time.",
+      "problem_ids": [
+        "DQ-P08"
+      ],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "DQ-C002",
+      "title": "Outcome chronology and appraisal perspective survive compression",
+      "family_ids": [
+        "D08",
+        "D03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-004",
+          "unit_id": "DQ-CH01",
+          "location": {
+            "epub_member": "index_split_008.html",
+            "section": "Decisions versus Outcomes",
+            "passage": "Drug-company investment and the discussion immediately before and after it"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "Early sales and praise precede severe side effects, deaths, withdrawal, and lawsuits about eight years after release.",
+      "proposed_framework_requirement": "Preserve the temporal sequence and distinguish observers’ outcome-based praise from evidence of decision quality.",
+      "operation_contract": {
+        "inputs": [
+          "Events and their relative times",
+          "Attributed observer appraisals"
+        ],
+        "operation": "Reconstruct or query the sequence and its attributions",
+        "result_meaning": "A timeline with the two outcome periods and distinct appraisals",
+        "applicability": [
+          "The passage supplies relative chronology, not full dates, rates, or monetary amounts."
+        ]
+      },
+      "authored_contrast": "A single field saying “bad outcome” erases the earlier favorable period and the authors’ argument.",
+      "problem_ids": [
+        "DQ-P08"
+      ],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "DQ-C003",
+      "title": "An unknown appraisal differs from an unknown outcome",
+      "family_ids": [
+        "D07",
+        "D08"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-004",
+          "unit_id": "DQ-CH01",
+          "location": {
+            "epub_member": "index_split_008.html",
+            "section": "Decisions versus Outcomes",
+            "passage": "Drug-company investment and the discussion immediately before and after it"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "The observed outcome history does not tell the reader what decision makers considered when investing.",
+      "proposed_framework_requirement": "Identify the missing decision-time basis for appraisal while retaining the known investment and outcome history.",
+      "operation_contract": {
+        "inputs": [
+          "Outcome observations",
+          "Missing original deliberation"
+        ],
+        "operation": "Identify why a quality appraisal is unsupported",
+        "result_meaning": "A bounded inability to judge decision quality, not denial that outcomes were reported",
+        "applicability": [
+          "Unknown does not mean the decision was good or bad."
+        ]
+      },
+      "authored_contrast": "Returning “everything is unknown” discards the substantial history that the passage supplies.",
+      "problem_ids": [
+        "DQ-P08"
+      ],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "DQ-C004",
+      "title": "Narrator reasoning is distinct from the actors’ missing reasoning",
+      "family_ids": [
+        "D03",
+        "D05",
+        "D08"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-004",
+          "unit_id": "DQ-CH01",
+          "location": {
+            "epub_member": "index_split_008.html",
+            "section": "Decisions versus Outcomes",
+            "passage": "Drug-company investment and the discussion immediately before and after it"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "The authors supply an argument about evaluating decisions; the executives’ investment reasoning is not supplied.",
+      "proposed_framework_requirement": "Attribute the executable appraisal argument to the authors while leaving the management process unreconstructed.",
+      "operation_contract": {
+        "inputs": [
+          "Narrator’s appraisal principle",
+          "Executives’ reported decision",
+          "Outcome sequence"
+        ],
+        "operation": "Separate the reasoning accounts and their conclusions",
+        "result_meaning": "An executable author-level argument and an actor-level decision with missing reasons",
+        "applicability": [
+          "Do not transfer the narrator’s principle into the executives’ actual motivations."
+        ]
+      },
+      "authored_contrast": "A text containing reasoning does not establish that the named decision maker used that reasoning.",
+      "problem_ids": [
+        "DQ-P08"
+      ],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "RWC-C001",
+      "title": "Conjunction elimination preserves proposition content",
+      "family_ids": [
+        "C05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-012",
+          "unit_id": "RWC-CH03",
+          "location": {
+            "printed_pages": [
+              38,
+              39
+            ],
+            "pdf_pages": [
+              2,
+              3
+            ],
+            "section": "3.1.1 Meaning Postulates",
+            "examples": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4"
+            ]
+          }
+        }
+      ],
+      "source_claim_paraphrase": "Examples 3.1 and 3.2 derive one conjunct from a conjunction; the source identifies conjunction elimination as the rule.",
+      "proposed_framework_requirement": "Represent the component propositions and the inference, retaining action participants or property attribution as appropriate.",
+      "operation_contract": {
+        "inputs": [
+          "Conjoined propositions",
+          "The indicated target conjunct"
+        ],
+        "operation": "Eliminate the other conjunct",
+        "result_meaning": "The retained proposition, with its original subject and relations",
+        "applicability": [
+          "This is a source-presented logical example, not a claim that a real person used this process."
+        ]
+      },
+      "authored_contrast": "Emitting the right entity name without the action or property does not reproduce the source conclusion.",
+      "problem_ids": [
+        "RWC-P06"
+      ],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "RWC-C002",
+      "title": "Lexical entailment is not explained by grammatical conjunction alone",
+      "family_ids": [
+        "C05"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-012",
+          "unit_id": "RWC-CH03",
+          "location": {
+            "printed_pages": [
+              38,
+              39
+            ],
+            "pdf_pages": [
+              2,
+              3
+            ],
+            "section": "3.1.1 Meaning Postulates",
+            "examples": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4"
+            ]
+          }
+        }
+      ],
+      "source_claim_paraphrase": "The source contrasts conjunction examples with killing/death and mother/age inferences that require knowledge of lexical content.",
+      "proposed_framework_requirement": "Identify which consequence depends on the logical form and which depends on attributed word meanings or meaning postulates.",
+      "operation_contract": {
+        "inputs": [
+          "Premise",
+          "Declared lexical content or a logical rule"
+        ],
+        "operation": "Derive the appropriate kind of entailment",
+        "result_meaning": "A conclusion carrying its semantic dependency",
+        "applicability": [
+          "Source examples and their assumptions remain attributed; do not treat their English formulations as unrestricted real-world laws."
+        ]
+      },
+      "authored_contrast": "A system that only splits “and” has not explained a lexical consequence.",
+      "problem_ids": [
+        "RWC-P06"
+      ],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "RWC-C003",
+      "title": "Revising a concept differs from revising an individual fact",
+      "family_ids": [
+        "C05",
+        "C06"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-012",
+          "unit_id": "RWC-CH03",
+          "location": {
+            "printed_pages": [
+              42,
+              43
+            ],
+            "pdf_pages": [
+              6,
+              7
+            ],
+            "section": "3.2.1 Core meaning, Attention, and Conceptualization"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "The authors say a corrected child will likely revise her animal taxonomy; they distinguish this conceptual change from later accounts of revisable inferences without that change.",
+      "proposed_framework_requirement": "Retain the holder and version of a conceptual commitment and the kind of update induced by correction.",
+      "operation_contract": {
+        "inputs": [
+          "Child’s classification",
+          "Corrective information",
+          "Prior conceptual organization"
+        ],
+        "operation": "Revise the attributed classification structure",
+        "result_meaning": "An updated taxonomy, without asserting a change in the observed animal",
+        "applicability": [
+          "The conceptual revision is described as likely, not guaranteed; no implementable learning algorithm is supplied."
+        ]
+      },
+      "authored_contrast": "Changing the animal’s properties is not the same as changing the child’s classification.",
+      "problem_ids": [],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "CO-C001",
+      "title": "Domain structure and weights determine the distance operation",
+      "family_ids": [
+        "C01",
+        "C02"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-003",
+          "unit_id": "CO-PAPER",
+          "location": {
+            "pdf_pages": [
+              2,
+              3
+            ],
+            "section": "2.1 Dimensions, Domains, and Distance"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "The formalization uses weighted Euclidean distance within a domain and weighted Manhattan combination across domains, with positive normalized weights.",
+      "proposed_framework_requirement": "Bind a distance to its domain partition, scales, and weight conditions rather than infer its meaning from a vector.",
+      "operation_contract": {
+        "inputs": [
+          "Points",
+          "Domain partition",
+          "Positive domain/dimension weights"
+        ],
+        "operation": "Compute or specify the declared mixed distance",
+        "result_meaning": "Distance under this formalization",
+        "applicability": [
+          "This is the paper’s model, not a universal mandated metric for every DSL domain."
+        ]
+      },
+      "authored_contrast": "The same coordinates with a different domain partition can license a different comparison.",
+      "problem_ids": [],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "CO-C002",
+      "title": "Concept regions can encode cross-domain dependence",
+      "family_ids": [
+        "C02",
+        "C03",
+        "C10"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-003",
+          "unit_id": "CO-PAPER",
+          "location": {
+            "pdf_pages": [
+              3,
+              4
+            ],
+            "section": "2.2 Properties and Concepts"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "The paper motivates star-shaped sets by correlations that independent axis-aligned convex regions fail to represent, using age and height.",
+      "proposed_framework_requirement": "Preserve joint admissibility and the geometry chosen by the account, distinguishing a model proposal from universal natural-kind truth.",
+      "operation_contract": {
+        "inputs": [
+          "Regions across multiple domains",
+          "Correlation constraints",
+          "Proposed core geometry"
+        ],
+        "operation": "Represent joint membership or change the geometric account",
+        "result_meaning": "A concept region retaining dependence between domains",
+        "applicability": [
+          "A change of formalization must be explicit; independent intervals need not preserve the same states."
+        ]
+      },
+      "authored_contrast": "Knowing separate age and height ranges is not knowing which pairs are allowed.",
+      "problem_ids": [],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "CO-C003",
+      "title": "Fuzzy membership has explicit parameters and is not probability",
+      "family_ids": [
+        "C03",
+        "C04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-003",
+          "unit_id": "CO-PAPER",
+          "location": {
+            "pdf_pages": [
+              4,
+              5
+            ],
+            "section": "2.2 Properties and Concepts; Definition 4"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "Membership depends on a nonempty core, maximum membership, decay sensitivity, domain weights, and distance from the core.",
+      "proposed_framework_requirement": "Keep membership degree and its parameters distinct from a belief probability or crisp yes/no membership.",
+      "operation_contract": {
+        "inputs": [
+          "Core",
+          "Maximum membership",
+          "Positive sensitivity",
+          "Metric weights",
+          "Point"
+        ],
+        "operation": "Evaluate the declared membership function",
+        "result_meaning": "A degree of membership in the fuzzy concept",
+        "applicability": [
+          "The source defines membership, not a probability distribution over objects."
+        ]
+      },
+      "authored_contrast": "A membership value of 0.7 does not establish a 70 percent chance that the object is an apple.",
+      "problem_ids": [],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "CO-C004",
+      "title": "Intersection can introduce an explicit approximation",
+      "family_ids": [
+        "C03",
+        "C04"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-003",
+          "unit_id": "CO-PAPER",
+          "location": {
+            "pdf_pages": [
+              5,
+              6
+            ],
+            "section": "2.3 Operations on Concepts: Intersection and Union"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "The proposed intersection uses the highest intersecting alpha-cuts, cuboid approximation, and a repair if needed to obtain a valid core.",
+      "proposed_framework_requirement": "Distinguish intended conjunction from the algorithm’s approximation and repair; preserve the resulting parameter changes.",
+      "operation_contract": {
+        "inputs": [
+          "Two fuzzy concepts",
+          "Alpha-cut rule",
+          "Approximation and repair procedure"
+        ],
+        "operation": "Compose concepts under the specified formalization",
+        "result_meaning": "An explicitly approximated intersection concept",
+        "applicability": [
+          "Calling an operation “intersection” does not license claiming exact set preservation."
+        ]
+      },
+      "authored_contrast": "A crisp box intersection is not automatically an implementation of this fuzzy intersection contract.",
+      "problem_ids": [],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "CO-C005",
+      "title": "Projection selects domains and changes what the result describes",
+      "family_ids": [
+        "C01",
+        "C02",
+        "C03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-003",
+          "unit_id": "CO-PAPER",
+          "location": {
+            "pdf_pages": [
+              6,
+              6
+            ],
+            "section": "2.3 Operations on Concepts: Subspace Projection"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "Projecting apple onto the color domain focuses on its typical color, removes irrelevant weights, and retains the stated membership maximum and sensitivity.",
+      "proposed_framework_requirement": "Represent projection’s retained and discarded domains and its result meaning; do not mistake the projected property for the original object concept.",
+      "operation_contract": {
+        "inputs": [
+          "Concept and its core",
+          "Retained domain subset",
+          "Membership parameters"
+        ],
+        "operation": "Project onto the specified subspace",
+        "result_meaning": "A property or concept defined only on retained domains",
+        "applicability": [
+          "Numerical reconstruction needs the original core and weights. The brief rule alone does not settle all weight normalization details."
+        ]
+      },
+      "authored_contrast": "Matching a projected apple-color property does not by itself establish membership in the full apple concept.",
+      "problem_ids": [
+        "CO-P01"
+      ],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "CO-C006",
+      "title": "An axis-parallel cut retains its shared boundary",
+      "family_ids": [
+        "C01",
+        "C03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-003",
+          "unit_id": "CO-PAPER",
+          "location": {
+            "pdf_pages": [
+              6,
+              6
+            ],
+            "section": "2.3 Operations on Concepts: Axis-Parallel Cut"
+          }
+        }
+      ],
+      "source_claim_paraphrase": "The two cuts use greater-than-or-equal and less-than-or-equal conditions and retain the same membership parameters; the note rejects strict inequality for a cuboid.",
+      "proposed_framework_requirement": "Preserve whether the cut boundary is included in both resulting cores instead of assuming a disjoint partition.",
+      "operation_contract": {
+        "inputs": [
+          "Core",
+          "Selected dimension",
+          "Cut value"
+        ],
+        "operation": "Split each cuboid with the declared inequalities",
+        "result_meaning": "Two cores whose shared cut boundary is retained",
+        "applicability": [
+          "The formalization’s closed-cuboid conditions apply; no general claim about all partition operations follows."
+        ]
+      },
+      "authored_contrast": "Assigning the boundary exclusively to one side changes this operation’s contract.",
+      "problem_ids": [],
+      "status": "source_checked_candidate",
+      "review": {
+        "kind": "same_author_source_check",
+        "independent_review": false,
+        "scope": "Selected listed passages only; not a complete chapter or source inventory."
+      },
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    }
+  ]
+}

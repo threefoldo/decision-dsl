@@ -1,0 +1,199 @@
+{
+ "record": "TD-P195",
+ "base": [
+  {
+   "query": "reframed-smear-false-positive",
+   "status": "ok",
+   "value": {
+    "interpretation": "rate",
+    "provenance": [],
+    "role": "difference",
+    "unit": "proportion",
+    "value": 0.1
+   },
+   "reason": false
+  },
+  {
+   "query": "false-positive-order",
+   "status": "invalid",
+   "value": false,
+   "reason": "Expected value, received difference."
+  },
+  {
+   "query": "chosen-test",
+   "status": "invalid",
+   "value": false,
+   "reason": "Expected value, received difference."
+  },
+  {
+   "query": "prior-chamber",
+   "status": "ok",
+   "value": 0.8,
+   "reason": false
+  },
+  {
+   "query": "accuracy-by-test",
+   "status": "unsupported",
+   "value": false,
+   "reason": "condition is not licensed by which-test."
+  }
+ ],
+ "probes": [
+  {
+   "id": "x1",
+   "change": "Delete the smear's rates (premise p3): its positive rate for Elks becomes unknown.",
+   "results": [
+    {
+     "query": "reframed-smear-false-positive",
+     "status": "unknown",
+     "value": false,
+     "reason": "The applicable value is unknown."
+    },
+    {
+     "query": "false-positive-order",
+     "status": "blocked",
+     "value": false,
+     "reason": "Operand is unknown: The applicable value is unknown."
+    },
+    {
+     "query": "chosen-test",
+     "status": "blocked",
+     "value": false,
+     "reason": "Operand is unknown: The applicable value is unknown."
+    },
+    {
+     "query": "prior-chamber",
+     "status": "ok",
+     "value": 0.8,
+     "reason": false
+    },
+    {
+     "query": "accuracy-by-test",
+     "status": "unsupported",
+     "value": false,
+     "reason": "condition is not licensed by which-test."
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "change": "Tetherscopy's positive rate without Chamber falls from .2 to .05.",
+   "results": [
+    {
+     "query": "reframed-smear-false-positive",
+     "status": "ok",
+     "value": {
+      "interpretation": "rate",
+      "provenance": [],
+      "role": "difference",
+      "unit": "proportion",
+      "value": 0.1
+     },
+     "reason": false
+    },
+    {
+     "query": "false-positive-order",
+     "status": "invalid",
+     "value": false,
+     "reason": "Expected value, received difference."
+    },
+    {
+     "query": "chosen-test",
+     "status": "invalid",
+     "value": false,
+     "reason": "Expected value, received difference."
+    },
+    {
+     "query": "prior-chamber",
+     "status": "ok",
+     "value": 0.8,
+     "reason": false
+    },
+    {
+     "query": "accuracy-by-test",
+     "status": "unsupported",
+     "value": false,
+     "reason": "condition is not licensed by which-test."
+    }
+   ]
+  },
+  {
+   "id": "w1",
+   "change": "Wrong-reason variant: compare the stored P(positive smear | Chamber) = .1 instead of the reframed false-positive rate.",
+   "results": [
+    {
+     "query": "reframed-smear-false-positive",
+     "status": "ok",
+     "value": {
+      "interpretation": "rate",
+      "provenance": [],
+      "role": "difference",
+      "unit": "proportion",
+      "value": 0.1
+     },
+     "reason": false
+    },
+    {
+     "query": "false-positive-order",
+     "status": "invalid",
+     "value": false,
+     "reason": "Expected value, received difference."
+    },
+    {
+     "query": "chosen-test",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": "less",
+        "judgment": "less",
+        "rule": "lower-false-positive",
+        "status": "ok"
+       }
+      ],
+      "decision": "which-test",
+      "meaning": [
+       "option",
+       "do-smear",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "test",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "smear"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "do-smear",
+      "policy": {
+       "source": "Baron p.173: read a negative smear as indicating Chamber; its false-positive rate is 10% versus 20% for tetherscopy",
+       "status": "reported"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    },
+    {
+     "query": "prior-chamber",
+     "status": "ok",
+     "value": 0.8,
+     "reason": false
+    },
+    {
+     "query": "accuracy-by-test",
+     "status": "unsupported",
+     "value": false,
+     "reason": "condition is not licensed by which-test."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+URL: https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/utility-measurement/718BA55EA9F77AEF03FB5F99C515742D
+Retrieved: 2026-09-22
+Chapter 14: Utility measurement
+pp. 315-338
+
+The normative theory of decision making is closely related to several applied fields. These include
+decision analysis
+1
+and cost-effectiveness analysis. This chapter and the next discuss the problem of measuring utility for such applied purposes. This chapter concerns basic comparisons of the utility of two outcomes.

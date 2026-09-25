@@ -1,0 +1,109 @@
+                 This is a portion of the eBook at doi:10.7551/mitpress/15931.001.0001
+
+
+
+                    Coherence                                                                                                   173
+
+
+
+                        More importantly, the two kinds of concepts have distinct informational
+                    profiles. Natu­ral concepts typically give rise to rather precise expectations
+                    about the distribution of properties among their exemplars and resists cross-­
+                    classification at the same hierarchical level. Social concepts, by contrast,
+                    allow for a high degree of cross-­classification: Individuals often belong to
+                    multiple social categories si­mul­ta­neously. Even when s­ tereotypes are used
+                    to manage the variability encountered in social categorization, no single
+                    social concept exhaustively determines the other traits a person may have.
+                    For instance, someone categorized as a SCIENTIST can be also categorized as
+                    a MUSICIAN, a PARENT, a LIBERAL, or an INTROVERT as social roles and personal
+                    traits overlap freely.
+                        This suggests that when we learn and reason about p
+                                                                          ­ eople, our ­process
+                    resembles “inference learning” (Jones and Ross 2011; Yamauchi et al.
+                    2002).5 That is, we attempt to predict which additional social categories
+                    an individual might belong to by drawing on our general knowledge of
+                    correlations and selecting ­those that best align with our prior understand-
+                    ing of the person. In essence, if we have certain prior knowledge about
+                    an individual x, we expect x to exhibit properties that are positively cor-
+                    related with this knowledge and to lack properties that are negatively
+                    correlated with it.
+                        This idea offers a straightforward explanation of the conjunction fallacy
+                    from a coherentist perspective. Repeating our p
+                                                                  ­ resentation in section 5.6.3,
+                    Tversky and Kahneman (1983) presented participants with a description
+                    of Linda, a thirty-­one-­year-­old ­woman who was single, out­spoken, highly
+                    intelligent, and a philosophy major. As a student, she was deeply engaged in
+                    issues of discrimination and social justice and participated in anti-­nuclear
+                    demonstrations. Participants ­were then asked to assess the likelihood of
+                    Linda being a bank teller versus Linda being both a bank teller and a femi-
+                    nist. In contrast to the laws of probability, most participants found that
+                    Linda being a feminist bank teller was the most likely scenario, demonstrat-
+                    ing a “conjunction fallacy.”
+                        From our perspective, this fallacy arises ­because the attribute of being
+                    a feminist strongly correlates with the characteristics previously described
+                    about Linda. The scenario in which Linda is a feminist bank teller enhances
+                    the conceptual coherence of our repre­sen­ta­tion of Linda more than if she
+                    ­were merely a bank teller. In other words, if our cognitive system priori-
+                    tizes conceptual coherence, it becomes more natu­ral to classify Linda as
+
+
+
+
+Downloaded from direct.​mit.​edu/​books/​oa-monograph/​chapter-pdf/​2602584/​c006800_9780262053419.​pdf by guest on 19 September 2026
+                 This is a portion of the eBook at doi:10.7551/mitpress/15931.001.0001
+
+
+
+                    174                                                                                                Chapter 9
+
+
+
+                    a feminist bank teller, as this aligns better with the provided information.
+                    Conceptual coherence thus generates the expectations that underlie our
+                    explanation of the Linda prob­lem in section 5.6.3. Consequently, our two
+                    accounts reflect complementary aspects of a single explanatory framework.
+                        By contrast, categorizing her as only a bank teller introduces uncertainty
+                    about additional properties she might have—­particularly ­those positively
+                    correlated with being a bank teller (e.g., not being a feminist) but negatively
+                    correlated with our prior knowledge of Linda. In other words, ­
+                                                                                  people,
+                    driven by an inclination for coherence, rely on clusters of covarying attri-
+                    butes when forming conceptual repre­sen­ta­tions. As a result, they may over-
+                    ride statistical reasoning to construct a more internally consistent image of
+                    Linda based on the given description.
+                        A similar approach to the one we are proposing was developed by Siebel
+                    (2002), who builds on Thagard’s coherence model (cf. Trpin and Hartmann
+                    2024). An in­ter­est­ing aspect of Siebel’s analy­sis is that he links coherence
+                    (from the perspective of classical epistemology6) to inference and then to
+                    explanation. According to Siebel, p
+                                                      ­ eople judge Linda as a feminist bank
+                    teller b
+                           ­ ecause this classification establishes more “inferential connections”
+                    with the prior information about her, thereby enhancing our ability to gen-
+                    erate explanations of her characteristics.
+                        From our perspective, the connection to explanation arises naturally,
+                    as inferential connections ultimately reduce to—­and can be understood in
+                    terms of—­covariation patterns embedded in conceptual structures. Rather
+                    than relying on a separate inferential mechanism, we view t­hese connec-
+                    tions as a consequence of the way concepts encode correlations between
+                    properties.
+                        Interestingly enough, experimental evidence on the cross-­classification
+                    of ­people and induction supports the previous ideas (Patalano et al. 2003;
+                    Patalano et al. 2006). P
+                                           ­ eople exhibit a strong preference for using high-­
+                    coherence concepts as a basis for explaining ­people’s features, even when
+                    ­doing so leads them to violate the laws of probability.
+
+
+                    9.5 Conclusion
+
+
+                    In this chapter, we have proposed a novel analy­sis of conceptual coherence
+                    and a method for quantifying it. We claimed that coherence is related to
+                    the compressibility of the covariational structure of concepts—­that is, from
+
+
+
+
+Downloaded from direct.​mit.​edu/​books/​oa-monograph/​chapter-pdf/​2602584/​c006800_9780262053419.​pdf by guest on 19 September 2026
+

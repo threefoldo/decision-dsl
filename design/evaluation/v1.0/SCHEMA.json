@@ -1,0 +1,92 @@
+{
+  "protocol_version": "1.0",
+  "kind": "evaluation_contract_not_decision_language",
+  "obligation_modes": [
+    "replay_source",
+    "derive_result",
+    "represent_only",
+    "retain_open"
+  ],
+  "coverage_verdicts": [
+    "full",
+    "partial",
+    "missing",
+    "source_unresolved",
+    "unreviewed"
+  ],
+  "item_verdicts": [
+    "preserved",
+    "changed",
+    "missing",
+    "invented",
+    "unreviewed"
+  ],
+  "execution_statuses": [
+    "passed",
+    "failed",
+    "not_run",
+    "not_applicable"
+  ],
+  "origins": [
+    "source_stated",
+    "reviewer_derived",
+    "authored_control"
+  ],
+  "question_origins": [
+    "source_paraphrase",
+    "source_quote",
+    "reviewer_task",
+    "no_source_question",
+    "not_reviewed"
+  ],
+  "partial_is_pass": false,
+  "independent_review_required_for_admission": true,
+  "required_card_fields": [
+    "id",
+    "question",
+    "question_origin",
+    "source_refs",
+    "scope",
+    "full_record_admission",
+    "review_status",
+    "meaning_items",
+    "obligations",
+    "probes",
+    "coverage_verdict",
+    "step_status"
+  ],
+  "required_item_fields": [
+    "id",
+    "meaning",
+    "inventory_evidence",
+    "source_refs",
+    "attribution",
+    "origin",
+    "essential",
+    "representation_anchor",
+    "reader_anchor",
+    "verdict"
+  ],
+  "required_obligation_fields": [
+    "id",
+    "mode",
+    "task",
+    "rule",
+    "assumptions",
+    "expected",
+    "expected_origin",
+    "expected_location",
+    "tolerance",
+    "note",
+    "status",
+    "meaning_item_ids"
+  ],
+  "required_probe_fields": [
+    "id",
+    "change",
+    "expected",
+    "origin",
+    "status"
+  ],
+  "null_policy": "Allowed for a source absent question, unreviewed preparation fields, or unperformed results only with the matching explicit state; null cannot mean pass."
+}

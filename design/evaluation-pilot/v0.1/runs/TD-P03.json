@@ -1,0 +1,71 @@
+{
+ "record": "TD-P03",
+ "base": [
+  {
+   "query": "result",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [],
+    "decision": "puzzle-or-book",
+    "meaning": false,
+    "occurred": false,
+    "option": false,
+    "policy": {
+     "source": "Baron p.471 poses the conflict and gives no resolution",
+     "status": "unknown"
+    },
+    "reason": "No source-grounded resolver is supplied.",
+    "status": "unresolved"
+   },
+   "reason": false
+  },
+  {
+   "query": "stated-context",
+   "status": "ok",
+   "value": [
+    [
+     "expects",
+     [
+      "entity",
+      "author",
+      "person",
+      "author"
+     ],
+     [
+      "under",
+      "?",
+      [
+       "at",
+       [
+        "time",
+        "after the manuscript deadline"
+       ],
+       [
+        "emotion",
+        [
+         "entity",
+         "author",
+         "person",
+         "author"
+        ],
+        "sadness",
+        [
+         "decision-ref",
+         "puzzle-or-book"
+        ],
+        [
+         "decision-ref",
+         "puzzle-or-book"
+        ],
+        "anticipated"
+       ]
+      ]
+     ]
+    ]
+   ],
+   "reason": false
+  }
+ ],
+ "probes": []
+}

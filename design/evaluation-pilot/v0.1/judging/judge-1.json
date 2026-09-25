@@ -1,0 +1,678 @@
+{
+ "case-01": {
+  "X": {
+   "items": {
+    "m1": {
+     "mark": "missing",
+     "note": "The repaint/re-carpet start and its growth to a life question are absent."
+    },
+    "m2": {
+     "mark": "changed",
+     "note": "5-10 year horizon and 10 miles present, but 10 miles is first described as how close the next home 'must be' (a requirement), only later as a desire."
+    },
+    "m3": {
+     "mark": "kept",
+     "note": "Given (stay), focus (remodel/move), and deferred paint colour ('may depend on which house') are all recoverable."
+    },
+    "m4": {
+     "mark": "changed",
+     "note": "Three-month deadline kept distinct from the 5-10 year horizon, but joint/consensus decision-making is not stated."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "Nothing about aspirations such as future home value being excluded from givens."
+    },
+    "m6": {
+     "mark": "kept",
+     "note": "Focus is the living situation (remodel/move), unresolved; source only set the frame without a house choice."
+    }
+   },
+   "invented": [
+    "10 miles framed as a threshold for how close the next home 'must be' (hard limit)"
+   ]
+  },
+  "Y": {
+   "items": {
+    "m1": {
+     "mark": "missing",
+     "note": "Anonymized; no initial question or its growth."
+    },
+    "m2": {
+     "mark": "changed",
+     "note": "Only a desired (not required) distance of at most 10 units survives; the living-situation frame and 5-10 year horizon are not recoverable."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "Three decisions with opaque subjects; the givens/focus/deferred hierarchy is not recoverable."
+    },
+    "m4": {
+     "mark": "missing",
+     "note": "No joint consensus or three-month deadline recoverable (time n11 opaque)."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m6": {
+     "mark": "missing",
+     "note": "Which decision is the focus and what it concerns is not recoverable."
+    }
+   },
+   "invented": []
+  }
+ },
+ "case-02": {
+  "X": {
+   "items": {
+    "m1": {
+     "mark": "missing",
+     "note": "Anonymized; Linda's description absent."
+    },
+    "m2": {
+     "mark": "kept",
+     "note": "Region with an added constraint is a subset of the single-constraint region (containment recoverable structurally)."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "Probability query is unsupported; no statement that the conjunction cannot be more probable."
+    },
+    "m4": {
+     "mark": "missing",
+     "note": "No reported finding about participants."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "A defeasible expectation rule from an opaque source is mentioned, but the authors' pattern-completion explanation is not recoverable."
+    }
+   },
+   "invented": []
+  },
+  "Y": {
+   "items": {
+    "m1": {
+     "mark": "kept",
+     "note": "Philosophy graduate, anti-nuclear demonstrations, social justice given as Linda's description (abridged)."
+    },
+    "m2": {
+     "mark": "kept",
+     "note": "feminist-teller confirmed a subset of teller."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "Probability comparison is unsupported; the conclusion that the conjunction cannot be more probable is never stated."
+    },
+    "m4": {
+     "mark": "missing",
+     "note": "No reported finding that most participants rank the conjunction higher."
+    },
+    "m5": {
+     "mark": "kept",
+     "note": "Authors' proposed pattern completion (activist -> feminist expectation), explicitly not a probability."
+    }
+   },
+   "invented": []
+  }
+ },
+ "case-03": {
+  "X": {
+   "items": {
+    "m1": {
+     "mark": "missing",
+     "note": "Two options are opaque tokens."
+    },
+    "m2": {
+     "mark": "missing",
+     "note": "Which goal each option serves is not recoverable; only an anticipated sadness at an opaque time."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "Conditionality exists only as an unstated '?' condition; missing the deadline is not recoverable."
+    },
+    "m4": {
+     "mark": "kept",
+     "note": "Policy unknown, nothing decided; the choice is left unresolved."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "No present-self vs future-self framing."
+    }
+   },
+   "invented": []
+  },
+  "Y": {
+   "items": {
+    "m1": {
+     "mark": "kept",
+     "note": "Crossword puzzle vs working on the book."
+    },
+    "m2": {
+     "mark": "changed",
+     "note": "Anticipated sadness after the deadline is present, but the puzzle's present enjoyment and the link of each option to a goal are absent."
+    },
+    "m3": {
+     "mark": "changed",
+     "note": "Expectation is conditional, but the condition is an unknown '?' rather than 'if I miss the deadline'."
+    },
+    "m4": {
+     "mark": "kept",
+     "note": "Source 'poses the conflict and gives no resolution'; decision unresolved."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "Times 'now' and 'after deadline' present, but no present-self vs future-self framing."
+    }
+   },
+   "invented": []
+  }
+ },
+ "case-04": {
+  "X": {
+   "items": {
+    "m1": {
+     "mark": "missing",
+     "note": "Anonymized; four cards with visible/hidden faces not recoverable."
+    },
+    "m2": {
+     "mark": "missing",
+     "note": "Only an 'implied pairing'; the vowel->even conditional and its direction are not recoverable."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "A 'falsification-style' condition is gestured at, but 'turn a card iff a hidden value could falsify' is not recoverable."
+    },
+    "m4": {
+     "mark": "missing",
+     "note": "Outcomes given for opaque decisions n21/n27; A and 7 not identifiable."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "No reported subject answers."
+    },
+    "m6": {
+     "mark": "missing",
+     "note": "No mention of unknown hidden faces or unknown rule truth."
+    }
+   },
+   "invented": []
+  },
+  "Y": {
+   "items": {
+    "m1": {
+     "mark": "kept",
+     "note": "Four cards A, K, 4, 7 with visible faces and unseen hidden faces."
+    },
+    "m2": {
+     "mark": "kept",
+     "note": "Rule 'vowel implies even'."
+    },
+    "m3": {
+     "mark": "kept",
+     "note": "'Turn a card only if some hidden face could falsify the rule'."
+    },
+    "m4": {
+     "mark": "kept",
+     "note": "A and 7 turned; K and 4 not."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "No reported subject answers."
+    },
+    "m6": {
+     "mark": "kept",
+     "note": "Hidden faces not observed and rule's truth stays unknown."
+    }
+   },
+   "invented": []
+  }
+ },
+ "case-05": {
+  "X": {
+   "items": {
+    "m1": {
+     "mark": "changed",
+     "note": "Only a negative count (50/100) and post-test chances 3/5, 2/5; the joint test-by-disease counts for both tables are not given."
+    },
+    "m2": {
+     "mark": "kept",
+     "note": "Treat if chance exceeds 1/2, from equal error harms."
+    },
+    "m3": {
+     "mark": "kept",
+     "note": "Value of testing is with-test minus without-test expected correctness, with the action set per test result."
+    },
+    "m4": {
+     "mark": "kept",
+     "note": "Table two: value of testing 0."
+    },
+    "m5": {
+     "mark": "kept",
+     "note": "Table three: 0.8 vs 0.7, value 0.1."
+    },
+    "m6": {
+     "mark": "missing",
+     "note": "No information-bias finding."
+    },
+    "m7": {
+     "mark": "missing",
+     "note": "No statement that values ignore test cost."
+    }
+   },
+   "invented": []
+  },
+  "Y": {
+   "items": {
+    "m1": {
+     "mark": "missing",
+     "note": "Numbers 100 and 50 appear as opaque ratio amounts; no joint counts."
+    },
+    "m2": {
+     "mark": "missing",
+     "note": "A >0.5 threshold chooses an opaque option; treating-if-more-likely and equal harms not recoverable."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "Interpolations and differences are given without meaning as test value."
+    },
+    "m4": {
+     "mark": "missing",
+     "note": "A difference of 0 is reported, not recoverable as the test being worthless."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "A difference of 0.1 is reported, not recoverable as test value."
+    },
+    "m6": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m7": {
+     "mark": "missing",
+     "note": "Absent."
+    }
+   },
+   "invented": []
+  }
+ },
+ "case-06": {
+  "X": {
+   "items": {
+    "m1": {
+     "mark": "missing",
+     "note": "Positions 20,5,3,2,1,0.1 listed as idle constants; no ladder of measures."
+    },
+    "m2": {
+     "mark": "missing",
+     "note": "No rising marginal cost."
+    },
+    "m3": {
+     "mark": "changed",
+     "note": "Reduced to 'affine differences ignore position' (20-19 = 1-0); no expected benefit or D."
+    },
+    "m4": {
+     "mark": "missing",
+     "note": "Rule compares two opaque unknown quantities; stop-when-cost-exceeds-benefit not recoverable."
+    },
+    "m5": {
+     "mark": "changed",
+     "note": "Unknown inputs leave the decision unresolved, but they are not identified as D and costs."
+    }
+   },
+   "invented": []
+  },
+  "Y": {
+   "items": {
+    "m1": {
+     "mark": "kept",
+     "note": "Precaution ladder unlocked 20 -> guard 0.1."
+    },
+    "m2": {
+     "mark": "missing",
+     "note": "Costs and added dangers mentioned but not that marginal cost rises."
+    },
+    "m3": {
+     "mark": "changed",
+     "note": "States that two one-point risk reductions are the same size, not that their expected benefit (delta p x D) is the same."
+    },
+    "m4": {
+     "mark": "kept",
+     "note": "Stop when cost of next percent exceeds its reduction in expected disutility."
+    },
+    "m5": {
+     "mark": "kept",
+     "note": "next-cost and next-benefit unspecified, decision left unresolved."
+    }
+   },
+   "invented": []
+  }
+ },
+ "case-07": {
+  "X": {
+   "items": {
+    "m1": {
+     "mark": "kept",
+     "note": "Exhaustive two-outcome distribution 4/5 vs 1/5 (disease identity anonymized)."
+    },
+    "m2": {
+     "mark": "missing",
+     "note": "Readings 1, 0.9, 0.2, 0.9, 0.1 listed without attachment to tests or diseases."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m4": {
+     "mark": "missing",
+     "note": "Decision fails; no better test identified."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m6": {
+     "mark": "kept",
+     "note": "Closed choice between the two labels of 'test' (one test chosen)."
+    }
+   },
+   "invented": []
+  },
+  "Y": {
+   "items": {
+    "m1": {
+     "mark": "kept",
+     "note": "Chamber 4/5, Elks 1/5 prior."
+    },
+    "m2": {
+     "mark": "kept",
+     "note": "Tetherscopy .9/.2 (1/5), smear .9/.1 as in source."
+    },
+    "m3": {
+     "mark": "changed",
+     "note": "Tests compared via false-positive rate (10% vs 20%) reframing; the contrast with targeting the favored hypothesis is absent."
+    },
+    "m4": {
+     "mark": "changed",
+     "note": "Smear-better appears only as the policy's intent; the decision is reported as unresolvable."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "No congruence-heuristic finding or Baron, Beattie and Hershey attribution."
+    },
+    "m6": {
+     "mark": "kept",
+     "note": "'If you could do only one of these tests' quoted."
+    }
+   },
+   "invented": []
+  }
+ },
+ "case-08": {
+  "X": {
+   "items": {
+    "m1": {
+     "mark": "kept",
+     "note": "$6,000,000 heroic procedure vs $1,000 per life vaccination."
+    },
+    "m2": {
+     "mark": "kept",
+     "note": "Redirection dimension: depends on whether this decision maker can redirect."
+    },
+    "m3": {
+     "mark": "kept",
+     "note": "Policy: redirecting surely better if feasible; if not, one-life spending not necessarily wrong; 6,000 lives computed."
+    },
+    "m4": {
+     "mark": "changed",
+     "note": "'Other things equal' kept; 'consistency is not the only virtue' absent."
+    }
+   },
+   "invented": []
+  },
+  "Y": {
+   "items": {
+    "m1": {
+     "mark": "missing",
+     "note": "6,000,000 and 1,000 are opaque ratio quantities."
+    },
+    "m2": {
+     "mark": "missing",
+     "note": "Only a test on whether an opaque value equals 'possible'; redirecting funds not recoverable."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "6,000 computed but called unrelated; decision falls to opaque fallback."
+    },
+    "m4": {
+     "mark": "missing",
+     "note": "Absent."
+    }
+   },
+   "invented": [
+    "the 6,000,000/1,000 ratio is unrelated to and plays no role in the decision"
+   ]
+  }
+ },
+ "case-09": {
+  "X": {
+   "items": {
+    "m1": {
+     "mark": "kept",
+     "note": "Drink-rule intended for similar future evenings (content unspecified)."
+    },
+    "m2": {
+     "mark": "missing",
+     "note": "Only 'expects some relation' between unspecified states; that one violation predicts others is not recoverable."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m4": {
+     "mark": "missing",
+     "note": "Only an anticipated guilt; the three responses to violation are absent."
+    },
+    "m5": {
+     "mark": "kept",
+     "note": "Mechanism attributed to Ainslie's account in Baron, not this person's choice."
+    }
+   },
+   "invented": []
+  },
+  "Y": {
+   "items": {
+    "m1": {
+     "mark": "missing",
+     "note": "An unspecified plan targeting an opaque time; class of similar occasions not recoverable."
+    },
+    "m2": {
+     "mark": "missing",
+     "note": "Expectation between unspecified conditions; content not recoverable."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m4": {
+     "mark": "missing",
+     "note": "Only anticipated guilt; three responses absent."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "No Ainslie attribution recoverable."
+    }
+   },
+   "invented": []
+  }
+ },
+ "case-10": {
+  "X": {
+   "items": {
+    "m1": {
+     "mark": "missing",
+     "note": "Only one study's counts; no three studies."
+    },
+    "m2": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m4": {
+     "mark": "changed",
+     "note": "Counts 13/13 variety together and 13/25 same one-at-a-time kept, but the comparison fails so 'simultaneous yields more variety' is not concluded."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "Absent."
+    }
+   },
+   "invented": []
+  },
+  "Y": {
+   "items": {
+    "m1": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m2": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m4": {
+     "mark": "missing",
+     "note": "Numbers 13, 13, 25, 13 given without meaning."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "Absent."
+    }
+   },
+   "invented": []
+  }
+ },
+ "case-11": {
+  "X": {
+   "items": {
+    "m1": {
+     "mark": "missing",
+     "note": "10, 8, 16 are opaque positions."
+    },
+    "m2": {
+     "mark": "missing",
+     "note": "Midpoints with zero computed without meaning; equal cost/all funds to one not recoverable."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "Two opaque-sourced decisions; the best-guess vs upper-bound rules not recoverable."
+    },
+    "m4": {
+     "mark": "missing",
+     "note": "Outcomes for opaque options; difference 1 without meaning."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m6": {
+     "mark": "missing",
+     "note": "Absent."
+    }
+   },
+   "invented": []
+  },
+  "Y": {
+   "items": {
+    "m1": {
+     "mark": "kept",
+     "note": "Risk A 10; risk B best guess 8, upper bound 16."
+    },
+    "m2": {
+     "mark": "changed",
+     "note": "Halving (midpoint) and all funds to one risk present, but equal cost of halving is not stated and is called unexplained."
+    },
+    "m3": {
+     "mark": "kept",
+     "note": "Best-guess rule vs government practice of upper 95% bound."
+    },
+    "m4": {
+     "mark": "kept",
+     "note": "Best guess -> fund A; upper bound -> fund B; 1 death/year worse."
+    },
+    "m5": {
+     "mark": "changed",
+     "note": "Unbiasedness appears as the best-guess practice's assumption, not as an untested assumption on which the conclusion depends."
+    },
+    "m6": {
+     "mark": "missing",
+     "note": "No note of the source's ten-vs-eight inconsistency."
+    }
+   },
+   "invented": []
+  }
+ },
+ "case-12": {
+  "X": {
+   "items": {
+    "m1": {
+     "mark": "missing",
+     "note": "Two opaque object entities; same price and correlated damage not recoverable."
+    },
+    "m2": {
+     "mark": "missing",
+     "note": "-12, -10, +200 shifts without meaning as premiums/payout; only-one-affordable absent."
+    },
+    "m3": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m4": {
+     "mark": "missing",
+     "note": "Conjunction chooses an opaque second option; money dominance not recoverable."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "Absent."
+    },
+    "m6": {
+     "mark": "missing",
+     "note": "Absent."
+    }
+   },
+   "invented": []
+  },
+  "Y": {
+   "items": {
+    "m1": {
+     "mark": "changed",
+     "note": "Damaged together or not at all kept; the same $200 purchase price is absent."
+    },
+    "m2": {
+     "mark": "kept",
+     "note": "Premiums $12 vs $10, same $200 payout, insure one."
+    },
+    "m3": {
+     "mark": "kept",
+     "note": "Worth $800/$200 recorded but unused; flat $200 payout."
+    },
+    "m4": {
+     "mark": "kept",
+     "note": "Money dominance -> insure the other (cheaper) vase."
+    },
+    "m5": {
+     "mark": "missing",
+     "note": "No reported finding that most subjects insured the loved vase."
+    },
+    "m6": {
+     "mark": "missing",
+     "note": "No consolation explanation."
+    }
+   },
+   "invented": []
+  }
+ }
+}

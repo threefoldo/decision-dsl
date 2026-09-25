@@ -1,0 +1,263 @@
+{
+  "inventory_version": "0.6",
+  "date": "2026-09-24",
+  "status": "working_draft_not_acceptance_freeze",
+  "foundation_version": "1.0",
+  "source_scope_version": "local-literature-v1",
+  "previous_draft": "0.5",
+  "input_documents": [
+    {
+      "path": "FOUNDATION-v1.0.md",
+      "sha256": "fe05b753105585815ea918dc470b7cae5e3455ca93a7b411a3ab468d9af19c4e"
+    },
+    {
+      "path": "learning/reference/LOCAL-LITERATURE-v1.json",
+      "sha256": "35246da99d34805eebfaa91be9977b796e3c3f2d93772fcbb72b5d7803b7c1a3"
+    },
+    {
+      "path": "learning/reference/inventory/README.md",
+      "sha256": "030a759d742fb1e2d9d5430e2f2cdf04a31cb2c06087f5425a2f06cb2a9ffc84"
+    },
+    {
+      "path": "design/foundation/v1.0/MANIFEST.json",
+      "sha256": "d24e4d5ec9610c85330e342d70e0dc738b456608205e99ef4bfeb9918732746e"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/CHECKS.json",
+      "sha256": "e5713a82838ea0a7c7e668c60419a0d345e926d4db5da6cfdfe5d34545f170d0"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/CONCEPTS.json",
+      "sha256": "32760003ebaffd9256df32ac289e8eff8214b37d5f105e7d164f876367f066ab"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/INVENTORY.md",
+      "sha256": "fe6c40156fe0595fc09ed78c81f8090a3b47592001965a7e1fce7479f726c917"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/MANIFEST.json",
+      "sha256": "42bf5bef6f7b578f3a5b0c79460f81f34c0435a7a11f3f605a73965058fae2ec"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/PROBLEMS.json",
+      "sha256": "5e8297283fb14f684185106f4519f1bb33156f3151c35fa584f6a7287347e459"
+    },
+    {
+      "path": "learning/reference/inventory/v0.1/SOURCES.json",
+      "sha256": "1f362e5f205cf11c4161579d257e93722b951415a518841b25cfa27e7fa8a949"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/CHECKS.json",
+      "sha256": "3633369e13e082103eeb659121e8f8fac4bb0de74f4ec75eb26bed5138100114"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/CONCEPTS.json",
+      "sha256": "56d739b9804e2b817e811d0ac5715c4c298c67334ec210db195b5e0c545d6a57"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/INVENTORY.md",
+      "sha256": "6341fce37aea085d6b11aadea723e3baf757e1f66d50a409ea1564eb3269113b"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/MANIFEST.json",
+      "sha256": "ce6ddb6c067d0f5634a09eafcd719e352ccf2382e1ade9caf8c2446f0b1fe46e"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/PROBLEMS.json",
+      "sha256": "c0c03a94b97a5eaaaa69a7d77428e99ab0dceaf0786a31fabe92e54dfaed2c08"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/READING-REVIEW.json",
+      "sha256": "d41b384922bbba3540cbed2388003f1c9a7a1452520bda978a71c2102e2e9009"
+    },
+    {
+      "path": "learning/reference/inventory/v0.2/SOURCES.json",
+      "sha256": "cc1363d87a7bdcdd7f38eb32f2af8fab017fcb65958e13c3dcb8aae530c52c00"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/BIAS-INDEX.json",
+      "sha256": "6ccfe2c7dd880e6ce589cf4f1f7d94c1f4e5b2e73bdb95e10886b1fd78a1cba0"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/CHECKS.json",
+      "sha256": "175366a5689c766c754498e870470bdce08974914cc7825388129eaa84f987f7"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/CONCEPTS.json",
+      "sha256": "cad2e07b1570a2847cdf5aa4933303d2657206784a1cbc765318e8492b3082cb"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/INVENTORY.md",
+      "sha256": "45618e08fc401865f6694c15ce7d7a29b3b9cb3e46072c9812764a91dceec3a5"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/MANIFEST.json",
+      "sha256": "cce46b9f77fe4332d5230ffc4213e8624c1816dfdc98841f462f384281590ce6"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/PROBLEMS.json",
+      "sha256": "125703e2700447642018226bedf600b949dedfd6aff9c947a7b1952fe91c249a"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/READING-REVIEW.json",
+      "sha256": "b81d4e934c5456366d68f6c086139e83bf00e4085e69490604b2e2989e652426"
+    },
+    {
+      "path": "learning/reference/inventory/v0.3/SOURCES.json",
+      "sha256": "8b9583a64263c45c08e885136f93a6a8a4c8f13dde163d9ad808f4acefeff760"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/BIAS-INDEX.json",
+      "sha256": "20231ee5c880e1cff76653d56ef7924140ca8b7d548377cd82052d15ab392f42"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/CHECKS.json",
+      "sha256": "96986b28b8c35a795873a410e5c2bed04585dfdcd1e2677ec360b840cdd1b359"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/CONCEPTS.json",
+      "sha256": "ad4ae938f59b29db53034fe3ae5e909bb2c4a56600726d072c172c5dcfa822d5"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/INVENTORY.md",
+      "sha256": "1c85eda8070214c6ab54f5acd46d459943721b61bbca710dd1abedf0f062a7d3"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/MANIFEST.json",
+      "sha256": "441766847314cb19b1355d8688033b1d1ca40545e84a6994b498de999150fb44"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/PROBLEMS.json",
+      "sha256": "926c1f44d09df350c24797548f9add672130930594af0bbae2b1b78b041c24bc"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/READING-REVIEW.json",
+      "sha256": "0c0dbe8c59806c8852f40c41438245697c3103b06b1ecab2f1f8476204200f9d"
+    },
+    {
+      "path": "learning/reference/inventory/v0.4/SOURCES.json",
+      "sha256": "98d42854e9e46bb94d47c54501375146559e0cac5e17ae929701e4fb41de4f3c"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/BIAS-INDEX.json",
+      "sha256": "291c9bd67d334b4c1c72e96e4ba262d5dbbeeed0965a4b865f90a8f9861a44eb"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/CHECKS.json",
+      "sha256": "617f5b4794550c2fbb510494e4e836781b8767c4232069f6c32db6431d0e6518"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/CONCEPTS.json",
+      "sha256": "309e89ced519fde5a9abfc425f58200c06a71a70331c67c9a15e3369e5b6d916"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/INVENTORY.md",
+      "sha256": "f8efc7b31c17ae7b72514032d56cd3914f684245b0db31187fb4715a3c8dd877"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/MANIFEST.json",
+      "sha256": "c1860ea4d4386090890e9b7619a3ab5df378782c8681d22d4d68cbad89984212"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/PROBLEMS.json",
+      "sha256": "47824e7e0e2daf31187447e29fe371ae071d07a558dfd48711910268cadc34f4"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/READING-REVIEW.json",
+      "sha256": "c3233d1e385da6f7378b9cf87083c2997e7048a806761e61dc643c3af7696c04"
+    },
+    {
+      "path": "learning/reference/inventory/v0.5/SOURCES.json",
+      "sha256": "117ae24da7ddced5ff7dc9bb3b5171af1e4ff99f9c21be2bdfdba6ba4409fe21"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "learning/reference/inventory/v0.6/SOURCES.json",
+      "sha256": "1cd6787a9d3b2689668b585b134c945f5444f322a7cda647a51f734f6a942ec0"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/CONCEPTS.json",
+      "sha256": "4984ce6b4485cbcb65f477989b9a388528f3c447430819494bb3cb56f3e966d3"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/PROBLEMS.json",
+      "sha256": "cee771691b4402381c7a7901077aef3b507f58e2bf8c01ad59009afa226a0734"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/READING-REVIEW.json",
+      "sha256": "cc3374253bb43aeca460e346267357172dd874d663ef63856137cbc6a3366cbc"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/BIAS-INDEX.json",
+      "sha256": "f46b28932e52257fe28abc273b528c8b1cdfa8e98e3018cd5a21c977ab974994"
+    },
+    {
+      "path": "learning/reference/inventory/v0.6/INVENTORY.md",
+      "sha256": "53f9d067757bc5601b9e35b5a400fe3a1ae5e7e15eb1dad239f3bb439a8ea1f7"
+    }
+  ],
+  "mutable_navigation": [
+    "learning/reference/inventory/CURRENT.md",
+    "learning/reference/README.md"
+  ],
+  "source_hash_register": "learning/reference/inventory/v0.6/SOURCES.json",
+  "checks": "learning/reference/inventory/v0.6/CHECKS.json",
+  "new_full_reading_units": [
+    "DQ-CH05",
+    "DQ-CH06",
+    "DQ-CH07",
+    "DQ-CH08",
+    "DQ-CH09",
+    "DQ-CH10",
+    "DQ-CH11",
+    "DQ-CH12",
+    "DQ-CH13",
+    "DQ-CH14",
+    "DQ-CH15",
+    "DQ-CH16",
+    "TD4-CH05",
+    "TD4-CH06",
+    "TD4-CH07",
+    "TD4-CH08",
+    "TD4-CH09",
+    "TD4-CH10",
+    "TD4-CH11",
+    "TD4-CH12",
+    "TD4-CH13",
+    "TD4-CH14",
+    "TD4-CH15",
+    "TD4-CH16",
+    "TD4-CH17",
+    "TD4-CH18",
+    "TD4-CH19",
+    "TD4-CH20",
+    "RWC-CH01",
+    "RWC-CH02",
+    "RWC-CH03",
+    "RWC-CH04",
+    "RWC-CH05",
+    "RWC-CH06",
+    "RWC-CH07",
+    "RWC-CH08",
+    "RWC-CH09",
+    "RWC-CH10",
+    "RWC-CH11"
+  ],
+  "grammar_and_library_versions_evaluated": [],
+  "numbered_chapter_progress": {
+    "drafted": 47,
+    "total": 47,
+    "remaining_reading_passes": 0
+  },
+  "completeness_claim": false,
+  "independent_review": false,
+  "experiment_policy": "No experiment, notebook, source, data, grammar, runtime, frozen foundation, or prior inventory draft changed or executed.",
+  "unresolved": [
+    "Independent completeness, identity, atomicity and source-fidelity review",
+    "Cross-source overlap and bias-definition mapping",
+    "65 recorded source issues",
+    "29 other source-unit inventories",
+    "Versioned DSL acceptance evaluation"
+  ]
+}

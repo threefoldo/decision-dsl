@@ -1,0 +1,139 @@
+RULES AND TRADEOFFS                                                                    357
+
+    People who think they want to follow lexical rules, no matter what, may, after
+reflecting, find that in fact they simply have a very high subjective weight for one
+dimension as opposed to another. They do not really think that one dimension has
+absolute priority. Consider the claim that life should come before everything else.
+Suppose that a health insurance company (in determining what treatments its policies
+will cover) has a choice of saving the life of Mr. Smith by paying for a heroic op-
+eration that will cost millions of dollars or else paying for treatment to cure arthritis
+in 1 million policyholders. (I pick arthritis because it is painful but not usually life
+threatening.) If we wanted to put life ahead of everything else, we might still balk
+and decide to pay for Mr. Smith’s operation. Now let us suppose, however, that the
+success of the operation is not a certainty but rather a probability (p). Suppose that
+p were .001. Would we still prefer the operation? What if p were .000001? It seems
+that there must be a value of p sufficiently small so that our preference would switch.
+If such a value of p exists (above zero), then we are, in fact, willing to trade off the
+two attributes at issue — life and pain. That is, we are willing to say that some finite
+interval on the pain scale is equivalent to a nonzero interval on the life scale. The
+nonzero interval on the life attribute is just the interval between no change at all and
+a p probability of saving a life. This interval is equivalent to (or less than) the interval
+between the status quo and the arthritis cure, on the pain scale.
+    Some of our resistance to the idea of making tradeoffs is caused by our attach-
+ment to certain prescriptive rules of decision making. Lexical rules may prevent us
+from sliding down slippery slopes, in which one decision, justified in its own right,
+sets a precedent for similar decisions that are not well justified. A decision analysis
+might tell an official, for example, that the gain from taking a small bribe is greater
+than the harm that this single act would cause. The slippery-slope rule would tell
+the official, however, that accepting one bribe might be like trying cocaine “once”; it
+might become a habit, and then the harm would be much greater. Similarly, people
+argue that if we allow life to be sacrificed for one reason (mercy killing, for exam-
+ple), we might be more willing to allow it to be taken for other reasons (lack of
+enforcement of safety regulations, for example).
+    Instead of invoking the slippery-slope rule, I would argue that the decision anal-
+ysis that led to taking the bribe was seriously incomplete, because it ignored a major
+consequence of the choice in question, namely, its effect on later decisions about
+bribes. Therefore, we do not need the “slippery-slope” argument, if we do a thor-
+ough analysis. Also, when we decide to favor one dimension (or goal), such as life,
+we are always ignoring some other dimension, such as pain, and that bias could lead
+us down a slippery slope as well. If we insist on taking small chances to save lives
+when we could be curing pain instead, we might become callous to pain. Slippery
+slopes can work both ways. To neglect this fact is to fail to be sensitive to evidence
+on both sides of the question.
+    Nonetheless, lexical rules can be useful prescriptive devices for self-control. As
+a rule of thumb, it may be helpful to us to think that certain things always “come
+before” others — but it is difficult to justify such rules as normative in decision
+making (Baron, 1986).
+358                                                   DECISION ANALYSIS AND VALUES
+
+The value of human life
+Governments must often make decisions that involve a tradeoff between money and
+human life. Lives are saved by regulation of motor vehicle safety, workplace safety,
+pharmaceutical sales, nuclear power plant operation, and release of chemicals into
+the environment. In each of these cases, additional lives could be saved if regulations
+were strengthened, but more money would be spent by businesses and government
+agencies. Money could also be saved by weakening the regulations, but more deaths
+would result. Individuals and insurance companies must make the same tradeoff in
+deciding whether to purchase additional safety, whether that takes the form of new
+tires for the family car or a costly medical test that is unlikely to discover anything
+wrong. How much should be spent to save one human life?
+     To some, the need for consistency implies that this question has an answer. It
+seems inconsistent to spend $6 million on a heroic medical procedure to save one
+life when we could save another life for only $1,000 by vaccinating more children
+against measles. But inconsistency of this sort may not be a useful guide to decision
+making. If we can redirect the $6 million to saving six thousand lives instead of
+one life, that is surely better (other things being equal). If, however, redirecting the
+$6 million is not an option, then it is not necessarily wrong to spend this on one
+life. If we do not have a better option, the existence of hypothetical better options is
+irrelevant. It therefore matters who the decision maker is. An individual physician
+in private practice cannot direct his patients, or their insurers, to donate money for
+vaccination in the Third World instead of lung transplants in the United States, even
+if vaccination saves more lives per dollar than transplants. A government might be
+able to do this through law, but at the risk of not staying in power to do other good
+things. Consistency, then, is not the only virtue here.
+     On the other hand, it may sometimes be useful to attempt to measure the mon-
+etary value of human life for certain purposes. For example, the U.S. government
+sets standards for chemicals in the environment and for food additives. It has been
+argued that some of these regulations are so costly and ineffective that weakening
+them could save tens of millions of dollars per life or more, while strengthening
+other regulations could save lives for a few thousand dollars each (Breyer, 1993;
+Tengs, Adams, Pliskin, Safran, Siegel, Weinstein, and Graham, 1995). The govern-
+ment has the power to bring these regulations into line by specifying a fixed cost per
+life year and then imposing regulations only when the cost of the regulations per life
+saved is less than that cost (assuming no other effects of the regulation). Siegel, J. E.
+     Several methods have been used to set a monetary value for life (Schelling, 1968).
+The most sensible measures are based on the measurement of willingness to pay for
+reductions in the probability of death (or to accept money for taking risk).9 For
+example, if you were exposed to a virus that had a .000001 chance of causing sudden
+and painless death within a week, how much would you pay now for the cure (if this
+were your only chance to buy it)? Risk is used because it does not make much sense
+    9 Less sensible methods are based on such indices as production (which makes retired people worthless)
+
+or the value of a person to others (which neglects the desire of a person to live).
+THE VALUE OF HUMAN LIFE                                                              359
+
+to ask people how much they would pay to avoid being killed. In this case, if you
+said that you would pay $10, an estimate of the value you place on your life would
+be $10/.000001, or $10 million.
+     Jones-Lee (1989) reviewed a variety of (mostly British) studies of willingness to
+pay. Some of these studies looked at the effect of job-related risk on wages. Others
+asked people explicitly, in a great variety of ways, how much they were willing to
+pay for a certain reduction in the yearly probability of death (from a particular cause,
+or in general). The various measures showed surprising agreement: The value of life
+was on the order of $1 million (as opposed to $100,000 or $10 million).
+     In decision analyses concerning money and life, adjustments are often made to
+represent the changing value of life as a function of the age of those affected, as in
+the use of QALYs (described in Chapter 13). Comparison of two treatment choices
+is made in terms of the number of years of life that each choice leads to, corrected for
+the quality of the life, a life of pain being counted as some fraction of a life without
+pain. By this sort of analysis, coronary bypass surgery may be worth its cost largely
+because it improves the quality of life, not because it lengthens life very much.
+     A disturbing fact that emerges in most studies of the value of life is that life is
+worth more to the rich than to the poor. This need not mean what it seems to mean,
+however. Our concern here is not with the ultimate value of life but rather with the
+tradeoff between life and money. The root fact may be, then, not that life is worth
+less to the poor but, rather, that money is worth more, in utility terms. This follows
+from the principle of declining marginal utility. In the virus example just described,
+suppose that a very rich person and a poor person were give a choice between the
+cure and $10,000. The rich person would take the cure, because it seems worth at
+least $10,000, given that he does not need the money much for anything else. The
+poor person might well prefer the money, thinking of what else could be bought with
+it that is so sorely needed. Of course, it may also be true that the lives of the rich
+are truly better than the lives of the poor. One implication of the general difference,
+whatever its cause, is that a given level of government regulation of safety might be
+too little for the rich but too much for the poor. The rich might want to buy more
+safety on their own. The poor might prefer that the money be given to them rather
+than spent on their safety.
+     Life may also change its value as a function of age and life expectancy. The last
+chapter discussed the idea of quality adjusted life years (QALYs) as a measure of
+the utility of a medical intervention. By this standard, the death of a person who has
+a long life expectancy is a greater loss than the death of a person with a short life
+expectancy. And such a standard is not unreasonable. Your life has value to you —
+at least in part — because of what you do with it. In general, the longer your life, the
+more you can do.
+     What about infants and fetuses? (In the case of fetuses, let us assume that they
+are wanted, putting aside the question of decisions about bringing people into exis-
+tence or not.) They have the longest life expectancy of all, on the average, but it can
+be argued that their death is less serious that that of an older child or an adult. Singer
+(1993) carries out a kind of multiattribute analysis (although he doesn’t call it that)
+

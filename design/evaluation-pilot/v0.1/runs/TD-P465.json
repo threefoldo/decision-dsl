@@ -1,0 +1,157 @@
+{
+ "record": "TD-P465",
+ "base": [
+  {
+   "query": "money-if-damaged-loved",
+   "status": "ok",
+   "value": {
+    "interpretation": "money",
+    "provenance": [],
+    "role": "point",
+    "unit": "usd",
+    "value": 188
+   },
+   "reason": false
+  },
+  {
+   "query": "money-if-damaged-other",
+   "status": "ok",
+   "value": {
+    "interpretation": "money",
+    "provenance": [],
+    "role": "point",
+    "unit": "usd",
+    "value": 190
+   },
+   "reason": false
+  },
+  {
+   "query": "dominance",
+   "status": "ok",
+   "value": true,
+   "reason": false
+  },
+  {
+   "query": "money-choice",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [
+     {
+      "expected": true,
+      "judgment": true,
+      "rule": "dominates",
+      "status": "ok"
+     }
+    ],
+    "decision": "insure-one",
+    "meaning": [
+     "option",
+     "insure-other",
+     [
+      "answer",
+      [
+       "interpreted",
+       {
+        "interpretation": "insured",
+        "provenance": [],
+        "role": "value",
+        "unit": false,
+        "value": "other"
+       }
+      ]
+     ]
+    ],
+    "occurred": false,
+    "option": "insure-other",
+    "policy": {
+     "source": "Money-only comparison; both vases are damaged together or not at all and each policy pays 200 dollars",
+     "status": "hypothesis"
+    },
+    "reason": false,
+    "status": "resolved"
+   },
+   "reason": false
+  }
+ ],
+ "probes": [
+  {
+   "id": "x1",
+   "change": "The loved vase's premium falls from $12 to $8.",
+   "results": [
+    {
+     "query": "money-if-damaged-loved",
+     "status": "ok",
+     "value": {
+      "interpretation": "money",
+      "provenance": [],
+      "role": "point",
+      "unit": "usd",
+      "value": 192
+     },
+     "reason": false
+    },
+    {
+     "query": "money-if-damaged-other",
+     "status": "ok",
+     "value": {
+      "interpretation": "money",
+      "provenance": [],
+      "role": "point",
+      "unit": "usd",
+      "value": 190
+     },
+     "reason": false
+    },
+    {
+     "query": "dominance",
+     "status": "ok",
+     "value": false,
+     "reason": false
+    },
+    {
+     "query": "money-choice",
+     "status": "ok",
+     "value": {
+      "adopted": false,
+      "checks": [
+       {
+        "expected": true,
+        "judgment": false,
+        "rule": "dominates",
+        "status": "ok"
+       }
+      ],
+      "decision": "insure-one",
+      "meaning": [
+       "option",
+       "insure-loved",
+       [
+        "answer",
+        [
+         "interpreted",
+         {
+          "interpretation": "insured",
+          "provenance": [],
+          "role": "value",
+          "unit": false,
+          "value": "loved"
+         }
+        ]
+       ]
+      ],
+      "occurred": false,
+      "option": "insure-loved",
+      "policy": {
+       "source": "Money-only comparison; both vases are damaged together or not at all and each policy pays 200 dollars",
+       "status": "hypothesis"
+      },
+      "reason": false,
+      "status": "resolved"
+     },
+     "reason": false
+    }
+   ]
+  }
+ ]
+}

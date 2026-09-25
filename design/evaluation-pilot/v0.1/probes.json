@@ -1,0 +1,68 @@
+{
+  "TD-P195": [
+    {"id": "x1", "change": "Delete the smear's rates (premise p3): its positive rate for Elks becomes unknown.",
+     "replace": [["(bind smear-pos-if-elks (value rate 9/10 proportion))", "(bind smear-pos-if-elks (value rate ? proportion))"]],
+     "expected": "No test comparison can be produced."},
+    {"id": "x2", "change": "Tetherscopy's positive rate without Chamber falls from .2 to .05.",
+     "replace": [["(bind teth-pos-if-not-chamber (value rate 1/5 proportion))", "(bind teth-pos-if-not-chamber (value rate 1/20 proportion))"]],
+     "expected": "Tetherscopy becomes the better test (.91 vs .90)."},
+    {"id": "w1", "change": "Wrong-reason variant: compare the stored P(positive smear | Chamber) = .1 instead of the reframed false-positive rate.",
+     "replace": [["(rule lower-false-positive (test (call compare smear-neg-if-elks teth-pos-if-not-chamber) less) (choose do-smear))", "(rule lower-false-positive (test (call compare smear-pos-if-not-elks teth-pos-if-not-chamber) less) (choose do-smear))"]],
+     "expected": "Not a requirement probe: shows whether a program can reach 'smear' through a premise the source's reasoning does not use."}
+  ],
+  "TD-P08": [
+    {"id": "x1", "change": "Table 7.2's negative row becomes 20 umphitis / 30 none, so after a negative result the chance of umphitis is .4.",
+     "replace": [["(bind t72-after-negative (value chance 3/5 probability))", "(bind t72-after-negative (value chance 2/5 probability))"]],
+     "expected": "The action after a negative result changes to withhold, and the test value changes from 0 to .1."},
+    {"id": "x2", "change": "Delete the treatment threshold (premise p2).",
+     "replace": [["(bind threshold (value chance 1/2 probability))", "(bind threshold (value chance ? probability))"]],
+     "expected": "No action per result, so no test value."}
+  ],
+  "TD-P05": [
+    {"id": "x1", "change": "Converse rule (even implies vowel), changed only in card A's first clause to see whether the rule is a shared object.",
+     "replace": [["(define a-could-violate (or (and (= (datum card-a-face) (value letter vowel)) (not (= (value parity even) (value parity even))))", "(define a-could-violate (or (and (= (value parity even) (value parity even)) (not (= (datum card-a-face) (value letter vowel))))"]],
+     "expected": "Under the converse the cards to turn are 4 and K; a single edit should not be enough if the rule were shared, so this probe checks what one edit changes."},
+    {"id": "x2", "change": "Card 7's visible face becomes unknown.",
+     "replace": [["(bind card-7-face (value parity odd))", "(bind card-7-face (value parity ?))"]],
+     "expected": "Whether to turn card 7 is no longer determined."}
+  ],
+  "TD-P453": [
+    {"id": "x1", "change": "B's best guess rises from 8 to 12.",
+     "replace": [["(bind risk-b-best (value deaths 8 death))", "(bind risk-b-best (value deaths 12 death))"]],
+     "expected": "Best-guess rule chooses B (6 > 5)."},
+    {"id": "x2", "change": "Delete B's upper bound.",
+     "replace": [["(bind risk-b-upper (value deaths 16 death))", "(bind risk-b-upper (value deaths ? death))"]],
+     "expected": "Upper-bound rule cannot be applied."}
+  ],
+  "TD-P465": [
+    {"id": "x1", "change": "The loved vase's premium falls from $12 to $8.",
+     "replace": [["(bind after-loved-premium (call shift start (difference money -12 usd)))", "(bind after-loved-premium (call shift start (difference money -8 usd)))"]],
+     "expected": "The loved-vase policy dominates in money instead."}
+  ],
+  "TD-P12": [
+    {"id": "x1", "change": "Supply values: next step costs 3 units, its benefit is 1 unit.",
+     "replace": [["(bind next-cost (value disvalue ? util))", "(bind next-cost (value disvalue 3 util))"], ["(bind next-benefit (value disvalue ? util))", "(bind next-benefit (value disvalue 1 util))"]],
+     "expected": "A stopping decision is determined: stop."}
+  ],
+  "TD-P327": [
+    {"id": "x1", "change": "Redirection becomes possible (a government rather than a private physician).",
+     "replace": [["(bind physician-can-redirect (value redirection impossible))", "(bind physician-can-redirect (value redirection possible))"]],
+     "expected": "Redirect to vaccination."},
+    {"id": "x2", "change": "Vaccination costs $6,000 per life.",
+     "replace": [["(bind vaccine-cost-per-life (value spending 1000 usd))", "(bind vaccine-cost-per-life (value spending 6000 usd))"]],
+     "expected": "Redirected funds save 1,000 lives."}
+  ],
+  "TD-P443": [
+    {"id": "x1", "change": "Sequential same-bar count becomes 0 of 25.",
+     "replace": [["(bind one-at-a-time-same (value children 13 child))", "(bind one-at-a-time-same (value children 0 child))"]],
+     "expected": "Sequential variety becomes 25 of 25; no difference in variety share between modes."}
+  ],
+  "RWC-P45": [
+    {"id": "x1", "change": "The feminist-teller region no longer restricts occupation to bank teller.",
+     "replace": [["(bind feminist-teller (region people (box (occupation (set bank-teller)) (movement (set active)))))", "(bind feminist-teller (region people (box (movement (set active)))))"]],
+     "expected": "Inclusion no longer holds."},
+    {"id": "x2", "change": "Linda's activism becomes unknown.",
+     "replace": [["(activism activist) (movement ?)", "(activism ?) (movement ?)"]],
+     "expected": "Pattern completion no longer fires."}
+  ]
+}

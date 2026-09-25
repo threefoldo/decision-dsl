@@ -1,0 +1,124 @@
+{
+ "record": "RWC-P45",
+ "base": [
+  {
+   "query": "conjunction-inside-single",
+   "status": "ok",
+   "value": {
+    "counterexample": "none",
+    "status": "subset"
+   },
+   "reason": false
+  },
+  {
+   "query": "completion",
+   "status": "ok",
+   "value": {
+    "attributed-category": "person-type",
+    "causal-claim": false,
+    "dependencies": [
+     {
+      "observed": "activist",
+      "quality": "activism"
+     },
+     {
+      "association": "activist-feminist",
+      "warrant": "Authors' proposed pattern completion, Gardenfors and Osta-Velez ch.5; not a probability"
+     }
+    ],
+    "expected": "active",
+    "kind": "qualitative-expectation",
+    "membership": "not-inferred",
+    "observed": "?",
+    "probability": "unavailable",
+    "status": "expected"
+   },
+   "reason": false
+  },
+  {
+   "query": "probability-order",
+   "status": "unsupported",
+   "value": false,
+   "reason": "probability is not licensed by finite-region."
+  }
+ ],
+ "probes": [
+  {
+   "id": "x1",
+   "change": "The feminist-teller region no longer restricts occupation to bank teller.",
+   "results": [
+    {
+     "query": "conjunction-inside-single",
+     "status": "ok",
+     "value": {
+      "counterexample": {
+       "activism": "activist",
+       "movement": "active",
+       "occupation": "other-job"
+      },
+      "status": "not-subset"
+     },
+     "reason": false
+    },
+    {
+     "query": "completion",
+     "status": "ok",
+     "value": {
+      "attributed-category": "person-type",
+      "causal-claim": false,
+      "dependencies": [
+       {
+        "observed": "activist",
+        "quality": "activism"
+       },
+       {
+        "association": "activist-feminist",
+        "warrant": "Authors' proposed pattern completion, Gardenfors and Osta-Velez ch.5; not a probability"
+       }
+      ],
+      "expected": "active",
+      "kind": "qualitative-expectation",
+      "membership": "not-inferred",
+      "observed": "?",
+      "probability": "unavailable",
+      "status": "expected"
+     },
+     "reason": false
+    },
+    {
+     "query": "probability-order",
+     "status": "unsupported",
+     "value": false,
+     "reason": "probability is not licensed by finite-region."
+    }
+   ]
+  },
+  {
+   "id": "x2",
+   "change": "Linda's activism becomes unknown.",
+   "results": [
+    {
+     "query": "conjunction-inside-single",
+     "status": "ok",
+     "value": {
+      "counterexample": "none",
+      "status": "subset"
+     },
+     "reason": false
+    },
+    {
+     "query": "completion",
+     "status": "unknown",
+     "value": false,
+     "reason": "The applicable value is unknown."
+    },
+    {
+     "query": "probability-order",
+     "status": "unsupported",
+     "value": false,
+     "reason": "probability is not licensed by finite-region."
+    }
+   ]
+  }
+ ]
+}

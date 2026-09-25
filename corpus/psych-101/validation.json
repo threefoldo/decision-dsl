@@ -1,0 +1,30 @@
+{
+  "repository": "marcelbinz/Psych-101",
+  "revision": "611565c66395e2787cd7e3305149bb75dc138024",
+  "file": "raw/train/prompts_training.jsonl",
+  "bytes": 859179475,
+  "sha256": "7a370a94084acd6f73f20d6559214683cfadcab8a1f69e369df285ba75ccef01",
+  "source_checksum_matches": true,
+  "jsonl_rows": 60092,
+  "fields": {
+    "text": 60092,
+    "experiment": 60092,
+    "participant": 60092
+  },
+  "field_types": {
+    "text": "string",
+    "experiment": "string",
+    "participant": "string"
+  },
+  "unique_experiment_identifiers": 76,
+  "unique_experiment_participant_pairs": 60092,
+  "repeated_experiment_participant_pairs": 0,
+  "empty_text_records": 0,
+  "text_characters": {
+    "minimum": 549,
+    "maximum": 168988
+  },
+  "opening_response_markers": 10681650,
+  "records_with_unequal_opening_closing_marker_counts": 0,
+  "scope": "Byte integrity and structural inventory only; marker counts are not independently validated behavioral trial counts."
+}

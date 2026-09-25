@@ -1,0 +1,131 @@
+{
+ "record": "DQ-P01",
+ "base": [
+  {
+   "query": "given",
+   "status": "ok",
+   "value": [
+    [
+     "selected",
+     [
+      "entity",
+      "carl",
+      "person",
+      "Carl"
+     ],
+     [
+      "option",
+      "stay",
+      [
+       "answer",
+       [
+        "interpreted",
+        {
+         "interpretation": "area",
+         "provenance": [],
+         "role": "value",
+         "unit": false,
+         "value": "stay"
+        }
+       ]
+      ]
+     ],
+     [
+      "time",
+      "next five to ten years"
+     ]
+    ],
+    [
+     "selected",
+     [
+      "entity",
+      "leitha",
+      "person",
+      "Leitha"
+     ],
+     [
+      "option",
+      "stay",
+      [
+       "answer",
+       [
+        "interpreted",
+        {
+         "interpretation": "area",
+         "provenance": [],
+         "role": "value",
+         "unit": false,
+         "value": "stay"
+        }
+       ]
+      ]
+     ],
+     [
+      "time",
+      "next five to ten years"
+     ]
+    ]
+   ],
+   "reason": false
+  },
+  {
+   "query": "focus",
+   "status": "ok",
+   "value": {
+    "options": [
+     [
+      "option",
+      "remodel",
+      "?"
+     ],
+     [
+      "option",
+      "move",
+      "?"
+     ]
+    ],
+    "scope": "open"
+   },
+   "reason": false
+  },
+  {
+   "query": "result",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [],
+    "decision": "living-situation",
+    "meaning": false,
+    "occurred": false,
+    "option": false,
+    "policy": {
+     "source": "Decision Quality ch.4: the frame is set; no house choice is made in this passage",
+     "status": "unknown"
+    },
+    "reason": "No source-grounded resolver is supplied.",
+    "status": "unresolved"
+   },
+   "reason": false
+  },
+  {
+   "query": "deferred",
+   "status": "ok",
+   "value": {
+    "adopted": false,
+    "checks": [],
+    "decision": "paint-colour",
+    "meaning": false,
+    "occurred": false,
+    "option": false,
+    "policy": {
+     "source": "Deferred: may depend on which house",
+     "status": "unknown"
+    },
+    "reason": "No source-grounded resolver is supplied.",
+    "status": "unresolved"
+   },
+   "reason": false
+  }
+ ],
+ "probes": []
+}

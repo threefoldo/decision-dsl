@@ -1,0 +1,139 @@
+172                                                          HYPOTHESIS TESTING
+
+      hypothesis. The direct way is to try the white door. The indirect way is
+      to try the black door.
+
+    Similarly, when subjects use the successive-scanning strategy, they choose exam-
+ples consistent with their current hypothesis, rather than those that are inconsistent.
+    Inspired by this finding, Wason (1960, 1968b) told subjects that the sequence 2 4
+6 followed a rule, which they were to discover by providing additional three-number
+sequences as tests. The experimenter would tell the subject whether each of these
+sequences followed the rule or not. One difference between this procedure and that
+of Bruner and his colleagues is that both the number of possible hypotheses and the
+number of possible sequences that could be used to test them were infinite. This fact
+makes the situation more like those typically faced by scientists.
+    Typically, a subject would hypothesize that the rule was “numbers ascending by
+2” and give sequences such as 3 5 7, 1.5 3.5 5.5, 100 102 104, and −6 −4 −2 as
+a series of tests. If the subject followed this strategy — basically the successive-
+scanning strategy with direct tests — the experimenter would keep saying yes in
+response to each test. Subjects always got the yes answer they expected, and they
+never questioned their favored hypothesis. Many subjects, after several trials like
+this, concluded that their hypothesis must be correct, and they announced that they
+had discovered the rule. The “correct” rule (the rule that the experimenter followed in
+giving feedback) was simply “ascending numbers.” Many subjects did discover this
+rule. To do so, however, they had to use an indirect test of their original hypothesis.
+    Wason’s point was not just that subjects had difficulty discovering his rule (which,
+because of its simplicity, might be considered a kind of trick). Instead, he suggested
+that many subjects failed to consider alternative hypotheses, such as “numbers as-
+cending by a constant” or even “ascending numbers.” Wason’s conclusion is not
+clearly established, however. Subjects may have been trying to test alternative hy-
+potheses for which the answer would be no (for example, ascending even numbers;
+numbers ascending by 2 but less than 100; positive numbers ascending by 2; and so
+forth), but they may have failed to mention these hypotheses. Also Wason did not
+show that that subjects were violating a normative model. Perhaps, given what the
+subjects were told, they were making reasonable assumptions and doing as well as
+they could, given those assumptions. Nonetheless, Wason’s experiments inspired a
+host of similar efforts.
+    The term “confirmation bias” has been used for this kind of behavior (Mynatt,
+Doherty, and Tweney, 1977). The idea is that subjects were trying to confirm their
+hypothesis rather than to test it or falsify it. This suggestion cannot be correct, if
+taken literally. Most responses in these tasks could potentially falsify the hypothesis.
+In the 2 4 6 problem, the test sequence 100 102 104 would falsify the hypothesis
+“ascending even numbers” if the experimenter’s answer were no (meaning, “No, this
+does not follow my rule”).
+    The subjects’ error is supposed to be that they fail to give sequences that don’t fit
+their hypothesis, such as 2 3 5. This may be an error, but producing such sequences
+is no more “trying to falsify” than is producing a sequence that fits. The sequence 2 3
+THE PSYCHOLOGY OF HYPOTHESIS TESTING                                                173
+
+5 could support the hypothesis, if the answer were no, since the hypothesis predicts
+a negative answer for this item. Certainly the subject expects her hypothesis to be
+supported, but this is true no matter what kind of sequence she gives.
+    In sum, if subjects have a problem here, it is not in “trying to confirm.” They
+may have no problem at all. Subjects may well be trying to test alternative hypothe-
+ses (such as ascending even numbers less than 100). The hypotheses they have in
+mind may seem unlikely to us, but nothing in the experiment tells the subject what
+probabilities to assign to various alternative hypotheses.
+    What subjects do in these studies is to provide tests that are congruent with their
+favored hypothesis. As noted, these studies have not shown that this violates any
+normative model. But perhaps it results from the use of a heuristic that might lead
+to such violations. We might call this a congruence heuristic: “To test a hypothesis,
+think of a result that would be found if the hypothesis were true and then look for that
+result (and do not worry about other hypotheses that might yield the same result).”
+    Baron, Beattie, and Hershey (1988) found that subjects did indeed seem to use
+a “congruence heuristic” in which they favored tests or questions that gave a yes
+answer if their favored hypothesis was true, even if this question was nonnormative.
+Here is one of their test questions:
+
+      A patient has a .8 probability of having Chamber-of-Commerce disease
+      and a .2 probability of Elks disease. (He surely has one or the other.)
+      A tetherscopic examination yields a positive result in 90% of patients
+      with Chamber-of-Commerce disease and in 20% of patients without it
+      (including those with some other disease). An intraocular smear yields a
+      positive result in 90% of patients with Elks disease and in 10% of those
+      without it. If you could do only one of these tests, which would it be?
+      Why?
+
+The “tetherscopic” examination yields a yes answer if the favored hypothesis (“Cham-
+ber-of-Commerce disease”) is true. Many subjects chose the tetherscopic examina-
+tion for this reason, even though the “intraocular smear” is a better test in this case.
+(To see why it is better, note that one could interpret a negative result on the in-
+traocular smear as a positive indication of Chamber-of-Commerce disease; looking
+at it this way, the test has a 10% false-positive rate, instead of the 20% rate for the
+tetherscopic examination.)
+     In another procedure, subjects were asked to imagine themselves in everyday sit-
+uations, in which they could ask yes-no questions to test a hypothesis. They were
+asked to evaluate each question (with a numerical rating) as a test. They were later
+asked to give their own probability judgments for the hypothesis and for a yes an-
+swer to each question, first assuming the hypothesis to be true, and then assuming
+it to be false. In the following typical example, a subject gave the highest rating to
+the question that yielded a yes answer if the hypothesis was true, question 2, even
+though question 1 would be more informative, as determined from the subject’s own
+probabilities:
+174                                                                        HYPOTHESIS TESTING
+
+        You open the refrigerator one night and discover that there is water on
+        the floor. You think that the refrigerator has stopped working and the ice
+        has melted. p(H) = .85
+        Question 1. Had there been a large jug of water in the refrigerator?
+        p(D|H) = .1, p(D| ∼ H) = .8, rating = 10
+        Question 2. Was the refrigerator old? p(D|H) = .7, p(D| ∼ H) = .4,
+        rating = 25
+
+Question 1 would have been the most informative because it had such a low proba-
+bility of providing a yes answer if the hypothesis were true; a positive answer would
+essentially rule out the hypothesis.6 On p. 180 I shall explain how to compute these
+probabilities.
+     In sum, it does appear that subjects asked questions designed to yield yes answers
+if their favored hypothesis were true, even when these were not the best questions.
+(Sometimes, or perhaps most of the time, these were the best questions.)
+     Another experiment that seems to show the use of a congruence heuristic is one
+that Jane Beattie and I designed (Beattie and Baron, 1988). Every subject was given
+an envelope with four cards inside it. Each card had a letter (A, B, or C) and a number
+(1, 2, or 3) printed on it. The task was to determine whether a certain rule was true
+of all four cards in the envelope. The rule, for example, might be “If there is a B,
+then there is a 2.” The subject could ask to know whether certain cards were in the
+envelope, naming the card by both letter and number (B1, B2, B3, and so forth). For
+the hypothesis just given, the correct answer would include B1 and B3. However,
+many subjects asked only for B2. Of course, if the rule was true, B2 would be in the
+envelope, but if the rule was false, B1 or B3 would be present, and B2 could still be
+present. Apparently the subjects’ choice of card was made without thinking about
+what card would be found if the rule was false.7
+     Two prescriptive heuristics can be used to avoid the negative effects of the con-
+gruence heuristic. In the first, we ask, “How likely is a yes answer, if I assume that
+my hypothesis is false?” A good test is one that has a high probability of some an-
+swer if the hypothesis is true and a low probability if it is false. We need not have a
+specific alternative hypothesis in mind; rather, we can estimate the latter probability
+on the basis of general background knowledge. For example, in the case just given,
+we might be able to estimate the probability of a yes answer to question 3 if the hy-
+pothesis is false without actually thinking of all the other possible hypotheses. Or,
+in medical diagnosis, we would choose a test that would be unlikely to be positive
+unless that patient had the disease that we suspect; if the patient has appendicitis, for
+example, the white blood cell count would be high.
+   6 Skov and Sherman, 1986, obtained similar results.
+    7 On p. 88, we examined a similar task, in which the subject named only the letter or the number. In
+
+that task, almost all subjects chose the B card, so they always could have gotten a result (1 or 3) that could
+disprove their hypothesis. In our task, the subjects who chose only the B2 card could not possibly get
+such a result.
+

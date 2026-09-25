@@ -1,0 +1,41 @@
+{
+  "inventory_version": "0.1",
+  "date": "2026-09-22",
+  "status": "passed",
+  "checks_scope": "Metadata integrity, source locators, cross-references, source-unit accounting, local link existence, and preservation only; not semantic acceptance.",
+  "task_start_file_count": 478,
+  "unchanged_existing_files": 477,
+  "changed_existing_files": [
+    "learning/reference/README.md"
+  ],
+  "new_files": [
+    "learning/reference/inventory/README.md",
+    "learning/reference/inventory/v0.1/CHECKS.json",
+    "learning/reference/inventory/v0.1/CONCEPTS.json",
+    "learning/reference/inventory/v0.1/INVENTORY.md",
+    "learning/reference/inventory/v0.1/MANIFEST.json",
+    "learning/reference/inventory/v0.1/PROBLEMS.json",
+    "learning/reference/inventory/v0.1/SOURCES.json"
+  ],
+  "unchanged_notebooks": 111,
+  "source_files_checked": 42,
+  "reading_units_checked": 76,
+  "concept_requirements_checked": 17,
+  "problem_records_checked": 30,
+  "retained_seed_ids": 27,
+  "complete_units_claimed": 0,
+  "unit_states": {
+    "selected_passages_only": 4,
+    "not_started": 48,
+    "existing_seeds_only": 24
+  },
+  "source_page_and_text_member_accounting": "All available pages and HTML/text members assigned; no claim that all content has been read.",
+  "markdown_documents_checked": 3,
+  "local_links_checked": 121,
+  "frozen_foundation_and_literature_pins_checked": 2,
+  "frozen_chapter_dependency_pins_checked": 14,
+  "frozen_chapter_source_pins_checked": 13,
+  "experiments_executed": false,
+  "independent_semantic_review": false,
+  "errors": []
+}

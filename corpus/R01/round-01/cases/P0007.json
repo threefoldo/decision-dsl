@@ -1,0 +1,168 @@
+{
+  "id": "P0007",
+  "source": {
+    "dataset": "2021 General Social Survey",
+    "background_source": "/home/norman/work/paper-copilot/data/persona-questionnaire-v1/pilot/reverse-roundtrip-v1/inputs/recorded-background.jsonl",
+    "answer_source": "/home/norman/work/paper-copilot/data/persona-questionnaire-v1/pilot/reverse-roundtrip-v1/inputs/construction-targets.jsonl"
+  },
+  "question": {
+    "id": "satfin",
+    "text": "How are you getting along financially these days?",
+    "answer_codes": [
+      1,
+      2,
+      3
+    ]
+  },
+  "recorded_background": {
+    "id": "P0007",
+    "context": "United States, 2021; partial contemporaneous survey profile; missing circumstances unknown.",
+    "attributes": {
+      "age": {
+        "status": "recorded",
+        "raw_code": 57,
+        "display_value": "57",
+        "missing_tag": null,
+        "missing_label": null
+      },
+      "sex": {
+        "status": "recorded",
+        "raw_code": 2,
+        "display_value": "female",
+        "missing_tag": null,
+        "missing_label": null
+      },
+      "educ": {
+        "status": "recorded",
+        "raw_code": 12,
+        "display_value": "12th grade",
+        "missing_tag": null,
+        "missing_label": null
+      },
+      "degree": {
+        "status": "recorded",
+        "raw_code": 1,
+        "display_value": "high school",
+        "missing_tag": null,
+        "missing_label": null
+      },
+      "marital": {
+        "status": "recorded",
+        "raw_code": 1,
+        "display_value": "married",
+        "missing_tag": null,
+        "missing_label": null
+      },
+      "childs": {
+        "status": "recorded",
+        "raw_code": 4,
+        "display_value": "4",
+        "missing_tag": null,
+        "missing_label": null
+      },
+      "wrkstat": {
+        "status": "recorded",
+        "raw_code": 1,
+        "display_value": "working full time",
+        "missing_tag": null,
+        "missing_label": null
+      },
+      "income16": {
+        "status": "recorded",
+        "raw_code": 18,
+        "display_value": "$40,000 to $49,999",
+        "missing_tag": null,
+        "missing_label": null
+      },
+      "region": {
+        "status": "recorded",
+        "raw_code": 2,
+        "display_value": "midwest",
+        "missing_tag": null,
+        "missing_label": null
+      },
+      "adults": {
+        "status": "missing",
+        "raw_code": null,
+        "display_value": "unknown",
+        "missing_tag": "y",
+        "missing_label": "not available in this year"
+      },
+      "hrs1": {
+        "status": "recorded",
+        "raw_code": 34,
+        "display_value": "34",
+        "missing_tag": null,
+        "missing_label": null
+      },
+      "hrs2": {
+        "status": "missing",
+        "raw_code": null,
+        "display_value": "unknown",
+        "missing_tag": "i",
+        "missing_label": "iap"
+      },
+      "joblose": {
+        "status": "missing",
+        "raw_code": null,
+        "display_value": "unknown",
+        "missing_tag": "i",
+        "missing_label": "iap"
+      },
+      "jobfind": {
+        "status": "missing",
+        "raw_code": null,
+        "display_value": "unknown",
+        "missing_tag": "i",
+        "missing_label": "iap"
+      },
+      "finalter": {
+        "status": "recorded",
+        "raw_code": 1,
+        "display_value": "better",
+        "missing_tag": null,
+        "missing_label": null
+      },
+      "socfrend": {
+        "status": "missing",
+        "raw_code": null,
+        "display_value": "unknown",
+        "missing_tag": "i",
+        "missing_label": "iap"
+      },
+      "socrel": {
+        "status": "missing",
+        "raw_code": null,
+        "display_value": "unknown",
+        "missing_tag": "i",
+        "missing_label": "iap"
+      },
+      "babies": {
+        "status": "recorded",
+        "raw_code": 0,
+        "display_value": "0",
+        "missing_tag": null,
+        "missing_label": null
+      },
+      "preteen": {
+        "status": "recorded",
+        "raw_code": 0,
+        "display_value": "0",
+        "missing_tag": null,
+        "missing_label": null
+      },
+      "teens": {
+        "status": "recorded",
+        "raw_code": 0,
+        "display_value": "0",
+        "missing_tag": null,
+        "missing_label": null
+      }
+    }
+  },
+  "process_evidence": {
+    "status": "unavailable in survey row",
+    "gap": "No think-aloud or causal explanation supplied"
+  },
+  "hypotheses": []
+}

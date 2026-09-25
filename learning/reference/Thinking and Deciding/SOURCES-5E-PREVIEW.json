@@ -1,0 +1,370 @@
+{
+  "access_date": "2026-09-22",
+  "book": {
+    "title": "Thinking and Deciding",
+    "authors": [
+      "Jonathan Baron"
+    ],
+    "edition": 5,
+    "publisher": "Cambridge University Press",
+    "catalog_publication_year": 2023,
+    "frontmatter_copyright_and_first_publication_year": 2024,
+    "date_note": "Publisher metadata dates print publication to 2023-08-10 and digital publication to 2023-09-22; publisher frontmatter indexed by search says copyright and first published 2024. These records concern the same fifth edition.",
+    "doi": "10.1017/9781009263672",
+    "hardback_isbn": "9781009263634",
+    "paperback_isbn": "9781009263641",
+    "cambridge_digital_isbn": "9781009263672",
+    "retail_epub_isbn": "9781009263627"
+  },
+  "publisher_url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886",
+  "summary": "CHAPTER-SUMMARIES-5E-PREVIEW.md",
+  "coverage": {
+    "numbered_chapters": 20,
+    "publisher_openings_acquired_and_read": 20,
+    "full_chapters_available": 0,
+    "summary_status": "provisional orientation, with original explanatory background; not full chapter summaries"
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "What is thinking?",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/what-is-thinking/BFB33ADA34DAC867BE7FB2CC1F49BBD3",
+      "status": "publisher_summary_read",
+      "sha256": "b825d4c5286ce74cdc8ecd91bd38b6ad566b2a7c2d7d536a0889e652c8a2b743",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-01-publisher.txt",
+      "bytes": 554,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        5,
+        32
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": "The study of thinking",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/the-study-of-thinking/0ABEBB26389B42BB263BED7192FBBE49",
+      "status": "publisher_summary_read",
+      "sha256": "65f6fe35b6ae373bf85737e072ae667fca6bfc541f5cf13380e3b661e30df509",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-02-publisher.txt",
+      "bytes": 517,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        33,
+        66
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": "Rationality",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/rationality/9F7060D99FD30548596555AD2879AEB5",
+      "status": "publisher_summary_read",
+      "sha256": "5983de69b5fee5a35134cea0f8cb92036dbc007a8996133533ccc2dd1a2eb563",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-03-publisher.txt",
+      "bytes": 534,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        67,
+        80
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": "Logic",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/logic/0B13CA045D36E5678B996DC335F40F71",
+      "status": "publisher_summary_read",
+      "sha256": "6bd1feaa30a4c64a2e1eb3f5f07e60e963a2d3d434d6dd22e779a298b911a134",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-04-publisher.txt",
+      "bytes": 647,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        81,
+        104
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": "Normative theory of probability",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/normative-theory-of-probability/AD98D49A9F2343BB4CBEC7F4E0DA105D",
+      "status": "publisher_summary_read",
+      "sha256": "a3ddb4b1f774a923215266352bc7eba5f06733d44ac58ee3df2c9a76294cd0e1",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-05-publisher.txt",
+      "bytes": 585,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        109,
+        140
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": "Descriptive theory of probability judgment",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/descriptive-theory-of-probability-judgment/F0668BA1ECC3C0BD53A6C5BA2624213F",
+      "status": "publisher_summary_read",
+      "sha256": "f31761455cd22c6ca2d7c10d433361346cd8ed6a06e0fc9839eb95cf95f59bb8",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-06-publisher.txt",
+      "bytes": 792,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        141,
+        162
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": "Hypothesis testing",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/hypothesis-testing/2CCD64B0572E6EE03FD5FB806E9D5754",
+      "status": "publisher_summary_read",
+      "sha256": "d173f2e4fd1ea886dd520c70927dea100bd5cdd2b4765636b7a6f5021bb9c3e0",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-07-publisher.txt",
+      "bytes": 553,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        163,
+        182
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": "Judgment of correlation and contingency",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/judgment-of-correlation-and-contingency/67765C6AE061096DE6E7EF4A1B1B250E",
+      "status": "publisher_summary_read",
+      "sha256": "54f5113ae7b0c7d007ad7618b8482f3f076acee0c1dd811ea943e2e6345d2497",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-08-publisher.txt",
+      "bytes": 620,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        183,
+        196
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": "Actively open-minded thinking (AOT)",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/actively-open-minded-thinking-aot/ABE8BE8F82FA714778FD227F98E5CBC5",
+      "status": "publisher_summary_read",
+      "sha256": "f70ccb612f47d2d154adac8d23bb9431748c4810c7b2fef6475a07fa0550416b",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-09-publisher.txt",
+      "bytes": 480,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        197,
+        220
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": "Choice under uncertainty: Normative theory",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/choice-under-uncertainty-normative-theory/221EB9ACD9F4606BDEAE01A14560C5B7",
+      "status": "publisher_summary_read",
+      "sha256": "7c82b6fe915689f10062f9c2f08a3867737ca5cb401cea03fc36bc626bb125cb",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-10-publisher.txt",
+      "bytes": 611,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        225,
+        246
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": "Choice under uncertainty: Descriptive theory",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/choice-under-uncertainty-descriptive-theory/30F07CC335D72CEED5D675107583778F",
+      "status": "publisher_summary_read",
+      "sha256": "2eb4247d4930609a2847708ee239364662d1d14dc9721f8d01ec9b39aedd6cd0",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-11-publisher.txt",
+      "bytes": 633,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        247,
+        270
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": "Risk",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/risk/7C60F2DE68659B1C93D866439175C7A6",
+      "status": "publisher_summary_read",
+      "sha256": "79f401d38114418cad3f25465f79ce5b675efd8bd4e930307646cf9e119f0188",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-12-publisher.txt",
+      "bytes": 564,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        271,
+        294
+      ]
+    },
+    {
+      "chapter": 13,
+      "title": "Choice under certainty",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/choice-under-certainty/A6D738ECC2EBD20E2AF0E6E4442593CB",
+      "status": "publisher_summary_read",
+      "sha256": "d56812dde3c7463f6e15d3c82e11e17928edb34f718c71a47f4f2e43f8816831",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-13-publisher.txt",
+      "bytes": 611,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        295,
+        314
+      ]
+    },
+    {
+      "chapter": 14,
+      "title": "Utility measurement",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/utility-measurement/718BA55EA9F77AEF03FB5F99C515742D",
+      "status": "publisher_summary_read",
+      "sha256": "f40ebbe9a3a55cfcf1378d26c4b8c4e07fb6fb04bc036c0b7fe21147613712ad",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-14-publisher.txt",
+      "bytes": 547,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        315,
+        338
+      ]
+    },
+    {
+      "chapter": 15,
+      "title": "Decision analysis and values",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/decision-analysis-and-values/B376C934E4245FFF074F1362C42841F4",
+      "status": "publisher_summary_read",
+      "sha256": "d0ac8c85942fcbcfe46167a0fd0a30674c3ed50a10dfc357a67779cf36d75d55",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-15-publisher.txt",
+      "bytes": 632,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        339,
+        358
+      ]
+    },
+    {
+      "chapter": 16,
+      "title": "Quantitative judgment",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/quantitative-judgment/754D6BE8B7BE62778ACB18E60930A739",
+      "status": "publisher_summary_read",
+      "sha256": "d098b60e2affb3384c5f41fdb3de4cdc956eeaec3b8f8a94c3e37004b299166a",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-16-publisher.txt",
+      "bytes": 734,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        359,
+        378
+      ]
+    },
+    {
+      "chapter": 17,
+      "title": "Moral judgment and choice",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/moral-judgment-and-choice/67E99B06362C2151F8029480E65E8C26",
+      "status": "publisher_summary_read",
+      "sha256": "35bc90b05f38e1b32b67f513655beb54f777d39521623bd1c89f0ff0ab31327d",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-17-publisher.txt",
+      "bytes": 599,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        379,
+        404
+      ]
+    },
+    {
+      "chapter": 18,
+      "title": "Fairness and justice",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/fairness-and-justice/4EAFFE1FC800D28E4E4BB8CF89088718",
+      "status": "publisher_summary_read",
+      "sha256": "ad9d4a3b720f896083abd4670d665efab76c1a04252ce4a03f92bcfee479a26c",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-18-publisher.txt",
+      "bytes": 613,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        405,
+        426
+      ]
+    },
+    {
+      "chapter": 19,
+      "title": "Social dilemmas: Cooperation vs. defection",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/social-dilemmas-cooperation-vs-defection/858C6AEC0F89E9E106F846ABAB437855",
+      "status": "publisher_summary_read",
+      "sha256": "089771c92090cf3898610066da102cb662d8fa66566b193dd345e82003b5f6fd",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-19-publisher.txt",
+      "bytes": 649,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        427,
+        450
+      ]
+    },
+    {
+      "chapter": 20,
+      "title": "Decisions about the future",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/decisions-about-the-future/3CC38CF711AEC22BE31B83423E1F37B0",
+      "status": "publisher_summary_read",
+      "sha256": "506da39ed334a0af58aca0bcf02f79b7289c89bcaaa3b2e8c208ace75d54c24a",
+      "local_path": "learning/reference/Thinking and Deciding/sources/chapter-20-publisher.txt",
+      "bytes": 595,
+      "access": "Public publisher opening paragraph, labeled Summary; not full chapter",
+      "reading": "opening read; expanded explanations in guide explicitly identified as our educational background",
+      "printed_page_span": [
+        451,
+        474
+      ]
+    }
+  ],
+  "additional_sources": [
+    {
+      "title": "Publisher frontmatter",
+      "url": "https://assets.cambridge.org/97810092/63634/frontmatter/9781009263634_frontmatter.pdf",
+      "access": "Selected metadata and contents read through search index; PDF download timed out",
+      "acquired": false
+    },
+    {
+      "title": "Publisher detailed contents",
+      "url": "https://assets.cambridge.org/97810092/63634/toc/9781009263634_toc.pdf",
+      "access": "Selected section headings read through search index; PDF download timed out",
+      "acquired": false
+    },
+    {
+      "title": "Publisher chapter 1 excerpt",
+      "url": "https://assets.cambridge.org/97810092/63634/excerpt/9781009263634_excerpt.pdf",
+      "access": "Opening read through publisher search result; direct web open failed",
+      "acquired": false
+    },
+    {
+      "title": "Cambridge supporting resources",
+      "url": "https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/resources/supporting-materials/013CD5E48EEA5F78D486AB69046162B3",
+      "access": "Listing read; slide download requires registered instructor login; not downloaded"
+    },
+    {
+      "title": "Author institutional homepage",
+      "url": "https://www.sas.upenn.edu/~baron/",
+      "access": "HTTP 403; no author-hosted book acquired"
+    },
+    {
+      "title": "Kobo authorized retail preview",
+      "url": "https://www.kobo.com/us/en/ebook/thinking-and-deciding-2",
+      "access": "Search metadata read; direct request HTTP 403; preview not acquired"
+    },
+    {
+      "title": "ebooks.com authorized retail preview",
+      "url": "https://www.ebooks.com/en-us/book/210877915/thinking-and-deciding/jonathan-baron/",
+      "access": "HTTP 403; preview not acquired"
+    }
+  ],
+  "archive_note": "Historical fifth-edition public-preview research, retained after adoption of the user-supplied fourth edition on 2026-09-22."
+}

@@ -1,0 +1,18 @@
+(decision-model ordinal-choice (version "decision-v0.2")
+  (dimension urgency "Requested service urgency" (ordinal routine urgent critical))
+  (dimension response "Offered handling priority" (ordinal normal expedited))
+  (bind need (value urgency urgent))
+  (bind boundary (value urgency urgent))
+  (decision routing
+    (subject "service handling priority")
+    (entity requester person "requester")
+    (information (about requester) need)
+    (alternatives closed
+      (option normal (answer (value response normal)))
+      (option fast (answer (value response expedited))))
+    (policy (basis hypothesis "Authored ordinal control; equality selects expedited handling")
+      (rule below-boundary (test (call compare need boundary) less) (choose normal))
+      (otherwise fast)))
+  (query resolve (call resolve routing))
+  (query no-ratio (call ratio need boundary))
+  (query answer-values (call alternatives routing)))

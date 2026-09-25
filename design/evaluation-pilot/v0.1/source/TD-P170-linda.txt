@@ -1,0 +1,228 @@
+HEURISTICS AND BIASES IN PROBABILITY                                              149
+
+Stereotypes and the nature of the bias
+After hearing about this research, some people are tempted to say that the funda-
+mental problem is the use of stereotypes. Surely a stereotype of a computer science
+graduate student is involved, but that is not the problem demonstrated by the Tom W.
+experiment. The stereotype, for all we know, may be accurate. (On p. 195, we shall
+see that stereotypes are often quite accurate.) If Tom had been selected at random
+from a group consisting of 100 students from each field listed, then the subjects’
+judgments may be correct. The problem demonstrated is in failing to attend to some-
+thing else that is relevant, namely, the base rates, the numbers of students in each
+field. That is why this bias — neglect of base rates — is classified under the heading
+“Focus on one attribute with unawareness of others” in Table 2.1.
+
+The taxicab problem
+Although the Tom W. problem clearly illustrates the idea of representativeness, it
+was originally invoked to explain another form of neglect of base rates. The taxicab
+problem illustrates directly the relation between base rates and the priors in Bayes’s
+theorem.
+    Consider the following problem (Tversky and Kahneman, 1982, p. 156, from an
+earlier unpublished study):
+
+      A cab was involved in a hit and run accident at night. Two cab com-
+      panies, the Green and the Blue, operate in the city. You are given the
+      following data:
+
+       (a) 85% of the cabs in the city are Green and 15% are Blue.
+       (b) A witness identified the cab as Blue. The court tested the relia-
+           bility of the witness under the same circumstances that existed on
+           the night of the accident and concluded that the witness correctly
+           identified each one of the two colors 80% of the time and failed
+           20% of the time.
+
+      What is the probability that the cab involved in the accident was Blue
+      rather than Green?
+
+Try to answer this intuitively before reading on. Did you notice that this problem is
+analogous to the mammogram problem? The question there was whether the patient
+had cancer; the issue here is whether the cab was Blue. The prior probability here is
+.15, because that is the proportion of Blue cabs in the city. Instead of a mammogram,
+we have a witness’s report. The witness’s “hit” rate is .80 and his “false-alarm rate”
+is .20. If we apply Bayes’s theorem, formula 4, we get:
+
+                p(H|D)     p(D|H)    p(H)    .80 .15   12
+                        =          ·       =    ·    =
+               p(∼ H|D)   p(D| ∼ H) p(∼ H)   .20 .85   17
+150                     DESCRIPTIVE THEORY OF PROBABILITY JUDGMENT
+
+Thus, p(H|D) is 12/(12 + 17), or .41. Most subjects, however, say that the proba-
+bility is over .50, and many say that it is .80. They think that the cab is more likely to
+be Blue than Green, but the correct inference from the information presented is the
+reverse.
+     Why do we make such errors? Perhaps subjects misunderstand the idea of condi-
+tional probability. They are told that the probability of the witness’s reporting Blue,
+given a Blue cab, is .80, but when asked later what they were told, they often say they
+were told that the probability of a Blue cab, given that the witness reports Blue, is .80
+(D. Davis, personal communication). This mistake is similar to the conversion error
+in logic (Chapter 4), in which subjects seem to confuse the statement “All A are B”
+with the statement “All B are A.” This mistake will account for those subjects who
+say that the probability of the cab’s being Blue was .80, but many subjects, without
+going as high as .80, still give probabilities over .50.
+     Kahneman and Tversky (1972) proposed another mechanism for this effect, the
+representativeness heuristic. “A person who follows this heuristic evaluates the prob-
+ability of an uncertain event, or a sample, by the degree to which it is: (i) similar in
+essential properties to its parent population; and (ii) reflects the salient feature of the
+process by which it was generated” (p. 431). The representativeness heuristic may
+be based on “the degree of correspondence between a sample and a population, an
+instance and a category, an act and an actor, or, more generally, between an out-
+come and a model” (Tversky and Kahneman, 1983, p. 295). In the taxicab problem,
+the category is blue cabs, and the event is the testimony that the cab was blue. Be-
+cause this event has a .8 probability, given the category, its occurrence “represents
+the salient feature of the process by which it was generated.” The subjects think that
+the courtroom testimony is generated in a way that is like the way in which the test
+results with the witness were generated. The proportion of Blue cabs in the city does
+not appear to these subjects to be very important, although it is.
+     To help subjects notice this proportion, Tversky and Kahneman (1982) gave it
+a causal role in the accident. They replaced item a in the taxicab problem with
+this item: “(a’) Although the two companies are roughly equal in size, 85% of all
+cab accidents in the city involve Green cabs and 15% involve Blue cabs.” Subjects
+given this version were more likely to pay attention to the prior probability. This was
+indicated by their giving lower probability estimates.
+
+The conjunction fallacy
+Another apparent effect of the representativeness heuristic, aside from the neglect
+of information about prior probabilities, is the conjunction fallacy. Tversky and
+Kahneman (1983, p. 297) gave subjects the following description:
+
+      Linda is 31 years old, single, outspoken and very bright. She majored
+      in philosophy. As a student, she was deeply concerned with issues of
+      discrimination and social justice, and also participated in anti-nuclear
+      demonstrations.
+HEURISTICS AND BIASES IN PROBABILITY                                                 151
+
+Subjects were then asked to rank the following items in terms of probability:
+
+      Linda is a teacher in an elementary school.
+      Linda works in a bookstore and takes yoga classes.
+      Linda is active in the feminist movement. [F]
+      Linda is a psychiatric social worker.
+      Linda is a member of the League of Women Voters.
+      Linda is a bank teller. [B]
+      Linda is an insurance salesperson.
+      Linda is a bank teller and is active in the feminist movement. [B and F].
+
+The critical items here are those that I have marked F (“feminist”), B (“bank teller”),
+and B and F; the other items are fillers, designed to disguise the issue. Of course,
+subjects rated F as very probable and B as very unlikely. However, they rated “B and
+F” as more probable than B alone. This is called the “conjunction fallacy” because “B
+and F” is a conjunction of B and F, and a conjunction cannot be more probable than
+either of its components. This result was found even when the subjects who rated B
+were not the same as the subjects asked to rate “B and F” or F, so it does not seem
+that subjects misunderstood “bank teller” to mean “bank teller but not feminist.” The
+subjects who rated B alone heard no mention of feminism.
+    Of course, the requirement of coherence in probability judgments makes this
+choice impossible. The set of people who are both bank tellers and feminists cannot
+be larger than the set of female bank tellers. These sets would be the same only if
+every female bank teller were an active feminist.
+    What the subjects do seem to be doing, once again, is judging probability ac-
+cording to representativeness, or similarity. Although the description given was not
+judged (by other subjects) as very representative of women bank tellers, it was judged
+to be more representative of women bank tellers who are feminists. (See Tversky and
+Kahneman, 1983, for other examples and an interesting discussion.) This error leads
+to an incorrect ordering of probabilities. It, therefore, concerns the strengths of be-
+liefs themselves, not just our ability to assign numbers to beliefs.
+    A simpler form of the conjunction fallacy can be found in children. Agnoli
+(1991) asked children questions such as “In summer at the beach are there more
+women or more tanned women?” or “Does the mailman put more letters or more
+pieces of mail in your mailbox?” Tanned women and letters are more representative,
+and most children, even seventh graders, judged these as more likely than the more
+inclusive set.
+    Is use of the representativeness heuristic irrational? If so, how? In everyday rea-
+soning, it is not necessarily irrational to use similarity in our judgments. In many
+cases, there is little else we can rely on as a guide to the interpretation of a piece of
+evidence. In the taxicab problem and the other problems just discussed, however,
+other relevant information is either provided or readily accessible in memory. In
+these cases, subjects seem to be overgeneralizing a heuristic that is typically useful,
+the heuristic of judging probability by representativeness. From a prescriptive point
+152                          DESCRIPTIVE THEORY OF PROBABILITY JUDGMENT
+
+of view, we need to ask whether subjects can learn to take other information into
+account, that is, whether they can learn more specific heuristics. The rate of errors
+in the conjunction fallacy, at least, can be substantially reduced by brief instruction
+in the logic of sets (Agnoli and Krantz, 1989). Such instruction is also effective in
+the simpler version used with children (Agnoli, 1991). It thus appears that people
+are capable of learning other heuristics, in at least some cases in which the represen-
+tativeness heuristic often leads to error.
+     In situations in which very careful thinking is required, such as medical decisions
+potentially involving life and death, the evidence we have seen suggests that formal
+calculations may be worthwhile. Even the best thinking — unaided by mathematics
+— may give inferior results.
+
+The gambler’s fallacy and probability matching
+Another kind of error possibly related to the use of the representativeness heuristic
+is the gambler’s fallacy, otherwise known as the law of averages. If you are playing
+roulette and the last four spins of the wheel have led to the ball’s landing on black,
+you may think that the next ball is more likely than otherwise to land on red. This
+cannot be. The roulette wheel has no memory. The chance of black is just what it
+always is. The reason people tend to think otherwise may be that they expect the
+sequence of events to be representative of random sequences, and the typical random
+sequence at roulette does not have five blacks in a row.
+     The gambler’s fallacy, or something like it, may affect people’s behavior when
+they must make choices concerning repeated events. In a typical experiment on this
+question, Peterson and Ulehla (1965) asked subjects to roll a die with four black
+faces and two white faces and to predict (for monetary reward) which face would
+be on top after each roll. Subjects should know that the die had no memory, so that
+it was more likely to come up black each time, no matter how many times black
+had come up in a row. But many subjects persisted in predicting white some of the
+time, especially after a long run of blacks. This phenomenon was called “proba-
+bility matching” because people (and some animals, in similar tasks) approximately
+matched the proportion of their responses to the probabilities of success. For exam-
+ple, they would choose black 2/3 of the time. But this is only a rough approximation,
+and individual subjects differ substantially.4
+     Such behavior does not seem to result from boredom. Gal and Baron (1996)
+asked subjects about hypothetical cases like this and found that many subjects be-
+lieved in the heuristic they were using, in much the way in which subjects believe in
+naive theories of physics. In one case, for example, a die was rolled and the task was
+to bet which color would be on top. A subject said, “Being the non-statistician I’d
+keep guessing red as there are four faces red and only two green. Then after a number
+of red came up in a row I’d figure, ‘it’s probably time for a green,’ and would predict
+green.” Another subject seemed aware of the independence of successive trials but
+    4 Another explanation of these results, aside from representativeness, is that people are using a diversi-
+
+fication heuristic, of the same sort found in studies of choice, as described on p. 494.
+HEURISTICS AND BIASES IN PROBABILITY                                                 153
+
+still wanted to leave room for an intuitive attachment to a heuristic: “Even though
+the probability of green coming up does not increase after several red — I always
+have a feeling it will. Red is the safe bet but intuition will occasionally make me
+choose green. . . . I know that my intuition has nothing to do with reality, but usually
+they coincide.”
+
+The availability heuristic
+People often judge probability by thinking of examples. Consider the following
+problem (Tversky and Kahneman, 1973, p. 211): Which is more likely, that a word
+in English starts with the letter K or has K as its third letter? The sensible way to
+try to answer that is to think of examples of words. This is the availability heuristic.
+Most people find it easier to think of words that start with K than words with K as
+their third letter, so they say that the former is more probable. Actually, the latter is
+more probable. Tversky and Kahneman assert that we think otherwise because our
+memory of spellings tends to be organized by initial letters.
+     Here is another example (Tversky and Kahneman, 1983, p. 295): What is the
+probability that a seven-letter word randomly selected from a novel would end in ing?
+What is the probability that such a word will have n as its sixth letter? When different
+groups of subjects were asked these questions, the probability estimates were higher
+for ing than for n. Of course, the former instances are included in the latter instances,
+so the former instances cannot be more frequent. Here, the conjunction fallacy is
+produced by the availability heuristic. The words ending in ing are more available
+because the suffix ing is a better retrieval cue than a single letter; subjects think of
+words more quickly when given this cue than when given the other.
+     Recall the study that Lichtenstein and her colleagues made (1978) of judgments
+of the frequency with which different dangers caused death in the United States (Fig-
+ure 6.1). We have already noted that subjects tended to overestimate the frequency
+of low-probability events, and vice versa. Lichtenstein and her colleagues found,
+however, that there was another important determinant of errors in estimation: the
+frequency with which dangers were mentioned in newspapers. For example (taking
+into account the effect of frequency itself), tornadoes and electrocutions — which
+are almost always reported in the paper — are overestimated. Deaths resulting from
+smallpox vaccinations and many common diseases such as asthma are underesti-
+mated; these things are usually not reported.
+     Researchers have also demonstrated the effects of the availability heuristic in
+subjects’ use of probability trees. When experts try to assess the probability of an
+event’s occurring — let us say an engineer wants to predict the probability of a
+catastrophe in a nuclear-power plant — they often use such tree diagrams as a way of
+trying to ensure that they have considered all of the possibilities. By breaking such a
+problem down in this way, we can obtain a more accurate probability assessment.
+     To take a more familiar example, however, consider the following list of cate-
+gories of the things that can prevent a car from starting:
+

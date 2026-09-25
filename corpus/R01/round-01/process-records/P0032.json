@@ -1,0 +1,58 @@
+{
+  "id": "P0032",
+  "plan_id": "R01-concrete-program-abstraction-discovery-20260916",
+  "question": {
+    "id": "satfin",
+    "text": "How are you getting along financially these days?",
+    "answer_codes": [
+      1,
+      2,
+      3
+    ]
+  },
+  "boundary": {
+    "observed_fields": [
+      "age",
+      "sex",
+      "educ",
+      "degree",
+      "marital",
+      "childs",
+      "wrkstat",
+      "income16",
+      "region",
+      "adults",
+      "hrs1",
+      "hrs2",
+      "joblose",
+      "jobfind",
+      "finalter",
+      "socfrend",
+      "socrel",
+      "babies",
+      "preteen",
+      "teens"
+    ],
+    "information_limit": "survey row only"
+  },
+  "process": {
+    "status": "hypothesized-behavioral-consistency-only",
+    "steps": [],
+    "gaps": [
+      {
+        "kind": "process-evidence",
+        "reason": "No think-aloud, interview explanation, or behavioral sequence in source row"
+      },
+      {
+        "kind": "resolver-semantics",
+        "reason": "No source-grounded rule identifies how this respondent maps profile to SATFIN"
+      }
+    ]
+  },
+  "held_out_answer": true,
+  "provenance": {
+    "dataset": "2021 General Social Survey",
+    "background_source": "/home/norman/work/paper-copilot/data/persona-questionnaire-v1/pilot/reverse-roundtrip-v1/inputs/recorded-background.jsonl",
+    "answer_source": "/home/norman/work/paper-copilot/data/persona-questionnaire-v1/pilot/reverse-roundtrip-v1/inputs/construction-targets.jsonl"
+  }
+}

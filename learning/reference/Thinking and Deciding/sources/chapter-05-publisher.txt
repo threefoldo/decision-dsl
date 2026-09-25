@@ -1,0 +1,6 @@
+URL: https://www.cambridge.org/highereducation/books/thinking-and-deciding/5EA7EBEACA950A41646043CBC4D04886/normative-theory-of-probability/AD98D49A9F2343BB4CBEC7F4E0DA105D
+Retrieved: 2026-09-22
+Chapter 5: Normative theory of probability
+pp. 109-140
+
+Our theory of thinking is intended to help us choose among actions and beliefs. Making such choices often involves estimating the likelihood that various events will occur in the future. Will it rain tomorrow? Will I get the job I applied for? Probability theory is a well-established normative theory that deals with such estimates.

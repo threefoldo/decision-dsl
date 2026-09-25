@@ -1,0 +1,11 @@
+{
+  "plan_id": "R01-concrete-program-abstraction-discovery-20260916",
+  "selected": 30,
+  "answer_counts": {
+    "1": 10,
+    "2": 10,
+    "3": 10
+  },
+  "process_evidence": "unavailable for all selected survey rows",
+  "disposition": "behavioral-consistency scope only; no reasoning-recovery claim"
+}

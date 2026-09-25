@@ -1,0 +1,316 @@
+{
+  "lesson_version": "1.0",
+  "date": "2026-09-24",
+  "status": "passed",
+  "scope": "Notebook execution, source/protocol provenance, teaching reference behavior and offline dialogue adapter checks; not DSL acceptance.",
+  "notebook": "01_cases_and_expectations.ipynb",
+  "notebook_sha256": "d69d842a5195263a0b8e71d684b3cc9fd48565c2e3673041618fae264f762742",
+  "case_ids": [
+    "TD-P195",
+    "DQ-P01",
+    "TD-P05",
+    "TD-P03",
+    "TD-P08",
+    "RWC-P34",
+    "TD-P465",
+    "TD-P453",
+    "TD-P441",
+    "RWC-P45"
+  ],
+  "cell_count": 55,
+  "executed_code_cells": 20,
+  "empty_native_question_cells": 8,
+  "saved_error_outputs": 0,
+  "kernel": "solveit",
+  "python": "3.12.13",
+  "execution_transport": "default TCP; fresh Run All passed",
+  "alternate_transport_probe": {
+    "transport": "IPC",
+    "result": "kernel readiness timed out before lesson execution",
+    "disposition": "Returned to the working default transport; temporary sockets removed."
+  },
+  "packages": {
+    "nbformat": "5.11.0",
+    "nbclient": "0.11.0",
+    "ipython": "9.16.1",
+    "ipykernel": "7.3.0",
+    "jupyter_client": "8.9.1",
+    "mistune": "3.3.4"
+  },
+  "source_sha256": {
+    "FOUNDATION-v1.0.md": "fe05b753105585815ea918dc470b7cae5e3455ca93a7b411a3ab468d9af19c4e",
+    "design/evaluation/v1.0/PILOT-CARDS.json": "124008441432914103226e9507967db729bb8ef144c02a5698d8814d11a39fd5",
+    "design/evaluation/v1.0/PROTOCOL.md": "cae7188862c9bc8028931b6de7459d652eeae623bb57033d6c5b10203264a5dd",
+    "learning/reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub": "2cb38009f66261f8a541e8e721cca067411ca89748fd2e323e545211c3306307",
+    "learning/reference/Reasoning with Concepts/c000400_9780262053419.pdf": "76100fafc1a956ce1efaaad7c58b1ad4c2c1c1c28654f171d66857efa3c73047",
+    "learning/reference/Reasoning with Concepts/c002600_9780262053419.pdf": "a05e33f1d233ef53ab9a7d920402da87eff0440ef8f6f02224f82617757295f5",
+    "learning/reference/Reasoning with Concepts/c003300_9780262053419.pdf": "f614737dcfed70125e24731b0e444e398d0410fb36ebc15b612fbdb3d7f93ee9",
+    "learning/reference/Reasoning with Concepts/c006800_9780262053419.pdf": "f583319b40e6e18a4f36ff5c48c2ba367998fff24f654b3e2601ccee807b3dd2",
+    "learning/reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf": "75bc974f0f0411f7926586a0731cad8a4c58745eaa0098e205cb306ec5d85315",
+    "learning/reference/inventory/v0.6/PROBLEMS.json": "cee771691b4402381c7a7901077aef3b507f58e2bf8c01ad59009afa226a0734",
+    "lib/representation/decision-v0.2/GRAMMAR.md": "3f8093bb577b617371b11982b87469012d257088887f25c10892edffb971188b"
+  },
+  "dialogue": {
+    "backend": "gpt-5.6-sol",
+    "live_model_calls": 0,
+    "browser_connection_tested": false,
+    "context_test": "actual installed adapter with simulated live frontend metadata and stub backend",
+    "empty_command_test": "actual adapter no-call path, plus fresh SolveIt kernel notebook execution",
+    "adapter_sha256": {
+      "solveit_dialogue.py": "0dd2304ffafe2dd1d525a5a85f0dbf565342c96db985ef49dbf499d2887af8c3",
+      "solveit_kernel.py": "0f971bf05b4d5a45b53dd1e7843aaf45996ba4ba74670cbd7e9981c90890e71d",
+      "gpt56_dialogue.py": "ce94754af5c7a2efd51e4e957b6cb2040dd3a28ff922497793994467e523a385",
+      "kernel.json": "240c726e335a58851ca700d6f13f2124bcf790e978f9c9f77af437cd547270e7"
+    }
+  },
+  "preservation": {
+    "existing_files_at_start": 621,
+    "existing_files_changed": [
+      "README.md"
+    ],
+    "existing_notebooks_unchanged": 111,
+    "note": "Root README navigation added. Existing notebooks, experiments, sources, inventories and versioned evaluation artifacts unchanged."
+  },
+  "dsl_cases_evaluated": 0,
+  "independent_admissions": 0,
+  "source_blind_readings": 0,
+  "source_clarification": {
+    "case": "TD-P08",
+    "note": "Baron PDF 194\u2013196 explicitly supplies 0.8 versus 0.7 and gain 0.1. Frozen pilot card is not modified."
+  },
+  "checks": [
+    {
+      "check": "All 20 code cells have saved fresh-kernel execution counts",
+      "passed": true
+    },
+    {
+      "check": "Execution counts are unique",
+      "passed": true
+    },
+    {
+      "check": "No saved execution errors",
+      "passed": true
+    },
+    {
+      "check": "No saved notebook stderr",
+      "passed": true
+    },
+    {
+      "check": "All teaching content remains visible",
+      "passed": true
+    },
+    {
+      "check": "All saved dialogue commands are empty native %prompt",
+      "passed": true
+    },
+    {
+      "check": "All ten selected cases have explanatory sections",
+      "passed": true
+    },
+    {
+      "check": "Final source review follows all exercises and scratchpad",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../../design/evaluation/v1.0/PILOT-CARDS.json",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../../design/evaluation/v1.0/PROTOCOL.md",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../../FOUNDATION-v1.0.md",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../reference/Decision Quality/Decision Quality (Carl Spetzler, Hannah Winter etc.).epub",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../reference/Reasoning with Concepts/c000400_9780262053419.pdf",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../reference/Reasoning with Concepts/c002600_9780262053419.pdf",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../reference/Reasoning with Concepts/c003300_9780262053419.pdf",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../reference/Reasoning with Concepts/c006800_9780262053419.pdf",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../reference/Thinking and Deciding/thinking-and-deciding-fourth-edition.pdf",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: 01_cases_and_expectations.ipynb",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: VALIDATION.json",
+      "passed": true
+    },
+    {
+      "check": "Local link resolves: ../../../../design/evaluation/v1.0/PILOT-CARDS.json",
+      "passed": true
+    },
+    {
+      "check": "Pinned source and contract hashes match the executed lesson",
+      "passed": true
+    },
+    {
+      "check": "Diagnostic reference totals and improved-T reversal match hand calculation",
+      "passed": true
+    },
+    {
+      "check": "House source stage remains open through chapter 4",
+      "passed": true
+    },
+    {
+      "check": "Original four-card counterexample search selects A and 7",
+      "passed": true
+    },
+    {
+      "check": "Crossword failure is exposed and repaired without inventing a choice",
+      "passed": true
+    },
+    {
+      "check": "Z-ray values are 0 and 0.1; absent cost leaves net value unresolved",
+      "passed": true
+    },
+    {
+      "check": "Fruit covariation cannot produce an unsupported numerical prediction",
+      "passed": true
+    },
+    {
+      "check": "Original vase policies differ by two dollars in each common state",
+      "passed": true
+    },
+    {
+      "check": "Risk readings remain separate conditional results",
+      "passed": true
+    },
+    {
+      "check": "Personal-rule premises support reasons while leaving the actual action unspecified",
+      "passed": true
+    },
+    {
+      "check": "Linda intersection obeys the subset bound in the authored control",
+      "passed": true
+    },
+    {
+      "check": "Diagnostic boundary edit produces a tie",
+      "passed": true
+    },
+    {
+      "check": "Missing prior blocks numerical diagnostic accuracy",
+      "passed": true
+    },
+    {
+      "check": "House edits retrieve the later report and keep deadline distinct from horizon",
+      "passed": true
+    },
+    {
+      "check": "Changing the card rule changes the relevant number",
+      "passed": true
+    },
+    {
+      "check": "Nonsemantic card-ID renaming preserves the selected semantic roles",
+      "passed": true
+    },
+    {
+      "check": "Editing the crossword candidate removes both unsupported additions",
+      "passed": true
+    },
+    {
+      "check": "Authored test cost exceeds the gross information gain",
+      "passed": true
+    },
+    {
+      "check": "Changed Z-ray counts update both the prior and the action value",
+      "passed": true
+    },
+    {
+      "check": "Definitional inclusion licenses the stated taxonomic step",
+      "passed": true
+    },
+    {
+      "check": "Swapped premiums reverse financial dominance without rewriting the historical preference",
+      "passed": true
+    },
+    {
+      "check": "Removing shared damage blocks the common-state proof",
+      "passed": true
+    },
+    {
+      "check": "Selecting the conflicting opening reading produces a conditional tie",
+      "passed": true
+    },
+    {
+      "check": "Precedent belief False removes only the dependent reason",
+      "passed": true
+    },
+    {
+      "check": "Precedent belief None removes only the dependent reason",
+      "passed": true
+    },
+    {
+      "check": "Union edit changes the event and its probability, not the source report",
+      "passed": true
+    },
+    {
+      "check": "Actual adapter empty %prompt returns help without invoking any backend",
+      "passed": true
+    },
+    {
+      "check": "Adapter includes supplied preceding markdown, code and displayed output in the question payload",
+      "passed": true
+    },
+    {
+      "check": "Adapter rejects mismatched live cell context before backend invocation",
+      "passed": true
+    },
+    {
+      "check": "Adapter rejects missing live context without saved-file substitution",
+      "passed": true
+    },
+    {
+      "check": "Only existing root README changed; all prior experiment and notebook files preserved",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

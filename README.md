@@ -1,60 +1,163 @@
-# Controllable AI-assisted research: samples from decision-dsl
+# Decision DSL
 
-This is a small extraction from my `llm-research` project: a research methodology, a notebook assistant, and two original research notebooks. I developed these while researching how to represent decisions. The recurring problem was keeping an agent's detailed work connected to the research question, while keeping enough of that work understandable to steer it.
+**Current foundation: [v1.0](FOUNDATION-v1.0.md)**, with source scope `local-literature-v1`.
+The [version register](design/foundation/README.md) and
+[documentation review](design/foundation/v1.0/DOCUMENT-ALIGNMENT.md) distinguish active guidance
+from historical experiment contracts. The implementation remains DSL v0.2.
 
-The method combines autonomous research loops with explicit evidence gates and notebook checkpoints for human understanding. An agent can investigate a bounded question; a researcher can ask for an example, inspect its assumptions, change it, and redirect the work. These samples expose those mechanisms without including the complete research project.
+Decision DSL aims to provide a unified, constrained representation of decisions, especially vague
+decisions extracted from incomplete evidence. It should compress textual decision descriptions by
+removing irrelevant detail and redundancy, using clear keywords and shared semantics to preserve
+the decision-relevant meaning. Explicit operation contracts should make AI interpretations
+inspectable and their reasoning testable, while preserving what remains unknown.
 
-## Start with the examples
+Every decision account starts from text, and its extent follows what that text contains. An LLM
+back-translation of the DSL must preserve the major concepts, relations, and reasoning rules.
+Where the text supplies reasoning and a conclusion, executing the represented reasoning must
+produce an output matching that conclusion.
 
-| Original notebook | What to inspect | What runs locally |
-| --- | --- | --- |
-| [94 · Why does a numeric answer not prove a continuous DecisionProgram?](learning/notebooks/decision-dsl/94_numeric_answer_boundary.ipynb) | A published interest-rate decision does not reveal the complete decision rule. Three assistant checkpoints ask for prediction, explanation, and a counterexample. | Notebook setup and prompt-context capture; live assistant responses are optional. The semantic representation is explanatory text, not an executable economic model. |
-| [1235 · A runnable chronology is not a represented act](learning/notebooks/decision-dsl/workflow-v2/1235_DT093_semantic_acceptance.ipynb) | A representation of Ford's pardon of Nixon parses successfully but omits the granting act and other required meaning. The notebook preserves the rejected specimen and its review. | The frozen parser, representation queries, and acceptance gate. Change the two labeled review claims: the recorded missing meanings still prevent acceptance. |
+Its second motivation is a unified representation for the project's decision-making research:
+represent thinking processes as programs, execute them, inspect intermediate states, and debug or
+compare their reasoning. Research-community adoption and external interchange are deferred while
+the DSL is being developed. Observed behavior and models proposed to explain it remain distinct.
 
-These are separate historical research artifacts, not a reconstructed transcript of a single agent session. Notebook 1235's judgments are preserved review inputs; rerunning its gate does not independently verify those judgments. The notebooks retain their original content and outputs.
+The boundary between LLM/Jev and DSL remains open, pending more evidence about execution visibility
+and the ability to manipulate reasoning without retraining.
 
-## The supporting method and tool
+Start with the [project foundation](FOUNDATION.md): **why a decision DSL is necessary and how to
+evaluate it**. **All literature currently stored locally for this project is the fixed boundary**,
+recorded in the [local literature snapshot](learning/reference/LOCAL-LITERATURE.md). New literature
+can explicitly expand a later scope version. The three foundation books are part of that collection.
+The acceptance target is every in-scope concept and problem requirement in its complete inventories.
+Improved AI reliability is a separate claim to test against prose and simpler structured representations.
 
-- **Omega-factory research framework:** the [operating model](meta/operating_model.md), [human-directed round](framework/orchestrator/ROUND.md), and [agent loop](framework/orchestrator/LOOP.md) separate the research question, execution, evidence checking, and human review.
-- **Six original agent skills:** [decompose, design nulls, run measurements, verify, synthesize, and triage feedback](framework/skills/README.md). They define procedures and output contracts for bounded investigation.
-- **Evidence gate:** [gate_eval.py](framework/orchestrator/gate_eval.py) computes verdicts from recorded evidence and rules. Its existing self-test exercises rejection, repeated evidence, conflict, and other gate behavior. It does not establish the truth of submitted evidence or calibrate scientific confidence.
-- **Notebook assistant:** [solveit.rkt](learning/notebooks/decision-dsl/solveit.rkt) passes saved cells preceding a question to an assistant and inserts a managed response cell. Generated code remains unexecuted for review. The [design note](learning/notebooks/decision-dsl/SOLVEIT.md) describes context selection and response handling.
+The [current evaluation protocol](EVALUATION.md) adds source-first preparation, fixed obligation
+and verdict categories, itemized meaning checks, leakage controls and an early prose/JSON/DSL
+comparison. Inventory v0.6 is development evidence pending admission, not an acceptance denominator.
 
-The general evidence evaluator and notebook 1235's case-specific acceptance gate are different mechanisms. Both are included as original samples; they are not wired together into a new end-to-end application here.
+The [pilot teaching notebook](learning/notebooks/decision-dsl/evaluation-pilot/01_cases_and_expectations.ipynb)
+explains all ten selected cases, what a faithful result should preserve, and how to test your
+understanding through editable examples and worked feedback.
 
-## Run the extraction
+The [review of the project perspectives](PERSPECTIVES-REVIEW.md) connects compression, shared
+semantics, process control, AI reliability, and the literature boundary,
+with their tradeoffs and current evidence limits.
 
-The verified environment uses Python 3.12, Racket 9.2, and the IRacket Jupyter kernel. Install Racket and ZeroMQ first (`libzmq5` on Debian/Ubuntu), then:
+The first milestone is the **framework of meanings, relationships, and operations**, before detailed
+algorithms or domain models. The [three-book coverage checklist](learning/reference/DSL-COVERAGE-CHECKLIST.md)
+and [initial problem register](learning/reference/BOOK-PROBLEMS.md) organize a subset of the fixed
+local boundary. The [chapter guides](learning/reference/README.md) supply the supporting
+references; all numbered chapters of the three working editions are now available locally. This is a
+coverage target, not a claim that the current DSL has met it.
+
+The [47 chapter notebooks](learning/notebooks/decision-dsl/theory-coverage/README.md) now test the
+fixed v0.2 language with editable programs, saved results, counterexamples, and source-based reviews.
+Use the [chapter matrix](learning/notebooks/decision-dsl/theory-coverage/CHAPTER-MATRIX.md) to compare
+what is preserved and missing, and the [coverage report](learning/reference/CHAPTER-COVERAGE-REPORT.md)
+for the findings. These selective chapter probes expose substantial gaps; they do not establish
+complete book coverage or improved AI reliability.
+
+Person-specific executable decision programs and survey population simulation remain later
+applications. Reproducing human answer statistics is a separate evaluation question, not the acceptance
+test for the first framework milestone.
+
+The current language is [Decision DSL v0.2](lib/representation/decision-v0.2/GRAMMAR.md).
+Concepts, interpreted observations, decision content and explicit policies now run through one
+Racket entry point. Qualities and domains determine their operations; answer options carry typed
+meanings; resolution returns a trace without asserting adoption or occurrence.
+
+Learn the grammar with the [section-by-section notebook course](learning/notebooks/decision-dsl/grammar-v0.2/README.md),
+starting with [a model, a value, an operation](learning/notebooks/decision-dsl/grammar-v0.2/01_model_and_calls.ipynb).
+
+For worked cases, use the [compact current notebooks](learning/notebooks/decision-dsl/decision-v0.2/README.md),
+especially [survey data](learning/notebooks/decision-dsl/decision-v0.2/10_survey_profile.ipynb) and
+the [SATFIN policy](learning/notebooks/decision-dsl/decision-v0.2/11_satfin_policy.ipynb).
+The [migrated samples](corpus/decision-v0.2/README.md) include all 30 survey profiles, all nine
+concept examples and four authored decision controls. All 600 survey fields retain their source
+coding and missingness. The source-only decisions remain unresolved because their reasoning was
+not recorded; the existing P0001 hypothesis remains explicitly hypothetical. The answer holdout
+was not read for this migration.
+
+The design approach is in [`DESIGN.md`](DESIGN.md), guided by [FOUNDATION.md](FOUNDATION.md).
+The original conceptual foundation is in
+[`CONCEPT-MODEL.md`](CONCEPT-MODEL.md): dimensions, integral domains, property regions, object
+concepts, and partial instance descriptions give explicit meanings to the information used by
+decision programs. The [integration review](design/decision-v0.2/REVIEW.md) records the implemented
+changes, compatibility boundaries and remaining evidence gaps. The frozen R01 round is preserved.
+The executable [conceptual foundation notebook](learning/notebooks/decision-dsl/02_conceptual_foundation.ipynb)
+demonstrates the proposal through editable color, fruit, and financial-coverage examples.
+The [design proposal, 0.2](design/concepts-v0.2/PROPOSAL.md), responds to the candidate's
+limitations by defining conceptual meanings together with their operations, laws, and
+conditions of use. It includes a targeted book rereading and individual semantic reviews.
+The earlier [concept-only notebooks](learning/notebooks/decision-dsl/concepts-v0.2/README.md)
+applied the [0.2 concept candidate](lib/representation/concepts-v0.2/GRAMMAR.md) to the original color,
+fruit similarity, concept composition and bird samples, alongside hue, temperature, volume,
+apple and reserve examples. All nine notebooks contain only a short case description,
+concept representation, and operations with their results. The
+[0.1 notebooks](learning/notebooks/decision-dsl/concepts-v0.1/README.md) remain historical snapshots.
+Interpretations supply shared operation contracts; composition preserves dependencies,
+ambiguity, and the distinctions between evidence, context, and process predictions.
+
+The historical named survey execution plan is
+[`R01 · Concrete Program Abstraction Discovery`](R01-concrete-program-abstraction-discovery-20260916.md).
+Its abstraction-discovery strategy is reviewed in [`RESEARCH-STRATEGY.md`](RESEARCH-STRATEGY.md);
+the active first milestone is now the framework grounded in local literature above.
+The historical frozen descriptive grammar is
+[choice-r10](lib/representation/decision-choice-r10-candidate/GRAMMAR.md), with native Racket
+providing executable process behavior.
+
+## Historical executable examples
+
+The [R01 SATFIN samples](learning/notebooks/decision-dsl/r01-samples/README.md) contain one worked
+executable policy hypothesis for P0001 and two earlier source-inspection notebooks. P0001 separates
+the audited survey profile, hypothetical circumstances, and visible Racket decision procedure.
+The recorded answer is held out for comparison; the execution trace describes the program's behavior.
+
+## Research workflow
+
+First establish the theory-backed meanings and operation contracts, then evaluate representation
+coverage against the local literature's actual problems using fixed language/library versions. A concept or problem
+is not covered merely because its prose can be stored in a field. Domain implementations and the
+survey workflow below follow as separately evaluated applications.
+
+For the survey application, source cases are acquired and audited first. Conceptual interpretations specify the qualities,
+domains, category structure, and relationships relevant to a question. Person-specific descriptions
+preserve attribution, missing information, and the difference between observations and expectations.
+Decision programs are reviewed against their source accounts for invented facts and leakage.
+R01 retains its frozen grammar. The current v0.2 package integrates the reviewed conceptual
+operations and decision resolution in a separate versioned sample set.
+Only after individual representations are reviewable do we run population execution and fit shared
+parameters against distribution and correlation statistics. Fitting may change shared factor or policy
+weights, with a proximity penalty; it may not assign answers independently or collapse everyone to
+one label.
+
+The supporting omega-factory contracts remain in [`meta/`](meta/) and [`framework/`](framework/):
+round and loop discipline, evidence schemas, validity gates, and reproducible verification. They
+are measurement infrastructure for rounds that adopt them; they do not govern project scope,
+replace source-fidelity review, or invalidate recorded notebook executions because of their location.
+
+## Local checks
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements-demo.txt
-raco pkg install iracket
-raco iracket install
-python scripts/verify_demo.py
+racket lib/representation/run.rkt < corpus/decision-v0.2/controls/satfin-hypothesis.dsl
+raco test lib/representation/decision-v0.2/tests.rkt
+raco test lib/representation/concepts-v0.2/tests.rkt lib/representation/concepts-v0.2/sample-tests.rkt
+racket data_processing/samples/apply_decision_v02.rkt
 ```
 
-The verifier checks extraction hashes, runs the original evaluator self-test and notebook-assistant tests, and executes both notebooks in fresh kernels inside a temporary copy. It forces offline assistant mode, requires no model credentials, and leaves the extracted notebooks unchanged. Passing verifies execution and the recorded gate behavior, not the scientific adequacy of the DSL.
-
-To explore the notebooks yourself:
+Rebuild and execute the 13 compact notebooks with the installed SolveIt environment:
 
 ```bash
-SOLVEIT_OFFLINE=1 jupyter lab
+/home/norman/anaconda3/envs/cc/bin/python data_processing/notebooks/build_decision_operations.py --execute
 ```
 
-Open either notebook from the table and select the **Racket** kernel. Notebook 1235 supports executable edits without an assistant. In notebook 94, offline prompts show that context capture works; they do not generate answers.
+Historical infrastructure checks:
 
-For live dialogue in notebook 94, the adapter uses an installed, authenticated **Claude CLI**. Start Jupyter with `SOLVEIT_OFFLINE` unset, save notebook edits before running a prompt, and reload the notebook when the adapter reports an inserted cell. The CLI receives preceding notebook content and is invoked with read-only repository tools. Live responses can vary and are not part of the offline verification. Keep an editable copy if you want to retain the extracted originals byte-for-byte.
+```bash
+python3 scripts/verify_demo.py
+python3 framework/orchestrator/gate_eval.py --selftest
+```
 
-## Extraction boundaries and provenance
-
-[extraction-manifest.json](extraction-manifest.json) lists every copied file and its SHA-256. All listed files are unchanged copies from the `llm-research` working tree on September 7, 2026. This README, installation requirements, and verifier are new packaging. Original paths are retained so notebook imports and frozen dependency checks work.
-
-The framework documents are selected research contracts. Their references to other research lines, the sibling `citations` repository, ledgers, and human briefing skills describe the original environment; those materials are outside this extraction. The full autonomous runtime is not bundled. The historical evidence schema uses `claim_id`, while the evaluator's fixtures use a `claims` list; these snapshots should not be treated as an integrated ingestion API.
-
-The examples remain in their original decision-research domain. No biomedical example or domain-validation claim is included.
-
-## Influences
-
-The approach draws on [The Omega Project / AutoMath](https://github.com/the-omega-institute/automath), [Solveit](https://solve.it.com/), and my years of using [nbdev](https://nbdev.fast.ai/) for notebook-based development. “Omega-factory” is the local research framework's name. The files here are extracted from my implementation and research artifacts; those influences are credited separately.
+The checks establish reproducible execution and gate behavior. They do not by themselves establish
+that a DSL program faithfully represents a person's reasoning or that a population simulation
+generalizes beyond the audited sample.

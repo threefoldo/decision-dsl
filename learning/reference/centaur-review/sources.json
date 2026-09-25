@@ -1,0 +1,81 @@
+{
+  "review_date": "2026-09-21",
+  "scope": "One named paper, targeted verification of methods and code; not a broader survey.",
+  "sources": [
+    {
+      "id": "paper",
+      "title": "A foundation model to predict and capture human cognition",
+      "authors": "Marcel Binz et al.",
+      "venue": "Nature 644, 1002–1009",
+      "published_online": "2025-07-02",
+      "issue_date": "2025-08-28",
+      "doi": "10.1038/s41586-025-09215-4",
+      "landing_url": "https://www.nature.com/articles/s41586-025-09215-4",
+      "pdf_url": "https://www.nature.com/articles/s41586-025-09215-4.pdf",
+      "local_path": "learning/reference/A foundation model to predict and capture human cognition.pdf",
+      "sha256": "5428a577578b46b384cf24bac38925337b381134b50186ac2388513eeb7beede",
+      "pages": 22,
+      "version": "supplied published article, including Methods, Extended Data and reporting summary",
+      "status": "read locally",
+      "scope": "Main text and Methods; extended captions; selected rendered figures, equations, metrics table and reporting summary.",
+      "online_access_limits": "Nature direct open failed; PMC open returned browser verification. Existing local PDF used."
+    },
+    {
+      "id": "supplement",
+      "title": "Supplementary Information to Binz et al. (2025)",
+      "urls": [
+        "https://pure.mpg.de/pubman/item/item_3656501_5/component/file_3672255/41586_2025_9215_MOESM1_ESM.pdf",
+        "https://static-content.springer-cdn.com/esm/art%3A10.1038%2Fs41586-025-09215-4/MediaObjects/41586_2025_9215_MOESM1_ESM.pdf"
+      ],
+      "status": "found, not acquired, not read",
+      "failures": [
+        "Institutional PDF: HTTP 403 via shell and web tool.",
+        "Publisher CDN pattern constructed from DOI and supplement identifier: DNS resolution failed."
+      ],
+      "impact": "Full example prompts and supplementary baseline specifications were not verified."
+    },
+    {
+      "id": "crossmark",
+      "url": "https://crossmark.crossref.org/dialog/?doi=10.1038%2Fs41586-025-09215-4",
+      "status": "read online",
+      "reported_status": "Document is current",
+      "purpose": "Publication-status check only."
+    },
+    {
+      "id": "camera_ready/fig5.py",
+      "title": "camera_ready/fig5.py",
+      "authors": "Centaur author repository",
+      "url": "https://github.com/marcelbinz/Llama-3.1-Centaur-70B/blob/f8038fb57e052614a1d0aae3e58bf5cca93da883/camera_ready/fig5.py",
+      "download_url": "https://raw.githubusercontent.com/marcelbinz/Llama-3.1-Centaur-70B/f8038fb57e052614a1d0aae3e58bf5cca93da883/camera_ready/fig5.py",
+      "repository_commit": "f8038fb57e052614a1d0aae3e58bf5cca93da883",
+      "local_path": "learning/reference/centaur-review/code/camera_ready__fig5.py",
+      "sha256": "f60b9a72889181ca7842f8fc795d76622ecd238a1d8238b9bb85f2df60bdd39b",
+      "status": "acquired and read, not executed",
+      "version_note": "Snapshot observed at review time, not verified as the exact publication-time commit."
+    },
+    {
+      "id": "ceiling/no_history.py",
+      "title": "ceiling/no_history.py",
+      "authors": "Centaur author repository",
+      "url": "https://github.com/marcelbinz/Llama-3.1-Centaur-70B/blob/f8038fb57e052614a1d0aae3e58bf5cca93da883/ceiling/no_history.py",
+      "download_url": "https://raw.githubusercontent.com/marcelbinz/Llama-3.1-Centaur-70B/f8038fb57e052614a1d0aae3e58bf5cca93da883/ceiling/no_history.py",
+      "repository_commit": "f8038fb57e052614a1d0aae3e58bf5cca93da883",
+      "local_path": "learning/reference/centaur-review/code/ceiling__no_history.py",
+      "sha256": "526593e78d8acebe668b08ead960a6cf9cd1ab7ae60f0a49a6ed6d6f7fdbec2e",
+      "status": "acquired and read, not executed",
+      "version_note": "Snapshot observed at review time, not verified as the exact publication-time commit."
+    }
+  ],
+  "external_queries": [
+    "\"s41586-025-09215-4\" correction Centaur",
+    "site.arxiv.org \"A foundation model to predict and capture human cognition\""
+  ],
+  "exclusions": [
+    "Later commentary and related models appeared in search but were not admitted as evidence or reviewed in full.",
+    "No new human data, Psych-101 test data, Centaur weights or project-held-out answers were loaded."
+  ],
+  "checks": {
+    "script": "review_checks.py",
+    "kind": "algebra and transcribed table comparisons, not empirical replication"
+  }
+}

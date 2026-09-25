@@ -1,0 +1,60 @@
+{
+  "_id": "671903582450c20f901a5867",
+  "id": "marcelbinz/Psych-101-test",
+  "author": "marcelbinz",
+  "sha": "88acfc178f3a41e2f323b1e0c0a5cd73bb02414d",
+  "lastModified": "2024-10-23T14:18:02.000Z",
+  "private": false,
+  "gated": "auto",
+  "disabled": false,
+  "tags": [
+    "language:en",
+    "license:cc-by-nd-4.0",
+    "size_categories:1K<n<10K",
+    "format:json",
+    "modality:text",
+    "library:datasets",
+    "library:pandas",
+    "library:mlcroissant",
+    "library:polars",
+    "region:us",
+    "Psychology"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Summary\n\t\n\nPrivate test set for Psych-101. Do not redistribute outside of this repository.\n\nPaper: Centaur: a foundation model of human cognition\nPoint of Contact: Marcel Binz\n\n\n\t\n\t\t\n\t\n\t\n\t\tLicensing Information\n\t\n\nCreative Commons Attribution No Derivatives 4.0\n",
+  "downloads": 315,
+  "likes": 16,
+  "cardData": {
+    "license": "cc-by-nd-4.0",
+    "language": [
+      "en"
+    ],
+    "tags": [
+      "Psychology"
+    ],
+    "pretty_name": "Psych-101-test"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "251d3767cce16fbdc983a8ccd27aa7d80f8f1c08",
+      "size": 2463
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "9346bc0f26af079ba33ebf686384a3dbddae5cf7",
+      "size": 487
+    },
+    {
+      "rfilename": "prompts_testing_t1.jsonl",
+      "blobId": "838c8af1a66059be1be4731e2c5f95a7d55e14a8",
+      "size": 91981882,
+      "lfs": {
+        "sha256": "18b1ab7a61e0288285c888568d449b486f81b7d107397b10fdafb5e9cfc30b60",
+        "size": 91981882,
+        "pointerSize": 133
+      }
+    }
+  ],
+  "createdAt": "2024-10-23T14:08:24.000Z",
+  "usedStorage": 106050693
+}

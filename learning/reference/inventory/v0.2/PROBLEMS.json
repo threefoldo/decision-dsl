@@ -1,0 +1,3083 @@
+{
+  "inventory_version": "0.2",
+  "status": "working_draft",
+  "foundation_version": "1.0",
+  "source_scope_version": "local-literature-v1",
+  "date": "2026-09-22",
+  "status_note": "Located seeds and selected source-checked accounts are not complete source-case admissions or passing DSL representations.",
+  "problems": [
+    {
+      "id": "DQ-P01",
+      "title": "Carl and Leitha's house decision and its decision hierarchy",
+      "existing_source_location": "DQ ch. 4, “An Extended Example: The House Decision” through “The Decision Hierarchy”; `index_split_012.html#filepos154040`",
+      "existing_family_note": "D01, D02",
+      "remaining_extraction_need": "Full source available, case sections read, figure 4.2 inspected; preserve successive frames and controllable given/current/deferred decisions",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "DQ-CH04"
+      ]
+    },
+    {
+      "id": "DQ-P02",
+      "title": "SDG's office move and a strategy table for related choices",
+      "existing_source_location": "DQ ch. 5 opening and “The Strategy Table”; `index_split_013.html`, section anchor `filepos186787`",
+      "existing_family_note": "D01, D02",
+      "remaining_extraction_need": "Full source available, opening and table section read, figure 5.2 inspected; preserve the three whole alternatives and compatibility constraints on composed choices",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "DQ-CH05"
+      ]
+    },
+    {
+      "id": "DQ-P03",
+      "title": "Michael's current-job versus startup choice, with uncertain outcomes and value tradeoffs",
+      "existing_source_location": "DQ ch. 6–8, Michael sections; `index_split_014.html#filepos214468`, `index_split_015.html#filepos249238`, `index_split_016.html#filepos277578`",
+      "existing_family_note": "D03–D05, T05–T06",
+      "remaining_extraction_need": "Full source available, linked sections read, figure 8.3 inspected; extract one staged case, preserving conditional probabilities, even swaps, time preference, and the distinction between cash and equivalent value",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "DQ-CH06",
+        "DQ-CH07",
+        "DQ-CH08"
+      ]
+    },
+    {
+      "id": "DQ-P04",
+      "title": "Robin's career choice, appraisal, and downstream decisions",
+      "existing_source_location": "DQ ch. 13, “The DQ Appraisal Cycle in Action: Robin's Career Crossroads”; `index_split_022.html#filepos469570`",
+      "existing_family_note": "D02, D05, D07, T08",
+      "remaining_extraction_need": "Full narrative read and figures 13.3–13.5 inspected; preserve initial, pessimistic, and reconsidered beliefs, later job-search choices, and commitment before any observed job outcome",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "DQ-CH13"
+      ]
+    },
+    {
+      "id": "DQ-P05",
+      "title": "Amoco's unleaded gasoline decision and the market-test alternative",
+      "existing_source_location": "DQ ch. 14, “Getting Started on the Unleaded Decision” through “The Bottom Line”; `index_split_024.html#filepos506463`",
+      "existing_family_note": "D02–D05, D08, T04",
+      "remaining_extraction_need": "Full narrative read and figure 14.6 inspected; preserve expert disagreement, the new test alternative and board authorization, projected rather than realized benefits, and unstated model details",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "DQ-CH14"
+      ]
+    },
+    {
+      "id": "DQ-P06",
+      "title": "A printer project focuses on hardware while consumables may drive most of its value",
+      "existing_source_location": "DQ ch. 11, “Megabias #4: Comfort Zone”; `index_split_020.html#filepos408314`",
+      "existing_family_note": "D01, D03, D07",
+      "remaining_extraction_need": "Section read; preserve the authors' hypothetical example and the mismatch between participants' expertise and consequential uncertainty; do not invent a product or dataset",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "DQ-CH11"
+      ]
+    },
+    {
+      "id": "DQ-P07",
+      "title": "An oil-sands project revises a repeatedly rejected extraction-and-refining proposal into a more modest project with outsourced refining",
+      "existing_source_location": "DQ ch. 12, “Advantages of the DDP,” “Full Speed Ahead”; `index_split_021.html#filepos443345`",
+      "existing_family_note": "D01, D02, D06, D07",
+      "remaining_extraction_need": "Narrative read; preserve lease timing, changed team and frame, intermediate board guidance, and the resulting authorization; no complete numerical cost model is supplied",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "DQ-CH12"
+      ]
+    },
+    {
+      "id": "TD-P01",
+      "title": "Comparing frequencies of two exact birth-order sequences",
+      "existing_source_location": "Baron 4e ch. 2, pp. 31–32",
+      "existing_family_note": "T02, T03",
+      "remaining_extraction_need": "Full source available and passage read; retain independent, equally likely births and distinguish an exact sequence from a class of sequences",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "TD4-CH02"
+      ]
+    },
+    {
+      "id": "TD-P02",
+      "title": "Supporting viewer-funded television despite incentives not to contribute",
+      "existing_source_location": "Baron 4e ch. 18, pp. 441–442",
+      "existing_family_note": "T07",
+      "remaining_extraction_need": "Full source available and passage read; do not invent payoff numbers or repeated-game assumptions",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "TD4-CH18"
+      ]
+    },
+    {
+      "id": "TD-P03",
+      "title": "Immediate crossword activity versus working on the book",
+      "existing_source_location": "Baron 4e ch. 19, pp. 471–472",
+      "existing_family_note": "T08",
+      "remaining_extraction_need": "Full source available and passage read; distinguish plan, present choice, and later consequence without inventing a discount function",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "TD4-CH19"
+      ]
+    },
+    {
+      "id": "TD-P04",
+      "title": "Choosing an elective: suggested course, workload concern, and search for another course",
+      "existing_source_location": "Baron 4e ch. 1, pp. 7–8",
+      "existing_family_note": "T01, D02–D04",
+      "remaining_extraction_need": "Passage read; preserve the discovery of goals and evidence as well as options; the narrative does not give a final choice",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "source_checked_partial_account",
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              7,
+              8
+            ],
+            "pdf_pages": [
+              23,
+              24
+            ],
+            "passage": "Elective-course example and analysis in The Search-Inference Framework"
+          }
+        }
+      ],
+      "account": {
+        "question": "Which elective should the student take next term?",
+        "source_role": "Hypothetical student example, followed by the author’s analysis.",
+        "givens": [
+          "Most scheduled courses are required for the major; one elective remains.",
+          "The friend recommends Professor Smith’s Soviet-American relations course and reports substantial reading and a twenty-page paper.",
+          "The student wants interest and modern-history knowledge and realizes that manageable workload matters given computer-science assignments.",
+          "The student recalls American history since World War II, thinks it may be less demanding, and tries to find someone who has taken it."
+        ],
+        "reasoning": [
+          "The first course is rejected because the added workload is judged too hard in the student’s circumstances.",
+          "The second course shares the attractive subject matter but its workload is only a possibility to investigate.",
+          "Baron’s following analysis says that goals determine evidence relevance; search and inference can interleave rather than follow a fixed order."
+        ],
+        "conclusions": [
+          {
+            "stage": "first-course assessment",
+            "meaning": "Reject the first course and look elsewhere.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          },
+          {
+            "stage": "second-course inquiry",
+            "meaning": "Seek information from someone who took the second course.",
+            "execution_obligation": "represent_supplied_search_step"
+          },
+          {
+            "stage": "final elective choice",
+            "meaning": null,
+            "execution_obligation": "no_source_conclusion_to_reproduce"
+          }
+        ],
+        "unknowns": [
+          "Actual workload and availability of the second course",
+          "Any final course choice or enrollment",
+          "Numerical utility weights or workload threshold"
+        ],
+        "meaning_checks": [
+          "Distinguish reported evidence from the student’s expectation.",
+          "Preserve newly recognized goals and the order of discovery.",
+          "Do not turn inquiry into selection or omit the intermediate rejection."
+        ],
+        "review_note": "Same-author check of the stated passage. The full chapter and all decisions within it have not been inventoried."
+      },
+      "concept_requirement_ids": [
+        "TD4-C001",
+        "TD4-C002",
+        "TD4-C003",
+        "TD4-C004",
+        "TD4-C009",
+        "TD4-C010",
+        "TD4-C011"
+      ],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "TD4-CH01"
+      ]
+    },
+    {
+      "id": "TD-P05",
+      "title": "Four-card selection: test a vowel-to-even-number rule",
+      "existing_source_location": "Baron 4e ch. 4, pp. 88–89",
+      "existing_family_note": "T02, T04",
+      "remaining_extraction_need": "Passage read; separate the conditional from its converse, possible hidden faces, selected tests, and the supplied solution",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "TD4-CH04"
+      ]
+    },
+    {
+      "id": "TD-P06",
+      "title": "Posterior probability after a positive mammogram",
+      "existing_source_location": "Baron 4e ch. 5, pp. 121–123",
+      "existing_family_note": "T03",
+      "remaining_extraction_need": "Passage read; retain prior 0.10, likelihoods 0.90 and 0.20, and the direction of conditioning; historical teaching assumptions, not current clinical data",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "TD4-CH05"
+      ]
+    },
+    {
+      "id": "TD-P07",
+      "title": "ET scan distinguishes popitis from flapemia without changing treatment for the most likely disease",
+      "existing_source_location": "Baron 4e ch. 7, pp. 177–179, table 7.1",
+      "existing_family_note": "T04, T05, D03",
+      "remaining_extraction_need": "Passage read; preserve fictional diseases, equal seriousness/treatability assumptions, test results, and contingent treatment; information and decision value differ",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "TD4-CH07"
+      ]
+    },
+    {
+      "id": "TD-P08",
+      "title": "Umphitis test with no treatment change, followed by a variant where a negative result changes treatment",
+      "existing_source_location": "Baron 4e ch. 7, pp. 178–180, tables 7.2–7.3",
+      "existing_family_note": "T03–T05",
+      "remaining_extraction_need": "Passages read; keep both variants linked and preserve the changed premises; do not mix the 0.8 and 0.7 prior cases",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "TD4-CH07"
+      ]
+    },
+    {
+      "id": "TD-P09",
+      "title": "Compare four computers by memory, disk, and price utilities",
+      "existing_source_location": "Baron 4e ch. 14, pp. 349–351, table 14.1",
+      "existing_family_note": "T06, D04–D05, C01–C02",
+      "remaining_extraction_need": "Passage read; preserve raw quantities, utility scales, ranges, weights, independence assumptions, and the dependency counterexample",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "TD4-CH14"
+      ]
+    },
+    {
+      "id": "TD-P10",
+      "title": "Preference between certain $30 and an 80% chance of $45, then between scaled probabilities",
+      "existing_source_location": "Baron 4e ch. 11, p. 263",
+      "existing_family_note": "T05, T06",
+      "remaining_extraction_need": "Passage read; preserve the two choice sets and shared outcomes; distinguish observed preference patterns, expected-utility constraints, and decision weights",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "TD4-CH11"
+      ]
+    },
+    {
+      "id": "TD-P11",
+      "title": "Relationship between the heights and weights of five children",
+      "existing_source_location": "Baron 4e ch. 8, pp. 183–184, table 8.1",
+      "existing_family_note": "T04, C01, C10",
+      "remaining_extraction_need": "Passage read; preserve paired measurements and units; a predictive association is not an intervention model",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "TD4-CH08"
+      ]
+    },
+    {
+      "id": "TD-P12",
+      "title": "Successive burglary-risk reductions with increasing mitigation cost",
+      "existing_source_location": "Baron 4e ch. 20, p. 498",
+      "existing_family_note": "T05, D04–D05",
+      "remaining_extraction_need": "Passage read; distinguish probability levels, absolute reductions, marginal cost, and harm valuation; the illustration is not an evaluated real-world policy",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "TD4-CH20"
+      ]
+    },
+    {
+      "id": "RWC-P01",
+      "title": "Spatial prepositions relative to a landmark",
+      "existing_source_location": "RWC ch. 3, pp. 47–49",
+      "existing_family_note": "C01, C05",
+      "remaining_extraction_need": "Full chapter local; preserve the spatial relation and contextual boundary; inspect formulas separately",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "RWC-CH03"
+      ]
+    },
+    {
+      "id": "RWC-P02",
+      "title": "Generics such as ducks laying eggs and sharks killing people",
+      "existing_source_location": "RWC ch. 6, pp. 85–86 and subsequent analysis",
+      "existing_family_note": "C04, C07",
+      "remaining_extraction_need": "Full chapter local; separate generic interpretation from universal or frequency claims",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "RWC-CH06"
+      ]
+    },
+    {
+      "id": "RWC-P03",
+      "title": "Whether classifying one vessel as a vase supports classifying another as a vase",
+      "existing_source_location": "RWC ch. 7, pp. 129–131",
+      "existing_family_note": "C04, C08",
+      "remaining_extraction_need": "Full chapter local; distinguish inference-strength judgments from the underlying classification task",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "RWC-CH07"
+      ]
+    },
+    {
+      "id": "RWC-P04",
+      "title": "Object-property, action, and part-whole analogies",
+      "existing_source_location": "RWC ch. 8, §§8.6–8.8",
+      "existing_family_note": "C09",
+      "remaining_extraction_need": "Full chapter local; split into cases where the preserved relation changes, not merely where nouns change",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "RWC-CH08"
+      ]
+    },
+    {
+      "id": "RWC-P05",
+      "title": "Correlated strawberry properties and a component interpreted as ripeness",
+      "existing_source_location": "RWC ch. 9, pp. 163–166",
+      "existing_family_note": "C02, C10",
+      "remaining_extraction_need": "Full chapter local; preserve the distinction between dependence, interpretation, and causal explanation",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "RWC-CH09"
+      ]
+    },
+    {
+      "id": "DQF-P01",
+      "title": "Bernard recounts others' decisions while overlooking his own opportunity to choose",
+      "existing_source_location": "DQ fundamentals booklet, 2009 copy; Printed p. 3",
+      "existing_family_note": "D01, T01",
+      "remaining_extraction_need": "Separate his retrospective account, described actions, and authors' interpretation; do not invent motives or alternative actions",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "DQF-COPY-B"
+      ]
+    },
+    {
+      "id": "DQF-P02",
+      "title": "Buying a used car: past sale prices, unknown present problems, and future resale value",
+      "existing_source_location": "DQ fundamentals booklet, 2009 copy; Printed p. 9",
+      "existing_family_note": "D03, T03",
+      "remaining_extraction_need": "Preserve observation versus uncertainty and their times; the source does not supply particular cars, prices, or probabilities",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "DQF-COPY-B"
+      ]
+    },
+    {
+      "id": "DQF-P03",
+      "title": "A young person's exchange-year decision and the distinction between parental veto, partnership, and coaching",
+      "existing_source_location": "DQ fundamentals booklet, 2009 copy; Printed pp. 20–21",
+      "existing_family_note": "D06, D07",
+      "remaining_extraction_need": "Preserve role variants as explanatory alternatives; do not invent a particular family's agreement or completed decision",
+      "origin": "learning/reference/BOOK-PROBLEMS.md",
+      "status": "located_seed",
+      "source_refs": [],
+      "account": null,
+      "concept_requirement_ids": [],
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null,
+      "unit_ids": [
+        "DQF-COPY-B"
+      ]
+    },
+    {
+      "id": "DQ-P08",
+      "title": "Drug investment with early benefits and later harms",
+      "unit_ids": [
+        "DQ-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-004",
+          "unit_id": "DQ-CH01",
+          "location": {
+            "epub_member": "index_split_008.html",
+            "section": "Decisions versus Outcomes",
+            "passage": "Drug-company investment and the discussion immediately before and after it"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "DQ-C001",
+        "DQ-C002",
+        "DQ-C003",
+        "DQ-C004"
+      ],
+      "account": {
+        "question": "Can management’s original decision quality be determined from the outcome history?",
+        "source_role": "Authors’ explanatory example; unnamed company, with no historical identity inferred.",
+        "givens": [
+          "Executives invest in a compound; after R&D and testing it is approved and released as a cancer treatment.",
+          "The drug initially brings substantial profits and praise.",
+          "Eight years after release, serious side effects and deaths lead to withdrawal and lawsuits."
+        ],
+        "reasoning": [
+          "The authors distinguish decision quality assessed at decision time from later outcomes.",
+          "The same decision would be called good and then bad if rated by this changing outcome history alone.",
+          "The outcomes do not reveal what management considered at the time."
+        ],
+        "conclusions": [
+          {
+            "stage": "authors’ appraisal argument",
+            "meaning": "Outcomes alone are insufficient to judge the original decision quality.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          },
+          {
+            "stage": "management’s investment process",
+            "meaning": "The investment is reported; its original reasoning is absent.",
+            "execution_obligation": "no_source_reasoning_to_reconstruct"
+          }
+        ],
+        "unknowns": [
+          "Management’s original alternatives, evidence, uncertainty assessments, tradeoffs, and deliberation",
+          "Complete dates, probabilities, harm rates, and monetary amounts"
+        ],
+        "meaning_checks": [
+          "Keep early and late outcomes and their timing.",
+          "Attribute the appraisal principle to the authors.",
+          "Do not declare the investment either high or low quality from this passage alone."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Selected original passages inspected for inventory v0.1",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "RWC-P06",
+      "title": "Conjunction-elimination examples contrasting with lexical inference",
+      "unit_ids": [
+        "RWC-CH03"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-012",
+          "unit_id": "RWC-CH03",
+          "location": {
+            "printed_pages": [
+              38,
+              39
+            ],
+            "pdf_pages": [
+              2,
+              3
+            ],
+            "section": "3.1.1 Meaning Postulates",
+            "examples": [
+              "3.1",
+              "3.2",
+              "3.3",
+              "3.4"
+            ]
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "RWC-C001",
+        "RWC-C002"
+      ],
+      "account": {
+        "question": "What conclusion follows by retaining one conjunct, and how does that rule differ from a lexical entailment?",
+        "source_role": "Presented logical examples, not observations of a person’s actual thinking.",
+        "variants": [
+          {
+            "source_label": "3.1",
+            "premise": "John opened the door and entered the room.",
+            "conclusion": "John entered the room."
+          },
+          {
+            "source_label": "3.2",
+            "premise": "The table is big and round.",
+            "conclusion": "The table is big."
+          }
+        ],
+        "reasoning": [
+          "The source explicitly identifies conjunction elimination for both variants.",
+          "Its killing/death and mother/age comparisons require lexical knowledge beyond this grammatical rule."
+        ],
+        "conclusions": [
+          {
+            "stage": "each conjunction variant",
+            "meaning": "Retain the source-specified conjunct with its full proposition content.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "No individual human execution trace is given."
+        ],
+        "meaning_checks": [
+          "Do not reduce a proposition to an entity label.",
+          "Keep formal rule and lexical dependencies distinct."
+        ],
+        "variant_count_note": "One problem family with two source instances; cosmetic instance count is not a coverage denominator."
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Selected original passages inspected for inventory v0.1",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "CO-P01",
+      "title": "Project the apple concept onto its color domain",
+      "unit_ids": [
+        "CO-PAPER"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-003",
+          "unit_id": "CO-PAPER",
+          "location": {
+            "pdf_pages": [
+              6,
+              6
+            ],
+            "section": "2.3 Operations on Concepts: Subspace Projection"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "CO-C005"
+      ],
+      "account": {
+        "question": "What does focusing the apple concept on its color domain produce?",
+        "question_origin": "Paraphrase of the source’s explanatory example, not a quoted exercise prompt.",
+        "source_role": "Formalization example.",
+        "givens": [
+          "An apple concept and the selected color domain; the example supplies no numeric apple core here."
+        ],
+        "reasoning": [
+          "Project the core onto the retained domains and remove irrelevant weights.",
+          "Keep the stated membership maximum and sensitivity."
+        ],
+        "conclusions": [
+          {
+            "stage": "qualitative projection",
+            "meaning": "A property describing typical apple color, with the other domains discarded.",
+            "execution_obligation": "required_at_source_supported_qualitative_level"
+          }
+        ],
+        "unknowns": [
+          "Concrete coordinates and parameters for this illustrative projection",
+          "Any normalization detail needed beyond the abbreviated operation description"
+        ],
+        "meaning_checks": [
+          "Preserve retained and discarded domains.",
+          "Do not claim that matching projected color proves an object is an apple.",
+          "Do not invent coordinates to claim a numerical solution."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Selected original passages inspected for inventory v0.1",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "DQ-P09",
+      "title": "Carl’s surgery decision, accepted risk, and later outcome",
+      "unit_ids": [
+        "DQ-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-004",
+          "unit_id": "DQ-CH01",
+          "location": {
+            "epub_member": "index_split_008.html",
+            "section": "Carl’s Reflections on a Personal Decision",
+            "passage": "Complete heart-surgery sidebar"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "DQ-C001",
+        "DQ-C002",
+        "DQ-C003",
+        "DQ-C013"
+      ],
+      "account": {
+        "question": "Carl’s surgery decision, accepted risk, and later outcome",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "Carl says he needed a triple bypass. He and his wife considered surgery versus stents, surgeon and facility questions, and consulted experts.",
+          "Within a week they judged the decision ready; surgery was scheduled as soon as practical, in about two weeks, and Carl returned to his work schedule.",
+          "Given that decision, Carl estimated a one-in-twenty chance of not being alive in two weeks. He used an imagined twenty-person lineup to express the risk.",
+          "Carl reports surviving and having a good outcome."
+        ],
+        "reasoning": [
+          "He links his composure to having done what he considered necessary for a quality decision, while treating the remaining risk as outside his control.",
+          "He says the decision would still have been good had he not survived."
+        ],
+        "conclusions": [
+          {
+            "stage": "Carl’s self-appraisal",
+            "meaning": "Readiness and reassurance can coexist with acknowledged risk.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          },
+          {
+            "stage": "Counterfactual appraisal",
+            "meaning": "In Carl’s account, death would not retroactively make the decision bad.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          },
+          {
+            "stage": "Original treatment selection",
+            "meaning": "The deliberation and scheduled surgery are reported; a complete comparative selection rule is absent.",
+            "execution_obligation": "no_complete_source_rule_to_reconstruct"
+          }
+        ],
+        "unknowns": [
+          "Named surgeon or facility",
+          "Full clinical evidence or treatment comparison",
+          "An independently reviewed DQ appraisal"
+        ],
+        "meaning_checks": [
+          "Keep the one-in-twenty estimate attributed to Carl and scoped to his stated time window.",
+          "Do not treat the imagined lineup as twenty observed patients.",
+          "Separate judged readiness, scheduling, and reported survival."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "DQ-P10",
+      "title": "Does arriving safely justify texting while driving?",
+      "unit_ids": [
+        "DQ-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-004",
+          "unit_id": "DQ-CH01",
+          "location": {
+            "epub_member": "index_split_008.html",
+            "section": "Decisions versus Outcomes",
+            "anchor": "filepos69754",
+            "passage": "Texting-while-driving example"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "DQ-C001",
+        "DQ-C012"
+      ],
+      "account": {
+        "question": "Does arriving safely justify texting while driving?",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The authors ask about a driver who texts and nevertheless arrives home without a crash or injury."
+        ],
+        "reasoning": [
+          "An outcome alone cannot establish the quality of the preceding decision; the authors use this as a poor-choice/good-outcome contrast."
+        ],
+        "conclusions": [
+          {
+            "stage": "Authors’ appraisal",
+            "meaning": "Safe arrival does not make the decision to text a good decision.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Any numerical risk",
+          "Specific driver, journey, or deliberation"
+        ],
+        "meaning_checks": [
+          "Preserve the author’s normative appraisal separately from the favorable hypothetical outcome."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "DQ-P11",
+      "title": "External shocks and implementation can separate decision quality from results",
+      "unit_ids": [
+        "DQ-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-004",
+          "unit_id": "DQ-CH01",
+          "location": {
+            "epub_member": "index_split_008.html",
+            "section": "Decisions versus Outcomes",
+            "anchor": "filepos69754",
+            "passage": "Financial meltdown, implementation, and luck contrasts"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "DQ-C001",
+        "DQ-C012"
+      ],
+      "account": {
+        "question": "External shocks and implementation can separate decision quality from results",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The source contrasts thoughtful plans undermined by a distant financial meltdown, good decisions undermined by ineffective implementation, and poor decisions followed by good results through exceptional execution or luck."
+        ],
+        "reasoning": [
+          "Decision quality at choice time and later outcome-producing conditions are distinct."
+        ],
+        "conclusions": [
+          {
+            "stage": "Authors’ contrast",
+            "meaning": "Either good or bad outcomes can follow a decision whose original quality differs from the outcome appraisal.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Particular cases or quantitative effects"
+        ],
+        "meaning_checks": [
+          "Keep the alternatives as illustrative causal possibilities, not jointly observed events.",
+          "Do not label a decision poor solely from its execution outcome."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "DQ-P12",
+      "title": "Why can an R&D policy allow failure and favor early stopping?",
+      "unit_ids": [
+        "DQ-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-004",
+          "unit_id": "DQ-CH01",
+          "location": {
+            "epub_member": "index_split_008.html",
+            "section": "Decisions versus Outcomes",
+            "anchor": "filepos69754",
+            "passage": "R&D failure-rate discussion"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "DQ-C014"
+      ],
+      "account": {
+        "question": "Why can an R&D policy allow failure and favor early stopping?",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The authors say about eighty percent of R&D projects may be expected to fail and advocate failing quickly to limit resources on likely failures."
+        ],
+        "reasoning": [
+          "Prohibiting bad outcomes would inhibit innovation; saving effort on likely failures can support the broader objective."
+        ],
+        "conclusions": [
+          {
+            "stage": "Authors’ policy argument",
+            "meaning": "Allowing outcome failure is compatible with decision quality; an early-stopping rationale can concern time and money.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Exact stopping thresholds",
+          "Specific project likelihoods or payoffs"
+        ],
+        "meaning_checks": [
+          "Retain the qualification on the illustrative failure rate.",
+          "Do not infer that every risky project should be stopped."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "DQ-P13",
+      "title": "A decision maker challenges an advisor’s claim of poor decision quality",
+      "unit_ids": [
+        "DQ-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-004",
+          "unit_id": "DQ-CH01",
+          "location": {
+            "epub_member": "index_split_008.html",
+            "section": "Opening discussion",
+            "passage": "Decision-maker/advisor dialogue and value-improvement assertion"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "DQ-C009",
+        "DQ-C010"
+      ],
+      "account": {
+        "question": "A decision maker challenges an advisor’s claim of poor decision quality",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "A decision maker resists the advisor’s claim that human decision making often falls short and asks for proof.",
+          "The surrounding text claims DQ often improves strategy value, but supplies no individual diagnosis of the speaker."
+        ],
+        "reasoning": [
+          "The advisor and authors distinguish self-confidence from independently justified decision quality."
+        ],
+        "conclusions": [
+          {
+            "stage": "Dialogue",
+            "meaning": "A request for evidence is recorded; the individual’s decision quality is not established.",
+            "execution_obligation": "represent_supplied_request_without_inventing_proof"
+          }
+        ],
+        "unknowns": [
+          "Specific decision or assessment of this speaker",
+          "A case-level proof of the claimed improvement"
+        ],
+        "meaning_checks": [
+          "Keep the challenge, advisor assertion, and general author claim distinct."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P13",
+      "title": "Carrying, buying, or supplying an umbrella under a rain belief",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              6,
+              6
+            ],
+            "pdf_pages": [
+              22,
+              22
+            ],
+            "section": "Types of thinking"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C005",
+        "TD4-C007",
+        "TD4-C008"
+      ],
+      "account": {
+        "question": "Carrying, buying, or supplying an umbrella under a rain belief",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The speaker conditionally links a rain belief and the goal of staying dry to carrying an umbrella.",
+          "Carrying an extra umbrella can serve a friend’s goal.",
+          "Going out of one’s way to buy an umbrella requires a stronger belief than carrying one already owned."
+        ],
+        "reasoning": [
+          "The candidate action is evaluated through its goal and the believed rain condition; different burdens change the warranted strength of belief."
+        ],
+        "conclusions": [
+          {
+            "stage": "Conditional action",
+            "meaning": "Carry an umbrella under the stated rain belief and dry-goal account.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          },
+          {
+            "stage": "Threshold comparison",
+            "meaning": "Buying out of one’s way needs a stronger belief than carrying an owned umbrella.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Probabilities, costs, and a numeric decision threshold"
+        ],
+        "meaning_checks": [
+          "Separate belief from weather fact.",
+          "Keep the friend as beneficiary in the extra-umbrella variant."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P14",
+      "title": "A career goal guides later education decisions",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              6,
+              12
+            ],
+            "pdf_pages": [
+              22,
+              28
+            ],
+            "section": "Personal goals and planning"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C005",
+        "TD4-C011"
+      ],
+      "account": {
+        "question": "A career goal guides later education decisions",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "Adopting a career aim can become a personal goal guiding future education decisions.",
+          "The source also distinguishes deferred specific plans from long-term goals and allows later revision through experience."
+        ],
+        "reasoning": [
+          "A plan or adopted goal can provide criteria for subsequent episodes of thinking."
+        ],
+        "conclusions": [
+          {
+            "stage": "Planning relation",
+            "meaning": "Link the earlier aim to later decisions without claiming that a particular educational action occurred.",
+            "execution_obligation": "represent_supplied_relationship"
+          }
+        ],
+        "unknowns": [
+          "Chosen career, education option, or final policy"
+        ],
+        "meaning_checks": [
+          "Do not collapse goal adoption, planning, and execution into one event."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P15",
+      "title": "Apartment search discovers safety as a goal and locks as a subgoal",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              8,
+              9
+            ],
+            "pdf_pages": [
+              24,
+              25
+            ],
+            "section": "Apartment example",
+            "figure_pdf_pages": [
+              25
+            ]
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C001",
+        "TD4-C009",
+        "TD4-C011",
+        "TD4-C013"
+      ],
+      "account": {
+        "question": "Apartment search discovers safety as a goal and locks as a subgoal",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "Possible apartments may be known already or found through advertisements or friends.",
+          "Criteria include rent, commute, safety, and design; considering safety motivates security inquiries.",
+          "Good locks are a means to safety; a rent of 300 dollars per month is an example of propositional evidence."
+        ],
+        "reasoning": [
+          "Goals direct evidence search and determine evidence weight in judging an apartment."
+        ],
+        "conclusions": [
+          {
+            "stage": "Search and judgment structure",
+            "meaning": "Identify the goal-dependent inquiry and means-end relation.",
+            "execution_obligation": "represent_supplied_structure"
+          }
+        ],
+        "unknowns": [
+          "Specific apartment comparison or final choice",
+          "Unstated safety facts or preference weights"
+        ],
+        "meaning_checks": [
+          "Do not assign the illustrative rent to a fabricated named apartment.",
+          "Keep a subgoal distinct from its parent goal."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P16",
+      "title": "A car’s size has opposite evaluative roles under safety and mileage goals",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              9,
+              10
+            ],
+            "pdf_pages": [
+              25,
+              26
+            ],
+            "section": "Goal-dependent evidence"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C009"
+      ],
+      "account": {
+        "question": "A car’s size has opposite evaluative roles under safety and mileage goals",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "Two cars are being considered; one is described as big and heavy.",
+          "The source contrasts concern with safety and concern with mileage."
+        ],
+        "reasoning": [
+          "The same size evidence may count in favor under the first concern and against under the second."
+        ],
+        "conclusions": [
+          {
+            "stage": "Goal-relative evaluation",
+            "meaning": "Retain the opposed evaluations without inventing an overall winning car.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Actual vehicle performance",
+          "Tradeoff or final selection"
+        ],
+        "meaning_checks": [
+          "Keep the conditional “may” character of the source’s example."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P17",
+      "title": "The executive’s expense-account compromise",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              10,
+              11
+            ],
+            "pdf_pages": [
+              26,
+              27
+            ],
+            "section": "National Widget Corporation dilemma"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C003",
+        "TD4-C005",
+        "TD4-C010",
+        "TD4-C013",
+        "TD4-C016"
+      ],
+      "account": {
+        "question": "The executive’s expense-account compromise",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "Colleagues plan to exceed departmental expense limits without telling headquarters, which they think is unlikely to notice.",
+          "The executive first imagines better client entertainment, then worries that concealment resembles lying.",
+          "Colleagues cite other departments’ larger allowances and benefits to the corporation.",
+          "She considers harm if every department did this, questions the secrecy, and considers reporting the plan.",
+          "She imagines dismissals or retaliation, cares about colleagues after ten years, and recalls only a rumor of a previous dismissal incident."
+        ],
+        "reasoning": [
+          "Moral concern, corporate interest, loyalty, and self-protection oppose simple participation or reporting.",
+          "She cannot accept participating, and keeping records may protect her if the plan is discovered.",
+          "The author calls the result a compromise serving no goal perfectly; that appraisal is separate from her reasoning. The author compares it with reporting or trying to persuade the colleagues, without establishing that she herself considered persuasion."
+        ],
+        "conclusions": [
+          {
+            "stage": "Executive’s decision",
+            "meaning": "Do not exceed the stated limit personally and keep careful records of actual expenses to demonstrate innocence if needed.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          },
+          {
+            "stage": "Author’s appraisal",
+            "meaning": "The compromise does not perfectly satisfy the competing goals.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Later conduct or discovery",
+          "Actual retaliation or firing",
+          "Numeric weights or a universal aggregation rule"
+        ],
+        "meaning_checks": [
+          "Preserve the order in which concerns and alternatives emerge.",
+          "Do not turn feared events or a rumor into facts.",
+          "Keep the final plan’s two components and conditional purpose.",
+          "Do not replace the source compromise with an optimizer’s preferred action."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P18",
+      "title": "A diagnostic inquiry cannot demand evidence that confirms its hypothesis",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              12,
+              13
+            ],
+            "pdf_pages": [
+              28,
+              29
+            ],
+            "section": "Diagnosis and scientific thinking"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C014"
+      ],
+      "account": {
+        "question": "A diagnostic inquiry cannot demand evidence that confirms its hypothesis",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "A clinician cannot generally ask a patient for any evidence supporting ulcers unless the patient knows which evidence that would be.",
+          "The chapter contrasts fixed diagnostic purposes with revisable scientific questions."
+        ],
+        "reasoning": [
+          "Choosing an inquiry does not control its evidential import or guarantee that the respondent can interpret it."
+        ],
+        "conclusions": [
+          {
+            "stage": "Inquiry constraint",
+            "meaning": "Retain the limitation on what a diagnostic request can obtain.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Any particular patient or diagnosis"
+        ],
+        "meaning_checks": [
+          "Represent the example as a constraint on inquiry, not a medical recommendation."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P19",
+      "title": "Experiment and observation support the reported bacterial explanation",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              12,
+              13
+            ],
+            "pdf_pages": [
+              28,
+              29
+            ],
+            "section": "Scientific thinking"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C013",
+        "TD4-C014"
+      ],
+      "account": {
+        "question": "Experiment and observation support the reported bacterial explanation",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "Baron reports Pasteur’s boiling intervention preventing disease spread and microscope observations of bacteria."
+        ],
+        "reasoning": [
+          "The passage attributes a bacterial causal inference to Pasteur using experiment and observation."
+        ],
+        "conclusions": [
+          {
+            "stage": "Source-reported inference",
+            "meaning": "Several diseases are attributed to bacteria in the described reasoning account.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Full experimental design, controls, or modern causal identification"
+        ],
+        "meaning_checks": [
+          "Keep observation and intervention distinct.",
+          "Do not turn the brief historical account into an independently validated causal proof."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P20",
+      "title": "Reflection searches for support and counterexamples to a proposed rule",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              13,
+              13
+            ],
+            "pdf_pages": [
+              29,
+              29
+            ],
+            "section": "Reflection"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C014",
+        "TD4-C028"
+      ],
+      "account": {
+        "question": "Reflection searches for support and counterexamples to a proposed rule",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The examples ask about stress in words ending in -ation and whether immoral action always involves thoughtlessness.",
+          "Memory can be searched for confirming and disconfirming cases; a rule can be revised to include exceptions."
+        ],
+        "reasoning": [
+          "A counterexample may prompt modification rather than unconditional acceptance of the original generalization."
+        ],
+        "conclusions": [
+          {
+            "stage": "Reflection process",
+            "meaning": "Represent the proposed generalizations, directed search, and possible revision.",
+            "execution_obligation": "represent_process_without_final_answer"
+          }
+        ],
+        "unknowns": [
+          "Actual counterexamples or settled answers for either illustration"
+        ],
+        "meaning_checks": [
+          "Keep the two illustrations distinct without inventing completed inquiry."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P21",
+      "title": "Why are repeated three-digit-block numbers divisible by thirteen?",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              13,
+              13
+            ],
+            "pdf_pages": [
+              29,
+              29
+            ],
+            "section": "Insight problems",
+            "footnote": 2
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C005",
+        "TD4-C012",
+        "TD4-C016"
+      ],
+      "account": {
+        "question": "Why are repeated three-digit-block numbers divisible by thirteen?",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The question concerns decimal numbers of the form ABCABC; examples include 143143 and 856856.",
+          "Hints ask about other divisors and the smallest case, permitting A and B to be zero."
+        ],
+        "reasoning": [
+          "Only hints are supplied; the chapter does not print a complete proof."
+        ],
+        "conclusions": [
+          {
+            "stage": "Problem assertion",
+            "meaning": "The stated class is divisible by thirteen.",
+            "execution_obligation": "problem_requires_a_justified_derivation_not_replay_of_a_printed_proof"
+          }
+        ],
+        "unknowns": [
+          "A full source-provided proof"
+        ],
+        "meaning_checks": [
+          "Preserve the digit-block structure and hints.",
+          "Label any later factorization proof as a derived solution rather than extracted text."
+        ],
+        "task_obligation": "Supply a valid general justification under the stated decimal construction; do not merely echo divisibility."
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P22",
+      "title": "Predict a graduate applicant’s success by analogy with a prior student",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              13,
+              13
+            ],
+            "pdf_pages": [
+              29,
+              29
+            ],
+            "section": "Prediction"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C005",
+        "TD4-C017"
+      ],
+      "account": {
+        "question": "Predict a graduate applicant’s success by analogy with a prior student",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "Student X’s possible future success is considered using remembered student Y, who succeeded and was similar to X."
+        ],
+        "reasoning": [
+          "The source presents remembered analogues as potential predictive evidence."
+        ],
+        "conclusions": [
+          {
+            "stage": "Prediction task",
+            "meaning": "Retain the candidate prediction and evidential analogy; no final prediction is supplied.",
+            "execution_obligation": "no_source_conclusion_to_reproduce"
+          }
+        ],
+        "unknowns": [
+          "Relevant similarity dimensions, base rates, or an admissions decision"
+        ],
+        "meaning_checks": [
+          "Do not equate a forecast with selecting or admitting the applicant."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P23",
+      "title": "Repeat a rewarding action or experiment to learn a better one?",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              14,
+              14
+            ],
+            "pdf_pages": [
+              30,
+              30
+            ],
+            "section": "Behavioral learning"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C015"
+      ],
+      "account": {
+        "question": "Repeat a rewarding action or experiment to learn a better one?",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "A familiar action has worked reasonably well. A new action might perform better or reveal useful information for future choices."
+        ],
+        "reasoning": [
+          "Immediate reward and learning can compete."
+        ],
+        "conclusions": [
+          {
+            "stage": "Tradeoff",
+            "meaning": "Preserve both purposes and the unresolved action comparison.",
+            "execution_obligation": "no_source_final_choice"
+          }
+        ],
+        "unknowns": [
+          "Payoffs, probabilities, or a selected action"
+        ],
+        "meaning_checks": [
+          "Do not turn the general tradeoff into a fitted exploration algorithm."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P24",
+      "title": "Learning that a skill is admired can generate a personal goal",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              14,
+              14
+            ],
+            "pdf_pages": [
+              30,
+              30
+            ],
+            "section": "Behavioral learning"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C011",
+        "TD4-C015"
+      ],
+      "account": {
+        "question": "Learning that a skill is admired can generate a personal goal",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The source describes people learning that a skill such as telling jokes gains admiration and forming a goal to develop or display it."
+        ],
+        "reasoning": [
+          "A belief about what works serves as evidence for planning, which can establish future goals."
+        ],
+        "conclusions": [
+          {
+            "stage": "Conditional learning-to-goal sequence",
+            "meaning": "Represent the proposed progression from evidence to belief, plan, and goal.",
+            "execution_obligation": "represent_supplied_relationship"
+          }
+        ],
+        "unknowns": [
+          "A particular person’s motives or subsequent actions"
+        ],
+        "meaning_checks": [
+          "Keep learning, goal formation, and later performance distinct."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P25",
+      "title": "Protect the walls or teach the child not to scribble?",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              15,
+              15
+            ],
+            "pdf_pages": [
+              31,
+              31
+            ],
+            "section": "How do search processes work?"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C001",
+        "TD4-C009",
+        "TD4-C012"
+      ],
+      "account": {
+        "question": "Protect the walls or teach the child not to scribble?",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The author contrasts seeking to protect house walls from scribbling with seeking to teach the child not to scribble."
+        ],
+        "reasoning": [
+          "Changing the goal directs the search toward different possibilities."
+        ],
+        "conclusions": [
+          {
+            "stage": "Search direction",
+            "meaning": "Preserve the two goals and their distinct search implications.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "A concrete intervention or outcome"
+        ],
+        "meaning_checks": [
+          "Do not invent punishment, coverings, or an adopted parenting policy."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P26",
+      "title": "Does recalling ducks settle whether a goose can quack?",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              16,
+              16
+            ],
+            "pdf_pages": [
+              32,
+              32
+            ],
+            "section": "Analogy"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C017"
+      ],
+      "account": {
+        "question": "Does recalling ducks settle whether a goose can quack?",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The chapter poses the goose question and suggests that ducks might come to mind."
+        ],
+        "reasoning": [
+          "Retrieved related knowledge may need adaptation to be useful."
+        ],
+        "conclusions": [
+          {
+            "stage": "Analogy prompt",
+            "meaning": "A source-to-target analogy is suggested; no yes/no answer is given.",
+            "execution_obligation": "no_source_conclusion_to_reproduce"
+          }
+        ],
+        "unknowns": [
+          "A source-established vocalization rule or final answer"
+        ],
+        "meaning_checks": [
+          "Do not substitute biological knowledge for the missing source answer."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P27",
+      "title": "The rocket analogy for evaporation preserves some relations and misleads about others",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              16,
+              16
+            ],
+            "pdf_pages": [
+              32,
+              32
+            ],
+            "section": "Analogy"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C017",
+        "TD4-C019"
+      ],
+      "account": {
+        "question": "The rocket analogy for evaporation preserves some relations and misleads about others",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "Some learners compare escaping liquid molecules with a rocket escaping Earth.",
+          "They infer a required speed to overcome a retaining force; some identify that force as gravity."
+        ],
+        "reasoning": [
+          "The author distinguishes the useful escape relation from an overextended force identity and says other forces usually matter more."
+        ],
+        "conclusions": [
+          {
+            "stage": "Learner interpretation",
+            "meaning": "Preserve the proposed mapping and the gravity interpretation where attributed.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          },
+          {
+            "stage": "Author’s qualification",
+            "meaning": "The force identity is overextended; the source says gravity is usually less important.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "A complete physical evaporation model"
+        ],
+        "meaning_checks": [
+          "Keep learner reasoning and author correction separate."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P28",
+      "title": "Historical analogies permit competing lessons and different degrees of similarity",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              16,
+              16
+            ],
+            "pdf_pages": [
+              32,
+              32
+            ],
+            "section": "Military analogies"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C017"
+      ],
+      "account": {
+        "question": "Historical analogies permit competing lessons and different degrees of similarity",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The chapter recounts Vietnam analogies used against intervention in Nicaragua and later Somalia, and Munich analogies used in favor of interventions.",
+          "It contrasts a lesson about appeasing fascists with a broader lesson about appeasing enemies."
+        ],
+        "reasoning": [
+          "The source argues that analogy distance and the selected abstraction affect evidential use."
+        ],
+        "conclusions": [
+          {
+            "stage": "Analogy assessment",
+            "meaning": "Represent competing lessons and contexts without treating one analogy as decisive.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "A complete policy case or source-supported current recommendation"
+        ],
+        "meaning_checks": [
+          "Retain these as historical arguments described by the author, not independently verified political conclusions."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P29",
+      "title": "Relational analogy differs from matching appearance or unrelated features",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              16,
+              17
+            ],
+            "pdf_pages": [
+              32,
+              33
+            ],
+            "section": "Scientific, alchemical, and developmental analogies"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C017",
+        "TD4-C028"
+      ],
+      "account": {
+        "question": "Relational analogy differs from matching appearance or unrelated features",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The source’s atom/solar-system comparison maps relations among elements within each system.",
+          "Its alchemical examples use shifting color or speed correspondences.",
+          "A young child compares cloud and sponge by being round and fluffy; older respondents are described as emphasizing holding and releasing water."
+        ],
+        "reasoning": [
+          "The author contrasts standards for choosing a correspondence, not just the number of matched features."
+        ],
+        "conclusions": [
+          {
+            "stage": "Comparison of mappings",
+            "meaning": "Retain the relation-based and appearance-based correspondences as different attributed accounts.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "A universal developmental rule or a complete physical model of atoms"
+        ],
+        "meaning_checks": [
+          "Do not turn a pedagogical analogy into literal identity between the domains."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P30",
+      "title": "When should a rectangle-area method transfer to another figure?",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              16,
+              28
+            ],
+            "pdf_pages": [
+              32,
+              44
+            ],
+            "section": "Parallelogram analogy; Wertheimer; understanding",
+            "figure_pdf_pages": [
+              39,
+              40
+            ]
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C017",
+        "TD4-C022",
+        "TD4-C025",
+        "TD4-C026"
+      ],
+      "account": {
+        "question": "When should a rectangle-area method transfer to another figure?",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The initial analogy asks whether to use a parallelogram’s slanted side or its perpendicular height with the base.",
+          "The source contrasts a familiar figure, a rotated parallelogram, A-figures convertible by relocating a piece, and B-figures without that preservation.",
+          "Some students fail appropriate transfer while others overgeneralize it.",
+          "The explanation moves a triangle or uses a belt-like transformation to recover a rectangle without changing area, base, and height."
+        ],
+        "reasoning": [
+          "The area rule is justified through a transformation preserving the relevant quantities, not orientation or superficial similarity."
+        ],
+        "conclusions": [
+          {
+            "stage": "Valid figure",
+            "meaning": "Use base times perpendicular height when the source’s area-preserving construction applies.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          },
+          {
+            "stage": "B-figure transfer",
+            "meaning": "Do not justify the same formula merely from resemblance to the A-figures.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Metric coordinates for the pictured figures",
+          "An algorithm solving arbitrary shape decomposition"
+        ],
+        "meaning_checks": [
+          "Retain both failure to transfer and inappropriate transfer.",
+          "Use the original diagrams as part of the problem; do not invent exact coordinates."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P31",
+      "title": "Children accommodate astronomy instruction without abandoning prior assumptions",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              17,
+              18
+            ],
+            "pdf_pages": [
+              33,
+              34
+            ],
+            "section": "Naive theories"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C018",
+        "TD4-C019"
+      ],
+      "account": {
+        "question": "Children accommodate astronomy instruction without abandoning prior assumptions",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "One anecdotal child treats the Earth learned about in school as a separate object in the sky.",
+          "A different child preserves a flat Earth by placing an American layer beneath a European one to explain day and night.",
+          "The author contrasts these accommodations with later changes in concepts, relations, and explained phenomena."
+        ],
+        "reasoning": [
+          "New information can be accommodated with minimal conceptual change; a later reorganization changes more than a single asserted fact."
+        ],
+        "conclusions": [
+          {
+            "stage": "Attributed child accounts",
+            "meaning": "Retain the two distinct accommodations and their mistaken commitments.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          },
+          {
+            "stage": "Author’s restructuring account",
+            "meaning": "Record the proposed changes in concepts, relations, and explanatory scope.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Complete individual learning histories or an update algorithm"
+        ],
+        "meaning_checks": [
+          "Do not merge the two children into one person or treat their beliefs as astronomy facts."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P32",
+      "title": "Forces on a rising coin after it leaves the hand",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              18,
+              18
+            ],
+            "pdf_pages": [
+              34,
+              34
+            ],
+            "section": "Naive physical theories"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C018",
+        "TD4-C019",
+        "TD4-C028"
+      ],
+      "account": {
+        "question": "Forces on a rising coin after it leaves the hand",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "Students are asked about a tossed coin after release while it rises.",
+          "Many attribute an upward force in addition to gravity; the source links this to motion-implies-force reasoning."
+        ],
+        "reasoning": [
+          "The author contrasts that account with gravity alone in the idealized description."
+        ],
+        "conclusions": [
+          {
+            "stage": "Attributed student account",
+            "meaning": "Preserve the additional upward-force claim.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          },
+          {
+            "stage": "Source’s comparison model",
+            "meaning": "Preserve the gravity-only post-release account at the idealized level stated.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Individual explanations or detailed air-resistance conditions"
+        ],
+        "meaning_checks": [
+          "Do not silently repair student answers before representing them."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P33",
+      "title": "Forces on a swinging pendulum bob",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              18,
+              19
+            ],
+            "pdf_pages": [
+              34,
+              35
+            ],
+            "section": "Naive physical theories",
+            "figure_pdf_pages": [
+              35
+            ]
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C018",
+        "TD4-C019"
+      ],
+      "account": {
+        "question": "Forces on a swinging pendulum bob",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The diagram identifies downward gravity, force toward the string attachment, and a third proposed force in the direction of motion."
+        ],
+        "reasoning": [
+          "Some students add the third force; the author says it is unnecessary in the comparison account."
+        ],
+        "conclusions": [
+          {
+            "stage": "Comparison",
+            "meaning": "Distinguish the students’ three-force picture from the source’s two-force account.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Exact lengths, angles, or a dynamics simulation"
+        ],
+        "meaning_checks": [
+          "Keep vector direction and the attribution of the third force."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P34",
+      "title": "Trajectory after a ball exits a curved tube",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              19,
+              19
+            ],
+            "pdf_pages": [
+              35,
+              35
+            ],
+            "section": "Naive physical theories",
+            "figure_pdf_pages": [
+              35
+            ]
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C018",
+        "TD4-C019"
+      ],
+      "account": {
+        "question": "Trajectory after a ball exits a curved tube",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "A ball exits a curved tube lying flat on a surface; the source says gravity’s effect can be ignored for this task.",
+          "Many respondents draw a curved continuation; the source contrasts a straight path."
+        ],
+        "reasoning": [
+          "McCloskey proposes an impetus account from interviews, but later discussion cautions that some task answers might be constructed on the spot."
+        ],
+        "conclusions": [
+          {
+            "stage": "Source comparison",
+            "meaning": "Preserve curved respondent paths and the straight comparison path.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Any respondent’s uniquely identified enduring mechanism"
+        ],
+        "meaning_checks": [
+          "Retain the planar setup and the uncertainty about latent theory."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P35",
+      "title": "What happens when the supports under two suspended bars are removed?",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              19,
+              20
+            ],
+            "pdf_pages": [
+              35,
+              36
+            ],
+            "section": "Roncato and Rumiati bar problem",
+            "figure_pdf_pages": [
+              36
+            ]
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C017",
+        "TD4-C019",
+        "TD4-C025"
+      ],
+      "account": {
+        "question": "What happens when the supports under two suspended bars are removed?",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "Each drawn bar hangs by a cable attached through a pivot and is initially propped up.",
+          "The first pivot is central; the second is offset, as depicted.",
+          "Most respondents expect the first to become horizontal and the second to stay tilted."
+        ],
+        "reasoning": [
+          "The source instead gives no movement for the first and a vertical position for the second; a false balance-scale analogy is suggested, not established."
+        ],
+        "conclusions": [
+          {
+            "stage": "Source solution",
+            "meaning": "First bar does not move; second becomes vertical.",
+            "execution_obligation": "problem_requires_source_supported_geometric_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Exact dimensions, masses, and idealization details beyond the diagram"
+        ],
+        "meaning_checks": [
+          "Preserve pivot placement and the difference between the two figures.",
+          "Do not assert the analogy as a proven cause of every response."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P36",
+      "title": "The ball rolling off a table: delayed drop versus a changing trajectory",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              20,
+              20
+            ],
+            "pdf_pages": [
+              36,
+              36
+            ],
+            "section": "McCloskey ball example",
+            "figure_pdf_pages": [
+              36
+            ]
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C018",
+        "TD4-C019",
+        "TD4-C025"
+      ],
+      "account": {
+        "question": "The ball rolling off a table: delayed drop versus a changing trajectory",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The source shows an incorrect path that continues nearly horizontally before dropping vertically and a continuously curving comparison path."
+        ],
+        "reasoning": [
+          "The incorrect explanation allows initial impetus to dissipate before gravity takes over.",
+          "The source explanation retains horizontal motion while downward speed increases."
+        ],
+        "conclusions": [
+          {
+            "stage": "Compare accounts",
+            "meaning": "Keep the competing motion processes and resulting path shapes distinct.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Launch speed, table dimensions, or an exact parametric trajectory"
+        ],
+        "meaning_checks": [
+          "Do not invent numbers to demonstrate agreement with an unscaled drawing."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P37",
+      "title": "The rooftop fall leaves the cause of the error unresolved",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              20,
+              20
+            ],
+            "pdf_pages": [
+              36,
+              36
+            ],
+            "section": "McCloskey rooftop anecdote"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C019"
+      ],
+      "account": {
+        "question": "The rooftop fall leaves the cause of the error unresolved",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The reported acquaintance falls when a ladder slips from a roof about twenty feet high.",
+          "He pushes toward a bush about three feet out, lands about twelve feet out, and breaks his arm."
+        ],
+        "reasoning": [
+          "The quoted account asks whether this was random miscalculation or a naive belief about moving outward and then dropping."
+        ],
+        "conclusions": [
+          {
+            "stage": "Causal interpretation",
+            "meaning": "Retain the two proposed explanations; the anecdote does not decide between them.",
+            "execution_obligation": "preserve_explicitly_unresolved_conclusion"
+          }
+        ],
+        "unknowns": [
+          "The acquaintance’s actual reasoning or push strength"
+        ],
+        "meaning_checks": [
+          "Do not convert an author’s causal question into a recovered mental mechanism."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P38",
+      "title": "Thermostat theories, conflicting household policies, and causal limits",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              21,
+              22
+            ],
+            "pdf_pages": [
+              37,
+              38
+            ],
+            "section": "Kempton’s home-heating example"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C018",
+        "TD4-C019",
+        "TD4-C020",
+        "TD4-C021"
+      ],
+      "account": {
+        "question": "Thermostat theories, conflicting household policies, and causal limits",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The source contrasts a feedback on/off account and a valve account in which a higher setting produces more heat and faster warming.",
+          "It reports valve theorists turning the setting high on arrival, and a respondent favoring a lower setting when away.",
+          "Her husband disputes savings because reheating objects from 55 to 65 degrees Fahrenheit would, he thinks, cost more than maintaining 65.",
+          "The author explains heat loss through temperature difference and notes that wall temperatures and uneven heating complicate felt warmth."
+        ],
+        "reasoning": [
+          "An incomplete physically correct model can support a mistaken policy; a naive model may incidentally support an energy-saving one.",
+          "A useful consequence does not show why the theory is maintained."
+        ],
+        "conclusions": [
+          {
+            "stage": "Respondent disagreement",
+            "meaning": "Retain the wife’s lower-when-away policy and the husband’s objection with distinct reasons.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          },
+          {
+            "stage": "Author’s account",
+            "meaning": "Preserve the source’s temperature-difference explanation and limit the functional-cause inference.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Actual household fuel measurements",
+          "A universal contemporary HVAC policy",
+          "A proven causal explanation of either person’s belief persistence"
+        ],
+        "meaning_checks": [
+          "Keep the source’s applicability and uncertainty rather than issuing real-world heating advice."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P39",
+      "title": "Two area rules agree on four examples and diverge on the fifth",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              24,
+              24
+            ],
+            "pdf_pages": [
+              40,
+              40
+            ],
+            "section": "Wertheimer’s numerical counterexample",
+            "figure_pdf_pages": [
+              40
+            ]
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C023",
+        "TD4-C022"
+      ],
+      "account": {
+        "question": "Two area rules agree on four examples and diverge on the fifth",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The first four cases provide (a,b,h,area): (2.5,5,1.5,7.5), (2,10,1.2,12), (20,4/3,16,64/3), and (15,15/8,9,135/8).",
+          "A student proposes area=a+b after checking those cases.",
+          "The next case supplies a=2.5, b=5, h=2, and the student acknowledges that adding the sides fails."
+        ],
+        "reasoning": [
+          "Agreement on the initial examples does not justify the proposed rule; the fifth case discriminates it from base times height."
+        ],
+        "conclusions": [
+          {
+            "stage": "Initial fit and later contradiction",
+            "meaning": "Reproduce agreement on the four displayed cases and failure of the additive rule on the fifth.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          },
+          {
+            "stage": "Student update",
+            "meaning": "Retain the concession rather than retroactively replacing the earlier rule.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "No claim about the student’s later general understanding"
+        ],
+        "meaning_checks": [
+          "Keep side length, base, height, and area as distinct quantities.",
+          "Any computed fifth-case numbers are derived results, not printed source outputs."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P40",
+      "title": "An obscure area formula has an unstated domain restriction",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              25,
+              25
+            ],
+            "pdf_pages": [
+              41,
+              41
+            ],
+            "section": "Wertheimer’s rewritten expression",
+            "figure_pdf_pages": [
+              41
+            ]
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C024",
+        "TD4-C026"
+      ],
+      "account": {
+        "question": "An obscure area formula has an unstated domain restriction",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The displayed expression is A=(b-h)/(1/h-1/b), presented as reducing algebraically to the simple area formula."
+        ],
+        "reasoning": [
+          "The source contrasts explanatory clarity, but does not discuss where the quotient is defined."
+        ],
+        "conclusions": [
+          {
+            "stage": "Source claim",
+            "meaning": "Retain the intended comparison with base times height.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          },
+          {
+            "stage": "Reviewer qualification",
+            "meaning": "Any equivalence must be restricted to the original expression’s domain.",
+            "execution_obligation": "source_issue_requires_resolution_before_unqualified_execution"
+          }
+        ],
+        "unknowns": [
+          "A source-stated treatment of b=h"
+        ],
+        "meaning_checks": [
+          "Preserve the formula exactly and label the domain analysis as reviewer inference."
+        ],
+        "source_issues": [
+          "At positive b=h, both numerator and denominator are zero; simplifying to b*h extends the expression to an undefined case."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P41",
+      "title": "Make five matchstick squares into four by moving three sticks",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              25,
+              26
+            ],
+            "pdf_pages": [
+              41,
+              42
+            ],
+            "section": "Katona matchstick task",
+            "figure_pdf_pages": [
+              41
+            ]
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C025",
+        "TD4-C022",
+        "TD4-C026"
+      ],
+      "account": {
+        "question": "Make five matchstick squares into four by moving three sticks",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The diagram has four adjacent unit squares in a row and a fifth above the rightmost square.",
+          "The task retains the same sticks and permits only three moved sticks.",
+          "The discussion uses shared sides and proposes removing the lower-right square and building another relative to the second square."
+        ],
+        "reasoning": [
+          "Understanding the common-side relation is contrasted with memorizing individual solutions.",
+          "The written placement says “on top” but also describes using the second square’s bottom as the new square’s top."
+        ],
+        "conclusions": [
+          {
+            "stage": "Task",
+            "meaning": "Produce four squares subject to the move and stick constraints.",
+            "execution_obligation": "problem_requires_constraint_preserving_solution"
+          },
+          {
+            "stage": "Source’s written solution",
+            "meaning": "Keep the placement ambiguity explicit.",
+            "execution_obligation": "source_issue_requires_resolution_before_literal_replay"
+          }
+        ],
+        "unknowns": [
+          "An unambiguous source-specified sequence of three individual moves"
+        ],
+        "meaning_checks": [
+          "Keep the original diagram and move budget.",
+          "Do not silently replace the written placement with a repaired solution."
+        ],
+        "source_issues": [
+          "The placement description and shared-edge description point in opposite vertical directions. Treat this as a source question, not a demonstrated DSL limitation."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P42",
+      "title": "Does a semantic label or internal pattern improve recall of a number?",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              26,
+              26
+            ],
+            "pdf_pages": [
+              42,
+              42
+            ],
+            "section": "Katona’s memory task",
+            "figure_pdf_pages": [
+              42
+            ]
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C027"
+      ],
+      "account": {
+        "question": "Does a semantic label or internal pattern improve recall of a number?",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The printed digit string spans a line as 5812151- / 92226; treating the hyphen as line wrapping yields 581215192226.",
+          "One group is told the number denotes government spending; another receives no such meaning.",
+          "A third group notices internal structure beginning with 5, 8, and 12."
+        ],
+        "reasoning": [
+          "The source reports no recall improvement from the spending label and better recall with internal structure."
+        ],
+        "conclusions": [
+          {
+            "stage": "Reported comparison",
+            "meaning": "Preserve the qualitative recall ordering; do not fabricate measured effect sizes.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "Sample sizes, raw recall data, or a fully specified generative rule"
+        ],
+        "meaning_checks": [
+          "Mark normalization of the line-break hyphen as a transcription decision.",
+          "Do not conflate a semantic label with structural understanding."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P43",
+      "title": "Why regroup instead of writing 15 plus 17 as 2,12?",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              26,
+              27
+            ],
+            "pdf_pages": [
+              42,
+              43
+            ],
+            "section": "Understanding decimal addition"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C026",
+        "TD4-C028"
+      ],
+      "account": {
+        "question": "Why regroup instead of writing 15 plus 17 as 2,12?",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The alternative notation adds each column but allows more than one digit per column.",
+          "The author distinguishes conserving quantity from the goal of a unique representation for each quantity."
+        ],
+        "reasoning": [
+          "Carrying serves both quantity conservation and canonical representation; knowing one purpose does not establish understanding of both."
+        ],
+        "conclusions": [
+          {
+            "stage": "Explanation",
+            "meaning": "Retain the two purposes and the argument for carrying under the stated numeral system.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "A full formal axiomatization of numeral representations"
+        ],
+        "meaning_checks": [
+          "Do not reduce the task to outputting the sum.",
+          "Keep the alternative notation as an evaluated proposal, not an accidental typo."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P44",
+      "title": "Explain and improve a pencil through structure, purpose, and arguments",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              27,
+              28
+            ],
+            "pdf_pages": [
+              43,
+              44
+            ],
+            "section": "Perkins’s knowledge-as-design account"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C026",
+        "TD4-C028"
+      ],
+      "account": {
+        "question": "Explain and improve a pencil through structure, purpose, and arguments",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "A wooden pencil is used as a design example: writing, sharpenable material, a usually hexagonal shaft resisting rolling, and an eraser whose purpose is left as a prompt.",
+          "The source asks about wear and names the mechanical pencil as a possible design response."
+        ],
+        "reasoning": [
+          "Features are evaluated by arguments connecting structure to purposes; further criticism can generate new designs."
+        ],
+        "conclusions": [
+          {
+            "stage": "Design analysis",
+            "meaning": "Retain the supplied feature-purpose arguments and the open prompts.",
+            "execution_obligation": "represent_supplied_arguments_without_filling_open_prompts"
+          }
+        ],
+        "unknowns": [
+          "A complete redesigned pencil or manufacturing specification"
+        ],
+        "meaning_checks": [
+          "Do not fill the eraser prompt and label the completion as source text."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    },
+    {
+      "id": "TD-P45",
+      "title": "A source-proposed counterexample challenges a generalization about political change",
+      "unit_ids": [
+        "TD4-CH01"
+      ],
+      "source_refs": [
+        {
+          "source_id": "LIT-042",
+          "unit_id": "TD4-CH01",
+          "location": {
+            "printed_pages": [
+              28,
+              29
+            ],
+            "pdf_pages": [
+              44,
+              45
+            ],
+            "section": "Understanding and critical learning"
+          }
+        }
+      ],
+      "concept_requirement_ids": [
+        "TD4-C014",
+        "TD4-C028"
+      ],
+      "account": {
+        "question": "A source-proposed counterexample challenges a generalization about political change",
+        "question_origin": "Paraphrase of the chapter’s problem or explanatory question; not a quoted exercise prompt.",
+        "source_role": "Source-presented example or account; specific attributions retained below.",
+        "givens": [
+          "The source offers an absolute claim that totalitarian states do not become democratic without violence, then names Chile as a counterexample a learner might consider."
+        ],
+        "reasoning": [
+          "Insistence on understanding encourages challenging questionable generalizations rather than accepting them solely on authority."
+        ],
+        "conclusions": [
+          {
+            "stage": "Author’s illustrative argument",
+            "meaning": "Preserve the proposed counterexample relation and its attribution.",
+            "execution_obligation": "required_for_supplied_reasoning"
+          }
+        ],
+        "unknowns": [
+          "A verified historical analysis establishing the classification and causal details"
+        ],
+        "meaning_checks": [
+          "Do not upgrade the brief pedagogical claim into an independently established historical finding."
+        ]
+      },
+      "status": "source_checked_partial_account",
+      "origin": "Original chapter text read in full for inventory v0.2; figures inspected where specified.",
+      "representation_verdict": null,
+      "back_translation_verdict": null,
+      "execution_verdict": null
+    }
+  ]
+}

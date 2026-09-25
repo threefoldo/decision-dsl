@@ -1,0 +1,125 @@
+Chapter 20
+
+Risk
+
+Decisions under uncertainty always involve risk, in some technical sense of the term
+“risk.” People use the term differently in everyday speech, though. The term usually
+refers to some chance of something bad happening. People take risks when they
+drive recklessly. Nations take risks when they go to war. Investors and entrepreneurs
+risk losing time and money.
+     Governments pass laws and make regulations in order to reduce risks. Most
+governments have standards for food and drugs. Some have standards for air and
+water, to reduce the risk of disease. Products are regulated by law. One form of law
+is the law of torts, which allows a person injured by a product to sue the manufacturer.
+The possibility of such suits leads manufacturers to worry about the safety of their
+products.
+     Many of these laws and regulations — or their absence — are controversial. Real
+estate developers often feel that they are subject to too many bureaucratic regulations,
+yet building codes may be necessary to prevent damage to life and property. Environ-
+mentalists want more regulation of big cars and gasoline-powered tools that pollute
+the air, putting people’s health at risk, yet these regulations raises prices and restrict
+individual choice. Democratic governments respond to the concerns of their citi-
+zens. We can understand much about these controversies by looking at how people
+in general think about risks.
+     This chapter will focus on the issues around these controversies. It will review
+the normative theory and then the empirical findings concerning intuitions about
+risk. These intuitions lead people to favor systematic departures from the normative
+theory. These departures express themselves in government policy. These departures
+lead to a situation in which we could save money, health, and lives by bringing public
+policy closer to the normative theory. Such movement will have to find support in
+the judgments of individuals, however.
+     The present chapter does not discuss the determinants of personal risk taking.
+People take all sorts of risks that may, or may not, be irrational. They smoke, eat
+unhealthy food, exercise too little, and ignore good medical advice. Many of the
+
+                                          497
+498                                                                               RISK
+
+determinants of these problems are rooted more in factors outside of the scope of
+this book, although some of them were discussed in Chapter 19.
+
+
+Normative theory
+The normative theory of risk, I shall assume, is simply expected-utility theory as
+developed in Chapter 10. When the theory is applied to decisions that affect many
+people, it is identical to utilitarianism (p. 401). But the theory has some particu-
+lar applications that are relevant to government regulation, lawsuits, insurance, and
+investment, which this section will describe.
+    One thing worth noting right away is that the reduction of risk usually has a cost.
+Imagine that you can reduce your annual risk of having your house or apartment
+burglarized from 20% to 5% by locking your door. That is relatively inexpensive.
+You can reduce it from 5% to 3% by getting a double lock, to 2% by getting a burglar
+alarm, to 1% by installing an automatic weapon triggered by a motion detector and a
+sign to advertise it (or maybe just the sign), to .1% by hiring an armed guard, and so
+on. Note, however, that the cost of reducing each additional percent goes up and up,
+both in dollars and in other risks (like forgetting to turn off the motion detector after
+you come home). This is because, when you are spending resources to reduce risk,
+you would usually spend on the most effective means first. As a general rule, we can
+assume that the marginal utility of expenditures on risk reduction is declining.
+    Although the cost of reducing each percent of risk goes up, the benefit, in ex-
+pected utility terms, of a 1% reduction in risk is the same, whether it is from 20%
+to 19% or from 1% to 0%. This is because the expected utility of each option is the
+probability times the disutility of burglary. If the disutility is D, then the difference
+between 20% and 19% is just .20D − .19D, which is .01D, the same benefit you get
+from reducing the risk from 1% to 0%.
+    One implication of these facts is that there is some optimum amount of risk re-
+duction. When the cost of reducing the next 1% is greater than the reduction in
+expected disutility, then you should stop. Putting it another way, there is an optimal
+amount of risk. Consider the example of putting money in a parking meter when you
+go shopping. If you try to estimate exactly how long you need, you risk getting a
+parking ticket if your shopping takes longer than you expected. You can avoid this
+risk by putting extra coins in the meter. But if you always put in so many coins that
+you never get a ticket, over many years you will end up spending more money. Of
+course, on the other side, too few coins in the meter will lead to too many tickets,
+and you could save money by spending more on the meter.
+    Another implication concerns the allocation of resources among different risks.
+In general, we should try to make sure that the marginal benefit of expenditures
+across different risks is the same. Marginal benefit is the amount of risk reduction
+gained by spending the next unit of resources (for example, the next dollar). At the
+individual level, we can measure risk reduction as a decreased probability of some
+bad event, like death from some cause, happening to a single person in a year. When
+NORMATIVE THEORY                                                                    499
+
+each individual faces a certain probability of death from that cause in a year, then the
+number of people who die from that cause each year is approximately that probability
+multiplied by the number of people in the population at issue. Probabilities translate
+into numbers of people. Thus, we often measure risk reduction in lives saved, or life
+years saved, or quality-adjusted life years saved (see Chapter 13).
+    Suppose we, as a society, are spending $1,000,000 per life year saved by reg-
+ulating disposal of hazardous waste, and $1,000 per life year saved by vaccinating
+children against whooping cough. And suppose we could spend more money on
+vaccinations and vaccinate more children, at this rate. We could save more lives by
+taking some of the money from the regulation of hazardous waste and spending it on
+vaccinations. As we move money from hazardous waste to vaccinations, the benefit
+of each dollar spent on waste will increase and the benefit of each dollar spent on
+vaccinations will decrease. We might, for example, have to spend more and more
+money on advertising to induce the last few holdouts to get vaccinated. At some
+point, we will probably reach a point where the marginal benefits (benefits of the
+next dollar) of the two expenditures are equal. Before we reach this point, we can
+always save more life years by taking money from hazardous waste and moving it
+to vaccination. The same kind of argument works for other effects aside from life
+saving.
+    This is, of course, a normative economic theory, a “first best” approach. We
+cannot always move money from one category to another in the real world.
+
+Public control of risk
+It is simplistic to say “we as a society” are spending such and such. For one thing,
+a “society” is an arbitrary unit. From the normative economic (or utilitarian) point
+of view, the appropriate unit is the world, and the future as well as the present. We
+might, for example, save more lives by reallocating a fixed amount of resources from
+rich countries to poor countries. However, risk decisions are made at different levels
+of government, from the town to the world. The following theory applies to whatever
+level is making the decision.
+     One mechanism for risk control is direct expenditure of public funds. Examples
+are police, armies (to protect against the risk of foreign invasion), and monitoring of
+contagious diseases.
+     A second mechanism is regulation. Regulation puts the cost of risk reduction
+on those who engage in some activity that increases risk. Examples are rules that
+require catalytic converters for automobiles or taxes to discourage the use of risky
+products such as cigarettes.
+     A third mechanism of public risk reduction is provision of information. Often the
+most cost-effective way to reduce risk is for individuals to protect themselves against
+it. Examples are smoke detectors and fire extinguishers in the home and child safety
+seats in cars. Governments also inform people about the risks of smoking, lack of
+exercise, and so on.
+
