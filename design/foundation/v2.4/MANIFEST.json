@@ -1,0 +1,33 @@
+{
+  "foundation_version": "2.4",
+  "release_date": "2026-09-25",
+  "status": "adopted",
+  "predecessor_foundation": "2.3",
+  "snapshot": {
+    "path": "FOUNDATION-v2.4.md",
+    "sha256": "dab676d972d7a7557f4de7bbf78e4c86059d124cf7a0c2efd92d25fdbc14bec6"
+  },
+  "current_mirror": "FOUNDATION.md",
+  "current_mirror_sha256": "dab676d972d7a7557f4de7bbf78e4c86059d124cf7a0c2efd92d25fdbc14bec6",
+  "unchanged_snapshots": {
+    "FOUNDATION-v2.3.md": "fb99d072dd35bfc88b2db57336fce3bfe0c4ec5d7067d92fe83d2a99bc62f286",
+    "FOUNDATION-v2.2.md": "8cd938dc03a4c9d9b9a1a3e072cf4087e3534aa3c6daed5cb9382c120d398701",
+    "FOUNDATION-v2.1.md": "cc70f2fcffd8ba09f3fb80daf718510e8ee148a713306f9a9d8b4f2f4d8192a9",
+    "FOUNDATION-v2.0.md": "cce4546f8b44ab2c1d3969be28821f7295920a67ee910dea012446df6bc70a91",
+    "FOUNDATION-v1.0.md": "fe05b753105585815ea918dc470b7cae5e3455ca93a7b411a3ab468d9af19c4e"
+  },
+  "source_scope": {
+    "version": "local-literature-v1",
+    "path": "learning/reference/LOCAL-LITERATURE-v1.json",
+    "sha256": "35246da99d34805eebfaa91be9977b796e3c3f2d93772fcbb72b5d7803b7c1a3",
+    "membership_changed": false
+  },
+  "dsl_version": "decision-v0.2",
+  "implementation_changed": false,
+  "scope": "Decisions stated with uncertainty and vague terms; exact numerical problems are written in Racket.",
+  "main_reasoning_task": "Search the problem space (person information, group and population information, library rules, options) for a combination that satisfies every constraint and reaches the choice.",
+  "alignment_pending": [
+    "EVALUATION.md",
+    "DESIGN.md"
+  ]
+}

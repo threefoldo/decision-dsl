@@ -1,5 +1,9 @@
 # Initial register of problems located in the books
 
+**V2.0 status:** retained source-discovery register. Select cases with an explicit selection
+for reconstruction, and preserve the distinction between observed choices, recommendations and
+authored controls under [Foundation v2.0](../../FOUNDATION-v2.0.md).
+
 **Foundation baseline: [v1.0](../../FOUNDATION-v1.0.md)**, source scope `local-literature-v1`.
 These book and booklet seeds cover only part of the [fixed local collection](LOCAL-LITERATURE.md).
 Future case reviews must compare LLM back-translations with the original text and, where the text

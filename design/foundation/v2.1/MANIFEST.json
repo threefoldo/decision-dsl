@@ -1,0 +1,37 @@
+{
+  "foundation_version": "2.1",
+  "release_date": "2026-09-25",
+  "status": "adopted",
+  "predecessor_foundation": "2.0",
+  "snapshot": {
+    "path": "FOUNDATION-v2.1.md",
+    "sha256": "cc70f2fcffd8ba09f3fb80daf718510e8ee148a713306f9a9d8b4f2f4d8192a9"
+  },
+  "current_mirror": "FOUNDATION.md",
+  "current_mirror_sha256": "cc70f2fcffd8ba09f3fb80daf718510e8ee148a713306f9a9d8b4f2f4d8192a9",
+  "unchanged_snapshots": {
+    "FOUNDATION-v2.0.md": "cce4546f8b44ab2c1d3969be28821f7295920a67ee910dea012446df6bc70a91",
+    "FOUNDATION-v1.0.md": "fe05b753105585815ea918dc470b7cae5e3455ca93a7b411a3ab468d9af19c4e"
+  },
+  "source_scope": {
+    "version": "local-literature-v1",
+    "path": "learning/reference/LOCAL-LITERATURE-v1.json",
+    "sha256": "35246da99d34805eebfaa91be9977b796e3c3f2d93772fcbb72b5d7803b7c1a3",
+    "membership_changed": false
+  },
+  "named_data_manifest": {
+    "path": "corpus/psych-101/manifest.json",
+    "sha256": "525738878087d85591a6907caea689a2d33e23e3e4ce1c88cbc65cc524d529b4"
+  },
+  "dsl_version": "decision-v0.2",
+  "implementation_changed": false,
+  "correctness": "Selections reproduced on a check set withheld from construction, against two baselines, with pass level fixed in advance.",
+  "evidence": [
+    "design/evaluation-pilot/v0.1/PILOT-REPORT.md",
+    "design/foundation/v2.1/CHANGES.md"
+  ],
+  "alignment_pending": [
+    "EVALUATION.md",
+    "DESIGN.md"
+  ]
+}

@@ -1,5 +1,9 @@
 # DSL coverage checklist: three-book subset of the local literature
 
+**V2.0 status:** retained as a source-representation checklist and concept/rule resource.
+Its framework-first milestone and complete-coverage acceptance target describe v1.0.
+[Foundation v2.0](../../FOUNDATION-v2.0.md) governs new process-reconstruction work.
+
 **Foundation baseline: [v1.0](../../FOUNDATION-v1.0.md)**, source scope `local-literature-v1`.
 This is a working subset, not a frozen complete requirement inventory or a completion verdict.
 
@@ -21,7 +25,7 @@ concepts, relations, and reasoning rules, comparing with the original source aft
 text supplies reasoning and a conclusion, full problem acceptance also requires executing that
 reasoning and obtaining an output matching the source conclusion. Keep this execution verdict
 separate from representational fidelity, following the
-[source and evaluation contract](../../FOUNDATION.md#source-and-evaluation-contract).
+[source and evaluation contract](../../FOUNDATION-v1.0.md#source-and-evaluation-contract).
 
 Coverage does **not** require a keyword for every book term. A concept may be expressed by a reusable composition or shared library. Conversely, a matching keyword, an arbitrary string, an opaque callback, or a label containing the intended answer does not establish coverage.
 

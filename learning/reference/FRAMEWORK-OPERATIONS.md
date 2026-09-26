@@ -1,5 +1,9 @@
 # Operation requirements grounded in the uploaded sources
 
+**V2.0 status:** these v1.0-era draft contracts remain operation-design resources.
+The immediate milestone is now an executable process hypothesis from context and selection;
+see [Foundation v2.0](../../FOUNDATION-v2.0.md). Source facts still remain separate from proposed rules.
+
 **Foundation baseline: [v1.0](../../FOUNDATION-v1.0.md)**, source scope `local-literature-v1`.
 These contracts address a subset of the fixed local collection. A stated contract, an implemented
 operation, and demonstrated source coverage are separate claims. For a source that supplies

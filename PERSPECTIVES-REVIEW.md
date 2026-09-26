@@ -1,5 +1,9 @@
 # Review of the perspectives on Decision DSL
 
+**V2.0 status:** this is the retained v1.0 perspectives review. Its source-representation
+priorities and deferred individual-program milestone are historical. The
+[new foundation](FOUNDATION-v2.0.md) now targets a plausible executable process from context and selection.
+
 **Foundation baseline: [v1.0](FOUNDATION-v1.0.md)**, source scope `local-literature-v1`.
 This review supports that foundation; it does not add adoption criteria or settle the deferred architecture.
 
@@ -13,7 +17,7 @@ open.
 **Subsequent clarification:** every decision account starts from text; its extent follows what the
 text contains. Sources with reasoning and a conclusion require executable representations whose
 outputs match those conclusions. LLM back-translation must preserve the major concepts, relations,
-and reasoning rules. The [source and evaluation contract](FOUNDATION.md#source-and-evaluation-contract)
+and reasoning rules. The [source and evaluation contract](FOUNDATION-v1.0.md#source-and-evaluation-contract)
 makes these criteria explicit; source scope is no longer an unconstrained design choice.
 
 **Current-stage clarification:** all literature currently stored locally for this project fixes

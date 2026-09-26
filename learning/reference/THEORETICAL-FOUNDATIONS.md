@@ -1,5 +1,9 @@
 # How the three books support Decision DSL
 
+**V2.0 status:** this earlier synthesis remains a theoretical resource. Its project-priority
+statements are historical; [Foundation v2.0](../../FOUNDATION-v2.0.md) now governs reconstruction
+of plausible reasoning from context and selection.
+
 **Foundation baseline: [v1.0](../../FOUNDATION-v1.0.md)**, source scope `local-literature-v1`.
 This synthesis supports the first framework milestone; it is not a complete source inventory,
 grammar specification, implementation claim, or verdict on the books' problem coverage.

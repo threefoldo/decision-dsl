@@ -1,49 +1,40 @@
 # Theory reference library
 
-**Foundation baseline: [v1.0](../../FOUNDATION-v1.0.md)**, source scope `local-literature-v1`.
-The [document review](../../design/foundation/v1.0/DOCUMENT-ALIGNMENT.md) records which references
-are active guidance and which are preserved source notes or historical experiment records.
+**Current foundation: [v2.2](../../FOUNDATION-v2.2.md)**, theoretical source scope
+`local-literature-v1`. The project now reconstructs a plausible executable reasoning process from
+context and selection. The [pivot record](../../design/foundation/v2.0/PIVOT.md) explains the change.
 
-All literature currently stored locally for this project defines the fixed current boundary.
 The [local literature register](LOCAL-LITERATURE.md) and [v1 snapshot](LOCAL-LITERATURE-v1.json)
-record the source files; later additions expand a new version. Prepared September 22, 2026.
-The three foundation books remain central sources within this larger collection.
+retain the declared source collection. Later additions require a new scope version. The three
+books supply concepts, reasoning patterns, conditions and contrasting cases; they do not prove
+which concepts or rules an individual used.
 
-Their purpose is to bound the DSL. Start with the [project foundation](../../FOUNDATION.md) for why
-constrained decision representation is needed and how to evaluate it. The
-[DSL coverage checklist](DSL-COVERAGE-CHECKLIST.md) organizes the three-book subset:
-the first milestone is the theoretical framework of meanings, relationships, and operations.
-The acceptance target is all in-scope concept and problem requirements in complete, frozen
-inventories of the current local sources; the chapter probes do not establish that coverage.
-Research-community adoption and external interchange are deferred while the DSL is not ready.
+Use the [foundation](../../FOUNDATION.md), [design](../../DESIGN.md) and
+[evaluation guidance](../../EVALUATION.md) for new reconstruction work. Evidence extraction must
+remain faithful. A separate program selects and composes existing library rules and supplied personal
+preferences to explain a selection. Rules are not invented during reconstruction. Literature
+can support separately reviewed library development; a citation alone does not admit a new rule
+to a frozen search. See the [rule-source requirement](../../design/foundation/v2.2/RULE-SOURCES.md).
 
-Use the [evaluation protocol](../../EVALUATION.md) to prepare these candidates for testing.
-It separates source questions from solutions, requires item-level meaning criteria and justified
-execution targets, and keeps partial or unreviewed records out of the acceptance numerator.
+The [coverage checklist](DSL-COVERAGE-CHECKLIST.md),
+[operation requirements](FRAMEWORK-OPERATIONS.md), [theoretical synthesis](THEORETICAL-FOUNDATIONS.md)
+and [book-problem register](BOOK-PROBLEMS.md) remain resources produced under the earlier objective.
+Their framework-first or complete-coverage milestone language is historical. Universal literature
+representation coverage is no longer a prerequisite for the first reconstruction milestone.
 
-The [working concept and problem inventories](inventory/CURRENT.md) track source reading units,
-candidate requirements, and located problems under Foundation v1.0. Draft v0.6 completes full
-reading and candidate discovery for **all 47 numbered chapters** (DQ 16, Baron 4e 20, RWC 11),
-with **343 concept candidates and 648 problem records**. No numbered chapter remains awaiting
-that pass. Independent admission, completeness review and DSL evaluation remain pending. The
-29 other registered reading units still need complete inventories; earlier drafts remain preserved.
-The [source-grounded operation requirements](FRAMEWORK-OPERATIONS.md) make inputs, results, and applicability explicit for the DQ and Baron families.
-The [initial book-problem register](BOOK-PROBLEMS.md) supports the later evaluation against actual
-examples. Summaries supply evidence for this work; they are not the project's success criterion.
+The [working inventories](inventory/CURRENT.md) preserve v1.0-era reading and candidate discovery.
+Draft v0.6 covers all **47 numbered chapters** (DQ 16, Baron 4e 20, RWC 11), with **343 concept
+candidates and 648 problem records**. These are source-discovery counts, not admitted reconstruction
+programs. The 29 other registered reading units still need complete inventories. Cases without an
+observed selection can inform the library but are not directly choice-reconstruction targets.
 
-The [information-theory note](INFORMATION-THEORY.md) examines why prediction alone does not establish
-a faithful, identifiable decision process, and how compression depends on the meanings to preserve.
-Its external citations do not add unavailable full texts to the local snapshot.
-
-The first executable coverage review is now available: [47 chapter notebooks](../notebooks/decision-dsl/theory-coverage/README.md),
-a [chapter matrix](../notebooks/decision-dsl/theory-coverage/CHAPTER-MATRIX.md), and the
-[coverage findings](CHAPTER-COVERAGE-REPORT.md). Each notebook connects a source idea to an editable
-v0.2 program, actual results, a counterfactual, and a same-author review of preserved and missing meaning.
-The 104 reviewed requirements are a selective challenge inventory, not a denominator for whole-book coverage.
-
-The notebooks and coverage report remain unchanged historical evidence. Their earlier scope or
-completion wording does not replace v1.0's full local-literature boundary, blind back-translation
-check, or conditional execution requirement. They have not been re-evaluated under those criteria.
+The [47 chapter notebooks](../notebooks/decision-dsl/theory-coverage/README.md),
+[chapter matrix](../notebooks/decision-dsl/theory-coverage/CHAPTER-MATRIX.md) and
+[coverage findings](CHAPTER-COVERAGE-REPORT.md) remain historical representation evidence.
+The separate [12-case pilot](../../design/evaluation-pilot/v0.1/PILOT-REPORT.md) reports an executed
+representation evaluation. Neither is retroactively regraded as v2.0 work.
+The [information-theory note](INFORMATION-THEORY.md) remains useful for distinguishing compatible
+models from an identifiable actual process.
 
 | Book | Chapter guide | Coverage |
 |---|---|---|

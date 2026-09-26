@@ -1,0 +1,31 @@
+{
+  "foundation_version": "2.2",
+  "date": "2026-09-25",
+  "status": "passed",
+  "scope": "Documentation, rule-source contract, source pins and preservation only; no library implementation or reconstruction experiment.",
+  "changed_existing_files": [
+    "DESIGN.md",
+    "EVALUATION.md",
+    "FOUNDATION.md",
+    "README.md",
+    "design/foundation/README.md",
+    "learning/reference/README.md",
+    "meta/operating_model.md"
+  ],
+  "unchanged_existing_files": 614,
+  "existing_notebooks_unchanged": 99,
+  "all_existing_runtime_source_data_and_experiment_files_unchanged": true,
+  "historical_foundation_sha256": {
+    "FOUNDATION-v1.0.md": "fe05b753105585815ea918dc470b7cae5e3455ca93a7b411a3ab468d9af19c4e",
+    "FOUNDATION-v2.0.md": "cce4546f8b44ab2c1d3969be28821f7295920a67ee910dea012446df6bc70a91",
+    "FOUNDATION-v2.1.md": "cc70f2fcffd8ba09f3fb80daf718510e8ee148a713306f9a9d8b4f2f4d8192a9"
+  },
+  "foundation_mirror_matches": true,
+  "local_links_checked": 118,
+  "markdown_fragments_checked": 0,
+  "new_reconstruction_programs": 0,
+  "new_library_entries_implemented": 0,
+  "new_experiments": 0,
+  "apartment_example_status": "Requirements illustration; library entries assumed as input, not asserted to exist in DSL v0.2.",
+  "errors": []
+}

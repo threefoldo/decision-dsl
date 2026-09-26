@@ -1,5 +1,9 @@
 # Information theory, LLMs, and Decision DSL
 
+**V2.0 status:** this supporting note retains its original argument and references.
+The [new foundation](../../FOUNDATION-v2.0.md) uses the distinction between a compatible model
+and an identified process while making hypothesis construction the immediate task.
+
 **Foundation baseline: [v1.0](../../FOUNDATION-v1.0.md)**, source scope `local-literature-v1`.
 This supporting argument does not expand the local source set or establish comparative performance.
 Research-community adoption and external interchange remain deferred.
@@ -15,7 +19,7 @@ impossibility theorem for LLM decision representation, or prove that a DSL is th
 An explicit semantic and execution contract is a candidate engineering response. The boundary
 between LLM/Jev and DSL remains undecided; the information-theoretic limits below do not settle
 execution visibility, control over reasoning, or whether a particular intervention requires training.
-The [open perspective in the foundation](../../FOUNDATION.md#open-perspective-execution-visibility-and-control-in-llmjev-versus-dsl)
+The [open perspective in the foundation](../../FOUNDATION-v1.0.md#open-perspective-execution-visibility-and-control-in-llmjev-versus-dsl)
 records the user's decision to allow more time and evidence before drawing that boundary.
 
 ## 1. Processing cannot supply missing evidence

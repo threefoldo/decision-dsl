@@ -1,0 +1,87 @@
+{
+  "foundation_version": "2.2",
+  "release_date": "2026-09-25",
+  "status": "adopted",
+  "predecessor_foundation": "2.1",
+  "snapshot": {
+    "path": "FOUNDATION-v2.2.md",
+    "sha256": "8cd938dc03a4c9d9b9a1a3e072cf4087e3534aa3c6daed5cb9382c120d398701"
+  },
+  "current_mirror": "FOUNDATION.md",
+  "current_mirror_sha256": "8cd938dc03a4c9d9b9a1a3e072cf4087e3534aa3c6daed5cb9382c120d398701",
+  "unchanged_snapshots": {
+    "FOUNDATION-v1.0.md": "fe05b753105585815ea918dc470b7cae5e3455ca93a7b411a3ab468d9af19c4e",
+    "FOUNDATION-v2.0.md": "cce4546f8b44ab2c1d3969be28821f7295920a67ee910dea012446df6bc70a91",
+    "FOUNDATION-v2.1.md": "cc70f2fcffd8ba09f3fb80daf718510e8ee148a713306f9a9d8b4f2f4d8192a9"
+  },
+  "source_scope": {
+    "version": "local-literature-v1",
+    "path": "learning/reference/LOCAL-LITERATURE-v1.json",
+    "sha256": "35246da99d34805eebfaa91be9977b796e3c3f2d93772fcbb72b5d7803b7c1a3",
+    "membership_changed": false
+  },
+  "dsl_version": "decision-v0.2",
+  "implementation_changed": false,
+  "rule_sources": [
+    "versioned library entries",
+    "supplied personal preferences with attribution"
+  ],
+  "allowed_generation": [
+    "select",
+    "bind admissible parameters",
+    "order and compose through admitted operations"
+  ],
+  "forbidden_during_reconstruction": [
+    "new rule or predicate definitions",
+    "invented personal preferences",
+    "new exception rules",
+    "arbitrary fitted constants"
+  ],
+  "round_limits": [
+    "program size",
+    "composition depth",
+    "repetition",
+    "finite permitted parameter choices"
+  ],
+  "missing_rule_behavior": "Search other admitted compositions or report a gap; library extension requires a separate versioned development step.",
+  "inherited_evaluation": "Foundation v2.1 build/check distinction; admissibility checked before output scoring.",
+  "release_documents": [
+    {
+      "path": "DESIGN.md",
+      "sha256": "bc0164627511c1b04729eed97dff256587a72c83ef556ec3b8407df7dfc1ee82"
+    },
+    {
+      "path": "EVALUATION.md",
+      "sha256": "8d4e714c6f3517a97f8639f3c1ea48e9170c92206f3c5b2bcf9fce9f9a625a9d"
+    },
+    {
+      "path": "FOUNDATION.md",
+      "sha256": "8cd938dc03a4c9d9b9a1a3e072cf4087e3534aa3c6daed5cb9382c120d398701"
+    },
+    {
+      "path": "README.md",
+      "sha256": "f3e7619b76bc5f605067fa3260a945ee51d26821742d455fa3436b4538e92314"
+    },
+    {
+      "path": "design/foundation/README.md",
+      "sha256": "350fada1413edc7861e4bc61994421dd9278547764ee1e3c1e85efe82d05ec63"
+    },
+    {
+      "path": "learning/reference/README.md",
+      "sha256": "34fa83a78412f6e8814ea35c34f67470b36c2560164b1a10252043770941a004"
+    },
+    {
+      "path": "meta/operating_model.md",
+      "sha256": "8ff3eb25e3092332852d3d5d438901e15ba894e30acf8427c12ecfbe9f9b19b0"
+    },
+    {
+      "path": "design/foundation/v2.2/RULE-SOURCES.md",
+      "sha256": "e2865c9fcb8de519e41381f061c77c762a8a1fa297efbee9afff267c57d261d7"
+    }
+  ],
+  "new_reconstruction_programs": 0,
+  "new_library_entries_implemented": 0,
+  "new_experiments": 0,
+  "verification": "design/foundation/v2.2/VERIFICATION.json",
+  "restoration_note": "Regenerated 2026-09-25 by Claude with the release code recorded in the Codex session log, after an accidental overwrite. FOUNDATION-v2.2.md was rebuilt by replaying the recorded script and patch. Hashes of release documents are their values at regeneration; those files were not changed between the release and the regeneration, except that FOUNDATION.md, the current mirror, now holds v2.3, so its entry records the v2.2 value."
+}

@@ -1,6 +1,6 @@
 # The operating model — how the factory's power tools compose into one system
 
-**Scope under [Foundation v1.0](../FOUNDATION-v1.0.md):** this imported operating model describes
+**Scope under [Foundation v2.2](../FOUNDATION-v2.2.md):** this imported operating model describes
 omega-factory measurement infrastructure for research lines that explicitly adopt it. The
 [project foundation](../FOUNDATION.md) governs Decision DSL's purpose, source boundary, and acceptance;
 [DESIGN.md](../DESIGN.md) describes its active design approach. This page does not govern every file

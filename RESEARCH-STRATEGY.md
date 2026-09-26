@@ -1,5 +1,9 @@
 # Review of the Grothendieck-style research strategy
 
+**V2.0 status:** the framework-first priority below is historical. The
+[new foundation](FOUNDATION-v2.0.md) makes context-and-selection reconstruction the immediate task.
+The retained strategy is a design resource, not the new round contract.
+
 **Status: historical strategy review, contextualized under [Foundation v1.0](FOUNDATION-v1.0.md).**
 The retained proposal below is not the current project contract. Its references to “current”
 evidence, a recommended next experiment, or a long-term architecture describe that proposal.

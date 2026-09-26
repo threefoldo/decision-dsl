@@ -1,0 +1,93 @@
+{
+  "foundation_version": "2.0",
+  "release_date": "2026-09-25",
+  "status": "adopted_direction",
+  "predecessor_foundation": "1.0",
+  "predecessor_checkpoint": "7c05eb551b8c7f04258387e810beafe3411bd218",
+  "snapshot": {
+    "path": "FOUNDATION-v2.0.md",
+    "sha256": "cce4546f8b44ab2c1d3969be28821f7295920a67ee910dea012446df6bc70a91"
+  },
+  "current_mirror": "FOUNDATION.md",
+  "source_scope": {
+    "version": "local-literature-v1",
+    "path": "learning/reference/LOCAL-LITERATURE-v1.json",
+    "sha256": "35246da99d34805eebfaa91be9977b796e3c3f2d93772fcbb72b5d7803b7c1a3",
+    "membership_changed": false
+  },
+  "dsl_version": "decision-v0.2",
+  "implementation_changed": false,
+  "objective": "Generate one plausible executable reasoning process from context and observed selection.",
+  "selection_visibility": {
+    "generator": "visible construction constraint",
+    "runtime": "not supplied as target answer",
+    "evaluation": "compare with computed output"
+  },
+  "release_documents": [
+    {
+      "path": "DESIGN.md",
+      "sha256": "77494e374152f87e449ab727dd2f4eac82c84443a37bef98bf4b3f895e64da69"
+    },
+    {
+      "path": "EVALUATION.md",
+      "sha256": "5dfa6c7c893e73e677ac907784eba25c0fa016b7567ae2e52a11f884fa4c1f78"
+    },
+    {
+      "path": "FOUNDATION.md",
+      "sha256": "cce4546f8b44ab2c1d3969be28821f7295920a67ee910dea012446df6bc70a91"
+    },
+    {
+      "path": "PERSPECTIVES-REVIEW.md",
+      "sha256": "75bc8b1207791a663e110734fe9546bb396327b061e60f5861347e0135bb6d6a"
+    },
+    {
+      "path": "README.md",
+      "sha256": "a5ab1571542fe73548f2228d464a9185e32d35650cccf43f5b7f1bbf73386389"
+    },
+    {
+      "path": "RESEARCH-STRATEGY.md",
+      "sha256": "67c4ee1a5abc2416059d6d82b13b7212d51dd0b354e6260a5b68de79ff4e377b"
+    },
+    {
+      "path": "design/foundation/README.md",
+      "sha256": "1525e605092eca96bfcaa1836076f0cdee4c4641939c98667918366960a13426"
+    },
+    {
+      "path": "design/foundation/v2.0/PIVOT.md",
+      "sha256": "2903d2f5dca006f530adf474b7d4a07f0cad146855922df9eca2fb1ddd421308"
+    },
+    {
+      "path": "learning/reference/BOOK-PROBLEMS.md",
+      "sha256": "ec2fe34fab076a4f4b68726431886e7bc2f32222218417588b8c37c4a4593bbc"
+    },
+    {
+      "path": "learning/reference/DSL-COVERAGE-CHECKLIST.md",
+      "sha256": "06525ef7aa1696c83f6434ca39a1a237e3ecba7555b2b591b9413518042fb51e"
+    },
+    {
+      "path": "learning/reference/FRAMEWORK-OPERATIONS.md",
+      "sha256": "6c84f8b8e6e430a924476c9025bb342aed14639f11075c70375c2d6d17fab8b9"
+    },
+    {
+      "path": "learning/reference/INFORMATION-THEORY.md",
+      "sha256": "337e21d1f43bef84754e1c263132c48a82723c55ffb69c5c4086afd6facab009"
+    },
+    {
+      "path": "learning/reference/README.md",
+      "sha256": "172b2380066f1cda1ab00bb423f6be3bb5c08d19865a35a69a799c00723236d9"
+    },
+    {
+      "path": "learning/reference/THEORETICAL-FOUNDATIONS.md",
+      "sha256": "3a7e44f3d53f4238b4d2972f68b915c98afdbcd5b11f0c37279d8ce035e7f910"
+    },
+    {
+      "path": "meta/operating_model.md",
+      "sha256": "eb1167aaf7bda9dbbd2dd2b7bfd9c69ccef2818153e6ee169716f9a3698d2b27"
+    }
+  ],
+  "new_experiments": 0,
+  "new_reconstruction_programs": 0,
+  "historical_evidence_policy": "Preserve source files, notebooks, runtime, data and versioned experiments under their original contracts.",
+  "historical_audit_note": "Evaluation v1.0 hashes mutable root documents. Its checkpoint already records EVALUATION-REVIEW.md drift; current EVALUATION.md changes for v2.0. Old hashes and verdicts are preserved.",
+  "verification": "design/foundation/v2.0/VERIFICATION.json"
+}

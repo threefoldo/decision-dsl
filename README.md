@@ -1,65 +1,53 @@
 # Decision DSL
 
-**Current foundation: [v1.0](FOUNDATION-v1.0.md)**, with source scope `local-literature-v1`.
-The [version register](design/foundation/README.md) and
-[documentation review](design/foundation/v1.0/DOCUMENT-ALIGNMENT.md) distinguish active guidance
-from historical experiment contracts. The implementation remains DSL v0.2.
+**Current foundation: [v2.2](FOUNDATION-v2.2.md), adopted September 25, 2026.**
+The theoretical source collection remains `local-literature-v1`; the implementation remains DSL v0.2.
+The [version register](design/foundation/README.md) records the pivot and its amendments.
+The [rule-source requirement and apartment example](design/foundation/v2.2/RULE-SOURCES.md)
+make the search boundary concrete: select and compose existing rules and supplied preferences.
 
-Decision DSL aims to provide a unified, constrained representation of decisions, especially vague
-decisions extracted from incomplete evidence. It should compress textual decision descriptions by
-removing irrelevant detail and redundancy, using clear keywords and shared semantics to preserve
-the decision-relevant meaning. Explicit operation contracts should make AI interpretations
-inspectable and their reasoning testable, while preserving what remains unknown.
+Given **context and a selection**, generate a DSL program that explains one plausible way to reach
+that selection: which information and concepts are considered, which rules are used, and how the
+steps produce the result. Execute the program forward to inspect and challenge the proposed process.
 
-Every decision account starts from text, and its extent follows what that text contains. An LLM
-back-translation of the DSL must preserve the major concepts, relations, and reasoning rules.
-Where the text supplies reasoning and a conclusion, executing the represented reasoning must
-produce an output matching that conclusion.
+```text
+Context + selection + frozen library + supplied preferences -> select and compose -> program
+Context + admissible bindings and preferences -> execute program -> selection + trace
+```
 
-Its second motivation is a unified representation for the project's decision-making research:
-represent thinking processes as programs, execute them, inspect intermediate states, and debug or
-compare their reasoning. Research-community adoption and external interchange are deferred while
-the DSL is being developed. Observed behavior and models proposed to explain it remain distinct.
+The generator may see the observed selection. The executor must derive its output from the context
+and the candidate's concepts and rules. Reproducing the construction choice demonstrates fit;
+it does not establish that the program is the person's actual or only reasoning process.
 
-The boundary between LLM/Jev and DSL remains open, pending more evidence about execution visibility
-and the ability to manipulate reasoning without retraining.
+The hypothesis concerns which available rules were used and how they were composed. Rules,
+concepts and personal preferences are not invented during reconstruction. Each has a versioned
+library or supplied-preference source; unknown required bindings remain unresolved. Shared concepts
+have operational meanings, so programs can be compared, modified and debugged. Compression remains a
+goal when it preserves this inspectable explanatory structure.
 
-Start with the [project foundation](FOUNDATION.md): **why a decision DSL is necessary and how to
-evaluate it**. **All literature currently stored locally for this project is the fixed boundary**,
-recorded in the [local literature snapshot](learning/reference/LOCAL-LITERATURE.md). New literature
-can explicitly expand a later scope version. The three foundation books are part of that collection.
-The acceptance target is every in-scope concept and problem requirement in its complete inventories.
-Improved AI reliability is a separate claim to test against prose and simpler structured representations.
+Start with the [foundation](FOUNDATION.md), [design approach](DESIGN.md) and
+[evaluation design](EVALUATION.md). The first milestone is a bounded set of executable process
+hypotheses using a frozen library and supplied preferences. Following v2.1, measure correctness
+on withheld repeated decisions from one task, against declared baselines. Rule provenance, context
+compatibility and runtime dependencies remain required; plausibility and readable explanations
+are diagnostics. Authored counterfactual outputs are not observed human behavior.
 
-The [current evaluation protocol](EVALUATION.md) adds source-first preparation, fixed obligation
-and verdict categories, itemized meaning checks, leakage controls and an early prose/JSON/DSL
-comparison. Inventory v0.6 is development evidence pending admission, not an acceptance denominator.
+The [local literature collection](learning/reference/LOCAL-LITERATURE.md), including Decision
+Quality, Thinking and Deciding, and Reasoning with Concepts, provides concepts, reasoning patterns
+and cases. The [reference library](learning/reference/README.md) and
+[inventories](learning/reference/inventory/CURRENT.md) remain resources. Universal representation
+coverage is no longer a prerequisite for the first reconstruction milestone.
 
-The [pilot teaching notebook](learning/notebooks/decision-dsl/evaluation-pilot/01_cases_and_expectations.ipynb)
-explains all ten selected cases, what a faithful result should preserve, and how to test your
-understanding through editable examples and worked feedback.
+Existing evidence remains available under its original contracts:
 
-The [review of the project perspectives](PERSPECTIVES-REVIEW.md) connects compression, shared
-semantics, process control, AI reliability, and the literature boundary,
-with their tradeoffs and current evidence limits.
-
-The first milestone is the **framework of meanings, relationships, and operations**, before detailed
-algorithms or domain models. The [three-book coverage checklist](learning/reference/DSL-COVERAGE-CHECKLIST.md)
-and [initial problem register](learning/reference/BOOK-PROBLEMS.md) organize a subset of the fixed
-local boundary. The [chapter guides](learning/reference/README.md) supply the supporting
-references; all numbered chapters of the three working editions are now available locally. This is a
-coverage target, not a claim that the current DSL has met it.
-
-The [47 chapter notebooks](learning/notebooks/decision-dsl/theory-coverage/README.md) now test the
-fixed v0.2 language with editable programs, saved results, counterexamples, and source-based reviews.
-Use the [chapter matrix](learning/notebooks/decision-dsl/theory-coverage/CHAPTER-MATRIX.md) to compare
-what is preserved and missing, and the [coverage report](learning/reference/CHAPTER-COVERAGE-REPORT.md)
-for the findings. These selective chapter probes expose substantial gaps; they do not establish
-complete book coverage or improved AI reliability.
-
-Person-specific executable decision programs and survey population simulation remain later
-applications. Reproducing human answer statistics is a separate evaluation question, not the acceptance
-test for the first framework milestone.
+- The [47 chapter notebooks](learning/notebooks/decision-dsl/theory-coverage/README.md) and
+  [coverage report](learning/reference/CHAPTER-COVERAGE-REPORT.md) probe source representation.
+- The [12-case pilot](design/evaluation-pilot/v0.1/PILOT-REPORT.md) records executed representation
+  checks and language gaps. Its measurements do not establish performance under the current foundation.
+- The [pilot teaching notebook](learning/notebooks/decision-dsl/evaluation-pilot/01_cases_and_expectations.ipynb)
+  explains the ten v1.0 preparation cases with editable examples and worked feedback.
+- [Foundation v1.0](FOUNDATION-v1.0.md) and its
+  [perspectives review](PERSPECTIVES-REVIEW.md) document the earlier objective.
 
 The current language is [Decision DSL v0.2](lib/representation/decision-v0.2/GRAMMAR.md).
 Concepts, interpreted observations, decision content and explicit policies now run through one
@@ -100,8 +88,9 @@ ambiguity, and the distinctions between evidence, context, and process predictio
 
 The historical named survey execution plan is
 [`R01 · Concrete Program Abstraction Discovery`](R01-concrete-program-abstraction-discovery-20260916.md).
-Its abstraction-discovery strategy is reviewed in [`RESEARCH-STRATEGY.md`](RESEARCH-STRATEGY.md);
-the active first milestone is now the framework grounded in local literature above.
+Its abstraction-discovery strategy is reviewed in [`RESEARCH-STRATEGY.md`](RESEARCH-STRATEGY.md).
+Its answer-blind synthesis contract remains historical; v2.2 deliberately uses the observed
+selection during construction.
 The historical frozen descriptive grammar is
 [choice-r10](lib/representation/decision-choice-r10-candidate/GRAMMAR.md), with native Racket
 providing executable process behavior.
@@ -115,26 +104,16 @@ The recorded answer is held out for comparison; the execution trace describes th
 
 ## Research workflow
 
-First establish the theory-backed meanings and operation contracts, then evaluate representation
-coverage against the local literature's actual problems using fixed language/library versions. A concept or problem
-is not covered merely because its prose can be stored in a field. Domain implementations and the
-survey workflow below follow as separately evaluated applications.
+Freeze the context, build/check split, library, supplied preferences, program limits and parameter
+choices. Select and compose available rules, execute without passing the target answer, and inspect
+the trace. Freeze the resulting program before evaluating withheld selections against baselines.
+Use perturbations and plausibility review to diagnose the program, without treating them as unseen
+observations. The
+[design](DESIGN.md) and [evaluation guidance](EVALUATION.md) describe the artifact boundaries.
 
-For the survey application, source cases are acquired and audited first. Conceptual interpretations specify the qualities,
-domains, category structure, and relationships relevant to a question. Person-specific descriptions
-preserve attribution, missing information, and the difference between observations and expectations.
-Decision programs are reviewed against their source accounts for invented facts and leakage.
-R01 retains its frozen grammar. The current v0.2 package integrates the reviewed conceptual
-operations and decision resolution in a separate versioned sample set.
-Only after individual representations are reviewable do we run population execution and fit shared
-parameters against distribution and correlation statistics. Fitting may change shared factor or policy
-weights, with a proximity penalty; it may not assign answers independently or collapse everyone to
-one label.
-
-The supporting omega-factory contracts remain in [`meta/`](meta/) and [`framework/`](framework/):
-round and loop discipline, evidence schemas, validity gates, and reproducible verification. They
-are measurement infrastructure for rounds that adopt them; they do not govern project scope,
-replace source-fidelity review, or invalidate recorded notebook executions because of their location.
+The supporting omega-factory contracts in [`meta/`](meta/) and [`framework/`](framework/) apply
+only to research rounds that adopt them. They do not override the project foundation or turn a
+notebook run into proof of an actual human reasoning process.
 
 ## Local checks
 

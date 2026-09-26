@@ -1,0 +1,54 @@
+{
+  "foundation_version": "2.0",
+  "date": "2026-09-25",
+  "status": "passed",
+  "scope": "Documentation alignment, pinned source membership, authored illustrative contrast and preservation only; no reconstruction experiment.",
+  "predecessor_checkpoint": "7c05eb551b8c7f04258387e810beafe3411bd218",
+  "foundation_mirror_matches": true,
+  "changed_existing_files": [
+    "DESIGN.md",
+    "EVALUATION.md",
+    "FOUNDATION.md",
+    "PERSPECTIVES-REVIEW.md",
+    "README.md",
+    "RESEARCH-STRATEGY.md",
+    "design/foundation/README.md",
+    "learning/reference/BOOK-PROBLEMS.md",
+    "learning/reference/DSL-COVERAGE-CHECKLIST.md",
+    "learning/reference/FRAMEWORK-OPERATIONS.md",
+    "learning/reference/INFORMATION-THEORY.md",
+    "learning/reference/README.md",
+    "learning/reference/THEORETICAL-FOUNDATIONS.md",
+    "meta/operating_model.md"
+  ],
+  "new_release_files": [
+    "FOUNDATION-v2.0.md",
+    "design/foundation/v2.0/PIVOT.md",
+    "design/foundation/v2.0/MANIFEST.json",
+    "design/foundation/v2.0/VERIFICATION.json"
+  ],
+  "preserved_tracked_files": 600,
+  "existing_notebooks_unchanged": 99,
+  "historical_experiment_and_data_files_unchanged": 259,
+  "runtime_files_unchanged": 25,
+  "local_links_checked": 194,
+  "markdown_anchors_checked": 16,
+  "authored_illustration": {
+    "baseline_choices": [
+      "A",
+      "A"
+    ],
+    "commute_intervention_choices": [
+      "A",
+      "B"
+    ],
+    "evidence_status": "Logical teaching control; not DSL execution or observed human behavior"
+  },
+  "dsl_version_changed": false,
+  "source_scope_changed": false,
+  "new_reconstruction_programs": 0,
+  "new_semantic_admissions": 0,
+  "old_evaluation_audit": "Not rerun or rewritten. Checkpoint preserves the review hash mismatch; root overview changes are intentional v2.0 alignment.",
+  "errors": [],
+  "anchor_check_includes_explicit_html_ids": true
+}
