@@ -1,0 +1,120 @@
+{
+ "kind": "donation",
+ "conversation": "4794",
+ "stated_amount": 0.15,
+ "profile": {
+  "age": 47.0,
+  "sex": "Male",
+  "edu": "Four-year college",
+  "employment": "Other",
+  "income": 11.0,
+  "marital": "Married",
+  "religion": "Protestant",
+  "ideology": "Moderate",
+  "benevolence": 2.0,
+  "universalism": 2.0
+ },
+ "question": "After the conversation, did the persuadee donate as they said, or give nothing?",
+ "options": [
+  "donate-as-said",
+  "give-nothing"
+ ],
+ "dialogue": [
+  {
+   "speaker": "persuader",
+   "text": "Hi, How are you doing this morning?"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "I am doing well.  You?"
+  },
+  {
+   "speaker": "persuader",
+   "text": "I'm doing great and am really looking forward to our chat!"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "Excellent.  Sounds good."
+  },
+  {
+   "speaker": "persuader",
+   "text": "I was just thinking about all the kids going back to school and saw a story about places to drop off school supplies for kids in need"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "OK - what specifically were you thinking about?"
+  },
+  {
+   "speaker": "persuader",
+   "text": "I was thinking that there are children all around the world that are in need and one charity in particular called Save the Children"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "What about this charity.  Are you thinking of donating to it?"
+  },
+  {
+   "speaker": "persuader",
+   "text": "I am and I would also like to ask you to donate to it as well because of all the good work they do for children who usually have nowhere else to turn for help"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "What do you think I should donate?"
+  },
+  {
+   "speaker": "persuader",
+   "text": "I think you should donate $0.15 now which is half of your payment of more if you like.  Your donation will be directed deducted from you task payment and collected by the researchers and sent to Save the Children"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "OK that sounds reasonable.  I will agree to donate $0.15 then."
+  },
+  {
+   "speaker": "persuader",
+   "text": "That is fantastic and here is a link if you want to know even more  URL"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "OK thanks.  I already checked it out and it seems pretty good.  Have a great day!"
+  },
+  {
+   "speaker": "persuader",
+   "text": "You too and Thanks again!!"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "You are very welcome."
+  },
+  {
+   "speaker": "persuader",
+   "text": "I think it speak volumes about you as a person to be willing to give of yourself even if it is a small amount!"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "And you likewise to ask.  I really appreciate your willingness to go out on a limb."
+  },
+  {
+   "speaker": "persuader",
+   "text": "I feel inspired! Have a good rest of your day!"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "You too.  Thanks."
+  }
+ ],
+ "groups": {
+  "persuadees who stated the same amount": {
+   "n": 11,
+   "shares": {
+    "donate-as-said": 0.727,
+    "give-nothing": 0.273
+   }
+  },
+  "all persuadees who stated an intention": {
+   "n": 197,
+   "shares": {
+    "donate-as-said": 0.563,
+    "give-nothing": 0.437
+   }
+  }
+ }
+}

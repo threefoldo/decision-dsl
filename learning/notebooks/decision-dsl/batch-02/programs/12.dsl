@@ -1,0 +1,16 @@
+(decision donation
+  (uses everyday-v3)
+  (asks "After the conversation, did the persuadee donate as they said, or give nothing?")
+  (options donate-as-said give-nothing)
+  (person (stated-amount 0.15)
+          (commitment firm)
+          (commitment-words "I will agree to donate $0.15 then.")
+          (age "47.0") (sex "Male") (income "11.0") (benevolence "2.0"))
+  (group "persuadees who stated the same amount" (by stated-amount) (people 11)
+    (share donate-as-said 0.727) (share give-nothing 0.273))
+  (group "all persuadees who stated an intention" (people 197)
+    (share donate-as-said 0.563) (share give-nothing 0.437))
+  (try keep-a-stated-promise
+       side-with-the-group)
+  (answer-with (first-rule-that-answers))
+  (predict once))

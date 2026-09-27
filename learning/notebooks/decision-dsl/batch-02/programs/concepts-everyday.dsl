@@ -1,0 +1,23 @@
+; Everyday concept features for the batch-02 odd-one-out programs. Written from common knowledge on 2026-09-27,
+; before any group pick or participant pick was read. Same fixed schema as batch 01:
+; kind, living, natural, edible, powered, size, place.
+(thing ostrich        (kind animal)          (living yes) (natural yes) (edible no)  (powered no)  (size large)  (place outdoors))
+(thing vase           (kind container)       (living no)  (natural no)  (edible no)  (powered no)  (size medium) (place home))
+(thing robe           (kind clothing)        (living no)  (natural no)  (edible no)  (powered no)  (size medium) (place home))
+(thing bok-choy       (kind food)            (living no)  (natural yes) (edible yes) (powered no)  (size small)  (place home))
+(thing pinball        (kind game-machine)    (living no)  (natural no)  (edible no)  (powered yes) (size large)  (place arcade))
+(thing fire           (kind phenomenon)      (living no)  (natural yes) (edible no)  (powered no)  (size medium) (place outdoors))
+(thing bonsai         (kind plant)           (living yes) (natural yes) (edible no)  (powered no)  (size small)  (place home))
+(thing cord           (kind cable)           (living no)  (natural no)  (edible no)  (powered no)  (size small)  (place home))
+(thing praying-mantis (kind animal)          (living yes) (natural yes) (edible no)  (powered no)  (size small)  (place outdoors))
+(thing strawberry     (kind food)            (living no)  (natural yes) (edible yes) (powered no)  (size small)  (place home))
+(thing hanger         (kind household-item)  (living no)  (natural no)  (edible no)  (powered no)  (size small)  (place home))
+(thing stopwatch      (kind device)          (living no)  (natural no)  (edible no)  (powered yes) (size small)  (place outdoors))
+(thing clove          (kind spice)           (living no)  (natural yes) (edible yes) (powered no)  (size small)  (place home))
+(thing birdhouse      (kind structure)       (living no)  (natural no)  (edible no)  (powered no)  (size small)  (place outdoors))
+(thing snail          (kind animal)          (living yes) (natural yes) (edible no)  (powered no)  (size small)  (place outdoors))
+(thing drum           (kind instrument)      (living no)  (natural no)  (edible no)  (powered no)  (size medium) (place home))
+(thing bear           (kind animal)          (living yes) (natural yes) (edible no)  (powered no)  (size large)  (place outdoors))
+(thing ship           (kind vehicle)         (living no)  (natural no)  (edible no)  (powered yes) (size large)  (place water))
+(thing diaper         (kind hygiene-item)    (living no)  (natural no)  (edible no)  (powered no)  (size small)  (place home))
+(thing gauze          (kind medical-item)    (living no)  (natural no)  (edible no)  (powered no)  (size small)  (place home))

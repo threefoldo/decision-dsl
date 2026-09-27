@@ -1,0 +1,120 @@
+{
+ "kind": "donation",
+ "conversation": "14454",
+ "stated_amount": 0.1,
+ "profile": {
+  "age": 32.0,
+  "sex": "Female",
+  "edu": "Postgraduate",
+  "employment": "Employed for wages",
+  "income": 7.0,
+  "marital": "Unmarried",
+  "religion": "Catholic",
+  "ideology": "Conservative",
+  "benevolence": 3.0,
+  "universalism": 5.0
+ },
+ "question": "After the conversation, did the persuadee donate as they said, or give nothing?",
+ "options": [
+  "donate-as-said",
+  "give-nothing"
+ ],
+ "dialogue": [
+  {
+   "speaker": "persuader",
+   "text": "Howdy"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "Hey how are you today?"
+  },
+  {
+   "speaker": "persuader",
+   "text": "I'm good.  You?"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "Good, What do you think is the greatest social issue we are facing right now?"
+  },
+  {
+   "speaker": "persuader",
+   "text": "Violence.  Same as at every point in history.  You ever do one of these chat tasks before?"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "Yes I have- I feel its violence too"
+  },
+  {
+   "speaker": "persuader",
+   "text": "It wants me to donate to \"Save the Children\".  Any idea if that is a real charity?"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "I believe it is- I've seen commericals for it on TV before....have you?"
+  },
+  {
+   "speaker": "persuader",
+   "text": "No, but then I don't watch much TV, certainly never commercials.  Is it asking you to donate too?"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "Yes- I've donated to a similar charity before but it was based on supporting kids education"
+  },
+  {
+   "speaker": "persuader",
+   "text": "I'm not sure how much my $0.30 reward for completing the HIT would actually help."
+  },
+  {
+   "speaker": "persuadee",
+   "text": "It would feed a child for almost 3 days."
+  },
+  {
+   "speaker": "persuader",
+   "text": "Sounds like you are very knowledgeable about it.  It doesn't say that in the info they gave me.  Are you going to donate?"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "I'm going to donate half .10 - So i Can feed a child for a day"
+  },
+  {
+   "speaker": "persuader",
+   "text": "It is only paying you $0.20 complete the HIT?"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "Its paying me .30"
+  },
+  {
+   "speaker": "persuader",
+   "text": "So how is .10 half?"
+  },
+  {
+   "speaker": "persuadee",
+   "text": "I'm not doing half I'm doing a third."
+  },
+  {
+   "speaker": "persuader",
+   "text": "Ok.  I'll probably just donate the whole 0.30, if you are sure it is real & will help kids."
+  },
+  {
+   "speaker": "persuadee",
+   "text": "Yes I am,"
+  }
+ ],
+ "groups": {
+  "persuadees who stated the same amount": {
+   "n": 18,
+   "shares": {
+    "donate-as-said": 0.611,
+    "give-nothing": 0.389
+   }
+  },
+  "all persuadees who stated an intention": {
+   "n": 197,
+   "shares": {
+    "donate-as-said": 0.569,
+    "give-nothing": 0.431
+   }
+  }
+ }
+}

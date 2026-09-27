@@ -1,0 +1,67 @@
+{
+ "kind": "odd-one-out",
+ "participant": "2827",
+ "trials": [
+  {
+   "objects": [
+    "bonsai",
+    "cord",
+    "praying mantis"
+   ],
+   "keys": {
+    "C": "bonsai",
+    "M": "cord",
+    "N": "praying mantis"
+   }
+  },
+  {
+   "objects": [
+    "strawberry",
+    "hanger",
+    "stopwatch"
+   ],
+   "keys": {
+    "C": "strawberry",
+    "M": "hanger",
+    "N": "stopwatch"
+   }
+  },
+  {
+   "objects": [
+    "clove",
+    "birdhouse",
+    "snail"
+   ],
+   "keys": {
+    "C": "clove",
+    "M": "birdhouse",
+    "N": "snail"
+   }
+  },
+  {
+   "objects": [
+    "drum",
+    "strawberry",
+    "bear"
+   ],
+   "keys": {
+    "C": "drum",
+    "M": "strawberry",
+    "N": "bear"
+   }
+  },
+  {
+   "objects": [
+    "ship",
+    "diaper",
+    "gauze"
+   ],
+   "keys": {
+    "C": "ship",
+    "M": "diaper",
+    "N": "gauze"
+   }
+  }
+ ],
+ "group": null
+}

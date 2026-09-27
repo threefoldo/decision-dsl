@@ -1,0 +1,26 @@
+{
+ "kind": "odd-one-out",
+ "participant": "6019",
+ "trials": [
+  {
+   "objects": [
+    "ostrich",
+    "vase",
+    "robe"
+   ],
+   "keys": {
+    "J": "ostrich",
+    "H": "vase",
+    "C": "robe"
+   }
+  }
+ ],
+ "group": {
+  "description": "the other 54 people shown the same three objects",
+  "picked": {
+   "ostrich": 14,
+   "vase": 15,
+   "robe": 25
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "kind": "odd-one-out",
+ "participant": "6419",
+ "trials": [
+  {
+   "objects": [
+    "bok choy",
+    "pinball",
+    "fire"
+   ],
+   "keys": {
+    "Q": "bok choy",
+    "Y": "pinball",
+    "B": "fire"
+   }
+  }
+ ],
+ "group": {
+  "description": "the other 63 people shown the same three objects",
+  "picked": {
+   "bok choy": 44,
+   "pinball": 12,
+   "fire": 7
+  }
+ }
+}
