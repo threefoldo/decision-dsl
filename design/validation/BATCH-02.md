@@ -97,3 +97,17 @@ earlier paths, `programs/NN.dsl`.
 **Effect on predictions.** For samples 02–12, v0.4 gives the same answer as v0.3 on all 148 rule answers.
 Sample 02's program changed only in its group figures, and its prediction is unchanged. Sample 01 is a new triplet
 with a new prediction.
+
+## Post-outcome correction (2026-09-27)
+
+This section was added after the outcomes were extracted. The frozen text above is the version hashed in commit
+a80e840.
+
+**The PersuasionForGood counts in this document were wrong:**
+- **Stated an intention:** 198 of the 1,017 conversations have an intended amount above 0, not 998.
+- **Donated:** 545 of all 1,017 persuadees donated, not 542. Among the 198 who stated an intention, 112 donated
+  (57%), not 54%.
+
+The eligibility rule itself ("intended amount above 0") was applied as written, so the draw and the programs are
+unaffected. The results use the correct figures. Results:
+[batch-02 README](../../learning/notebooks/decision-dsl/batch-02/README.md).

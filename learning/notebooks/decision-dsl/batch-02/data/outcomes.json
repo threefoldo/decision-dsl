@@ -1,0 +1,67 @@
+{
+ "01": [
+  "snowman"
+ ],
+ "02": [
+  "bok choy"
+ ],
+ "03": [
+  "cord",
+  "strawberry",
+  "clove",
+  "drum",
+  "ship"
+ ],
+ "04": [
+  "P",
+  "P",
+  "P",
+  "Y",
+  "P",
+  "P",
+  "P",
+  "P",
+  "Y",
+  "P"
+ ],
+ "05": [
+  "Q",
+  "Q",
+  "Q",
+  "I",
+  "I",
+  "I",
+  "I",
+  "I",
+  "I",
+  "I"
+ ],
+ "06": "biden",
+ "07": "biden",
+ "08": {
+  "id": "P0036",
+  "satfin": 1
+ },
+ "09": {
+  "EXT9": 5,
+  "EST10": 1,
+  "AGR7": 1,
+  "CSN6": 1,
+  "OPN6": 1
+ },
+ "10": {
+  "EXT9": 2,
+  "EST10": 3,
+  "AGR7": 3,
+  "CSN6": 4,
+  "OPN6": 1
+ },
+ "11": {
+  "donation": 0.0,
+  "answer": "give-nothing"
+ },
+ "12": {
+  "donation": 0.15,
+  "answer": "donate-as-said"
+ }
+}
