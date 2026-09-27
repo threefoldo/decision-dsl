@@ -1,0 +1,687 @@
+{
+  "source": "corpus/psych-101/raw/train/prompts_training.jsonl",
+  "experiment": "hebart2023things/exp1.csv",
+  "review_date": "2026-09-27",
+  "episodes": {
+    "01": [
+      {
+        "participant": "1840",
+        "trial": 63,
+        "picked": "calculator"
+      },
+      {
+        "participant": "1840",
+        "trial": 78,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5603",
+        "trial": 301,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5603",
+        "trial": 318,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5653",
+        "trial": 262,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5653",
+        "trial": 280,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5654",
+        "trial": 24,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5654",
+        "trial": 40,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5671",
+        "trial": 1958,
+        "picked": "squirrel"
+      },
+      {
+        "participant": "5684",
+        "trial": 662,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5684",
+        "trial": 677,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5685",
+        "trial": 490,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5853",
+        "trial": 341,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5853",
+        "trial": 359,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5879",
+        "trial": 682,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5879",
+        "trial": 700,
+        "picked": "squirrel"
+      },
+      {
+        "participant": "5894",
+        "trial": 1305,
+        "picked": "squirrel"
+      },
+      {
+        "participant": "5948",
+        "trial": 364,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5948",
+        "trial": 380,
+        "picked": "calculator"
+      },
+      {
+        "participant": "5953",
+        "trial": 1981,
+        "picked": "squirrel"
+      },
+      {
+        "participant": "5953",
+        "trial": 1999,
+        "picked": "squirrel"
+      },
+      {
+        "participant": "6026",
+        "trial": 1402,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6026",
+        "trial": 1417,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6163",
+        "trial": 1729,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6207",
+        "trial": 81,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6207",
+        "trial": 100,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6210",
+        "trial": 475,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6357",
+        "trial": 123,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6357",
+        "trial": 140,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6470",
+        "trial": 412,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6533",
+        "trial": 170,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6580",
+        "trial": 1543,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6580",
+        "trial": 1560,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6583",
+        "trial": 4,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6583",
+        "trial": 20,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6600",
+        "trial": 1570,
+        "picked": "squirrel"
+      },
+      {
+        "participant": "6605",
+        "trial": 723,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6605",
+        "trial": 738,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6644",
+        "trial": 43,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6644",
+        "trial": 57,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6678",
+        "trial": 145,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6731",
+        "trial": 644,
+        "picked": "calculator"
+      },
+      {
+        "participant": "6952",
+        "trial": 344,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7092",
+        "trial": 501,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7092",
+        "trial": 517,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7172",
+        "trial": 1055,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7174",
+        "trial": 842,
+        "picked": "squirrel"
+      },
+      {
+        "participant": "7174",
+        "trial": 859,
+        "picked": "squirrel"
+      },
+      {
+        "participant": "7207",
+        "trial": 543,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7207",
+        "trial": 560,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7207",
+        "trial": 713,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7259",
+        "trial": 17,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7544",
+        "trial": 3,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7544",
+        "trial": 18,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7546",
+        "trial": 149,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7565",
+        "trial": 48,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7760",
+        "trial": 63,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7760",
+        "trial": 79,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7913",
+        "trial": 304,
+        "picked": "calculator"
+      },
+      {
+        "participant": "7913",
+        "trial": 320,
+        "picked": "calculator"
+      },
+      {
+        "participant": "8087",
+        "trial": 263,
+        "picked": "calculator"
+      },
+      {
+        "participant": "8087",
+        "trial": 278,
+        "picked": "calculator"
+      },
+      {
+        "participant": "8294",
+        "trial": 106,
+        "picked": "calculator"
+      }
+    ],
+    "02": [
+      {
+        "participant": "8",
+        "trial": 1613,
+        "picked": "possum"
+      },
+      {
+        "participant": "271",
+        "trial": 941,
+        "picked": "sweeper"
+      },
+      {
+        "participant": "877",
+        "trial": 1803,
+        "picked": "possum"
+      },
+      {
+        "participant": "877",
+        "trial": 1817,
+        "picked": "possum"
+      },
+      {
+        "participant": "1317",
+        "trial": 351,
+        "picked": "possum"
+      },
+      {
+        "participant": "1948",
+        "trial": 515,
+        "picked": "possum"
+      },
+      {
+        "participant": "4548",
+        "trial": 444,
+        "picked": "possum"
+      },
+      {
+        "participant": "4548",
+        "trial": 457,
+        "picked": "stamp"
+      },
+      {
+        "participant": "5368",
+        "trial": 63,
+        "picked": "possum"
+      },
+      {
+        "participant": "5368",
+        "trial": 77,
+        "picked": "possum"
+      },
+      {
+        "participant": "5368",
+        "trial": 755,
+        "picked": "sweeper"
+      },
+      {
+        "participant": "5479",
+        "trial": 506,
+        "picked": "sweeper"
+      },
+      {
+        "participant": "5645",
+        "trial": 442,
+        "picked": "possum"
+      },
+      {
+        "participant": "5645",
+        "trial": 460,
+        "picked": "possum"
+      },
+      {
+        "participant": "5662",
+        "trial": 987,
+        "picked": "possum"
+      },
+      {
+        "participant": "5671",
+        "trial": 1683,
+        "picked": "possum"
+      },
+      {
+        "participant": "5671",
+        "trial": 1698,
+        "picked": "possum"
+      },
+      {
+        "participant": "5721",
+        "trial": 109,
+        "picked": "possum"
+      },
+      {
+        "participant": "5841",
+        "trial": 1112,
+        "picked": "possum"
+      },
+      {
+        "participant": "5849",
+        "trial": 1704,
+        "picked": "stamp"
+      },
+      {
+        "participant": "5886",
+        "trial": 203,
+        "picked": "possum"
+      },
+      {
+        "participant": "5886",
+        "trial": 217,
+        "picked": "possum"
+      },
+      {
+        "participant": "6045",
+        "trial": 81,
+        "picked": "possum"
+      },
+      {
+        "participant": "6045",
+        "trial": 97,
+        "picked": "possum"
+      },
+      {
+        "participant": "6067",
+        "trial": 15,
+        "picked": "possum"
+      },
+      {
+        "participant": "6181",
+        "trial": 4,
+        "picked": "possum"
+      },
+      {
+        "participant": "6198",
+        "trial": 164,
+        "picked": "possum"
+      },
+      {
+        "participant": "6198",
+        "trial": 180,
+        "picked": "possum"
+      },
+      {
+        "participant": "6379",
+        "trial": 44,
+        "picked": "stamp"
+      },
+      {
+        "participant": "6580",
+        "trial": 190,
+        "picked": "stamp"
+      },
+      {
+        "participant": "6582",
+        "trial": 745,
+        "picked": "possum"
+      },
+      {
+        "participant": "6599",
+        "trial": 183,
+        "picked": "possum"
+      },
+      {
+        "participant": "6599",
+        "trial": 199,
+        "picked": "possum"
+      },
+      {
+        "participant": "6684",
+        "trial": 542,
+        "picked": "possum"
+      },
+      {
+        "participant": "6684",
+        "trial": 560,
+        "picked": "possum"
+      },
+      {
+        "participant": "6710",
+        "trial": 223,
+        "picked": "possum"
+      },
+      {
+        "participant": "6710",
+        "trial": 1664,
+        "picked": "possum"
+      },
+      {
+        "participant": "6710",
+        "trial": 1679,
+        "picked": "possum"
+      },
+      {
+        "participant": "6715",
+        "trial": 362,
+        "picked": "possum"
+      },
+      {
+        "participant": "6715",
+        "trial": 379,
+        "picked": "possum"
+      },
+      {
+        "participant": "6813",
+        "trial": 124,
+        "picked": "possum"
+      },
+      {
+        "participant": "6813",
+        "trial": 140,
+        "picked": "possum"
+      },
+      {
+        "participant": "6908",
+        "trial": 5,
+        "picked": "stamp"
+      },
+      {
+        "participant": "7002",
+        "trial": 683,
+        "picked": "possum"
+      },
+      {
+        "participant": "7002",
+        "trial": 698,
+        "picked": "possum"
+      },
+      {
+        "participant": "7039",
+        "trial": 823,
+        "picked": "possum"
+      },
+      {
+        "participant": "7039",
+        "trial": 838,
+        "picked": "possum"
+      },
+      {
+        "participant": "7105",
+        "trial": 482,
+        "picked": "sweeper"
+      },
+      {
+        "participant": "7105",
+        "trial": 498,
+        "picked": "stamp"
+      },
+      {
+        "participant": "7168",
+        "trial": 204,
+        "picked": "possum"
+      },
+      {
+        "participant": "7168",
+        "trial": 218,
+        "picked": "possum"
+      },
+      {
+        "participant": "7448",
+        "trial": 424,
+        "picked": "stamp"
+      },
+      {
+        "participant": "7448",
+        "trial": 437,
+        "picked": "stamp"
+      },
+      {
+        "participant": "7465",
+        "trial": 22,
+        "picked": "possum"
+      },
+      {
+        "participant": "7465",
+        "trial": 40,
+        "picked": "possum"
+      },
+      {
+        "participant": "7497",
+        "trial": 81,
+        "picked": "sweeper"
+      },
+      {
+        "participant": "7497",
+        "trial": 99,
+        "picked": "possum"
+      },
+      {
+        "participant": "7555",
+        "trial": 301,
+        "picked": "possum"
+      },
+      {
+        "participant": "7555",
+        "trial": 317,
+        "picked": "possum"
+      },
+      {
+        "participant": "7741",
+        "trial": 259,
+        "picked": "possum"
+      },
+      {
+        "participant": "7906",
+        "trial": 482,
+        "picked": "possum"
+      },
+      {
+        "participant": "7906",
+        "trial": 498,
+        "picked": "possum"
+      },
+      {
+        "participant": "8140",
+        "trial": 23,
+        "picked": "possum"
+      },
+      {
+        "participant": "8140",
+        "trial": 38,
+        "picked": "possum"
+      },
+      {
+        "participant": "8163",
+        "trial": 96,
+        "picked": "possum"
+      },
+      {
+        "participant": "8166",
+        "trial": 4,
+        "picked": "sweeper"
+      },
+      {
+        "participant": "8166",
+        "trial": 20,
+        "picked": "possum"
+      },
+      {
+        "participant": "8308",
+        "trial": 57,
+        "picked": "possum"
+      },
+      {
+        "participant": "8319",
+        "trial": 6,
+        "picked": "possum"
+      }
+    ]
+  },
+  "counts": {
+    "01": {
+      "presentations": 63,
+      "participants": 39,
+      "target_presentations": 2,
+      "reference_responses": 61,
+      "reference_people": 38
+    },
+    "02": {
+      "presentations": 69,
+      "participants": 43,
+      "target_presentations": 2,
+      "reference_responses": 67,
+      "reference_people": 42
+    }
+  }
+}
