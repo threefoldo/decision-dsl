@@ -65,3 +65,35 @@ scheme was fixed here, before any conversation was read.
   54% of those who stated an intention.
 
 Batch 02 is small. It can show whether batch 01's changes survive new samples. It cannot establish accuracy.
+
+## Pre-outcome amendment (2026-09-27, after the grammar-v0.2 review)
+
+Codex's [review of grammar v0.2 and batch 01](../search-v2.4/GRAMMAR-v0.2-REVIEW.md) found interpreter faults
+and several sampling faults that batch 02 had inherited. Batch 02 was rebuilt before any outcome was extracted:
+`data/outcomes.json` did not exist at the time of this amendment. The first freeze is kept, with its programs, in
+`learning/notebooks/decision-dsl/batch-02/programs-v0.3/`. Its hash file lists those programs under their
+earlier paths, `programs/NN.dsl`.
+
+**Changes:**
+- **Grammar and library.** Programs use [grammar v0.4](../../lib/representation/search-v0.4/GRAMMAR.md) and
+  library `everyday-v4`. The rules are unchanged. Readings are now selected by name:
+  - `(reads big-loss as (more-than-k-times-the-usual-win 2))`;
+  - `(reads most-people-like-me as (at-least-n-people-and-a-majority 30 0.5))`.
+- **Odd-one-out eligibility.** "Shown to at least 20 people" now counts distinct people, not responses.
+  - Under that count the seeded draw selects *ottoman, remote control, snowman* for sample 01, in place of
+    *ostrich, robe, vase*.
+  - Sample 02's triplet is unchanged.
+- **Target.** The target is drawn from distinct viewers, not from a list in which people who saw the triplet twice
+  appear twice. Sample 02's target is now participant 6206 (was 6419). The target's **first** viewing is the one
+  predicted.
+- **Group.** Each other person's first response is counted once. Sample 01: 36 people. Sample 02: 41 people (was
+  63 responses).
+- **Features for the new objects.** They were written in `programs/concepts-everyday-amendment.dsl` and hashed in
+  `FEATURES-FIXED-BEFORE-PICKS.sha256` before this triplet's context, and so any pick, was generated.
+- **Instructions.** Psych-101 contexts store the participant's verbatim instructions.
+- **Card contexts** still hold all 30 draws, because one-step-ahead prediction needs each earlier draw. A rule
+  predicting trial *t* is given only the draws before *t*. This is a documented exception to target-free contexts.
+
+**Effect on predictions.** For samples 02–12, v0.4 gives the same answer as v0.3 on all 148 rule answers.
+Sample 02's program changed only in its group figures, and its prediction is unchanged. Sample 01 is a new triplet
+with a new prediction.

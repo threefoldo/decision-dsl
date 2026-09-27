@@ -4,8 +4,11 @@ Two separate steps, run in this order:
     python prepare_batch.py context    # data/NN-context.json: what a program may see
     python prepare_batch.py outcomes   # data/outcomes.json: hidden answers, only after the programs are frozen
 
-Eligibility, exclusions and the seed are those written in BATCH-02.md before any draw. The context step never
-reads a target's own answer; group information comes from other people. Extraction helpers are shared with
+Eligibility, exclusions and the seed are those written in BATCH-02.md before any draw, with its pre-outcome
+amendment (after the grammar-v0.2 review): odd-one-out triplets need 20 distinct people, groups count each other
+person's first response once, the target's first viewing is the one predicted, and each context stores the
+participant's verbatim instructions. The context step never reads a target's own answer; group information comes
+from other people. Extraction helpers are shared with
 batch 01 (../batch-01/prepare_batch.py).
 """
 import csv
@@ -36,31 +39,40 @@ def draw(items, k):
     return random.Random(SEED).sample(sorted(items), k)
 
 
+def instructions(text):
+    """The instructions a Psych-101 participant was shown: the first paragraph of their record, verbatim."""
+    return text.split('\n\n')[0].strip()
+
+
 def odd_one_out_context():
     seen = {}
     per_person = {}
+    texts = {}
     for d in b1.psych('hebart2023things/exp1.csv'):
-        ts = b1.triplets(d['text'])
+        ts = b1.triplets(d['text'])            # in trial order
         per_person[d['participant']] = ts
+        texts[d['participant']] = d['text']
         for t in ts:
             seen.setdefault(tuple(sorted(t['objects'])), []).append((d['participant'], t))
-    repeated = [k for k, v in seen.items() if len(v) >= 20 and k not in EXCLUDED['triplets']]
+    repeated = [k for k, v in seen.items() if len({p for p, _ in v}) >= 20 and k not in EXCLUDED['triplets']]
     out = {}
     for sample, key in zip(['01', '02'], draw(repeated, 2)):
-        viewers = sorted(seen[key], key=lambda v: v[0])
-        candidates = [p for p, _ in viewers if p not in EXCLUDED['participants']]
+        first = {}                              # each viewer's first viewing of this triplet
+        for p, t in seen[key]:
+            first.setdefault(p, t)
+        candidates = sorted(p for p in first if p not in EXCLUDED['participants'])
         target_id = random.Random(SEED).choice(candidates)
-        target = next(t for p, t in viewers if p == target_id)
-        group = Counter(t['picked'] for p, t in viewers if p != target_id)
-        out[sample] = {'kind': 'odd-one-out', 'participant': target_id,
-                       'trials': [{'objects': target['objects'], 'keys': target['keys']}],
-                       'group': {'description': f'the other {sum(group.values())} people shown the same three objects',
-                                 'picked': dict(group)}}
+        group = Counter(t['picked'] for p, t in first.items() if p != target_id)
+        out[sample] = {'kind': 'odd-one-out', 'participant': target_id, 'instructions': instructions(texts[target_id]),
+                       'trials': [{'objects': first[target_id]['objects'], 'keys': first[target_id]['keys']}],
+                       'group': {'description': f'the other {sum(group.values())} people shown the same three objects '
+                                                '(each person\'s first response)',
+                                 'people': sum(group.values()), 'picked': dict(group)}}
     unique = [p for p, ts in per_person.items()
               if p not in EXCLUDED['participants'] and len(ts) >= 5
               and all(len(seen[tuple(sorted(t['objects']))]) == 1 for t in ts[:5])]
     pid = draw(unique, 1)[0]
-    out['03'] = {'kind': 'odd-one-out', 'participant': pid,
+    out['03'] = {'kind': 'odd-one-out', 'participant': pid, 'instructions': instructions(texts[pid]),
                  'trials': [{'objects': t['objects'], 'keys': t['keys']} for t in per_person[pid][:5]], 'group': None}
     return out
 
@@ -75,7 +87,8 @@ def card_context():
         others = [seq for p, seq in everyone.items() if p != pid and len(seq) >= 30]
         bold = [sum(1 for s in others if s[t][1] >= 70) / len(others) for t in range(20, 30)]
         decks = re.search(r'labeled (\w), (\w), (\w), and (\w)', texts[pid]).groups()
-        out[sample] = {'kind': 'card-decks', 'participant': pid, 'decks': list(decks),
+        out[sample] = {'kind': 'card-decks', 'participant': pid, 'decks': list(decks), 'instructions': instructions(texts[pid]),
+                       'note': 'trials holds all 30 draws; a rule predicting trial t is given only the draws before t',
                        'trials': [{'trial': i + 1, 'deck': k, 'won': w, 'lost': l} for i, (k, w, l) in enumerate(everyone[pid][:30])],
                        'predict': list(range(21, 31)),
                        'group': {'description': f'{len(others)} other players',
@@ -219,7 +232,7 @@ def write_outcomes():
     for sample in ['01', '02', '03']:
         ctx = json.loads((DATA / f'{sample}-context.json').read_text())
         d = next(d for d in b1.psych('hebart2023things/exp1.csv') if d['participant'] == ctx['participant'])
-        mine = b1.triplets(d['text'])
+        mine = b1.triplets(d['text'])          # in trial order, so next() takes the target's first viewing
         out[sample] = [next(t['picked'] for t in mine if sorted(t['objects']) == sorted(c['objects'])) for c in ctx['trials']]
     for sample in ['04', '05']:
         ctx = json.loads((DATA / f'{sample}-context.json').read_text())

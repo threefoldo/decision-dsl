@@ -1,26 +1,27 @@
 {
  "kind": "odd-one-out",
- "participant": "6019",
+ "participant": "6499",
+ "instructions": "You will be presented with triplets of objects, which will be assigned to the keys Z, R, and N.\nIn each trial, please indicate which object you think is the odd one out by pressing the corresponding key.\nIn other words, please choose the object that is the least similar to the other two.",
  "trials": [
   {
    "objects": [
-    "ostrich",
-    "vase",
-    "robe"
+    "snowman",
+    "ottoman",
+    "remote control"
    ],
    "keys": {
-    "J": "ostrich",
-    "H": "vase",
-    "C": "robe"
+    "Z": "snowman",
+    "R": "ottoman",
+    "N": "remote control"
    }
   }
  ],
  "group": {
-  "description": "the other 54 people shown the same three objects",
+  "description": "the other 36 people shown the same three objects (each person's first response)",
+  "people": 36,
   "picked": {
-   "ostrich": 14,
-   "vase": 15,
-   "robe": 25
+   "snowman": 34,
+   "remote control": 2
   }
  }
 }

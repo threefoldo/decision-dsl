@@ -1,7 +1,8 @@
-"""Write the twelve batch-02 programs (grammar search-v0.3) from the sample contexts. Run once, before outcomes.
+"""Write the twelve batch-02 programs (grammar search-v0.4, library everyday-v4) from the sample contexts. Run before outcomes.
 
 Rules, readings and policies are those fixed in design/validation/BATCH-02.md. Object features come from
-programs/concepts-everyday.dsl (hashed before any pick was read). The donation commitment codes below were
+programs/concepts-everyday.dsl and, for the triplet redrawn under the pre-outcome amendment,
+programs/concepts-everyday-amendment.dsl (each hashed before any pick was read). The donation commitment codes below were
 read from the persuadees' own messages, without the donation field, using the scheme in BATCH-02.md.
 """
 import json
@@ -11,7 +12,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 DATA = HERE / 'data'
 OUT = HERE / 'programs'
-CONCEPTS = {m.group(1): m.group(0) for m in re.finditer(r'^\(thing ([\w-]+) .*$', (OUT / 'concepts-everyday.dsl').read_text(), re.M)}
+CONCEPTS = {m.group(1): m.group(0) for f in ('concepts-everyday.dsl', 'concepts-everyday-amendment.dsl')
+            for m in re.finditer(r'^\(thing ([\w-]+) .*$', (OUT / f).read_text(), re.M)}
 
 COMMITMENT = {   # sample -> (code, quoted message it rests on)
     '11': ('firm', "I'm going to donate half .10 - So i Can feed a child for a day"),
@@ -38,7 +40,7 @@ def things(objects):
 def odd(n):
     c = ctx(n)
     objs = [o for t in c['trials'] for o in t['objects']]
-    head = '(decision odd-one-out\n  (uses everyday-v3)\n  (asks "Which object is the least similar to the other two?")\n'
+    head = '(decision odd-one-out\n  (uses everyday-v4)\n  (asks "Which object is the least similar to the other two?")\n'
     if c['group']:
         g = c['group']
         opts = ' '.join(sym(o) for o in c['trials'][0]['objects'])
@@ -54,11 +56,11 @@ def odd(n):
 def cards(n):
     c = ctx(n)
     return f'''(decision card-decks
-  (uses everyday-v3)
+  (uses everyday-v4)
   (asks "Which deck do you draw the next card from?")
   (options {' '.join(c['decks'])})
   (events from "data/{n}-context.json" under trials ordered-by trial choice-in deck)
-  (reads (big-loss t) as (more-than (the lost of t) (times 2 (usual-win (the deck of t)))))
+  (reads big-loss as (more-than-k-times-the-usual-win 2))
   (try stay-after-a-gain-switch-after-a-loss
        prefer-the-best-average-so-far
        avoid-decks-with-a-big-loss
@@ -80,14 +82,14 @@ def vote(n):
         for name, g in c['groups'].items())
     age = p['age'] if p['age'] == 'nan' else int(float(p['age']))
     return f'''(decision presidential-vote
-  (uses everyday-v3)
+  (uses everyday-v4)
   (asks "In 2020, did you vote for Biden, Trump, or someone else?")
   (options biden trump other-candidate)
   (person (age "{age}") (sex "{p['sex']}") (degree "{p['degree']}") (marital "{p['marital']}")
           (children "{p['childs']}") (work "{p['wrkstat']}") (income "{p['income16']}")
           (region "{p['region']}") (religion "{p['relig']}"))
 {groups}
-  (reads (most-people-like-me g) as (both (at-least (the people of g) 30) (more-than (largest share in g) 0.5)))
+  (reads most-people-like-me as (at-least-n-people-and-a-majority 30 0.5))
   (try side-with-the-group)
   (answer-with (most-detailed-group-first reporting conflicts))
   (predict once))
@@ -105,7 +107,7 @@ def satisfaction(n):
     if lately not in ('unknown', None):
         person.append(f'(financial-situation-lately {sym(lately)})')
     return f'''(decision financial-satisfaction
-  (uses everyday-v3)
+  (uses everyday-v4)
   (asks "{c['question']}")
   (options pretty-well-satisfied more-or-less-satisfied not-satisfied-at-all)
   (person {chr(10).join(('          ' if i else '') + x for i, x in enumerate(person))})
@@ -134,7 +136,7 @@ def ipip(n):
         lines.append(f'  (group "{c["group"]["description"]}" (about "{t[h]}") (people {g["n"]}) '
                      + ' '.join(f'(share {k} {s})' for k, s in g['shares'].items() if k in '12345') + ')')
     items = '\n                     '.join(f'"{t[h]}"' for h in c['hidden'])
-    return ('(decision self-description\n  (uses everyday-v3)\n  (asks "How well does each statement describe you?")\n'
+    return ('(decision self-description\n  (uses everyday-v4)\n  (asks "How well does each statement describe you?")\n'
             '  (options on-scale (1 disagree) (2 unlabeled) (3 neutral) (4 unlabeled) (5 agree))\n' + '\n'.join(lines) +
             '\n  (try use-the-related-statement\n       side-with-the-group)\n'
             '  (answer-with (if (applies answers-follow-meanings) use-the-related-statement side-with-the-group))\n'
@@ -150,7 +152,7 @@ def donation(n):
         + ' '.join(f'(share {k} {s})' for k, s in g['shares'].items()) + ')'
         for name, g in c['groups'].items())
     return f'''(decision donation
-  (uses everyday-v3)
+  (uses everyday-v4)
   (asks "{c['question']}")
   (options donate-as-said give-nothing)
   (person (stated-amount {c['stated_amount']})

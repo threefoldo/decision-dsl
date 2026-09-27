@@ -30,6 +30,14 @@ samples and about 50 hidden answers.
 | 9 | IPIP 2018 | Row 183589: Singapore, 104 s on the page | 5 hidden items, one per trait, from the other 45 answers | Same-country respondents | Opposite and same-meaning statements; vague scale |
 | 10 | IPIP 2018 | Row 489223: US, 775 s on the page | as above | as above | as above |
 
+**Correction, after the [grammar-v0.2 review](../search-v2.4/GRAMMAR-v0.2-REVIEW.md).** Rows 1 and 2 count
+responses, not people. Most people saw each triplet twice.
+- Triplet 1: the 61 other responses come from 38 other people. The target, participant 6026, answered twice.
+- Triplet 2: the 67 other responses come from 42 other people. The target, participant 7039, answered twice.
+
+Each person's first response is shown alongside the response counts in the notebooks. The frozen programs still
+use the response counts. Batch 02 counts people.
+
 **Eligibility rules used:**
 - **Odd-one-out consensus triplets:** seen by at least 20 people. There are 1,006 such triplets out of 2,535,606
   distinct triplets; most triplets are seen once.

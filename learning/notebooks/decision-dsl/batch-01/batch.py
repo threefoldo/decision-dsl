@@ -1,8 +1,8 @@
 """Shared Python for the batch-01 notebooks: runs DSL cells in Racket, then shows context, outcome and evaluation.
 
-A cell that starts with `%%dsl NAME` holds only DSL (grammar search-v0.2): a program, or an `(explain NAME
+A cell that starts with `%%dsl NAME` holds only DSL (grammar search-v0.4): a program, or an `(explain NAME
 (observed ...))` search over a program defined in an earlier cell. It runs in Racket
-(lib/representation/search-v0.2/run.rkt), and the result is stored in the Python variable NAME. A program never
+(lib/representation/search-v0.4/run.rkt), and the result is stored in the Python variable NAME. A program never
 sees the outcome; only the explain cell, written after the outcome is shown, names it.
 """
 import json
@@ -13,7 +13,8 @@ from IPython import get_ipython
 from IPython.display import Markdown, display
 
 HERE = Path(__file__).resolve().parent
-RUNNER = HERE.parents[3] / 'lib/representation/search-v0.2/run.rkt'
+RUNNER = HERE.parents[3] / 'lib/representation/search-v0.4/run.rkt'
+AUDIT = HERE.parents[3] / 'design/search-v2.4/grammar-v0.2-review/TRIPLET-SOURCE-AUDIT.json'
 import re
 _programs = {}     # decision name -> text of the latest program cell with that name
 DATA = HERE / 'data'
@@ -43,10 +44,10 @@ def dsl(line, cell):
     result = run_dsl(cell)
     get_ipython().user_ns[name] = result
     if result['mode'] == 'explain':
-        n = len(result['decisions'])
-        explained = sum(bool(d['paths']) for d in result['decisions'])
-        print(f'The search ran (grammar {result["grammar"]}): {explained} of {n} observed '
-              f'answer{"s" if n > 1 else ""} reached by at least one candidate.  Kept as `{name}`.')
+        outcomes = [d['outcome'] for d in result['decisions']]
+        counts = ', '.join(f'{outcomes.count(k)} {k}' for k in ('explained', 'unresolved', 'no path') if k in outcomes)
+        print(f'The search ran (grammar {result["grammar"]}) over {len(outcomes)} observed '
+              f'answer{"s" if len(outcomes) > 1 else ""}: {counts}.  Kept as `{name}`.')
         return
     answers = [d['answer'] for d in result['decisions']]
     shown = [str(a) if a is not None else ('conflict' if d['note'].startswith('conflict') else 'undecided (tie)')
@@ -92,28 +93,49 @@ def table(headers, rows):
 
 # ---------------------------------------------------------------- context
 
+def instructions(sample):
+    """The instructions this participant was shown, verbatim (data/instructions.json, from record_instructions.py)."""
+    return json.loads((DATA / 'instructions.json').read_text())[sample]['instructions']
+
+
+def other_people(sample):
+    """Samples 01-02: the group's responses per person, from the review's audit of the source (design/search-v2.4)."""
+    c = context(sample)
+    episodes = json.loads(AUDIT.read_text())['episodes'][sample]
+    others = sorted((e for e in episodes if e['participant'] != c['participant']), key=lambda e: (e['participant'], e['trial']))
+    first = {}
+    for e in others:
+        first.setdefault(e['participant'], e['picked'])
+    counts = {}
+    for x in first.values():
+        counts[x] = counts.get(x, 0) + 1
+    return len(others), len(first), counts
+
+
 def show_context(sample):
     c = context(sample)
     kind = c['kind']
     if kind == 'odd-one-out':
-        md('**Instructions shown to the participant** (Psych-101, `hebart2023things`):\n\n'
-           '> You will be presented with triplets of objects, which will be assigned to keys. In each trial, please '
-           'indicate which object you think is the odd one out by pressing the corresponding key. In other words, '
-           'please choose the object that is the least similar to the other two.')
+        md('**Instructions shown to the participant** (Psych-101, `hebart2023things`, verbatim):\n\n> '
+           + instructions(sample).replace('\n', ' '))
         table(['trial', 'objects shown'], [[i + 1, ', '.join(t['objects'])] for i, t in enumerate(c['trials'])])
         if c['group']:
             g = c['group']
-            md(f'**What {g["description"]} picked:**')
-            table(['object', 'people who picked it'], sorted(g['picked'].items(), key=lambda kv: -kv[1]))
+            responses, people, first = other_people(sample)
+            md(f'**What other people picked.** The program\'s group counts **{responses} responses**, not {responses} '
+               f'people: they come from **{people} other people**, most of whom saw this triplet twice. (The frozen '
+               f'context calls them "{g["description"]}"; that wording is wrong.)')
+            table(['object', 'responses (as in the program)', 'people, counting each person\'s first response'],
+                  [[o, n, first.get(o, 0)] for o, n in sorted(g['picked'].items(), key=lambda kv: -kv[1])])
         else:
             md('No one else was shown these exact triplets, so there is no group answer to compare with.')
     elif kind == 'card-decks':
-        md(f'**Instructions shown to the participant** (Psych-101, `steingroever2015data`):\n\n'
-           f'> You see in front of you four decks of cards labeled {", ".join(c["decks"])}. You get a loan of 2000$ '
-           'of play money. You have to select one card at a time, from any of the four decks, for 100 trials. After '
-           'turning a card, you win some money, the amount varies with the deck. You sometimes also have to pay a '
-           'penalty, which also varies with the deck. Your goal is to maximize profit on the loan of the play money.')
-        md('**Trials 1–20**, visible to the program (later trials are what it predicts):')
+        md('**Instructions shown to the participant** (Psych-101, `steingroever2015data`, verbatim):\n\n> '
+           + instructions(sample).replace('\n', ' '))
+        md('**Trials 1–20**, visible to the program (later trials are what it predicts). The data file the program '
+           'reads holds all 30 draws, trials 21–30 included; the interpreter gives a rule predicting trial *t* only the '
+           'draws before *t*. This is a documented exception to "context without targets", kept because the frozen '
+           'files were built that way.')
         table(['trial', 'deck', 'won', 'lost', 'net'],
               [[t['trial'], t['deck'], int(t['won']), int(t['lost']), int(t['won'] - t['lost'])] for t in c['trials'][:20]])
         g = c['group']['share_choosing_bold_decks']
@@ -181,7 +203,8 @@ def evaluate(sample, result):
     for d, actual in zip(ds, o):
         ans = d['answer']
         reaching = [r['rule'] for r in d['rules'] if r['answer'] is not None and str(r['answer']) == str(actual)]
-        tie_has_it = ans is None and any('Tie between' in r['why'] and str(actual) in r['why'] for r in d['rules'])
+        tie_has_it = ans is None and any(r['status'].startswith('tie between') and str(actual) in r['status'].split()
+                                         for r in d['rules'])
         conflict_has_it = ans is None and d['note'].startswith('conflict') and str(actual) in d['note']
         verdict = ('match' if ans is not None and str(ans) == str(actual) else
                    'tie that includes it' if tie_has_it else
@@ -231,8 +254,9 @@ def baselines(sample, result):
     elif c['group']:
         g = c['group']['picked']
         top = max(g, key=g.get)
-        md(f'For comparison: {g[top]} of {sum(g.values())} other people picked **{top}**. A random pick is right one '
-           'time in three.')
+        responses, people, first = other_people(sample)
+        md(f'For comparison: {g[top]} of {responses} responses from other people picked **{top}**; counting each of the '
+           f'{people} other people once, {first.get(top, 0)} did. A random pick is right one time in three.')
 
 
 def _score(pred, actual):
@@ -241,18 +265,20 @@ def _score(pred, actual):
 
 
 def show_search(result):
-    """Every candidate the search tried, what it gave, and whether it reaches what actually happened."""
+    """Every candidate the search tried, what it gave, and whether it reaches what actually happened.
+
+    A candidate is either the prediction's rule or an alternative hypothesis: a path found only by an alternative
+    shows the library and evidence can produce the choice, not that the program predicted it."""
     for d in result['decisions']:
         if len(result['decisions']) > 1:
             md(f'**{d["label"]}** · actually: **{d["observed"]}**')
-        rows = [[c['label'], c['answer'] if c['answer'] is not None else '—', c['status'],
+        rows = [[c['label'], c['role'], c['answer'] if c['answer'] is not None else '—', c['status'],
                  'yes' if c['answer'] == d['observed'] else 'no', '; '.join(c['trace']) or '—'] for c in d['candidates']]
-        table(['candidate (search order)', 'gives', 'status', f'reaches {d["observed"]}?', 'what it computed'], rows)
+        table(['candidate (search order)', 'role', 'gives', 'status', f'reaches {d["observed"]}?', 'what it computed'], rows)
         unreached = [o for o in d['options'] if o not in d['reachable']]
         md(f'{d["verdict"]}. Options some candidate reaches: {", ".join(d["reachable"]) or "none"}; '
            f'options no candidate reaches: {", ".join(unreached) or "none"}.')
     if len(result['decisions']) > 1:
-        table(['decision', 'actually', 'verdict'], [[d['label'], d['observed'], 'explained' if d['paths'] else 'no path']
-                                                    for d in result['decisions']])
+        table(['decision', 'actually', 'outcome'], [[d['label'], d['observed'], d['outcome']] for d in result['decisions']])
         md(f'**{sum(bool(d["paths"]) for d in result["decisions"])} of {len(result["decisions"])}** observed answers are '
            'reached by at least one candidate.')

@@ -1,0 +1,27 @@
+{
+ "01": {
+  "experiment": "hebart2023things/exp1.csv",
+  "participant": "6026",
+  "instructions": "You will be presented with triplets of objects, which will be assigned to the keys N, S, and V.\nIn each trial, please indicate which object you think is the odd one out by pressing the corresponding key.\nIn other words, please choose the object that is the least similar to the other two."
+ },
+ "02": {
+  "experiment": "hebart2023things/exp1.csv",
+  "participant": "7039",
+  "instructions": "You will be presented with triplets of objects, which will be assigned to the keys H, V, and C.\nIn each trial, please indicate which object you think is the odd one out by pressing the corresponding key.\nIn other words, please choose the object that is the least similar to the other two."
+ },
+ "03": {
+  "experiment": "hebart2023things/exp1.csv",
+  "participant": "4276",
+  "instructions": "You will be presented with triplets of objects, which will be assigned to the keys R, K, and B.\nIn each trial, please indicate which object you think is the odd one out by pressing the corresponding key.\nIn other words, please choose the object that is the least similar to the other two."
+ },
+ "04": {
+  "experiment": "steingroever2015data/exp1.csv",
+  "participant": "84",
+  "instructions": "You see in front of you four decks of cards labeled B, M, P, and Q.\nYou get a loan of 2000$ of play money.\nYou have to select one card at a time, from any of the four decks, for 100 trials.\nYou select a card from a deck by pressing the corresponding key.\nAfter turning a card, you win some money, the amount varies with the deck.\nYou sometimes also have to pay a penalty, which also varies with the deck.\nYour goal is to maximize profit on the loan of the play money."
+ },
+ "05": {
+  "experiment": "steingroever2015data/exp1.csv",
+  "participant": "362",
+  "instructions": "You see in front of you four decks of cards labeled U, E, G, and M.\nYou get a loan of 2000$ of play money.\nYou have to select one card at a time, from any of the four decks, until you are told to stop.\nYou select a card from a deck by pressing the corresponding key.\nAfter turning a card, you win some money, the amount varies with the deck.\nYou sometimes also have to pay a penalty, which also varies with the deck.\nYour goal is to maximize profit on the loan of the play money."
+ }
+}

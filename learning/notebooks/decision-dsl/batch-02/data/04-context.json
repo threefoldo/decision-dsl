@@ -7,6 +7,8 @@
   "S",
   "Y"
  ],
+ "instructions": "You see in front of you four decks of cards labeled L, P, S, and Y.\nYou get a loan of 2000$ of play money.\nYou have to select one card at a time, from any of the four decks, until you are told to stop.\nYou select a card from a deck by pressing the corresponding key.\nAfter turning a card, you win some money, the amount varies with the deck.\nYou sometimes also have to pay a penalty, which also varies with the deck.\nYour goal is to maximize profit on the loan of the play money.",
+ "note": "trials holds all 30 draws; a rule predicting trial t is given only the draws before t",
  "trials": [
   {
    "trial": 1,

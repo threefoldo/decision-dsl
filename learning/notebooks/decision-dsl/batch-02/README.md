@@ -4,7 +4,10 @@ Twelve samples drawn by [design/validation/BATCH-02.md](../../../../design/valid
 - the batch-01 families again, to test the changes made after batch 01;
 - two donation decisions from PersuasionForGood, where the person stated in their own words what they would do.
 
-Programs use [grammar v0.3](../../../../lib/representation/search-v0.3/GRAMMAR.md) and library `everyday-v3`.
+Programs use [grammar v0.4](../../../../lib/representation/search-v0.4/GRAMMAR.md) and library `everyday-v4`.
+They were first written in grammar v0.3. After Codex's review of v0.2, and before any outcome was read, the batch
+was rebuilt under a pre-outcome amendment, recorded in BATCH-02.md. The first freeze and its programs are kept in
+`programs-v0.3/`.
 
 **Status: frozen before outcomes.** Contexts are drawn, the programs are written and run, and every program,
 context, library and runner file is hashed in `FROZEN-BEFORE-OUTCOMES.sha256`. No outcome has been extracted:
@@ -14,8 +17,8 @@ context, library and runner file is hashed in `FROZEN-BEFORE-OUTCOMES.sha256`. N
 
 | # | Sample | Prediction | Chosen by |
 |---|---|---|---|
-| 01 | Odd one out: ostrich, vase, robe (participant 6019) | ostrich | `odd-on-a-salient-feature` |
-| 02 | Odd one out: bok choy, pinball, fire (participant 6419) | bok choy | `odd-on-a-salient-feature` |
+| 01 | Odd one out: snowman, ottoman, remote control (participant 6499) | remote control | `odd-on-a-salient-feature` (the only powered object). The group, 36 other people, picked snowman 90% |
+| 02 | Odd one out: pinball, bok choy, fire (participant 6206) | bok choy | `odd-on-a-salient-feature` (the only edible object) |
 | 03 | Odd one out: five unique triplets (participant 2827) | cord, strawberry, clove, strawberry, ship | `odd-on-a-salient-feature` |
 | 04 | Card decks, participant 225, trials 21–30 | P P P P Y Y P P P S | `stay-after-a-gain-switch-after-a-loss`, tied at 6 of 10 on replay with `keep-to-the-same-deck`; the order of `try` decides |
 | 05 | Card decks, participant 35, trials 21–30 | Q Q Q Q I I I I I I | `keep-to-the-same-deck` (10 of 10 on replay) |
@@ -38,7 +41,8 @@ context, library and runner file is hashed in `FROZEN-BEFORE-OUTCOMES.sha256`. N
 | File | Role |
 |---|---|
 | `prepare_batch.py` | Draws the samples and writes contexts; later extracts outcomes (shares helpers with batch 01) |
-| `programs/concepts-everyday.dsl` | Object features, hashed in `FEATURES-FIXED-BEFORE-PICKS.sha256` before any pick was read |
+| `programs/concepts-everyday.dsl`, `programs/concepts-everyday-amendment.dsl` | Object features, each hashed in `FEATURES-FIXED-BEFORE-PICKS.sha256` before any pick of its objects was read |
 | `write_programs.py` | Writes the twelve programs from the contexts, including the donation commitment codes and quotes |
-| `programs/NN.dsl` | The frozen programs |
+| `programs/NN.dsl` | The frozen programs (grammar v0.4) |
+| `programs-v0.3/` | The first freeze (grammar v0.3), superseded by the pre-outcome amendment |
 | `data/NN-context.json` | What each program may see |
