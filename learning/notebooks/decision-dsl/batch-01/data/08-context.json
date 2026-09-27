@@ -1,0 +1,79 @@
+{
+ "kind": "gss-satisfaction",
+ "case": "P0010",
+ "profile": {
+  "age": "41",
+  "sex": "male",
+  "educ": "4 years of college",
+  "degree": "bachelor's",
+  "marital": "never married",
+  "childs": "0",
+  "wrkstat": "working full time",
+  "income16": "$75,000 to $89,999",
+  "region": "northeast",
+  "adults": "unknown",
+  "hrs1": "46",
+  "hrs2": "unknown",
+  "joblose": "unknown",
+  "jobfind": "unknown",
+  "finalter": "better",
+  "socfrend": "unknown",
+  "socrel": "unknown",
+  "babies": "0",
+  "preteen": "0",
+  "teens": "0"
+ },
+ "question": "So far as you and your family are concerned, would you say that you are pretty well satisfied with your present financial situation, more or less satisfied, or not satisfied at all?",
+ "options": [
+  "pretty well satisfied",
+  "more or less satisfied",
+  "not satisfied at all"
+ ],
+ "groups": {
+  "same income bracket (2022 and 2024)": {
+   "n": 474,
+   "shares": {
+    "more or less satisfied": 0.515,
+    "not satisfied at all": 0.268,
+    "pretty well satisfied": 0.217
+   }
+  },
+  "everyone (2022 and 2024)": {
+   "n": 6817,
+   "shares": {
+    "more or less satisfied": 0.444,
+    "not satisfied at all": 0.314,
+    "pretty well satisfied": 0.242
+   }
+  }
+ },
+ "income_brackets_in_order": [
+  "under $1,000",
+  "$1,000 to $2,999",
+  "$3,000 to $3,999",
+  "$4,000 to $4,999",
+  "$5,000 to $5,999",
+  "$6,000 to $6,999",
+  "$7,000 to $7,999",
+  "$8,000 to $9,999",
+  "$10,000 to $12,499",
+  "$12,500 to $14,999",
+  "$15,000 to $17,499",
+  "$17,500 to $19,999",
+  "$20,000 to $22,499",
+  "$22,500 to $24,999",
+  "$25,000 to $29,999",
+  "$30,000 to $34,999",
+  "$35,000 to $39,999",
+  "$40,000 to $49,999",
+  "$50,000 to $59,999",
+  "$60,000 to $74,999",
+  "$75,000 to $89,999",
+  "$90,000 to $109,999",
+  "$110,000 to $129,999",
+  "$130,000 to $149,999",
+  "$150,000 to $169,999",
+  "$170,000 or over"
+ ],
+ "median_income_bracket": "$60,000 to $74,999"
+}

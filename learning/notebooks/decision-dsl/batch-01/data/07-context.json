@@ -1,0 +1,59 @@
+{
+ "kind": "gss-vote",
+ "year": "2022",
+ "respondent": "1529",
+ "profile": {
+  "age": "50.0",
+  "sex": "female",
+  "degree": "high school",
+  "marital": "never married",
+  "childs": "1.0",
+  "wrkstat": "working full time",
+  "income16": "$50,000 to $59,999",
+  "region": "south",
+  "relig": "protestant"
+ },
+ "question": "In 2020, you said you voted for [Biden], [Trump], or someone else?",
+ "options": [
+  "biden",
+  "trump",
+  "other candidate"
+ ],
+ "groups": {
+  "same region and income": {
+   "n": 67,
+   "shares": {
+    "biden": 0.537,
+    "trump": 0.448,
+    "other candidate": 0.015
+   }
+  },
+  "same region and religion": {
+   "n": 485,
+   "shares": {
+    "trump": 0.538,
+    "biden": 0.425,
+    "other candidate": 0.027,
+    "didn't vote for president": 0.01
+   }
+  },
+  "same region": {
+   "n": 908,
+   "shares": {
+    "biden": 0.554,
+    "trump": 0.419,
+    "other candidate": 0.021,
+    "didn't vote for president": 0.007
+   }
+  },
+  "all voters surveyed that year": {
+   "n": 2395,
+   "shares": {
+    "biden": 0.592,
+    "trump": 0.368,
+    "other candidate": 0.034,
+    "didn't vote for president": 0.006
+   }
+  }
+ }
+}

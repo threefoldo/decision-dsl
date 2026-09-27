@@ -1,0 +1,189 @@
+{
+ "kind": "ipip",
+ "row": 489223,
+ "country": "US",
+ "seconds_on_page": 775,
+ "scale": {
+  "1": "Disagree",
+  "2": "(no label)",
+  "3": "Neutral",
+  "4": "(no label)",
+  "5": "Agree"
+ },
+ "statements": {
+  "EXT1": "I am the life of the party.",
+  "EXT2": "I don't talk a lot.",
+  "EXT3": "I feel comfortable around people.",
+  "EXT4": "I keep in the background.",
+  "EXT5": "I start conversations.",
+  "EXT6": "I have little to say.",
+  "EXT7": "I talk to a lot of different people at parties.",
+  "EXT8": "I don't like to draw attention to myself.",
+  "EXT9": "I don't mind being the center of attention.",
+  "EXT10": "I am quiet around strangers.",
+  "EST1": "I get stressed out easily.",
+  "EST2": "I am relaxed most of the time.",
+  "EST3": "I worry about things.",
+  "EST4": "I seldom feel blue.",
+  "EST5": "I am easily disturbed.",
+  "EST6": "I get upset easily.",
+  "EST7": "I change my mood a lot.",
+  "EST8": "I have frequent mood swings.",
+  "EST9": "I get irritated easily.",
+  "EST10": "I often feel blue.",
+  "AGR1": "I feel little concern for others.",
+  "AGR2": "I am interested in people.",
+  "AGR3": "I insult people.",
+  "AGR4": "I sympathize with others' feelings.",
+  "AGR5": "I am not interested in other people's problems.",
+  "AGR6": "I have a soft heart.",
+  "AGR7": "I am not really interested in others.",
+  "AGR8": "I take time out for others.",
+  "AGR9": "I feel others' emotions.",
+  "AGR10": "I make people feel at ease.",
+  "CSN1": "I am always prepared.",
+  "CSN2": "I leave my belongings around.",
+  "CSN3": "I pay attention to details.",
+  "CSN4": "I make a mess of things.",
+  "CSN5": "I get chores done right away.",
+  "CSN6": "I often forget to put things back in their proper place.",
+  "CSN7": "I like order.",
+  "CSN8": "I shirk my duties.",
+  "CSN9": "I follow a schedule.",
+  "CSN10": "I am exacting in my work.",
+  "OPN1": "I have a rich vocabulary.",
+  "OPN2": "I have difficulty understanding abstract ideas.",
+  "OPN3": "I have a vivid imagination.",
+  "OPN4": "I am not interested in abstract ideas.",
+  "OPN5": "I have excellent ideas.",
+  "OPN6": "I do not have a good imagination.",
+  "OPN7": "I am quick to understand things.",
+  "OPN8": "I use difficult words.",
+  "OPN9": "I spend time reflecting on things.",
+  "OPN10": "I am full of ideas."
+ },
+ "visible_answers": {
+  "EXT1": 4,
+  "EXT2": 1,
+  "EXT3": 4,
+  "EXT4": 4,
+  "EXT5": 4,
+  "EXT6": 2,
+  "EXT7": 4,
+  "EXT8": 2,
+  "EXT10": 5,
+  "EST1": 5,
+  "EST2": 3,
+  "EST3": 2,
+  "EST4": 1,
+  "EST5": 2,
+  "EST6": 2,
+  "EST7": 3,
+  "EST8": 1,
+  "EST9": 2,
+  "AGR1": 1,
+  "AGR2": 4,
+  "AGR3": 1,
+  "AGR4": 5,
+  "AGR5": 1,
+  "AGR6": 5,
+  "AGR8": 5,
+  "AGR9": 5,
+  "AGR10": 5,
+  "CSN1": 4,
+  "CSN2": 1,
+  "CSN3": 5,
+  "CSN4": 1,
+  "CSN5": 4,
+  "CSN7": 5,
+  "CSN8": 1,
+  "CSN9": 5,
+  "CSN10": 5,
+  "OPN1": 5,
+  "OPN2": 3,
+  "OPN3": 5,
+  "OPN4": 3,
+  "OPN5": 4,
+  "OPN7": 4,
+  "OPN8": 3,
+  "OPN9": 5,
+  "OPN10": 5
+ },
+ "hidden": {
+  "EXT9": {
+   "partner": "EXT8",
+   "relation": "opposite"
+  },
+  "EST10": {
+   "partner": "EST4",
+   "relation": "opposite"
+  },
+  "AGR7": {
+   "partner": "AGR2",
+   "relation": "opposite"
+  },
+  "CSN6": {
+   "partner": "CSN2",
+   "relation": "same meaning"
+  },
+  "OPN6": {
+   "partner": "OPN3",
+   "relation": "opposite"
+  }
+ },
+ "group": {
+  "description": "respondents from US with one record per IP address",
+  "by_statement": {
+   "EXT9": {
+    "n": 343533,
+    "shares": {
+     "1": 0.183,
+     "2": 0.229,
+     "3": 0.207,
+     "4": 0.238,
+     "5": 0.142
+    }
+   },
+   "EST10": {
+    "n": 343598,
+    "shares": {
+     "1": 0.212,
+     "2": 0.263,
+     "3": 0.196,
+     "4": 0.208,
+     "5": 0.122
+    }
+   },
+   "AGR7": {
+    "n": 343728,
+    "shares": {
+     "1": 0.323,
+     "2": 0.375,
+     "3": 0.167,
+     "4": 0.101,
+     "5": 0.034
+    }
+   },
+   "CSN6": {
+    "n": 343667,
+    "shares": {
+     "1": 0.231,
+     "2": 0.248,
+     "3": 0.155,
+     "4": 0.21,
+     "5": 0.156
+    }
+   },
+   "OPN6": {
+    "n": 343152,
+    "shares": {
+     "1": 0.477,
+     "2": 0.308,
+     "3": 0.11,
+     "4": 0.071,
+     "5": 0.034
+    }
+   }
+  }
+ }
+}

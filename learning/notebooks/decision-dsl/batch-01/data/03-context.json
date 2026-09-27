@@ -1,0 +1,67 @@
+{
+ "kind": "odd-one-out",
+ "participant": "4276",
+ "trials": [
+  {
+   "objects": [
+    "railing",
+    "croissant",
+    "hourglass"
+   ],
+   "keys": {
+    "R": "railing",
+    "K": "croissant",
+    "B": "hourglass"
+   }
+  },
+  {
+   "objects": [
+    "gavel",
+    "flashlight",
+    "crossbow"
+   ],
+   "keys": {
+    "R": "gavel",
+    "K": "flashlight",
+    "B": "crossbow"
+   }
+  },
+  {
+   "objects": [
+    "barbed wire",
+    "headset",
+    "duster"
+   ],
+   "keys": {
+    "R": "barbed wire",
+    "K": "headset",
+    "B": "duster"
+   }
+  },
+  {
+   "objects": [
+    "stamp",
+    "headset",
+    "airboat"
+   ],
+   "keys": {
+    "R": "stamp",
+    "K": "headset",
+    "B": "airboat"
+   }
+  },
+  {
+   "objects": [
+    "highlighter",
+    "avocado",
+    "hopscotch"
+   ],
+   "keys": {
+    "R": "highlighter",
+    "K": "avocado",
+    "B": "hopscotch"
+   }
+  }
+ ],
+ "group": null
+}

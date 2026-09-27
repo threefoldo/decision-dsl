@@ -1,0 +1,25 @@
+{
+ "kind": "odd-one-out",
+ "participant": "6026",
+ "trials": [
+  {
+   "objects": [
+    "squirrel",
+    "mulch",
+    "calculator"
+   ],
+   "keys": {
+    "N": "squirrel",
+    "S": "mulch",
+    "V": "calculator"
+   }
+  }
+ ],
+ "group": {
+  "description": "the other 61 people shown the same three objects",
+  "picked": {
+   "calculator": 53,
+   "squirrel": 8
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "kind": "odd-one-out",
+ "participant": "7039",
+ "trials": [
+  {
+   "objects": [
+    "possum",
+    "stamp",
+    "sweeper"
+   ],
+   "keys": {
+    "H": "possum",
+    "V": "stamp",
+    "C": "sweeper"
+   }
+  }
+ ],
+ "group": {
+  "description": "the other 67 people shown the same three objects",
+  "picked": {
+   "possum": 53,
+   "sweeper": 6,
+   "stamp": 8
+  }
+ }
+}
