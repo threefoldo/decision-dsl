@@ -1,0 +1,77 @@
+experiment,records,response_markers,minimum_markers_per_record,maximum_markers_per_record,first_source_line,task_family,screening_role,limitation
+badham2017deficits/exp1.csv,85,29776,256,384,1,category learning,targeted,Feedback and classification are observable; inferred category rules must come from a declared finite family.
+bahrami2020four/exp.csv,869,125952,14,150,86,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+collsiöö2023MCPL/exp1.csv,70,19600,280,280,955,multi-cue quantity judgment,controls,Input labels and feedback support mapping checks; estimation task is not v2.4 meaning search.
+collsiöö2023MCPL/exp2.csv,74,20720,280,280,1025,multi-cue quantity judgment,controls,Input labels and feedback support mapping checks; estimation task is not v2.4 meaning search.
+collsiöö2023MCPL/exp3.csv,88,12144,138,138,1099,multi-cue quantity judgment,controls,Input labels and feedback support mapping checks; estimation task is not v2.4 meaning search.
+cox2017information/exp1.csv,424,109201,106,316,1187,memory/recall,controls,"Useful for temporal state and response representation, not primary vague-decision verification."
+enkavi2019adaptivenback/exp1.csv,470,200821,157,491,1611,memory/recall,controls,"Useful for temporal state and response representation, not primary vague-decision verification."
+enkavi2019digitspan/exp1.csv,472,97012,135,293,2081,memory/recall,controls,"Useful for temporal state and response representation, not primary vague-decision verification."
+enkavi2019gonogo/exp1.csv,463,150517,137,342,2553,response/inhibition,controls,Response rules and errors are observable; not a source of rich decision meanings.
+enkavi2019recentprobes/exp1.csv,471,34714,9,76,3016,memory/recall,controls,"Useful for temporal state and response representation, not primary vague-decision verification."
+feng2021dynamics/exp1.csv,26,29120,1120,1120,3487,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+flesch2018comparing/exp1.csv,320,192000,600,600,3513,category learning,targeted,Feedback and classification are observable; inferred category rules must come from a declared finite family.
+frey2017cct/exp1.csv,1368,613299,116,732,3833,risk and monetary choice,controls,Numerical choice/control data; avoid treating a correct calculation or outcome match as an explained vague decision.
+frey2017risk/exp1.csv,1331,1496974,90,1921,5201,risk and monetary choice,controls,Numerical choice/control data; avoid treating a correct calculation or outcome match as an explained vague decision.
+garcia2023experiential/exp1.csv,87,18792,216,216,6532,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+garcia2023experiential/exp2.csv,87,18792,216,216,6619,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+garcia2023experiential/exp3.csv,86,18576,216,216,6706,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+garcia2023experiential/exp4.csv,86,14448,168,168,6792,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+gershman2018deconstructing/exp1.csv,40,8000,200,200,6878,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+gershman2018deconstructing/exp2.csv,40,8000,200,200,6918,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+gershman2020reward/exp1.csv,74,40539,441,735,6958,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+hebart2023things/exp1.csv,11122,2611240,20,2000,7032,concept similarity,targeted,Object meanings/features must come from an admitted library; names and selected keys alone do not reveal similarity rules.
+hilbig2014generalized/exp1.csv,73,7008,96,96,18154,multi-cue inference,targeted,Known cue meanings and validity order constrain competing rules; human rule use is not recorded.
+jansen2021dunningkruger/exp1.csv,3192,89376,28,28,18227,confidence and performance judgments,conditional,Separate self-assessment from task correctness; no reported personal reasoning.
+kool2016when/exp1.csv,179,21450,14,125,21600,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+kool2016when/exp2.csv,188,45591,58,250,21779,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+kool2017cost/exp1.csv,93,18175,153,200,21419,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+kool2017cost/exp2.csv,88,34686,350,400,21512,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+krueger2022identifying/exp1.csv,1755,499728,66,1000,21967,risk and monetary choice,controls,Numerical choice/control data; avoid treating a correct calculation or outcome match as an explained vague decision.
+kumar2023disentangling/exp1.csv,707,321738,195,1048,23722,sequential exploration/planning,controls,State transitions and actions can be replayed; concept/rule explanation and stopping motives are not observed.
+lefebvre2017behavioural/exp1.csv,44,4224,96,96,24429,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+lefebvre2017behavioural/exp2.csv,33,3168,96,96,24473,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+levering2020revisiting/exp1.csv,126,20916,166,166,24506,category learning,targeted,Feedback and classification are observable; inferred category rules must come from a declared finite family.
+levering2020revisiting/exp2.csv,102,16932,166,166,24632,category learning,targeted,Feedback and classification are observable; inferred category rules must come from a declared finite family.
+ludwig2023human/exp0.csv,59,21150,330,360,24734,specified numerical composition,controls,Explicit vectors/formula make this a numerical control rather than the core DSL target.
+ludwig2023human/exp1.csv,19,6840,360,360,24793,specified numerical composition,controls,Explicit vectors/formula make this a numerical control rather than the core DSL target.
+ludwig2023human/exp2.csv,18,6452,332,360,24812,specified numerical composition,controls,Explicit vectors/formula make this a numerical control rather than the core DSL target.
+peterson2021using/exp1.csv,13735,1097375,5,100,24830,risk and monetary choice,controls,Numerical choice/control data; avoid treating a correct calculation or outcome match as an explained vague decision.
+plonsky2018when/exp1.csv,216,162000,750,750,38565,risk and monetary choice,controls,Numerical choice/control data; avoid treating a correct calculation or outcome match as an explained vague decision.
+popov2023intent/exp1.csv,43,5931,112,177,38781,memory/recall,controls,"Useful for temporal state and response representation, not primary vague-decision verification."
+popov2023intent/exp2.csv,42,5852,118,192,38824,memory/recall,controls,"Useful for temporal state and response representation, not primary vague-decision verification."
+popov2023intent/exp3.csv,47,6866,119,196,38866,memory/recall,controls,"Useful for temporal state and response representation, not primary vague-decision verification."
+ruggeri2022globalizability/exp1.csv,11937,142236,10,13,38913,risk and monetary choice,controls,Numerical choice/control data; avoid treating a correct calculation or outcome match as an explained vague decision.
+sadeghiyeh2020temporal/exp1.csv,78,25336,135,565,50850,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+schulz2020finding/exp1.csv,110,33000,300,300,50928,sequential exploration/planning,controls,State transitions and actions can be replayed; concept/rule explanation and stopping motives are not observed.
+schulz2020finding/exp2.csv,72,21600,300,300,51038,sequential exploration/planning,controls,State transitions and actions can be replayed; concept/rule explanation and stopping motives are not observed.
+schulz2020finding/exp3.csv,112,33600,300,300,51110,sequential exploration/planning,controls,State transitions and actions can be replayed; concept/rule explanation and stopping motives are not observed.
+schulz2020finding/exp4.csv,99,29700,300,300,51222,sequential exploration/planning,controls,State transitions and actions can be replayed; concept/rule explanation and stopping motives are not observed.
+schulz2020finding/exp5.csv,141,42300,300,300,51321,sequential exploration/planning,controls,State transitions and actions can be replayed; concept/rule explanation and stopping motives are not observed.
+somerville2017charting/exp1.csv,78,43680,560,560,51462,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+speekenbrink2008learning/exp1.csv,23,4600,200,200,51540,category learning,targeted,Feedback and classification are observable; inferred category rules must come from a declared finite family.
+steingroever2015data/exp1.csv,410,41000,100,100,51563,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+steingroever2015data/exp2.csv,13,1235,95,95,51973,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+steingroever2015data/exp3.csv,88,13200,150,150,51986,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+tomov2020discovery/exp2.csv,219,78982,250,781,52074,sequential exploration/planning,controls,State transitions and actions can be replayed; concept/rule explanation and stopping motives are not observed.
+tomov2020discovery/exp4.csv,67,18881,266,408,52293,sequential exploration/planning,controls,State transitions and actions can be replayed; concept/rule explanation and stopping motives are not observed.
+tomov2020discovery/exp5.csv,346,76410,60,328,52360,sequential exploration/planning,controls,State transitions and actions can be replayed; concept/rule explanation and stopping motives are not observed.
+tomov2020discovery/exp7.csv,157,53650,228,565,52706,sequential exploration/planning,controls,State transitions and actions can be replayed; concept/rule explanation and stopping motives are not observed.
+tomov2021multitask/exp1.csv,196,39592,202,202,52863,sequential exploration/planning,controls,State transitions and actions can be replayed; concept/rule explanation and stopping motives are not observed.
+tomov2021multitask/exp3.csv,184,37168,202,202,53059,sequential exploration/planning,controls,State transitions and actions can be replayed; concept/rule explanation and stopping motives are not observed.
+waltz2020differential/exp1.csv,36,15290,415,425,53243,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+wilson2014humans/exp1.csv,27,30240,1120,1120,53279,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+wilson2014humans/exp2.csv,7,3920,560,560,53306,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+wilson2014humans/exp3.csv,68,38075,282,799,53313,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+wilson2014humans/exp4.csv,80,44800,560,560,53381,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+wilson2014humans/exp5.csv,39,21840,560,560,53461,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+wise2019acomputational/exp1.csv,57,18240,320,320,53500,probability learning,controls,Belief reports and later feedback have distinct times; no decision-rule ground truth.
+wu2018generalisation/exp1.csv,78,9360,120,120,53557,sequential exploration/planning,controls,State transitions and actions can be replayed; concept/rule explanation and stopping motives are not observed.
+wu2023chunking/exp1.csv,132,132000,1000,1000,53635,response/inhibition,controls,Response rules and errors are observable; not a source of rich decision meanings.
+wu2023chunking/exp2.csv,106,106000,1000,1000,53767,response/inhibition,controls,Response rules and errors are observable; not a source of rich decision meanings.
+wulff2018description/exp1.csv,1981,28153,1,69,53873,risk and monetary choice,controls,Numerical choice/control data; avoid treating a correct calculation or outcome match as an explained vague decision.
+wulff2018sampling/exp1.csv,3942,1015249,3,2917,55854,information acquisition and stopping,targeted,"Sampling actions, stop and choice are visible; monetary comparison is secondary to information-search representation."
+xiong2023neural/exp1.csv,30,141000,1800,4800,59796,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.
+zhu2020bayesian/exp1.csv,55,6600,120,120,59826,semantic probability judgments,conditional,Queries distinguish related concepts and logical relations; participant estimates are not normative probabilities.
+zhu2020bayesian/exp2.csv,73,13140,180,180,59881,semantic probability judgments,conditional,Queries distinguish related concepts and logical relations; participant estimates are not normative probabilities.
+zorowitz2023data/exp1.csv,139,55878,402,402,59954,reward learning/exploration,controls,Trial history and responses constrain models; inferred update and choice rules are not observed reasoning.

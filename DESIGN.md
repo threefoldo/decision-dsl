@@ -1,6 +1,20 @@
-# Decision DSL design: from a selection to a reasoning program
+# Decision DSL design
 
-**Active guidance under [Foundation v2.2](FOUNDATION-v2.2.md), September 25, 2026.**
+**Current proposal:** [A first design for reasoning by search](design/search-v2.4/PROPOSAL.md),
+design draft 0.2 under [Foundation v2.4](FOUNDATION-v2.4.md), September 26, 2026.
+It specifies the goal, problem space, permitted hypotheses and acceptable explanations.
+The [first-step dataset contract](design/search-v2.4/DATASET-CONTRACT.md) requires executable
+programs on real narrative, dialogue, behavioral and survey cases in the initial milestone.
+It includes the existing batch 01 sources and the five recommended sources from the local review.
+The [sample review](design/search-v2.4/NOTEBOOK-REVIEW.md) records its basis in the three search
+notebooks and earlier designs. Implementation and grammar work are deferred.
+
+## Retained v2.2 design
+
+The account below is historical context for the current proposal. Its experiment priorities,
+including mandatory held-out prediction, are not the acceptance contract of the v2.4 draft.
+
+**Historical guidance under [Foundation v2.2](FOUNDATION-v2.2.md), September 25, 2026.**
 The implementation remains [DSL v0.2](lib/representation/decision-v0.2/GRAMMAR.md).
 This design introduces no new syntax and claims no completed reconstruction experiment.
 
