@@ -1,8 +1,8 @@
-; The cheap-car illustration from the search-v2.4 notebooks (Foundation v2.4, §4), in grammar v0.2.
+; The cheap-car illustration from the search-v2.4 notebooks (Foundation v2.4, §4), in grammar v0.3.
 ; Figures are illustrative. "Cheap" has three readings, most specific first: her own budget, her group's
 ; typical price, the population's typical price. The search tries them in that order.
 (decision cheap-car
-  (uses everyday-v2)
+  (uses everyday-v3)
   (asks "Which car does Maya buy? She said: I need a cheap car to get to work. We have two kids.")
   (options suv minivan compact sedan)
   (person (household-size 4) (commute daily) (income-bracket "50-60k"))
