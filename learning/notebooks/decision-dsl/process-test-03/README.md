@@ -136,3 +136,6 @@ instructions; they are kept in `data/claude/superseded-v1/`, with those instruct
   this. Now each person gets 0–3 what-ifs, only those the functions already settle. No function or relation may be
   added or changed to make one possible. The number of settled what-ifs per program is reported. The 96 are kept
   in `data/claude/superseded-v3-wave2/`, are not scored, and are regenerated.
+- **Classification by Claude:** `classify_claude.py` gives the same what-if disagreement cases and causes as
+  `classify.py` to Claude subagents, 25 cases per batch, because the API credit ran out. It writes the same
+  `data/disagreements.jsonl`. Subagents see only the case text and never an outcome.

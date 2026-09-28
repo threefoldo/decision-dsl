@@ -7,7 +7,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 T = 'learning/notebooks/decision-dsl/process-test-03/'
 FILES = [T + f for f in ('README.md', 'prepare.py', 'library.py', 'generate.py', 'execute.py', 'classify.py', 'freeze.py',
-                         'evaluate.py', 'collect.py', 'instructions.py', 'batches.py', 'data/inputs.jsonl', 'data/claude/INSTRUCTIONS.md',
+                         'evaluate.py', 'collect.py', 'instructions.py', 'batches.py', 'classify_claude.py', 'data/inputs.jsonl', 'data/claude/INSTRUCTIONS.md',
                          'data/api-partial-programs-run1.jsonl', 'data/api-partial-programs-run2.jsonl', 'data/subsets.json', 'data/library-reply.txt',
                          'data/vocabulary.json', 'data/programs-check.jsonl', 'data/programs-run1.jsonl',
                          'data/programs-run2.jsonl', 'data/execution.jsonl', 'data/run2-predictions.json',
