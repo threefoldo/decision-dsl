@@ -1,0 +1,13 @@
+2026-09-27T21:38:30-04:00
+1f0418b019e3487367b87a07da0ca9edaa0bd261d90b060e5062892ebcc86822  design/process-v0.1/DESIGN.md
+f5a5e263df9ad81b695a35d6eeca44cf81cf869433f809cd3ca94e2f08c64c34  lib/representation/search-v0.4/library/everyday-v5.dsl
+d818a23579f28d701461862feae2d04b53cacd6839833ba39db56e7d2ceda45f  lib/representation/search-v0.4/search.rkt
+b84340e47d6258ce05465d3f0fbb8cbc29ff1f5855eafd2349cd2a673cf474f8  lib/representation/search-v0.4/run.rkt
+f52d04d07cf7d74abb8151730398e2fce317cf7cda1ce63b23f7ffd9c9ee34e8  learning/notebooks/decision-dsl/process-test-01/prepare.py
+88583864404af6a4b631b97a5be0c48a4a0f863d22428111b7ab2c683d781dac  learning/notebooks/decision-dsl/process-test-01/read.py
+662289e0ea43eb4cb418d96bf56c6370a8603624c6b2d5259c1a9f240fd300d9  learning/notebooks/decision-dsl/process-test-01/write_programs.py
+0f29021198528dff1519740eaa3c9ed4f1f5438025bad909c740610317c32e97  learning/notebooks/decision-dsl/process-test-01/data/inputs.jsonl
+5408261a89fdee0eb95f6fbd7e944ac1ba9405ac123182133e4852d973b1a93b  learning/notebooks/decision-dsl/process-test-01/data/readings.jsonl
+d9f7f38d310c1cf077b77ca9b52a123173ad48a6835272917fe46eb9d478657e  learning/notebooks/decision-dsl/process-test-01/data/readings-check.jsonl
+4dab8e9b4b7eb88bb86ccfac85bf287a724deb0e7505f384656794986e0725b3  learning/notebooks/decision-dsl/process-test-01/data/predictions.json
+60636482f4b985a3d00110f2152cedb4136f55897f896171788463505acae158  programs/*/*.dsl (hash of the list of 392 program hashes)
