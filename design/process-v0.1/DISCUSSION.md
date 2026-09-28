@@ -101,13 +101,22 @@ identification, active learning, experimental design and program synthesis.
 ## 4. What-if hypotheses verify the representation (Norman, 2026-09-27)
 
 The LLM generates the DSL program, and it also generates **what-if hypotheses**: statements of what its account
-predicts if a fact were different. The DSL is responsible for representation and execution. So the what-ifs are a
-test of the DSL: does the program, run under each change, do what the LLM's account says it should?
+predicts if a fact were different. The **DSL grammar only describes a decision, and the runtime only executes it**.
+What-if is outside the grammar's scope; the LLM (or Claude) does it:
+1. take the program;
+2. change one fact, for example `(money-worry yes)` to `(money-worry no)`;
+3. state what its account expects;
+4. ask the runtime to execute the changed program;
+5. compare.
+
+The same division holds for finding x\*. The LLM varies the inputs, the runtime runs P1–P3 on each, and the LLM looks
+for where their answers differ. Because the DSL is responsible for representation and execution, these hypotheses
+also verify the DSL.
 
 **Example: persuadee 4365.** The LLM's account: a firm but uninformed promise, an open money worry and a deferred
 action lead to giving nothing.
 
-| What-if, in the LLM's words | LLM expects | Program gives | |
+| What-if, stated by the LLM | LLM expects | Runtime executes the changed program | |
 |---|---|---|---|
 | as observed | give nothing | give nothing | ✓ |
 | no money worry | donate | donate | ✓ |
@@ -116,28 +125,31 @@ action lead to giving nothing.
 
 A disagreement has one of three causes:
 1. **translation error:** the program was written wrong;
-2. **expressiveness gap:** the DSL lacks a form the account needs. This is a finding about the grammar;
+2. **expressiveness gap:** the DSL could not describe what the account needs. This is a finding about the grammar;
 3. **ambiguous account:** the prose admits more than one program.
 
-This separates two checks that the earlier sections ran together:
+This separates two checks:
 
 | Check | Question | Needs the person's outcome? |
 |---|---|---|
-| **representation** (what-ifs) | does the program behave as the account says it should? | no |
-| **evidence** (prediction, probes) | does the account match what the person did? | yes |
+| **representation** (what-ifs) | does the executed program behave as the account says it should? | no |
+| **evidence** (prediction, discriminating inputs) | does the account match what the person did? | yes |
 
-It also settles section 1's note that changing a variable inside the program "tests only the program". For the
-representation check, testing the program is exactly the point. It is evidence about the DSL, not about the person.
+It also settles section 1's note that changing a fact and re-running "tests only the program". For the
+representation check, testing the program is exactly the point: it is evidence about the DSL, not about the person.
 
 **Conditions:**
-- **Independent what-ifs.** They must not be read off an execution. The LLM writes the account and its what-ifs in
-  plain words first. It then translates the account into DSL in a separate step, without running it. If the LLM ran
-  the program first, agreement would be guaranteed and would show nothing.
-- **Checked in the language.** What-ifs can be DSL forms, such as `(what-if (set money-worry no) (expect
-  donate-as-said))`, executed by the runtime, so no Python judgment sits between the account and the verdict. This,
-  and per-person hypothesis rules marked as hypotheses, are grammar additions for the next version.
-- **Measurable at scale.** The representation check needs no outcomes, so it can run on every conversation. Its
-  disagreement rate, broken down by cause, measures how well the DSL represents LLM-written accounts.
+- **Expectations come first.** The LLM states what it expects under each what-if before the changed program is
+  executed, so agreement is not guaranteed.
+- **No grammar construct for what-if, intervention or comparison.** A changed program is just another program
+  describing a decision; the runtime executes it like any other.
+- **Measurable at scale.** The representation check needs no outcomes, so it can run on every conversation.
+
+**Consequence for the grammar.** If a program is the LLM's description of *this* decision, it must be able to
+contain the process steps the LLM proposes: in the pasted example, `(compare …)`, `(activate …)`, `(choose …)`.
+Grammar v0.4 forbids this ("programs may not invent rules; only library rules"). That restriction came from the
+earlier framing, in which programs combined a fixed library. Under this architecture it would have to be revised.
+This is recorded here, and not yet decided.
 
 ## Where this needs care, from what we have
 
