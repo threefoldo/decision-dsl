@@ -31,7 +31,9 @@ program cannot write a rule or a reading. For each function, including `resolved
   the fact but favouring the other option is not an implementation of this function. It belongs to another
   function or to a gap. A rule may also read facts set by other functions; list it under the function whose
   favoured answer it gives. A function with `favours: null`, or a `resolved` one, needs no rule.
-- `gaps`: where the function cannot be carried faithfully. `field` names the fact the gap concerns (or `null`).
+- `gaps`: where the function cannot be carried faithfully. `field` names the fact the gap concerns. A
+  `vocabulary` gap always names one. `null` is only for a `rule` or `grammar` gap about no single fact, such as a
+  missing relation between two functions.
   `kind` is one of:
   - `vocabulary`: no field, or no allowed value, says what the evidence says;
   - `rule`: the facts can be recorded, but no rule turns them into what the function favours, or no rule
@@ -40,6 +42,11 @@ program cannot write a rule or a reading. For each function, including `resolved
     finding about the DSL. Name what is missing.
 
   A `resolved` function normally gets no facts, no rules and no gaps.
+
+**A fact describes the person's state at the moment of decision**, which for a conversation is usually its end.
+An earlier state the person withdrew (a doubt answered, a refusal reversed) stays in the evidence as an `order`
+item of kind `reversal`, and its function is `resolved`. The field takes the later value, with no gap when that
+value fits.
 
 **Never close a gap by bending a fact.** If "whole payment" is not `specific` under the vocabulary's definition,
 record `unstated` and a `vocabulary` gap. Do not record `specific` because the rule would then fire the way the
@@ -57,7 +64,8 @@ value the evidence supports, usually an absence value, in a separate list `unass
 
 Write the what-ifs from the **functions**, before writing the program. For each: pick a function, change one fact
 it set to another allowed value, and state the choice the functional account expects. A function may be used by
-more than one what-if.
+more than one what-if. Choose what-ifs whose expected choice the functions settle, and never one that rests on a
+relation marked "not settled".
 
 ```json
 {"function": "F2", "field": "money-worry", "value": "absent", "expect": "donate"}

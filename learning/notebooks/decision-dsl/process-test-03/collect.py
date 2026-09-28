@@ -86,6 +86,8 @@ def provenance(r, turns, facts):
         for gap in i.get('gaps', []):
             if gap.get('kind') not in GAPS:
                 p.append(f'{i.get("function")}: gap kind {gap.get("kind")} not allowed')
+            if gap.get('kind') == 'vocabulary' and gap.get('field') is None:
+                p.append(f'{i.get("function")}: vocabulary gap names no field')
             if gap.get('field') not in set(g.ALLOWED) | {None}:
                 p.append(f'{i.get("function")}: gap field {gap.get("field")} not in the vocabulary')
     for x in r.get('unassigned_facts', []):

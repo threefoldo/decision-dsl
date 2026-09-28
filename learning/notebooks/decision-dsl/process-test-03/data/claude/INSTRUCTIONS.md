@@ -51,6 +51,13 @@ is overridden by, enables, or not settled", "evidence": ["E4", "E5"], "status": 
 
 ## Step 4. Computational interpretation: "interpretation" and "unassigned_facts"
 
+A fact describes the persuadee's position AT THE END of the conversation, since the decision is made after it.
+An earlier state they withdrew (a doubt answered, a refusal reversed, a deferral dropped) stays in the evidence as an
+"order" item of kind "reversal", and its function is "resolved". The field takes the end-of-conversation value,
+and needs no gap when that value fits. "stated-amount" is "specific" when the persuadee commits to a concrete dollar
+or cent amount, including by explicitly agreeing to an amount the persuader named ("yes, $0.20 is fine"); a share
+without a number ("half", "my whole payment") is "unstated", with a vocabulary gap.
+
 Only now read the library and vocabulary below. The program cannot write rules. A computational operation here is
 a fact with an allowed value, plus a library rule that reads it. For EVERY function, including resolved ones:
 
@@ -63,7 +70,8 @@ a fact with an allowed value, plus a library rule that reads it. For EVERY funct
   it gives. A function with favours null, or a resolved function, needs no rule and has no gap for lacking one.
   A function that favours an option but has no rule giving that option from its facts has a "rule" gap.
 - gaps: where the function cannot be carried faithfully: {"kind": "vocabulary" | "rule" | "grammar", "field": the
-  fact field the gap concerns, or null, "note": "..."}
+  fact field the gap concerns, "note": "..."}. A vocabulary gap always names its field. "field" is null only for a
+  rule or grammar gap that concerns no single fact (for example a missing relation between two functions).
   - vocabulary: no field or allowed value says what the evidence says;
   - rule: the facts can be recorded, but no rule gives what the function favours, or no rule encodes a relation
     such as "F1 overrides F2";
@@ -81,7 +89,8 @@ a fact with an allowed value, plus a library rule that reads it. For EVERY funct
 Exactly 3. Each takes one function (a function may be used by more than one what-if), changes ONE fact that function set to another allowed value, and states the
 choice the FUNCTIONAL SPECIFICATION expects: {"function": "F2", "field": "money-worry", "value": "absent",
 "expect": "donate" | "give-nothing"}. The expectation comes from the functions and their relations, not from
-running rules in your head.
+running rules in your head. Choose what-ifs whose expected choice the functions settle; do not base one on a
+relation that is "not settled".
 
 ## Step 5. The program: "program"
 
