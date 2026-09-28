@@ -139,3 +139,19 @@ instructions; they are kept in `data/claude/superseded-v1/`, with those instruct
 - **Classification by Claude:** `classify_claude.py` gives the same what-if disagreement cases and causes as
   `classify.py` to Claude subagents, 25 cases per batch, because the API credit ran out. It writes the same
   `data/disagreements.jsonl`. Subagents see only the case text and never an outcome.
+
+## Stopped before outcomes (2026-09-28, Norman's decision)
+
+Test 03 is stopped after wave 3: 160 run-1 programs, 20 of 99 batches. No outcome was read, nothing was scored,
+and the pass mark was never applied. It is stopped for a reason in the representation, not the data:
+
+- In grammar v0.4, a rule is an expression that returns an option. Choosing a rule makes the choice, and every
+  path is one rule from a fact to an option. There is no chain of reasoning, so the search has nothing to search.
+- The rules are specific to donation and cannot be reused elsewhere.
+- In the 160 programs, 134 predictions come from one rule reading the person's own statement of the choice:
+  118 from `commit-to-explicit-amount` (a named amount means donate) and 16 from `explicit-refusal-wins` (a no
+  means give nothing).
+
+The wave-3 programs are kept in `data/claude/outputs/` as the record of this finding, together with
+`00_progress_and_pipeline.ipynb`. The next design is condition–action rules that chain:
+[design/condition-action-v0.1/NOTE.md](../../../../design/condition-action-v0.1/NOTE.md).
