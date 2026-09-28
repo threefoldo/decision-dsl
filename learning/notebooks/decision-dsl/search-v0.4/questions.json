@@ -1,0 +1,210 @@
+{
+ "01": {
+  "prediction": {
+   "answer": "A",
+   "feedback": {
+    "A": "The score adds the features shared with each of the other two objects: 3 + 3 = 6.",
+    "B": "The score counts shared features, not differences, and it adds both comparisons.",
+    "C": "Apple and pear tie with each other at 10, but the rule picks the lowest score, 6."
+   }
+  },
+  "diagnosis": {
+   "answer": "B",
+   "feedback": {
+    "A": "The program only names the rule in `try`.",
+    "B": "The library holds every rule; the program names one and supplies facts.",
+    "C": "The interpreter has no rule in it. It evaluates what the library says."
+   }
+  },
+  "transfer": {
+   "answer": "A",
+   "feedback": {
+    "A": "All three colours differ, so the new feature adds nothing to any score: 10, 10, 6.",
+    "B": "The hammer shares no colour with anyone, so its score does not rise.",
+    "C": "Apple and pear differ in colour, but they still share 7 features; the apple scores 10."
+   }
+  }
+ },
+ "02": {
+  "prediction": {
+   "answer": "A",
+   "feedback": {
+    "A": "The policy stops at the first single answer; the group rule is never consulted.",
+    "B": "The group rule gives snowman, but it is listed third; the policy stops at the first.",
+    "C": "Disagreement matters only under `agreeing-rules`."
+   }
+  },
+  "diagnosis": {
+   "answer": "A",
+   "feedback": {
+    "A": "Its status is `tie between snowman and remote-control`; only single answers are compared.",
+    "B": "Order does not matter to `agreeing-rules`.",
+    "C": "It gives no single answer, so it agrees with nobody."
+   }
+  },
+  "transfer": {
+   "answer": "A",
+   "feedback": {
+    "A": "Without a group, the group rule reports `unknown: needs a group`; the only single answer left is remote-control.",
+    "B": "A conflict needs two different single answers; only one remains.",
+    "C": "One rule still gives a single answer, and nothing disagrees with it."
+   }
+  }
+ },
+ "03": {
+  "prediction": {
+   "answer": "B",
+   "feedback": {
+    "A": "It is tried first, but Maya stated no budget: its status is unknown, not an answer.",
+    "B": "The first candidate cannot be evaluated; the second answers compact.",
+    "C": "It also answers compact, but it comes third in the search order."
+   }
+  },
+  "diagnosis": {
+   "answer": "B",
+   "feedback": {
+    "A": "The number is not the problem; any written expression is rejected.",
+    "B": "Meanings must come from the library, with a source, so they are chosen before the outcome.",
+    "C": "It is valid syntax; the grammar forbids it on purpose."
+   }
+  },
+  "transfer": {
+   "answer": "A",
+   "feedback": {
+    "A": "Only literal numbers or names may be supplied.",
+    "B": "Rejected: \"given literal values only, not (the people of person)\".",
+    "C": "The second passes an expression, which is rejected."
+   }
+  }
+ },
+ "04": {
+  "prediction": {
+   "answer": "B",
+   "feedback": {
+    "A": "\"No car is cheap\" would be a claim; without a budget it cannot be made.",
+    "B": "The comparison `price at most budget` is unknown for every car, so the rule is unknown.",
+    "C": "Nothing in the rule says to fall back to the cheapest car."
+   }
+  },
+  "diagnosis": {
+   "answer": "B",
+   "feedback": {
+    "A": "That was v0.2's error: the missing difference fell through to `otherwise`.",
+    "B": "Both earlier rules are unknown and are skipped, with the reason named in the note.",
+    "C": "The group rule has everything it needs."
+   }
+  },
+  "transfer": {
+   "answer": "B",
+   "feedback": {
+    "A": "The minivan (\\$12,000) qualifies, but its running cost is high; the compact's is low.",
+    "B": "Minivan and compact qualify; the compact runs cheapest.",
+    "C": "Two cars qualify."
+   }
+  }
+ },
+ "05": {
+  "prediction": {
+   "answer": "B",
+   "feedback": {
+    "A": "The own-budget candidate cannot be evaluated: no budget.",
+    "B": "Group and population readings both give compact; own-budget is unknown.",
+    "C": "The population reading also reaches compact."
+   }
+  },
+  "diagnosis": {
+   "answer": "A",
+   "feedback": {
+    "A": "\"No path\" requires every candidate to be evaluated.",
+    "B": "The prediction was the compact.",
+    "C": "That is true for the two evaluated readings, but the third was not evaluated."
+   }
+  },
+  "transfer": {
+   "answer": "A",
+   "feedback": {
+    "A": "All three readings are now evaluated and all give compact; own-budget becomes the prediction's rule.",
+    "B": "The own-budget reading now has its budget.",
+    "C": "Every reading gives compact."
+   }
+  }
+ },
+ "06": {
+  "prediction": {
+   "answer": "B",
+   "feedback": {
+    "A": "C lost 1,250, more than twice its usual win of 100, so it is excluded.",
+    "B": "Trace: `among: B, D`, `most: B 50, D 50`; the tie is broken by listed order.",
+    "C": "That is `keep-to-the-same-deck`."
+   }
+  },
+  "diagnosis": {
+   "answer": "A",
+   "feedback": {
+    "A": "v0.4 sorts by the `ordered-by` field; v0.2 used file order, and its predictions changed.",
+    "B": "That was v0.2's behaviour, which the review caught.",
+    "C": "Order in the file is fine; only missing or duplicate trial numbers are rejected."
+   }
+  },
+  "transfer": {
+   "answer": "B",
+   "feedback": {
+    "A": "After a loss the rule switches.",
+    "B": "After a net loss it moves to the other deck with the best average so far.",
+    "C": "Listed order only breaks ties."
+   }
+  }
+ },
+ "07": {
+  "prediction": {
+   "answer": "A",
+   "feedback": {
+    "A": "3 of 4 checks pass, so the related statement is used, and 5 mirrors to 1.",
+    "B": "That is the group rule, used only if the checks fail.",
+    "C": "The relation is opposite, not same-meaning."
+   }
+  },
+  "diagnosis": {
+   "answer": "B",
+   "feedback": {
+    "A": "10 + 40 \u2212 20 is arithmetic on codes; 30 is not an option.",
+    "B": "20 is the middle position, which mirrors to itself.",
+    "C": "Mirroring any option on the scale is allowed."
+   }
+  },
+  "transfer": {
+   "answer": "A",
+   "feedback": {
+    "A": "Mirror of 2 is 4, matching \"quick to understand\" 4; all checks pass; the related statement still gives 1.",
+    "B": "More checks pass, not fewer.",
+    "C": "The related statement answers."
+   }
+  }
+ },
+ "08": {
+  "prediction": {
+   "answer": "C",
+   "feedback": {
+    "A": "Listing order does not decide between equally detailed groups.",
+    "B": "Size is not a tiebreaker; both groups pass the 30-person threshold.",
+    "C": "Both two-field groups count and they disagree: biden versus trump."
+   }
+  },
+  "diagnosis": {
+   "answer": "A",
+   "feedback": {
+    "A": "Less detailed groups are reached only when no more detailed group answers.",
+    "B": "It has 806.",
+    "C": "It agrees with one of them."
+   }
+  },
+  "transfer": {
+   "answer": "A",
+   "feedback": {
+    "A": "50% is not more than half, so that group does not count; region and income answers biden alone.",
+    "B": "A conflict needs two counting groups.",
+    "C": "Trump at exactly 50% is not a majority under this reading."
+   }
+  }
+ }
+}

@@ -171,3 +171,14 @@ candidates reach which option, and on their sources.
 
 - The library is still illustrative. Its sources say where each entry came from; none cites the three books.
 - A candidate still uses one rule. Rule combinations are written inside library rules.
+
+## Known issues (found after batch 02; fix in the next version)
+
+v0.4's interpreter is part of batch 02's frozen record, so it is not patched in place.
+
+- **Display:** traces print exact shares to one decimal. 34 of 36 (0.944) shows as `0.9`. Answers are not affected.
+- **Replay range:** `the-rule-that-best-replays trials A to B` does not reject a range with A greater than B. Such a
+  range replays nothing, every rule scores 0, and the order of `try` decides.
+
+A tutorial for this grammar is in
+[learning/notebooks/decision-dsl/search-v0.4](../../../learning/notebooks/decision-dsl/search-v0.4/README.md).

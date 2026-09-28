@@ -1,0 +1,16 @@
+{"trials": [
+ {"trial": 1, "deck": "A", "won": 100, "lost": 0},
+ {"trial": 2, "deck": "B", "won": 50, "lost": 0},
+ {"trial": 3, "deck": "A", "won": 100, "lost": 250},
+ {"trial": 4, "deck": "C", "won": 100, "lost": 0},
+ {"trial": 5, "deck": "C", "won": 100, "lost": 0},
+ {"trial": 6, "deck": "C", "won": 100, "lost": 50},
+ {"trial": 7, "deck": "C", "won": 100, "lost": 0},
+ {"trial": 8, "deck": "C", "won": 100, "lost": 1250},
+ {"trial": 9, "deck": "D", "won": 50, "lost": 0},
+ {"trial": 10, "deck": "D", "won": 50, "lost": 0},
+ {"trial": 11, "deck": "D", "won": 50, "lost": 25},
+ {"trial": 12, "deck": "D", "won": 50, "lost": 0},
+ {"trial": 13, "deck": "B", "won": 50, "lost": 0},
+ {"trial": 14, "deck": "D", "won": 50, "lost": 0}
+]}
