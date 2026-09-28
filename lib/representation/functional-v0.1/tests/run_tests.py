@@ -1,0 +1,192 @@
+"""Conformance tests for functional-v0.1 (design/functional-v0.1/NOTE.md §4).
+
+    python3 lib/representation/functional-v0.1/tests/run_tests.py
+
+Each case writes a small library and program to a temporary directory, runs run.rkt, and checks one property of the
+semantics. The v0.4 defects Codex's review found (a known false read as unknown, a bare symbol read as true, an
+unselected rule executed) have their own cases here.
+"""
+import json
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+RUN = Path(__file__).resolve().parents[1] / 'run.rkt'
+
+LIB = '''(library test-lib
+  (constants a b o1 o2)
+  (predicate p 1 person (says "?1 has p"))
+  (predicate q 1 person (says "?1 has q"))
+  (predicate w 1 world (says "?1 has w"))
+  (predicate d 1 derived (says "?1 has d"))
+  (predicate e 1 derived (says "?1 has e"))
+  (predicate ruled-out 1 derived (says "option ?1 is ruled out"))
+  %s)'''
+
+
+def rule(name, when, then):
+    return f'(rule {name} (says "{name}") (source "test") (when {when}) (then {then}))'
+
+
+def program(facts='', options='(o1) (o2)', extra=''):
+    return f'(decision t (uses "LIB") (asks "?") (options {options}) (facts {facts}) {extra})'
+
+
+def fact(atom, words='"w"'):
+    return f'(fact {atom} (words {words}) (evidence E1))'
+
+
+def run(lib_rules, prog):
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / 'lib.dsl').write_text(LIB % lib_rules)
+        out = subprocess.run(['racket', str(RUN)], input=prog.replace('"LIB"', '"lib.dsl"'), capture_output=True,
+                             text=True, cwd=d).stdout
+    return json.loads(out)
+
+
+def rules_of(r, option):
+    return [[s['rule'] for s in c['steps']] for c in r['chains'] if c['option'] == option]
+
+
+CASES = []
+
+
+def case(name):
+    def wrap(f):
+        CASES.append((name, f))
+        return f
+    return wrap
+
+
+@case('01 a chain of two rules: a fact, an intermediate conclusion, a choice')
+def _():
+    r = run(rule('r1', '(p ?x)', '(add (d ?x))') + rule('r2', '(d a)', '(choose o1)'), program(fact('(p a)')))
+    return rules_of(r, 'o1') == [['r1', 'r2']]
+
+
+@case('02 open world: a missing person fact blocks the rule and names what is needed')
+def _():
+    r = run(rule('r', '(q person)', '(choose o2)'), program())
+    return r['chains'] == [] and r['blocked_choice_rules'] == [{'rule': 'r', 'needs': ['(q person)']}]
+
+
+@case('03 a person fact stated false is not unknown (v0.4 lost known false)')
+def _():
+    lib = rule('r', '(no (q person))', '(choose o2)')
+    unknown = run(lib, program())
+    false = run(lib, program('(fact (not (q person)) (words "never") (evidence E1))'))
+    return unknown['chains'] == [] and unknown['blocked_choice_rules'] and rules_of(false, 'o2') == [['r']]
+
+
+@case('04 (no ...) sees the finished state, whatever order the rules are written in')
+def _():
+    lib = rule('late', '(no (e a))', '(choose o2)') + rule('makes-e', '(p a)', '(add (e a))')
+    r = run(lib, program(fact('(p a)')))
+    return r['chains'] == []
+
+
+@case('05 a cycle through (no ...) is rejected')
+def _():
+    lib = rule('x', '(w ?y) (no (e ?y))', '(add (d ?y))') + rule('y', '(w ?y) (no (d ?y))', '(add (e ?y))')
+    r = run(lib, program())
+    return r['status'] == 'rejected' and 'cycle' in r['reason']
+
+
+@case('06 an undeclared predicate is rejected before anything runs')
+def _():
+    r = run(rule('r', '(pp ?x)', '(choose o1)'), program())
+    return r['status'] == 'rejected' and 'not declared' in r['reason']
+
+
+@case('07 a variable in (then ...) must be bound in (when ...)')
+def _():
+    r = run(rule('r', '(p a)', '(add (d ?z))'), program())
+    return r['status'] == 'rejected' and 'not bound' in r['reason']
+
+
+@case('08 a rule may not add a person fact (rules cannot make evidence)')
+def _():
+    r = run(rule('r', '(w ?x)', '(add (p ?x))'), program())
+    return r['status'] == 'rejected' and 'only add derived' in r['reason']
+
+
+@case('09 a misspelled constant is rejected, not read as true (v0.4 read a bare symbol as true)')
+def _():
+    r = run(rule('r', '(p aa)', '(choose o1)'), program())
+    return r['status'] == 'rejected' and 'declared constant' in r['reason']
+
+
+@case('10 a program may not state a derived fact')
+def _():
+    r = run(rule('r', '(d a)', '(choose o1)'), program('(fact (d a) (evidence E1))'))
+    return r['status'] == 'rejected' and 'derived' in r['reason']
+
+
+@case('11 two derivations of the same conclusion give two chains')
+def _():
+    lib = rule('from-p', '(p ?x)', '(add (d ?x))') + rule('from-w', '(w ?x)', '(add (d ?x))') + rule('c', '(d a)', '(choose o1)')
+    r = run(lib, program(fact('(p a)') + '(fact (w a) (evidence world))'))
+    return sorted(rules_of(r, 'o1')) == [['from-p', 'c'], ['from-w', 'c']]
+
+
+@case('12 targets are never facts: no rule can read the stated choice')
+def _():
+    r = run(rule('r', '(p a)', '(choose o1)'), program(extra='(targets (target o1 (words "I choose o1") (evidence E9)))'))
+    return r['chains'] == [] and r['targets'][0]['reproduced_by'] == 0
+
+
+@case('13 a hypothesis fact is an assumption: chains say whether they need it true or false')
+def _():
+    lib = rule('out', '(p a)', '(add (ruled-out o1))') + rule('take-o1', '(q a) (no (ruled-out o1))', '(choose o1)') \
+        + rule('left', '(only-remaining ?o)', '(choose ?o)')
+    r = run(lib, program(fact('(q a)') + '(fact (p a) (words "w") (evidence E2) (hypothesis "other reading"))'))
+    got = {c['option']: [a['assumed'] for a in c['assumes']] for c in r['chains']}
+    return got == {'o1': ['false'], 'o2': ['true']} and r['prediction']['answer'] is None
+
+
+@case('14 only-remaining chooses the one option not ruled out, and the chain shows why the others were')
+def _():
+    lib = rule('out', '(p ?x)', '(add (ruled-out o1))') + rule('left', '(only-remaining ?o)', '(choose ?o)')
+    r = run(lib, program(fact('(p a)')))
+    return rules_of(r, 'o2') == [['out', 'left']]
+
+
+@case('15 choosing something that is not an option is rejected')
+def _():
+    r = run(rule('r', '(p a)', '(choose o9)'), program(fact('(p a)')))
+    return r['status'] == 'rejected' and 'not an option' in r['reason']
+
+
+@case('16 a person fact needs the person\'s words')
+def _():
+    r = run(rule('r', '(p a)', '(choose o1)'), program('(fact (p a) (evidence E1))'))
+    return r['status'] == 'rejected' and 'words' in r['reason']
+
+
+@case('17 prediction: the chain using more person facts wins; equal chains to different options tie')
+def _():
+    lib = rule('one', '(p a)', '(choose o1)') + rule('two', '(p a) (q a)', '(choose o2)')
+    win = run(lib, program(fact('(p a)') + fact('(q a)')))
+    tie_lib = rule('one', '(p a)', '(choose o1)') + rule('other', '(q a)', '(choose o2)')
+    tie = run(tie_lib, program(fact('(p a)') + fact('(q a)')))
+    return win['prediction']['answer'] == 'o2' and tie['prediction']['answer'] is None and 'tie' in tie['prediction']['note']
+
+
+@case('18 a program may not contain a rule: rules live only in the shared library')
+def _():
+    r = run(rule('r', '(p a)', '(choose o1)'), program(fact('(p a)'), extra=rule('mine', '(p a)', '(choose o2)')))
+    return r['status'] == 'rejected' and 'shared library' in r['reason']
+
+
+if __name__ == '__main__':
+    failed = 0
+    for name, f in CASES:
+        try:
+            good = f()
+        except Exception as e:  # a crash is a failure, shown with its reason
+            good, name = False, f'{name}  ({e})'
+        failed += not good
+        print('pass' if good else 'FAIL', name)
+    print(f'{len(CASES) - failed} of {len(CASES)} pass')
+    sys.exit(1 if failed else 0)

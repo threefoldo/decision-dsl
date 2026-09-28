@@ -1,6 +1,6 @@
 # functional-v0.1: rules with conditions and actions, and a search that chains them
 
-2026-09-28 · Norman's direction, after process test 03 was stopped · **functional-v0.1**: design and (later) implementation share this name; a change is a new version (functional-v0.2, …) · nothing implemented yet
+2026-09-28 · Norman's direction, after process test 03 was stopped · **functional-v0.1**: design and implementation share this name; a change is a new version (functional-v0.2, …) · implemented in [lib/representation/functional-v0.1](../../lib/representation/functional-v0.1/) (18 conformance tests; the three conversations of §3 are `examples/`)
 
 ## 1. What went wrong in grammar v0.4, on one conversation
 
@@ -50,6 +50,14 @@ one rule. Rule combinations are written inside library rules."
   choose action ends a chain.
 - **The search** is the set of chains of firings that end in a choose action. Different chains are rival
   accounts. A condition that cannot be met blocks a chain, and the search reports which condition blocked it.
+
+**Rules are functional, and they are not extracted (Norman, 2026-09-28).** A rule states a function that
+applies in many situations: "something needed for essentials is not free to spend" holds for a donation, a
+purchase or a loan. So it is general by nature, not about one person or one situation. Extraction from a
+conversation produces **only facts and preferences**. The rules live in one library, maintained separately and
+shared by every program. Only then can the search mean something: the same rules meet different facts, and
+different chains come out. If each extraction wrote its own rules, no rule would ever be shared, and a rule would
+be the per-person shortcut that v0.4 turned into.
 
 A program still describes one decision and nothing else. It holds facts (each with the person's exact words and its
 evidence id), preferences, options and their properties, and the library it uses. It contains no rules, no
@@ -113,8 +121,8 @@ appear only as constants in a program, such as `task-pay` and `helping-children-
 | `(contributes-regularly person charity)` | "I donate to other organizations on a yearly basis already." | E3 |
 | `(values person helping-children-abroad)` | **unknown**: nothing in the conversation | — |
 
-Options: `donate` costs `task-pay` and serves `helping-children-abroad`; `give-nothing` costs `nothing`. General
-fact in the library: `(kind-of helping-children-abroad charity)`.
+Options: `donate` costs `task-pay` and serves `helping-children-abroad`; `give-nothing` costs `nothing`. World
+fact, stated in the program so that the library stays free of domain words: `(kind-of helping-children-abroad charity)`.
 
 | Chain | Firings | Ends in |
 |---|---|---|
@@ -145,7 +153,7 @@ and then "I will donating a dollar". The persuadee ends with "I will donate .12"
 | `(takes persuader donate-a-little)` | persuader: "Despite all, I will donating a dollar." (a dollar of the two) |
 
 Options: `donate-all` costs `task-pay`; `donate-a-little` costs `small-part`, with `(part-of small-part task-pay)`
-and `(small small-part)`; `give-nothing`. Both options serve `helping-children-abroad`, and the library has
+and `(small small-part)`; `give-nothing`. Both options serve `helping-children-abroad`, and the program states
 `(kind-of helping-children-abroad helping-children)`. For a two-way outcome, both donate options count as
 **donate**.
 
@@ -181,10 +189,19 @@ you have on file for me. :)" (9)
 Options: `donate-all` costs `task-pay`. That is the relation "promised amount = task payment", which Codex's
 review asks for in place of "unstated". `give-nothing` costs nothing.
 
-| Chain | Firings | Ends in |
-|---|---|---|
-| A | serve-a-valued-goal (task-pay is free: essentials-first fires on `weekly-paycheck`, which donate-all does not cost) | donate all |
-| B | moved-outside-the-setting (donate-all ruled out) → the-only-option-left | give nothing, resting on a hypothesis |
+My first version of this section listed A and B below as rivals in one search. The implementation showed that was
+wrong: with the turn-9 fact present, `moved-outside-the-setting` rules donate-all out before
+`serve-a-valued-goal` is tried, so one uncertain reading silently decides the case. A fact marked as a
+**hypothesis** is therefore an assumption. The search runs with it and without it, and every chain says which it
+needs.
+
+| Chain | Firings | Ends in | Assumes |
+|---|---|---|---|
+| A | serve-a-valued-goal (task-pay is free: essentials-first fires on `weekly-paycheck`, which donate-all does not cost) | donate all | turn 9 is **not** a postponement |
+| B | moved-outside-the-setting (donate-all ruled out) → the-only-option-left | give nothing | turn 9 **is** a postponement |
+
+Both chains use one fact about the person, so the prediction is a tie: **no answer**. The case turns on the reading
+of turn 9, and the runtime says so instead of choosing.
 
 v0.4 recorded this person as `money-worry = expressed`, and `financial-strain-blocks-giving` then applied to the
 task payment. With conditions, the bills attach to the paycheck, and `cannot-pay` has nothing to match on
@@ -206,7 +223,11 @@ were kept 58% of the time, the base rate, so a promise alone is not a reason.
    - a pattern matches a known fact;
    - `(no P)` holds when P cannot be derived. It is evaluated only after every rule that could add P has finished,
      so the library must not contain a cycle through `no`. The library is rejected if it does;
-   - a pattern over a person fact marked unknown **blocks** its chain and names what is needed.
+   - a pattern over a person fact with no match **blocks** its chain and names what is needed. Person facts are
+     open-world; world and derived facts are closed-world.
+   - a fact marked `(hypothesis "the other reading")` is an assumption. The search runs once for every set of
+     hypotheses held true (at most 6), and each chain lists the hypotheses it needs true or false. The prediction
+     prefers chains that assume nothing.
 3. **Actions:**
    - `add` only adds; nothing is retracted;
    - `choose` ends a chain.
@@ -248,8 +269,8 @@ were kept 58% of the time, the base rate, so a promise alone is not a reason.
     evidence;
   - statements of the choice go into a separate `targets` list;
   - a function "has an implementation" when its facts appear in some chain;
-  - where no general rule carries a function, Claude writes a proposed general rule. That rule may use no domain
-    word, and it goes to the library as illustrative. It is never written into a frozen test's program.
+  - where no shared rule carries a function, Claude records a **gap**: the function, its facts, and what a rule
+    would have to conclude. **Extraction never writes a rule.** Gaps are the input to library maintenance (below).
 - **Step 5:** the program is facts, preferences and options only.
 - **Step 7:** chains replace single rules. A function that favours an option but appears on no chain to it is
   unimplemented, as before.
@@ -259,6 +280,18 @@ were kept 58% of the time, the base rate, so a promise alone is not a reason.
 
   This removes the near-tautology found in wave 3, where what-ifs agreed 257 of 258 times.
 - The skills `.claude/skills/decision-*` get the new step 4 when functional-v0.1 is implemented.
+
+**Library maintenance is a separate process, not part of extraction.**
+- Its input is the gaps recorded across many conversations. It does not work from any single conversation's
+  outcome.
+- A rule enters the library only if it passes three tests:
+  1. it names no domain, person or situation, only predicates and variables;
+  2. it applies to decisions in at least two domains;
+  3. it is reviewed and versioned, with a source.
+
+  A new library version is frozen before any program that uses it is scored.
+- `general-v1` was written by hand from the three conversations in §3. It is illustrative only, and the first
+  thing the maintenance process should replace.
 
 ## 7. Next steps
 
