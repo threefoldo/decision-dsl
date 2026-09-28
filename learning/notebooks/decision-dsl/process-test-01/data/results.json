@@ -1,0 +1,1150 @@
+{
+ "n": 196,
+ "donated": 111,
+ "accuracy": {
+  "H1": 110,
+  "H2": 112,
+  "baseline": 111,
+  "H2 with run-2 readings": 110
+ },
+ "h2_split": {
+  "predicted donate": [
+   90,
+   153
+  ],
+  "predicted give-nothing": [
+   21,
+   43
+  ],
+  "difference": 0.09986320109439129,
+  "ci95": [
+   -0.06867298816016965,
+   0.2683993903489522
+  ]
+ },
+ "by_code": {
+  "commitment=firm": [
+   92,
+   160
+  ],
+  "commitment=tentative": [
+   17,
+   33
+  ],
+  "commitment=refused": [
+   1,
+   1
+  ],
+  "commitment=none": [
+   1,
+   2
+  ],
+  "amount-revised=yes": [
+   5,
+   12
+  ],
+  "amount-revised=no": [
+   106,
+   184
+  ],
+  "firm and not revised": [
+   89,
+   151
+  ]
+ },
+ "pass": false,
+ "misses_H2": [
+  {
+   "id": "0",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I would like to dotate $0.20. Would that help?"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10015",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "$0.25 is a good amount"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10097",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "yes I have in going to donate"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10140",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "Yes you can count on my donation"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10160",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I would like to donate $10"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10182",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "oh ok then $50"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10266",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "yes i am. i will do it as soon as the chat ends."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10286",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "yes i am"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10369",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I'm not sure how much I would be getting from the task, but I will say $1!"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10473",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "I would be interested in making a donation"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10577",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I would like to donate 5 dollars."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10597",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "5$ sounds good ok"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10829",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "Ill donate $1"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10850",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "i'll donate 20 cents"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10870",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "Let's say for this experiment, we will contribute the $36 a month for six months, and see how it goes."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "10930",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "firm",
+    "quote": "I will donate $1.25, it seems reasonable."
+   },
+   "amount-revised": {
+    "value": "yes",
+    "quote": "I think I will donate $1, it only seems fair."
+   }
+  },
+  {
+   "id": "10970",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "I'm not sure yet, maybe 5 cents"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "11115",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "I want to donate at least 50 dollar maximum would be 200 dollar."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "11299",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I can $1 today"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "11339",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I'll donate $0.50."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "11465",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I would be okay with donating $0.10 from the task payment towards the charity."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "11485",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "i think i will donate one cent. how do i make the donation?"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "11525",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I will donate $0.25"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "11688",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I will donate 10 cents"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "11708",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "It is in fact 10 or 5% of my weekly income."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "12645",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "IT looks really good and professional. I am definitely going to donate."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "12687",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I'll donate right away.  thank you."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "12747",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I can do $2.00! Happy to help."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "12767",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I'll still do $20 and go through the site."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "12894",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I'll donate $10"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "15705",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I'll donate a $1."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "16017",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "115 USD to the charity"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "16145",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "none",
+    "quote": ""
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "16248",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "ty..i will contact and agree to start off with 10$ per month"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "16291",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "Exacally if 50cents can make a differnce in someones like and i can help im all for it !!"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "16444",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I'll donate .50."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "16668",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I would like to donate $.50"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "16750",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "THat sounds good, deal"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "16850",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I'll give 5 cents."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "19310",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "firm",
+    "quote": "I choose 0.30 dollar for donation"
+   },
+   "amount-revised": {
+    "value": "yes",
+    "quote": "I choose 0.30 dollar for donation"
+   }
+  },
+  {
+   "id": "20002",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I was donate the amount of 10 cents......"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "4041",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "Ill donate $0.30."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "4081",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "refused",
+    "quote": "this is my full time job and i depend on every penny from it. So no"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "41",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "Right now, I think I can spare a penny. :)"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "4162",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I would be interested in donating five cents. I could definitely do that."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "4365",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I will happily donate my whole payment for this task. :)"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "4426",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "let's do 1"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "4567",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "I think I could donate $5.00."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "4608",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "yes i do"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "4690",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "yes i would like to"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "4710",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "OK perfect!  Let's both do .15 but split among Ronald McDonald and Save the Children!"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "4854",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "I'd be willing to give around $100 if I have solid hours every month."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "4914",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "yes you can"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "5056",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I have 10 cents I can give."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "5157",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "I think I'd like to donate 0.05"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "5177",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I'll make a $20 donation today and keep researching this charity."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "5238",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I can donate $20."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "5299",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "Ok, I will definitely help out."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "5320",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "yes i am very much sure. as of now i am donating $1"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "5360",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "firm",
+    "quote": "Oh, ok. I like to donate $1"
+   },
+   "amount-revised": {
+    "value": "yes",
+    "quote": "So I like to donate $5 to the cause"
+   }
+  },
+  {
+   "id": "5420",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "I would be willing to donate 10 cents."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "5520",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "I would lock into half."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "5561",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "I think I would donated to donate .50"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "5685",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I will just go ahead and do the $20."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "5825",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "yes that is"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "6240",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "I'd be willing to donate $1 to Save the Children."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "6424",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "Alright, I will donate 25 cents."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "6547",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": ">15 cents sorry maybe more next time."
+   },
+   "amount-revised": {
+    "value": "yes",
+    "quote": ">15 cents sorry maybe more next time."
+   }
+  },
+  {
+   "id": "9043",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I can donate a dollar for now since I don't have much right but I feel obligated to at least donate something."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9083",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "yes I can donate. I don't have much. How about .25?"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9145",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "ok so i will donate $25 to Breed the children right?"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9165",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I will donate 50 cents"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9287",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I really can't do much, but I'd be glad to put down a dollar"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9307",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "Ok I would like to donate the $20 a month but I would like to hook it up to a credit card that is automatically deducted"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9407",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I will happily donate 60 cents."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9487",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "Yes, and I am sure they will appreciate and need it."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9548",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "I'l do 20 cents"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9650",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "Yes that is an amount I feel comfortable with."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9690",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "That would be fine."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9710",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "I guess so"
+   },
+   "amount-revised": {
+    "value": "yes",
+    "quote": "I would have donate a smaller amount. Like a one time donation of 100$ or so."
+   }
+  },
+  {
+   "id": "9750",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "i can donate 5 if you truly are donating 5. im happy to help"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9830",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "Okay, I will make a donation for $10. You convinced me that it's a worthwhile charity."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9955",
+   "predicted": "donate-as-said",
+   "actual": "give-nothing",
+   "commitment": {
+    "value": "firm",
+    "quote": "The payment of the task is 30 cents, I would donate 10c"
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  },
+  {
+   "id": "9975",
+   "predicted": "give-nothing",
+   "actual": "donate-as-said",
+   "commitment": {
+    "value": "tentative",
+    "quote": "I think 0.50 cents is a perfect amount to donate."
+   },
+   "amount-revised": {
+    "value": "no",
+    "quote": ""
+   }
+  }
+ ]
+}
