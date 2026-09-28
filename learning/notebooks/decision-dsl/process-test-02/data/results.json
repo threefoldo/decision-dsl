@@ -1,0 +1,53 @@
+{
+ "H1": {
+  "n": 3000,
+  "exact": 1275,
+  "within_one": 2374,
+  "no_answer": 2
+ },
+ "G": {
+  "n": 3000,
+  "exact": 914,
+  "within_one": 2197,
+  "no_answer": 5
+ },
+ "H1 where the related statement answered": {
+  "n": 2668,
+  "exact": 1184,
+  "within_one": 2141,
+  "no_answer": 0
+ },
+ "G on those same items": {
+  "n": 2668,
+  "exact": 823,
+  "within_one": 1964,
+  "no_answer": 3
+ },
+ "per_respondent_difference": {
+  "mean": 1.2033333333333334,
+  "ci95": [
+   0.9596448944693369,
+   1.4470217721973297
+  ],
+  "n": 300
+ },
+ "pass": true,
+ "other_H1": [
+  {
+   "row": 366511,
+   "program": "H1",
+   "item": "AGR9",
+   "pred": null,
+   "actual": 2,
+   "by": null
+  },
+  {
+   "row": 979120,
+   "program": "H1",
+   "item": "CSN5",
+   "pred": null,
+   "actual": 1,
+   "by": null
+  }
+ ]
+}
