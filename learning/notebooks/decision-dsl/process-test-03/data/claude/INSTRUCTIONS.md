@@ -86,11 +86,13 @@ a fact with an allowed value, plus a library rule that reads it. For EVERY funct
 
 ## What-ifs: "whatifs" (before the program)
 
-Exactly 3. Each takes one function (a function may be used by more than one what-if), changes ONE fact that function set to another allowed value, and states the
+Between 0 and 3. Write only what-ifs whose expected choice the functions already settle; an empty list is fine.
+NEVER add, drop or reshape a function, or state a relation, in order to make a what-if possible: the what-ifs test
+the functional specification, so they must not shape it. Each takes one function (a function may be used by more
+than one what-if), changes ONE fact that function set to another allowed value, and states the
 choice the FUNCTIONAL SPECIFICATION expects: {"function": "F2", "field": "money-worry", "value": "absent",
 "expect": "donate" | "give-nothing"}. The expectation comes from the functions and their relations, not from
-running rules in your head. Choose what-ifs whose expected choice the functions settle; do not base one on a
-relation that is "not settled".
+running rules in your head. Do not base one on a relation that is "not settled".
 
 ## Step 5. The program: "program"
 

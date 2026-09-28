@@ -88,7 +88,8 @@ def provenance(r, turns, facts):
                 p.append(f'{i.get("function")}: gap kind {gap.get("kind")} not allowed')
             if gap.get('kind') == 'vocabulary' and gap.get('field') is None:
                 p.append(f'{i.get("function")}: vocabulary gap names no field')
-            if gap.get('field') not in set(g.ALLOWED) | {None}:
+            # a vocabulary gap may name a field the vocabulary lacks: a proposed new field, not an error
+            if gap.get('kind') != 'vocabulary' and gap.get('field') not in set(g.ALLOWED) | {None}:
                 p.append(f'{i.get("function")}: gap field {gap.get("field")} not in the vocabulary')
     for x in r.get('unassigned_facts', []):
         set_by.setdefault(x.get('field'), []).append((None, x))
@@ -125,8 +126,8 @@ def check(cid, r, run_no):
     for w in rec['whatifs']:
         if w.get('field') not in g.ALLOWED or w.get('value') not in g.ALLOWED.get(w.get('field'), ()) or w.get('expect') not in ('donate', 'give-nothing'):
             rec['problems'].append(f'what-if not well formed: {w}')
-    if len(rec['whatifs']) != 3:
-        rec['problems'].append(f'{len(rec["whatifs"])} what-ifs, not 3')
+    if len(rec['whatifs']) > 3:
+        rec['problems'].append(f'{len(rec["whatifs"])} what-ifs, more than 3')
     rec['problems'] += provenance(r, turns, rec['facts'])
     res = g.run(rec['program'])
     rec['status'] = res['status']

@@ -63,7 +63,10 @@ value the evidence supports, usually an absence value, in a separate list `unass
 ## What-ifs (before the program)
 
 Write the what-ifs from the **functions**, before writing the program. For each: pick a function, change one fact
-it set to another allowed value, and state the choice the functional account expects. A function may be used by
+it set to another allowed value, and state the choice the functional account expects. Write only what-ifs whose
+answer the functions already settle, and never add, drop or reshape a function to make one possible. The what-ifs
+test the functional specification, so they must not shape it. How many are settled is itself a measure; none is an
+acceptable answer. A function may be used by
 more than one what-if. Choose what-ifs whose expected choice the functions settle, and never one that rests on a
 relation marked "not settled".
 

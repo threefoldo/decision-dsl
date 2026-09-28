@@ -72,7 +72,8 @@ res['stability'] = {'same prediction in run 2': sum(run2[i] == pred[i] for i in 
 w = [x for i in test for x in ex[i].get('whatifs', [])]
 res['representation'] = {'what-ifs': len(w), 'agree': sum(1 for x in w if x.get('agrees')),
                          'disagree': sum(1 for x in w if x.get('agrees') is False),
-                         'not applicable': sum(1 for x in w if x.get('result') is None)}
+                         'not applicable': sum(1 for x in w if x.get('result') is None),
+                         'programs by number of settled what-ifs': dict(sorted(Counter(len(ex[i].get('whatifs', [])) for i in test).items()))}
 # provenance (pipeline step 7): outcome-independent counts, then accuracy by what the prediction rests on
 res['provenance'] = {
     'paths by label': dict(Counter(x['label'] for i in test for ps in (ex[i].get('path_detail') or {}).values() for x in (ps or []))),
