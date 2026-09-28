@@ -164,6 +164,81 @@ Illustration: persuadee 4365, three illustrative rules, grammar v0.4 unchanged:
 | what-if: no money worry | *give nothing* still reached, only by the deferred-action path |
 | what-if: no money worry, no deferral | no path to *give nothing* |
 
+## 5. The pipeline: what Claude extracts, and how Claude translates (Norman, 2026-09-28)
+
+This sets the boundary between Claude and the DSL. Claude extracts a decision from text and turns it into a DSL
+program. There are two things Claude produces on the way: **functional evidence** (what happened, and what role
+each part played in the decision) and a **computational interpretation** (which facts and library rules carry out
+each role). The DSL starts at execution.
+
+| Step | Who | Produces |
+|---|---|---|
+| 1. Collect all available evidence | Claude | the source text, the task, the options |
+| 2. Extract the Function Evidence Matrix | Claude | evidence items `E1…`, each with its type and exact words; every type checked, and a missing type written `unknown` |
+| 3. Produce the Functional Specification | Claude | functions `F1…`: what each does in the decision (inputs, what it favours or blocks), each citing `E` ids; no weights, no order unless the evidence gives one |
+| 4. Map every function to computational operations | Claude | for each `F`: the facts and library rules that implement it, or a named gap |
+| 5. Generate the DecisionDSL program | Claude | a grammar-v0.4 program; each fact traces to an `F` |
+| 6. Execute | runtime | the prediction, and the paths the search finds to each option |
+| 7. Compare the execution trace with the original evidence | Claude | every fact on every path traced back to `F` and `E`; assumptions and gaps counted |
+
+Under grammar v0.4, "computational operations" in step 4 means **choosing library entries and filling in facts**.
+A program still only combines library entries, and the grammar does not change. When no entry fits a function, the
+gap is recorded. Claude may propose a new illustrative rule to the library, but not inside a frozen test.
+
+**Evidence types checked in step 2.** Task (options, what is asked, constraints); behaviour (what the person did,
+including asking for information); verbal (promises, stated goals, constraints, preferences, explanations,
+confidence); order (what came first, what was revisited, reversals); context; interventions (what changed the
+person's situation, and how they responded); cross-case (other decisions by the same person); exceptions (where an
+apparent regularity did not hold). What the person says is evidence **about** a function, not the computation.
+
+**Example: persuadee 4365** (conversation from test 01; library `donation-illustrative-v1`; program actually run).
+
+Step 2: matrix, from the persuadee's turns.
+
+| E | Turn | Type | Exact words |
+|---|---|---|---|
+| E1 | 1–2 | behaviour: asks for information | "Do you have any more information about the organization" |
+| E2 | 4 | verbal: constraint | "as I have bills to pay" |
+| E3 | 4 | verbal: misunderstanding | "My pay? As in my weekly paycheck?" |
+| E4 | 5 | verbal: promise | "I will happily donate my whole payment for this task. :)" |
+| E5 | 6 | verbal: feeling | "I am so grateful there is a way for me to help financially!!!" |
+| E6 | 9 | verbal: moves an action later | "You can send me the information with the email you have on file for me." |
+| — | 4→5 | order / intervention | the promise follows the persuader's reply to E3, and comes after the constraint E2 |
+| — | — | cross-case, exceptions | `unknown`: one conversation |
+
+Step 3: functional specification.
+- **F1 commit** [E4, E5]: the promise binds the person to give the whole task payment. Favours *donate*.
+- **F2 money constraint** [E2]: needing the pay for bills limits giving. Favours *give nothing*. Whether F1
+  overrides F2 is not settled by the evidence: the promise came after the constraint was stated, but nothing says
+  the constraint went away.
+- **F3 misunderstanding** [E3, E4]: resolved. E4 says "for this task", so by turn 5 the ask was understood. No role.
+- **F4 postponement** [E6], a hypothesis: the action moves outside the conversation. Favours *give nothing*. E6
+  could also be a request for a receipt.
+
+Step 4: computational interpretation.
+
+| F | Fact | Rule | Gap |
+|---|---|---|---|
+| F1 | `stated-amount unstated`; `enthusiasm high` (E5) | `enthusiasm-predicts-donation` | **vocabulary:** "whole payment" is a commitment, but the vocabulary's `specific` requires a dollar figure, so `commit-to-explicit-amount` cannot carry the promise |
+| F2 | `money-worry expressed` (E2) | `financial-strain-blocks-giving` | the F1–F2 precedence has no rule |
+| F3 | — | — | none needed |
+| F4 | `deferred-to-future yes` (E6) | `deferral-means-no` | — |
+
+Steps 6–7: the search, and the trace compared with the evidence.
+
+| Path | Reaches | Facts used | Traces to |
+|---|---|---|---|
+| `financial-strain-blocks-giving` (predicted, tried first) | give nothing | money-worry = expressed | F2 ← E2 |
+| `deferral-means-no` | give nothing | deferred-to-future = yes | F4 ← E6, a hypothesis |
+| `amount-trumps-worry` | give nothing | stated-amount = unstated, money-worry = expressed | **F1 through the vocabulary gap** ← E4 |
+| `enthusiasm-predicts-donation` | donate | enthusiasm = high | F1 ← E5 |
+| `side-with-the-group` | donate | the corpus rate | no F |
+
+Step 7 shows two things the prediction alone does not:
+- One of the three paths to *give nothing* runs through the vocabulary gap. The person promised the whole payment,
+  and the program records that as "no amount stated".
+- The person's most explicit statement, the promise, has no rule of its own.
+
 ## Where this needs care, from what we have
 
 1. **Our datasets are fixed; we cannot ask x\*.** The loop above needs new answers from the same person. Existing data
