@@ -1,6 +1,6 @@
-# Design note: rules with conditions and actions, and a search that chains them
+# functional-v0.1: rules with conditions and actions, and a search that chains them
 
-2026-09-28 · Norman's direction, after process test 03 was stopped · proposes grammar v0.5 · nothing implemented yet
+2026-09-28 · Norman's direction, after process test 03 was stopped · **functional-v0.1**: design and (later) implementation share this name; a change is a new version (functional-v0.2, …) · nothing implemented yet
 
 ## 1. What went wrong in grammar v0.4, on one conversation
 
@@ -38,7 +38,7 @@ one rule. Rule combinations are written inside library rules."
 ```racket
 (rule essentials-first
   (says "Something needed for essentials is not free to spend on anything else.")
-  (source "illustrative: condition-action-v0.1")
+  (source "illustrative: functional-v0.1")
   (when (needed-for ?r essentials))
   (then (add (not-free ?r))))
 ```
@@ -191,7 +191,7 @@ task payment. With conditions, the bills attach to the paycheck, and `cannot-pay
 `task-pay`. The promise in turn 5 is not an input. It is what chain A has to reproduce. In test 01, firm promises
 were kept 58% of the time, the base rate, so a promise alone is not a reason.
 
-## 4. Semantics to implement (grammar v0.5)
+## 4. Semantics to implement (functional-v0.1)
 
 1. **What is known:**
    - program facts, each with its words and evidence id;
@@ -258,12 +258,12 @@ were kept 58% of the time, the base rate, so a promise alone is not a reason.
   - the search, not a hand-picked rule order, decides what happens.
 
   This removes the near-tautology found in wave 3, where what-ifs agreed 257 of 258 times.
-- The skills `.claude/skills/decision-*` get the new step 4 when v0.5 exists.
+- The skills `.claude/skills/decision-*` get the new step 4 when functional-v0.1 is implemented.
 
 ## 7. Next steps
 
 1. Settle questions 1 and 2 in section 5.
-2. Implement grammar v0.5 in `lib/representation/search-v0.5/`, keeping v0.4 unchanged. Include conformance tests
+2. Implement functional-v0.1 in `lib/representation/functional-v0.1/`, keeping v0.4 unchanged. Include conformance tests
    for the semantics in section 4 and for Codex's v0.4 probes
    ([GRAMMAR-v0.4-DESIGN-REVIEW.md](../process-v0.1/GRAMMAR-v0.4-DESIGN-REVIEW.md) §5).
 3. Write `general-v1` properly, with sources. Run 1154, 2083 and 4365 as programs, and check that the runtime

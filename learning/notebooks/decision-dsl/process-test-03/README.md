@@ -154,4 +154,4 @@ and the pass mark was never applied. It is stopped for a reason in the represent
 
 The wave-3 programs are kept in `data/claude/outputs/` as the record of this finding, together with
 `00_progress_and_pipeline.ipynb`. The next design is condition–action rules that chain:
-[design/condition-action-v0.1/NOTE.md](../../../../design/condition-action-v0.1/NOTE.md).
+[design/functional-v0.1/NOTE.md](../../../../design/functional-v0.1/NOTE.md).
