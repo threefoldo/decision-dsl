@@ -145,11 +145,24 @@ representation check, testing the program is exactly the point: it is evidence a
   describing a decision; the runtime executes it like any other.
 - **Measurable at scale.** The representation check needs no outcomes, so it can run on every conversation.
 
-**Consequence for the grammar.** If a program is the LLM's description of *this* decision, it must be able to
-contain the process steps the LLM proposes: in the pasted example, `(compare …)`, `(activate …)`, `(choose …)`.
-Grammar v0.4 forbids this ("programs may not invent rules; only library rules"). That restriction came from the
-earlier framing, in which programs combined a fixed library. Under this architecture it would have to be revised.
-This is recorded here, and not yet decided.
+**The process is the execution (Norman, 2026-09-27).** A program does not state process steps. It describes the
+decision: facts with their evidence, options, and the rules, readings and groups in its search space. Running it
+**is** the process: the runtime searches for a combination, a path from the source facts through library rules to
+the conclusion. This is Foundation v2.4's "search under uncertainty", and v0.4's `explain` already does it. So:
+- **rival accounts are paths through one program,** not separate programs;
+- **a what-if changes a fact and runs the search again;**
+- **a discriminating input x\*** is a change after which the paths reaching the observed choice differ;
+- **grammar v0.4's rule stands,** that programs only combine library entries. New rules enter the library,
+  labelled illustrative until tested.
+
+Illustration: persuadee 4365, three illustrative rules, grammar v0.4 unchanged:
+
+| Question | Paths found |
+|---|---|
+| what reaches *give nothing* (observed)? | 2: money worry overrides an uninformed promise (understood the ask = no, money worry = yes); a deferred action is not taken (action deferred = yes) |
+| what reaches *donate*? | 1: keep a stated promise (promise = firm) |
+| what-if: no money worry | *give nothing* still reached, only by the deferred-action path |
+| what-if: no money worry, no deferral | no path to *give nothing* |
 
 ## Where this needs care, from what we have
 
