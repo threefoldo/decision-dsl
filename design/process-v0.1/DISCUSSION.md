@@ -98,6 +98,47 @@ claim to recover the implementation, and one algorithm can have many implementat
 distinguishable, and how many interventions does it take to tell them apart? This connects to system
 identification, active learning, experimental design and program synthesis.
 
+## 4. What-if hypotheses verify the representation (Norman, 2026-09-27)
+
+The LLM generates the DSL program, and it also generates **what-if hypotheses**: statements of what its account
+predicts if a fact were different. The DSL is responsible for representation and execution. So the what-ifs are a
+test of the DSL: does the program, run under each change, do what the LLM's account says it should?
+
+**Example: persuadee 4365.** The LLM's account: a firm but uninformed promise, an open money worry and a deferred
+action lead to giving nothing.
+
+| What-if, in the LLM's words | LLM expects | Program gives | |
+|---|---|---|---|
+| as observed | give nothing | give nothing | ✓ |
+| no money worry | donate | donate | ✓ |
+| understood the ask | donate | give nothing | ✗ |
+| promise tentative | give nothing | give nothing | ✓ |
+
+A disagreement has one of three causes:
+1. **translation error:** the program was written wrong;
+2. **expressiveness gap:** the DSL lacks a form the account needs. This is a finding about the grammar;
+3. **ambiguous account:** the prose admits more than one program.
+
+This separates two checks that the earlier sections ran together:
+
+| Check | Question | Needs the person's outcome? |
+|---|---|---|
+| **representation** (what-ifs) | does the program behave as the account says it should? | no |
+| **evidence** (prediction, probes) | does the account match what the person did? | yes |
+
+It also settles section 1's note that changing a variable inside the program "tests only the program". For the
+representation check, testing the program is exactly the point. It is evidence about the DSL, not about the person.
+
+**Conditions:**
+- **Independent what-ifs.** They must not be read off an execution. The LLM writes the account and its what-ifs in
+  plain words first. It then translates the account into DSL in a separate step, without running it. If the LLM ran
+  the program first, agreement would be guaranteed and would show nothing.
+- **Checked in the language.** What-ifs can be DSL forms, such as `(what-if (set money-worry no) (expect
+  donate-as-said))`, executed by the runtime, so no Python judgment sits between the account and the verdict. This,
+  and per-person hypothesis rules marked as hypotheses, are grammar additions for the next version.
+- **Measurable at scale.** The representation check needs no outcomes, so it can run on every conversation. Its
+  disagreement rate, broken down by cause, measures how well the DSL represents LLM-written accounts.
+
 ## Where this needs care, from what we have
 
 1. **Our datasets are fixed; we cannot ask x\*.** The loop above needs new answers from the same person. Existing data
