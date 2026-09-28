@@ -23,6 +23,8 @@
   (predicate not-free 1 derived (says "?1 is not free to spend"))
   (predicate ruled-out 1 derived (says "option ?1 is ruled out"))
   (predicate need-met 1 derived (says "the need behind goal ?1 is already met"))
+  (predicate affordable 1 derived (says "option ?1 costs only what is free to spend"))
+  (predicate has-reason 1 derived (says "the person has a reason to take option ?1"))
 
   (rule essentials-first
     (says "Something needed for essentials is not free to spend on anything else.")
@@ -60,17 +62,28 @@
     (when (moves-action-later person ?o))
     (then (add (ruled-out ?o))))
 
-  (rule serve-a-valued-goal
-    (says "Choose an option that serves a goal the person values, if its cost is free to spend.")
+  (rule affordable-if-free
+    (says "An option is affordable when what it costs is free to spend.")
     (source "illustrative: functional-v0.1 NOTE §3")
-    (when (option ?o) (serves ?o ?g) (values person ?v) (kind-of ?g ?v)
-          (costs ?o ?r) (no (not-free ?r)) (no (ruled-out ?o)))
-    (then (choose ?o)))
+    (when (option ?o) (costs ?o ?r) (no (not-free ?r)))
+    (then (add (affordable ?o))))
 
-  (rule follow-a-peer
-    (says "When someone in the same situation takes an option, the person may take it too.")
+  (rule reason-from-a-valued-goal
+    (says "An option that serves a goal the person values gives them a reason to take it.")
     (source "illustrative: functional-v0.1 NOTE §3")
-    (when (takes ?p ?o) (same-situation ?p person) (option ?o) (no (ruled-out ?o)))
+    (when (option ?o) (serves ?o ?g) (values person ?v) (kind-of ?g ?v))
+    (then (add (has-reason ?o))))
+
+  (rule reason-from-a-peer
+    (says "Someone in the same situation taking an option gives the person a reason to take it too.")
+    (source "illustrative: functional-v0.1 NOTE §3")
+    (when (takes ?p ?o) (same-situation ?p person) (option ?o))
+    (then (add (has-reason ?o))))
+
+  (rule take-an-affordable-option-with-a-reason
+    (says "Take an option that is affordable, that the person has a reason for, and that is not ruled out.")
+    (source "illustrative: functional-v0.1 NOTE §3")
+    (when (has-reason ?o) (affordable ?o) (no (ruled-out ?o)))
     (then (choose ?o)))
 
   (rule the-only-option-left

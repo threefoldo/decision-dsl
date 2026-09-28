@@ -68,7 +68,7 @@ def _():
 @case('02 open world: a missing person fact blocks the rule and names what is needed')
 def _():
     r = run(rule('r', '(q person)', '(choose o2)'), program())
-    return r['chains'] == [] and r['blocked_choice_rules'] == [{'rule': 'r', 'needs': ['(q person)']}]
+    return r['chains'] == [] and r['blocked_rules'] == [{'rule': 'r', 'action': 'choose', 'needs': ['(q person)']}]
 
 
 @case('03 a person fact stated false is not unknown (v0.4 lost known false)')
@@ -76,7 +76,7 @@ def _():
     lib = rule('r', '(no (q person))', '(choose o2)')
     unknown = run(lib, program())
     false = run(lib, program('(fact (not (q person)) (words "never") (evidence E1))'))
-    return unknown['chains'] == [] and unknown['blocked_choice_rules'] and rules_of(false, 'o2') == [['r']]
+    return unknown['chains'] == [] and unknown['blocked_rules'] and rules_of(false, 'o2') == [['r']]
 
 
 @case('04 (no ...) sees the finished state, whatever order the rules are written in')

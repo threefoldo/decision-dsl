@@ -18,7 +18,7 @@
 ;;           each hypothesis, and every chain says which hypotheses it assumes true or false
 ;;     (targets (target OPTION (words "...") (evidence ID)) ...)   ; never visible to rules
 ;;     (answer-with most-specific-chain))            ; or all-chains
-;; Output: every chain of rule firings ending in a choice, the choice rules that are blocked and what they need,
+;; Output: every chain of rule firings ending in a choice, the rules blocked by unknown facts and what they need,
 ;; the prediction, and which chains reproduce the targets.
 (require racket/list racket/string racket/set)
 (provide run-program load-library)
@@ -351,14 +351,17 @@
           [(null? chains) (hasheq 'answer 'null 'note "no chain reaches any option")]
           [(= 1 (length top)) (hasheq 'answer (car top) 'note (format "among ~a, the one using the most facts about the person (~a)" basis best))]
           [else (hasheq 'answer 'null 'note (format "tie among ~a: chains using ~a person facts reach ~a" basis best (string-join top ", ")))]))
-  (define blocked-choices
-    (for/list ([r (lib-rules L)] #:when (and (hash-ref blocks-all (rule-name r) #f) (for/or ([a (rule-actions r)]) (eq? (car a) 'choose))))
-      (hasheq 'rule (symbol->string (rule-name r)) 'needs (sort (map atom->string (set->list (hash-ref blocks-all (rule-name r)))) string<?))))
+  ;; every rule that could not fire because something about the person is unknown, and what it needed
+  (define blocked-rules
+    (for/list ([r (lib-rules L)] #:when (hash-ref blocks-all (rule-name r) #f))
+      (hasheq 'rule (symbol->string (rule-name r))
+              'action (if (for/or ([a (rule-actions r)]) (eq? (car a) 'choose)) "choose" "add")
+              'needs (sort (map atom->string (set->list (hash-ref blocks-all (rule-name r)))) string<?))))
   (hasheq 'status "ok" 'decision (symbol->string (cadr form)) 'library (symbol->string (lib-name L))
           'options (map symbol->string option-names)
           'hypotheses (for/list ([h hyps]) (hasheq 'fact (atom->string (base-atom h)) 'other_reading (base-hypothesis h)))
           'chains chains
           'reachable (for/list ([o option-names]) (hasheq 'option (symbol->string o) 'chains (count (lambda (c) (equal? (hash-ref c 'option) (symbol->string o))) chains)))
-          'blocked_choice_rules blocked-choices
+          'blocked_rules blocked-rules
           'prediction (hash-set answer 'policy (symbol->string policy))
           'targets (for/list ([t targets]) (hash-set t 'reproduced_by (count (lambda (c) (equal? (hash-ref c 'option) (hash-ref t 'option))) chains)))))

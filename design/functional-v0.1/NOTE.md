@@ -68,50 +68,26 @@ order and no steps.
 The library used here, `general-v1`, is written without any word about donation, charity or money. Domain words
 appear only as constants in a program, such as `task-pay` and `helping-children-abroad`.
 
-```racket
-(rule essentials-first
-  (when (needed-for ?r essentials))
-  (then (add (not-free ?r))))
+The rules are in [general-v1.dsl](../../lib/representation/functional-v0.1/library/general-v1.dsl). There are
+eleven, and each is small:
 
-(rule cannot-pay
-  (says "An option that costs something not free to spend is ruled out.")
-  (when (option ?o) (costs ?o ?r) (not-free ?r))
-  (then (add (ruled-out ?o))))
+| Rule | When | Then |
+|---|---|---|
+| essentials-first | `(needed-for ?r essentials)` | add `(not-free ?r)` |
+| large-part-is-not-free | `(not-free ?r) (part-of ?p ?r) (no (small ?p))` | add `(not-free ?p)` |
+| cannot-pay | `(option ?o) (costs ?o ?r) (not-free ?r)` | add `(ruled-out ?o)` |
+| already-covered | `(contributes-regularly person ?k) (option ?o) (serves ?o ?g) (kind-of ?g ?k)` | add `(need-met ?g)` |
+| no-reason-to-pay | `(option ?o) (serves ?o ?g) (need-met ?g)` | add `(ruled-out ?o)` |
+| moved-outside-the-setting | `(moves-action-later person ?o)` | add `(ruled-out ?o)` |
+| affordable-if-free | `(option ?o) (costs ?o ?r) (no (not-free ?r))` | add `(affordable ?o)` |
+| reason-from-a-valued-goal | `(option ?o) (serves ?o ?g) (values person ?v) (kind-of ?g ?v)` | add `(has-reason ?o)` |
+| reason-from-a-peer | `(takes ?p ?o) (same-situation ?p person) (option ?o)` | add `(has-reason ?o)` |
+| take-an-affordable-option-with-a-reason | `(has-reason ?o) (affordable ?o) (no (ruled-out ?o))` | **choose** `?o` |
+| the-only-option-left | `(only-remaining ?o)` | **choose** `?o` |
 
-(rule already-covered
-  (says "Someone who already contributes regularly to a kind of goal treats a new request for it as covered.")
-  (when (contributes-regularly person ?k) (option ?o) (serves ?o ?g) (kind-of ?g ?k))
-  (then (add (need-met ?g))))
-
-(rule no-reason-to-pay
-  (when (option ?o) (serves ?o ?g) (need-met ?g))
-  (then (add (ruled-out ?o))))
-
-(rule large-part-is-not-free
-  (says "A part of something not free to spend is not free either, unless the part is small.")
-  (when (not-free ?r) (part-of ?p ?r) (no (small ?p)))
-  (then (add (not-free ?p))))
-
-(rule serve-a-valued-goal
-  (says "Choose an option that serves a goal the person values, if its cost is free to spend.")
-  (when (option ?o) (serves ?o ?g) (values person ?v) (kind-of ?g ?v)     ; kind-of includes ?g itself
-        (costs ?o ?r) (no (not-free ?r)) (no (ruled-out ?o)))
-  (then (choose ?o)))
-
-(rule follow-a-peer
-  (says "When someone in the same situation takes an option, the person may take it too.")
-  (when (takes ?p ?o) (same-situation ?p person) (option ?o) (no (ruled-out ?o)))
-  (then (choose ?o)))
-
-(rule moved-outside-the-setting
-  (says "An action the person moves outside the decision setting is often not taken.")
-  (when (moves-action-later person ?o))
-  (then (add (ruled-out ?o))))
-
-(rule the-only-option-left
-  (when (only-remaining ?o))                      ; built in: exactly one option is not ruled out
-  (then (choose ?o)))
-```
+An earlier draft had two large choice rules, `serve-a-valued-goal` and `follow-a-peer`. Each checked a reason, the
+cost and the rule-outs in one step. Running them produced one-step chains, the same shape v0.4 had. Splitting them
+into a reason, affordability and a choice makes those steps visible, and lets each part be reused.
 
 ### 1154: two chains, both to give nothing
 
@@ -128,14 +104,14 @@ fact, stated in the program so that the library stays free of domain words: `(ki
 |---|---|---|
 | A | essentials-first (task-pay not free) → cannot-pay (donate ruled out) → the-only-option-left | give nothing |
 | B | already-covered (need met) → no-reason-to-pay (donate ruled out) → the-only-option-left | give nothing |
-| — | serve-a-valued-goal is **blocked**: `values` is unknown, and task-pay is not free | — |
+| — | no reason to donate can be derived: reason-from-a-valued-goal needs `values`, which is unknown | — |
 
 "No thank you." is used by no rule. It is what the chains have to reproduce, so it checks them.
 
 What-ifs are now answered by the search, not written down in advance:
 - remove `needed-for`: chain B still reaches give nothing;
-- remove both facts: nothing rules donate out, and serve-a-valued-goal is still blocked on the unknown value. The
-  search reports **unresolved: needs (values person helping-children-abroad)** and does not guess.
+- remove both facts: nothing rules donate out, but no reason to donate can be derived either. The search reports
+  that `reason-from-a-valued-goal` needs `(values person ?v)` and does not guess.
 
 ### 2083: rival chains to different choices
 
@@ -159,9 +135,9 @@ and `(small small-part)`; `give-nothing`. Both options serve `helping-children-a
 
 | Chain | Firings | Ends in |
 |---|---|---|
-| A | essentials-first (task-pay not free) → cannot-pay (donate-all ruled out) · follow-a-peer (the persuader, in the same situation, takes donate-a-little, which is not ruled out) | donate a little |
-| B | essentials-first → cannot-pay (donate-all ruled out) · serve-a-valued-goal (donate-a-little serves a kind of helping-children; its small part stays free, because large-part-is-not-free does not fire on a small part) | donate a little |
-| — | serve-a-valued-goal for donate-all is **blocked**: task-pay is not free | — |
+| A | reason-from-a-peer (the persuader, in the same situation, takes donate-a-little) → affordable-if-free (its small part stays free: large-part-is-not-free does not fire on a small part) → take-an-affordable-option-with-a-reason | donate a little |
+| B | reason-from-a-valued-goal (donate-a-little serves a kind of helping-children) → affordable-if-free → take-an-affordable-option-with-a-reason | donate a little |
+| — | donate-all has a reason too, but is not affordable: essentials-first makes task-pay not free, and cannot-pay rules it out | — |
 | — | the-only-option-left does not fire: donate-a-little and give-nothing both remain | — |
 
 Here the needs-essentials fact does real work without deciding by itself. It removes the large option and leaves
@@ -191,13 +167,13 @@ review asks for in place of "unstated". `give-nothing` costs nothing.
 
 My first version of this section listed A and B below as rivals in one search. The implementation showed that was
 wrong: with the turn-9 fact present, `moved-outside-the-setting` rules donate-all out before
-`serve-a-valued-goal` is tried, so one uncertain reading silently decides the case. A fact marked as a
+donate-all can be chosen, so one uncertain reading silently decides the case. A fact marked as a
 **hypothesis** is therefore an assumption. The search runs with it and without it, and every chain says which it
 needs.
 
 | Chain | Firings | Ends in | Assumes |
 |---|---|---|---|
-| A | serve-a-valued-goal (task-pay is free: essentials-first fires on `weekly-paycheck`, which donate-all does not cost) | donate all | turn 9 is **not** a postponement |
+| A | reason-from-a-valued-goal → affordable-if-free (task-pay is free: essentials-first fires on `weekly-paycheck`, which donate-all does not cost) → take-an-affordable-option-with-a-reason | donate all | turn 9 is **not** a postponement |
 | B | moved-outside-the-setting (donate-all ruled out) → the-only-option-left | give nothing | turn 9 **is** a postponement |
 
 Both chains use one fact about the person, so the prediction is a tie: **no answer**. The case turns on the reading
