@@ -32,3 +32,51 @@ This is a pilot of the pipeline and the library. It has no pass mark, and predic
   to be unreproduced, and to show up as a rule gap.
 - Chains toward donating need `(values person ...)` or a peer who takes an option. Warm talk that names no goal
   will leave `reason-from-a-valued-goal` blocked.
+
+## Results (2026-09-28; no outcome read)
+
+`pipeline.py` → `data/summary.json`, `data/results.jsonl`, and the programs in `data/programs/`.
+
+| Measure | Count |
+|---|---|
+| records passing every check (quotes, predicates, provenance) | 20 of 20 |
+| programs the runtime accepts | 20 of 20 |
+| programs where some chain reaches an option | 18 of 20 |
+| programs where chains reach different options | 14 |
+| a single prediction | 6 (4 give nothing, 2 donate a little); the other 14 tie or reach nothing |
+| targets (statements of the choice) reproduced by some chain | 18 of 27 |
+| "give nothing" targets reproduced | 4 of 11 |
+| hypothesis facts | 27 (1.35 per conversation) |
+| gaps recorded | 57 (36 predicate, 21 rule) |
+
+**Rules:**
+- `essentials-first`, `large-part-is-not-free` and `cannot-pay` never fired. Money needs were attached to other
+  resources ("household money", "buying blocks for a child"), which `needed-for … essentials` does not read.
+- `reason-from-a-valued-goal` fired in 28 chains, and `already-covered` in 18.
+
+**Why 14 programs give no single prediction:** in 13 of them, the same reason reaches both *donate all* and *donate a
+little*. Nothing in `general-v1` separates the size of a gift.
+
+**Recurring gaps**, the input to library maintenance. Each count is the number of conversations raising it:
+
+| Gap | Conversations |
+|---|---|
+| how much is enough or spare: "a small amount is enough", "spare money, not much", a cap | 8: 4385, 6831, 12036, 12274, 14535, 15624, 17018, 18473 |
+| past giving read only as "need already met"; nothing says "gives again", or records a single past gift | 7: 6831, 9226, 10246, 12522, 17018, 19330, 19962 |
+| the amount taken from the persuader's ask or figure | 6: 12274, 14149, 15624, 17018, 18473, 19962 |
+| doubting that the gift reaches its goal, or needing proof or a trusted recipient | 4: 5987, 8880, 14149, 18852 |
+| a resource committed to something other than essentials, or "nothing to spare" | 3: 10246, 14535, 17383 |
+| `puts-first` is declared, and no rule reads it | 3: 12036, 14535, 17383 |
+
+**Where the chains contradict the person:**
+- 19962 promises $50, and 9226 promises half her earnings.
+- In both, `already-covered` reads their regular giving as "need already met" and reaches *give nothing*.
+- This is the past-giving gap above: one rule reading a fact in only one direction.
+
+**Expected before running:** give-nothing targets largely unreproduced, confirmed (4 of 11). The cause was not the
+one predicted: no money need reached `task-pay`. The missing "nothing to spare" and the unread `puts-first` are what
+leave refusals without a chain.
+
+**Record to review:** in 6831 the subagent added `(values person charity)` as a hypothesis mainly to connect
+"helping those in need" to the charity. That comes close to writing a fact so that a rule fires, which the
+instructions forbid.

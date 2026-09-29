@@ -1,0 +1,51 @@
+{
+ "conversations": 20,
+ "with output": 20,
+ "records with a problem": 0,
+ "programs the runtime accepts": 20,
+ "reach any option": 18,
+ "targets": 27,
+ "targets reproduced by a chain": 18,
+ "rival chains to different options": 14,
+ "predictions": {
+  "donate-a-little": 2,
+  "None": 14,
+  "give-nothing": 4
+ },
+ "rules fired (chains using them)": {
+  "affordable-if-free": 29,
+  "take-an-affordable-option-with-a-reason": 29,
+  "reason-from-a-valued-goal": 28,
+  "no-reason-to-pay": 24,
+  "already-covered": 18,
+  "the-only-option-left": 14,
+  "moved-outside-the-setting": 4,
+  "reason-from-a-peer": 1
+ },
+ "rules never fired": [
+  "essentials-first",
+  "large-part-is-not-free",
+  "cannot-pay"
+ ],
+ "blocked needs": {
+  "(needed-for ?r essentials)": 20,
+  "(contributes-regularly person ?k)": 19,
+  "(moves-action-later person ?o)": 19,
+  "(takes ?p ?o)": 19,
+  "(values person ?v)": 15
+ },
+ "gaps by kind": {
+  "rule": 21,
+  "predicate": 36
+ },
+ "facts by predicate": {
+  "values": 17,
+  "contributes-regularly": 6,
+  "moves-action-later": 6,
+  "needed-for": 4,
+  "puts-first": 3,
+  "same-situation": 1,
+  "takes": 1
+ },
+ "hypothesis facts": 27
+}
