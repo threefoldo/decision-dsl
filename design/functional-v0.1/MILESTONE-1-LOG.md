@@ -23,3 +23,14 @@ The check failure in 14433: phase 2 wrote facts for evidence no phase-1 function
 never write a fact without a phase-1 function; note the missed item instead.
 
 Pilots 04 and 05 shaped these fixes, so they no longer count. Round 2 uses two new pilots, 06 and 07.
+
+**Criterion 4 for round 1** (gaps raised in 3 or more conversations of pilots 04 and 05):
+
+| Gap group | Decision |
+|---|---|
+| interest in helping, which no rule read | adopted: `reason-from-interest` (S) |
+| money in general, not tied to the task payment | adopted: world fact `(part-of task-pay money)` and `withheld-reaches-parts` (T) |
+| nothing to spare written as a need that leaves a small part free | extraction guidance, not a rule: `none-to-spare` |
+| approval of the charity, which no rule reads (7124, 8696, 11974, 18392) | **rejected as a reason:** approving of a recipient without committing is not a reason to give (the vocabulary was added in v5 for this reason). It stays a fact no rule reads |
+| considering an amount, which no rule reads (6898, 8696, 11974) | **rejected as a reason:** considering is not yet a reason. It stays a fact (Norman on 17221: "facts and preferences, not related with rules or choices") |
+| `puts-first`, still read by no rule (6898, and earlier 12036, 14535, 18621) | **rejected as its own rule:** its uses differ (one's own needs, one's own country, local causes), and each is carried by a more precise predicate, `none-to-spare` or `requires` |
