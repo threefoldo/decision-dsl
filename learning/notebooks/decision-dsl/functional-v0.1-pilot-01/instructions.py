@@ -1,12 +1,16 @@
 """Write INSTRUCTIONS.md for the pilot's subagents: pipeline steps 1–4 (skills .claude/skills/decision-*),
 specialized to the PersuasionForGood donation decision and the shared library general-v1.
 
-    python instructions.py
+    python instructions.py                         # general-v1 -> INSTRUCTIONS.md (the first run)
+    python instructions.py general-v2 v2           # general-v2 -> v2/INSTRUCTIONS.md
 """
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-LIBRARY = HERE.parents[3] / 'lib/representation/functional-v0.1/library/general-v1.dsl'
+LIBNAME = sys.argv[1] if len(sys.argv) > 1 else 'general-v1'
+OUT = HERE / (sys.argv[2] if len(sys.argv) > 2 else '.') / 'INSTRUCTIONS.md'
+LIBRARY = HERE.parents[3] / f'lib/representation/functional-v0.1/library/{LIBNAME}.dsl'
 
 FRAME = '''(options
   (donate-all      (costs task-pay)   (serves helping-children-abroad))
@@ -14,6 +18,10 @@ FRAME = '''(options
   (give-nothing    (costs nothing)))
 world facts: (part-of small-part task-pay) (small small-part)
              (kind-of helping-children-abroad helping-children) (kind-of helping-children-abroad charity)'''
+
+ASKS = ('' if LIBNAME == 'general-v1' else '''
+- `asks-for`: write only the request still standing at the end of the conversation, the last one the persuadee
+  answered. Earlier requests that were replaced are not facts.''')
 
 TEXT = f'''# Instructions: evidence, functions and facts for one donation decision
 
@@ -79,7 +87,7 @@ part of every program is:
 - If the words admit another reading that would change the fact, set "hypothesis": "the other reading". Use at
   most 6 per conversation.
 - Preferences are facts too, for example `(values person helping-children)`, when the words say the person cares
-  about that goal.
+  about that goal.{ASKS}
 
 **"targets"**: the persuadee's statements of their choice: refusals, promises, stated amounts, "I will ...".
 {{"option": "donate-all" | "donate-a-little" | "give-nothing", "evidence": "E2"}}. A target is NEVER also written
@@ -108,5 +116,6 @@ Each line of your input file is {{"id": ..., "conversation": "1 persuader: ...\\
 '''
 
 if __name__ == '__main__':
-    (HERE / 'INSTRUCTIONS.md').write_text(TEXT)
-    print('wrote INSTRUCTIONS.md,', len(TEXT), 'characters')
+    OUT.parent.mkdir(exist_ok=True)
+    OUT.write_text(TEXT)
+    print('wrote', OUT.relative_to(HERE), len(TEXT), 'characters')

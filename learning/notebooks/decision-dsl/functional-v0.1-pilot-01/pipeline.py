@@ -1,8 +1,11 @@
 """Pilot steps 5–7: check each record, assemble its functional-v0.1 program, run the search, and summarize.
 Problems are recorded, never repaired. Reads no outcome.
 
-    python pipeline.py        # data/outputs/*.jsonl -> data/programs/*.dsl, data/results.jsonl, data/summary.json
+    python pipeline.py                     # general-v1: data/outputs -> data/programs, results.jsonl, summary.json
+    python pipeline.py general-v2 v2       # general-v2: v2/data/outputs -> v2/data/...
+    python pipeline.py general-v2 data     # the first run's records, unchanged, on general-v2 -> data/on-general-v2/
 """
+import sys
 import json
 import re
 import subprocess
@@ -11,7 +14,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 RUNTIME = HERE.parents[3] / 'lib/representation/functional-v0.1'
-LIBRARY = (RUNTIME / 'library' / 'general-v1.dsl').read_text()
+LIBNAME = sys.argv[1] if len(sys.argv) > 1 else 'general-v1'
+RUN = sys.argv[2] if len(sys.argv) > 2 else None
+LIBRARY = (RUNTIME / 'library' / f'{LIBNAME}.dsl').read_text()
 PREDS = {m.group(1): (int(m.group(2)), m.group(3)) for m in re.finditer(r'\(predicate ([\w-]+) (\d+) (\w+)', LIBRARY)}
 RULES = re.findall(r'\(rule ([\w-]+)', LIBRARY)
 OPTIONS = ('donate-all', 'donate-a-little', 'give-nothing')
@@ -98,7 +103,7 @@ def program(rec):
     facts += [f'    (fact {w} (evidence world))' for w in WORLD]
     targets = [f'    (target {t["option"]} (words {dsl_string(ev.get(t["evidence"], {}).get("words", ""))}) (evidence {t["evidence"]}))'
                for t in rec.get('targets', []) if t.get('option') in OPTIONS]
-    return (f'(decision donation-{rec["id"]}\n  (uses general-v1)\n'
+    return (f'(decision donation-{rec["id"]}\n  (uses {LIBNAME})\n'
             '  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")\n'
             f'{FRAME}\n  (facts\n' + '\n'.join(facts) + ')\n  (targets\n' + '\n'.join(targets) + ')\n'
             '  (answer-with most-specific-chain))\n')
@@ -110,10 +115,17 @@ def run(text):
 
 
 if __name__ == '__main__':
+    # where the records come from, and where results go
+    if RUN in (None, 'data'):
+        src = HERE / 'data'
+        dst = HERE / 'data' if LIBNAME == 'general-v1' else HERE / 'data' / f'on-{LIBNAME}'
+    else:
+        src = dst = HERE / RUN / 'data'
+    dst.mkdir(parents=True, exist_ok=True)
     convs = {json.loads(l)['id']: json.loads(l)['conversation'] for f in (HERE / 'data' / 'inputs').glob('*.jsonl') for l in f.open()}
     ids = json.loads((HERE / 'data' / 'ids.json').read_text())['ids']
-    recs = {str(json.loads(l)['id']): json.loads(l) for f in (HERE / 'data' / 'outputs').glob('*.jsonl') for l in f.open() if l.strip()}
-    (HERE / 'data' / 'programs').mkdir(exist_ok=True)
+    recs = {str(json.loads(l)['id']): json.loads(l) for f in (src / 'outputs').glob('*.jsonl') for l in f.open() if l.strip()}
+    (dst / 'programs').mkdir(exist_ok=True)
     results = []
     for cid in ids:
         rec = recs.get(cid)
@@ -121,10 +133,10 @@ if __name__ == '__main__':
             results.append({'id': cid, 'problems': ['no output line']})
             continue
         text = program(rec)
-        (HERE / 'data' / 'programs' / f'{cid}.dsl').write_text(text)
+        (dst / 'programs' / f'{cid}.dsl').write_text(text)
         r = run(text)
         results.append({'id': cid, 'problems': check(rec, convs[cid]), 'run': r})
-    with (HERE / 'data' / 'results.jsonl').open('w') as f:
+    with (dst / 'results.jsonl').open('w') as f:
         for r in results:
             f.write(json.dumps(r, ensure_ascii=False) + '\n')
     ok = [r for r in results if r.get('run', {}).get('status') == 'ok']
@@ -146,5 +158,5 @@ if __name__ == '__main__':
         'facts by predicate': dict(Counter(re.match(r'\((\S+)', x['atom']).group(1) for c in recs.values() for x in c.get('facts', []) if x.get('atom', '').startswith('(')).most_common()),
         'hypothesis facts': sum(bool(x.get('hypothesis')) for c in recs.values() for x in c.get('facts', [])),
     }
-    (HERE / 'data' / 'summary.json').write_text(json.dumps(summary, indent=1) + '\n')
+    (dst / 'summary.json').write_text(json.dumps(summary, indent=1) + '\n')
     print(json.dumps(summary, indent=1))
