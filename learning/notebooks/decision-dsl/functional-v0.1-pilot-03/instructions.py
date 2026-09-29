@@ -8,14 +8,16 @@
     python instructions.py general-v3      # PHASE2-general-v3.md (PHASE1.md is library-independent)
     python instructions.py general-v3 --r2 # PHASE2-general-v3-r2.md: each sentence stands on its own
     python instructions.py general-v3 --r3 # also: only a committed declaration is a statement of the choice
+    python instructions.py general-v4      # PHASE2-general-v4.md: all revisions, plus facts recorded whether or not a rule reads them
 """
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 LIBNAME = sys.argv[1] if len(sys.argv) > 1 else 'general-v2'
-R2 = '--r2' in sys.argv or '--r3' in sys.argv   # revision 2 (Norman, 2026-09-28): each sentence stands on its own
-R3 = '--r3' in sys.argv   # revision 3 (Norman, 2026-09-28): only a committed declaration is a statement of the choice
+V4 = LIBNAME not in ('general-v1', 'general-v2', 'general-v3')   # v4 on: every revision below, as in the skills
+R2 = V4 or '--r2' in sys.argv or '--r3' in sys.argv   # revision 2 (Norman, 2026-09-28): each sentence stands on its own
+R3 = V4 or '--r3' in sys.argv   # revision 3 (Norman, 2026-09-28): only a committed declaration is a statement of the choice
 LIBRARY = (HERE.parents[3] / f'lib/representation/functional-v0.1/library/{LIBNAME}.dsl').read_text()
 
 SETTING = '''In an online study, a "persuader" asks a "persuadee" to donate part of their $2 task payment to the charity Save
@@ -92,6 +94,13 @@ preferences about the person:
 - a condition ("If I donate ten cents, will you...?");
 - how the gift would be paid ("I will use a money order").'''
 
+ANYFACT = '' if not V4 else '''
+- **Record facts and preferences whether or not a rule reads them.** Considering an amount (`considers`), worrying
+  it is not enough (`worries-too-little`), interest (`interested-in`), asking about something (`asks-about`), and
+  how the person would pay (`pays-by`) are facts about the person. If no predicate can state a fact, record a
+  "predicate" gap. Record a "rule" gap only for a function that favours an option when no rule reads its facts
+  toward that option.'''
+
 PHASE2 = f'''# Phase 2: facts, targets and gaps (pipeline step 4)
 
 {SETTING}
@@ -126,7 +135,7 @@ world facts: (part-of small-part task-pay) (small small-part)
 - If the words admit another reading that would change the fact, set "hypothesis": "the other reading". Use at
   most 6 per conversation.
 - Preferences are facts too, for example `(values person helping-children)`, when the words say the person cares
-  about that goal.
+  about that goal.{ANYFACT}
 
 **"targets"**: the persuadee's statements of their choice, from the phase-1 evidence.{STATEMENTS}
 {{"option": "donate-all" | "donate-a-little" | "give-nothing"{DONATE}, "evidence": "E2"}}. A target is NEVER also
@@ -154,6 +163,6 @@ Your inputs are the conversations file and the phase-1 records file; match them 
 
 if __name__ == '__main__':
     (HERE / 'PHASE1.md').write_text(PHASE1)
-    (HERE / ('PHASE2.md' if LIBNAME == 'general-v2' else f'PHASE2-{LIBNAME}{"-r3" if R3 else "-r2" if R2 else ""}.md')).write_text(PHASE2)
+    (HERE / ('PHASE2.md' if LIBNAME == 'general-v2' else (f'PHASE2-{LIBNAME}.md' if V4 else f'PHASE2-{LIBNAME}{"-r3" if R3 else "-r2" if R2 else ""}.md'))).write_text(PHASE2)
     assert '(rule ' not in PHASE1 and '(predicate ' not in PHASE1   # phase 1 carries nothing of the library
     print('wrote PHASE1.md', len(PHASE1), 'and PHASE2.md', len(PHASE2), 'characters')

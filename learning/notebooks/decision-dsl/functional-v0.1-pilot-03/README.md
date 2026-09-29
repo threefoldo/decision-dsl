@@ -79,3 +79,19 @@ boundary.
 
 Three conversations barely test the library: in 13822 the pair agreed on a different charity, and in 19821 and
 20670 the roles seem reversed.
+
+## Corrections from Norman, and phase 2 redone on general-v4 (set up 2026-09-28, before generation)
+
+1. **Statements constrain chains.** A chain that contradicts the binding statement (the latest one) fails and is
+   excluded. Rerun on the unchanged v3 records: 16 of the 16 statements are explained, and 23 chains are excluded.
+2. **Each sentence stands on its own** (r2, `PHASE2-general-v3-r2.md` → `data/general-v3-phase2-r2/`). The
+   money-order sentence of 17221 stopped being a postponement. It became a gap, which was still wrong: see 3.
+3. **What counts as a statement:** only a committed declaration. "Is $2 OK?" means the person is considering $2,
+   perhaps afraid it is too little. "I will use a money order" is how to pay. Both are facts and preferences,
+   related to neither rules nor choices. The r2 records still counted "Is $2 ok?" as a statement.
+4. `general-v4` adds five person predicates (`considers`, `worries-too-little`, `interested-in`, `asks-about`,
+   `pays-by`), with no rules, so that such facts can be recorded.
+
+Phase 2 is redone with `PHASE2-general-v4.md`, which carries every correction, as the skills now do. Phase 1 is
+reused. Run: `pipeline.py general-v4 phase2-general-v4`. The check now counts a function that *is* a statement as
+carried by it.

@@ -51,3 +51,17 @@ re-extraction and pilot 02), and no outcome was read. No v2 rule is changed.
 - **Not adopted: K** (`requires-proof`). It overlapped D. Extraction writes `doubts-effect` instead when the person
   demands proof and has none.
 - Check: 0 errors. Warning: `puts-first` is read by no rule.
+
+## general-v4 · 2026-09-28
+
+Approved by Norman. Five person predicates are added, and no rule is added or changed. Facts and preferences are
+recorded whether or not a rule reads them. In pilot 03, 17221, "Is $2 ok?" (considering $2, perhaps worried it is too
+little) and "I will use a money order" (how to pay) could only be forced into the wrong predicate or recorded as gaps.
+
+- `considers`: the person is considering an option, not yet committed to it.
+- `worries-too-little`: the person worries an option is not enough.
+- `interested-in`: the person is interested in taking some option serving a goal.
+- `asks-about`: the person asks about something before deciding.
+- `pays-by`: how the person would pay.
+
+Check: 0 errors. Warnings: `puts-first` and the five new predicates are read by no rule. They stay as vocabulary.

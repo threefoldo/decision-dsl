@@ -87,6 +87,8 @@ def check(rec, conv):
         if t.get('option') not in OPTIONS + ('donate',) or t.get('evidence') not in ev:   # donate: amount not stated
             p.append(f'target {t}: option or evidence unknown')
     covered = {x.get('function') for x in rec.get('facts', [])} | {g.get('function') for g in rec.get('gaps', [])}
+    stated = {t.get('evidence') for t in rec.get('targets', [])}     # a function that is the statement itself is carried by it
+    covered |= {f.get('id') for f in fn.values() if set(f.get('evidence') or []) & stated}
     for f in fn.values():
         if f.get('status') != 'resolved' and f.get('id') not in covered:
             p.append(f'function {f.get("id")}: neither facts nor a gap')
