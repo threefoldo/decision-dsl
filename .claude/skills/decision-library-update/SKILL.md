@@ -58,7 +58,15 @@ or not a rule reads them.
 For each group with 3 or more decisions, write the smallest set of predicates and rules that carries it. A group
 that is only a missing word needs only a predicate.
 
-**Predicates** go in `(predicate NAME ARITY person|world|derived (says "..."))`.
+**Layers.** Put each entry at the most general layer where it holds:
+- the global library for rules (`general-vN`);
+- a domain library (`(extends general-vN)`) for knowledge universal within a domain;
+- a scenario library for one task's options and world facts.
+
+**Predicates** go in `(predicate NAME ARITY person|world|derived|statement [(category C)] (says "..."))`. Every
+person predicate declares its category: event, state, belief, preference, habit or bias. A `statement` predicate
+is never read by rules. What contradicts it is declared with
+`(conflicts (STATEMENT ...) (PRED ...) [(when WORLD-ATOM ...)])`.
 - `person` is what extraction can state from someone's words, and is open world.
 - `world` covers options and general knowledge, and is closed world.
 - `derived` is what only rules conclude.

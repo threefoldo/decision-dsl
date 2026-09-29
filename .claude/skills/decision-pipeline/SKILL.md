@@ -11,7 +11,7 @@ description: >-
 # Decision pipeline: evidence → function → facts → chains
 
 Design records: `design/process-v0.1/DISCUSSION.md` §5 (the pipeline) and `design/functional-v0.1/NOTE.md` (the
-representation: condition–action rules that chain). Runtime: `lib/representation/functional-v0.1/`.
+representation: condition–action rules that chain). Runtime: `lib/representation/functional-v0.2/` (v0.1 stays as Milestone 1 used it).
 
 ## The boundary
 
@@ -33,7 +33,7 @@ or makes a choice. A chain ends in a choice. The chains are the process; a progr
 | 3. Write the functional specification | Claude, **without the library** | `decision-functional-spec` |
 | 4. State the situation as facts and preferences; record statements of the choice and gaps | Claude | `decision-computational-interpretation` |
 | 5. Assemble the program | Claude or code | `decision-computational-interpretation` |
-| 6. Search for chains | runtime | `racket lib/representation/functional-v0.1/run.rkt` |
+| 6. Search for chains | runtime | `racket lib/representation/functional-v0.2/run.rkt` |
 | 7. Trace each chain back to the evidence | Claude or code | `decision-trace-compare` |
 
 Do the steps in order, and write each step's output before starting the next. **Step 3 must be written by someone
@@ -54,13 +54,17 @@ When subagents do the work, use two per batch:
 5. **Facts and preferences are recorded whether or not any rule reads them.** How the person would pay, what they
    asked about, what they are considering: these are facts about the person. A rule that reads them may come
    later.
-6. **Statements of the choice constrain the chains, and are never facts.** A statement of the choice is a
+6. **Universal knowledge is layered; case knowledge has categories** (functional-v0.2). Rules, domain knowledge and
+   the scenario's options and world facts are universal at their level (global, domain, scenario): none is unique to
+   one person or one time. Case knowledge is split into event (fixed), state, belief, preference (including wants
+   and feelings), habit and bias. See `decision-computational-interpretation`.
+7. **Statements are hard constraints, and are never facts.** They are the choice and approval. A statement of the choice is a
    committed declaration of what the person does about it: "I'll take the job", "No, thank you", "I will give
    $10". No rule reads it. A chain whose choice contradicts the binding statement (the latest one) fails and is
    excluded. If no chain agrees with it, the decision is unexplained by the library. That is reported, never
    patched. Questions ("Is $10 enough?"), interest ("I'd be interested"), and conditions ("if you match it") are
    **not** statements. They are facts or preferences.
-7. **No rules in extraction.** Only facts, preferences, hypotheses, statements of the choice, and gaps.
+8. **No rules in extraction.** Only facts, preferences, hypotheses, statements of the choice, and gaps.
 
 ## The record (one per decision, JSON)
 

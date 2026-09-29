@@ -15,7 +15,7 @@ Part of `decision-pipeline`.
 ## Step 6: search (runtime)
 
 ```sh
-racket lib/representation/functional-v0.1/run.rkt < program.dsl
+racket lib/representation/functional-v0.2/run.rkt < program.dsl
 ```
 
 The output JSON has:
@@ -24,7 +24,10 @@ The output JSON has:
   - `facts`: the facts used, with the source's words and evidence ids;
   - `person_facts`: how many facts about the person it uses;
   - `assumes`: the hypotheses it needs true or false;
-  - `status`: `consistent`, or `contradicts the statement`.
+  - `status`: `consistent`, `contradicts the statement`, or `conflicts with an approval` (with `conflicts` saying
+    which fact contradicts which approval);
+  - `kind`: `support` (a rule chose the option for a reason) or `elimination` (the other options were ruled out),
+    and `variants`: how many reorderings of the same path were collapsed into it.
 - `eliminations`: how each ruled-out option was ruled out. These rules shape the result but never appear in a
   chain to the choice that remains.
 - `blocked_rules`: the rules that could not fire because something about the person is unknown, and what each one

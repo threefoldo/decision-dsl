@@ -40,7 +40,7 @@
   ;; name -> (arity . kind); kind-of is reflexive; only-remaining is a condition, not a stored fact
   (hash 'option '(1 . world) 'kind-of '(2 . world) 'only-remaining '(1 . builtin)))
 
-(struct lib (name preds consts facts rules cats conflicts) #:transparent)
+(struct lib (name preds consts facts rules cats conflicts options) #:transparent)
 (define CATEGORIES '(event state belief preference habit bias))
 (struct rule (name says source conds actions stratum) #:transparent)
 
@@ -54,20 +54,23 @@
 
 (define (load-library name dir)
   (define form (let ([fs (read-forms (library-path name dir))]) (if (and (= 1 (length fs)) (pair? (car fs)) (eq? (caar fs) 'library)) (car fs) (fail "library ~a: expected one (library ...) form" name))))
+  ;; v0.2: universal knowledge is layered (Norman: global, domain or scenario "universal"). A library may extend
+  ;; another; it inherits the parent's predicates, constants, world facts, rules, conflicts and options.
+  (define parent (let ([e (clause-value form 'extends)]) (and e (load-library e dir))))
   (define preds
-    (for/fold ([h BUILTIN]) ([p (clauses form 'predicate)])
+    (for/fold ([h (if parent (lib-preds parent) BUILTIN)]) ([p (clauses form 'predicate)])
       (unless (and (>= (length p) 5) (symbol? (cadr p)) (exact-nonnegative-integer? (caddr p)) (memq (cadddr p) '(person world derived statement)))
         (fail "predicate declaration must be (predicate NAME ARITY person|world|derived|statement [(category C)] (says \"...\")): ~s" p))
       (when (hash-ref h (cadr p) #f) (fail "predicate ~a declared twice" (cadr p)))
       (hash-set h (cadr p) (cons (caddr p) (cadddr p)))))
   ;; v0.2: a person predicate may declare its category (event, state, belief, preference, habit, bias)
   (define cats
-    (for/hash ([p (clauses form 'predicate)] #:when (clause p 'category))
+    (for/fold ([h (if parent (lib-cats parent) (hash))]) ([p (clauses form 'predicate)] #:when (clause p 'category))
       (define c (clause-value p 'category))
       (unless (and (eq? (cadddr p) 'person) (memq c CATEGORIES))
         (fail "predicate ~a: (category ~a) is for person predicates, one of ~a" (cadr p) c CATEGORIES))
-      (values (cadr p) c)))
-  (define consts (list->set (cons 'person (append* (map cdr (clauses form 'constants))))))
+      (hash-set h (cadr p) c)))
+  (define consts (set-union (if parent (lib-consts parent) (set)) (list->set (cons 'person (append* (map cdr (clauses form 'constants)))))))
   (define facts
     (for/list ([f (clauses form 'fact)])
       (define p (cadr f))
@@ -75,7 +78,8 @@
       (unless (eq? (cdr (hash-ref preds (car p))) 'world) (fail "library fact ~s: only world facts may be stated in a library" p))
       (unless (clause-value f 'source) (fail "library fact ~s has no (source ...)" p))
       p))
-  (define rules (for/list ([r (clauses form 'rule)]) (parse-rule r preds consts)))
+  (define all-facts (append (if parent (lib-facts parent) '()) facts))
+  (define rules (append (if parent (lib-rules parent) '()) (for/list ([r (clauses form 'rule)]) (parse-rule r preds consts))))
   ;; statements are never read by rules (a statement is not a fact)
   (for* ([r rules] [c (rule-conds r)])
     (define a (if (eq? (car c) 'no) (cadr c) c))
@@ -91,7 +95,8 @@
       (for ([w conds]) (check-atom w preds "conflicts (when ...)")
         (unless (eq? (cdr (hash-ref preds (car w))) 'world) (fail "conflicts: (when ...) may test only world facts: ~s" c)))
       (list (cadr c) (caddr c) conds)))
-  (lib (cadr form) preds consts facts (stratify rules preds) cats conflicts))
+  (define options (let ([o (clause form 'options)]) (if o (cdr o) (if parent (lib-options parent) '()))))
+  (lib (cadr form) preds consts all-facts (stratify rules preds) cats (append (if parent (lib-conflicts parent) '()) conflicts) options))
 
 (define (check-atom a preds where)
   (unless (and (pair? a) (symbol? (car a))) (fail "~a: expected (PREDICATE ARG ...), got ~s" where a))
@@ -173,7 +178,7 @@
       (fail "a program may contain only ~a; rules belong in the shared library: ~s"
             (string-join (map symbol->string PROGRAM-CLAUSES) ", ") (if (pair? c) (car c) c))))
   (define options
-    (for/list ([o (cdr (or (clause form 'options) (fail "program has no (options ...)")))])
+    (for/list ([o (let ([c (clause form 'options)]) (cond [c (cdr c)] [(pair? (lib-options L)) (lib-options L)] [else (fail "program has no (options ...), and its library gives none")]))])
       (unless (and (pair? o) (symbol? (car o))) (fail "option must be (NAME (PROPERTY VALUE) ...): ~s" o))
       o))
   (when (< (length options) 2) (fail "a decision needs at least two options"))

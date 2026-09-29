@@ -139,3 +139,18 @@ options, and they conflict with the recorded approval. But the approval's words 
 often revolved around helping children". That is a habit or preference about the person's own giving, not approval
 of this recipient. Extraction under v0.2 must write an approval only for a judgment of **this** option or
 recipient ("they do great work", "yes, go ahead").
+
+## 9. Norman's answers (2026-09-29), and what they changed
+
+1. **"Feelings are preferences."** `moved-by-need`, `feels-duty`, `worries-too-little` and `rejects` are
+   preferences in general-v8.
+2. **"'I don't want to donate' — always preferences. A statement will be hard rules, a preference is relatively
+   flexible."** Only a committed declaration (the choice) or an approval is a statement. Wants are preferences.
+3. **"'Universal' in a sense, not unique to one person or one time. It's ok to have a global 'universal', domain
+   'universal', or scenario 'universal'."** Libraries are layered with `(extends ...)`:
+   - `general-v8`, global: the rules;
+   - `giving-v1`, domain: kinds of giving;
+   - `pfg-donation-v1`, scenario: this task's options and world facts, which programs no longer repeat.
+
+   `examples/1154-v02.dsl` uses the scenario layer and holds only the person's facts and the statement. It reaches
+   give nothing by two distinct paths (essentials; already covered).

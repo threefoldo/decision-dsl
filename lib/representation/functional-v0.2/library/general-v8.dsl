@@ -1,8 +1,9 @@
-;; general-v8 (functional-v0.2) · 2026-09-29 · design/functional-v0.2/DESIGN.md
+;; general-v8 (functional-v0.2) · 2026-09-29 · global layer · design/functional-v0.2/DESIGN.md
 ;; general-v7's rules unchanged. Every person predicate now declares its category (event, state, belief, preference,
 ;; habit, bias). `approves` is a statement (Norman: "Approval is a statement, a constraint"); rules never read it, and
-;; the (conflicts ...) declarations say which facts contradict it. The categories of moved-by-need, feels-duty,
-;; worries-too-little and rejects are provisional (DESIGN §7.1).
+;; the (conflicts ...) declarations say which facts contradict it. Feelings (moved-by-need, feels-duty,
+;; worries-too-little) and rejections are preferences (Norman, 2026-09-29). This is the global layer: domain and
+;; scenario libraries extend it.
 (library general-v8
   (constants essentials nothing)
 
@@ -30,13 +31,13 @@
   (predicate committed-elsewhere 2 person (category state) (says "?1 has already committed part of ?2 to other uses"))
   ;; v4: facts and preferences no rule reads yet
   (predicate considers 2 person (category preference) (says "?1 is considering option ?2, not yet committed to it"))
-  (predicate worries-too-little 2 person (category belief) (says "?1 worries that option ?2 is not enough"))
+  (predicate worries-too-little 2 person (category preference) (says "?1 worries that option ?2 is not enough"))
   (predicate interested-in 2 person (category preference) (says "?1 is interested in taking some option serving goal ?2"))
   (predicate asks-about 2 person (category event) (says "?1 asks about ?2 before deciding"))
   (predicate pays-by 2 person (category preference) (says "?1 would pay by means ?2"))
   ;; v5
   (predicate gave-example 2 person (category event) (says "?1, someone other than the decision-maker, has given to kind of goal ?2"))
-  (predicate moved-by-need 2 person (category state) (says "?1 is moved by the need behind kind of goal ?2"))
+  (predicate moved-by-need 2 person (category preference) (says "?1 is moved by the need behind kind of goal ?2"))
   (predicate requires 2 person (category preference) (says "?1 takes an option only if what it serves has property ?2"))
   (predicate has-property 2 world (says "goal ?1 has property ?2"))
   (predicate rejects 2 person (category preference) (says "?1 rejects what ?2 offered: a claim, a reason, a source, or the request"))
@@ -53,7 +54,7 @@
   (conflicts (approves person ?g) (rejects person ?o) (when (serves ?o ?g)))
   ;; v7
   (predicate means-limited 2 person (category state) (says "?1 has limited means in ?2: not all of it is free, though a little may be"))
-  (predicate feels-duty 2 person (category belief) (says "?1 feels a duty to help toward kind of goal ?2"))
+  (predicate feels-duty 2 person (category preference) (says "?1 feels a duty to help toward kind of goal ?2"))
   (predicate seldom-gives 2 person (category habit) (says "?1 seldom gives toward kind of goal ?2"))
   (predicate rapport-with 2 person (category state) (says "?1 has friendly rapport with ?2"))
   (predicate holds-choice 1 person (category habit) (says "?1 holds to a choice already stated when asked again"))

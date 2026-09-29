@@ -13,6 +13,34 @@ description: >-
 Part of `decision-pipeline`. Inputs: the record's `evidence` and `functions`, and the shared library
 (`lib/representation/functional-v0.1/library/`). Output: the record's `facts`, `targets` and `gaps`, and the program.
 
+## Categories (functional-v0.2)
+
+The **universal** side is not written by extraction. It is layered: global rules, then domain knowledge, then the
+scenario (its options and world facts). None of it is unique to one person or one time. Everything extraction
+writes is **case** knowledge, and each person fact belongs to the category its predicate declares:
+
+| Category | What it is | Test | Example |
+|---|---|---|---|
+| **event** | something that happened; it cannot change | could it be dated in the past, and would a later sentence only add to it? | "I paid last month", "I stopped giving" (the stopping) |
+| **state** | holds now, and can change | does "…still?" make sense? | "I'm short on cash this month" |
+| **belief** | what the person takes to be true | could it be right or wrong about the world? | "most of it goes to overhead" |
+| **preference** | ranks options or features; flexible. **Feelings and wants are preferences** | can it be read as "I'd rather…", or as a want or a feeling? | "I prefer money order", "I don't want to donate", "that is so sad" |
+| **habit** | a regular pattern of one's own acts | a frequency word, or "stopped/started X-ing"? | "I seldom give" |
+| **bias** | a systematic tendency in how the person evaluates | would it apply to an unrelated choice? usually a hypothesis | anchoring on the first amount named |
+
+**Statements are hard constraints, not facts.** A statement is a **committed declaration** that the chains must
+satisfy:
+- the **choice** ("I'll give $1", "No, thank you");
+- **approval** of this option or recipient ("they do great work", "yes, go ahead").
+
+A want ("I don't want to donate") is always a **preference**: flexible, a fact rules may read, never a constraint.
+An approval is written only for a judgment of *this* option or recipient. A remark about the person's own giving
+("the places I donate help children") is a habit or preference, not an approval.
+
+**Events are fixed.** An event is never a plain hypothesis. If the *reading* of an event is uncertain (which option
+the request named), give the other reading: `"alternative": "(asks-for persuader donate-all)"`. The search then runs
+with one reading or the other, never neither.
+
 ## What step 4 may write
 
 | Write | Never write |
@@ -20,7 +48,7 @@ Part of `decision-pipeline`. Inputs: the record's `evidence` and `functions`, an
 | facts about the people, in the library's **person** predicates | a rule, a meaning, or an order of rules |
 | preferences, such as `(values person GOAL)` or `(considers person OPTION)`, which are person facts too | a derived fact, such as `(ruled-out …)`: only rules conclude those |
 | hypotheses: a fact that is one reading among several, with the other reading named | a statement of the choice as a fact |
-| statements of the choice (`targets`): committed declarations only | a fact the words do not state, to make a chain work |
+| statements (`targets` for the choice, `statements` for approval): committed declarations only | a fact the words do not state, to make a chain work |
 | gaps: what the library cannot state or carry | two sentences joined into one fact that the words do not join |
 
 Rules are functional and shared. A rule written for one person would only restate what they did, and could never
