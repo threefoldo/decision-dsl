@@ -32,3 +32,22 @@ Approved by Norman after review ([draft-general-v2-REVIEW.md](draft-general-v2-R
 - Rejected: none. Recorded, not candidates (fewer than 3 decisions): a small amount is enough; another charity
   first; a closed list of charities; a shared role; matching another's gift; spreading gifts; own country first.
 - Check: 0 errors. Warning: `puts-first` is read by no rule.
+
+## general-v3 · 2026-09-28
+
+Approved by Norman after review ([draft-general-v3-REVIEW.md](draft-general-v3-REVIEW.md), with traces in
+`draft-general-v3-traces/`). The input was the gaps of the 40 conversations extracted on general-v2 (pilot 01's
+re-extraction and pilot 02), and no outcome was read. No v2 rule is changed.
+
+- **F** `larger-not-needed`, with person predicate `small-is-enough`: a person who believes a small amount achieves
+  the goal does not take the larger option. Decisions 4385, 6831, 3731, 13245, 18621, 19016.
+- **G** `reason-from-trust`, with person predicate `believes-effective`. Decisions 4385, 16790, 17322, 17738,
+  18764, 19016.
+- **H** `reason-from-an-open-request`, with person predicate `asks-for-some`: a request that names no amount.
+  Decisions 8880, 9226, 19962, 15475, 16790.
+- **I** `reason-from-a-match`, with person predicate `offers-to-match`. Decisions 12522, 8094, 17655, 18642.
+- **J** `partly-committed`, with person predicate `committed-elsewhere`: the whole is not free, and a small part may
+  be. Decisions 17018, 6281, 17322, 18621.
+- **Not adopted: K** (`requires-proof`). It overlapped D. Extraction writes `doubts-effect` instead when the person
+  demands proof and has none.
+- Check: 0 errors. Warning: `puts-first` is read by no rule.

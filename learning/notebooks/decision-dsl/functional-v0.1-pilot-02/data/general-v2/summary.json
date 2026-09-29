@@ -7,6 +7,8 @@
  "reach an option with no hypothesis assumed": 8,
  "targets": 22,
  "targets reproduced by a chain": 20,
+ "donate targets (amount not stated)": 0,
+ "donate targets reproduced": 0,
  "rival chains to different options": 13,
  "predictions": {
   "donate-a-little": 4,

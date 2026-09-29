@@ -3,7 +3,8 @@ targets, gaps); check, assemble, run on the library, and summarize. The checks a
 (`../functional-v0.1-pilot-01/pipeline.py`), unchanged. New here: phase 2 may only cite phase-1 evidence and
 functions, and the summary counts rules that rule an option out (the runtime's `eliminations`). Reads no outcome.
 
-    python pipeline.py general-v2
+    python pipeline.py general-v2                       # phase 2 in data/phase2
+    python pipeline.py general-v3 phase2-general-v3     # phase 2 redone on v3; phase 1 reused
 """
 import importlib.util
 import json
@@ -14,6 +15,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 LIBNAME = sys.argv[1] if len(sys.argv) > 1 else 'general-v2'
+PHASE2_DIR = sys.argv[2] if len(sys.argv) > 2 else 'phase2'
 _argv, sys.argv = sys.argv, ['pipeline.py', LIBNAME]          # pilot 01's module reads its library from argv
 _spec = importlib.util.spec_from_file_location('p1', HERE.parent / 'functional-v0.1-pilot-01' / 'pipeline.py')
 p1 = importlib.util.module_from_spec(_spec)
@@ -28,7 +30,7 @@ def lines(folder):
 if __name__ == '__main__':
     convs = {json.loads(l)['id']: json.loads(l)['conversation'] for f in (HERE / 'data' / 'inputs').glob('*.jsonl') for l in f.open()}
     ids = json.loads((HERE / 'data' / 'ids.json').read_text())['ids']
-    ph1, ph2 = lines(HERE / 'data' / 'phase1'), lines(HERE / 'data' / 'phase2')
+    ph1, ph2 = lines(HERE / 'data' / 'phase1'), lines(HERE / 'data' / PHASE2_DIR)
     out = HERE / 'data' / LIBNAME
     (out / 'programs').mkdir(parents=True, exist_ok=True)
     results, recs = [], {}
@@ -61,6 +63,9 @@ if __name__ == '__main__':
         'reach an option with no hypothesis assumed': sum(bool(firm(r)) for r in ok),
         'targets': sum(len(r['run']['targets']) for r in ok),
         'targets reproduced by a chain': sum(t['reproduced_by'] > 0 for r in ok for t in r['run']['targets']),
+        'donate targets (amount not stated)': sum(t.get('option') == 'donate' for c in recs.values() for t in c.get('targets', [])),
+        'donate targets reproduced': sum(any(c['option'].startswith('donate') for c in r['run']['chains'])
+                                         for r in ok for t in recs[r['id']].get('targets', []) if t.get('option') == 'donate'),
         'rival chains to different options': sum(sum(x['chains'] > 0 for x in r['run']['reachable']) > 1 for r in ok),
         'predictions': dict(Counter(str(r['run']['prediction']['answer']) for r in ok)),
         'rules in chains to a choice': dict(in_chains.most_common()),

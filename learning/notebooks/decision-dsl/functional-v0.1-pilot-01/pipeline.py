@@ -84,7 +84,7 @@ def check(rec, conv):
         if x.get('evidence') not in ev:
             p.append(f'fact {x["atom"]}: evidence {x.get("evidence")} not in the matrix')
     for t in rec.get('targets', []):
-        if t.get('option') not in OPTIONS or t.get('evidence') not in ev:
+        if t.get('option') not in OPTIONS + ('donate',) or t.get('evidence') not in ev:   # donate: amount not stated
             p.append(f'target {t}: option or evidence unknown')
     covered = {x.get('function') for x in rec.get('facts', [])} | {g.get('function') for g in rec.get('gaps', [])}
     for f in fn.values():

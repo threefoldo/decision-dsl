@@ -4,7 +4,8 @@
 - PHASE2.md (step 4: facts, targets, gaps). Given to a different subagent, with the phase-1 records and the
   library.
 
-    python instructions.py general-v2
+    python instructions.py general-v2      # PHASE1.md, PHASE2.md (pilot 02 as run)
+    python instructions.py general-v3      # PHASE2-general-v3.md (PHASE1.md is library-independent)
 """
 import sys
 from pathlib import Path
@@ -66,6 +67,12 @@ One JSON line per conversation: {{"id": "...", "evidence": [...], "unknown": [..
 Each line of your input file is {{"id": ..., "conversation": "1 persuader: ...\\n2 persuadee: ..."}}.
 '''
 
+V3 = '' if LIBNAME in ('general-v1', 'general-v2') else '''
+- `doubts-effect`: also write it when the person will take an option only with proof that it works, and has none
+  by the end of the conversation.'''
+DONATE = '' if LIBNAME in ('general-v1', 'general-v2') else ''' | "donate" (a choice to give with no amount
+stated, such as "Yes, I would be happy to donate")'''
+
 PHASE2 = f'''# Phase 2: facts, targets and gaps (pipeline step 4)
 
 {SETTING}
@@ -96,15 +103,15 @@ world facts: (part-of small-part task-pay) (small small-part)
   never a way to make a rule fire.
 - Write the state at the end of the conversation. A doubt that was answered is not a doubt.
 - `asks-for`: write only the request still standing at the end of the conversation, the last one the persuadee
-  answered. Earlier requests that were replaced are not facts.
+  answered. Earlier requests that were replaced are not facts.{V3}
 - If the words admit another reading that would change the fact, set "hypothesis": "the other reading". Use at
   most 6 per conversation.
 - Preferences are facts too, for example `(values person helping-children)`, when the words say the person cares
   about that goal.
 
 **"targets"**: the persuadee's statements of their choice, from the phase-1 evidence.
-{{"option": "donate-all" | "donate-a-little" | "give-nothing", "evidence": "E2"}}. A target is NEVER also written
-as a fact.
+{{"option": "donate-all" | "donate-a-little" | "give-nothing"{DONATE}, "evidence": "E2"}}. A target is NEVER also
+written as a fact.
 
 **"gaps"**: a function that the library cannot carry.
 - {{"function": "F3", "kind": "predicate", "note": "..."}}: no person predicate can state what it takes in. Say
@@ -128,6 +135,6 @@ Your inputs are the conversations file and the phase-1 records file; match them 
 
 if __name__ == '__main__':
     (HERE / 'PHASE1.md').write_text(PHASE1)
-    (HERE / 'PHASE2.md').write_text(PHASE2)
+    (HERE / ('PHASE2.md' if LIBNAME == 'general-v2' else f'PHASE2-{LIBNAME}.md')).write_text(PHASE2)
     assert '(rule ' not in PHASE1 and '(predicate ' not in PHASE1   # phase 1 carries nothing of the library
     print('wrote PHASE1.md', len(PHASE1), 'and PHASE2.md', len(PHASE2), 'characters')
