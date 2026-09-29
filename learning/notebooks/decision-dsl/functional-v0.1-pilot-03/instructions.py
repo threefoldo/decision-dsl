@@ -111,6 +111,19 @@ if V5:
 - Rejecting a claim, reason, source or the request is `(rejects person WHAT)`; leaving without a choice is
   `(leaves-undecided person)`; taking the task to be something else is `(takes-task-as person WHAT)`; an amount
   none of the options is, `(names-amount person AMOUNT)`; approving without committing, `(approves person WHAT)`.'''
+V6 = V5 and LIBNAME != 'general-v5'
+if V6:
+    ANYFACT += '''
+- Nothing to spare: when the words say the person has no money to spare or can barely meet their needs ("barely able
+  to pay for my own rent", "I can't afford anything", "I'm poor"), write `(none-to-spare person money)`, or
+  `task-pay` when the words name the payment. `needed-for` is for a need that still leaves some to spare.
+- A deferral or refusal covers every option the words cover. "Right now I can't" defers any gift, so write it for
+  each giving option, not only the whole.
+- Never write a fact without a phase-1 function. If phase 1 missed something, say so in "notes" instead.
+- Mark a fact as a hypothesis only when another reading is at least as plausible from the words **and** would change
+  the fact. The plain meaning of a sentence is not a hypothesis.'''
+
+FRAME_EXTRA = ' (part-of task-pay money)' if V6 else ''
 
 PHASE2 = f'''# Phase 2: facts, targets and gaps (pipeline step 4)
 
@@ -129,7 +142,7 @@ search finds what follows from the facts. The fixed part of every program is:
   (donate-a-little (costs small-part) (serves helping-children-abroad))
   (give-nothing    (costs nothing)))
 world facts: (part-of small-part task-pay) (small small-part)
-             (kind-of helping-children-abroad helping-children) (kind-of helping-children-abroad charity)
+             (kind-of helping-children-abroad helping-children) (kind-of helping-children-abroad charity){FRAME_EXTRA}
 ```
 
 **"facts"**: for each function, the person facts that state what it takes in.

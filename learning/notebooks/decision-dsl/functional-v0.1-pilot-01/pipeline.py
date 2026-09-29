@@ -27,6 +27,8 @@ FRAME = '''  (options
     (give-nothing (costs nothing)))'''
 WORLD = ['(part-of small-part task-pay)', '(small small-part)', '(kind-of helping-children-abroad helping-children)',
          '(kind-of helping-children-abroad charity)']
+if LIBNAME not in ('general-v1', 'general-v2', 'general-v3', 'general-v4', 'general-v5'):
+    WORLD = WORLD + ['(part-of task-pay money)']   # from v6: the task payment is part of the person's money
 
 
 def norm(s):

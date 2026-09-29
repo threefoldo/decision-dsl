@@ -1,0 +1,25 @@
+(decision donation-20283
+  (uses general-v5)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (interested-in person helping-children) (words "Yes, But how you get the amount from me?") (evidence E8))
+    (fact (approves person persuader-charity) (words "Your are doing a great job.") (evidence E14))
+    (fact (asks-for-some persuader helping-children) (words "Yes ,are you interested in donating?") (evidence E7))
+    (fact (leaves-undecided person) (words "what are the services provided in your charity?") (evidence E15))
+    (fact (asks-about person charity-details) (words "I like to get details about your charity.") (evidence E4))
+    (fact (asks-about person charity-size) (words "how many children are in your charity ?") (evidence E5))
+    (fact (asks-about person charity-services) (words "what are the services provided in your charity?") (evidence E12))
+    (fact (gave-example persuader helping-children) (words "yes,i donate some of the funds.") (evidence E11))
+    (fact (pays-by person bank-transfer) (words "yes, fine then Do you gave any donation to your charity?") (evidence E10))
+    (fact (takes-task-as person giving-by-bank-transfer) (words "yes, fine then Do you gave any donation to your charity?") (evidence E10) (hypothesis "the person knows the gift comes from the task payment and the bank-transfer answer did not matter"))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world)))
+  (targets
+)
+  (answer-with most-specific-chain))

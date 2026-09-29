@@ -76,3 +76,13 @@ of pilot 03 (on v4) and pilot 02 (on v3). No v4 rule is changed.
 - **R** `unmet-requirement`, with `requires` and world `has-property`: an option whose goal lacks a required property
   is ruled out.
 - Vocabulary with no rule: `rejects`, `leaves-undecided`, `takes-task-as`, `names-amount`, `approves`.
+
+## general-v6 · 2026-09-28 · released under standing instruction; review pending
+
+From Milestone 1, round 1 (the unexplained statements of pilots 04 and 05; see
+`design/functional-v0.1/MILESTONE-1-LOG.md`). No v5 rule is changed.
+- **S** `reason-from-interest`: interest in helping a kind of goal gives a reason (11974, 18392, 9730, 14433, 13392,
+  17221).
+- **T** `withheld-reaches-parts`: withholding a whole withholds its parts at every depth. With the task's new world fact
+  `(part-of task-pay money)`, "no money to spare" now reaches the task payment and its small part (9730; earlier
+  14535, 10246, 4650).

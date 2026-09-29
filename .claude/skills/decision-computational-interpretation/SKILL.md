@@ -53,9 +53,15 @@ rules. For every function in the specification:
    conditions actually read.
 6. **Write the end state.** Where the person changed their mind, write what holds at the end. A question that was
    answered is not an open question.
-7. **Hypotheses.** If the words admit another reading that would change a fact, set
-   `"hypothesis": "the other reading"`. The search runs with and without each hypothesis (at most 6 per program).
-8. **Gaps.** Record a gap wherever the library falls short:
+7. **Hypotheses.** Mark a fact as a hypothesis only when another reading is at least as plausible from the words
+   **and** would change the fact: `"hypothesis": "the other reading"`. The plain meaning of a sentence is not a
+   hypothesis. The search runs with and without each hypothesis (at most 6 per program).
+8. **Cover what the words cover.** A refusal, deferral or limit applies to every option the words cover ("not right
+   now" defers any option, not only the largest). Having nothing to spare is stated as nothing to spare, not as a
+   need that would still leave some over.
+9. **Every fact serves a function.** If step 3 missed something, record it in `notes`; do not write a fact with no
+   function.
+10. **Gaps.** Record a gap wherever the library falls short:
    - `{"function": "F3", "kind": "predicate", "note": "..."}` when no predicate can state what the words say. Say
      what a predicate would need to state.
    - `{"function": "F3", "kind": "rule", "note": "..."}` when the facts can be stated, the function favours an

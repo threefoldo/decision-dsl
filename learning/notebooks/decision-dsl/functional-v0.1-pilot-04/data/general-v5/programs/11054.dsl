@@ -1,0 +1,27 @@
+(decision donation-11054
+  (uses general-v5)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (doubts-effect person donate-all) (words "I think it's a scam") (evidence E2))
+    (fact (doubts-effect person donate-a-little) (words "I think it's a scam") (evidence E2))
+    (fact (rejects person need-appeal) (words "That is all your opinion. You have no facts to back that up.") (evidence E7))
+    (fact (rejects person efficiency-figure) (words "Like I said those are opinions. There are no facts that prove that to be true. There are no laws that stop them from lying to people either.") (evidence E9))
+    (fact (rejects person longevity-argument) (words "Yes they do. Have you ever heard of evangelism?") (evidence E13))
+    (fact (rejects person annual-report) (words "How does that equate to reporting financial information? That's nothing more than whats said in their infomercials.") (evidence E22))
+    (fact (values person helping-local-children) (words "No, I care about  kids in my community, who are in poverty. I have never seen this organization help them.") (evidence E18))
+    (fact (requires person local) (words "I'd rather contribute my donation locally. Rather than to a scam organization that only contributes in their infomercials.") (evidence E19))
+    (fact (rejects person selfishness-charge) (words "No, I care about  kids in my community, who are in poverty. I have never seen this organization help them.") (evidence E18) (hypothesis "the denial answers the charge of not caring about kids without bearing on the choice, which was already refused at turn 12"))
+    (fact (offers-to-match matching-partner) (words "Would you be willing to atleast donate some of what you are getting paid for this study?  Right now save the children has a partnership that will double any donation made so any little bit would help") (evidence E15))
+    (fact (asks-for-some persuader helping-children-abroad) (words "If you would just agree to donate some of your earnings from this hit them it would go much quicker.") (evidence E23))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world)))
+  (targets
+    (target give-nothing (words "I would not be willing to donate, because I have never seen any impact made by their organization. They also don't disclose their funds") (evidence E16) (turn 12))
+    (target give-nothing (words "I will not donate, because i do not trust the charity, and my donations would be better used right here in my own community.") (evidence E24) (turn 18)))
+  (answer-with most-specific-chain))

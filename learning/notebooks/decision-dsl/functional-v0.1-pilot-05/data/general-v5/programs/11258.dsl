@@ -1,0 +1,25 @@
+(decision donation-11258
+  (uses general-v5)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (asks-about person legitimacy) (words "How do i know if it's a legit organization") (evidence E8))
+    (fact (asks-about person share-reaching-children) (words "So if i donate will 100% of my donation go to a child?") (evidence E10))
+    (fact (doubts-effect person donate-a-little) (words "i just don't know why i've never heard about it") (evidence E12) (hypothesis "the persuader's answers (top rated, 86% to children) settled the doubt, and the remark is only surprise"))
+    (fact (doubts-effect person donate-all) (words "i just don't know why i've never heard about it") (evidence E12) (hypothesis "the persuader's answers (top rated, 86% to children) settled the doubt, and the remark is only surprise"))
+    (fact (values person helping-children) (words "I have a child so i'm all about helping kids") (evidence E5))
+    (fact (moved-by-need person helping-children) (words "that breaks my heart. I would do anything to protect my son") (evidence E14))
+    (fact (asks-for-some persuader charity) (words "And you can also protect those children if you donate to our fund!") (evidence E15))
+    (fact (contributes-regularly person charity) (words "I DO") (evidence E2) (hypothesis "'I DO' may be background only"))
+    (fact (contributes-regularly person church) (words "To church, I return tithes and I also do the offerings") (evidence E3) (hypothesis "the giving is already committed to church"))
+    (fact (leaves-undecided person) (words "I might donate") (evidence E16))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world)))
+  (targets
+)
+  (answer-with most-specific-chain))

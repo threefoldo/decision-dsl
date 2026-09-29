@@ -1,0 +1,25 @@
+(decision donation-18538
+  (uses general-v5)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (spare-only person small-part) (words "I mean I can only afford a little") (evidence E8))
+    (fact (needed-for task-pay essentials) (words "otherwise I wouldn't be doing HITS...;)") (evidence E9) (hypothesis "the person does HITs for extra money, not for essentials"))
+    (fact (asks-about person persuader-gift) (words "have you ever donated to them?") (evidence E5))
+    (fact (gave-example persuader helping-children) (words "I have a few times, through this HIT actually. At the end the researchers let us donate any amount of our task payment directly to the organization.") (evidence E6))
+    (fact (same-situation persuader person) (words "I have a few times, through this HIT actually. At the end the researchers let us donate any amount of our task payment directly to the organization.") (evidence E6))
+    (fact (asks-about person persuader-amount) (words "how much have you donated?") (evidence E7))
+    (fact (considers person donate-a-little) (words "sounds like a good idea, you think $.10 is good enough?") (evidence E11))
+    (fact (takes persuader donate-a-little) (words "I'm going to donate $.30") (evidence E15))
+    (fact (asks-about person charity-work) (words "what do they do?") (evidence E4))
+    (fact (approves person study-fundraising) (words "I hope the researchers raise a lot of money through this...") (evidence E16) (hypothesis "a general remark about the study's total, not about the person's own gift"))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world)))
+  (targets
+)
+  (answer-with most-specific-chain))

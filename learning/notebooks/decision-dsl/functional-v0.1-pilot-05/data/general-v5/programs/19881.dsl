@@ -1,0 +1,25 @@
+(decision donation-19881
+  (uses general-v5)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (values person helping-children) (words "Well I do like to help kids.") (evidence E3))
+    (fact (asks-about person charity) (words "Do you know anything about the STC charity?") (evidence E5))
+    (fact (asks-about person charity-name) (words "Just to confirm it is for the charity Save the Children, right?") (evidence E14))
+    (fact (doubts-effect person donate-a-little) (words "Ok would $. 05 help?") (evidence E15) (hypothesis "the question asks only whether $.05 is enough (worries-too-little), not whether giving works"))
+    (fact (asks-about person expected-amount) (words "Well how much were you asking for?") (evidence E8))
+    (fact (gave-example persuader helping-children) (words "i can not force you for the amount. i am going to donate $50 as off now") (evidence E9))
+    (fact (asks-for-some persuader helping-children) (words "can you please let me know the amount?") (evidence E11))
+    (fact (interested-in person helping-children) (words "Well I  think I can donate some of my pay.") (evidence E10))
+    (fact (considers person donate-a-little) (words "Well, I am sure I could give a little something.") (evidence E13) (hypothesis "a committed declaration to give a small amount"))
+    (fact (leaves-undecided person) (words "Ok would $. 05 help?") (evidence E15))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world)))
+  (targets
+)
+  (answer-with most-specific-chain))
