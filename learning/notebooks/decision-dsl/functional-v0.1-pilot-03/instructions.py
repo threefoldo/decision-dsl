@@ -1,0 +1,140 @@
+"""Write pilot 03's instructions (the same generator as pilot 02's) in two files, so that step 3 is done without the library:
+
+- PHASE1.md (steps 1–3: evidence and functions). Given to a subagent that never sees the library.
+- PHASE2.md (step 4: facts, targets, gaps). Given to a different subagent, with the phase-1 records and the
+  library.
+
+    python instructions.py general-v2      # PHASE1.md, PHASE2.md (pilot 02 as run)
+    python instructions.py general-v3      # PHASE2-general-v3.md (PHASE1.md is library-independent)
+"""
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+LIBNAME = sys.argv[1] if len(sys.argv) > 1 else 'general-v2'
+LIBRARY = (HERE.parents[3] / f'lib/representation/functional-v0.1/library/{LIBNAME}.dsl').read_text()
+
+SETTING = '''In an online study, a "persuader" asks a "persuadee" to donate part of their $2 task payment to the charity Save
+the Children. You do not know what the persuadee finally did. Every turn of the conversation is numbered; cite
+turns by that number.'''
+
+PHASE1 = f'''# Phase 1: evidence and functions (pipeline steps 1–3)
+
+{SETTING}
+
+This phase describes what happened and what each part did in the decision. It uses **only the conversation**. There
+is no rule library in this phase, so do not reason about which rules might apply.
+
+## Steps 1–2. Evidence: "evidence" and "unknown"
+
+Go through the conversation once for each type, and record every item bearing on what the persuadee had to do, or
+did, to reach a choice. Include items that point either way.
+
+| type | look for |
+|---|---|
+| task | what is asked, the options, limits the setting imposes |
+| behaviour | what the persuadee did: asked for information, changed the subject, stopped engaging |
+| verbal | promises, goals, constraints, preferences, explanations, feelings, confidence, misunderstandings, refusals |
+| order | what came first, what was revisited, where they changed their mind |
+| context | circumstances outside the task: history, obligations, prior habits |
+| intervention | something the persuader said or did, and the persuadee's response to it |
+| cross-case | other decisions by the same person |
+| exception | a place where an apparent regularity of this person's did not hold |
+
+Each item: {{"id": "E1", "turn": 6, "speaker": "persuadee", "type": "verbal", "kind": "constraint", "words": "..."}}
+- "words": exact words, character for character, from that numbered turn. "speaker" is whose turn it is. Quote the
+  persuader when what they said or did matters to the decision, including what they asked for.
+- For a task item from the setting, use "turn": null and describe it in "words".
+- Every type must appear in some item or in "unknown": a list of type names, such as ["cross-case"].
+- Record the persuadee's statements of their choice (refusals, promises, amounts, "I will ...") as evidence too.
+
+## Step 3. Functions: "functions"
+
+What parts of the evidence DID in the decision: roles, not factors. Not "money", but "needing the pay for bills
+means it cannot be given away". No weights or orderings the evidence does not give.
+
+Each: {{"id": "F1", "name": "...", "does": "what it takes in and what it does to the decision", "favours":
+"donate-all" | "donate-a-little" | "give-nothing" | "donate" | null, "evidence": ["E2"], "status": "supported" |
+"hypothesis" | "resolved"}}
+- hypothesis: the evidence admits another reading; name it in "does". resolved: it was active, then stopped
+  mattering (a doubt that was answered).
+- Giving the whole $2 is donate-all; any smaller amount is donate-a-little.
+
+## Output
+
+One JSON line per conversation: {{"id": "...", "evidence": [...], "unknown": [...], "functions": [...], "notes": "..."}}
+
+Each line of your input file is {{"id": ..., "conversation": "1 persuader: ...\\n2 persuadee: ..."}}.
+'''
+
+V3 = '' if LIBNAME in ('general-v1', 'general-v2') else '''
+- `doubts-effect`: also write it when the person will take an option only with proof that it works, and has none
+  by the end of the conversation.'''
+DONATE = '' if LIBNAME in ('general-v1', 'general-v2') else ''' | "donate" (a choice to give with no amount
+stated, such as "Yes, I would be happy to donate")'''
+
+PHASE2 = f'''# Phase 2: facts, targets and gaps (pipeline step 4)
+
+{SETTING}
+
+You receive each conversation together with its phase-1 record, which holds the evidence items and the functions,
+written by someone who had not seen the rules. **Do not change, add or remove evidence items or functions.** Your
+job is to describe the person's situation in the shared library's **person** predicates.
+
+The rules are shared by every decision and are maintained separately. **You never write a rule.** The runtime's
+search finds what follows from the facts. The fixed part of every program is:
+
+```
+(options
+  (donate-all      (costs task-pay)   (serves helping-children-abroad))
+  (donate-a-little (costs small-part) (serves helping-children-abroad))
+  (give-nothing    (costs nothing)))
+world facts: (part-of small-part task-pay) (small small-part)
+             (kind-of helping-children-abroad helping-children) (kind-of helping-children-abroad charity)
+```
+
+**"facts"**: for each function, the person facts that state what it takes in.
+{{"atom": "(needed-for task-pay essentials)", "function": "F2", "evidence": "E6", "hypothesis": null}}
+- Only predicates declared `person` in the library, with the declared number of arguments. Use `person` for the
+  persuadee and `persuader` for the persuader. Use the option names above; use `task-pay` for the $2 payment and
+  `small-part` for a small part of it. Where the words name something else (for example their weekly paycheck),
+  give it a plain name (`weekly-paycheck`). Do not make it `task-pay` unless the words tie it there.
+- Each fact cites the ONE phase-1 evidence item whose words state it. Write only what the words state. A fact is
+  never a way to make a rule fire.
+- Write the state at the end of the conversation. A doubt that was answered is not a doubt.
+- `asks-for`: write only the request still standing at the end of the conversation, the last one the persuadee
+  answered. Earlier requests that were replaced are not facts.{V3}
+- If the words admit another reading that would change the fact, set "hypothesis": "the other reading". Use at
+  most 6 per conversation.
+- Preferences are facts too, for example `(values person helping-children)`, when the words say the person cares
+  about that goal.
+
+**"targets"**: the persuadee's statements of their choice, from the phase-1 evidence.
+{{"option": "donate-all" | "donate-a-little" | "give-nothing"{DONATE}, "evidence": "E2"}}. A target is NEVER also
+written as a fact.
+
+**"gaps"**: a function that the library cannot carry.
+- {{"function": "F3", "kind": "predicate", "note": "..."}}: no person predicate can state what it takes in. Say
+  what one would need to state.
+- {{"function": "F3", "kind": "rule", "note": "..."}}: the facts can be written, but no rule reads them toward
+  what the function favours. Say what a general rule would need to conclude, in words that name no domain.
+Every function except resolved ones has facts, a gap, or both.
+
+## The shared library ({LIBNAME})
+
+```racket
+{LIBRARY}
+```
+
+## Output
+
+One JSON line per conversation: {{"id": "...", "facts": [...], "targets": [...], "gaps": [...], "notes": "..."}}
+
+Your inputs are the conversations file and the phase-1 records file; match them by "id".
+'''
+
+if __name__ == '__main__':
+    (HERE / 'PHASE1.md').write_text(PHASE1)
+    (HERE / ('PHASE2.md' if LIBNAME == 'general-v2' else f'PHASE2-{LIBNAME}.md')).write_text(PHASE2)
+    assert '(rule ' not in PHASE1 and '(predicate ' not in PHASE1   # phase 1 carries nothing of the library
+    print('wrote PHASE1.md', len(PHASE1), 'and PHASE2.md', len(PHASE2), 'characters')
