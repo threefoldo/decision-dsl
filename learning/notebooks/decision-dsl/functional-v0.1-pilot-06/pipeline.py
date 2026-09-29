@@ -37,7 +37,7 @@ if __name__ == '__main__':
         if cid not in ph1 or cid not in ph2:
             results.append({'id': cid, 'problems': [f'missing phase {"1" if cid not in ph1 else "2"}']})
             continue
-        rec = {**ph1[cid], **{k: ph2[cid].get(k, []) for k in ('facts', 'targets', 'gaps')}, 'id': cid,
+        rec = {**ph1[cid], **{k: ph2[cid].get(k, []) for k in ('facts', 'targets', 'gaps', 'carried')}, 'id': cid,
                'notes': {'phase1': ph1[cid].get('notes', ''), 'phase2': ph2[cid].get('notes', '')}}
         recs[cid] = rec
         problems = p1.check(rec, convs[cid])

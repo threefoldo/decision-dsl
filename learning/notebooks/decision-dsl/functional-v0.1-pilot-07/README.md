@@ -9,3 +9,7 @@ No outcome is read.
   nothing to spare, deferrals covering every option, no fact without a function, and hypotheses only for real
   alternatives.
 - **Run:** `pipeline.py general-v6 phase2`; score with `../functional-v0.1-milestone-1.py 07:general-v6`.
+
+## Results on general-v6
+
+Criteria 2, 3 and 5 are met; criterion 1 is not. See [MILESTONE-1-LOG.md](../../../../design/functional-v0.1/MILESTONE-1-LOG.md), round 2.

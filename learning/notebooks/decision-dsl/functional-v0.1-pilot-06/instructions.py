@@ -124,6 +124,17 @@ if V6:
   the fact. The plain meaning of a sentence is not a hypothesis.'''
 
 FRAME_EXTRA = ' (part-of task-pay money)' if V6 else ''
+V7 = V6 and LIBNAME != 'general-v6'
+if V7:
+    ANYFACT += '''
+- Limited means that still leave a little to spare ("money is tight", "out of work"): `(means-limited person money)`,
+  or `task-pay` when the words name it. A felt duty or obligation to help: `(feels-duty person KIND)`. Identifying
+  with those in need, for example as a parent: `(moved-by-need person KIND)`. Also available: `seldom-gives`,
+  `rapport-with`, `holds-choice`.
+- **"carried"**: a function with no fact and no gap because the end of the conversation settled it (a doubt that was
+  answered), or because the task's fixed options and world facts already state it. Record
+  `{"function": "F1", "by": "end-state" | "task", "note": "why"}`. Every function has facts, a gap, or a "carried"
+  entry.'''
 
 PHASE2 = f'''# Phase 2: facts, targets and gaps (pipeline step 4)
 
@@ -180,7 +191,7 @@ Every function except resolved ones has facts, a gap, or both.
 
 ## Output
 
-One JSON line per conversation: {{"id": "...", "facts": [...], "targets": [...], "gaps": [...], "notes": "..."}}
+One JSON line per conversation: {{"id": "...", "facts": [...], "targets": [...], "gaps": [...], "carried": [...], "notes": "..."}}
 
 Your inputs are the conversations file and the phase-1 records file; match them by "id".
 '''

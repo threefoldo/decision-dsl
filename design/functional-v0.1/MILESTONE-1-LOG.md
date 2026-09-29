@@ -34,3 +34,32 @@ Pilots 04 and 05 shaped these fixes, so they no longer count. Round 2 uses two n
 | approval of the charity, which no rule reads (7124, 8696, 11974, 18392) | **rejected as a reason:** approving of a recipient without committing is not a reason to give (the vocabulary was added in v5 for this reason). It stays a fact no rule reads |
 | considering an amount, which no rule reads (6898, 8696, 11974) | **rejected as a reason:** considering is not yet a reason. It stays a fact (Norman on 17221: "facts and preferences, not related with rules or choices") |
 | `puts-first`, still read by no rule (6898, and earlier 12036, 14535, 18621) | **rejected as its own rule:** its uses differ (one's own needs, one's own country, local causes), and each is carried by a more precise predicate, `none-to-spare` or `requires` |
+
+## Round 2: pilots 06 and 07 on general-v6 (2026-09-28)
+
+| | pilot 06 | pilot 07 |
+|---|---|---|
+| 1. records pass every check | **no** (1: 14189) | **no** (4: 16626, 17201, 18352, 20123) |
+| 2. statements explained (≥ 90%) | 13/14 = 93%, yes | 18/18 = 100%, yes |
+| 3. explained by a chain assuming no hypothesis (≥ 75%) | 12/13 = 92%, yes | 15/18 = 83%, yes |
+| gaps per conversation | 2.60 | 2.40, not rising |
+
+Criteria 2, 3 and 5 are met on both pilots. **Criterion 1 fails on all five records for one reason:** a function had
+neither facts nor a gap, and phase 2 explained why in its notes.
+- In 14189 the end of the conversation settled the function (a doubt that was answered, so no doubt fact is written).
+- In 16626, 17201, 18352 and 20123, "the task payment is the only source" is already stated by the task's fixed
+  options.
+
+The record had no field for either case, so the check could not count them. The check is not loosened after the
+fact: round 2 is **not met**.
+- **Fix for round 3:** a phase-2 field `carried: {function, by: "end-state" | "task", note}`, which the check counts as
+  covered.
+- **Criterion 4:**
+  - adopted: `limited-means` (U), `reason-from-duty` (V), and the vocabulary `seldom-gives`, `rapport-with`,
+    `holds-choice` (general-v7);
+  - extraction guidance: identifying with those in need is `moved-by-need`;
+  - rejected: someone else's claim that a small amount is enough (the claim is not the person's belief); questions as
+    reasons;
+  - rejected, but **flagged for Norman**: approval as a reason, raised in 8 or more conversations.
+
+Round 3 uses two new pilots, 08 and 09, on general-v7.

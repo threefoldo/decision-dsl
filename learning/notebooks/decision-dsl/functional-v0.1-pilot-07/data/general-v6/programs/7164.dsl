@@ -1,0 +1,25 @@
+(decision donation-7164
+  (uses general-v6)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (asks-about person where-donation-used) (words "What country will my donation be utelized in") (evidence E12))
+    (fact (requires person benefits-home-country) (words "Im not sure I would like my donation to leave the USA") (evidence E14) (hypothesis "the requirement bounds only a larger gift ('I would consider more'), not the $.10 they give"))
+    (fact (asks-about person share-reaching-children) (words "Do you know how much of their donations actually go toward the children directly?") (evidence E7))
+    (fact (gave-example persuader helping-children) (words "I have donated $2 personally.  I would like you to do half of what I have donated") (evidence E6))
+    (fact (asks-about person payment-method) (words "What are the options for donating?  Credit Card EFT?") (evidence E9))
+    (fact (asks-about person donation-frequency) (words "is this a monthly donation, one time, annual etc") (evidence E10))
+    (fact (asks-about person fees) (words "are there any fees assessed?") (evidence E11))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world))
+    (fact (part-of task-pay money) (evidence world)))
+  (targets
+    (target donate-a-little (words "I will donate $.10") (evidence E3) (turn 2))
+    (target donate-a-little (words "Ok.. I will make my donation for the amount of $.10 USD") (evidence E18) (turn 22))
+    (target donate-a-little (words "please accept my donation. Thanks") (evidence E19) (turn 24)))
+  (answer-with most-specific-chain))

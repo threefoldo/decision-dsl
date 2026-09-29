@@ -86,3 +86,15 @@ From Milestone 1, round 1 (the unexplained statements of pilots 04 and 05; see
 - **T** `withheld-reaches-parts`: withholding a whole withholds its parts at every depth. With the task's new world fact
   `(part-of task-pay money)`, "no money to spare" now reaches the task payment and its small part (9730; earlier
   14535, 10246, 4650).
+
+## general-v7 · 2026-09-28 · released under standing instruction; review pending
+
+From Milestone 1, round 2 (the gaps of pilots 06 and 07). No v6 rule is changed.
+- **U** `limited-means`, with `means-limited`: the whole resource is not free, and a small part may be (19740, 20892,
+  8489, 10534, 17425, 17201).
+- **V** `reason-from-duty`, with `feels-duty` (10534, 8840, 20363).
+- Vocabulary with no rule: `seldom-gives`, `rapport-with`, `holds-choice`.
+- Rejected, with reasons in the milestone log:
+  - approval as a reason, raised in 8 or more conversations: **flagged for Norman's review**;
+  - someone else's claim that a small amount is enough;
+  - questions as reasons.

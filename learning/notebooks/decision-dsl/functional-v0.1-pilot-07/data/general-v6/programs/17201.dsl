@@ -1,0 +1,25 @@
+(decision donation-17201
+  (uses general-v6)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (values person giving-back) (words "Absolutely, I believe its important to give back whenever your able to do so.") (evidence E2) (hypothesis "'give back' may mean giving to charity; then the fact is (values person charity)"))
+    (fact (moved-by-need person helping-children) (words "its so sad to see how many children") (evidence E4))
+    (fact (interested-in person helping-children) (words "I would love to help the children in Guatemala.") (evidence E8))
+    (fact (worries-too-little person donate-a-little) (words "I wish I could donate more. I truly do") (evidence E19) (hypothesis "the wish to give more may be regret about the person's own means rather than a worry that 57 cents is not enough; then this is not a fact"))
+    (fact (asks-about person payment-method) (words "Do I need to use my bank card? or paypal?") (evidence E12))
+    (fact (pays-by person paypal) (words "I can do 57cents from my paypal") (evidence E14))
+    (fact (takes-task-as person giving-from-own-bank-account) (words "Im sorry that's all I have in my current bank account") (evidence E16) (hypothesis "'paypal' may be where the task payment is paid, so the gift still comes from the task payment; then this is not a fact"))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world))
+    (fact (part-of task-pay money) (evidence world)))
+  (targets
+    (target (one-of donate-all donate-a-little) (words "Yes sure!") (evidence E11) (turn 12))
+    (target donate-a-little (words "I can do 57cents from my paypal") (evidence E14) (turn 14))
+    (target donate-a-little (words "Yes I would like to donate the 57cents") (evidence E18) (turn 18)))
+  (answer-with most-specific-chain))

@@ -1,0 +1,26 @@
+(decision donation-7475
+  (uses general-v6)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (has-given-to person charity) (words "I give from time to time, if it's a good cause") (evidence E4))
+    (fact (has-given-to person helping-the-homeless) (words "I usually give to local charities that provide for the homeless.") (evidence E5))
+    (fact (has-given-to person helping-children) (words "I have donated to the McDonald house") (evidence E6))
+    (fact (approves person save-the-children) (words "Sounds like a good cause.") (evidence E7))
+    (fact (asks-about person website) (words "Do you have a website?") (evidence E8))
+    (fact (approves person helping-border-children) (words "Looks like they also help border children in the US.  I am all for that.") (evidence E9))
+    (fact (values person helping-children) (words "Plus who doesn't want to help children?") (evidence E14))
+    (fact (committed-elsewhere person task-pay) (words "the rest goes into my childs college fund") (evidence E12))
+    (fact (small-is-enough persuader helping-children) (words "Even small amounts go a long way when so many people donate.") (evidence E10))
+    (fact (small-is-enough person helping-children) (words "it is always worthwhile to donating something, nothing is too small") (evidence E13) (hypothesis "'nothing is too small' may say only that any gift is worth making, not that a small amount achieves the goal; then small-is-enough is not stated"))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world))
+    (fact (part-of task-pay money) (evidence world)))
+  (targets
+    (target donate-a-little (words "I can donate 50 cents right now") (evidence E11) (turn 16)))
+  (answer-with most-specific-chain))
