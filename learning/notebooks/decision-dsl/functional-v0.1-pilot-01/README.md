@@ -80,3 +80,44 @@ leave refusals without a chain.
 **Record to review:** in 6831 the subagent added `(values person charity)` as a hypothesis mainly to connect
 "helping those in need" to the charity. That comes close to writing a fact so that a rule fires, which the
 instructions forbid.
+
+## Re-extraction on general-v2 (2026-09-28; no outcome read)
+
+`general-v2` (candidates A–E, approved by Norman) was released. All 20 conversations were extracted again by new
+subagents with `v2/INSTRUCTIONS.md`, and `pipeline.py general-v2 v2` was run. The first run's records, unchanged, were
+also run on v2 (`data/on-general-v2/`).
+
+| Measure | v1 | old records on v2 | new extraction on v2 |
+|---|---|---|---|
+| records passing every check | 20 | 20 | 20 |
+| some chain reaches an option | 18 | 18 | **20** |
+| a single prediction | 6 | 4 | **9** (5 donate a little, 4 give nothing) |
+| statements of the choice reproduced | 18 of 27 | 18 of 27 | **19 of 22** |
+| gaps recorded | 57 | 57 | **31** (22 predicate, 9 rule) |
+
+**Where the prediction changed.** Each change was checked against the person's words:
+- **19962:** give nothing → donate (a tie between all and a little). Matches "i donate that charity … i will like to
+  donate 50$". Candidate C, past giving.
+- **17383:** no chain → give nothing. Matches "I would like to keep my earnings". Candidate B.
+- **12036, 12274, 14149, 15624:** a tie → donate a little. Each matches a stated small amount ("I can't afford more
+  than 10 cents", "I'll donate 10 cents", "I can donate 20 cents", "only a small donation"). Candidates A and E.
+- **8880:** still give nothing. Its chain now goes through the person's doubt about overhead (D), not the one-way
+  rule.
+- **4385, one of the 3 conversations that raised no v2 gap:** a single "donate a little" in v1 became a tie. This
+  is re-extraction variation, not a library effect. It shows how much a repeat extraction moves on its own.
+
+**Candidate A works through hypotheses.** All three extractions marked `spare-only` as a hypothesis. Every chain to
+donate-all assumes it is false, and with the plain reading the prediction is donate a little. `only-the-spare-part`
+is listed as "never fired" only because a rule that removes an option does not appear in the chains that remain.
+That is a limitation of the summary metric.
+
+**What still ties (11):** mostly *all* against *a little*, when a reason exists and no limit is stated. "A small
+amount is enough" now recurs in 4 conversations (4385, 6831, 9226, 4650), which makes it a candidate for the next
+round. Also raised again:
+- a doubt that shrinks a gift rather than ruling it out (14149);
+- "keep all but a small part" (12274);
+- money in general that is never tied to the task payment (14535, 10246).
+
+**A flaw in both runs.** The instructions file contains the library, so subagents could read the rules before
+writing the functions. The design's "step 3 without the library" was therefore not enforced in either run. Future
+runs must hand the library over as a separate file, only at step 4.

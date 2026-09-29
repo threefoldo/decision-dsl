@@ -1,0 +1,73 @@
+{
+ "conversations": 20,
+ "with output": 20,
+ "records with a problem": 0,
+ "programs the runtime accepts": 20,
+ "reach any option": 20,
+ "targets": 22,
+ "targets reproduced by a chain": 19,
+ "rival chains to different options": 16,
+ "predictions": {
+  "None": 11,
+  "give-nothing": 4,
+  "donate-a-little": 5
+ },
+ "rules fired (chains using them)": {
+  "affordable-if-free": 54,
+  "take-an-affordable-option-with-a-reason": 54,
+  "reason-from-a-valued-goal": 24,
+  "reason-from-giving-before": 20,
+  "a-past-gift-is-giving-before": 12,
+  "reason-from-a-request": 10,
+  "the-only-option-left": 10,
+  "regular-giving-is-giving-before": 8,
+  "cannot-pay": 8,
+  "moved-outside-the-setting": 6,
+  "doubted-options-are-ruled-out": 6,
+  "withheld-is-not-free": 4,
+  "withheld-parts-too": 4,
+  "nothing-to-spare": 3,
+  "keeping-it": 3
+ },
+ "rules never fired": [
+  "essentials-first",
+  "large-part-is-not-free",
+  "already-covered",
+  "no-reason-to-pay",
+  "reason-from-a-peer",
+  "only-the-spare-part"
+ ],
+ "blocked needs": {
+  "(contributes-regularly person ?k)": 40,
+  "(takes ?p ?o)": 20,
+  "(spare-only person ?p)": 20,
+  "(none-to-spare person ?r)": 20,
+  "(needed-for ?r essentials)": 19,
+  "(moves-action-later person ?o)": 19,
+  "(keeps person ?r)": 19,
+  "(doubts-effect person ?o)": 19,
+  "(has-given-to person ?k)": 16,
+  "(values person ?v)": 11,
+  "(asks-for ?p ?o)": 11,
+  "(says-covered person helping-children)": 3,
+  "(says-covered person charity)": 1
+ },
+ "gaps by kind": {
+  "predicate": 22,
+  "rule": 9
+ },
+ "facts by predicate": {
+  "values": 14,
+  "asks-for": 11,
+  "has-given-to": 8,
+  "moves-action-later": 5,
+  "contributes-regularly": 4,
+  "doubts-effect": 4,
+  "spare-only": 3,
+  "none-to-spare": 3,
+  "puts-first": 2,
+  "needed-for": 2,
+  "keeps": 1
+ },
+ "hypothesis facts": 27
+}
