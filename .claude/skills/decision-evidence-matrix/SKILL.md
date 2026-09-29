@@ -47,7 +47,9 @@ Each item:
 - `words`: copied character for character from the person's turn. For `order` and `intervention`, quote the
   person's words at the point that matters, and name the other turn in `kind` (for example
   `"kind": "follows persuader's clarification, turn 4→5"`).
-- `turn`: the person's turn number, starting at 1. Use `null` for task items taken from the setting.
+- `turn`: the turn number, as the source numbers it. Use `null` for task items taken from the setting.
+- `speaker`: whose words these are. Usually the decision-maker. An `intervention` or `context` item may quote
+  another speaker, for example what the persuader said or did, when a fact about them matters to the decision.
 - An `order`, `intervention` or `exception` item may reuse the words of a `verbal` item from the same turn.
 - One item per distinct piece of evidence. Two quotes saying the same thing: keep the clearer one and note the
   other's turn in `kind`.

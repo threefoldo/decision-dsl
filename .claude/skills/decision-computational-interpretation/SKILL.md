@@ -1,92 +1,80 @@
 ---
 name: decision-computational-interpretation
 description: >-
-  Steps 4–5 of the decision pipeline: map each function in a Functional Specification to the facts and library
-  rules that implement it in DecisionDSL grammar v0.4, record every gap by kind (vocabulary, rule, grammar), write
-  what-ifs from the functions, then generate the program. Use after the functional spec, when asked to "translate
-  to DSL", "write the program", or "map functions to rules".
+  Steps 4–5 of the decision pipeline (functional-v0.1): express each function of a Functional Specification as
+  facts and preferences in the shared rule library's predicates, each quoting the person's words; mark uncertain
+  readings as hypotheses; put statements of the choice in targets; record a gap wherever no predicate or shared
+  rule can carry a function; then assemble the program. Never writes a rule. Use after the functional spec, or when
+  asked to "translate to DSL", "write the facts", or "write the program".
 ---
 
-# Computational interpretation and program (pipeline steps 4–5)
+# Facts, preferences and gaps (pipeline steps 4–5)
 
-Part of `decision-pipeline`. Inputs: the record's `evidence` and `functions`, the rule library, and the fact
-vocabulary. Output: the record's `interpretation`, `whatifs` and `program`.
+Part of `decision-pipeline`. Inputs: the record's `evidence` and `functions`, and the shared library (for
+functional-v0.1, `lib/representation/functional-v0.1/library/`). Output: the record's `facts`, `targets`, `gaps`,
+and the program.
 
-## Step 4: map every function
+## What step 4 may write
 
-Under grammar v0.4, a computational operation is **a fact with a value, plus a library rule that reads it**. A
-program cannot write a rule or a reading. For each function, including `resolved` ones:
+| Write | Never write |
+|---|---|
+| facts about the people, in the library's **person** predicates | a rule, a meaning, or an order of rules |
+| preferences, such as `(values person GOAL)`, which are person facts too | a derived fact such as `(ruled-out …)` or `(not-free …)`: only rules conclude those |
+| hypotheses: a fact that is one reading among several, with the other reading named | the person's statement of their choice as a fact |
+| targets: the person's statements of their choice | a fact the words do not state, to make a chain work |
+| gaps: a function that no predicate or shared rule can carry | |
 
-```json
-{"function": "F1",
- "facts": [{"field": "enthusiasm", "value": "high", "evidence": "E5"},
-           {"field": "stated-amount", "value": "unstated", "evidence": "E4"}],
- "rules": ["enthusiasm-predicts-donation"],
- "gaps":  [{"kind": "vocabulary", "field": "stated-amount",
-            "note": "'whole payment' is a commitment, but `specific` requires a dollar figure, so commit-to-explicit-amount cannot carry the promise"}]}
-```
+Rules are functional and shared. A rule for this one person would say what they did and explain nothing, and it
+could never be shared. So step 4 only describes the situation, in the library's terms. The runtime's search then
+decides what follows from it.
 
-- `facts`: the fact values this function sets. Each cites the one `E` item whose words justify the value.
-- `rules`: the library rules that read those facts **and give the answer this function favours**. A rule reading
-  the fact but favouring the other option is not an implementation of this function. It belongs to another
-  function or to a gap. A rule may also read facts set by other functions; list it under the function whose
-  favoured answer it gives. A function with `favours: null`, or a `resolved` one, needs no rule.
-- `gaps`: where the function cannot be carried faithfully. `field` names the fact the gap concerns. A
-  `vocabulary` gap always names one. `null` is only for a `rule` or `grammar` gap about no single fact, such as a
-  missing relation between two functions.
-  `kind` is one of:
-  - `vocabulary`: no field, or no allowed value, says what the evidence says;
-  - `rule`: the facts can be recorded, but no rule turns them into what the function favours, or no rule
-    encodes a `relations` claim such as "F1 overrides F2";
-  - `grammar`: grammar v0.4 could not express the needed rule even if the library were extended. This is a
-    finding about the DSL. Name what is missing.
+## Step 4: each function as facts
 
-  A `resolved` function normally gets no facts, no rules and no gaps.
+Read the library's predicate declarations (`(predicate NAME ARITY person|world|derived (says "..."))`) and its
+rules. For every function in the specification:
 
-**A fact describes the person's state at the moment of decision**, which for a conversation is usually its end.
-An earlier state the person withdrew (a doubt answered, a refusal reversed) stays in the evidence as an `order`
-item of kind `reversal`, and its function is `resolved`. The field takes the later value, with no gap when that
-value fits.
+1. **Find the person predicates that state what the function takes in.** For example, "needing the task pay to
+   make ends meet" → `(needed-for task-pay essentials)`.
+2. **Write each fact** with the one evidence item whose exact words support it:
+   `{"atom": "(needed-for task-pay essentials)", "function": "F2", "evidence": "E6", "hypothesis": null}`.
+   - Use `person` for the decision-maker. Other people get plain names, such as `persuader`.
+   - Use the task's names for the options and resources, as the task instructions give them. Use the
+     library's constants (`essentials`, `nothing`) where it has them.
+   - A fact about someone else, such as `(takes persuader donate-a-little)`, quotes that person's words and
+     records `"speaker"`.
+3. **Attach the fact to the right thing.** Check that the fact matches what the rules' conditions actually read.
+   Bills tied to a weekly paycheck are `(needed-for weekly-paycheck essentials)`, not `(needed-for task-pay …)`.
+   This is where v0.4 went wrong.
+4. **Hypotheses.** If the words admit another reading that would change the facts, set
+   `"hypothesis": "the other reading"`. The search runs with and without each hypothesis (at most 6 per
+   program).
+5. **Gaps.** If no person predicate can say what the function takes in, record
+   `{"function": "F3", "kind": "predicate", "note": "what a predicate would need to say"}`. If facts can be
+   written but no shared rule reads them toward what the function favours, record `"kind": "rule"`. Gaps are
+   evidence for library maintenance. Never fill a gap by writing a rule, or by bending a fact to fit an existing
+   rule.
 
-**Never close a gap by bending a fact.** If "whole payment" is not `specific` under the vocabulary's definition,
-record `unstated` and a `vocabulary` gap. Do not record `specific` because the rule would then fire the way the
-function says. If no value fits at all (the evidence falls between two values), record the closest value and a
-`vocabulary` gap naming the field, so that step 7 labels every path through it as `gap`.
+A function that is `resolved` usually needs no facts. Write the end-of-conversation state; a doubt that was
+answered is not written as a doubt.
 
-**Each field is set exactly once**, by one function or in `unassigned_facts`. Cite an `E` item whenever one
-supports the value, absence values included. `evidence: null` only for an absence value with nothing to cite.
-
-**Facts no function asked for.** The vocabulary may require every field. A field no function touches gets the
-value the evidence supports, usually an absence value, in a separate list `unassigned_facts`
-(`{"field", "value", "evidence", "gap"}`). Step 7 reports any path through such a fact as resting on no function.
-
-## What-ifs (before the program)
-
-Write the what-ifs from the **functions**, before writing the program. For each: pick a function, change one fact
-it set to another allowed value, and state the choice the functional account expects. Write only what-ifs whose
-answer the functions already settle, and never add, drop or reshape a function to make one possible. The what-ifs
-test the functional specification, so they must not shape it. How many are settled is itself a measure; none is an
-acceptable answer. A function may be used by
-more than one what-if. Choose what-ifs whose expected choice the functions settle, and never one that rests on a
-relation marked "not settled".
-
-```json
-{"function": "F2", "field": "money-worry", "value": "absent", "expect": "donate"}
-```
-
-The expectation comes from the functional spec, not from running rules in your head.
+**Targets.** Refusals, promises, stated amounts, "I will …": `{"option": "...", "evidence": "E2"}`. They come
+from the evidence items, not from a fact.
 
 ## Step 5: the program
 
-Write the program in grammar v0.4 (`lib/representation/search-v0.4/GRAMMAR.md`) in the form the task
-instructions give. In particular:
-- facts come from `interpretation` and `unassigned_facts`; a fact citing an `E` item uses its exact words as the
-  quote, and only a fact with `evidence: null` has an empty quote;
-- `try` lists the rules from `interpretation`. Order them by the functions' `relations`: a function that
-  overrides another has its rules listed first. Where a relation is "not settled", order by the evidence that
-  bears most directly on the final act (a promise or refusal at the end over a feeling in the middle), and say so
-  in the record's `notes`;
-- no `reads`, `rule` or `meaning` clause may be written in the program.
+The program has the task's fixed options (with their costs and goals), the world facts the task supplies, the
+facts from step 4, and the targets. It uses the shared library, and it contains no rules, no order and no steps.
 
-The program describes the decision. The runtime's search finds the paths, and those paths are the process. Do not
-try to encode a sequence of steps.
+```racket
+(decision donation-1154
+  (uses general-v1)
+  (asks "...")
+  (options (donate (costs task-pay) (serves helping-children-abroad)) (give-nothing (costs nothing)))
+  (facts
+    (fact (needed-for task-pay essentials) (words "Grinding it out to make all ends meet.") (evidence E6))
+    (fact (moves-action-later person donate) (words "...") (evidence E9) (hypothesis "a request for a receipt")))
+  (targets (target give-nothing (words "No thank you.") (evidence E2)))
+  (answer-with most-specific-chain))
+```
+
+When code assembles the program from the record, as in the pilot, step 5 is mechanical.
