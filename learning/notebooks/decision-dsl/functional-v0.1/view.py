@@ -59,7 +59,9 @@ def chains(r, option=None):
         md('**No chain** reaches ' + (option or 'any option') + '.')
     for n, c in enumerate(shown, 1):
         assumes = '; '.join(f'`{a["fact"]}` is **{a["assumed"]}** (other reading: {a["other_reading"]})' for a in c['assumes'])
-        md(f'**Chain {n} → {c["option"]}** · {c["person_facts"]} fact(s) about the person'
+        status = c.get('status')
+        tag = '' if status is None else (' · ✓ agrees with the statement' if status == 'consistent' else ' · ✗ **contradicts the statement: excluded**')
+        md(f'**Chain {n} → {c["option"]}**{tag} · {c["person_facts"]} fact(s) about the person'
            + (f' · assumes {assumes}' if assumes else ''))
         table(['step', 'rule', 'what it says', 'uses', 'result'],
               [[i, s['rule'], s['says'], '<br>'.join(f'`{u}`' for u in s['uses']),
