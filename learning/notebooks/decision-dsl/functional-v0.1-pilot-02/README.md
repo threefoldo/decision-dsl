@@ -86,3 +86,36 @@ breaking my bank" (turn 20). Its notes say this conflicts with the stated amount
 - requests and agreements that name no amount;
 - the persuader's own amount, or a matching offer, as a reference (8094, 17655, 17738, 20630);
 - feelings toward the people helped (3731, 6281).
+
+## Phase 2 redone on general-v3 (2026-09-28; no outcome read)
+
+`general-v3` (F–J) was released. Phase 1 was reused unchanged, because it never saw a library. New subagents wrote
+phase 2 with `PHASE2-general-v3.md`, and `pipeline.py general-v3 phase2-general-v3` was run. These conversations
+contributed to v3's gaps, so this is not an unseen test; pilot 03 is.
+
+| Measure | v2 | v3 |
+|---|---|---|
+| reach any option | 16 | **20** |
+| reach an option with no hypothesis assumed | 8 | **14** |
+| a single prediction | 6 | 7 |
+| statements of the choice reproduced | 20 of 22 | 26 of 28, including 6 of 6 "donate, amount not stated" |
+| gaps | 61 | **41** |
+| records with a problem | 0 | 2 |
+
+**The 2 problems:** in 18621 and 20630, the function that *is* the stated amount got neither facts nor a gap. The
+check should count a function carried by a target as covered. This is recorded, not repaired.
+
+**Where the prediction changed:**
+- **18621:** tie → donate a little. `partly-committed` (J): "I do donate to charity already, so I'm not sure how
+  much I can afford". It matches "I will donate .50".
+- **19016:** tie → donate a little. `larger-not-needed` (F): "0.30 cents is adequate". It matches her amount.
+- **15125, 18642:** donate a little → tie. More reasons now reach both sizes.
+- **17655:** no chain → **donate a little, against her statement** "I wasn't planning on making a donation. I was
+  hoping to use it for my household". Her chains come from what the *persuader* did: the offer to match (I) and the
+  open request (H). Her refusal is a target, which no rule may read. "Use it for my household" was written only as a
+  hypothesis `needed-for`, which leaves a small part free.
+
+  **A design issue for Norman:** rules E, H and I derive reasons from the other party's actions. When a person
+  refuses without a reason the rules can read, being asked is enough to reach donating. The subagent's choice of
+  facts mattered: `keeps` or `none-to-spare` would have blocked it. But the library allows the persuader's actions
+  to outweigh a refusal it cannot see.
