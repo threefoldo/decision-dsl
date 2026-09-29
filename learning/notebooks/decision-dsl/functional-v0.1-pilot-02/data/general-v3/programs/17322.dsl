@@ -17,7 +17,7 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target donate-a-little (words "I am willing to donate some of the money") (evidence E9))
-    (target donate-a-little (words "Well I would be willing to do that.") (evidence E12))
-    (target donate-a-little (words "I think 10% would be good.") (evidence E13)))
+    (target donate-a-little (words "I am willing to donate some of the money") (evidence E9) (turn 12))
+    (target donate-a-little (words "Well I would be willing to do that.") (evidence E12) (turn 14))
+    (target donate-a-little (words "I think 10% would be good.") (evidence E13) (turn 16)))
   (answer-with most-specific-chain))

@@ -15,5 +15,5 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-)
+    (target (one-of donate-all donate-a-little) (words "Yes, I would be happy to donate to that charity.") (evidence E16) (turn 6)))
   (answer-with most-specific-chain))

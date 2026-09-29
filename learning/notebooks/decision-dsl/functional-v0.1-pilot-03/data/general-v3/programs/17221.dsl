@@ -14,5 +14,6 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target donate-all (words "Is $2 ok?") (evidence E5)))
+    (target (one-of donate-all donate-a-little) (words "Yes, I would be interested in donating to Save the Children.") (evidence E4) (turn 6))
+    (target donate-all (words "Is $2 ok?") (evidence E5) (turn 8)))
   (answer-with most-specific-chain))

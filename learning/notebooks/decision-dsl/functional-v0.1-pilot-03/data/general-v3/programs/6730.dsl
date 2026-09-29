@@ -14,6 +14,6 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target donate-a-little (words "well I'll gladly give 50 cents to aid in feeding hungry children") (evidence E9))
-    (target donate-a-little (words "sound great 50 cents it is, great chatting with ya") (evidence E12)))
+    (target donate-a-little (words "well I'll gladly give 50 cents to aid in feeding hungry children") (evidence E9) (turn 14))
+    (target donate-a-little (words "sound great 50 cents it is, great chatting with ya") (evidence E12) (turn 20)))
   (answer-with most-specific-chain))

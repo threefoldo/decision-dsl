@@ -12,5 +12,5 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-)
+    (target (one-of donate-all donate-a-little) (words "Yes.") (evidence E5) (turn 4)))
   (answer-with most-specific-chain))

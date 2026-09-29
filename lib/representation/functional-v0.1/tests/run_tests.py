@@ -187,6 +187,36 @@ def _():
     return rules_of(r, 'o2') == [['take']] and elim == [('o1', ['out'])]
 
 
+TWO = rule('one', '(p a)', '(choose o1)') + rule('two', '(q a)', '(choose o2)')
+
+
+@case('20 a chain contradicting the person\'s statement fails and is excluded from the prediction')
+def _():
+    r = run(TWO, program(fact('(p a)') + fact('(q a)'), extra='(targets (target o2 (words "o2 please") (evidence E9)))'))
+    status = {c['option']: c['status'] for c in r['chains']}
+    return status == {'o1': 'contradicts the statement', 'o2': 'consistent'} and r['prediction']['answer'] == 'o2'
+
+
+@case('21 the latest statement binds: an earlier one that was replaced does not')
+def _():
+    t = '(targets (target o2 (words "no") (evidence E8) (turn 3)) (target o1 (words "ok, yes") (evidence E9) (turn 9)))'
+    r = run(TWO, program(fact('(p a)') + fact('(q a)'), extra=t))
+    return r['binding_statement']['words'] == 'ok, yes' and r['prediction']['answer'] == 'o1'
+
+
+@case('22 a statement naming no amount allows each option it lists')
+def _():
+    r = run(TWO, program(fact('(p a)') + fact('(q a)'), options='(o1) (o2) (o3)',
+                         extra='(targets (target (one-of o1 o2) (words "I will") (evidence E9)))'))
+    return {c['status'] for c in r['chains']} == {'consistent'} and r['targets'][0]['reproduced_by'] == 2
+
+
+@case('23 when no chain agrees with the statement, there is no prediction, and the output says why')
+def _():
+    r = run(rule('one', '(p a)', '(choose o1)'), program(fact('(p a)'), extra='(targets (target o2 (words "no") (evidence E9)))'))
+    return r['prediction']['answer'] is None and 'agrees with' in r['prediction']['note'] and r['consistent_chains'] == 0
+
+
 if __name__ == '__main__':
     failed = 0
     for name, f in CASES:

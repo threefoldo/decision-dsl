@@ -37,8 +37,9 @@ Per decision:
    evidence item and the exact words.
 3. **Rival chains.** If chains reach different options, name what separates them: different facts, or opposite
    assumptions about a hypothesis.
-4. **Targets.** Do the chains reproduce what the person said they would do? A target with no chain means that
-   neither the facts nor the shared rules account for it. That is a finding, not an error to patch.
+4. **Statements.** The runtime marks each chain `consistent` or `contradicts the statement`, against the binding
+   statement (the latest one). Contradicting chains fail and do not count. A decision whose statement no chain
+   agrees with is unexplained by the library. That is a finding, not an error to patch.
 5. **Unused functions.** A function whose facts appear in no chain, and whose record has no gap, points to a fact
    that no rule reads.
 

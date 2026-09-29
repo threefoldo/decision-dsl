@@ -17,6 +17,6 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target give-nothing (words "No, there are other charities that do a much better job in my opinion that I already donate to, such as Compassion International and World Vision for international children's relief, and my local food shelter.") (evidence E10))
-    (target give-nothing (words "I'm afraid for me, their reputation is still bad. Sorry, no.") (evidence E15)))
+    (target give-nothing (words "No, there are other charities that do a much better job in my opinion that I already donate to, such as Compassion International and World Vision for international children's relief, and my local food shelter.") (evidence E10) (turn 12))
+    (target give-nothing (words "I'm afraid for me, their reputation is still bad. Sorry, no.") (evidence E15) (turn 14)))
   (answer-with most-specific-chain))

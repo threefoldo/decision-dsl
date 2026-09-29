@@ -227,7 +227,9 @@ were kept 58% of the time, the base rate, so a promise alone is not a reason.
    - declared rule priorities in the library.
 
    Whichever is chosen must be fixed before any outcome is read.
-2. **Statements of the choice.** The note treats refusals, promises and stated amounts as **targets that a chain
+2. **Statements of the choice.** *Decided (Norman, 2026-09-28): a statement is never a fact, but it constrains the
+   chains. A chain that contradicts the binding statement (the latest) fails and is excluded. If none agrees, the
+   decision is unexplained.* Original question:  The note treats refusals, promises and stated amounts as **targets that a chain
    must reproduce, never facts a rule may read**. This removes the one-step jump that made 134 of 160 v0.4
    predictions. It also changes what is being predicted: the action, from the reasons, with the statement as a
    check. Confirm this.

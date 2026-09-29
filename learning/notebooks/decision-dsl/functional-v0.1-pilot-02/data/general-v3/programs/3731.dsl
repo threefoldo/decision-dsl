@@ -14,6 +14,6 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target donate-a-little (words "I can make it $0.75 to help out this cause.") (evidence E16))
-    (target donate-a-little (words "Ok. I am going to donate $0.75 to Save The Children.") (evidence E18)))
+    (target donate-a-little (words "I can make it $0.75 to help out this cause.") (evidence E16) (turn 18))
+    (target donate-a-little (words "Ok. I am going to donate $0.75 to Save The Children.") (evidence E18) (turn 20)))
   (answer-with most-specific-chain))

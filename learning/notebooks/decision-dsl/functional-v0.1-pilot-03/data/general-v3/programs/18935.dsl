@@ -16,6 +16,6 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target give-nothing (words "I don't think so.  I like to stick with my normal donations") (evidence E7))
-    (target give-nothing (words "No thanks.  It's a good cause but I won't be donating at this time") (evidence E9)))
+    (target give-nothing (words "I don't think so.  I like to stick with my normal donations") (evidence E7) (turn 10))
+    (target give-nothing (words "No thanks.  It's a good cause but I won't be donating at this time") (evidence E9) (turn 12)))
   (answer-with most-specific-chain))

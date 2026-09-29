@@ -14,5 +14,5 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target donate-a-little (words "I would like to donate ten cents.") (evidence E12)))
+    (target donate-a-little (words "I would like to donate ten cents.") (evidence E12) (turn 20)))
   (answer-with most-specific-chain))

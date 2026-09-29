@@ -14,7 +14,7 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target give-nothing (words "No thank you") (evidence E3))
-    (target donate-a-little (words "Fine, five cents is that better and how much are you willing to donate?") (evidence E13))
-    (target donate-all (words "I shall donate my full $2.00 bonus and not to make myself feel good but to play down my competitor that is you!") (evidence E15)))
+    (target give-nothing (words "No thank you") (evidence E3) (turn 2))
+    (target donate-a-little (words "Fine, five cents is that better and how much are you willing to donate?") (evidence E13) (turn 8))
+    (target donate-all (words "I shall donate my full $2.00 bonus and not to make myself feel good but to play down my competitor that is you!") (evidence E15) (turn 10)))
   (answer-with most-specific-chain))

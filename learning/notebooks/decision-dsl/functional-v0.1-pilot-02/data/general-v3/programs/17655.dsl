@@ -15,5 +15,5 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target give-nothing (words "I wasn't planning on making a donation. I was hoping to use it for my household needs.") (evidence E8)))
+    (target give-nothing (words "I wasn't planning on making a donation. I was hoping to use it for my household needs.") (evidence E8) (turn 14)))
   (answer-with most-specific-chain))

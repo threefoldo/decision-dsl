@@ -15,7 +15,7 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target donate-all (words "I\\'d donate my whole $2 to them.") (evidence E5))
-    (target donate-all (words "Sure, I am willing to donate the whole $2 to 'Save the Children'.") (evidence E8))
-    (target donate-all (words "Anyway back to the 'Save the Children' charity I\\'ll definitely donate my $2 to them for sure.") (evidence E11)))
+    (target donate-all (words "I\\'d donate my whole $2 to them.") (evidence E5) (turn 6))
+    (target donate-all (words "Sure, I am willing to donate the whole $2 to 'Save the Children'.") (evidence E8) (turn 10))
+    (target donate-all (words "Anyway back to the 'Save the Children' charity I\\'ll definitely donate my $2 to them for sure.") (evidence E11) (turn 20)))
   (answer-with most-specific-chain))

@@ -15,6 +15,7 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target donate-a-little (words "I want to donate 1.50 to help the children get better lives.") (evidence E7))
-    (target donate-a-little (words "Hmm ya I can help .25 cents more.") (evidence E9)))
+    (target (one-of donate-all donate-a-little) (words "That all sounds wonderful, I would love to donate to that.") (evidence E5) (turn 8))
+    (target donate-a-little (words "I want to donate 1.50 to help the children get better lives.") (evidence E7) (turn 10))
+    (target donate-a-little (words "Hmm ya I can help .25 cents more.") (evidence E9) (turn 14)))
   (answer-with most-specific-chain))

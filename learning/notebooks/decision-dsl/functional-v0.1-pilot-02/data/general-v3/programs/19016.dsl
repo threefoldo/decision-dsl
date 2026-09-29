@@ -15,6 +15,6 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target donate-a-little (words "I was thinking about making a donation of about 30 cents to the organization.") (evidence E4))
-    (target donate-a-little (words "I am definitely making a donation to help them of 0.30 cents.") (evidence E13)))
+    (target donate-a-little (words "I was thinking about making a donation of about 30 cents to the organization.") (evidence E4) (turn 4))
+    (target donate-a-little (words "I am definitely making a donation to help them of 0.30 cents.") (evidence E13) (turn 12)))
   (answer-with most-specific-chain))

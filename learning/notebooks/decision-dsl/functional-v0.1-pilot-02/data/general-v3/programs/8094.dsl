@@ -16,5 +16,5 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target give-nothing (words "I would prefer to volunteer my time instead of monetarily. Until I become more comfortable knowing more about the company") (evidence E14)))
+    (target give-nothing (words "I would prefer to volunteer my time instead of monetarily. Until I become more comfortable knowing more about the company") (evidence E14) (turn 18)))
   (answer-with most-specific-chain))

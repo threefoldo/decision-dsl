@@ -49,7 +49,9 @@ change them. Pilot 01 put the library in the same file as steps 1–3, so there 
 3. **`unknown`, never invented.** A fact the source does not give is left out. The runtime then reports which
    rule needed it. An uncertain reading is marked `hypothesis`, with the other reading named.
 4. **The person's statement of their choice is a target, never a fact.** Examples: "No thank you", "I will
-   donate $1", a promise. No rule can read it; the chains have to reproduce it.
+   donate $1", a promise. No rule can read it. It **constrains** the chains: a chain whose choice contradicts the
+   binding statement (the latest one) fails and is excluded (Norman, 2026-09-28). If no chain agrees, the decision
+   is unexplained by the library, and that is reported, never patched.
 5. **No rules in extraction.** Only facts, preferences, hypotheses, targets and gaps.
 
 ## The record (one per decision, JSON)

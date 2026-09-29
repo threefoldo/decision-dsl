@@ -16,5 +16,5 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target give-nothing (words "I would have to give $0 right now.") (evidence E8)))
+    (target give-nothing (words "I would have to give $0 right now.") (evidence E8) (turn 12)))
   (answer-with most-specific-chain))

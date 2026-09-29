@@ -16,8 +16,8 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target give-nothing (words "In that case I would not donate my money.") (evidence E5))
-    (target give-nothing (words "Nope, never heard of Charity Navigator, but it sounds like a good place to start.") (evidence E10))
-    (target give-nothing (words "I'm not taking a chance.") (evidence E15))
-    (target give-nothing (words "Well that's good to know.  But it still isn't something I have researched myself.  No way am I willing to give any amount of money away to an organization I've only heard about just a few minutes ago.") (evidence E17)))
+    (target give-nothing (words "In that case I would not donate my money.") (evidence E5) (turn 6))
+    (target give-nothing (words "Nope, never heard of Charity Navigator, but it sounds like a good place to start.") (evidence E10) (turn 10))
+    (target give-nothing (words "I'm not taking a chance.") (evidence E15) (turn 14))
+    (target give-nothing (words "Well that's good to know.  But it still isn't something I have researched myself.  No way am I willing to give any amount of money away to an organization I've only heard about just a few minutes ago.") (evidence E17) (turn 18)))
   (answer-with most-specific-chain))

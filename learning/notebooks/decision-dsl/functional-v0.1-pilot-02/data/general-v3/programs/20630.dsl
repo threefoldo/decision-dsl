@@ -13,5 +13,6 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target donate-a-little (words "I will donate .50") (evidence E18)))
+    (target (one-of donate-all donate-a-little) (words "I will donate.") (evidence E9) (turn 8))
+    (target donate-a-little (words "I will donate .50") (evidence E18) (turn 20)))
   (answer-with most-specific-chain))

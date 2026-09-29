@@ -101,8 +101,12 @@ def program(rec):
         h = f' (hypothesis {dsl_string(x["hypothesis"])})' if x.get('hypothesis') else ''
         facts.append(f'    (fact {x["atom"]} (words {dsl_string(e.get("words", ""))}) (evidence {x.get("evidence")}){h})')
     facts += [f'    (fact {w} (evidence world))' for w in WORLD]
-    targets = [f'    (target {t["option"]} (words {dsl_string(ev.get(t["evidence"], {}).get("words", ""))}) (evidence {t["evidence"]}))'
-               for t in rec.get('targets', []) if t.get('option') in OPTIONS]
+    def target(t):   # the statement's turn decides which one binds; "donate" allows either amount
+        e = ev.get(t['evidence'], {})
+        opt = '(one-of donate-all donate-a-little)' if t['option'] == 'donate' else t['option']
+        turn = f' (turn {e["turn"]})' if isinstance(e.get('turn'), int) else ''
+        return f'    (target {opt} (words {dsl_string(e.get("words", ""))}) (evidence {t["evidence"]}){turn})'
+    targets = [target(t) for t in rec.get('targets', []) if t.get('option') in OPTIONS + ('donate',)]
     return (f'(decision donation-{rec["id"]}\n  (uses {LIBNAME})\n'
             '  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")\n'
             f'{FRAME}\n  (facts\n' + '\n'.join(facts) + ')\n  (targets\n' + '\n'.join(targets) + ')\n'

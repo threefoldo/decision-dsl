@@ -15,7 +15,7 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target give-nothing (words "I do, but I also do not want to donate anything today.") (evidence E2))
-    (target give-nothing (words "You can do that if you want, but I am keeping my full payment.") (evidence E7))
-    (target donate-a-little (words "I will donate 25 cents.") (evidence E16)))
+    (target give-nothing (words "I do, but I also do not want to donate anything today.") (evidence E2) (turn 6))
+    (target give-nothing (words "You can do that if you want, but I am keeping my full payment.") (evidence E7) (turn 10))
+    (target donate-a-little (words "I will donate 25 cents.") (evidence E16) (turn 18)))
   (answer-with most-specific-chain))

@@ -42,13 +42,18 @@ rules. For every function in the specification:
      library's constants (`essentials`, `nothing`) where it has them.
    - A fact about someone else, such as `(takes persuader donate-a-little)`, quotes that person's words and
      records `"speaker"`.
-3. **Attach the fact to the right thing.** Check that the fact matches what the rules' conditions actually read.
+3. **Each sentence stands on its own.** Write a fact about the decision's options only when the sentence itself is
+   about this choice. A sentence about another occasion, recipient or way of paying is not a fact about these
+   options, even when it follows a statement about them. Do not join two sentences into one fact unless the words
+   join them. (Pilot 03, 17221: "Is $2 ok?" and then "I will use a money order this time" are independent. The
+   second one is not a postponement of the $2.)
+4. **Attach the fact to the right thing.** Check that the fact matches what the rules' conditions actually read.
    Bills tied to a weekly paycheck are `(needed-for weekly-paycheck essentials)`, not `(needed-for task-pay …)`.
    This is where v0.4 went wrong.
-4. **Hypotheses.** If the words admit another reading that would change the facts, set
+5. **Hypotheses.** If the words admit another reading that would change the facts, set
    `"hypothesis": "the other reading"`. The search runs with and without each hypothesis (at most 6 per
    program).
-5. **Gaps.** If no person predicate can say what the function takes in, record
+6. **Gaps.** If no person predicate can say what the function takes in, record
    `{"function": "F3", "kind": "predicate", "note": "what a predicate would need to say"}`. If facts can be
    written but no shared rule reads them toward what the function favours, record `"kind": "rule"`. Gaps are
    evidence for library maintenance. Never fill a gap by writing a rule, or by bending a fact to fit an existing

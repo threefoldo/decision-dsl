@@ -5,16 +5,19 @@
  "programs the runtime accepts": 20,
  "reach any option": 20,
  "reach an option with no hypothesis assumed": 15,
- "targets": 29,
- "targets reproduced by a chain": 27,
+ "targets": 34,
+ "targets reproduced by a chain": 32,
  "donate targets (amount not stated)": 5,
  "donate targets reproduced": 5,
+ "with a statement of the choice": 16,
+ "explained: some chain agrees with the statement": 16,
+ "chains excluded for contradicting the statement": 23,
  "rival chains to different options": 15,
  "predictions": {
   "give-nothing": 5,
-  "None": 9,
-  "donate-a-little": 4,
-  "donate-all": 2
+  "None": 6,
+  "donate-all": 4,
+  "donate-a-little": 5
  },
  "rules in chains to a choice": {
   "affordable-if-free": 63,

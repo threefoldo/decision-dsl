@@ -6,12 +6,14 @@
 
     python instructions.py general-v2      # PHASE1.md, PHASE2.md (pilot 02 as run)
     python instructions.py general-v3      # PHASE2-general-v3.md (PHASE1.md is library-independent)
+    python instructions.py general-v3 --r2 # PHASE2-general-v3-r2.md: each sentence stands on its own
 """
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 LIBNAME = sys.argv[1] if len(sys.argv) > 1 else 'general-v2'
+R2 = '--r2' in sys.argv   # revision 2 (Norman, 2026-09-28): each sentence stands on its own
 LIBRARY = (HERE.parents[3] / f'lib/representation/functional-v0.1/library/{LIBNAME}.dsl').read_text()
 
 SETTING = '''In an online study, a "persuader" asks a "persuadee" to donate part of their $2 task payment to the charity Save
@@ -73,6 +75,12 @@ V3 = '' if LIBNAME in ('general-v1', 'general-v2') else '''
 DONATE = '' if LIBNAME in ('general-v1', 'general-v2') else ''' | "donate" (a choice to give with no amount
 stated, such as "Yes, I would be happy to donate")'''
 
+SENTENCES = '' if not R2 else '''
+- **Each sentence stands on its own.** Write a fact about these options only when the sentence itself is about this
+  choice. A sentence about another occasion (a future gift, another charity, another way to pay, the person's
+  giving in general) is not a fact about these options, even when it comes right after a statement about them. Do
+  not join two sentences into one fact unless the words join them.'''
+
 PHASE2 = f'''# Phase 2: facts, targets and gaps (pipeline step 4)
 
 {SETTING}
@@ -100,7 +108,7 @@ world facts: (part-of small-part task-pay) (small small-part)
   `small-part` for a small part of it. Where the words name something else (for example their weekly paycheck),
   give it a plain name (`weekly-paycheck`). Do not make it `task-pay` unless the words tie it there.
 - Each fact cites the ONE phase-1 evidence item whose words state it. Write only what the words state. A fact is
-  never a way to make a rule fire.
+  never a way to make a rule fire.{SENTENCES}
 - Write the state at the end of the conversation. A doubt that was answered is not a doubt.
 - `asks-for`: write only the request still standing at the end of the conversation, the last one the persuadee
   answered. Earlier requests that were replaced are not facts.{V3}
@@ -135,6 +143,6 @@ Your inputs are the conversations file and the phase-1 records file; match them 
 
 if __name__ == '__main__':
     (HERE / 'PHASE1.md').write_text(PHASE1)
-    (HERE / ('PHASE2.md' if LIBNAME == 'general-v2' else f'PHASE2-{LIBNAME}.md')).write_text(PHASE2)
+    (HERE / ('PHASE2.md' if LIBNAME == 'general-v2' else f'PHASE2-{LIBNAME}{"-r2" if R2 else ""}.md')).write_text(PHASE2)
     assert '(rule ' not in PHASE1 and '(predicate ' not in PHASE1   # phase 1 carries nothing of the library
     print('wrote PHASE1.md', len(PHASE1), 'and PHASE2.md', len(PHASE2), 'characters')

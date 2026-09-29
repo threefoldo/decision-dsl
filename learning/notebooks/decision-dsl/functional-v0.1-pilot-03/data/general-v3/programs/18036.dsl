@@ -14,6 +14,6 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target give-nothing (words "Without time to do more research, I don't think I'll donate.") (evidence E9))
-    (target give-nothing (words "No,") (evidence E12)))
+    (target give-nothing (words "Without time to do more research, I don't think I'll donate.") (evidence E9) (turn 22))
+    (target give-nothing (words "No,") (evidence E12) (turn 24)))
   (answer-with most-specific-chain))

@@ -16,7 +16,10 @@
 ;;     (facts (fact (PRED ARG ...) (words "...") (evidence ID)) (fact (not (PRED ARG ...)) ...) ...)
 ;;           a fact with (hypothesis "the other reading") is an assumption: the search runs with and without
 ;;           each hypothesis, and every chain says which hypotheses it assumes true or false
-;;     (targets (target OPTION (words "...") (evidence ID)) ...)   ; never visible to rules
+;;     (targets (target OPTION (words "...") (evidence ID) (turn N)) ...)   ; never visible to rules
+;;           OPTION may be (one-of O1 O2 ...), for a statement such as "I will donate" that names no amount.
+;;           The person's statements constrain the chains (Norman, 2026-09-28): a chain whose choice contradicts
+;;           the binding statement (the latest by turn) fails and is excluded from the prediction.
 ;;     (answer-with most-specific-chain))            ; or all-chains
 ;; Output: every chain of rule firings ending in a choice; every chain ruling an option out (eliminations);
 ;; the rules blocked by unknown facts and what they need,
@@ -172,9 +175,15 @@
       (when (and hyp (not (string? hyp))) (fail "program fact ~s: (hypothesis \"...\") names the other reading" atom))
       (base atom truth words (clause-value f 'evidence) hyp)))
   (define targets
-    (for/list ([t (cdr (or (clause form 'targets) '(targets)))])
-      (unless (and (pair? t) (eq? (car t) 'target) (memq (cadr t) (map car options))) (fail "target must name an option: ~s" t))
-      (hasheq 'option (symbol->string (cadr t)) 'words (or (clause-value t 'words) "") 'evidence (format "~a" (or (clause-value t 'evidence) "")))))
+    (for/list ([t (cdr (or (clause form 'targets) '(targets)))] [i (in-naturals)])
+      (unless (and (pair? t) (eq? (car t) 'target) (pair? (cdr t))) (fail "target must be (target OPTION ...): ~s" t))
+      (define named (if (and (pair? (cadr t)) (eq? (car (cadr t)) 'one-of)) (cdr (cadr t)) (list (cadr t))))
+      (for ([o named]) (unless (memq o (map car options)) (fail "target must name options: ~s" t)))
+      (define turn (clause-value t 'turn))
+      (when (and turn (not (exact-nonnegative-integer? turn))) (fail "target (turn N) must be a number: ~s" t))
+      (hasheq 'option (string-join (map symbol->string named) " or ") 'options (map symbol->string named)
+              'words (or (clause-value t 'words) "") 'evidence (format "~a" (or (clause-value t 'evidence) ""))
+              'turn (or turn 'null) 'order i)))
   (values options option-facts facts targets))
 
 ;; ------------------------------------------------------------------------------------------------ matching
@@ -344,17 +353,26 @@
     (sort (for/list ([(ch subs) found]) (hash-set ch 'assumes (assumptions subs)))
           (lambda (a b) (or (string<? (hash-ref a 'option) (hash-ref b 'option))
                             (and (string=? (hash-ref a 'option) (hash-ref b 'option)) (> (hash-ref a 'person_facts) (hash-ref b 'person_facts)))))))
+  ;; the binding statement: the latest by turn (by order when turns are missing). A chain whose choice it does not
+  ;; allow contradicts what the person said, fails, and is excluded from the prediction.
+  (define binding
+    (and (pair? targets)
+         (argmax (lambda (t) (+ (* 1000 (let ([n (hash-ref t 'turn)]) (if (number? n) n 0))) (hash-ref t 'order))) targets)))
+  (define (agrees? c) (or (not binding) (member (hash-ref c 'option) (hash-ref binding 'options))))
+  (set! chains (for/list ([c chains]) (hash-set c 'status (if (agrees? c) "consistent" "contradicts the statement"))))
   (define policy (or (clause-value form 'answer-with) 'most-specific-chain))
   (unless (memq policy '(most-specific-chain all-chains)) (fail "answer-with must be most-specific-chain or all-chains"))
   ;; the prediction uses chains that assume no hypothesis either way, when there are any
-  (define firm (filter (lambda (c) (null? (hash-ref c 'assumes))) chains))
-  (define pool (if (null? firm) chains firm))
+  (define live (filter agrees? chains))
+  (define firm (filter (lambda (c) (null? (hash-ref c 'assumes))) live))
+  (define pool (if (null? firm) live firm))
   (define best (for/fold ([m -1]) ([c pool]) (max m (hash-ref c 'person_facts))))
   (define top (remove-duplicates (for/list ([c pool] #:when (= best (hash-ref c 'person_facts))) (hash-ref c 'option))))
   (define basis (if (null? firm) "chains that depend on a hypothesis" "chains that assume no hypothesis"))
   (define answer
     (cond [(eq? policy 'all-chains) (hasheq 'answer 'null 'note "all-chains: no single answer is chosen")]
           [(null? chains) (hasheq 'answer 'null 'note "no chain reaches any option")]
+          [(null? live) (hasheq 'answer 'null 'note (format "no chain agrees with the person's statement: ~a" (hash-ref binding 'words)))]
           [(= 1 (length top)) (hasheq 'answer (car top) 'note (format "among ~a, the one using the most facts about the person (~a)" basis best))]
           [else (hasheq 'answer 'null 'note (format "tie among ~a: chains using ~a person facts reach ~a" basis best (string-join top ", ")))]))
   ;; every rule that could not fire because something about the person is unknown, and what it needed
@@ -372,4 +390,7 @@
           'reachable (for/list ([o option-names]) (hasheq 'option (symbol->string o) 'chains (count (lambda (c) (equal? (hash-ref c 'option) (symbol->string o))) chains)))
           'blocked_rules blocked-rules
           'prediction (hash-set answer 'policy (symbol->string policy))
-          'targets (for/list ([t targets]) (hash-set t 'reproduced_by (count (lambda (c) (equal? (hash-ref c 'option) (hash-ref t 'option))) chains)))))
+          'binding_statement (if binding (hash-remove (hash-remove binding 'order) 'options) 'null)
+          'consistent_chains (length live)
+          'targets (for/list ([t targets])
+                     (hash-remove (hash-remove (hash-set t 'reproduced_by (count (lambda (c) (member (hash-ref c 'option) (hash-ref t 'options))) chains)) 'order) 'options))))

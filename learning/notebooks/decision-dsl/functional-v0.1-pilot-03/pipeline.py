@@ -65,6 +65,9 @@ if __name__ == '__main__':
         'donate targets (amount not stated)': sum(t.get('option') == 'donate' for c in recs.values() for t in c.get('targets', [])),
         'donate targets reproduced': sum(any(c['option'].startswith('donate') for c in r['run']['chains'])
                                          for r in ok for t in recs[r['id']].get('targets', []) if t.get('option') == 'donate'),
+        'with a statement of the choice': sum(r['run']['binding_statement'] is not None for r in ok),
+        'explained: some chain agrees with the statement': sum(r['run']['binding_statement'] is not None and r['run']['consistent_chains'] > 0 for r in ok),
+        'chains excluded for contradicting the statement': sum(c['status'] != 'consistent' for r in ok for c in r['run']['chains']),
         'rival chains to different options': sum(sum(x['chains'] > 0 for x in r['run']['reachable']) > 1 for r in ok),
         'predictions': dict(Counter(str(r['run']['prediction']['answer']) for r in ok)),
         'rules in chains to a choice': dict(in_chains.most_common()),

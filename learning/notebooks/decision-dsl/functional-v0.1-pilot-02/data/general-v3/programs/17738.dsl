@@ -14,5 +14,5 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target donate-a-little (words "I would be willing to donate 0.75 of mine no question.") (evidence E7)))
+    (target donate-a-little (words "I would be willing to donate 0.75 of mine no question.") (evidence E7) (turn 24)))
   (answer-with most-specific-chain))

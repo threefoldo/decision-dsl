@@ -14,5 +14,5 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-)
+    (target (one-of donate-all donate-a-little) (words "I think I can donate some . Why not") (evidence E7) (turn 10)))
   (answer-with most-specific-chain))

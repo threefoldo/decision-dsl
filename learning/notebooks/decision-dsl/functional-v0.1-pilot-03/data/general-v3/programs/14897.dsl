@@ -14,5 +14,5 @@
     (fact (kind-of helping-children-abroad helping-children) (evidence world))
     (fact (kind-of helping-children-abroad charity) (evidence world)))
   (targets
-    (target donate-all (words "Yes I can") (evidence E9)))
+    (target donate-all (words "Yes I can") (evidence E9) (turn 14)))
   (answer-with most-specific-chain))
