@@ -44,3 +44,45 @@ fixes the two measurement problems pilot 01 found.
   were not written from these conversations.
 - "A small amount is enough" will again leave *all* and *a little* tied, where a reason exists and no limit is
   stated.
+
+## Results (2026-09-28; no outcome read)
+
+`pipeline.py general-v2` → `data/general-v2/`. All 20 records pass every check, including the phase boundary: no
+phase-2 record added or changed evidence or functions.
+
+| Measure | pilot 01 on v2 (built from those conversations) | **pilot 02 on v2 (unseen)** |
+|---|---|---|
+| reach any option | 20 of 20 | **16 of 20** |
+| reach an option with no hypothesis assumed | — | **8 of 20** |
+| a single prediction | 9 | **6** (4 donate a little, 2 give nothing) |
+| statements of the choice reproduced by some chain | 19 of 22 | 20 of 22 |
+| gaps per conversation | 1.55 | **3.05** (47 predicate, 14 rule) |
+
+Both expectations held: fewer conversations reach an option, and gaps per conversation doubled. The library carries
+the conversations it was written from better than new ones.
+
+**Why 14 conversations get no single prediction:**
+- **10 tie between *all* and *a little*** (6281, 11607, 13762, 16790, 17140, 18186, 18621, 18764, 19016, 20832).
+  A reason exists (past giving, a valued goal, a request), and nothing says how much. That is the largest single
+  cause again.
+- **4 reach no option** (15475, 17655, 17738, 20630):
+  - 15475 and 17655 never state a choice, and no amount is requested;
+  - 17738 and 20630 name amounts through the persuader's figure or a matching offer, which no predicate carries.
+- 20832 has the roles reversed: the charity and the $2 never come up. It is counted among the ties, but it is not a
+  test of the library.
+
+**Where a prediction disagrees with the person's statement:** 18642 is predicted *donate a little*, but says "I'll
+give the full $2". The phase-2 subagent wrote `needed-for` as a hypothesis from "what I can when I can without
+breaking my bank" (turn 20). Its notes say this conflicts with the stated amount at turn 10.
+
+**Rules:**
+- Rules that ruled an option out are now counted: `cannot-pay` 8, `only-the-spare-part` 4,
+  `moved-outside-the-setting` 4, `doubted-options-are-ruled-out` 2, `nothing-to-spare` 2, `essentials-first` 2.
+- Used nowhere: `large-part-is-not-free`, `already-covered`, `no-reason-to-pay`, `reason-from-a-peer`, `keeping-it`.
+
+**Recurring gaps in phase 2, the input to the next library round:**
+- *all* against *a little* with no limit stated;
+- trust in the charity, the positive counterpart of `doubts-effect` (16790, 17322, 17738, 18621, 18764, 19016);
+- requests and agreements that name no amount;
+- the persuader's own amount, or a matching offer, as a reference (8094, 17655, 17738, 20630);
+- feelings toward the people helped (3731, 6281).

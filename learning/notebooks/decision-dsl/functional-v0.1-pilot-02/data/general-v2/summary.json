@@ -1,0 +1,84 @@
+{
+ "conversations": 20,
+ "with both phases": 20,
+ "records with a problem": 0,
+ "programs the runtime accepts": 20,
+ "reach any option": 16,
+ "reach an option with no hypothesis assumed": 8,
+ "targets": 22,
+ "targets reproduced by a chain": 20,
+ "rival chains to different options": 13,
+ "predictions": {
+  "donate-a-little": 4,
+  "None": 14,
+  "give-nothing": 2
+ },
+ "rules in chains to a choice": {
+  "affordable-if-free": 38,
+  "take-an-affordable-option-with-a-reason": 38,
+  "reason-from-giving-before": 18,
+  "reason-from-a-valued-goal": 14,
+  "a-past-gift-is-giving-before": 10,
+  "regular-giving-is-giving-before": 8,
+  "the-only-option-left": 8,
+  "moved-outside-the-setting": 8,
+  "reason-from-a-request": 6,
+  "doubted-options-are-ruled-out": 4,
+  "cannot-pay": 4,
+  "nothing-to-spare": 3,
+  "withheld-parts-too": 2,
+  "withheld-is-not-free": 2
+ },
+ "rules that ruled an option out": {
+  "cannot-pay": 8,
+  "only-the-spare-part": 4,
+  "moved-outside-the-setting": 4,
+  "doubted-options-are-ruled-out": 2,
+  "nothing-to-spare": 2,
+  "essentials-first": 2,
+  "withheld-parts-too": 1,
+  "withheld-is-not-free": 1
+ },
+ "rules used nowhere": [
+  "large-part-is-not-free",
+  "already-covered",
+  "no-reason-to-pay",
+  "reason-from-a-peer",
+  "keeping-it"
+ ],
+ "blocked needs": {
+  "(contributes-regularly person ?k)": 38,
+  "(needed-for ?r essentials)": 20,
+  "(takes ?p ?o)": 20,
+  "(spare-only person ?p)": 20,
+  "(none-to-spare person ?r)": 20,
+  "(keeps person ?r)": 20,
+  "(has-given-to person ?k)": 19,
+  "(doubts-effect person ?o)": 19,
+  "(moves-action-later person ?o)": 18,
+  "(asks-for ?p ?o)": 17,
+  "(values person ?v)": 16,
+  "(says-covered person charity)": 3,
+  "(says-covered person animal-charities)": 1,
+  "(says-covered person helping-children)": 1,
+  "(same-situation persuader person)": 1
+ },
+ "gaps by kind": {
+  "predicate": 47,
+  "rule": 14
+ },
+ "facts by predicate": {
+  "values": 9,
+  "asks-for": 7,
+  "contributes-regularly": 5,
+  "has-given-to": 5,
+  "spare-only": 4,
+  "moves-action-later": 4,
+  "doubts-effect": 2,
+  "needed-for": 2,
+  "none-to-spare": 1,
+  "puts-first": 1,
+  "takes": 1
+ },
+ "hypothesis facts": 26
+}
