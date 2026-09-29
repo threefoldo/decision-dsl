@@ -7,13 +7,15 @@
     python instructions.py general-v2      # PHASE1.md, PHASE2.md (pilot 02 as run)
     python instructions.py general-v3      # PHASE2-general-v3.md (PHASE1.md is library-independent)
     python instructions.py general-v3 --r2 # PHASE2-general-v3-r2.md: each sentence stands on its own
+    python instructions.py general-v3 --r3 # also: only a committed declaration is a statement of the choice
 """
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 LIBNAME = sys.argv[1] if len(sys.argv) > 1 else 'general-v2'
-R2 = '--r2' in sys.argv   # revision 2 (Norman, 2026-09-28): each sentence stands on its own
+R2 = '--r2' in sys.argv or '--r3' in sys.argv   # revision 2 (Norman, 2026-09-28): each sentence stands on its own
+R3 = '--r3' in sys.argv   # revision 3 (Norman, 2026-09-28): only a committed declaration is a statement of the choice
 LIBRARY = (HERE.parents[3] / f'lib/representation/functional-v0.1/library/{LIBNAME}.dsl').read_text()
 
 SETTING = '''In an online study, a "persuader" asks a "persuadee" to donate part of their $2 task payment to the charity Save
@@ -81,6 +83,15 @@ SENTENCES = '' if not R2 else '''
   giving in general) is not a fact about these options, even when it comes right after a statement about them. Do
   not join two sentences into one fact unless the words join them.'''
 
+STATEMENTS = '' if not R3 else '''
+A statement of the choice is a **committed declaration** of what the person does about this ask: "I will donate
+$1", "No thank you", "for today it would be $0". It is **not** any of the following, which are facts or
+preferences about the person:
+- a question about an amount ("Is $2 ok?", "Would .50 be ok?"): the person is considering that amount;
+- interest ("I would be interested in donating");
+- a condition ("If I donate ten cents, will you...?");
+- how the gift would be paid ("I will use a money order").'''
+
 PHASE2 = f'''# Phase 2: facts, targets and gaps (pipeline step 4)
 
 {SETTING}
@@ -117,7 +128,7 @@ world facts: (part-of small-part task-pay) (small small-part)
 - Preferences are facts too, for example `(values person helping-children)`, when the words say the person cares
   about that goal.
 
-**"targets"**: the persuadee's statements of their choice, from the phase-1 evidence.
+**"targets"**: the persuadee's statements of their choice, from the phase-1 evidence.{STATEMENTS}
 {{"option": "donate-all" | "donate-a-little" | "give-nothing"{DONATE}, "evidence": "E2"}}. A target is NEVER also
 written as a fact.
 
@@ -143,6 +154,6 @@ Your inputs are the conversations file and the phase-1 records file; match them 
 
 if __name__ == '__main__':
     (HERE / 'PHASE1.md').write_text(PHASE1)
-    (HERE / ('PHASE2.md' if LIBNAME == 'general-v2' else f'PHASE2-{LIBNAME}{"-r2" if R2 else ""}.md')).write_text(PHASE2)
+    (HERE / ('PHASE2.md' if LIBNAME == 'general-v2' else f'PHASE2-{LIBNAME}{"-r3" if R3 else "-r2" if R2 else ""}.md')).write_text(PHASE2)
     assert '(rule ' not in PHASE1 and '(predicate ' not in PHASE1   # phase 1 carries nothing of the library
     print('wrote PHASE1.md', len(PHASE1), 'and PHASE2.md', len(PHASE2), 'characters')

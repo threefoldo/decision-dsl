@@ -31,7 +31,7 @@ if __name__ == '__main__':
     convs = {json.loads(l)['id']: json.loads(l)['conversation'] for f in (HERE / 'data' / 'inputs').glob('*.jsonl') for l in f.open()}
     ids = json.loads((HERE / 'data' / 'ids.json').read_text())['ids']
     ph1, ph2 = lines(HERE / 'data' / 'phase1'), lines(HERE / 'data' / PHASE2_DIR)
-    out = HERE / 'data' / LIBNAME
+    out = HERE / 'data' / (LIBNAME if PHASE2_DIR in ('phase2', f'phase2-{LIBNAME}') else f'{LIBNAME}-{PHASE2_DIR}')   # never overwrite another run
     (out / 'programs').mkdir(parents=True, exist_ok=True)
     results, recs = [], {}
     for cid in ids:

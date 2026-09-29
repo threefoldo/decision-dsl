@@ -62,8 +62,16 @@ rules. For every function in the specification:
 A function that is `resolved` usually needs no facts. Write the end-of-conversation state; a doubt that was
 answered is not written as a doubt.
 
-**Targets.** Refusals, promises, stated amounts, "I will …": `{"option": "...", "evidence": "E2"}`. They come
-from the evidence items, not from a fact.
+**Targets.** A target is a **committed declaration** of what the person does about this choice: a refusal ("No
+thank you"), "I will donate $1", "for today it would be $0". `{"option": "...", "evidence": "E2"}`. It comes from
+the evidence items, never from a fact. The following are **not** targets. They are facts or preferences about the
+person, whether or not any rule reads them:
+- a question about an amount ("Is $2 ok?" means considering $2, perhaps worried it is too little);
+- interest ("I would be interested");
+- a condition ("If I donate ten cents, will you…?");
+- how a gift would be paid ("I will use a money order").
+
+(Norman, 2026-09-28, on pilot 03's 17221.)
 
 ## Step 5: the program
 
