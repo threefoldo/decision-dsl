@@ -35,3 +35,47 @@ The same as pilot 02:
   disappear.
 - G, H and I add reasons. More conversations should reach an option than pilot 02's 16.
 - Gaps per conversation will stay near pilot 02's, because the rules were not written from these conversations.
+
+## Results (2026-09-28; no outcome read)
+
+`pipeline.py general-v3 phase2` → `data/general-v3/`. All 20 records pass every check, including the phase
+boundary.
+
+| Measure | pilot 02 on v2 (unseen) | **pilot 03 on v3 (unseen)** |
+|---|---|---|
+| reach any option | 16 of 20 | **20 of 20** |
+| reach an option with no hypothesis assumed | 8 of 20 | **15 of 20** |
+| a single prediction | 6 | **11** (5 give nothing, 4 donate a little, 2 donate all) |
+| single predictions agreeing with the person's statement of choice | — | **9 of 10** (16932 has no statement) |
+| statements reproduced by some chain | 20 of 22 | 27 of 29, including 5 of 5 "donate, amount not stated" |
+| gaps per conversation | 3.05 | 3.10 |
+
+**Against the expectations:**
+- More conversations reach an option (20 against 16): as expected.
+- Gaps per conversation stay the same: as expected, since the rules were not written from these conversations.
+- Ties between *all* and *a little*: 7 of the 9 unpredicted conversations (5278, 6567, 6730, 11156, 16506, 18143,
+  19821, 20670, 13822), so they did not fall as far as expected. `larger-not-needed` (F) fired once and
+  `partly-committed` (J) never. Few people here state that a small amount is enough, or that money is committed
+  elsewhere.
+
+**The one disagreement, 17221, comes from the prediction policy.**
+- "Is $2 ok?" is a statement of *donate all*, but the prediction is donate a little.
+- "I will use a money order this time" is a hypothesis `moves-action-later`, which could rule out donate-all. So
+  every chain to donate-all *assumes it is false*, while donate-a-little assumes nothing.
+- The policy prefers chains that assume nothing, so an uncertain fact aimed at one option quietly penalizes that
+  option.
+
+**Rules:**
+- `already-covered` and `no-reason-to-pay` now fire (8 eliminations each), through `says-covered`.
+  `doubted-options-are-ruled-out` has 8 eliminations.
+- Used nowhere in this pilot: B's four rules (`withheld`), `partly-committed` (J), `large-part-is-not-free`.
+
+**Recurring new gaps:**
+- a request larger than the whole payment (11156: $5 a month; 19821, 20670: amounts of $25–30);
+- discounting a source ("this is a joke", 16506; unchecked or biased claims, 4019, 4345);
+- deferring the choice until more is known (5278);
+- a persuader's own gift as an example, without "same situation" (8820, and before: 8880, 19330, 20630);
+- local giving first: `puts-first` is written, and no rule reads it (5886, 13822).
+
+Three conversations barely test the library: in 13822 the pair agreed on a different charity, and in 19821 and
+20670 the roles seem reversed.

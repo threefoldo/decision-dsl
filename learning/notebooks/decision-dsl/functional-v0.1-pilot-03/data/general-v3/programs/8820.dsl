@@ -1,0 +1,21 @@
+(decision donation-8820
+  (uses general-v3)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (needed-for task-pay essentials) (words "I am on the verge of being homeless and this is my only source of income.") (evidence E4))
+    (fact (spare-only person small-part) (words "I wish I could do more.") (evidence E17) (hypothesis "'I wish I could do more' is a regret at the limit, not a statement of how much is free to spend"))
+    (fact (asks-for persuader donate-a-little) (words "No pressure here but do you change your mind on donating?  Even if it is a small donation every penny will help these people in need") (evidence E15))
+    (fact (takes persuader donate-all) (words "I was thinking about doing a dollar but now I am thinking I will give all of it.") (evidence E5) (hypothesis "only a plan ('now I am thinking I will give all of it'), and nothing states that the persuader is in the same situation"))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world)))
+  (targets
+    (target give-nothing (words "I do, but I also do not want to donate anything today.") (evidence E2))
+    (target give-nothing (words "You can do that if you want, but I am keeping my full payment.") (evidence E7))
+    (target donate-a-little (words "I will donate 25 cents.") (evidence E16)))
+  (answer-with most-specific-chain))
