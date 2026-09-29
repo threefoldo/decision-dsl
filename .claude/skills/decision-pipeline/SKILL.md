@@ -37,7 +37,10 @@ makes a choice, and a chain ends in a choice. The chains are the process. A prog
 | 6. Search for chains | runtime | `racket lib/representation/functional-v0.1/run.rkt` |
 | 7. Trace each chain back to the evidence | Claude or code | `decision-trace-compare` |
 
-Do the steps in order, and write each step's output before starting the next.
+Do the steps in order, and write each step's output before starting the next. **Step 3 must be written by someone
+who has not seen the library.** When subagents do the work, use two per batch: one for steps 1–3 with no library in
+its instructions, and a different one for step 4 that receives the step-3 records and the library, and may not
+change them. Pilot 01 put the library in the same file as steps 1–3, so there step 3 was not library-blind.
 
 ## Rules that hold at every step
 
@@ -72,8 +75,10 @@ chains and their labels.
 
 ## Reference implementation
 
-- `learning/notebooks/decision-dsl/functional-v0.1-pilot-01/`: `INSTRUCTIONS.md` specializes these skills to the
-  PersuasionForGood donation decision, and `pipeline.py` checks the records, assembles the programs, runs them and
-  labels the chains.
+- `learning/notebooks/decision-dsl/functional-v0.1-pilot-02/`: `PHASE1.md` (steps 1–3, no library) and `PHASE2.md`
+  (step 4, with the library) specialize these skills to the PersuasionForGood donation decision. `pipeline.py`
+  merges the phases, checks the records, assembles the programs, runs them and summarizes.
+- `learning/notebooks/decision-dsl/functional-v0.1-pilot-01/`: the single-file version, in which the library was
+  visible during step 3.
 - `learning/notebooks/decision-dsl/process-test-03/` is the earlier version, for grammar v0.4. It was stopped: its
   one-rule paths left the search nothing to do.

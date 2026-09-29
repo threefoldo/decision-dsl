@@ -179,6 +179,14 @@ def _():
     return r['status'] == 'rejected' and 'shared library' in r['reason']
 
 
+@case('19 a rule that rules an option out is reported, though it appears in no chain to the choice that remains')
+def _():
+    lib = rule('out', '(p a)', '(add (ruled-out o1))') + rule('take', '(q a) (no (ruled-out o2))', '(choose o2)')
+    r = run(lib, program(fact('(p a)') + fact('(q a)')))
+    elim = [(e['option'], [s['rule'] for s in e['steps']]) for e in r['eliminations']]
+    return rules_of(r, 'o2') == [['take']] and elim == [('o1', ['out'])]
+
+
 if __name__ == '__main__':
     failed = 0
     for name, f in CASES:

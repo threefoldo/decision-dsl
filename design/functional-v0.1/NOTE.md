@@ -1,6 +1,6 @@
 # functional-v0.1: rules with conditions and actions, and a search that chains them
 
-2026-09-28 · Norman's direction, after process test 03 was stopped · **functional-v0.1**: design and implementation share this name; a change is a new version (functional-v0.2, …) · implemented in [lib/representation/functional-v0.1](../../lib/representation/functional-v0.1/) (18 conformance tests; the three conversations of §3 are `examples/`)
+2026-09-28 · Norman's direction, after process test 03 was stopped · **functional-v0.1**: design and implementation share this name; a change is a new version (functional-v0.2, …) · implemented in [lib/representation/functional-v0.1](../../lib/representation/functional-v0.1/) (19 conformance tests; the three conversations of §3 are `examples/`)
 
 ## 1. What went wrong in grammar v0.4, on one conversation
 

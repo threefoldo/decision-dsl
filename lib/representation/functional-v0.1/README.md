@@ -5,7 +5,7 @@ Rules with conditions and actions, and a search that chains them. The design is 
 
 ```sh
 racket lib/representation/functional-v0.1/run.rkt < lib/representation/functional-v0.1/examples/1154.dsl
-python3 lib/representation/functional-v0.1/tests/run_tests.py        # 18 conformance tests
+python3 lib/representation/functional-v0.1/tests/run_tests.py        # 19 conformance tests
 python3 lib/representation/functional-v0.1/check_library.py general-v1  # the library tests (skill decision-library-update)
 ```
 

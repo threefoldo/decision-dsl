@@ -18,7 +18,8 @@
 ;;           each hypothesis, and every chain says which hypotheses it assumes true or false
 ;;     (targets (target OPTION (words "...") (evidence ID)) ...)   ; never visible to rules
 ;;     (answer-with most-specific-chain))            ; or all-chains
-;; Output: every chain of rule firings ending in a choice, the rules blocked by unknown facts and what they need,
+;; Output: every chain of rule firings ending in a choice; every chain ruling an option out (eliminations);
+;; the rules blocked by unknown facts and what they need,
 ;; the prediction, and which chains reproduce the targets.
 (require racket/list racket/string racket/set)
 (provide run-program load-library)
@@ -320,6 +321,7 @@
                     (for/list ([h hyps] [i (in-naturals)] #:when (bitwise-bit-set? mask i)) h)))
   ;; run the search once per set of hypotheses held true; a chain's identity is its option and steps
   (define found (make-hash))   ; chain -> list of subsets it was found under
+  (define found-out (make-hash)) ; chain ruling an option out -> list of subsets
   (define blocks-all (make-hash))
   (for ([in subsets])
     (define fs (filter (lambda (f) (or (not (base-hypothesis f)) (memq f in))) facts))
@@ -327,7 +329,11 @@
     (for ([(k v) blocks]) (hash-update! blocks-all k (lambda (st) (set-union st v)) (set)))
     (for* ([d choices] [c (chains-of d true-facts)])
       (define ch (hash-set (render-chain c facts preds) 'option (symbol->string (cadr (firing-action d)))))
-      (hash-update! found ch (lambda (l) (cons in l)) '())))
+      (hash-update! found ch (lambda (l) (cons in l)) '()))
+    ;; how each ruled-out option was ruled out: these rules shape the result but never appear in a chain to a choice
+    (for* ([(atom v) true-facts] #:when (and (eq? (car atom) 'ruled-out) (pair? v)) [d v] [c (chains-of d true-facts)])
+      (define ch (hash-set (render-chain c facts preds) 'option (symbol->string (cadr atom))))
+      (hash-update! found-out ch (lambda (l) (cons in l)) '())))
   (define (assumptions subs)
     (for*/list ([h hyps]
                 [holds-in (in-value (for/and ([s subs]) (memq h s)))]
@@ -361,6 +367,8 @@
           'options (map symbol->string option-names)
           'hypotheses (for/list ([h hyps]) (hasheq 'fact (atom->string (base-atom h)) 'other_reading (base-hypothesis h)))
           'chains chains
+          'eliminations (sort (for/list ([(ch subs) found-out]) (hash-set ch 'assumes (assumptions subs)))
+                              (lambda (a b) (string<? (hash-ref a 'option) (hash-ref b 'option))))
           'reachable (for/list ([o option-names]) (hasheq 'option (symbol->string o) 'chains (count (lambda (c) (equal? (hash-ref c 'option) (symbol->string o))) chains)))
           'blocked_rules blocked-rules
           'prediction (hash-set answer 'policy (symbol->string policy))
