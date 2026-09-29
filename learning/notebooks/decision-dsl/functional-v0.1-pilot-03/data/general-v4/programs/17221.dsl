@@ -1,0 +1,25 @@
+(decision donation-17221
+  (uses general-v4)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (asks-for-some persuader helping-children-abroad) (words "Would you be interested in donating any amount, no matter how small to that organization?") (evidence E3))
+    (fact (interested-in person helping-children-abroad) (words "Yes, I would be interested in donating to Save the Children.") (evidence E4))
+    (fact (considers person donate-all) (words "Is $2 ok?") (evidence E5))
+    (fact (asks-about person donation-use) (words "Can you tell me what the donation will be used for?") (evidence E8))
+    (fact (believes-effective person donate-all) (words "That's great! When was it founded?") (evidence E9) (hypothesis "'That's great!' approves the charity's work, which may not extend to believing her gift achieves its purpose"))
+    (fact (asks-about person founding-date) (words "That's great! When was it founded?") (evidence E9))
+    (fact (asks-about person tax-deductibility) (words "Are all donations to Save the Children tax deductible?") (evidence E10))
+    (fact (asks-about person money-order) (words "Can I donate to Save the Children with a money order?") (evidence E11))
+    (fact (asks-about person recurring-card-gifts) (words "If I use a credit card instead, can I set up recurring donations?") (evidence E12))
+    (fact (pays-by person money-order) (words "Ok. I think I will use a money order this time.") (evidence E13) (hypothesis "a money order may mean a gift from her own money outside the task rather than from task-pay"))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world)))
+  (targets
+)
+  (answer-with most-specific-chain))

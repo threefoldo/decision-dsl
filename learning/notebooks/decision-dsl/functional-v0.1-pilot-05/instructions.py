@@ -100,6 +100,17 @@ ANYFACT = '' if not V4 else '''
   how the person would pay (`pays-by`) are facts about the person. If no predicate can state a fact, record a
   "predicate" gap. Record a "rule" gap only for a function that favours an option when no rule reads its facts
   toward that option.'''
+V5 = LIBNAME not in ('general-v1', 'general-v2', 'general-v3', 'general-v4')
+if V5:
+    ANYFACT += '''
+- Someone else's own gift to a kind of goal (for example the persuader saying what they give) is
+  `(gave-example persuader KIND)`. Being moved by the need (guilt, sadness, "that is awful") is
+  `(moved-by-need person KIND)`.
+- `(requires person PROPERTY)` only for a property the words say this option lacks (for example "I'd rather donate
+  locally" for a charity abroad). Never write it for a property the option has.
+- Rejecting a claim, reason, source or the request is `(rejects person WHAT)`; leaving without a choice is
+  `(leaves-undecided person)`; taking the task to be something else is `(takes-task-as person WHAT)`; an amount
+  none of the options is, `(names-amount person AMOUNT)`; approving without committing, `(approves person WHAT)`.'''
 
 PHASE2 = f'''# Phase 2: facts, targets and gaps (pipeline step 4)
 

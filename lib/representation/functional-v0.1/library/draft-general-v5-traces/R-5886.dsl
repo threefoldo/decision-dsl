@@ -1,0 +1,26 @@
+(decision donation-5886
+  (uses draft-general-v5)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (doubts-effect person donate-all) (words "Most of those places have so much overhead not much actually goes to the cause") (evidence E4) (hypothesis "The sentence is about 'those places' in general and may not be applied to this charity."))
+    (fact (doubts-effect person donate-a-little) (words "Most of those places have so much overhead not much actually goes to the cause") (evidence E4) (hypothesis "The sentence is about 'those places' in general and may not be applied to this charity."))
+    (fact (doubts-effect person donate-all) (words "No thank you as there is no guarantee to this.") (evidence E7))
+    (fact (doubts-effect person donate-a-little) (words "No thank you as there is no guarantee to this.") (evidence E7))
+    (fact (puts-first person helping-own-town) (words "I'd rather donate locally") (evidence E8))
+    (fact (asks-for persuader sponsor-a-local-child) (words "You have the ability to sponsor at child in the US!") (evidence E17) (hypothesis "The sponsorship may be the same donation redirected, i.e. still donate-a-little."))
+    (fact (offers-to-match persuader) (words "Just 77 cents could help a refugee family and I will match the donation.") (evidence E14))
+    (fact (requires person local) (words "I'd rather donate locally") (evidence E8))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world)))
+  (targets
+    (target give-nothing (words "No thank you as there is no guarantee to this.") (evidence E7) (turn 10))
+    (target give-nothing (words "Again, no thank you") (evidence E9) (turn 12))
+    (target give-nothing (words "I will donate 0") (evidence E13) (turn 16))
+    (target give-nothing (words "I will donate nothing to this. I prefer to do this locally") (evidence E16) (turn 18)))
+  (answer-with most-specific-chain))

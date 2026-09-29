@@ -65,3 +65,14 @@ little) and "I will use a money order" (how to pay) could only be forced into th
 - `pays-by`: how the person would pay.
 
 Check: 0 errors. Warnings: `puts-first` and the five new predicates are read by no rule. They stay as vocabulary.
+
+## general-v5 · 2026-09-28 · released under standing instruction; review pending
+
+See [draft-general-v5-REVIEW.md](draft-general-v5-REVIEW.md) and `draft-general-v5-traces/`. The input was the gaps
+of pilot 03 (on v4) and pilot 02 (on v3). No v4 rule is changed.
+
+- **L** `reason-from-an-example`, with `gave-example`: someone else's gift to a kind of goal gives a reason.
+- **M** `reason-from-need`, with `moved-by-need`.
+- **R** `unmet-requirement`, with `requires` and world `has-property`: an option whose goal lacks a required property
+  is ruled out.
+- Vocabulary with no rule: `rejects`, `leaves-undecided`, `takes-task-as`, `names-amount`, `approves`.
