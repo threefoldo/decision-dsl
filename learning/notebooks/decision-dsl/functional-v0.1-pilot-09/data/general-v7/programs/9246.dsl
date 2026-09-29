@@ -1,0 +1,25 @@
+(decision donation-9246
+  (uses general-v7)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (doubts-effect person donate-all) (words "I do believe in donations, but my only worry is that the money doesn't go to where I think it is going.") (evidence E6) (hypothesis "a worry about donations in general, not about this charity, which the persuadee calls 'a great organization' at turn 10; then no fact about these options"))
+    (fact (doubts-effect person donate-a-little) (words "I do believe in donations, but my only worry is that the money doesn't go to where I think it is going.") (evidence E6) (hypothesis "a worry about donations in general, not about this charity, which the persuadee calls 'a great organization' at turn 10; then no fact about these options"))
+    (fact (has-given-to person helping-children) (words "But the places I do donate are often revolved around helping children, so this is a great organization") (evidence E8))
+    (fact (approves person helping-children-abroad) (words "But the places I do donate are often revolved around helping children, so this is a great organization") (evidence E8))
+    (fact (none-to-spare person money) (words "Yes, I try to help as much as I can, but it's hard when you are broke") (evidence E10) (hypothesis "being broke only limits the amount, (means-limited person money), leaving a small part free"))
+    (fact (gave-example mother charity) (words "My mom is on the board for a few nonprofits that we attend fundraisers for.") (evidence E9))
+    (fact (considers person donate-all) (words "I might consider") (evidence E3))
+    (fact (considers person donate-a-little) (words "I might consider") (evidence E3))
+    (fact (leaves-undecided person) (words "I might consider") (evidence E3))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world))
+    (fact (part-of task-pay money) (evidence world)))
+  (targets
+)
+  (answer-with most-specific-chain))

@@ -1,0 +1,26 @@
+(decision donation-8860
+  (uses general-v7)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (means-limited person money) (words "but I am currently broke. It's hard to part with the littl money I have") (evidence E8) (hypothesis "(none-to-spare person money): 'I am currently broke' read as having nothing to spare, rather than 'the little money I have' leaving a little"))
+    (fact (considers person donate-a-little) (words "I may donate a few cents") (evidence E10))
+    (fact (contributes-regularly person helping-children) (words "i volunteer and donate for a charity that works with children of abuse") (evidence E3))
+    (fact (has-given-to person charity) (words "I try to donate when I can") (evidence E7))
+    (fact (asks-for persuader donate-a-little) (words "Perhaps you could add a bit more than a few cents to create a bigger impact on these children's lives.") (evidence E14) (hypothesis "(asks-for persuader donate-all): 'a bit more than a few cents', after '$2 can go a long way', read as asking toward the whole payment"))
+    (fact (considers person donate-a-little) (words "Maybe I can do some more") (evidence E15))
+    (fact (approves person helping-children-abroad) (words "That is great. I would definitely want to look into.") (evidence E5) (hypothesis "(interested-in person helping-children-abroad): 'I would definitely want to look into' read as interest in giving, not only in learning more"))
+    (fact (gave-example persuader helping-children-abroad) (words "You can choose any amount. Personally I intend on donating all my proceeds from this task.") (evidence E9))
+    (fact (asks-about person persuader-giving) (words "Do you donate often?") (evidence E12))
+    (fact (approves person persuader-giving) (words "that is great that you donate") (evidence E13))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world))
+    (fact (part-of task-pay money) (evidence world)))
+  (targets
+)
+  (answer-with most-specific-chain))

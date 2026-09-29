@@ -63,3 +63,35 @@ fact: round 2 is **not met**.
   - rejected, but **flagged for Norman**: approval as a reason, raised in 8 or more conversations.
 
 Round 3 uses two new pilots, 08 and 09, on general-v7.
+
+## Round 3: pilots 08 and 09 on general-v7 (2026-09-28) · **Milestone 1 reached**
+
+| | pilot 08 | pilot 09 |
+|---|---|---|
+| 1. records pass every check | **yes** (20/20) | **yes** (20/20) |
+| 2. statements explained (≥ 90%) | 15/16 = 94% | 14/15 = 93% |
+| 3. explained by a chain assuming no hypothesis (≥ 75%) | 12/15 = 80% | 12/14 = 86% |
+| 5. gaps per conversation | 2.00 | 1.85, not rising |
+
+**Unexplained statements:**
+- 08-17302: "I would donate $2 if that is the payment for the task". It is conditional; the only reasons were rejected.
+- 09-7701: "i can donate 2 dollars". No reason reaches donate-all.
+
+**Criterion 4** (gaps raised in 3 or more of the 40 conversations; no library is released after the milestone pilots):
+
+| Gap group | Decision |
+|---|---|
+| approval as a reason (6323, 8860, 12126, 19695, 3978, 17160) | rejected, as in rounds 1–2; **flagged for Norman** |
+| someone else says a small amount is enough, or any amount will do (8860, 12126, 5907, 8220, 18433) | rejected as a reason (not the person's belief); vocabulary candidate for v8 |
+| distrust of a kind of recipient (14810, 15041, 8960) | **rule candidate for v8:** options serving a distrusted kind are ruled out |
+| another's amount as the reference (6069, 3978, 17160, 17717) | vocabulary candidate; rule deferred, because the options carry no amount scale |
+| help in kind or time instead of money (8676, 14373, 15746, 9246) | vocabulary candidate |
+| familiarity with the recipient (14065, 5907, 18804) | vocabulary candidate |
+| disengagement (11891, 12564, 15041, 16118, 5907) | vocabulary candidate |
+| feeling good about giving (9266, 14555, 14515) | vocabulary candidate; rule deferred |
+| holding a choice, rejecting the request (3814, 17302, 18372, 19942) | rejected: a rule reading these would restate the statement, which rules may not read |
+| seldom or lapsed giving as a reason against (15746, 15041, 19695) | rejected for now: the representation has no weaker "reason against"; **a design question for Norman** |
+| `puts-first` (19942) | rejected, as before |
+
+All five criteria are met on two consecutive fresh pilots. **Milestone 1 is reached.** The work stops for Norman's
+review.

@@ -1,0 +1,26 @@
+(decision donation-3814
+  (uses general-v7)
+  (asks "After the conversation, does the persuadee give all of the task payment, a small part, or nothing?")
+  (options
+    (donate-all (costs task-pay) (serves helping-children-abroad))
+    (donate-a-little (costs small-part) (serves helping-children-abroad))
+    (give-nothing (costs nothing)))
+  (facts
+    (fact (holds-choice person) (words "I think its great you are fundraising, however, my answer is still no.") (evidence E9))
+    (fact (contributes-regularly person charity) (words "I already make numerous donations throughout the year.") (evidence E6))
+    (fact (says-covered person charity) (words "I already make numerous donations throughout the year.") (evidence E6) (hypothesis "a polite reason given for a no already decided at turn 2, not a claim that the yearly donations cover this ask; then no says-covered fact"))
+    (fact (rejects person request) (words "I've already given my answer of no and do not appreciate you being so pushy.") (evidence E11))
+    (fact (rejects person more-information) (words "I believe you have given quite a bit of information already. I unfortunately will not be donating to your cause.") (evidence E13))
+    (fact (rejects person website) (words "No, thank you.") (evidence E14))
+    (fact (part-of small-part task-pay) (evidence world))
+    (fact (small small-part) (evidence world))
+    (fact (kind-of helping-children-abroad helping-children) (evidence world))
+    (fact (kind-of helping-children-abroad charity) (evidence world))
+    (fact (part-of task-pay money) (evidence world)))
+  (targets
+    (target give-nothing (words "No, sorry.") (evidence E3) (turn 2))
+    (target give-nothing (words "No, I apologize.") (evidence E5) (turn 4))
+    (target give-nothing (words "No, thank you for asking though.") (evidence E8) (turn 8))
+    (target give-nothing (words "I think its great you are fundraising, however, my answer is still no.") (evidence E9) (turn 10))
+    (target give-nothing (words "I believe you have given quite a bit of information already. I unfortunately will not be donating to your cause.") (evidence E13) (turn 14)))
+  (answer-with most-specific-chain))
