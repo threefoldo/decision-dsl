@@ -1,0 +1,89 @@
+"""Check a shared rule library for the tests in the skill decision-library-update.
+
+    python3 lib/representation/functional-v0.1/check_library.py general-v2
+
+Errors (exit 1):
+- the runtime cannot load the library (undeclared predicate, bad arity, undeclared constant, unbound variable, a rule
+  adding a non-derived fact, a cycle through (no ...));
+- a rule has no (elsewhere "...") naming a decision in another domain;
+- a choose rule reads a person or world predicate: a choice must come after at least one step;
+- a derived predicate that no rule concludes.
+
+Warnings:
+- a person predicate that no rule reads: extraction can state it, but nothing follows from it;
+- a derived predicate that is concluded but never read.
+"""
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+BUILTIN = {'only-remaining', 'kind-of', 'option'}
+
+
+def forms_in(text, head):
+    """Every balanced (head ...) form in text."""
+    out = []
+    for m in re.finditer(r'\(' + re.escape(head) + r'[\s)]', text):
+        depth = 0
+        for j in range(m.start(), len(text)):
+            depth += {'(': 1, ')': -1}.get(text[j], 0)
+            if depth == 0:
+                out.append(text[m.start():j + 1])
+                break
+    return out
+
+
+def atoms(section):
+    """Predicate names of the atoms in a (when ...) or (then ...) body, with whether each is inside (no ...)."""
+    names = []
+    for m in re.finditer(r'\((no \()?([\w-]+)', section):
+        if m.group(2) in ('when', 'then', 'no', 'add', 'choose'):
+            continue
+        names.append(m.group(2))
+    return names
+
+
+def main(name):
+    path = HERE / 'library' / f'{name}.dsl'
+    text = re.sub(r';[^\n]*', '', path.read_text())
+    errors, warnings = [], []
+    load = subprocess.run(['racket', '-e', f'(require (file "{HERE / "search.rkt"}")) (void (load-library \'{name} "{HERE}"))'],
+                          capture_output=True, text=True)
+    if load.returncode != 0:
+        errors.append('the runtime cannot load it: ' + load.stderr.strip().splitlines()[0])
+    kinds = {m.group(1): m.group(2) for m in re.finditer(r'\(predicate ([\w-]+) \d+ (\w+)', text)}
+    read, concluded = set(), set()
+    for r in forms_in(text, 'rule'):
+        rname = re.match(r'\(rule ([\w-]+)', r).group(1)
+        when = forms_in(r, 'when')[0] if forms_in(r, 'when') else ''
+        then = forms_in(r, 'then')[0] if forms_in(r, 'then') else ''
+        elsewhere = re.search(r'\(elsewhere "([^"]+)"\)', r)
+        if not elsewhere or len(elsewhere.group(1).split()) < 4:
+            errors.append(f'rule {rname}: no (elsewhere "...") describing a decision in another domain')
+        body = atoms(when)
+        read.update(body)
+        concluded.update(re.findall(r'\(add \(([\w-]+)', then))
+        if '(choose' in then:
+            direct = [p for p in body if kinds.get(p) in ('person', 'world') and p not in BUILTIN]
+            if direct:
+                errors.append(f'rule {rname}: a choose rule reads {", ".join(sorted(set(direct)))} directly; '
+                              'it may read only derived predicates and built-ins')
+    for p, k in sorted(kinds.items()):
+        if k == 'derived' and p not in concluded:
+            errors.append(f'derived predicate {p}: no rule concludes it')
+        if k == 'derived' and p in concluded and p not in read:
+            warnings.append(f'derived predicate {p}: concluded but never read')
+        if k == 'person' and p not in read:
+            warnings.append(f'person predicate {p}: no rule reads it')
+    for e in errors:
+        print('ERROR  ', e)
+    for w in warnings:
+        print('warning', w)
+    print(f'{name}: {len(errors)} error(s), {len(warnings)} warning(s)')
+    return 1 if errors else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else 'general-v1'))

@@ -257,7 +257,11 @@ were kept 58% of the time, the base rate, so a promise alone is not a reason.
   This removes the near-tautology found in wave 3, where what-ifs agreed 257 of 258 times.
 - The skills `.claude/skills/decision-*` get the new step 4 when functional-v0.1 is implemented.
 
-**Library maintenance is a separate process, not part of extraction.**
+**Library maintenance is a separate process, not part of extraction.** It is codified in the skill
+`.claude/skills/decision-library-update`, with the mechanical checks in
+`lib/representation/functional-v0.1/check_library.py`. Every rule carries `(elsewhere "...")`: a decision in
+another domain where it holds. A choice rule reads only derived predicates, so every chain has at least one step
+before its choice.
 - Its input is the gaps recorded across many conversations. It does not work from any single conversation's
   outcome.
 - A rule enters the library only if it passes three tests:
