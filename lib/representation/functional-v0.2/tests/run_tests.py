@@ -22,6 +22,9 @@ LIB = '''(library test-lib
   (predicate d 1 derived (says "?1 has d"))
   (predicate e 1 derived (says "?1 has e"))
   (predicate ruled-out 1 derived (says "option ?1 is ruled out"))
+  (predicate ev 1 person (category event) (says "?1 happened"))
+  (predicate ok 1 statement (says "the person approves of ?1"))
+  (conflicts (ok ?x) (p ?x))
   %s)'''
 
 
@@ -224,6 +227,49 @@ def _():
     r = run(lib, program(fact('(p a)') + fact('(q a)') + '(fact (w a) (evidence world))', options='(o1) (o2) (o3)'))
     kinds = sorted((c['kind'], c['variants']) for c in r['chains'])
     return r['derivations'] >= len(r['chains']) and kinds == [('elimination', 1), ('support', 1)]
+
+
+@case('25 an event happened: it cannot be a hypothesis')
+def _():
+    r = run(rule('r', '(ev a)', '(choose o1)'), program('(fact (ev a) (words "w") (evidence E1) (hypothesis "other"))'))
+    return r['status'] == 'rejected' and 'event happened' in r['reason']
+
+
+@case('26 a statement is never read by a rule, and is never a fact')
+def _():
+    read = run(rule('r', '(ok a)', '(choose o1)'), program())
+    fact = run(rule('r', '(p a)', '(choose o1)'), program('(fact (ok a) (words "w") (evidence E1))'))
+    return read['status'] == 'rejected' and 'never read by rules' in read['reason'] and fact['status'] == 'rejected' and 'statements' in fact['reason']
+
+
+@case('27 approval constrains: a chain resting on a fact that conflicts with it fails')
+def _():
+    lib = rule('from-p', '(p a)', '(choose o2)') + rule('from-q', '(q a)', '(choose o1)')
+    r = run(lib, program(fact('(p a)') + fact('(q a)'), extra='(statements (approval (ok a) (words "they do great work") (evidence E5)))'))
+    st = {c['option']: c['status'] for c in r['chains']}
+    return st == {'o2': 'conflicts with an approval', 'o1': 'consistent'} and r['prediction']['answer'] == 'o1'
+
+
+@case('28 an event with an uncertain reading: the search runs with one reading or its alternative, never neither')
+def _():
+    lib = rule('one', '(ev a)', '(choose o1)') + rule('two', '(ev b)', '(choose o2)')
+    r = run(lib, program('(fact (ev a) (words "w") (evidence E1) (hypothesis "it named b") (alternative (ev b)))'))
+    got = {c['option']: [a['assumed'] for a in c['assumes']] for c in r['chains']}
+    return got == {'o1': ['true'], 'o2': ['false']}
+
+
+@case('29 a conflict can depend on world facts: approving a goal conflicts with doubting an option that serves it')
+def _():
+    import re as _re
+    lib = rule('from-p', '(p o2)', '(choose o2)') + rule('from-q', '(q a)', '(choose o1)')
+    t = LIB.replace('(conflicts (ok ?x) (p ?x))', '(conflicts (ok ?g) (p ?o) (when (w ?g)))')
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / 'lib.dsl').write_text(t % lib)
+        prog = program(fact('(p o2)') + fact('(q a)') + '(fact (w a) (evidence world))',
+                       extra='(statements (approval (ok a) (words "good cause") (evidence E5)))').replace('"LIB"', '"lib.dsl"')
+        r = json.loads(subprocess.run(['racket', str(RUN)], input=prog, capture_output=True, text=True, cwd=d).stdout)
+    st = {c['option']: c['status'] for c in r['chains']}
+    return st == {'o2': 'conflicts with an approval', 'o1': 'consistent'}
 
 
 if __name__ == '__main__':

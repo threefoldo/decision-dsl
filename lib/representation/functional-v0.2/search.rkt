@@ -40,7 +40,8 @@
   ;; name -> (arity . kind); kind-of is reflexive; only-remaining is a condition, not a stored fact
   (hash 'option '(1 . world) 'kind-of '(2 . world) 'only-remaining '(1 . builtin)))
 
-(struct lib (name preds consts facts rules) #:transparent)
+(struct lib (name preds consts facts rules cats conflicts) #:transparent)
+(define CATEGORIES '(event state belief preference habit bias))
 (struct rule (name says source conds actions stratum) #:transparent)
 
 (define (library-path name dir)
@@ -55,10 +56,17 @@
   (define form (let ([fs (read-forms (library-path name dir))]) (if (and (= 1 (length fs)) (pair? (car fs)) (eq? (caar fs) 'library)) (car fs) (fail "library ~a: expected one (library ...) form" name))))
   (define preds
     (for/fold ([h BUILTIN]) ([p (clauses form 'predicate)])
-      (unless (and (= (length p) 5) (symbol? (cadr p)) (exact-nonnegative-integer? (caddr p)) (memq (cadddr p) '(person world derived)))
-        (fail "predicate declaration must be (predicate NAME ARITY person|world|derived (says \"...\")): ~s" p))
+      (unless (and (>= (length p) 5) (symbol? (cadr p)) (exact-nonnegative-integer? (caddr p)) (memq (cadddr p) '(person world derived statement)))
+        (fail "predicate declaration must be (predicate NAME ARITY person|world|derived|statement [(category C)] (says \"...\")): ~s" p))
       (when (hash-ref h (cadr p) #f) (fail "predicate ~a declared twice" (cadr p)))
       (hash-set h (cadr p) (cons (caddr p) (cadddr p)))))
+  ;; v0.2: a person predicate may declare its category (event, state, belief, preference, habit, bias)
+  (define cats
+    (for/hash ([p (clauses form 'predicate)] #:when (clause p 'category))
+      (define c (clause-value p 'category))
+      (unless (and (eq? (cadddr p) 'person) (memq c CATEGORIES))
+        (fail "predicate ~a: (category ~a) is for person predicates, one of ~a" (cadr p) c CATEGORIES))
+      (values (cadr p) c)))
   (define consts (list->set (cons 'person (append* (map cdr (clauses form 'constants))))))
   (define facts
     (for/list ([f (clauses form 'fact)])
@@ -68,7 +76,22 @@
       (unless (clause-value f 'source) (fail "library fact ~s has no (source ...)" p))
       p))
   (define rules (for/list ([r (clauses form 'rule)]) (parse-rule r preds consts)))
-  (lib (cadr form) preds consts facts (stratify rules preds)))
+  ;; statements are never read by rules (a statement is not a fact)
+  (for* ([r rules] [c (rule-conds r)])
+    (define a (if (eq? (car c) 'no) (cadr c) c))
+    (when (eq? (cdr (hash-ref preds (car a) '(0 . none))) 'statement)
+      (fail "rule ~a reads ~a, a statement; statements constrain chains and are never read by rules" (rule-name r) (car a))))
+  ;; (conflicts STATEMENT-ATOM ATOM): a chain using ATOM contradicts the statement, and fails
+  (define conflicts
+    (for/list ([c (clauses form 'conflicts)])
+      (unless (memv (length c) '(3 4)) (fail "conflicts must be (conflicts (STATEMENT ...) (PRED ...) [(when WORLD-ATOM ...)]): ~s" c))
+      (check-atom (cadr c) preds "conflicts") (check-atom (caddr c) preds "conflicts")
+      (unless (eq? (cdr (hash-ref preds (car (cadr c)))) 'statement) (fail "conflicts: the first atom must be a statement: ~s" c))
+      (define conds (if (= (length c) 4) (cdr (cadddr c)) '()))
+      (for ([w conds]) (check-atom w preds "conflicts (when ...)")
+        (unless (eq? (cdr (hash-ref preds (car w))) 'world) (fail "conflicts: (when ...) may test only world facts: ~s" c)))
+      (list (cadr c) (caddr c) conds)))
+  (lib (cadr form) preds consts facts (stratify rules preds) cats conflicts))
 
 (define (check-atom a preds where)
   (unless (and (pair? a) (symbol? (car a))) (fail "~a: expected (PREDICATE ARG ...), got ~s" where a))
@@ -138,9 +161,9 @@
 
 ;; ------------------------------------------------------------------------------------------------ program
 
-(struct base (atom truth words evidence hypothesis) #:transparent)
+(struct base (atom truth words evidence hypothesis alternative) #:transparent)
 
-(define PROGRAM-CLAUSES '(uses asks options facts targets answer-with))
+(define PROGRAM-CLAUSES '(uses asks options facts targets statements answer-with))
 
 (define (parse-program form L)
   (define preds (lib-preds L))
@@ -169,12 +192,20 @@
       (check-atom atom preds "program fact")
       (define kind (cdr (hash-ref preds (car atom))))
       (when (eq? kind 'derived) (fail "program fact ~s: ~a is derived; only rules may conclude it" atom (car atom)))
+      (when (eq? kind 'statement) (fail "program fact ~s: ~a is a statement; it goes in (statements ...), never in the facts" atom (car atom)))
       (when (and (eq? kind 'world) (not truth)) (fail "program fact ~s: world facts are closed-world; omit it instead of stating it false" atom))
       (define words (clause-value f 'words))
       (when (and (eq? kind 'person) (not (string? words))) (fail "person fact ~s needs (words \"...\")" atom))
       (define hyp (clause-value f 'hypothesis))
       (when (and hyp (not (string? hyp))) (fail "program fact ~s: (hypothesis \"...\") names the other reading" atom))
-      (base atom truth words (clause-value f 'evidence) hyp)))
+      ;; v0.2: an alternative reading of the same words; the search runs with one reading or the other, never neither
+      (define alt (clause-value f 'alternative))
+      (when alt (check-atom alt preds "alternative")
+        (unless (eq? (cdr (hash-ref preds (car alt))) (cdr (hash-ref preds (car atom)))) (fail "program fact ~s: the alternative must be of the same kind" atom)))
+      (when (and alt (not hyp)) (fail "program fact ~s: an (alternative ...) needs (hypothesis \"...\") saying why the words admit it" atom))
+      (when (and hyp (not alt) (eq? (hash-ref (lib-cats L) (car atom) #f) 'event))
+        (fail "program fact ~s: an event happened and cannot be a hypothesis; if its reading is uncertain, give the other reading as (alternative (PRED ...))" atom))
+      (base atom truth words (clause-value f 'evidence) hyp alt)))
   (define targets
     (for/list ([t (cdr (or (clause form 'targets) '(targets)))] [i (in-naturals)])
       (unless (and (pair? t) (eq? (car t) 'target) (pair? (cdr t))) (fail "target must be (target OPTION ...): ~s" t))
@@ -185,7 +216,14 @@
       (hasheq 'option (string-join (map symbol->string named) " or ") 'options (map symbol->string named)
               'words (or (clause-value t 'words) "") 'evidence (format "~a" (or (clause-value t 'evidence) ""))
               'turn (or turn 'null) 'order i)))
-  (values options option-facts facts targets))
+  ;; v0.2: statements other than the choice, such as approval, constrain what chains may rest on
+  (define approvals
+    (for/list ([s (cdr (or (clause form 'statements) '(statements)))])
+      (unless (and (pair? s) (eq? (car s) 'approval) (pair? (cdr s))) (fail "a statement must be (approval (PRED ...) (words ...) ...): ~s" s))
+      (check-atom (cadr s) preds "statement")
+      (unless (eq? (cdr (hash-ref preds (car (cadr s)))) 'statement) (fail "statement ~s: ~a is not declared a statement" s (car (cadr s))))
+      (hasheq 'atom (cadr s) 'words (or (clause-value s 'words) "") 'evidence (format "~a" (or (clause-value s 'evidence) "")))))
+  (values options option-facts facts targets approvals))
 
 ;; ------------------------------------------------------------------------------------------------ matching
 
@@ -322,10 +360,11 @@
 (define (run-program form dir)
   (unless (and (pair? form) (eq? (car form) 'decision) (symbol? (cadr form))) (fail "expected (decision NAME ...)"))
   (define L (load-library (or (clause-value form 'uses) (fail "program has no (uses LIBRARY)")) dir))
-  (define-values (options option-facts facts targets) (parse-program form L))
+  (define-values (options option-facts facts targets approvals) (parse-program form L))
   (define option-names (map car options))
   (define preds (lib-preds L))
   (define hyps (filter base-hypothesis facts))
+  (define facts+alts (append facts (for/list ([f facts] #:when (base-alternative f)) (struct-copy base f [atom (base-alternative f)]))))
   (when (> (length hyps) MAX-HYPOTHESES) (fail "at most ~a hypothesis facts per program" MAX-HYPOTHESES))
   (define subsets (for/list ([mask (in-range (expt 2 (length hyps)))])
                     (for/list ([h hyps] [i (in-naturals)] #:when (bitwise-bit-set? mask i)) h)))
@@ -334,22 +373,25 @@
   (define found-out (make-hash)) ; chain ruling an option out -> list of subsets
   (define blocks-all (make-hash))
   (for ([in subsets])
-    (define fs (filter (lambda (f) (or (not (base-hypothesis f)) (memq f in))) facts))
+    (define fs (append (filter (lambda (f) (or (not (base-hypothesis f)) (memq f in))) facts)
+                       (for/list ([f facts] #:when (and (base-hypothesis f) (base-alternative f) (not (memq f in))))
+                         (struct-copy base f [atom (base-alternative f)] [hypothesis #f] [alternative #f]))))
     (define-values (true-facts choices blocks) (search L option-names option-facts fs))
     (for ([(k v) blocks]) (hash-update! blocks-all k (lambda (st) (set-union st v)) (set)))
     (for* ([d choices] [c (chains-of d true-facts)])
-      (define ch (hash-set (render-chain c facts preds) 'option (symbol->string (cadr (firing-action d)))))
+      (define ch (hash-set (render-chain c facts+alts preds) 'option (symbol->string (cadr (firing-action d)))))
       (hash-update! found ch (lambda (l) (cons in l)) '()))
     ;; how each ruled-out option was ruled out: these rules shape the result but never appear in a chain to a choice
     (for* ([(atom v) true-facts] #:when (and (eq? (car atom) 'ruled-out) (pair? v)) [d v] [c (chains-of d true-facts)])
-      (define ch (hash-set (render-chain c facts preds) 'option (symbol->string (cadr atom))))
+      (define ch (hash-set (render-chain c facts+alts preds) 'option (symbol->string (cadr atom))))
       (hash-update! found-out ch (lambda (l) (cons in l)) '())))
   (define (assumptions subs)
     (for*/list ([h hyps]
                 [holds-in (in-value (for/and ([s subs]) (memq h s)))]
                 [holds-out (in-value (for/and ([s subs]) (not (memq h s))))]
                 #:when (or holds-in holds-out))
-      (hasheq 'fact (atom->string (base-atom h)) 'assumed (if holds-in "true" "false") 'other_reading (base-hypothesis h))))
+      (hasheq 'fact (atom->string (base-atom h)) 'assumed (if holds-in "true" "false") 'other_reading (base-hypothesis h)
+              'alternative (if (base-alternative h) (atom->string (base-alternative h)) 'null))))
   (define chains
     (sort (for/list ([(ch subs) found]) (hash-set ch 'assumes (assumptions subs)))
           (lambda (a b) (or (string<? (hash-ref a 'option) (hash-ref b 'option))
@@ -372,13 +414,37 @@
                 (lambda (a b) (or (string<? (hash-ref a 'option) (hash-ref b 'option))
                                   (and (string=? (hash-ref a 'option) (hash-ref b 'option))
                                        (> (hash-ref a 'person_facts) (hash-ref b 'person_facts))))))))
+  ;; approvals constrain what a chain may rest on: a chain using an atom that conflicts with an approval fails
+  (define (atom-of str) (with-handlers ([exn:fail? (lambda (e) #f)]) (read (open-input-string str))))
+  (define (used-atoms c)
+    (filter pair? (map atom-of (append (for/list ([f (hash-ref c 'facts)]) (hash-ref f 'fact))
+                                       (for*/list ([st (hash-ref c 'steps)] [u (hash-ref st 'uses)] #:unless (regexp-match? #rx"^no " u)) u)
+                                       (for/list ([st (hash-ref c 'steps)] #:when (hash-ref st 'add #f)) (hash-ref st 'add))))))
+  (define world-atoms (append (lib-facts L) option-facts
+                              (for/list ([f facts] #:when (eq? (cdr (hash-ref (lib-preds L) (car (base-atom f)))) 'world)) (base-atom f))))
+  (define (world-holds? conds b)   ; every condition matches some world atom, extending the bindings
+    (let loop ([cs conds] [b b])
+      (or (null? cs)
+          (for/or ([w world-atoms]) (let ([b2 (unify (car cs) w b)]) (and b2 (loop (cdr cs) b2)))))))
+  (define (conflicts-of c)
+    (remove-duplicates
+     (for*/list ([ap approvals] [cf (lib-conflicts L)]
+                 [b (in-value (unify (car cf) (hash-ref ap 'atom) (hasheq)))] #:when b
+                 [u (used-atoms c)]
+                 [b2 (in-value (unify (cadr cf) u b))] #:when b2
+                 #:when (world-holds? (caddr cf) b2))
+       (format "~a conflicts with the approval \"~a\"" (atom->string u) (hash-ref ap 'words)))))
+  (set! chains (for/list ([c chains]) (hash-set c 'conflicts (conflicts-of c))))
   ;; the binding statement: the latest by turn (by order when turns are missing). A chain whose choice it does not
   ;; allow contradicts what the person said, fails, and is excluded from the prediction.
   (define binding
     (and (pair? targets)
          (argmax (lambda (t) (+ (* 1000 (let ([n (hash-ref t 'turn)]) (if (number? n) n 0))) (hash-ref t 'order))) targets)))
-  (define (agrees? c) (or (not binding) (member (hash-ref c 'option) (hash-ref binding 'options))))
-  (set! chains (for/list ([c chains]) (hash-set c 'status (if (agrees? c) "consistent" "contradicts the statement"))))
+  (define (agrees? c) (and (null? (hash-ref c 'conflicts)) (or (not binding) (member (hash-ref c 'option) (hash-ref binding 'options)))))
+  (set! chains (for/list ([c chains])
+                 (hash-set c 'status (cond [(pair? (hash-ref c 'conflicts)) "conflicts with an approval"]
+                                           [(agrees? c) "consistent"]
+                                           [else "contradicts the statement"]))))
   (define policy (or (clause-value form 'answer-with) 'most-specific-chain))
   (unless (memq policy '(most-specific-chain all-chains)) (fail "answer-with must be most-specific-chain or all-chains"))
   ;; the prediction uses chains that assume no hypothesis either way, when there are any
@@ -410,6 +476,7 @@
           'reachable (for/list ([o option-names]) (hasheq 'option (symbol->string o) 'chains (count (lambda (c) (equal? (hash-ref c 'option) (symbol->string o))) chains)))
           'blocked_rules blocked-rules
           'prediction (hash-set answer 'policy (symbol->string policy))
+          'approvals (for/list ([ap approvals]) (hash-set ap 'atom (atom->string (hash-ref ap 'atom))))
           'binding_statement (if binding (hash-remove (hash-remove binding 'order) 'options) 'null)
           'consistent_chains (length live)
           'targets (for/list ([t targets])

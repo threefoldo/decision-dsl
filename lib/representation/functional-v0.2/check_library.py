@@ -70,6 +70,10 @@ def main(name):
     if load.returncode != 0:
         errors.append('the runtime cannot load it: ' + load.stderr.strip().splitlines()[0])
     kinds = {m.group(1): m.group(2) for m in re.finditer(r'\(predicate ([\w-]+) \d+ (\w+)', text)}
+    cats = {m.group(1): m.group(2) for m in re.finditer(r'\(predicate ([\w-]+) \d+ person \(category (\w+)\)', text)}
+    for p, k in kinds.items():
+        if k == 'person' and p not in cats and name >= 'general-v8':
+            errors.append(f'person predicate {p}: no (category ...)')
     read, concluded = set(), set()
     for r in forms_in(text, 'rule'):
         rname = re.match(r'\(rule ([\w-]+)', r).group(1)
@@ -91,7 +95,7 @@ def main(name):
             errors.append(f'derived predicate {p}: no rule concludes it')
         if k == 'derived' and p in concluded and p not in read:
             warnings.append(f'derived predicate {p}: concluded but never read')
-        if k == 'person' and p not in read:
+        if k in ('person',) and p not in read:
             warnings.append(f'person predicate {p}: no rule reads it')
     for e in errors:
         print('ERROR  ', e)
