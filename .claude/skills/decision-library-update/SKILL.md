@@ -2,7 +2,8 @@
 name: decision-library-update
 description: >-
   Maintain the shared rule library of functional-v0.1 (lib/representation/functional-v0.1/library/): turn gaps
-  that recur across many extracted decisions into candidate general predicates and rules, check that each is
+  that recur across many extracted decisions, from any domain, into candidate general predicates and rules, check
+  that each is
   functional (names no domain, person or situation; applies in another domain; small and composable), get Norman's
   review, release a new library version, and measure its effect on decisions already extracted. Use when asked to
   "update the library", "add rules", "library maintenance", "fix the gaps", or after a pilot reports recurring
@@ -21,7 +22,7 @@ Design: `design/functional-v0.1/NOTE.md`, the "Library maintenance" section. Run
 ## Hard rules
 
 1. **Outcome-blind.** Work from gaps, blocked needs and the person's words. Never read what anyone finally did,
-   and never write a rule to make a particular conversation's target come out.
+   and never write a rule to make a particular decision's statement of the choice come out.
 2. **Recurrence.** A candidate answers a gap raised in **at least 3 decisions**. A gap seen once is recorded and
    left for later.
 3. **A released version is never edited.** A change is a new file, `general-vN+1.dsl`. Earlier versions stay
@@ -31,9 +32,9 @@ Design: `design/functional-v0.1/NOTE.md`, the "Library maintenance" section. Run
 ## Step 1: collect the gaps
 
 Collect every gap record (`{"function", "kind": "predicate"|"rule", "note"}`) and every blocked need
-(`blocked_rules[].needs`) from the extracted decisions, for example a pilot's `data/outputs/` and
-`data/results.jsonl`. Group them by **what is missing**, not by the words used. "A small amount is enough" and
-"spare money, not much" are one gap: how much of a resource is free to spend.
+(`blocked_rules[].needs`) from the extracted decisions, with each run's results. Group them by **what is missing**,
+not by the words used. "I can only put in a little this month" and "I have some spare, not much" are one gap: how
+much of a resource is free to spend.
 
 For each group, record:
 - a name;
@@ -42,21 +43,28 @@ For each group, record:
 - whether it is a missing **predicate** (the situation cannot be stated) or a missing **rule** (it can be stated,
   but nothing follows from it).
 
-Also look for **one-way rules**: a person predicate that the rules read in only one direction when the words use
-it in both. Example: `already-covered` reads regular giving as "need already met", while several people gave it as
-a reason to give again. The fix is usually a more precise predicate, or a second rule with a distinguishing
-condition. Deleting the evidence is never the fix.
+Also look for **one-way rules**: a person predicate that the rules read in only one direction when people's words
+use it in both. Example: a rule reads "already does this regularly" only as "the need is already met", while other
+people give the same fact as a reason to do it again. The fix is usually a more precise predicate (for example, the
+person *says* it is covered), or a second rule with a distinguishing condition. Deleting the evidence is never the
+fix.
+
+**Missing words are gaps too.** When extraction could not state a fact or preference at all, because no predicate
+says it, that is a `predicate` gap. It may be filled by a predicate alone, with no rule: facts are recorded whether
+or not a rule reads them.
 
 ## Step 2: write candidates
 
-For each group with 3 or more decisions, write the smallest set of predicates and rules that carries it.
+For each group with 3 or more decisions, write the smallest set of predicates and rules that carries it. A group
+that is only a missing word needs only a predicate.
 
 **Predicates** go in `(predicate NAME ARITY person|world|derived (says "..."))`.
 - `person` is what extraction can state from someone's words, and is open world.
 - `world` covers options and general knowledge, and is closed world.
 - `derived` is what only rules conclude.
 
-A new person predicate must be something a person's words can state directly. If it can only be inferred, it is
+A new person predicate must be something a person's words can state directly, and it must be as general as the
+rules: `(considers person ?option)`, not `(considers-two-dollars person)`. If it can only be inferred, it is
 derived, and a rule has to conclude it.
 
 **Rules** go in `(rule NAME (says "...") (source "...") (elsewhere "...") (when ...) (then ...))`. A rule must:
@@ -68,7 +76,7 @@ derived, and a rule has to conclude it.
 | is small | one conclusion; conditions only for what that conclusion needs | review |
 | composes | an `add` rule concludes a derived fact. A `choose` rule reads **only derived predicates and built-ins**, so that every chain has at least one step before the choice | `check_library.py` |
 | reads its facts both ways where the words do | see one-way rules above | review |
-| has a source | `(source "gap group NAME, pilot-01: 4385, 6831, …")` | runtime |
+| has a source | `(source "gap group NAME: the run and decision ids that raised it")` | runtime |
 
 **Check the candidate against its decisions by hand before anything runs.** For two or three of the decisions in
 the group, write the facts the person's words would give. Then trace which chain the new rules would add. If the

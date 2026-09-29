@@ -1,11 +1,11 @@
 ---
 name: decision-pipeline
 description: >-
-  The seven-step pipeline that turns evidence about one human decision into facts and preferences for a
-  functional-v0.1 program, which a shared rule library turns into chains, with provenance from every fact back to
-  the evidence. Use when writing a decision program from a conversation,
-  interview, transcript or record; when writing or reviewing instructions for subagents that generate programs;
-  or when the user says "run the pipeline", "extract the decision", "write the program for this person".
+  The seven-step pipeline that turns evidence about one human decision (a conversation, interview, transcript,
+  diary or record) into facts and preferences for a functional-v0.1 program, which a shared rule library turns into
+  chains, with provenance from every fact back to the evidence. Use when writing a decision program from any
+  source, when writing or reviewing instructions for subagents that generate programs, or when the user says "run
+  the pipeline", "extract the decision", "write the program for this person".
 ---
 
 # Decision pipeline: evidence → function → facts → chains
@@ -15,72 +15,80 @@ representation: condition–action rules that chain). Runtime: `lib/representati
 
 ## The boundary
 
-Claude extracts a decision from text. Claude produces:
+Claude reads the source and produces two things:
 - **functional evidence**: what happened, and what role each part played in the decision;
 - **facts and preferences** in the shared library's predicates, each tracing back to that evidence.
 
-**Extraction never writes a rule.** Rules are functional: each applies in many situations and names no domain,
-person or situation. They live in one shared library, maintained separately, and every program uses them. The
-runtime rejects a program that contains a rule. Where no shared rule can carry a function, extraction records a
-**gap**. Gaps are the input to library maintenance, which is a separate process.
+**Extraction never writes a rule.** Rules are functional: each holds in many situations and names no domain,
+person or situation. They live in one shared library, maintained separately (`decision-library-update`), and every
+program uses them. The runtime rejects a program that contains a rule.
 
-The runtime searches for **chains**: rules fire when their conditions match the facts, each adds a conclusion or
-makes a choice, and a chain ends in a choice. The chains are the process. A program never lists steps.
+The runtime searches for **chains**. A rule fires when its conditions match what is known, and it adds a conclusion
+or makes a choice. A chain ends in a choice. The chains are the process; a program never lists steps.
 
 | Step | Who | Skill |
 |---|---|---|
-| 1. Collect all available evidence | Claude | `decision-evidence-matrix` |
-| 2. Extract the Function Evidence Matrix | Claude | `decision-evidence-matrix` |
-| 3. Produce the Functional Specification | Claude, **without the library** | `decision-functional-spec` |
-| 4. Express each function as facts and preferences; record gaps | Claude | `decision-computational-interpretation` |
-| 5. Assemble the program: facts, options, targets | Claude or code | `decision-computational-interpretation` |
+| 1. Collect the evidence | Claude | `decision-evidence-matrix` |
+| 2. Extract the evidence matrix | Claude | `decision-evidence-matrix` |
+| 3. Write the functional specification | Claude, **without the library** | `decision-functional-spec` |
+| 4. State the situation as facts and preferences; record statements of the choice and gaps | Claude | `decision-computational-interpretation` |
+| 5. Assemble the program | Claude or code | `decision-computational-interpretation` |
 | 6. Search for chains | runtime | `racket lib/representation/functional-v0.1/run.rkt` |
 | 7. Trace each chain back to the evidence | Claude or code | `decision-trace-compare` |
 
 Do the steps in order, and write each step's output before starting the next. **Step 3 must be written by someone
-who has not seen the library.** When subagents do the work, use two per batch: one for steps 1–3 with no library in
-its instructions, and a different one for step 4 that receives the step-3 records and the library, and may not
-change them. Pilot 01 put the library in the same file as steps 1–3, so there step 3 was not library-blind.
+who has not seen the library,** so that the functions come from the evidence rather than from the rules on offer.
+When subagents do the work, use two per batch:
+- one does steps 1–3 with no library anywhere in its instructions;
+- a different one does step 4, receiving the step-3 records and the library, and may not change the step-3
+  records.
 
 ## Rules that hold at every step
 
 1. **Outcome-blind.** Steps 1–5 never see what the person finally did.
-2. **Exact words.** Every evidence item and every person fact quotes the source character for character.
-3. **`unknown`, never invented.** A fact the source does not give is left out. The runtime then reports which
-   rule needed it. An uncertain reading is marked `hypothesis`, with the other reading named.
-4. **The person's statement of their choice is a target, never a fact.** Examples: "No thank you", "I will
-   donate $1", a promise. No rule can read it. It **constrains** the chains: a chain whose choice contradicts the
-   binding statement (the latest one) fails and is excluded (Norman, 2026-09-28). If no chain agrees, the decision
-   is unexplained by the library, and that is reported, never patched.
-5. **No rules in extraction.** Only facts, preferences, hypotheses, targets and gaps.
+2. **Exact words.** Every evidence item and every fact quotes the source character for character.
+3. **`unknown`, never invented.** What the source does not say is left out; the runtime reports which rule needed
+   it. A reading that the words leave open is marked `hypothesis`, and the other reading is named.
+4. **Each sentence stands on its own.** A sentence is a fact about the decision's options only if it is about this
+   choice. Do not join two sentences into one fact unless the words join them.
+5. **Facts and preferences are recorded whether or not any rule reads them.** How the person would pay, what they
+   asked about, what they are considering: these are facts about the person. A rule that reads them may come
+   later.
+6. **Statements of the choice constrain the chains, and are never facts.** A statement of the choice is a
+   committed declaration of what the person does about it: "I'll take the job", "No, thank you", "I will give
+   $10". No rule reads it. A chain whose choice contradicts the binding statement (the latest one) fails and is
+   excluded. If no chain agrees with it, the decision is unexplained by the library. That is reported, never
+   patched. Questions ("Is $10 enough?"), interest ("I'd be interested"), and conditions ("if you match it") are
+   **not** statements. They are facts or preferences.
+7. **No rules in extraction.** Only facts, preferences, hypotheses, statements of the choice, and gaps.
 
 ## The record (one per decision, JSON)
 
 ```json
 {
   "id": "…",
-  "evidence":  [{"id": "E6", "turn": 6, "speaker": "persuadee", "type": "verbal", "kind": "constraint",
-                 "words": "Grinding it out to make all ends meet."}],
+  "evidence":  [{"id": "E6", "turn": 6, "speaker": "decision-maker", "type": "verbal", "kind": "constraint",
+                 "words": "I need that money for rent."}],
   "unknown":   ["cross-case"],
-  "functions": [{"id": "F2", "name": "pay needed for essentials", "does": "…", "favours": "give-nothing",
+  "functions": [{"id": "F2", "name": "money needed for rent", "does": "…", "favours": "decline",
                  "evidence": ["E6"], "status": "supported"}],
-  "facts":     [{"atom": "(needed-for task-pay essentials)", "function": "F2", "evidence": "E6",
-                 "hypothesis": null}],
-  "targets":   [{"option": "give-nothing", "evidence": "E2"}],
+  "facts":     [{"atom": "(needed-for savings essentials)", "function": "F2", "evidence": "E6", "hypothesis": null}],
+  "targets":   [{"option": "decline", "evidence": "E9"}],
   "gaps":      [{"function": "F3", "kind": "predicate", "note": "no predicate says …"}],
   "notes": "…"
 }
 ```
 
-The program is assembled from `facts` and `targets`, together with the task's fixed options. Step 7 adds the
-chains and their labels.
+`targets` holds the statements of the choice. The program is assembled from `facts` and `targets`, together with
+the decision's fixed options and world facts, which the task defines. Step 7 adds the chains.
 
-## Reference implementation
+## Reference implementations
 
-- `learning/notebooks/decision-dsl/functional-v0.1-pilot-02/`: `PHASE1.md` (steps 1–3, no library) and `PHASE2.md`
-  (step 4, with the library) specialize these skills to the PersuasionForGood donation decision. `pipeline.py`
-  merges the phases, checks the records, assembles the programs, runs them and summarizes.
-- `learning/notebooks/decision-dsl/functional-v0.1-pilot-01/`: the single-file version, in which the library was
-  visible during step 3.
-- `learning/notebooks/decision-dsl/process-test-03/` is the earlier version, for grammar v0.4. It was stopped: its
-  one-rule paths left the search nothing to do.
+These specialize the skills to one task, the PersuasionForGood donation conversations. They are examples to copy
+from, not part of the method.
+- `learning/notebooks/decision-dsl/functional-v0.1-pilot-03/`:
+  - `PHASE1.md` covers steps 1–3, with no library;
+  - `PHASE2-*.md` covers step 4, with the library;
+  - `pipeline.py` checks the records, assembles the programs, runs them and summarizes.
+- `learning/notebooks/decision-dsl/functional-v0.1-pilot-01/` and `-02/` are earlier versions, and their READMEs
+  say what each one got wrong.

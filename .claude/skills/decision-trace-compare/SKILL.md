@@ -1,11 +1,11 @@
 ---
 name: decision-trace-compare
 description: >-
-  Steps 6–7 of the decision pipeline (functional-v0.1): run the program's search, read every chain of rule
-  firings to each option, trace each fact on each chain to the person's words and function, and report what the
-  chains rest on — evidence, hypotheses, or nothing (blocked, with what was needed) — and which chains reproduce
-  the targets. Use after a program is assembled, or when asked to "run and compare", "check the chains", or "trace
-  it back".
+  Steps 6–7 of the decision pipeline (functional-v0.1): run a program's search, read every chain of rule firings to
+  each option, check each chain against the person's statement of the choice, trace each fact on each chain to the
+  person's words, and report what the chains rest on — evidence, hypotheses, or nothing (blocked, with what was
+  needed). Works for any decision. Use after a program is assembled, or when asked to "run and compare", "check the
+  chains", or "trace it back".
 ---
 
 # Search and trace back (pipeline steps 6–7)
@@ -19,34 +19,46 @@ racket lib/representation/functional-v0.1/run.rkt < program.dsl
 ```
 
 The output JSON has:
-- `chains`: every chain of firings ending in a choice. Each has `steps` (rule, what it used, what it added or
-  chose), `facts` (the facts used, with the person's words and evidence ids), `person_facts` (how many facts
-  about the person it uses), and `assumes` (the hypothesis facts it needs true or false);
-- `reachable`: the number of chains per option;
-- `blocked_rules`: the rules that could not fire because something about the person is unknown, and what each
-  needed;
-- `prediction`: the policy's answer, or none with the reason (for example a tie, or no chain);
-- `targets`: for each statement of the choice, how many chains reproduce it.
+- `chains`: every chain of firings ending in a choice. Each has:
+  - `steps`: the rule, what it used, and what it added or chose;
+  - `facts`: the facts used, with the source's words and evidence ids;
+  - `person_facts`: how many facts about the person it uses;
+  - `assumes`: the hypotheses it needs true or false;
+  - `status`: `consistent`, or `contradicts the statement`.
+- `eliminations`: how each ruled-out option was ruled out. These rules shape the result but never appear in a
+  chain to the choice that remains.
+- `blocked_rules`: the rules that could not fire because something about the person is unknown, and what each one
+  needed.
+- `binding_statement`: the latest statement of the choice, and `consistent_chains`: how many chains agree with it.
+- `prediction`: the policy's answer among consistent chains, or none with the reason: a tie, no chain, or no chain
+  agreeing with the statement.
 
 ## Step 7: trace back and report
 
 Per decision:
-1. **Does any chain reach any option?** If not, `blocked_rules` says what was missing: an unknown fact, or a gap
-   the library could not carry.
-2. **Chains per option, with their facts.** Each fact is traced through its function (in the record) to the
-   evidence item and the exact words.
-3. **Rival chains.** If chains reach different options, name what separates them: different facts, or opposite
-   assumptions about a hypothesis.
-4. **Statements.** The runtime marks each chain `consistent` or `contradicts the statement`, against the binding
-   statement (the latest one). Contradicting chains fail and do not count. A decision whose statement no chain
-   agrees with is unexplained by the library. That is a finding, not an error to patch.
-5. **Unused functions.** A function whose facts appear in no chain, and whose record has no gap, points to a fact
-   that no rule reads.
+1. **Does any chain reach an option?** If not, `blocked_rules` names what was missing: an unknown fact, or a gap the
+   library could not carry.
+2. **Chains per option, with their facts.** Trace each fact through its function (in the record) to the evidence
+   item and its exact words.
+3. **The statement.**
+   - A chain that contradicts the binding statement has failed and does not count.
+   - If some chain agrees, the library **explains** the statement: name the chain and what it rests on.
+   - If none agrees, the decision is **unexplained by the library**. That is a finding, not an error to patch.
+4. **Rival chains.** If consistent chains reach different options, name what separates them: different facts, or
+   opposite assumptions about a hypothesis.
+5. **Eliminations.** Say which rules removed which options. A rule that only eliminates never shows up in the
+   chains, so count it from `eliminations`.
+6. **Unused facts.** A fact that appears in no chain is not an error: it may be one no rule reads yet. A function
+   that favours an option, whose facts appear in no chain and which has no gap, points to a missing rule.
 
 Across decisions, report:
-- how many decisions reach any option, and how many reproduce their target;
-- the rules that fire most, and those that never fire;
-- the gaps and blocked needs that recur. **These are the input to library maintenance.**
+- how many decisions reach an option;
+- how many have a statement, and how many of those are explained;
+- the rules used, both in chains and in eliminations, and those used nowhere;
+- the gaps and blocked needs that recur. These are the input to library maintenance (`decision-library-update`).
 
-None of this needs an outcome. Compare predictions with what people actually did only after the programs are
-frozen, and report that separately.
+If a result looks wrong, check the representation first: facts joined across sentences, a question recorded as a
+statement, or a fact attached to the wrong thing. Only then question the rules or the policy.
+
+None of this needs an outcome. Compare with what people actually did only after the programs are frozen, and report
+that separately.
