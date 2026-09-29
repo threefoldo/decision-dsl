@@ -1,0 +1,31 @@
+{
+ "conversations": 20,
+ "records with a problem": 1,
+ "programs the runtime accepts": 20,
+ "with a statement of the choice": 16,
+ "explained": 14,
+ "explained without an uncertain reading": 12,
+ "derivations": 132,
+ "distinct paths": 116,
+ "paths failing an approval": 1,
+ "approval statements": 16,
+ "facts by category": {
+  "event": 52,
+  "preference": 36,
+  "belief": 16,
+  "habit": 12,
+  "state": 6
+ },
+ "alternatives": 5,
+ "hypotheses": 20,
+ "gaps": {
+  "predicate": 28,
+  "rule": 9
+ },
+ "predictions": {
+  "donate-a-little": 7,
+  "None": 8,
+  "give-nothing": 4,
+  "donate-all": 1
+ }
+}

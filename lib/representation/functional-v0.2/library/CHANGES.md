@@ -98,3 +98,12 @@ From Milestone 1, round 2 (the gaps of pilots 06 and 07). No v6 rule is changed.
   - approval as a reason, raised in 8 or more conversations: **flagged for Norman's review**;
   - someone else's claim that a small amount is enough;
   - questions as reasons.
+
+## general-v8 → general-v9, with giving-v2 and pfg-donation-v2 · 2026-09-29 · released under standing instruction; review pending
+
+functional-v0.2 layers. v8 made every person predicate declare its category, made approval a statement with
+conflicts, and was run once (functional-v0.2 pilot 01). v9:
+- narrows conflicts to the same object;
+- adds `distrusts` (a belief) and `distrusted-recipients` (W).
+
+See design/functional-v0.2/DESIGN.md §10.

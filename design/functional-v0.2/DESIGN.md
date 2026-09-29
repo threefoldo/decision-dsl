@@ -154,3 +154,31 @@ recipient ("they do great work", "yes, go ahead").
 
    `examples/1154-v02.dsl` uses the scenario layer and holds only the person's facts and the statement. It reaches
    give nothing by two distinct paths (essentials; already covered).
+
+## 10. First pilot on v0.2 (functional-v0.2-pilot-01, 2026-09-29; no outcome read)
+
+20 conversations nobody had read, on the layered libraries.
+
+| | on general-v8 (as run) | same records on general-v9 |
+|---|---|---|
+| records passing every check | 19/20 (19595: an evidence type neither found nor unknown) | 19/20 |
+| statements explained | 14/16 = 88% | **15/16 = 94%** |
+| explained without an uncertain reading | 12/14 = 86% | **13/15 = 87%** |
+| derivations → distinct paths | 132 → 116 | 132 → 116 |
+| paths failing an approval | 1 (10991) | 0 |
+| facts by category | 52 event · 36 preference · 16 belief · 12 habit · 6 state | |
+| approval statements / alternative readings / hypotheses | 16 / 5 / 20 | |
+
+**What the pilot corrected:**
+- **Conflicts were too broad** (10991: "I dont trust non profits" said by someone who approved of the cause).
+  Approving a cause while distrusting the organisations that serve it is consistent. In general-v9, conflicts hold
+  only between an approval and doubt or rejection of the **same** thing.
+- **Distrust of a kind of recipient** is a belief `distrusts`, with the rule `distrusted-recipients` (general-v9). The
+  gap had now recurred in 4 conversations: 14810, 15041, 8960, 10991.
+- **A requirement the person considers met** (11095, 11791) was written as `requires`, which rules every gift out. It
+  is a belief (`believes-effective`), not a requirement. This goes into the extraction guidance.
+
+**Still unexplained:** 17486, "I'll donate the 30 cents I get with this HIT". The person believes the whole payment
+is 30 cents. No predicate states what the person believes a resource is.
+
+Layers for v9: `general-v9` (global), `giving-v2` (domain), `pfg-donation-v2` (scenario).

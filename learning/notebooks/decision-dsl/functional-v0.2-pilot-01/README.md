@@ -28,3 +28,7 @@ It also tests whether the Milestone 1 measures hold under v0.2.
 - Explanation rates near Milestone 1's (93–94%; 80–86% without an uncertain reading).
 - Fewer uncertain readings than round 3, because events are fixed.
 - Some category errors in the first run: extraction has not written categories before.
+
+## Results
+
+See [DESIGN.md §10](../../../../design/functional-v0.2/DESIGN.md). On general-v8: 14/16 explained (88%), 12/14 without an uncertain reading. The same records on general-v9: 15/16 (94%), 13/15 (87%).

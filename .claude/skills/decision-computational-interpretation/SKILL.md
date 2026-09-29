@@ -34,7 +34,10 @@ satisfy:
 - **approval** of this option or recipient ("they do great work", "yes, go ahead").
 
 A want ("I don't want to donate") is always a **preference**: flexible, a fact rules may read, never a constraint.
-An approval is written only for a judgment of *this* option or recipient. A remark about the person's own giving
+An approval is written only for a judgment of *this* option or recipient. Approving a cause does not conflict with
+distrusting the organisations that serve it; distrust of a kind of recipient is a belief. A requirement the person
+considers **met** ("most of the money goes to the children, so fine") is a belief that the option works, not an
+unmet requirement. A remark about the person's own giving
 ("the places I donate help children") is a habit or preference, not an approval.
 
 **Events are fixed.** An event is never a plain hypothesis. If the *reading* of an event is uncertain (which option
