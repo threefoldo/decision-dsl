@@ -35,6 +35,22 @@ def forms_in(text, head):
     return out
 
 
+def strip_comments(text):
+    """Remove ; comments, but not a ; inside a string."""
+    out, in_string, i = [], False, 0
+    while i < len(text):
+        c = text[i]
+        if c == '"' and (i == 0 or text[i - 1] != '\\'):
+            in_string = not in_string
+        if c == ';' and not in_string:
+            while i < len(text) and text[i] != '\n':
+                i += 1
+            continue
+        out.append(c)
+        i += 1
+    return ''.join(out)
+
+
 def atoms(section):
     """Predicate names of the atoms in a (when ...) or (then ...) body, with whether each is inside (no ...)."""
     names = []
@@ -47,7 +63,7 @@ def atoms(section):
 
 def main(name):
     path = HERE / 'library' / f'{name}.dsl'
-    text = re.sub(r';[^\n]*', '', path.read_text())
+    text = strip_comments(path.read_text())
     errors, warnings = [], []
     load = subprocess.run(['racket', '-e', f'(require (file "{HERE / "search.rkt"}")) (void (load-library \'{name} "{HERE}"))'],
                           capture_output=True, text=True)
