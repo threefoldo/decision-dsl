@@ -182,3 +182,25 @@ recipient ("they do great work", "yes, go ahead").
 is 30 cents. No predicate states what the person believes a resource is.
 
 Layers for v9: `general-v9` (global), `giving-v2` (domain), `pfg-donation-v2` (scenario).
+
+## 11. Second pilot on v0.2 (functional-v0.2-pilot-02, 2026-09-29; no outcome read)
+
+20 new conversations on `pfg-donation-v2` → `giving-v2` → `general-v9`, with pilot 01's two corrections in phase 2.
+
+| | pilot 01 (records re-run on v9) | **pilot 02 (v9)** |
+|---|---|---|
+| records passing every check | 19/20 | **16/20** |
+| statements explained | 15/16 = 94% | **18/19 = 95%** |
+| explained without an uncertain reading | 13/15 = 87% | **17/18 = 94%** |
+| derivations → distinct paths | 132 → 116 | 131 → 111 |
+| paths failing an approval | 0 | 0 |
+
+Both explanation bars are met on two consecutive fresh pilots. The check bar is not:
+- **An event that no function covers.** Three failures are the persuader's request, recorded with no function.
+  Phase 2 may neither leave an event unrecorded nor add a function. The instructions must say which gives way.
+  Two options: phase 1 always records the request as a function (`task` evidence), or a fact about the setting may
+  cite evidence without a function. Removing those facts leaves every explanation standing.
+- One phase-1 omission (14596: an evidence type neither found nor unknown).
+
+The one unexplained case, 11953, is a rule gap: pay taken as earnings, and suspicion of the asker, toward giving
+nothing. See the pilot README.
