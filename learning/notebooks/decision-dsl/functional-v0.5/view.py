@@ -117,10 +117,11 @@ def conversation(cid):
             rows.append((str(n), text if who == 'persuader' else '', text if who == 'persuadee' else ''))
             i += 1
     cell = 'padding:1px 6px;vertical-align:top;border-bottom:1px solid #eee;text-align:left'
-    body = ''.join(f'<tr><td style="{cell};color:#999;white-space:nowrap;width:1%">{t}</td><td style="{cell};color:#888">{a}</td>'
+    body = ''.join(f'<tr><td style="{cell};color:#999;white-space:nowrap">{t}</td><td style="{cell};color:#888">{a}</td>'
                    f'<td style="{cell}">{b}</td></tr>' for t, a, b in rows)
-    display(HTML(f'<table style="font-size:12px;line-height:1.3;border-collapse:collapse;width:100%">'
-                 f'<tr><th style="{cell};width:1%">#</th><th style="{cell};width:47%">persuader</th><th style="{cell}">persuadee (decides)</th></tr>'
+    display(HTML(f'<table style="font-size:12px;line-height:1.3;border-collapse:collapse;width:100%;table-layout:fixed">'
+                 f'<colgroup><col style="width:4.5em"><col style="width:46%"><col></colgroup>'
+                 f'<tr><th style="{cell}">#</th><th style="{cell}">persuader</th><th style="{cell}">persuadee (decides)</th></tr>'
                  f'{body}</table>'))
 
 
