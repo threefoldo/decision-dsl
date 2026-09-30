@@ -16,6 +16,12 @@ Rules:
   recipient, not copied onto each option. If the vocabulary forces a copy, record the copy and say so.
 - Each fact cites the one evidence item whose exact words state it; the runtime takes the fact's turn from it.
   Record every position where it was said, including those later reversed.
+- **Record every event the words state,** whether or not a rule reads it: what the person did, stopped, started or
+  went through, and what others did. A predicate gap is only for what no predicate can state at all.
+- **Record the causes the person gives** ("because", "since", "so") as `"because": ["(atom)", ...]` on the item they
+  explain; each cause is an item of its own (functional-v0.6).
+- **Every evidence item is used or set aside:** cited by an item, a statement or a gap, or listed in `"set_aside"`
+  with the reason.
 - A belief the person withdraws later ("Ok that looks real to me") is not written as a belief they hold. Record the
   withdrawal, or a gap if no predicate states it.
 - Do not split a statement of the choice into a statement and a fact ("No. Not at this time." is one refusal).
@@ -26,8 +32,8 @@ Rules:
 Output (functional-v0.5): one JSON line per decision, with one list per kind, never a single "facts" list:
 `{"id": "...", "events": [...], "states": [...], "beliefs": [...], "preferences": [...], "habits": [...], "biases": [...],
 "statements": {"choice": [{"option": "...", "evidence": "E9"}], "approval": [{"atom": "(approves ...)", "evidence": "E4"}]},
-"gaps": [...], "carried": [...], "notes": "..."}`. Each item is `{"atom": "(pred ...)", "function": "F2", "evidence":
-"E6", "hypothesis": null, "alternative": null}`; the list it is in is its kind, and must be its predicate's category.
+"gaps": [...], "carried": [...], "set_aside": [{"evidence": "E19", "why": "..."}], "notes": "..."}`. Each item is `{"atom": "(pred ...)", "function": "F2", "evidence":
+"E6", "hypothesis": null, "alternative": null, "because": []}`; the list it is in is its kind, and must be its predicate's category.
 
 Reply with "done N" and a list of conflicts or ambiguities (two readings, two categories, a function you disagree
 with, an object the library lacks); the manager decides them.
