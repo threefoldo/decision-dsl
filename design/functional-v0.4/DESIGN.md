@@ -50,7 +50,7 @@ it picks one or leaves the case open. The manager's decisions are case judgement
 ## 3. First run: pilot 02's 20 conversations, every step afresh (no outcome read)
 
 `learning/notebooks/decision-dsl/functional-v0.4-agents-pilot-02/`. Twelve agent runs (4 steps × 3 batches), with 5
-revisions sent back. The manager made **89 decisions** (`decisions.jsonl`): 23 on evidence, 12 on functions, 20 on
+revisions sent back. The manager made **89 decisions** (`decisions.jsonl`): 23 on evidence, 11 on functions, 21 on
 case knowledge, 14 on the review, and 20 on which chain explains each person.
 
 **18704, as the manager sees it:**
