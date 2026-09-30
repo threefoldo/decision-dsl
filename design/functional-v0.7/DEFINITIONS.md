@@ -51,3 +51,37 @@ How this changes the six items from v0.6 §6:
 Updated now:
 - the skill `decision-computational-interpretation`, sections Categories and Statements, and its gap rule;
 - the agent `decision-case-knowledge`.
+
+## Built (2026-09-30)
+
+- **Runtime `lib/representation/functional-v0.7`:** statements of four kinds:
+  - `(choice OPTION (by WHO))`: only the person's choices bind the chains;
+  - `(reason (for E) (says …))`: listed as `stated_reasons` for the binding choice;
+  - `(judgment (approves|doubts …))`: constrains which facts a chain may rest on;
+  - `(claim (says …) (by WHO))`.
+
+  The v0.6 `(approval …)` is rejected. 43 tests pass.
+- **Library `general-v13`:** `moved-by-need`, `feels-duty` and `worries-too-little` are states, and `doubts` is a
+  judgment. The domain and scenario layers are `giving-v6` and `pfg-donation-v6`.
+- **Step 4 redone for the 20 people** (`learning/notebooks/decision-dsl/functional-v0.7-case-rerun/`).
+  - Three agents, with seven revisions sent back. The manager's decisions are in `decisions.jsonl`. One of them:
+    when a stated reason reports a condition of the person ("im in need myself"), the condition is also recorded as
+    a state, because it is how the person is.
+  - Every record passes, and every evidence item is used or set aside.
+  - What explains each choice (`data/explained.json`):
+
+    | explained by | people |
+    |---|---|
+    | the person's own stated reason | 5 |
+    | a chain | 6 |
+    | both | 5 |
+    | only a chain resting on a hypothesis | 1 |
+    | neither | 2 (4814, 18083) |
+    | no choice stated | 1 |
+
+- **Notebook:** `learning/notebooks/decision-dsl/functional-v0.7/01_current_implementation.ipynb`. §6 lists what is
+  left:
+  - a predicate for feelings;
+  - 18083;
+  - how to record a withdrawn judgment;
+  - an alternative reading of a different kind.

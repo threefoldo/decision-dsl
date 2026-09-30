@@ -1,0 +1,207 @@
+[
+ {
+  "id": "3771",
+  "choice": "donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "chains": [
+   "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal"
+  ]
+ },
+ {
+  "id": "4405",
+  "choice": "donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "chains": [
+   "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal"
+  ]
+ },
+ {
+  "id": "4814",
+  "choice": "donate-a-little",
+  "by": "neither",
+  "reasons": [],
+  "chains": []
+ },
+ {
+  "id": "5480",
+  "choice": "give-nothing",
+  "by": "their own reason",
+  "reasons": [
+   "is in need themselves",
+   "has $0 to their name",
+   "is trying to keep a roof over their head and not be homeless"
+  ],
+  "chains": []
+ },
+ {
+  "id": "8302",
+  "choice": "give-nothing",
+  "by": "a chain resting on a hypothesis",
+  "reasons": [],
+  "chains": []
+ },
+ {
+  "id": "10077",
+  "choice": "donate-all or donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "chains": [
+   "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+   "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal"
+  ]
+ },
+ {
+  "id": "11831",
+  "choice": "donate-all",
+  "by": "both",
+  "reasons": [
+   "had forgotten the earlier agreement because it is too early where they are; the $0 was a slip"
+  ],
+  "chains": [
+   "a-named-request > affordable-if-free > do-what-is-asked",
+   "wants-what-they-value > what-serves-a-want > affordable-if-free > serve-a-wanted-goal"
+  ]
+ },
+ {
+  "id": "11933",
+  "choice": "donate-all or donate-a-little",
+  "by": "both",
+  "reasons": [
+   "feels awkward discussing the amount with a stranger (a reason for withholding the amount, not for the gift)"
+  ],
+  "chains": [
+   "wants-what-they-value > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+   "wants-the-need-met > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+   "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+   "wants-what-they-value > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+   "wants-the-need-met > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+   "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal"
+  ]
+ },
+ {
+  "id": "11953",
+  "choice": "give-nothing",
+  "by": "their own reason",
+  "reasons": [
+   "needs the money for gas",
+   "needs the money",
+   "the persuader does not give their own pay either",
+   "suspects the persuader gains something if they donate"
+  ],
+  "chains": []
+ },
+ {
+  "id": "12167",
+  "choice": "donate-a-little",
+  "by": "their own reason",
+  "reasons": [
+   "to be safe"
+  ],
+  "chains": []
+ },
+ {
+  "id": "14596",
+  "choice": "give-nothing",
+  "by": "their own reason",
+  "reasons": [
+   "would rather keep the money they make",
+   "it is hard to earn money on mTurk and they do not want to give any of it away",
+   "needs every penny made on mTurk",
+   "having spent 20 minutes, earning less than 2 dollars would be a waste",
+   "no one working on mTurk should be expected to give away hard-earned pennies",
+   "the charity should find people with money to burn",
+   "no reason to believe the donation will really go to the charity"
+  ],
+  "chains": []
+ },
+ {
+  "id": "14769",
+  "choice": "donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "chains": [
+   "wants-what-they-value > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+   "wants-the-need-met > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+   "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal"
+  ]
+ },
+ {
+  "id": "14830",
+  "choice": "donate-a-little",
+  "by": "both",
+  "reasons": [
+   "the persuader says the payment is 30 cents and promises to match ('well then')"
+  ],
+  "chains": [
+   "a-named-request > affordable-if-free > do-what-is-asked"
+  ]
+ },
+ {
+  "id": "15308",
+  "choice": "donate-a-little",
+  "by": "both",
+  "reasons": [
+   "to save a family"
+  ],
+  "chains": [
+   "a-named-request > affordable-if-free > do-what-is-asked",
+   "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal"
+  ]
+ },
+ {
+  "id": "16955",
+  "choice": "donate-all",
+  "by": "their own reason",
+  "reasons": [
+   "gives it for the children, feeling it is in safe hands of people willing and able to help them"
+  ],
+  "chains": []
+ },
+ {
+  "id": "17913",
+  "choice": "donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "chains": [
+   "regular-giving-is-giving-before > wants-what-they-gave-to > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+   "regular-giving-is-giving-before > wants-what-they-gave-to > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+   "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal"
+  ]
+ },
+ {
+  "id": "18083",
+  "choice": "donate-a-little",
+  "by": "neither",
+  "reasons": [],
+  "chains": []
+ },
+ {
+  "id": "18311",
+  "choice": "give-nothing",
+  "by": "both",
+  "reasons": [
+   "already gives to children's organizations regularly and wants to research this one before adding another",
+   "needs more information first, though appreciating what the persuader is trying to do",
+   "will research the charity further"
+  ],
+  "chains": [
+   "not-now > not-now > the-one-they-would-take"
+  ]
+ },
+ {
+  "id": "18704",
+  "choice": "donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "chains": [
+   "a-past-gift-is-giving-before > wants-what-they-gave-to > what-serves-a-want > affordable-if-free > serve-a-wanted-goal"
+  ]
+ },
+ {
+  "id": "19552",
+  "choice": null,
+  "by": "no choice stated"
+ }
+]

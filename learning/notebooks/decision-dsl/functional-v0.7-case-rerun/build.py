@@ -1,0 +1,162 @@
+"""functional-v0.7: step 4 redone by agent decision-case-knowledge (CASE.md) on the agents pilot's evidence and
+functions (functional-v0.4-agents-pilot-02), then assembled, checked and run. No outcome is read.
+
+    python3 instructions.py        # CASE.md from the v0.6 library layers
+    python3 build.py               # data/programs/<id>.dsl, data/results.jsonl, data/checks.json
+
+Checks per record (each a list of problems):
+- every item's predicate is a person predicate of the list's kind, with the right arity;
+- every item and statement cites an evidence item that exists; every because-cause is an item of the record;
+- every evidence item is used (by an item, a statement or a gap) or set aside with a reason.
+"""
+import json
+import re
+import subprocess
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+PILOT = HERE.parent / 'functional-v0.4-agents-pilot-02'
+RUNTIME = HERE.parents[3] / 'lib/representation/functional-v0.7'
+KINDS = [('events', 'event'), ('states', 'state'), ('beliefs', 'belief'), ('preferences', 'preference'), ('habits', 'habit'), ('biases', 'bias')]
+LIB = 'pfg-donation-v6'
+
+
+def lines(folder):
+    out = {}
+    for f in sorted(folder.glob('*.jsonl')):
+        for l in f.open():
+            if l.strip():
+                r = json.loads(l)
+                out[str(r['id'])] = r
+    return out
+
+
+def predicates(name):
+    text = (RUNTIME / 'library' / f'{name}.dsl').read_text()
+    m = re.search(r'\(extends ([\w-]+)\)', text)
+    out = predicates(m.group(1)) if m else {}
+    for p in re.finditer(r'\(predicate ([\w-]+) (\d+) (\w+)(?: \(category (\w+)\))?', text):
+        out[p.group(1)] = (int(p.group(2)), p.group(3), p.group(4))
+    return out
+
+
+def check(case, evidence, preds):
+    problems, ev = [], {e['id'] for e in evidence['evidence']}
+    atoms = set()
+    for plural, kind in KINDS:
+        for x in case.get(plural) or []:
+            m = re.fullmatch(r'\((\S+)((?: [\w.-]+)*)\)', x.get('atom', ''))
+            d = preds.get(m.group(1)) if m else None
+            if not d or d[1] != 'person' or d[0] != len(m.group(2).split()) or d[2] != kind:
+                problems.append(f'{kind} {x.get("atom")}: not a {kind} predicate with that arity')
+            if x.get('evidence') not in ev:
+                problems.append(f'{kind} {x.get("atom")}: evidence {x.get("evidence")} unknown')
+            atoms.add(x.get('atom'))
+    for plural, kind in KINDS:
+        for x in case.get(plural) or []:
+            for b in x.get('because') or []:
+                if b not in atoms:
+                    problems.append(f'{x["atom"]} because {b}: the cause is not an item')
+    st = case.get('statements') or {}
+    used = {x.get('evidence') for p, _ in KINDS for x in case.get(p) or []}
+    used |= {s.get('evidence') for k in ('choice', 'reason', 'judgment', 'claim') for s in st.get(k, [])}
+    choice_ev = {c.get('evidence') for c in st.get('choice', [])}
+    for r in st.get('reason', []):
+        if r.get('for') not in choice_ev:
+            problems.append(f'reason {r.get("says")}: for {r.get("for")} is not the evidence of a choice')
+    for k in ('choice', 'reason', 'judgment', 'claim'):
+        for x in st.get(k, []):
+            if x.get('evidence') not in ev:
+                problems.append(f'{k} {x}: evidence unknown')
+    used |= {e for g in case.get('gaps', []) for e in (g.get('evidence') or [])} | {s.get('evidence') for s in case.get('set_aside', [])}
+    # a gap covers the evidence of its function
+    return problems, sorted(ev - used - {None}, key=lambda e: int(e[1:]) if e[1:].isdigit() else 0)
+
+
+def q(s):
+    return '"' + (s or '').replace('\\', '\\\\').replace('"', "'") + '"'
+
+
+def program(case, evidence):
+    ev = {e['id']: e for e in evidence['evidence']}
+    def tail(eid):
+        e = ev.get(eid, {})
+        turn = f' (turn {e["turn"]})' if isinstance(e.get('turn'), int) else ''
+        return f'(words {q(e.get("words"))}) (evidence {eid}){turn}'
+    out = [f'(decision donation-{case["id"]}', f'  (uses {LIB})']
+    for plural, kind in KINDS:
+        items = sorted(case.get(plural) or [], key=lambda x: ev.get(x['evidence'], {}).get('turn') or 0)
+        if not items:
+            continue
+        out.append(f'  ({plural}')
+        for x in items:
+            # an alternative reading is kept even when the agent gave no hypothesis text; the runtime needs one
+            hyp = x.get('hypothesis') or (f'the words may instead be read as {x["alternative"]}' if x.get('alternative') else None)
+            h = f' (hypothesis {q(hyp)})' if hyp else ''
+            a = f' (alternative {x["alternative"]})' if hyp and x.get('alternative') else ''
+            b = f' (because {" ".join(x["because"])})' if x.get('because') else ''
+            out.append(f'    ({kind} {x["atom"]} {tail(x["evidence"])}{h}{a}{b})')
+        out[-1] += ')'
+    st = case.get('statements') or {}
+    by = lambda x: f' (by {x["by"]})' if x.get('by') and x['by'] != 'person' else ''
+    ls = [f'    (choice {"(one-of donate-all donate-a-little)" if c["option"] == "donate" else c["option"]}{by(c)} {tail(c["evidence"])})' for c in st.get('choice', [])] \
+        + [f'    (reason (for {r["for"]}) (says {q(r["says"])}) {tail(r["evidence"])})' for r in st.get('reason', [])] \
+        + [f'    (judgment {j["atom"]} {tail(j["evidence"])})' for j in st.get('judgment', [])] \
+        + [f'    (claim (says {q(c["says"])}){by(c)} {tail(c["evidence"])})' for c in st.get('claim', [])]
+    if ls:
+        out.append('  (statements')
+        out += ls
+        out[-1] += ')'
+    out[-1] += ')'
+    return '\n'.join(out) + '\n'
+
+
+def main():
+    case, evidence, fns = lines(HERE / 'data' / 'case'), lines(PILOT / 'data' / 'evidence'), lines(PILOT / 'data' / 'functions')
+    preds = predicates(LIB)
+    ids = json.loads((PILOT / 'data' / 'ids.json').read_text())['ids']
+    (HERE / 'data' / 'programs').mkdir(parents=True, exist_ok=True)
+    checks = {}
+    with (HERE / 'data' / 'results.jsonl').open('w') as f:
+        for cid in ids:
+            c = case[cid]
+            # evidence covered through a gap's function
+            fev = {fn['id']: fn['evidence'] for fn in fns[cid]['functions']}
+            for g in c.get('gaps', []):
+                g['evidence'] = fev.get(g.get('function'), [])
+            problems, unused = check(c, evidence[cid], preds)
+            checks[cid] = {'problems': problems, 'evidence not used or set aside': unused}
+            text = program(c, evidence[cid])
+            (HERE / 'data' / 'programs' / f'{cid}.dsl').write_text(text)
+            r = subprocess.run(['racket', str(RUNTIME / 'run.rkt')], input=text, capture_output=True, text=True, cwd=RUNTIME).stdout
+            r = json.loads(r) if r.strip() else {'status': 'rejected', 'reason': 'no output'}
+            if r['status'] != 'ok':
+                problems.append('rejected: ' + r['reason'][:200])
+            f.write(json.dumps({'id': cid, 'run': r}, ensure_ascii=False) + '\n')
+    (HERE / 'data' / 'checks.json').write_text(json.dumps(checks, indent=1) + '\n')
+    # v0.7: what explains each binding choice: the person's own stated reason, a chain from their other case knowledge
+    # (one resting on no hypothesis, no event after the choice, and not on the statement's own words), both, or neither
+    rows = []
+    for l in (HERE / 'data' / 'results.jsonl').open():
+        x = json.loads(l)
+        r = x['run']
+        if r.get('status') != 'ok' or not r['binding_statement']:
+            rows.append({'id': x['id'], 'choice': None, 'by': 'no choice stated'})
+            continue
+        firm = [c for c in r['chains'] if c['status'] == 'consistent' and not c['assumes'] and not c['said_after_the_choice'] and not c['from_a_statement']]
+        reasons = [s['says'] for s in r['stated_reasons']]
+        by = ('both' if reasons and firm else 'their own reason' if reasons else 'a chain' if firm else
+              'a chain resting on a hypothesis' if any(c['status'] == 'consistent' for c in r['chains']) else 'neither')
+        rows.append({'id': x['id'], 'choice': r['binding_statement']['option'], 'by': by, 'reasons': reasons,
+                     'chains': [' > '.join(s['rule'] for s in c['steps']) for c in firm]})
+    (HERE / 'data' / 'explained.json').write_text(json.dumps(rows, indent=1, ensure_ascii=False) + '\n')
+    from collections import Counter
+    print(dict(Counter(r['by'] for r in rows)))
+    for cid, c in checks.items():
+        if c['problems'] or c['evidence not used or set aside']:
+            print(cid, c['problems'][:3], 'unused:', c['evidence not used or set aside'])
+    print('records with a problem:', sum(bool(c['problems']) for c in checks.values()), '; with unused evidence:', sum(bool(c['evidence not used or set aside']) for c in checks.values()))
+
+
+if __name__ == '__main__':
+    main()
