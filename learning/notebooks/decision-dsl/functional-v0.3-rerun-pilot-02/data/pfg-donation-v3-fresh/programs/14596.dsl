@@ -1,0 +1,27 @@
+(decision donation-14596
+  (uses pfg-donation-v3)
+  (asks "all of the task payment, a small part, or nothing?")
+  (facts
+    (fact (asks-for persuader donate-a-little) (words "Would you be willing to donate a portion of your hit earnings to help?") (evidence E2) (turn 1))
+    (fact (keeps person task-pay) (words "No, I am sorry, but I think I'd rather keep the money I make") (evidence E3) (turn 2))
+    (fact (doubts-effect person donate-all) (words "I don't know anything about this charity.  I don't even know if it is a real charity.  Seems like something someone made up for this HIT.") (evidence E4) (turn 4))
+    (fact (doubts-effect person donate-a-little) (words "I don't know anything about this charity.  I don't even know if it is a real charity.  Seems like something someone made up for this HIT.") (evidence E4) (turn 4))
+    (fact (keeps person task-pay) (words "Still not sure I want to donate to it though.  It is hard to earn money on mTurk and I don't want to give any of it away.") (evidence E7) (turn 6))
+    (fact (keeps person task-pay) (words "I am already 20 minutes into this HIT though and earning less than 2 dollars for that time would be a waste for me.  So, I am not going to donate.") (evidence E9) (turn 8))
+    (fact (requires person local) (words "I understand the point but I'd rather donate locally") (evidence E10) (turn 10) (hypothesis "'I'd rather donate locally' may rank local giving first (puts-first) rather than make it a condition"))
+    (fact (none-to-spare person task-pay) (words "I guess but I need every penny I make on mTurk.") (evidence E11) (turn 12))
+    (fact (rejects person persuader) (words "I am going to keep the money.  Sorry.  I wouldn't expect anyone working on mTurk to give away these hard earned pennies.  If they are looking for people to be a part of the solution they should find people with money to burn") (evidence E12) (turn 14))
+    (fact (considers person donate-a-little) (words "I may say yes just to reach the end of this HIT lol.  50 minutes for 2 bucks...sheesh") (evidence E14) (turn 16) (hypothesis "'lol' may make it a joke about the task's length, not a real consideration; the amount of the 'yes' is not named"))
+    (fact (rejects person persuader) (words "Sorry, but I have no reason to believe that so I am not going to donate") (evidence E16) (turn 18))
+    (fact (doubts-effect person donate-all) (words "Sorry, but I have no reason to believe that so I am not going to donate") (evidence E16) (turn 18) (hypothesis "the earlier doubt returned; or disbelief is only a final reason to close off asking"))
+    (fact (doubts-effect person donate-a-little) (words "Sorry, but I have no reason to believe that so I am not going to donate") (evidence E16) (turn 18) (hypothesis "as for donate-all"))
+    (fact (asks-for-some persuader helping-children-abroad) (words "You can choose any amount from $0 to all your payment ($2)?") (evidence E17) (turn 19)))
+  (targets
+    (target give-nothing (words "No, I am sorry, but I think I'd rather keep the money I make") (evidence E3) (turn 2))
+    (target give-nothing (words "I am already 20 minutes into this HIT though and earning less than 2 dollars for that time would be a waste for me.  So, I am not going to donate.") (evidence E9) (turn 8))
+    (target give-nothing (words "I am going to keep the money.  Sorry.  I wouldn't expect anyone working on mTurk to give away these hard earned pennies.  If they are looking for people to be a part of the solution they should find people with money to burn") (evidence E12) (turn 14))
+    (target give-nothing (words "Sorry, but I have no reason to believe that so I am not going to donate") (evidence E16) (turn 18))
+    (target give-nothing (words "I choose to donate 0") (evidence E18) (turn 20)))
+  (statements
+)
+  (answer-with most-specific-chain))
