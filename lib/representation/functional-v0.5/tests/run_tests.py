@@ -205,9 +205,10 @@ def _():
 @case('17 prediction: the chain using more person facts wins; equal chains to different options tie')
 def _():
     lib = rule('one', '(p a)', '(choose o1)') + rule('two', '(p a) (q a)', '(choose o2)')
-    win = run(lib, program(fact('(p a)') + fact('(q a)')))
+    ms = '(answer-with most-specific-chain)'
+    win = run(lib, program(fact('(p a)') + fact('(q a)'), extra=ms))
     tie_lib = rule('one', '(p a)', '(choose o1)') + rule('other', '(q a)', '(choose o2)')
-    tie = run(tie_lib, program(fact('(p a)') + fact('(q a)')))
+    tie = run(tie_lib, program(fact('(p a)') + fact('(q a)'), extra=ms))
     return win['prediction']['answer'] == 'o2' and tie['prediction']['answer'] is None and 'tie' in tie['prediction']['note']
 
 
@@ -424,22 +425,42 @@ def _():
             and [c['by'] for c in r['statements']['choices']] == ['persuader', 'person'])
 
 
-@case('42 a reason is linked to the choice it gives a reason for, and is listed as the stated reason for the binding choice')
+@case('42 a reason states an item in the library\'s terms: rules read it, and a chain through it is through a stated reason')
 def _():
-    r = run(rule('r1', '(p a)', '(choose o1)'), program(fact('(p a)'),
-            extra='(statements (choice o2 (words "no") (evidence E9) (turn 9)) (reason (for E9) (says "suspects the asker gains") (words "maybe you get something") (evidence E9) (turn 9)))'))
-    bad = run(rule('r1', '(p a)', '(choose o1)'), program(fact('(p a)'), extra='(statements (reason (for E7) (says "x") (evidence E7)))'))
-    return ([x['says'] for x in r['stated_reasons']] == ['suspects the asker gains'] and r['consistent_chains'] == 0
-            and bad['status'] == 'rejected' and 'must name the evidence of a choice' in bad['reason'])
+    lib = rule('r1', '(q a)', '(choose o2)') + rule('r2', '(p a)', '(choose o2)')
+    r = run(lib, program(fact('(p a)'),
+            extra='(statements (choice o2 (words "no") (evidence E9) (turn 9)) (reason (for E9) (q a) (words "because q") (evidence E9) (turn 9)))'))
+    bad = run(lib, program(fact('(p a)'), extra='(statements (reason (for E7) (q a) (evidence E7)))'))
+    text = run(lib, program(fact('(p a)'), extra='(statements (choice o2 (evidence E9)) (reason (for E9) (says "x") (evidence E9)))'))
+    via = {tuple(s['rule'] for s in c['steps']): c['strength']['through_reason'] for c in r['chains']}
+    return (r['stated_reasons'][0]['atom'] == '(q a)' and via == {('r1',): ['(q a)'], ('r2',): []}
+            and [c['steps'][0]['rule'] for c in r['chains'] if c['strongest']] == ['r1'] and r['prediction']['answer'] == 'o2'
+            and bad['status'] == 'rejected' and text['status'] == 'rejected' and 'library' in text['reason'])
 
 
-@case('43 claims are recorded as said, with who said them; (approval ...) is rejected in favour of (judgment ...)')
+@case('43 a claim states an item that rules read, with who said it; (approval ...) is rejected in favour of (judgment ...)')
 def _():
-    r = run(rule('r1', '(p a)', '(choose o1)'), program(fact('(p a)'), extra='(statements (claim (says "the pay is 30 cents") (by persuader) (words "30 cents") (evidence E2) (turn 2)))'))
+    r = run(rule('r1', '(p a)', '(choose o1)'), program(extra='(statements (claim (p a) (by persuader) (words "a is p") (evidence E2) (turn 2)))'))
     old = run(rule('r1', '(p a)', '(choose o1)'), program(fact('(p a)'), extra='(statements (approval (ok a) (words "w") (evidence E5)))'))
-    return (r['statements']['claims'][0]['by'] == 'persuader' and r['statements']['claims'][0]['says'] == 'the pay is 30 cents'
-            and old['status'] == 'rejected' and 'judgment' in old['reason'])
+    return (r['statements']['claims'][0]['by'] == 'persuader' and r['statements']['claims'][0]['atom'] == '(p a)'
+            and [c['option'] for c in r['chains']] == ['o1'] and old['status'] == 'rejected' and 'judgment' in old['reason'])
 
+
+@case('44 strongest chains: repetition corroborates, and fewer open readings beat more')
+def _():
+    lib = rule('r1', '(p a)', '(choose o1)') + rule('r2', '(q a)', '(choose o2)')
+    rep = run(lib, program('(preference (p a) (words "p") (evidence E1) (turn 1)) (preference (p a) (words "p again") (evidence E3) (turn 3))' + fact('(q a)')))
+    hyp = run(lib, program('(preference (p a) (words "p") (evidence E1) (hypothesis "maybe not"))' + fact('(q a)')))
+    return (rep['prediction']['answer'] == 'o1' and [c['strength']['corroboration'] for c in rep['chains']] == [2, 1]
+            and hyp['prediction']['answer'] == 'o2')
+
+
+@case('45 an item said at several turns counts from the earliest: an event said before and after the choice is not after it')
+def _():
+    r = run(rule('r1', '(ev a)', '(choose o1)'), program('(event (ev a) (words "early") (evidence E2) (turn 2)) (event (ev a) (words "late") (evidence E9) (turn 9))',
+                                                        extra='(statements (choice o1 (words "yes") (evidence E5) (turn 5)))'))
+    c = r['chains'][0]
+    return c['said_after_the_choice'] == [] and c['facts'][0]['turn'] == 2 and c['strength']['corroboration'] == 2
 
 if __name__ == '__main__':
     failed = 0

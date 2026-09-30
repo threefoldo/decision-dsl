@@ -1,0 +1,545 @@
+[
+ {
+  "id": "3771",
+  "choice": "donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "strongest": [
+   {
+    "chain": "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 1,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(interested-in person helping-children-abroad)@18"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4405",
+  "choice": "donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "strongest": [
+   {
+    "chain": "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 1,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(interested-in person helping-children-abroad)@14"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4814",
+  "choice": "donate-a-little",
+  "by": "no chain agrees",
+  "reasons": [],
+  "strongest": []
+ },
+ {
+  "id": "5480",
+  "choice": "give-nothing",
+  "by": "through their stated reason",
+  "reasons": [
+   "(none-to-spare person money)",
+   "(none-to-spare person money)",
+   "(needed-for money essentials)"
+  ],
+  "strongest": [
+   {
+    "chain": "essentials-first > large-part-is-not-free > cannot-pay > not-what-one-cannot-pay > nothing-to-spare > withheld-reaches-parts > withheld-reaches-parts > withheld-is-not-free > cannot-pay > not-what-one-cannot-pay > the-one-they-would-take",
+    "strength": {
+     "clean": true,
+     "corroboration": 3,
+     "open_readings": 0,
+     "through_reason": [
+      "(needed-for money essentials)",
+      "(none-to-spare person money)"
+     ]
+    },
+    "facts": [
+     "(needed-for money essentials)@14",
+     "(none-to-spare person money)@8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8302",
+  "choice": "give-nothing",
+  "by": "a chain, 2 open reading(s)",
+  "reasons": [],
+  "strongest": [
+   {
+    "chain": "not-now > not-now > the-one-they-would-take",
+    "strength": {
+     "clean": true,
+     "corroboration": 1,
+     "open_readings": 2,
+     "through_reason": []
+    },
+    "facts": [
+     "(moves-action-later person donate-all)@10",
+     "(moves-action-later person donate-a-little)@10"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "10077",
+  "choice": "donate-all or donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "strongest": [
+   {
+    "chain": "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 2,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(interested-in person helping-children)@6"
+    ]
+   },
+   {
+    "chain": "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 2,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(interested-in person helping-children)@6"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "11831",
+  "choice": "donate-all",
+  "by": "a chain",
+  "reasons": [],
+  "strongest": [
+   {
+    "chain": "a-named-request > affordable-if-free > do-what-is-asked",
+    "strength": {
+     "clean": true,
+     "corroboration": 3,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(asks-for persuader donate-all)@1"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "11933",
+  "choice": "donate-all or donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "strongest": [
+   {
+    "chain": "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 3,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(interested-in person helping-children-abroad)@12"
+    ]
+   },
+   {
+    "chain": "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 3,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(interested-in person helping-children-abroad)@12"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "11953",
+  "choice": "give-nothing",
+  "by": "through their stated reason",
+  "reasons": [
+   "(needed-for task-pay essentials)",
+   "(needed-for task-pay essentials)",
+   "(keeps person task-pay)",
+   "(suspects-gain person persuader)"
+  ],
+  "strongest": [
+   {
+    "chain": "essentials-first > cannot-pay > not-what-one-cannot-pay > not-for-one-who-gains > the-one-they-would-take",
+    "strength": {
+     "clean": true,
+     "corroboration": 6,
+     "open_readings": 0,
+     "through_reason": [
+      "(needed-for task-pay essentials)",
+      "(suspects-gain person persuader)"
+     ]
+    },
+    "facts": [
+     "(needed-for task-pay essentials)@12",
+     "(suspects-gain person persuader)@20",
+     "(asks-for-some persuader helping-children-abroad)@3"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "12167",
+  "choice": "donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "strongest": [
+   {
+    "chain": "a-named-request > affordable-if-free > do-what-is-asked",
+    "strength": {
+     "clean": true,
+     "corroboration": 1,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(asks-for persuader donate-a-little)@19"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "14596",
+  "choice": "give-nothing",
+  "by": "through their stated reason",
+  "reasons": [
+   "(keeps person task-pay)",
+   "(keeps person task-pay)",
+   "(doubts-effect person donate-all)",
+   "(doubts-effect person donate-a-little)"
+  ],
+  "strongest": [
+   {
+    "chain": "keeping-it > not-spending-what-one-keeps > not-what-does-not-work > the-one-they-would-take",
+    "strength": {
+     "clean": true,
+     "corroboration": 4,
+     "open_readings": 0,
+     "through_reason": [
+      "(keeps person task-pay)",
+      "(doubts-effect person donate-a-little)"
+     ]
+    },
+    "facts": [
+     "(keeps person task-pay)@2",
+     "(doubts-effect person donate-a-little)@18"
+    ]
+   },
+   {
+    "chain": "not-what-does-not-work > keeping-it > kept-reaches-parts > not-spending-what-one-keeps > the-one-they-would-take",
+    "strength": {
+     "clean": true,
+     "corroboration": 4,
+     "open_readings": 0,
+     "through_reason": [
+      "(doubts-effect person donate-all)",
+      "(keeps person task-pay)"
+     ]
+    },
+    "facts": [
+     "(doubts-effect person donate-all)@18",
+     "(keeps person task-pay)@2"
+    ]
+   },
+   {
+    "chain": "keeping-it > not-spending-what-one-keeps > not-what-comes-second > the-one-they-would-take",
+    "strength": {
+     "clean": true,
+     "corroboration": 4,
+     "open_readings": 0,
+     "through_reason": [
+      "(keeps person task-pay)"
+     ]
+    },
+    "facts": [
+     "(keeps person task-pay)@2",
+     "(puts-first person helping-locally)@10"
+    ]
+   },
+   {
+    "chain": "keeping-it > not-spending-what-one-keeps > nothing-to-spare > withheld-reaches-parts > withheld-is-not-free > cannot-pay > not-what-one-cannot-pay > the-one-they-would-take",
+    "strength": {
+     "clean": true,
+     "corroboration": 4,
+     "open_readings": 0,
+     "through_reason": [
+      "(keeps person task-pay)"
+     ]
+    },
+    "facts": [
+     "(keeps person task-pay)@2",
+     "(none-to-spare person task-pay)@12"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "14769",
+  "choice": "donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "strongest": [
+   {
+    "chain": "wants-what-they-value > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 1,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(values person helping-children)@12"
+    ]
+   },
+   {
+    "chain": "wants-the-need-met > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 1,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(moved-by-need person helping-children)@12"
+    ]
+   },
+   {
+    "chain": "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 1,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(interested-in person helping-children-abroad)@14"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "14830",
+  "choice": "donate-a-little",
+  "by": "through their stated reason, 1 open reading(s)",
+  "reasons": [
+   "(offers-to-match persuader)"
+  ],
+  "strongest": [
+   {
+    "chain": "wants-the-need-met > what-serves-a-want > a-match-on-offer > affordable-if-free > double-a-wanted-gift",
+    "strength": {
+     "clean": true,
+     "corroboration": 3,
+     "open_readings": 1,
+     "through_reason": [
+      "(offers-to-match persuader)"
+     ]
+    },
+    "facts": [
+     "(moved-by-need person helping-children)@8",
+     "(offers-to-match persuader)@17"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "15308",
+  "choice": "donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "strongest": [
+   {
+    "chain": "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 2,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(interested-in person helping-children-abroad)@10"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "16955",
+  "choice": "donate-all",
+  "by": "a chain, 1 open reading(s)",
+  "reasons": [],
+  "strongest": [
+   {
+    "chain": "wants-the-need-met > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 1,
+     "open_readings": 1,
+     "through_reason": []
+    },
+    "facts": [
+     "(moved-by-need person helping-children)@18"
+    ]
+   },
+   {
+    "chain": "regular-giving-is-giving-before > wants-what-they-gave-to > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 1,
+     "open_readings": 1,
+     "through_reason": []
+    },
+    "facts": [
+     "(contributes-regularly person helping-children)@8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "17913",
+  "choice": "donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "strongest": [
+   {
+    "chain": "regular-giving-is-giving-before > wants-what-they-gave-to > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 1,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(contributes-regularly person helping-children)@4"
+    ]
+   },
+   {
+    "chain": "regular-giving-is-giving-before > wants-what-they-gave-to > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 1,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(contributes-regularly person charity)@2"
+    ]
+   },
+   {
+    "chain": "wants-what-they-are-interested-in > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 1,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(interested-in person helping-children-abroad)@12"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "18083",
+  "choice": "donate-a-little",
+  "by": "no chain agrees",
+  "reasons": [],
+  "strongest": []
+ },
+ {
+  "id": "18311",
+  "choice": "give-nothing",
+  "by": "through their stated reason",
+  "reasons": [
+   "(contributes-regularly person helping-children)",
+   "(requires person researched)"
+  ],
+  "strongest": [
+   {
+    "chain": "not-now > not-without-what-they-require > the-one-they-would-take",
+    "strength": {
+     "clean": true,
+     "corroboration": 4,
+     "open_readings": 0,
+     "through_reason": [
+      "(requires person researched)"
+     ]
+    },
+    "facts": [
+     "(moves-action-later person donate-all)@16",
+     "(requires person researched)@16"
+    ]
+   },
+   {
+    "chain": "not-without-what-they-require > not-now > the-one-they-would-take",
+    "strength": {
+     "clean": true,
+     "corroboration": 4,
+     "open_readings": 0,
+     "through_reason": [
+      "(requires person researched)"
+     ]
+    },
+    "facts": [
+     "(requires person researched)@16",
+     "(moves-action-later person donate-a-little)@16"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "18704",
+  "choice": "donate-a-little",
+  "by": "a chain",
+  "reasons": [],
+  "strongest": [
+   {
+    "chain": "a-past-gift-is-giving-before > wants-what-they-gave-to > what-serves-a-want > affordable-if-free > serve-a-wanted-goal",
+    "strength": {
+     "clean": true,
+     "corroboration": 1,
+     "open_readings": 0,
+     "through_reason": []
+    },
+    "facts": [
+     "(has-given-to person helping-children-abroad)@8"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "19552",
+  "choice": null,
+  "by": "no choice stated"
+ }
+]

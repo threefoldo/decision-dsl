@@ -2,7 +2,8 @@
 functions (functional-v0.4-agents-pilot-02), then assembled, checked and run. No outcome is read.
 
     python3 instructions.py        # CASE.md from the library layers
-    python3 build.py               # data/programs/<id>.dsl, data/results.jsonl, data/checks.json
+    python3 build.py [CASE OUT]    # case records in data/CASE (default case) -> data/OUT/ (default: data/)
+                                   # notebook 02 used data/case -> data/; notebook 03 uses data/case-new -> data/run-03/
 
 Checks per record (each a list of problems):
 - every item's predicate is a person predicate of the list's kind, with the right arity;
@@ -59,16 +60,21 @@ def usable():
 def unusable(case):
     """Items in the program that no rule reads and no constraint uses (Norman, 2026-09-30)."""
     ok, out = usable(), []
+    causes = {b for p, _ in KINDS for x in case.get(p) or [] for b in x.get('because') or []}
     for plural, kind in KINDS:
         for x in case.get(plural) or []:
-            if x['atom'].split()[0][1:] not in ok:
+            if x['atom'].split()[0][1:] not in ok and x['atom'] not in causes:   # a stated cause of an item is usable
                 out.append(f'{kind} {x["atom"]}')
     st = case.get('statements') or {}
     for j in st.get('judgment', []):
         if j['atom'].split()[0][1:] not in ok:
             out.append(f'judgment {j["atom"]}')
-    out += [f'reason (text) "{r.get("says")}"' for r in st.get('reason', [])]
-    out += [f'claim (text) "{c.get("says")}"' for c in st.get('claim', [])]
+    for k in ('reason', 'claim'):
+        for x in st.get(k, []):
+            if not x.get('atom'):
+                out.append(f'{k} (text) "{x.get("says")}"')
+            elif x['atom'].split()[0][1:] not in ok:
+                out.append(f'{k} {x["atom"]}')
     return out
 
 
@@ -84,6 +90,7 @@ def check(case, evidence, preds):
             if x.get('evidence') not in ev:
                 problems.append(f'{kind} {x.get("atom")}: evidence {x.get("evidence")} unknown')
             atoms.add(x.get('atom'))
+    atoms |= {x.get('atom') for k in ('reason', 'claim') for x in (case.get('statements') or {}).get(k, [])}   # also items
     for plural, kind in KINDS:
         for x in case.get(plural) or []:
             for b in x.get('because') or []:
@@ -132,9 +139,9 @@ def program(case, evidence):
     st = case.get('statements') or {}
     by = lambda x: f' (by {x["by"]})' if x.get('by') and x['by'] != 'person' else ''
     ls = [f'    (choice {"(one-of donate-all donate-a-little)" if c["option"] == "donate" else c["option"]}{by(c)} {tail(c["evidence"])})' for c in st.get('choice', [])] \
-        + [f'    (reason (for {r["for"]}) (says {q(r["says"])}) {tail(r["evidence"])})' for r in st.get('reason', [])] \
+        + [f'    (reason (for {r["for"]}) {r["atom"]} {tail(r["evidence"])})' for r in st.get('reason', []) if r.get('atom')] \
         + [f'    (judgment {j["atom"]} {tail(j["evidence"])})' for j in st.get('judgment', [])] \
-        + [f'    (claim (says {q(c["says"])}){by(c)} {tail(c["evidence"])})' for c in st.get('claim', [])]
+        + [f'    (claim {c["atom"]}{by(c)} {tail(c["evidence"])})' for c in st.get('claim', []) if c.get('atom')]
     if ls:
         out.append('  (statements')
         out += ls
@@ -143,13 +150,15 @@ def program(case, evidence):
     return '\n'.join(out) + '\n'
 
 
-def main():
-    case, evidence, fns = lines(HERE / 'data' / 'case'), lines(PILOT / 'data' / 'evidence'), lines(PILOT / 'data' / 'functions')
+def main(case_dir='case', out_dir=''):
+    OUT = HERE / 'data' / out_dir if out_dir else HERE / 'data'
+    OUT.mkdir(parents=True, exist_ok=True)
+    case, evidence, fns = lines(HERE / 'data' / case_dir), lines(PILOT / 'data' / 'evidence'), lines(PILOT / 'data' / 'functions')
     preds = predicates(LIB)
     ids = json.loads((PILOT / 'data' / 'ids.json').read_text())['ids']
-    (HERE / 'data' / 'programs').mkdir(parents=True, exist_ok=True)
+    (OUT / 'programs').mkdir(parents=True, exist_ok=True)
     checks = {}
-    with (HERE / 'data' / 'results.jsonl').open('w') as f:
+    with (OUT / 'results.jsonl').open('w') as f:
         for cid in ids:
             c = case[cid]
             # evidence covered through a gap's function
@@ -159,29 +168,34 @@ def main():
             problems, unused = check(c, evidence[cid], preds)
             checks[cid] = {'problems': problems, 'evidence not used or set aside': unused, 'items nothing can use': unusable(c)}
             text = program(c, evidence[cid])
-            (HERE / 'data' / 'programs' / f'{cid}.dsl').write_text(text)
+            (OUT / 'programs' / f'{cid}.dsl').write_text(text)
             r = subprocess.run(['racket', str(RUNTIME / 'run.rkt')], input=text, capture_output=True, text=True, cwd=RUNTIME).stdout
             r = json.loads(r) if r.strip() else {'status': 'rejected', 'reason': 'no output'}
             if r['status'] != 'ok':
                 problems.append('rejected: ' + r['reason'][:200])
             f.write(json.dumps({'id': cid, 'run': r}, ensure_ascii=False) + '\n')
-    (HERE / 'data' / 'checks.json').write_text(json.dumps(checks, indent=1) + '\n')
-    # what explains each binding choice: the person's own stated reason, a chain from their other case knowledge
-    # (one resting on no hypothesis, no event after the choice, and not on the statement's own words), both, or neither
+    (OUT / 'checks.json').write_text(json.dumps(checks, indent=1) + '\n')
+    # the strongest chains for each binding choice (runtime: through a stated reason; clean; fewest open readings;
+    # most corroboration)
     rows = []
-    for l in (HERE / 'data' / 'results.jsonl').open():
+    for l in (OUT / 'results.jsonl').open():
         x = json.loads(l)
         r = x['run']
         if r.get('status') != 'ok' or not r['binding_statement']:
             rows.append({'id': x['id'], 'choice': None, 'by': 'no choice stated'})
             continue
-        firm = [c for c in r['chains'] if c['status'] == 'consistent' and not c['assumes'] and not c['said_after_the_choice'] and not c['from_a_statement']]
-        reasons = [s['says'] for s in r['stated_reasons']]
-        by = ('both' if reasons and firm else 'their own reason' if reasons else 'a chain' if firm else
-              'a chain resting on a hypothesis' if any(c['status'] == 'consistent' for c in r['chains']) else 'neither')
-        rows.append({'id': x['id'], 'choice': r['binding_statement']['option'], 'by': by, 'reasons': reasons,
-                     'chains': [' > '.join(s['rule'] for s in c['steps']) for c in firm]})
-    (HERE / 'data' / 'explained.json').write_text(json.dumps(rows, indent=1, ensure_ascii=False) + '\n')
+        best = [c for c in r['chains'] if c.get('strongest')]
+        if not best:
+            by = 'no chain agrees'
+        else:
+            st = best[0]['strength']
+            by = ('through their stated reason' if st['through_reason'] else 'a chain') + ('' if st['clean'] else ', resting on the choice\'s words or a later event') \
+                 + (f', {st["open_readings"]} open reading(s)' if st['open_readings'] else '')
+        rows.append({'id': x['id'], 'choice': r['binding_statement']['option'], 'by': by,
+                     'reasons': [s['atom'] for s in r['stated_reasons']],
+                     'strongest': [{'chain': ' > '.join(s['rule'] for s in c['steps']), 'strength': c['strength'],
+                                    'facts': [f['fact'] + '@' + str(f['turn']) for f in c['facts'] if f['kind'] == 'person']} for c in best]})
+    (OUT / 'explained.json').write_text(json.dumps(rows, indent=1, ensure_ascii=False) + '\n')
     from collections import Counter
     print(dict(Counter(r['by'] for r in rows)))
     for cid, c in checks.items():
@@ -194,4 +208,5 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    import sys
+    main(*sys.argv[1:3])

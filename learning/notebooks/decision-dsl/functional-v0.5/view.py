@@ -21,6 +21,13 @@ RUNTIME = ROOT / 'lib/representation/functional-v0.5'
 PILOT = HERE                                                # conversations, evidence, functions, review: data/
 RERUN = HERE                                                # step 4, programs, results, decisions
 CASE = RERUN / 'data' / 'case'
+RUN = HERE / 'data'                                         # programs and results (notebook 02: data/; 03: data/run-03)
+
+
+def use_run(case_dir, run_dir):
+    """Notebook 03 on: read step 4 from data/CASE_DIR and results from data/RUN_DIR."""
+    global CASE, RUN
+    CASE, RUN = HERE / 'data' / case_dir, HERE / 'data' / run_dir
 KINDS = [('events', 'event'), ('states', 'state'), ('beliefs', 'belief'), ('preferences', 'preference'), ('habits', 'habit'), ('biases', 'bias')]
 
 
@@ -52,7 +59,7 @@ def dsl(line, cell):
     print(f'Search ran. Distinct paths per option: {reach}.\n'
           f'Binding choice: {b["option"] + " (turn " + str(b["turn"]) + ")" if b else "none"}; '
           f'chains agreeing with it: {r["consistent_chains"]}; reasons the person gave for it: '
-          f'{"; ".join(x["says"] for x in r.get("stated_reasons", [])) or "none"}.  Kept as `{name}`.')
+          f'{"; ".join(x.get("atom") or x.get("says", "") for x in r.get("stated_reasons", [])) or "none"}.  Kept as `{name}`.')
 
 
 if get_ipython() is not None:
@@ -82,6 +89,12 @@ def chains(r, option=None, only=None):
             notes.append('voiced after the choice: ' + ', '.join(f'`{x}`' for x in c['voiced_after_the_choice']))
         if c['from_a_statement']:
             notes.append('uses **the statement\'s own words**: ' + ', '.join(f'`{x}`' for x in c['from_a_statement']))
+        st = c.get('strength')
+        if isinstance(st, dict):
+            notes.append(('**strongest** · ' if c.get('strongest') else '') + 'strength: '
+                         + ('through the stated reason ' + ', '.join(f'`{x}`' for x in st['through_reason']) if st['through_reason'] else 'not through a stated reason')
+                         + f'; {"clean" if st["clean"] else "rests on the choice\'s words or a later event"}; open readings {st["open_readings"]}; '
+                         + f'backed by {st["corroboration"]} evidence item(s)')
         md(f'**Chain {n} → {c["option"]}** · {STATUS[c["status"]]}<br>' + ' · '.join(notes))
         table(['step', 'rule', 'what it says', 'uses', 'result'],
               [[i, s['rule'], s['says'], '<br>'.join(f'`{u}`' for u in s['uses'] if not u.startswith('(option ')),
@@ -156,9 +169,9 @@ def step(cid, name):
         W = lambda x: ev.get(x['evidence'], {}).get('words')
         T = lambda x: ev.get(x['evidence'], {}).get('turn')
         rows = [[T(c), 'choice', c.get('by', 'person'), f'**{c["option"]}**', W(c)] for c in st.get('choice', [])]
-        rows += [[T(x), 'reason', 'person', f'for the choice at {x["for"]}: {x["says"]}', W(x)] for x in st.get('reason', [])]
+        rows += [[T(x), 'reason', 'person', f'for the choice at {x["for"]}: ' + (f'`{x["atom"]}`' if x.get('atom') else x.get('says', '')), W(x)] for x in st.get('reason', [])]
         rows += [[T(x), 'judgment', 'person', f'`{x["atom"]}`', W(x)] for x in st.get('judgment', [])]
-        rows += [[T(x), 'claim', x.get('by', 'person'), x['says'], W(x)] for x in st.get('claim', [])]
+        rows += [[T(x), 'claim', x.get('by', 'person'), f'`{x["atom"]}`' if x.get('atom') else x.get('says', ''), W(x)] for x in st.get('claim', [])]
         table(['turn', 'statement', 'by', 'what', 'their words'], sorted(rows, key=lambda r: r[0] or 0))
         if r.get('gaps'):
             table(['gap', 'function', 'note'], [[g['kind'], g['function'], g['note']] for g in r['gaps']])

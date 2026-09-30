@@ -61,6 +61,9 @@
   ;; v12
   (predicate stopped-giving 2 person (category event) (says "?1 stopped a regular gift toward kind of goal ?2"))
   (predicate life-event 2 person (category event) (says "?1 went through ?2, a change in their life (for example new-baby, job-loss, move)"))
+  ;; 2026-09-30: the reason 11953 gave ("Maybe you are getting something if I donate, but no")
+  (predicate suspects-gain 2 person (category belief) (says "?1 suspects that ?2, who asks, gains from the gift"))
+  (predicate serves-what-comes-first 1 derived (says "option ?1 serves a kind of goal the person puts first"))
 
   ;; the options and general knowledge (closed world)
   (predicate costs 2 world (says "option ?1 costs ?2"))
@@ -274,6 +277,36 @@
     (elsewhere "someone who cannot afford a car does not buy it")
     (when (ruled-out ?o))
     (then (add (will-not-take ?o))))
+  ;; 2026-09-30: rules that read items extraction was already writing but no rule read (Norman: "anything in the
+  ;; program should be usable by chains")
+  (rule what-comes-first
+    (says "An option serving a goal of a kind the person puts first serves what comes first for them.")
+    (source "2026-09-30: puts-first was written (\"I'd rather donate locally\") but no rule read it")
+    (elsewhere "for someone who puts family first, a family holiday serves what comes first")
+    (when (puts-first person ?k) (option ?o) (serves ?o ?g) (kind-of ?g ?k))
+    (then (add (serves-what-comes-first ?o))))
+
+  (rule not-what-comes-second
+    (says "A person who puts one kind of goal first will not take an option that serves another kind instead.")
+    (source "2026-09-30: 14596 \"I'd rather donate locally\", 15308; 16955 \"right here in the United States\"")
+    (elsewhere "a buyer who puts local produce first will not buy the imported brand")
+    (when (puts-first person ?k) (option ?o) (serves ?o ?g) (no (serves-what-comes-first ?o)))
+    (then (add (will-not-take ?o))))
+
+  (rule not-what-they-stopped
+    (says "A person who has stopped giving to a kind of goal will not take an option serving it now.")
+    (source "2026-09-30: 18704 \"I cancelled it at the moment since I just had a baby\"")
+    (elsewhere "someone who has cancelled a gym membership does not sign up for a class there this week")
+    (when (stopped-giving person ?k) (option ?o) (serves ?o ?g) (kind-of ?g ?k))
+    (then (add (will-not-take ?o))))
+
+  (rule not-for-one-who-gains
+    (says "A person who suspects the one asking gains from the gift will not take what is asked.")
+    (source "2026-09-30: 11953 \"Maybe you are getting something if I donate, but no\"")
+    (elsewhere "a customer who suspects the salesperson earns a commission on the upgrade declines the upgrade")
+    (when (suspects-gain person ?p) (asks-for-some ?p ?g) (option ?o) (serves ?o ?g))
+    (then (add (will-not-take ?o))))
+
   ;; ---------------------------------------------------------------- what the options are to the person
   (rule what-serves-a-want
     (says "An option serving a goal the person wants served serves a want of theirs.")

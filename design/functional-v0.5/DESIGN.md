@@ -225,3 +225,29 @@ constraint:
 Words nothing can use stay in the evidence with a gap. The build now lists, for each program, the items nothing can
 use. `reason` and `claim` as free text (added earlier the same day) fail this rule.
 
+
+## 2026-09-30 · the strongest chains
+
+Norman: "The human decisions and expressions are not accurate, usually contain redundant, even contradicting
+information. that's part of the reasoning/searching -- find the strongest chains."
+
+- **Reasons and claims are items**, written in person predicates the rules read:
+  `(reason (for E) (needed-for task-pay essentials) …)`, `(claim (contributes-regularly person helping-children) …)`.
+  The runtime adds them to the case knowledge. A chain through a reason the person stated for the binding choice is
+  "through the stated reason".
+- **Redundant and contradicting items are kept**, each at its own turn: a doubt and its withdrawal, a repeated need.
+  An item said at several turns counts from the earliest, and each repetition is corroboration.
+- **Strength**, compared in order with no weights, among chains that agree with the statements:
+  1. through a stated reason;
+  2. clean: no event after the choice, and not the choice's own words;
+  3. fewer open readings;
+  4. more evidence items stating its facts.
+
+  The runtime marks the strongest chains, and answers with their option (`answer-with strongest-chain`, the default).
+- **Library, changed in place:** three rules read items that extraction wrote but that no rule read:
+  - `not-what-comes-second` (puts-first);
+  - `not-what-they-stopped` (stopped-giving);
+  - `not-for-one-who-gains`, with the new belief `suspects-gain`.
+- **Tests:** 45 pass (42–45 are new or rewritten).
+- **Extraction:** step 4 redone for the 20 people (`data/case-new`, runs in `data/run-03`). Items that nothing can use
+  went from 167 to 0. Notebook: `learning/notebooks/decision-dsl/functional-v0.5/03_strongest_chains.ipynb`.

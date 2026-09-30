@@ -32,10 +32,16 @@ def chain(name):
 
 if __name__ == '__main__':
     layers = chain(SCENARIO)
+    # only predicates the search can use: read by some rule's conditions (Norman, 2026-09-30)
+    alltext = ''.join(t for _, t in layers)
+    readable = set()
+    for m in re.finditer(r'\(when (.*?)\)\s*\(then', alltext, re.S):
+        readable |= set(re.findall(r'\((?:no \()?([\w-]+)', m.group(1)))
     preds = {}
     for _, text in layers:
         for m in re.finditer(r'\(predicate ([\w-]+) (\d+) person \(category (\w+)\) \(says "([^"]*)"\)\)', text):
-            preds.setdefault(m.group(3), []).append(f'`({m.group(1)} ...)` [{m.group(2)}]: {m.group(4)}')
+            if m.group(1) in readable:
+                preds.setdefault(m.group(3), []).append(f'`({m.group(1)} ...)` [{m.group(2)}]: {m.group(4)}')
     statements = [f'`({m.group(1)} ...)` [{m.group(2)}]: {m.group(3)}'
                   for _, text in layers for m in re.finditer(r'\(predicate ([\w-]+) (\d+) statement \(says "([^"]*)"\)\)', text)]
     scenario_text = '\n\n'.join(t for _, t in layers[1:])
@@ -83,19 +89,27 @@ essentials)", "function": "F2", "evidence": "E6", "hypothesis": null, "alternati
 - **Write every position where it was said, including those the person later reversed.** The runtime knows each
   item's turn from its evidence. "Maybe, not right now" (turn 10) and then "okay lets do $1" (turn 12) are both
   recorded: the deferral as a preference, the $1 as a statement. Do not drop an earlier position, and do not merge.
-- **Record every event the words state,** whether or not a rule reads it: what the person did, stopped, started or
-  went through, and what others did. "I have that for monthly donation with them but I cancelled it at the moment
-  since I just had a baby" is three events and a state: `(has-given-to person helping-children-abroad)`,
-  `(stopped-giving person helping-children-abroad)`, `(life-event person new-baby)`, and the money being saved for the
-  baby. A predicate gap is only for what no predicate can state at all.
+- **Everything you write must be usable by the search, and everything the search can use must be written** (Norman,
+  2026-09-30: "Anything in the program should contribute to the reasoning/searching ... anything contribute to
+  reasoning/searching should be extracted, anything in the program should be usable by chains"). The predicates below
+  are exactly those some rule reads. Use only them. Words that bear on the decision but that none can state go to a
+  gap, never to an item. "I have that for monthly donation with them but I cancelled it at the moment since I just had
+  a baby and trying to save money for my baby" gives `(has-given-to person helping-children-abroad)`,
+  `(stopped-giving person helping-children-abroad)` and `(committed-elsewhere person money)`. The baby is the cause, a
+  `because` link (below).
+- **Keep what is redundant or contradicting,** each at its own turn. People repeat themselves, hedge, and contradict
+  themselves; the search ranks the chains, and repetition counts as corroboration. Do not reconcile the words into one
+  story.
 - **Record the causes the person gives** ("because", "since", "so", "that's why") as `"because": ["(atom)", ...]` on
-  the item they explain. Each cause must be an item of its own. Above, the stopped gift has
-  `"because": ["(life-event person new-baby)"]`.
+  the item they explain. Each cause must be an item of its own; `(life-event person new-baby)` may be written only as
+  such a cause. Above, the stopped gift has `"because": ["(life-event person new-baby)", "(committed-elsewhere person
+  money)"]`.
 - **Every evidence item is used or set aside.** Each item of the evidence matrix is cited by an item, a statement or a
   gap, or listed in "set_aside" as `{{"evidence": "E19", "why": "thanks, no bearing"}}`.
-- The persuader's request is an event: `(asks-for persuader OPTION)` when it names an amount, `(asks-for-some
-  persuader GOAL)` when it does not. Record each request whose words are in the evidence. If no function
-  covers it, cite the function it bears on most closely.
+- The persuader's request is an event: `(asks-for persuader OPTION)` when it names an amount (the rules read it);
+  `(asks-for-some persuader GOAL)` when it does not, which a rule reads only together with a suspicion that the asker
+  gains. Record each request whose words are in the evidence. If no function covers it, cite the function it bears on
+  most closely.
 - **One fact per sentence, about what the sentence is about.** "I don't know if it would actually go to a
   foundation" is a doubt about the recipient. Write it once. If the only predicate takes an option, write it for
   each option it covers, and say in "notes" that the vocabulary forced the copy.
@@ -121,9 +135,9 @@ essentials)", "function": "F2", "evidence": "E6", "hypothesis": null, "alternati
 "statements": {{
   "choice":   [{{"option": "donate-a-little", "evidence": "E12", "by": "person"}},
                {{"option": "donate-a-little", "evidence": "E11", "by": "persuader"}}],
-  "reason":   [{{"for": "E20", "says": "suspects the asker gains from the gift", "evidence": "E20"}}],
+  "reason":   [{{"for": "E20", "atom": "(suspects-gain person persuader)", "evidence": "E20"}}],
   "judgment": [{{"atom": "(doubts person helping-children-abroad)", "evidence": "E8"}}],
-  "claim":    [{{"says": "already gives to children's charity in the United States", "by": "person", "evidence": "E8"}}]
+  "claim":    [{{"atom": "(contributes-regularly person helping-children)", "by": "person", "evidence": "E8"}}]
 }}
 ```
 
@@ -131,15 +145,18 @@ essentials)", "function": "F2", "evidence": "E6", "hypothesis": null, "alternati
   it would be $0"), with `by`. The persuader's own declared amount ("I think I will donate .40") is a choice `by:
   persuader`. Match the option from the declared amount: any amount below $2 is `donate-a-little`, $2 is
   `donate-all`, $0 is `give-nothing`, and a committed gift with no amount is `donate`.
-- **reason:** a ground the speaker gives for a choice. `for` is the evidence id of that choice, and `says` is the
-  reason in a few plain words. It may share the choice's sentence ("Maybe you are getting something if I donate, but
-  no"). **A stated reason is the explanation: never record a rule gap for it.**
+- **reason:** a ground the speaker gives for a choice, **written as an item in the predicates below** (any kind). `for`
+  is the evidence id of that choice. It may share the choice's sentence ("Maybe you are getting something if I
+  donate, but no" → `(suspects-gain person persuader)`; "im in need myself" → `(none-to-spare person money)`). The
+  search reads it like any item, and a chain through it is a chain through the person's own reason, which ranks
+  first. If no predicate can state the reason, record a predicate gap citing it, and do not write the reason.
 - **judgment:** of this recipient or gift, as `(approves person X)` ("they do great work", "that sounds great") or
   `(doubts person X)` ("I don't know if it would actually go to a foundation"). X is the goal
   (`helping-children-abroad`) or an option.
-- **claim:** a statement of fact the decision rests on, as said, with `by` ("I donate to children charity right here
-  in the United States already"; persuader: "The payment for this HIT is 30 cents"; "St Jude is for the kids as
-  well" said while refusing).
+- **claim:** a statement of fact the decision rests on, **written as an item in the predicates below**, with `by`
+  ("I donate to children charity right here in the United States already" → `(contributes-regularly person
+  helping-children)`). A claim no predicate can state (the persuader's "The payment for this HIT is 30 cents") is a
+  predicate gap, not a claim.
 
 These are **not** statements: a question ("Is $2 ok?": considering, perhaps worried it is too little), interest or a
 want (preference), a feeling (state), the means of payment (preference).
@@ -155,7 +172,7 @@ want (preference), a feeling (state), the means of payment (preference).
 ## The person predicates, by category
 
 {vocab}
-Statements (never facts): {'; '.join(statements)}
+Judgments (statements, never facts): {'; '.join(statements)}
 
 ## The rules (for reference)
 
