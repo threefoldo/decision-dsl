@@ -69,13 +69,15 @@ settles it.
 
 ## 3. Conformance
 
-32 tests pass. The 29 from v0.2 carry over, and three are new:
+34 tests pass. The 29 from v0.2 carry over, and five are new:
 
 | test | what it checks |
 |---|---|
 | 30 | a reason for that comes after the reason against is in force, and the chain shows both turns |
 | 31 | `later` fails at the same turn or earlier, and a conclusion takes the latest turn of all its derivations |
 | 32 | `open_with` names the other options the rules also chose |
+| 33 | each chain weighs its own reason: a reason for from before the reason against does not count, even if another, later one does |
+| 34 | a chain lists the facts it uses whose words came after the binding statement |
 
 ## 4. Pilot 02 again, on v0.3 (no outcome read)
 
