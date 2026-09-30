@@ -25,7 +25,11 @@ Rules:
 - A belief the person withdraws later ("Ok that looks real to me") is not written as a belief they hold. Record the
   withdrawal, or a gap if no predicate states it.
 - Do not split a statement of the choice into a statement and a fact ("No. Not at this time." is one refusal).
-- Statements (the choice; approval of this option or recipient) are hard constraints and never facts.
+- **Statements come first** (functional-v0.7 draft): a participant's own declaration about this decision is a
+  statement: the choice (theirs or another participant's), a judgment of the recipient or gift, a reason given for a
+  choice, or a claim the decision rests on. Record it as said, and link a reason to its choice. Never ask for a rule
+  to derive what the person stated. Feelings ("I feel good about this") are states; wants are preferences. See the
+  skill's Categories and Statements sections.
 - Do not change evidence or functions. If a function is wrong or missing, record a gap and report it.
 - Use only objects the library or scenario declares, or say in "notes" which new object you needed and why.
 

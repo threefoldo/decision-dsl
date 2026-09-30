@@ -1,10 +1,10 @@
 ---
 name: decision-computational-interpretation
 description: >-
-  Steps 4–5 of the decision pipeline (functional-v0.1): state one person's situation as facts and preferences in
-  the shared library's predicates, each quoting the source; mark readings the words leave open as hypotheses; record
-  statements of the choice (committed declarations only); record a gap where the library cannot state or carry a
-  function; then assemble the program. Never writes a rule. Works for any decision and any source. Use after the
+  Steps 4–5 of the decision pipeline: state one person's situation as case knowledge of seven kinds (statement,
+  event, state, belief, preference, habit, bias), each quoting the source; statements are the participants' own
+  declarations about the decision (the choice, judgments, stated reasons, claims); mark readings the words leave open
+  as hypotheses; record a gap where the library cannot state or carry a function; then assemble the program. Never writes a rule. Works for any decision and any source. Use after the
   functional specification, or when asked to "translate to DSL", "write the facts", or "write the program".
 ---
 
@@ -13,32 +13,38 @@ description: >-
 Part of `decision-pipeline`. Inputs: the record's `evidence` and `functions`, and the shared library
 (`lib/representation/functional-v0.1/library/`). Output: the record's case knowledge by kind (`events`, `states`, `beliefs`, `preferences`, `habits`, `biases`), its `statements` (`choice`, `approval`) and `gaps`, and the program.
 
-## Categories (functional-v0.2)
+## Categories (functional-v0.7; Norman, 2026-09-30)
 
 The **universal** side is not written by extraction. It is layered: global rules, then domain knowledge, then the
 scenario (its options and world facts). None of it is unique to one person or one time. Everything extraction
-writes is **case** knowledge, and each person fact belongs to the category its predicate declares:
+writes is **case** knowledge. There are seven kinds.
 
-| Category | What it is | Test | Example |
+**Statement comes first.** Before placing a sentence anywhere else, ask: is it a participant's own declaration
+about **this** decision, meaning what they will do, how they judge the recipient or the gift, or why? If it is, it
+is a statement.
+
+| Kind | What it is | Test | Examples (from the pilots) |
 |---|---|---|---|
-| **event** | something that happened; it cannot change | could it be dated in the past, and would a later sentence only add to it? | "I paid last month", "I stopped giving" (the stopping) |
-| **state** | holds now, and can change | does "…still?" make sense? | "I'm short on cash this month" |
-| **belief** | what the person takes to be true | could it be right or wrong about the world? | "most of it goes to overhead" |
-| **preference** | ranks options or features; flexible. **Feelings and wants are preferences** | can it be read as "I'd rather…", or as a want or a feeling? | "I prefer money order", "I don't want to donate", "that is so sad" |
-| **habit** | a regular pattern of one's own acts | a frequency word, or "stopped/started X-ing"? | "I seldom give" |
+| **statement** | a participant's own declaration about this decision: the choice, a judgment of the recipient or gift, a reason given for the choice, a claim the decision rests on | is the speaker declaring their position on this decision, or why? | "I like to donate 0.40" (choice); persuader "I think I will donate .40" (the persuader's choice); "Maybe you are getting something if I donate, but no" (reason); "I don't know if it would actually go to a foundation" (judgment); "earning less than 2 dollars for that time would be a waste" (reason); "I donate to children charity right here in the United States already" (claim); "St Jude is for the kids as well", said while refusing (a view said about this decision) |
+| **event** | something that happened; it cannot change | could it be dated in the past, and would a later sentence only add to it? | "I cancelled it", "I just had a baby", the persuader's request |
+| **state** | how the person is now, and can change. **All feelings are states** | does "…still?" make sense, or is it a feeling? | "I feel good about this", "that is so sad", "it makes me so happy", "I'm short on cash this month" |
+| **belief** | what the person takes to be true about the world **in general**, not tied to this decision | could it be right or wrong about the world, and is it said without reference to this gift or recipient? | "charities spend a lot on salaries" (said in general) |
+| **preference** | ranks options or features, or a want; flexible. **Wants are always preferences**, even in answer to the ask | "I'd rather…", or a want? | "I prefer money order", "I'd rather donate locally", "I don't want to donate" |
+| **habit** | a regular pattern of one's own acts | a frequency word? | "every year I give to St Jude", "I seldom give" |
 | **bias** | a systematic tendency in how the person evaluates | would it apply to an unrelated choice? usually a hypothesis | anchoring on the first amount named |
 
-**Statements are hard constraints, not facts.** A statement is a **committed declaration** that the chains must
-satisfy:
-- the **choice** ("I'll give $1", "No, thank you");
-- **approval** of this option or recipient ("they do great work", "yes, go ahead").
+**What a statement does.** A statement is taken as said. No rule derives it, and no rule reads it.
+- **The choice** constrains the chains: a chain to another option fails. Its option is matched from what was
+  declared by the scenario's options. For example, "0.40" of a $2 payment is `donate-a-little`.
+- **A reason** is linked to the choice it gives a reason for (`because`). A choice with a stated reason is explained
+  in the person's own words. No rule is added to derive it.
+- **A judgment** of the recipient or gift ("they do great work", "I don't know if it would actually go to a
+  foundation") constrains which facts a chain may rest on, as approval did.
+- **A claim** the decision rests on is recorded as said, with who said it.
+- Another participant's statements (the persuader's own amount, the persuader's claim that "the payment for this HIT
+  is 30 cents") are statements of that participant.
 
-A want ("I don't want to donate") is always a **preference**: flexible, a fact rules may read, never a constraint.
-An approval is written only for a judgment of *this* option or recipient. Approving a cause does not conflict with
-distrusting the organisations that serve it; distrust of a kind of recipient is a belief. A requirement the person
-considers **met** ("most of the money goes to the children, so fine") is a belief that the option works, not an
-unmet requirement. A remark about the person's own giving
-("the places I donate help children") is a habit or preference, not an approval.
+Do **not** propose a new rule for something the person stated. A stated reason is the explanation.
 
 **Events are fixed.** An event is never a plain hypothesis. If the *reading* of an event is uncertain (which option
 the request named), give the other reading: `"alternative": "(asks-for persuader donate-all)"`. The search then runs
@@ -51,7 +57,7 @@ with one reading or the other, never neither.
 | facts about the people, in the library's **person** predicates | a rule, a meaning, or an order of rules |
 | preferences, such as `(values person GOAL)` or `(considers person OPTION)`, which are person facts too | a derived fact, such as `(ruled-out …)`: only rules conclude those |
 | hypotheses: a fact that is one reading among several, with the other reading named | a statement of the choice as a fact |
-| statements (`targets` for the choice, `statements` for approval): committed declarations only | a fact the words do not state, to make a chain work |
+| statements: the participants' own declarations about this decision (choice, judgment, reason, claim) | a fact the words do not state, to make a chain work |
 | gaps: what the library cannot state or carry | two sentences joined into one fact that the words do not join |
 
 Rules are functional and shared. A rule written for one person would only restate what they did, and could never
@@ -100,24 +106,40 @@ rules. For every function in the specification:
      name no domain.
 
    Gaps are the input to library maintenance. Never fill one by writing a rule, or by bending a fact to fit an
-   existing rule.
+   existing rule. **A stated reason is not a rule gap:** when the person says why ("Maybe you are getting something if
+   I donate, but no"), record it as a statement linked to the choice, and do not ask for a rule.
 
-## Statements of the choice (`targets`)
+## Statements
 
-A statement of the choice is a **committed declaration** of what the person does about this decision: "I'll take
-the job", "No, thank you", "I'll give $10", "I'm buying the blue one". Record it as `{"option": "...", "evidence":
-"E9"}`, with the option the declaration names. If the declaration commits to a kind of option without saying which
-(for example "I'll give something" when the options differ only in amount), the task defines a group option that
-covers them.
+A statement is a participant's own declaration about this decision. Record each as said, citing its evidence:
 
-These are **not** statements. They are facts or preferences:
-- a question about an option or amount ("Is $10 enough?" means considering $10, perhaps worried it is too little);
-- interest ("I'd be interested in that");
-- a condition ("I'll do it if you match it");
-- the means ("I'll pay by card", "I'll mail a check").
+```json
+"statements": {
+  "choice":   [{"option": "donate-a-little", "evidence": "E12", "by": "person"},
+               {"option": "donate-a-little", "evidence": "E11", "by": "persuader"}],
+  "judgment": [{"atom": "(doubts-effect person helping-children-abroad)", "evidence": "E8"}],
+  "reason":   [{"evidence": "E20", "for": "E20", "says": "suspects the asker gains from the gift"}],
+  "claim":    [{"evidence": "E8", "says": "already gives to children's charity in the United States"}]
+}
+```
 
-A statement is never also written as a fact, because no rule may read it. It constrains the chains: a chain that
-contradicts the latest statement fails (see `decision-trace-compare`).
+- **choice:** a committed declaration of what the speaker does: "I'll give $1", "No, thank you", "I like to donate
+  0.40". Match the option from what was declared, using the scenario's options.
+- **judgment:** of this recipient or gift: approval ("they do great work") or doubt ("I don't know if it would actually
+  go to a foundation").
+- **reason:** a ground the speaker gives for a choice. `for` names the choice's evidence. The reason may share the
+  choice's sentence ("Maybe you are getting something if I donate, but no").
+- **claim:** a statement of fact the speaker makes that the decision rests on ("I donate to children charity right
+  here in the United States already"; the persuader's "The payment for this HIT is 30 cents").
+
+These are **not** statements. They are other kinds:
+- a question about an option or amount ("Is $10 enough?": considering $10, perhaps worried it is too little);
+- interest or a want ("I'd be interested in that", "I would like to donate as well"): preference;
+- a feeling ("I feel good about this"): state;
+- the means ("I'll pay by card"): preference.
+
+A statement is never also written as another kind. A chain that contradicts the binding choice (the latest) fails;
+a chain resting on a fact that contradicts a judgment fails.
 
 ## Step 5: the program
 
