@@ -27,8 +27,10 @@ Design: `design/functional-v0.1/NOTE.md`, the "Library maintenance" section. Run
    left for later.
 3. **Change the current library in place** (Norman, 2026-09-30: "Don't create a new version/sub-version every time
    to solve a problem"; "Any progress should be reflected in notebooks, instead of creating a new version"). Edit
-   the current files (`lib/representation/functional-v0.5/library/`). Record each change as a dated row in the
-   notebook's Progress table and a dated section of `design/functional-v0.5/DESIGN.md`. Git keeps the history.
+   the current files (`lib/representation/functional-v0.5/library/`). Record each change in a dated section of
+   `design/functional-v0.5/DESIGN.md`, and show it in a **new** notebook in
+   `learning/notebooks/decision-dsl/functional-v0.5/`. Existing notebooks are never updated ("Don't update the
+   existing notebooks, add a new one"). Git keeps the history.
 4. **Norman reviews every candidate before release.** Present the candidates; do not release them on your own.
 5. **Conclusions with content, and no weighing** (Norman, 2026-09-29: "There should not use anything like 'reason
    for', or 'reason against'"). A rule concludes what follows from what it reads: "wants that goal served", "will not

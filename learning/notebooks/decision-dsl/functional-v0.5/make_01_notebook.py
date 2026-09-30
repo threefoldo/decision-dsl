@@ -1,4 +1,4 @@
-"""Build 01_current_implementation.ipynb: functional-v0.5 as it stands, shown on real conversations. No outcome is read.
+"""Built 01_current_implementation.ipynb (2026-09-30, kept as it was; it used the data and view.py of that day, since replaced): functional-v0.5 as it stands, shown on real conversations. No outcome is read.
 
     python make_notebook.py && jupyter nbconvert --to notebook --execute --inplace 01_current_implementation.ipynb
 """
@@ -7,7 +7,7 @@ from pathlib import Path
 import nbformat as nbf
 
 HERE = Path(__file__).resolve().parent
-PILOT = HERE
+PILOT = HERE.parent / 'functional-v0.4-agents-pilot-02'   # the agents' records and decisions, as run
 
 
 def program(cid):
@@ -19,8 +19,8 @@ def build():
     cells = [
         M('# functional-v0.5 · the current implementation\n\n'
           '**2026-09-30 · design [functional-v0.5/DESIGN.md](../../../../design/functional-v0.5/DESIGN.md) · runtime '
-          '`lib/representation/functional-v0.5` · agents `.claude/agents/decision-*.md` · data and extraction in this '
-          'folder (`data/`, `CASE.md`, `build.py`, `decisions.jsonl`) · no outcome is read**\n\n'
+          '`lib/representation/functional-v0.5` · agents `.claude/agents/decision-*.md` · pilot '
+          '[functional-v0.4-agents-pilot-02](../functional-v0.4-agents-pilot-02/README.md) · no outcome is read**\n\n'
           'In each conversation a persuader asks a persuadee to give part of a $2 task payment to Save the Children. '
           'Part 1 follows one person through every step: what they said, what four agents extracted, the program, the '
           'chains the search found, and what the manager (Claude) decided. Part 2 shows a refusal more briefly. Parts 3 '
@@ -30,24 +30,6 @@ def build():
           "            if (p / 'view.py').is_file() and p.name == 'functional-v0.5')\n"
           'sys.path.insert(0, str(HERE))\nfrom view import *'),
 
-        M('## Progress\n\n'
-          'Each change was made to this version in place, and the notebook is rebuilt after each one. Newest first.\n\n'
-          '| date | what you said | what changed | where it shows below |\n|---|---|---|---|\n'
-          '| 2026-09-30 | "Don\'t create a new version every time to solve a problem; merge it to v0.5." "Any progress should '
-          'be reflected in notebooks." | the later fixes merged into this version; this table | here |\n'
-          '| 2026-09-30 | on the six proposed rules: "both are statements, not rules … suspection is also a kind of statement, '
-          'that\'s the reason not to donate … \'feel good\' is a state" | statements of four kinds: choice (with who made it), '
-          'reason, judgment, claim; stated reasons need no rule; feelings are states; belief is only a view of the world in '
-          'general; wants stay preferences | 1.4 (statements table), 5 (what explains each choice) |\n'
-          '| 2026-09-30 | "At least one event missing in the program: \'cancelled the monthly donation\', \'because having a baby\'" '
-          '| every stated event is recorded (`stopped-giving`, `life-event`); the causes a person gives are linked '
-          '(`because`); every quote is used or set aside, and checked | 1.4 (events, because column) |\n'
-          '| 2026-09-30 | "The extraction still contains only category, \'fact\'" | case knowledge written by kind in the '
-          'program and in the extraction | 1.4, 1.5 |\n'
-          '| 2026-09-30 | "the display of conversations is not easy to read" | conversation as a compact table, one row per '
-          'exchange | 1.1 |\n'
-          '| 2026-09-29 | "There should not use anything like \'reason for\', or \'reason against\' … Create one agent for each '
-          'task" | no pro/con layer; one agent per pipeline step; Claude as manager | 1.6, 1.8 |'),
         M('## 1. One person from start to end: conversation 18704\n\n### 1.1 What was said\n\n'
           'One row per turn. The persuadee, who decides, is in the right column.'),
         C("conversation('18704')"),
@@ -60,12 +42,11 @@ def build():
           'marked hypothesis.'),
         C("step('18704', 'functions')"),
         M('### 1.4 Step 4 · agent `decision-case-knowledge` (sees the library)\n\n'
-          '**Statements first:** a participant\'s own declaration about this decision (a choice, by the person or the '
-          'persuader; a reason given for a choice; a judgment of the recipient or gift; a claim) is taken as said, and '
-          'no rule derives or reads it. Everything else goes in one list per kind: **events** (happened; fixed), '
-          '**states** (how the person is, including every feeling), **beliefs** (views of the world in general), '
-          '**preferences** (rankings and wants), **habits**, **biases**. The cause a person gives for an item is linked '
-          'to it (`because`).'),
+          'The person\'s situation, **one list per kind**: **events** (happened; fixed), **states** (hold now), '
+          '**beliefs** (taken to be true), **preferences** (wants, feelings, "I\'d rather"), **habits**, **biases**. '
+          'The kind is the structure, not a label on a "fact", so an operation can take one kind: keep every event, '
+          'change a preference. Statements (the choice; approval) are kept apart: they constrain the chains, and no '
+          'rule reads them.'),
         C("step('18704', 'case')"),
         M('### 1.5 The program\n\n'
           'Assembled from step 4 by code, one section per kind. Each item is written as its kind (`event`, `state`, '
@@ -74,9 +55,7 @@ def build():
         C(f'%%dsl r18704\n{program("18704")}'),
         M('### 1.6 Step 6 · the chains the search found\n\n'
           'Each chain is a sequence of rule firings from facts to a choice. Chains to different options may both hold: '
-          'here "Maybe, not right now." (turn 10) leads to **nothing**, and the past monthly gift (turn 8) leads to **$1** '
-          '(wants children helped → a small gift serves that); the persuader\'s "even the little amount" (turn 11) '
-          'gives a chain to \\$1 under one reading of it. No '
+          'here "not right now" leads to **nothing**, and the request for "even the little amount" leads to **$1**. No '
           'rule weighs them. A chain whose choice contradicts the binding statement fails.'),
         C("chains(r18704, option='give-nothing')"),
         C("chains(r18704, only='consistent')"),
@@ -126,28 +105,32 @@ def build():
           "table(['test', 'what it checks'], [[n, w] for n, w in rows])\n"
           "md(out.splitlines()[-1])"),
 
-        M('## 5. All 20 people: what explains each choice\n\n'
-          'The person\'s **own reason** (a reason statement linked to the choice), a **chain** from their other case '
-          'knowledge (resting on no hypothesis, no event after the choice, and not on the statement\'s own words), '
-          '**both**, or **neither**.'),
-        C("rows = json.loads((HERE / 'data' / 'explained.json').read_text())\n"
-          "table(['person', 'choice', 'explained by', 'their reasons', 'a chain'],\n"
-          "      [[r['id'], r['choice'], r['by'], '<br>'.join(r.get('reasons', [])), '<br>'.join(r.get('chains', [])[:2])] for r in rows])\n"
+        M('## 5. All 20 people\n\n'
+          'The manager\'s verdict for each: which chain explains the statement, and whether that chain also picks the '
+          'amount or leaves it open.'),
+        C("rows = []\n"
+          "for l in (PILOT / 'decisions.jsonl').open():\n"
+          "    d = json.loads(l)\n"
+          "    if d['step'] == 'chains':\n"
+          "        rows.append([d['id'], d['verdict'], d['chosen'], d['amount'], d['why']])\n"
+          "table(['person', 'verdict', 'chain', 'amount', 'why'], rows)\n"
           "from collections import Counter\n"
-          "table(['explained by', 'people'], sorted(Counter(r['by'] for r in rows).items(), key=lambda x: -x[1]))"),
-        M('## 6. What is left\n\n'
-          'Your answers of 2026-09-30 settled the six proposed rules: what the people said is recorded as their '
-          'statements, and no rule was added. What remains:\n\n'
-          '| # | what the person said | what the program does now | what would change it |\n|---|---|---|---|\n'
-          '| 1 | 4814: "I feel good about this." (12), "20 cents for now agreed" (14) | "feel good" is a state, but the '
-          'library has no predicate for a feeling, so it is a gap; the choice has no stated reason and no chain | a '
-          'state predicate for feelings (for example `(feels person good gift)`) |\n'
-          '| 2 | 18083: "I don\'t know if it would actually go to a foundation" (16), then "I\'d be willing to donate $1" (18) '
-          '| the doubt is a judgment; nothing said explains the \\$1 | nothing to add unless the words give a reason |\n'
-          '| 3 | 14596: "Ok that looks real to me" (6) withdraws the doubt at turn 4 | the withdrawal cannot be recorded, '
-          'so the turn-4 judgment stands | a way to record that a judgment was withdrawn |\n'
-          '| 4 | 8302: "Just not doing it right now." | read as a deferral of this request (a hypothesis); the paused-habit '
-          'reading is a different kind and cannot be its alternative | alternatives across kinds, or accept |'),
+          "table(['verdict', 'people'], sorted(Counter(r[1] for r in rows).items(), key=lambda x: -x[1]))"),
+        C("steps = Counter(json.loads(l)['step'] for l in (PILOT / 'decisions.jsonl').open())\n"
+          "table(['manager decisions at step', 'count'], list(steps.items()))"),
+
+        M('## 6. Open, for Norman\n\n'
+          '1. **Amounts.** In 5 of the 12 explained people nothing said before the choice picks the amount. The '
+          'candidate rule that would: taking the amount someone present names (15308 ".40", 4405 ".50", 12167 "a '
+          'buck", 18083 "$1 to $2").\n'
+          '2. **Suspicion that the asker gains** → will not take it (11953; 12167 earlier).\n'
+          '3. **Beliefs about the recipient** are copied onto each option (7 people); the runtime now counts a copy '
+          'once, but the vocabulary should state it once.\n'
+          '4. **Giving to one kind** is read as wanting a sibling kind served, even against the person\'s own contrast '
+          '("right here in the United States", 16955).\n'
+          '5. **Recurring predicate gaps:** believing the payment is 30 cents (14830, 17486); a regular gift that was '
+          'stopped (18704, 8302); pay too low for the work (14596, 8302).\n'
+          '6. **Approval** is a statement and never a reason; 4814 is unexplained because approval is all it has.'),
     ]
     nb = nbf.v4.new_notebook(cells=cells, metadata={'kernelspec': {'name': 'python3', 'display_name': 'Python 3', 'language': 'python'}})
     nbf.write(nb, HERE / '01_current_implementation.ipynb')

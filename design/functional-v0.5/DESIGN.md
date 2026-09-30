@@ -2,9 +2,11 @@
 
 Norman (2026-09-30): "Don't create a new version/sub-version every time to solve a problem; merge it to v0.5." "Any
 progress should be reflected in notebooks, instead of creating a new version." v0.5 is changed in place from here on.
-Each section below is one step, newest last, and the notebook
-(`learning/notebooks/decision-dsl/functional-v0.5/01_current_implementation.ipynb`) shows the current state with a
-dated Progress table. The library files keep their names (`general-v11`, `giving-v4`, `pfg-donation-v4`) and are
+Each section below is one step, newest last. Progress is shown in a **new notebook** each time, and existing
+notebooks are left as they were (Norman: "Don't update the existing notebooks, add a new one"):
+- `01_current_implementation.ipynb`: case knowledge by kind; the compact conversation;
+- `02_statements_and_reasons.ipynb`: events and because-links; the four kinds of statement; what explains each
+  choice; a dated Progress table. The library files keep their names (`general-v11`, `giving-v4`, `pfg-donation-v4`) and are
 updated in place.
 
 ## 2026-09-30 · case knowledge by kind, in the program and in the extraction
@@ -117,7 +119,7 @@ A gap never reaches the program, so the events were lost silently.
 - Set-aside evidence is mostly the task setting, persuader turns whose answer is recorded elsewhere, and repeated
   words.
 
-Notebook: `learning/notebooks/decision-dsl/functional-v0.5/01_current_implementation.ipynb`. Its §6 lists the six
+Notebook: `learning/notebooks/decision-dsl/functional-v0.5/02_statements_and_reasons.ipynb`. Its §6 lists the six
 changes that wait for Norman, each with the person's words, what the program does now, and the question.
 
 ## 2026-09-30 · the seven kinds, statement first
