@@ -81,10 +81,11 @@ rules. For every function in the specification:
    start, which form to fill in) is a fact about *that*, not about these options. Do not join two sentences into
    one fact unless the words join them. For example, "Can I start in March?" followed by "I'll drive my own car
    there" is two independent facts: when, and how to get there. Neither is a decision about the offer.
-4. **Record facts and preferences whether or not a rule reads them.** Considering an option, worrying it is not
-   enough, being interested, asking about something, and the means of payment are all facts about the person. Use
-   the library's predicates for them. If the library has no predicate that can state one, record a `predicate` gap
-   (below). It is a missing word, not a missing rule.
+4. **Write only what the search can use; extract everything it can use** (Norman, 2026-09-30). An item goes in the
+   program only if some rule reads its predicate or a constraint uses it (choice, judgment, claim, reason). Anything in
+   the words that a rule or constraint can use is extracted, even if no chain uses it in this case. Words that bear on
+   the decision but that nothing can use are set aside with a gap (missing predicate or rule), never written as an
+   item that no rule reads. This replaces "record facts whether or not a rule reads them".
 5. **Attach the fact to what the words attach it to.** Money needed "for my rent" belongs to the savings the rent
    comes from. It does not attach to the option's cost unless the words connect them. Check what the rules'
    conditions actually read.

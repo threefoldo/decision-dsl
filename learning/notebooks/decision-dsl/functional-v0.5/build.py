@@ -40,6 +40,38 @@ def predicates(name):
     return out
 
 
+def usable():
+    """Predicates the search can use: read by some rule's conditions, or named by a conflicts declaration."""
+    names, text = set(), ''
+    name = LIB
+    while name:
+        t = (RUNTIME / 'library' / f'{name}.dsl').read_text()
+        text += t
+        m = re.search(r'\(extends ([\w-]+)\)', t)
+        name = m.group(1) if m else None
+    for m in re.finditer(r'\(when (.*?)\)\s*\(then', text, re.S):
+        names |= set(re.findall(r'\((?:no \()?([\w-]+)', m.group(1))) | set(re.findall(r'\(all-others \S+ ([\w-]+)\)', m.group(1)))
+    for m in re.finditer(r'\(conflicts \(([\w-]+)[^)]*\) \(([\w-]+)', text):
+        names |= {m.group(1), m.group(2)}
+    return names
+
+
+def unusable(case):
+    """Items in the program that no rule reads and no constraint uses (Norman, 2026-09-30)."""
+    ok, out = usable(), []
+    for plural, kind in KINDS:
+        for x in case.get(plural) or []:
+            if x['atom'].split()[0][1:] not in ok:
+                out.append(f'{kind} {x["atom"]}')
+    st = case.get('statements') or {}
+    for j in st.get('judgment', []):
+        if j['atom'].split()[0][1:] not in ok:
+            out.append(f'judgment {j["atom"]}')
+    out += [f'reason (text) "{r.get("says")}"' for r in st.get('reason', [])]
+    out += [f'claim (text) "{c.get("says")}"' for c in st.get('claim', [])]
+    return out
+
+
 def check(case, evidence, preds):
     problems, ev = [], {e['id'] for e in evidence['evidence']}
     atoms = set()
@@ -125,7 +157,7 @@ def main():
             for g in c.get('gaps', []):
                 g['evidence'] = fev.get(g.get('function'), [])
             problems, unused = check(c, evidence[cid], preds)
-            checks[cid] = {'problems': problems, 'evidence not used or set aside': unused}
+            checks[cid] = {'problems': problems, 'evidence not used or set aside': unused, 'items nothing can use': unusable(c)}
             text = program(c, evidence[cid])
             (HERE / 'data' / 'programs' / f'{cid}.dsl').write_text(text)
             r = subprocess.run(['racket', str(RUNTIME / 'run.rkt')], input=text, capture_output=True, text=True, cwd=RUNTIME).stdout
@@ -156,6 +188,9 @@ def main():
         if c['problems'] or c['evidence not used or set aside']:
             print(cid, c['problems'][:3], 'unused:', c['evidence not used or set aside'])
     print('records with a problem:', sum(bool(c['problems']) for c in checks.values()), '; with unused evidence:', sum(bool(c['evidence not used or set aside']) for c in checks.values()))
+    from collections import Counter
+    un = Counter(x.split(' ', 1)[0] + ' ' + (x.split()[1].strip('(') if not x.split(' ', 1)[0] in ('reason', 'claim') else '(text)') for c in checks.values() for x in c['items nothing can use'])
+    print('items nothing can use:', sum(un.values()), dict(un.most_common()))
 
 
 if __name__ == '__main__':

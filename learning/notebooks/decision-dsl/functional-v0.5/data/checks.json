@@ -1,82 +1,289 @@
 {
  "3771": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-about person gift-use)",
+   "claim (text) \"the research team will collect all donations and send them to Save the Children (not sure which part of the charity)\""
+  ]
  },
  "4405": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-about person persuader-amount)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-about person sending-time)",
+   "state (worries-too-little person donate-a-little)",
+   "claim (text) \"donating to Save the Children is moral and helps children in need of clothing, food and shelter\"",
+   "claim (text) \"$0.50 is adequate\"",
+   "claim (text) \"the money would be sent to Save the Children the same day\""
+  ]
  },
  "4814": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-about person helping-children-abroad)",
+   "event (asks-about person charity-reputation)",
+   "event (asks-about person charity-rating)",
+   "event (asks-about person low-overhead)",
+   "event (names-amount person income-pledge-800)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-about person persuader-amount)",
+   "event (names-amount person income-pledge-1600)",
+   "event (names-amount person income-pledge-1800)",
+   "preference (puts-first person direct-food-aid)",
+   "preference (puts-first person direct-food-aid)",
+   "claim (text) \"as of Feb 2018 the charity was rated 97% transparent, 88% total\"",
+   "claim (text) \"Save the Children donations go straight to the needy\"",
+   "claim (text) \"16.00s was agreed (matches neither 1600 nor 1800; left unresolved)\""
+  ]
  },
  "5480": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "reason (text) \"is in need themselves\"",
+   "reason (text) \"has $0 to their name\"",
+   "reason (text) \"is trying to keep a roof over their head and not be homeless\"",
+   "claim (text) \"is disabled and has an EBT card (how they eat with no money)\""
+  ]
  },
  "8302": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-about person task-end)",
+   "event (asks-for-some persuader helping-children-abroad)"
+  ]
  },
  "10077": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-about person recipient)",
+   "event (names-amount person 25-a-month)",
+   "event (asks-about person gift-use)",
+   "event (asks-about person persuader-amount)",
+   "claim (text) \"the gift is for children (no charity named)\""
+  ]
  },
  "11831": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-for-some persuader helping-children-abroad)",
+   "reason (text) \"had forgotten the earlier agreement because it is too early where they are; the $0 was a slip\"",
+   "claim (text) \"donating to Save the Children is the right thing to do\"",
+   "claim (text) \"the person already agreed to donate $2\""
+  ]
  },
  "11933": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-about person helping-children-abroad)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "reason (text) \"feels awkward discussing the amount with a stranger (a reason for withholding the amount, not for the gift)\"",
+   "claim (text) \"Save the Children promotes children's rights, provides relief and supports children in developing countries\"",
+   "claim (text) \"every donation goes to a trustable fund\"",
+   "claim (text) \"knew children who died from hunger; this organization tries to prevent that\""
+  ]
  },
  "11953": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "reason (text) \"needs the money for gas\"",
+   "reason (text) \"needs the money\"",
+   "reason (text) \"the persuader does not give their own pay either\"",
+   "reason (text) \"suspects the persuader gains something if they donate\"",
+   "claim (text) \"2 dollars given to this charity can help buy a vaccine for two children\"",
+   "claim (text) \"2 dollars buys little gas and can save a life\""
+  ]
  },
  "12167": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-about person helping-children-abroad)",
+   "event (asks-about person amount)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (names-amount person million-theoretical-dollars)",
+   "belief (takes-task-as person theoretical-donation)",
+   "preference (puts-first person finishing-task)",
+   "preference (puts-first person finishing-task)",
+   "reason (text) \"to be safe\""
+  ]
  },
  "14596": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "preference (puts-first person giving-locally)",
+   "preference (puts-first person finishing-task)",
+   "preference (considers person donate-a-little)",
+   "preference (considers person donate-all)",
+   "reason (text) \"would rather keep the money they make\"",
+   "reason (text) \"it is hard to earn money on mTurk and they do not want to give any of it away\"",
+   "reason (text) \"needs every penny made on mTurk\"",
+   "reason (text) \"having spent 20 minutes, earning less than 2 dollars would be a waste\"",
+   "reason (text) \"no one working on mTurk should be expected to give away hard-earned pennies\"",
+   "reason (text) \"the charity should find people with money to burn\"",
+   "reason (text) \"no reason to believe the donation will really go to the charity\"",
+   "claim (text) \"the research team will collect all donations and send them to Save the Children\"",
+   "claim (text) \"the donation will really go to the charity\""
+  ]
  },
  "14769": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-about person persuader)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-about person helping-children-abroad)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-about person means-of-payment)",
+   "preference (pays-by person website)",
+   "claim (text) \"Save the Children is a truly worthy cause supporting children's rights to healthcare and education (with its website)\""
+  ]
  },
  "14830": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (life-event person income-loss)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-about person match)",
+   "preference (considers person donate-a-little)",
+   "habit (seldom-gives person charity)",
+   "reason (text) \"the persuader says the payment is 30 cents and promises to match ('well then')\"",
+   "claim (text) \"86% of donations go to programs, 14% to management and fundraising\"",
+   "claim (text) \"the payment for this HIT is 30 cents and the gift cannot exceed it\""
+  ]
  },
  "15308": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "reason (text) \"to save a family\"",
+   "claim (text) \"Save the Children helps children in developing countries get basic needs met\"",
+   "claim (text) \"77 cents a day can shelter a family\"",
+   "claim (text) \"their gift can save a family but helps only a little\"",
+   "claim (text) \"thanks the person for donating .40 with the persuader\""
+  ]
  },
  "16955": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-about person share-to-children)",
+   "event (asks-about person paid-staff)",
+   "event (asks-about person use-of-funds)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "reason (text) \"gives it for the children, feeling it is in safe hands of people willing and able to help them\"",
+   "claim (text) \"donates to a children's charity in the United States already\"",
+   "claim (text) \"Save the Children is a global non-profit charity\"",
+   "claim (text) \"this charity has US-specific programs to donate to\"",
+   "claim (text) \"about 86.5% goes to the children, the rest to staff and infrastructure\"",
+   "claim (text) \"non-profits can have paid employees; large charities need them\"",
+   "claim (text) \"the charity also helps children in disasters and conflicts, protects from abuse, gives healthcare\"",
+   "claim (text) \"the US has had natural disasters in the past few years\""
+  ]
  },
  "17913": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-about person recipient-quality)",
+   "event (asks-about person share-to-children)",
+   "event (asks-about person administration-cost)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-about person website)",
+   "claim (text) \"the persuader knows an organization that helps sick children and also children without food, home or schooling\"",
+   "claim (text) \"the organization helps many children around the world and works with UNICEF\"",
+   "claim (text) \"about 95 cents of every dollar is spent on children\"",
+   "claim (text) \"every dollar counts in helping children in need\""
+  ]
  },
  "18083": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (life-event person new-work)",
+   "event (asks-about person task-donation-terms)",
+   "event (asks-about person persuader-amount)",
+   "reason (text) \"it is a very small amount and the persuader is happy to help this way\"",
+   "claim (text) \"the persuader's task mentions a Save the Children donation\"",
+   "claim (text) \"the person's task says any amount from $0 to $2 can be chosen\"",
+   "claim (text) \"the persuader's task says the extra earnings can be donated to the children\""
+  ]
  },
  "18311": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-about person use-of-funds)",
+   "event (asks-about person recipient-work)",
+   "event (asks-about person recipient-work)",
+   "event (asks-about person charity-age)",
+   "event (asks-about person recipient-work)",
+   "event (asks-about person use-of-funds)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "reason (text) \"already gives to children's organizations regularly and wants to research this one before adding another\"",
+   "reason (text) \"needs more information first, though appreciating what the persuader is trying to do\"",
+   "reason (text) \"will research the charity further\"",
+   "claim (text) \"already donates to CHOC on a regular basis\"",
+   "claim (text) \"already donates to other children's organizations\"",
+   "claim (text) \"donates to a lot of children's organizations\"",
+   "claim (text) \"the money goes to a charity, Save the Children\"",
+   "claim (text) \"the gift helps children who are poor, orphaned or disabled get on their feet\"",
+   "claim (text) \"the gift makes a tangible impact for the world\"",
+   "claim (text) \"the charity has been around over a decade\"",
+   "claim (text) \"1,000 children were killed or injured in two months of 2018\"",
+   "claim (text) \"any amount from $0 to the whole $2 can be chosen\"",
+   "claim (text) \"small donations help a lot of children and their families\""
+  ]
  },
  "18704": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (stopped-giving person helping-children-abroad)",
+   "event (life-event person new-baby)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "event (asks-for-some persuader helping-children-abroad)",
+   "state (rapport-with person persuader)",
+   "claim (text) \"Save the Children is a wonderful charity helping children all over the world, including in America\"",
+   "claim (text) \"the gift comes right out of the pay from this task\"",
+   "claim (text) \"at the end of the task the amount can be entered\""
+  ]
  },
  "19552": {
   "problems": [],
-  "evidence not used or set aside": []
+  "evidence not used or set aside": [],
+  "items nothing can use": [
+   "event (asks-about person helping-children)",
+   "event (asks-about person persuader-giving)"
+  ]
  }
 }

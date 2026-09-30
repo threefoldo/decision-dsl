@@ -72,9 +72,15 @@ report:
    it. A reading that the words leave open is marked `hypothesis`, and the other reading is named.
 4. **Each sentence stands on its own.** A sentence is a fact about the decision's options only if it is about this
    choice. Do not join two sentences into one fact unless the words join them.
-5. **Facts and preferences are recorded whether or not any rule reads them.** How the person would pay, what they
-   asked about, what they are considering: these are facts about the person. A rule that reads them may come
-   later.
+5. **Everything in the program is usable by the search, and everything the search can use is extracted** (Norman,
+   2026-09-30: "Anything in the program should contribute to the reasoning/searching. May not be used by all chains, but should be useful to some rules. In other words, anything contribute to reasoning/searching should be extracted, anything in the program should be usable by chains.").
+   - Every item of the program (fact of any kind, statement, because-link) must be readable by some rule, or constrain
+     some chain: a choice binds, a judgment or claim rules out chains that contradict it, a reason is a point a chain
+     must pass through. It need not be used by every chain.
+   - Words that can bear on the reasoning are extracted even when no chain uses them in this case.
+   - Words that no rule and no constraint can use stay in the evidence (set aside with the reason), not in the program.
+     If they matter to the decision, the lack is a gap (a missing predicate or rule), for library maintenance.
+   - This replaces the earlier rule "record facts whether or not a rule reads them".
 6. **Universal knowledge is layered; case knowledge has categories** (functional-v0.2). Rules, domain knowledge and
    the scenario's options and world facts are universal at their level (global, domain, scenario): none is unique to
    one person or one time. Case knowledge is split into event (fixed), state, belief, preference (including wants

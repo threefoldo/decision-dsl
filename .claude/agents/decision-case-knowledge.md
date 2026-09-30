@@ -16,8 +16,10 @@ Rules:
   recipient, not copied onto each option. If the vocabulary forces a copy, record the copy and say so.
 - Each fact cites the one evidence item whose exact words state it; the runtime takes the fact's turn from it.
   Record every position where it was said, including those later reversed.
-- **Record every event the words state,** whether or not a rule reads it: what the person did, stopped, started or
-  went through, and what others did. A predicate gap is only for what no predicate can state at all.
+- **Everything written must be usable by the search; everything usable must be written** (Norman, 2026-09-30). Write
+  an item only if some rule reads its predicate or a constraint uses it. Extract every event, state, belief,
+  preference, habit, bias or statement in the words that a rule or constraint can use. Words that bear on the decision
+  but that nothing can use are set aside with a gap, not written as items.
 - **Record the causes the person gives** ("because", "since", "so") as `"because": ["(atom)", ...]` on the item they
   explain; each cause is an item of its own.
 - **Every evidence item is used or set aside:** cited by an item, a statement or a gap, or listed in `"set_aside"`

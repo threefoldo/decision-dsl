@@ -209,3 +209,19 @@ Updated now:
   - 18083;
   - how to record a withdrawn judgment;
   - an alternative reading of a different kind.
+
+## 2026-09-30 · everything in the program is usable by the search
+
+Norman: "Anything in the program should contribute to the reasoning/searching. May not be used by all chains, but
+should be useful to some rules. In other words, anything contribute to reasoning/searching should be extracted,
+anything in the program should be usable by chains."
+
+This replaces "record facts whether or not a rule reads them". Every item must be readable by some rule, or used by a
+constraint:
+- a choice binds the chains;
+- a judgment or claim rules out chains that contradict it;
+- a reason is a point a chain must pass through.
+
+Words nothing can use stay in the evidence with a gap. The build now lists, for each program, the items nothing can
+use. `reason` and `claim` as free text (added earlier the same day) fail this rule.
+
