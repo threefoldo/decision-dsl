@@ -23,5 +23,11 @@ Rules:
 - Do not change evidence or functions. If a function is wrong or missing, record a gap and report it.
 - Use only objects the library or scenario declares, or say in "notes" which new object you needed and why.
 
+Output (functional-v0.5): one JSON line per decision, with one list per kind, never a single "facts" list:
+`{"id": "...", "events": [...], "states": [...], "beliefs": [...], "preferences": [...], "habits": [...], "biases": [...],
+"statements": {"choice": [{"option": "...", "evidence": "E9"}], "approval": [{"atom": "(approves ...)", "evidence": "E4"}]},
+"gaps": [...], "carried": [...], "notes": "..."}`. Each item is `{"atom": "(pred ...)", "function": "F2", "evidence":
+"E6", "hypothesis": null, "alternative": null}`; the list it is in is its kind, and must be its predicate's category.
+
 Reply with "done N" and a list of conflicts or ambiguities (two readings, two categories, a function you disagree
 with, an object the library lacks); the manager decides them.

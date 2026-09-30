@@ -11,7 +11,7 @@ description: >-
 # Facts, preferences, statements and gaps (pipeline steps 4–5)
 
 Part of `decision-pipeline`. Inputs: the record's `evidence` and `functions`, and the shared library
-(`lib/representation/functional-v0.1/library/`). Output: the record's `facts`, `targets` and `gaps`, and the program.
+(`lib/representation/functional-v0.1/library/`). Output: the record's case knowledge by kind (`events`, `states`, `beliefs`, `preferences`, `habits`, `biases`), its `statements` (`choice`, `approval`) and `gaps`, and the program.
 
 ## Categories (functional-v0.2)
 
@@ -121,25 +121,26 @@ contradicts the latest statement fails (see `decision-trace-compare`).
 
 ## Step 5: the program
 
-The program has:
-- the decision's fixed options, with their properties;
-- the world facts the task supplies;
-- the facts from step 4;
-- the statements, each with its turn.
+The program (functional-v0.5) has:
+- the options and world facts, which usually come from the scenario library it `uses`;
+- the case knowledge from step 4, **one section per kind**, each item written as its kind;
+- the statements: each `choice` and `approval`, with its turn.
 
-It uses the shared library, and it contains no rules, no order and no steps.
+It contains no rules, no order and no steps. The runtime rejects an item written as the wrong kind, so an operation
+can act on one kind: keep every event fixed, or change a preference.
 
 ```racket
 (decision offer-17
-  (uses general-v3)
-  (asks "Does the candidate accept the offer, negotiate, or decline?")
-  (options (accept (costs relocation)) (negotiate (costs time)) (decline (costs nothing)))
-  (facts
-    (fact (needed-for savings essentials) (words "I need that money for rent.") (evidence E6))
-    (fact (believes-effective person accept) (words "They really invest in people there.") (evidence E3)
-          (hypothesis "praise of the company in general, not a reason to join")))
-  (targets (target decline (words "I'm going to pass.") (evidence E11) (turn 14)))
-  (answer-with most-specific-chain))
+  (uses job-offers-v1)
+  (events
+    (event (asks-for recruiter negotiate) (words "Would you like to discuss the salary?") (evidence E4) (turn 4)))
+  (states
+    (state (needed-for savings essentials) (words "I need that money for rent.") (evidence E6) (turn 6)))
+  (beliefs
+    (belief (believes-effective person accept) (words "They really invest in people there.") (evidence E3) (turn 3)
+            (hypothesis "praise of the company in general, not a reason to join")))
+  (statements
+    (choice decline (words "I'm going to pass.") (evidence E11) (turn 14))))
 ```
 
 When code assembles the program from the record, step 5 is mechanical.

@@ -15,7 +15,7 @@ Part of `decision-pipeline`.
 ## Step 6: search (runtime)
 
 ```sh
-racket lib/representation/functional-v0.2/run.rkt < program.dsl
+racket lib/representation/functional-v0.5/run.rkt < program.dsl
 ```
 
 The output JSON has:

@@ -11,7 +11,7 @@ description: >-
 # Decision pipeline: evidence → function → facts → chains
 
 Design records: `design/process-v0.1/DISCUSSION.md` §5 (the pipeline) and `design/functional-v0.1/NOTE.md` (the
-representation: condition–action rules that chain). Runtime: `lib/representation/functional-v0.4/` (earlier versions stay as their pilots used them).
+representation: condition–action rules that chain). Runtime: `lib/representation/functional-v0.5/` (earlier versions stay as their pilots used them).
 
 ## The boundary
 
@@ -33,7 +33,7 @@ or makes a choice. A chain ends in a choice. The chains are the process; a progr
 | 3. Write the functional specification | Claude, **without the library** | `decision-functional-spec` |
 | 4. State the situation as facts and preferences; record statements of the choice and gaps | Claude | `decision-computational-interpretation` |
 | 5. Assemble the program | Claude or code | `decision-computational-interpretation` |
-| 6. Search for chains | runtime | `racket lib/representation/functional-v0.4/run.rkt` |
+| 6. Search for chains | runtime | `racket lib/representation/functional-v0.5/run.rkt` |
 | 7. Trace each chain back to the evidence | Claude or code | `decision-trace-compare` |
 
 Do the steps in order, and write each step's output before starting the next. **Step 3 must be written by someone
@@ -97,15 +97,18 @@ report:
   "unknown":   ["cross-case"],
   "functions": [{"id": "F2", "name": "money needed for rent", "does": "…", "favours": "decline",
                  "evidence": ["E6"], "status": "supported"}],
-  "facts":     [{"atom": "(needed-for savings essentials)", "function": "F2", "evidence": "E6", "hypothesis": null}],
-  "targets":   [{"option": "decline", "evidence": "E9"}],
+  "states":    [{"atom": "(needed-for savings essentials)", "function": "F2", "evidence": "E6", "hypothesis": null}],
+  "events": [], "beliefs": [], "preferences": [], "habits": [], "biases": [],
+  "statements": {"choice": [{"option": "decline", "evidence": "E9"}], "approval": []},
   "gaps":      [{"function": "F3", "kind": "predicate", "note": "no predicate says …"}],
   "notes": "…"
 }
 ```
 
-`targets` holds the statements of the choice. The program is assembled from `facts` and `targets`, together with
-the decision's fixed options and world facts, which the task defines. Step 7 adds the chains.
+Case knowledge is one list per kind (functional-v0.5), never a single list of "facts" with a category label.
+`statements.choice` holds the statements of the choice. The program is assembled from these lists and the
+statements, with one section per kind, together with the options and world facts the scenario library defines.
+Step 7 adds the chains.
 
 ## Reference implementations
 
