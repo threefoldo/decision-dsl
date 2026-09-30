@@ -28,7 +28,8 @@ def md(text):
 
 
 def table(headers, rows):
-    clean = lambda v: '—' if v is None or v == '' or v == [] else str(v).replace('|', '&#124;').replace('\n', '<br>')
+    # '$' is escaped: Jupyter reads text between two '$' as a formula ("$2 task payment ... $2")
+    clean = lambda v: '—' if v is None or v == '' or v == [] else str(v).replace('|', '&#124;').replace('$', '&#36;').replace('\n', '<br>')
     md('\n'.join(['| ' + ' | '.join(headers) + ' |', '|' + '---|' * len(headers)] +
                  ['| ' + ' | '.join(clean(v) for v in r) + ' |' for r in rows]))
 
