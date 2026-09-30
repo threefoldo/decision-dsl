@@ -13,7 +13,7 @@ import subprocess
 from pathlib import Path
 
 from IPython import get_ipython
-from IPython.display import Markdown, display
+from IPython.display import HTML, Markdown, display
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
@@ -100,13 +100,28 @@ def _lines(folder):
 
 
 def conversation(cid):
-    """One row per turn: the persuader's words in one column, the persuadee's in the other."""
-    rows = []
+    """Compact: one row per exchange (a persuader turn and the reply after it), small type, the persuader in grey."""
+    import html
+    turns = []
     for l in _lines('inputs')[cid]['conversation'].split('\n'):
         m = re.match(r'(\d+) (persuader|persuadee): (.*)', l)
         if m:
-            rows.append([m.group(1), m.group(3) if m.group(2) == 'persuader' else '&nbsp;', f'**{m.group(3)}**' if m.group(2) == 'persuadee' else '&nbsp;'])
-    table(['turn', 'persuader', 'persuadee (decides)'], rows)
+            turns.append((int(m.group(1)), m.group(2), html.escape(m.group(3))))
+    rows, i = [], 0
+    while i < len(turns):
+        n, who, text = turns[i]
+        if who == 'persuader' and i + 1 < len(turns) and turns[i + 1][1] == 'persuadee':
+            rows.append((f'{n}–{turns[i + 1][0]}', text, turns[i + 1][2]))
+            i += 2
+        else:
+            rows.append((str(n), text if who == 'persuader' else '', text if who == 'persuadee' else ''))
+            i += 1
+    cell = 'padding:1px 6px;vertical-align:top;border-bottom:1px solid #eee;text-align:left'
+    body = ''.join(f'<tr><td style="{cell};color:#999;white-space:nowrap">{t}</td><td style="{cell};color:#888">{a}</td>'
+                   f'<td style="{cell}">{b}</td></tr>' for t, a, b in rows)
+    display(HTML(f'<table style="font-size:12px;line-height:1.3;border-collapse:collapse;width:100%">'
+                 f'<tr><th style="{cell}">turns</th><th style="{cell};width:45%">persuader</th><th style="{cell}">persuadee (decides)</th></tr>'
+                 f'{body}</table>'))
 
 
 def step(cid, name):
