@@ -1,6 +1,11 @@
 #lang racket/base
 ;; functional-v0.5: rules with conditions and actions, and a search that chains them.
-;; New in v0.5: a program writes case knowledge by kind — (events (event ...)) (states (state ...)) (beliefs (belief ...))
+;; Statements (2026-09-30): statements of four kinds, choice (with who made it), reason, judgment and claim (see parse-program).
+;; Because-links (Norman, 2026-09-30, on 18704: "At least one event missing in the program: 'cancelled the monthly
+;;   donation', 'because having a baby'"): an item may carry (because ATOM ...), the causes the person gives for it in
+;;   their own words ("I cancelled it ... since I just had a baby"). Each cause must itself be an item of the program.
+;;   No rule reads a because-link yet; the output lists them (`reasons`) and each chain's facts show them.
+;; Kinds (2026-09-30): a program writes case knowledge by kind — (events (event ...)) (states (state ...)) (beliefs (belief ...))
 ;;   (preferences (preference ...)) (habits (habit ...)) (biases (bias ...)) — and statements as (choice ...) and
 ;;   (approval ...). World facts particular to a decision go in (world ATOM ...). See parse-program.
 ;; New in v0.4 (Norman, 2026-09-29: no "reason for / reason against"; the search finds logical chains, competing
@@ -35,7 +40,8 @@
 ;;           each item's kind is its predicate's category; (KIND (not (PRED ...)) ...) states it false. An item with
 ;;           (hypothesis "the other reading") is an assumption: the search runs with and without it, and every chain
 ;;           says which hypotheses it assumes. An event happened, so it takes (alternative (PRED ...)) instead.
-;;     (statements (choice OPTION (words "...") (evidence ID) (turn N)) (approval (PRED ...) (words "...") ...) ...)
+;;           (because (PRED ...) ...) names the causes the person gives for the item; each is an item too.
+;;     (statements (choice OPTION [(by WHO)] ...) (reason (for E) (says "...") ...) (judgment (PRED ...) ...) (claim (says "...") ...))
 ;;           never visible to rules. OPTION may be (one-of O1 O2 ...), for "I will donate" with no amount. A chain
 ;;           whose choice contradicts the binding choice (the latest by turn) fails (Norman, 2026-09-28).
 ;;     (answer-with most-specific-chain))            ; or all-chains
@@ -239,6 +245,7 @@
       (check-atom a preds "world")
       (unless (eq? (cdr (hash-ref preds (car a))) 'world) (fail "(world ...) holds world facts only: ~s" a))
       (base a #t #f "world" #f #f 0)))
+  (define because-of (make-hash))   ; item atom -> the causes the person gives for it
   (define (item kind f)
     (unless (and (pair? f) (eq? (car f) kind) (pair? (cdr f))) (fail "~a: expected (~a (PRED ARG ...) (words ...) (evidence ...) (turn N)): ~s" kind kind f))
     (define-values (atom truth) (if (and (pair? (cadr f)) (eq? (car (cadr f)) 'not)) (values (cadr (cadr f)) #f) (values (cadr f) #t)))
@@ -262,29 +269,59 @@
       (fail "event ~s: an event happened and cannot be a hypothesis; if its reading is uncertain, give the other reading as (alternative (PRED ...))" atom))
     (define turn (clause-value f 'turn))
     (when (and turn (not (exact-nonnegative-integer? turn))) (fail "~a ~s: (turn N) must be a number" kind atom))
+    (define because (let ([c (clause f 'because)]) (if c (cdr c) '())))
+    (for ([a because]) (check-atom a preds (format "~a ~s: because" kind atom)))
+    (when (pair? because) (hash-set! because-of atom (append (hash-ref because-of atom '()) because)))
     (base atom truth words (clause-value f 'evidence) hyp alt (or turn 0)))
   (define facts
     (append world
             (for*/list ([ks KIND-SECTIONS] [sec (clauses form (car ks))] [f (cdr sec)]) (item (cdr ks) f))))
-  ;; statements: (choice OPTION ...) is the person's committed declaration of what they do; (approval (PRED ...) ...)
-  ;; judges this option or recipient. Both constrain chains; neither is ever read by a rule.
+  ;; statements (Norman, 2026-09-30: "both are statements, not rules ... suspection is also a kind of statement,
+  ;; that's the reason not to donate"): a participant's own declaration about this decision, taken as said. Four kinds:
+  ;;   (choice OPTION [(by WHO)] ...)       what WHO (default person) will do. Only the person's choices bind the chains.
+  ;;   (reason (for EVIDENCE) (says "...") ...)  a ground the speaker gives for the choice stated at EVIDENCE.
+  ;;   (judgment (PRED ...) ...)            of this recipient or gift; PRED is a statement predicate. A chain resting
+  ;;                                         on an atom that conflicts with it fails (library `conflicts`).
+  ;;   (claim (says "...") [(by WHO)] ...)  a statement of fact the decision rests on, as said.
+  ;; No rule reads a statement, and no rule derives one.
   (define stmts (append* (map cdr (clauses form 'statements))))
-  (for ([s stmts]) (unless (and (pair? s) (memq (car s) '(choice approval)) (pair? (cdr s))) (fail "a statement is (choice OPTION ...) or (approval (PRED ...) ...): ~s" s)))
-  (define targets
+  (for ([s stmts])
+    (unless (and (pair? s) (memq (car s) '(choice reason judgment claim)) (pair? (cdr s)))
+      (fail "a statement is (choice OPTION ...), (reason (for E) (says ...) ...), (judgment (PRED ...) ...) or (claim (says ...) ...)~a: ~s"
+            (if (and (pair? s) (eq? (car s) 'approval)) "; an approval is now written (judgment ...)" "") s)))
+  (define (said s) (hasheq 'words (or (clause-value s 'words) "") 'evidence (format "~a" (or (clause-value s 'evidence) ""))
+                           'turn (let ([t (clause-value s 'turn)]) (if (exact-nonnegative-integer? t) t 'null))
+                           'by (format "~a" (or (clause-value s 'by) 'person))))
+  (define choices
     (for/list ([t (filter (lambda (s) (eq? (car s) 'choice)) stmts)] [i (in-naturals)])
       (define named (if (and (pair? (cadr t)) (eq? (car (cadr t)) 'one-of)) (cdr (cadr t)) (list (cadr t))))
       (for ([o named]) (unless (memq o (map car options)) (fail "a choice must name options: ~s" t)))
       (define turn (clause-value t 'turn))
       (when (and turn (not (exact-nonnegative-integer? turn))) (fail "choice (turn N) must be a number: ~s" t))
-      (hasheq 'option (string-join (map symbol->string named) " or ") 'options (map symbol->string named)
-              'words (or (clause-value t 'words) "") 'evidence (format "~a" (or (clause-value t 'evidence) ""))
-              'turn (or turn 'null) 'order i)))
-  (define approvals
-    (for/list ([s (filter (lambda (s) (eq? (car s) 'approval)) stmts)])
-      (check-atom (cadr s) preds "approval")
-      (unless (eq? (cdr (hash-ref preds (car (cadr s)))) 'statement) (fail "approval ~s: ~a is not declared a statement" s (car (cadr s))))
-      (hasheq 'atom (cadr s) 'words (or (clause-value s 'words) "") 'evidence (format "~a" (or (clause-value s 'evidence) "")))))
-  (values options option-facts facts targets approvals))
+      (hash-set* (said t) 'option (string-join (map symbol->string named) " or ") 'options (map symbol->string named) 'order i)))
+  (define targets (filter (lambda (c) (equal? (hash-ref c 'by) "person")) choices))
+  (define approvals   ; judgments: they constrain what a chain may rest on
+    (for/list ([s (filter (lambda (s) (eq? (car s) 'judgment)) stmts)])
+      (check-atom (cadr s) preds "judgment")
+      (unless (eq? (cdr (hash-ref preds (car (cadr s)))) 'statement) (fail "judgment ~s: ~a is not declared a statement" s (car (cadr s))))
+      (hash-set (said s) 'atom (cadr s))))
+  (define reasons
+    (for/list ([s (filter (lambda (s) (eq? (car s) 'reason)) stmts)])
+      (define for-e (clause-value s 'for))
+      (unless (and for-e (for/or ([c choices]) (equal? (hash-ref c 'evidence) (format "~a" for-e))))
+        (fail "reason ~s: (for E) must name the evidence of a choice in the statements" s))
+      (unless (string? (clause-value s 'says)) (fail "reason ~s needs (says \"...\")" s))
+      (hash-set* (said s) 'for (format "~a" for-e) 'says (clause-value s 'says))))
+  (define claims
+    (for/list ([s (filter (lambda (s) (eq? (car s) 'claim)) stmts)])
+      (unless (string? (clause-value s 'says)) (fail "claim ~s needs (says \"...\")" s))
+      (hash-set (said s) 'says (clause-value s 'says))))
+  (define said-statements (hasheq 'choices choices 'reasons reasons 'claims claims))
+  ;; a cause must be recorded as an item of its own, so that it has words, a turn and a kind
+  (for* ([(a bs) because-of] [b bs])
+    (unless (for/or ([f facts]) (equal? (base-atom f) b))
+      (fail "~s (because ~s): the cause must also be an item of the program, with its own words" a b)))
+  (values options option-facts facts targets approvals because-of said-statements))
 
 ;; ------------------------------------------------------------------------------------------------ matching
 
@@ -361,6 +398,7 @@
 ;; derived atom's is the latest turn of any base fact under any of its derivations. #f when the atom does not hold.
 (define current-turns (make-parameter (hash)))
 (define current-cats (make-parameter (hash)))
+(define current-because (make-parameter (hash)))
 (define (turn-of atom true-facts)
   (let loop ([a atom] [seen '()])
     (define v (hash-ref true-facts a #f))
@@ -465,6 +503,7 @@
             (define f (hash-ref by-atom a #f))
             (hasheq 'fact (atom->string a) 'kind (symbol->string (cdr (hash-ref preds (car a)))) 'turn (if f (base-turn f) 'null)
                     'category (let ([c (hash-ref (current-cats) (car a) #f)]) (if c (symbol->string c) 'null))
+                    'because (map atom->string (hash-ref (current-because) a '()))
                     'words (if f (or (base-words f) "") "") 'evidence (if (and f (base-evidence f)) (format "~a" (base-evidence f)) "")))
    'person_facts (length (remove-duplicates person-used))))
 
@@ -473,8 +512,9 @@
 (define (run-program form dir)
   (unless (and (pair? form) (eq? (car form) 'decision) (symbol? (cadr form))) (fail "expected (decision NAME ...)"))
   (define L (load-library (or (clause-value form 'uses) (fail "program has no (uses LIBRARY)")) dir))
-  (define-values (options option-facts facts targets approvals) (parse-program form L))
+  (define-values (options option-facts facts targets approvals because-of said-statements) (parse-program form L))
   (current-cats (lib-cats L))
+  (current-because because-of)
   (define option-names (map car options))
   (define preds (lib-preds L))
   (define hyps (filter base-hypothesis facts))
@@ -605,7 +645,7 @@
                             ;; v0.4: facts the chain uses that cite the very words of a statement of the choice
                             'from_a_statement
                             (for/list ([f (hash-ref c 'facts)] #:when (and (not (equal? (hash-ref f 'evidence) ""))
-                                                                           (for/or ([t targets]) (equal? (hash-ref t 'evidence) (hash-ref f 'evidence)))))
+                                                                           (for/or ([t (append targets (hash-ref said-statements 'reasons))]) (equal? (hash-ref t 'evidence) (hash-ref f 'evidence)))))
                               (hash-ref f 'fact))
                             'status (cond [(pair? (hash-ref c 'conflicts)) "conflicts with an approval"]
                                            [(agrees? c) "consistent"]
@@ -649,6 +689,17 @@
           'blocked_rules blocked-rules
           'prediction (hash-set answer 'policy (symbol->string policy))
           'approvals (for/list ([ap approvals]) (hash-set ap 'atom (atom->string (hash-ref ap 'atom))))
+          ;; every statement as said; the reasons the person gave for the binding choice
+          'statements (hash-set said-statements 'judgments (for/list ([ap approvals]) (hash-set ap 'atom (atom->string (hash-ref ap 'atom)))))
+          'stated_reasons (if binding
+                              (for/list ([r (hash-ref said-statements 'reasons)]
+                                         #:when (for/or ([c targets]) (and (equal? (hash-ref c 'evidence) (hash-ref r 'for))
+                                                                           (for/or ([o (hash-ref c 'options)]) (member o (hash-ref binding 'options))))))
+                                r)
+                              '())
+          'reasons (for/list ([(a bs) because-of])
+                     (define f (for/first ([f facts] #:when (equal? (base-atom f) a)) f))
+                     (hasheq 'fact (atom->string a) 'because (map atom->string bs) 'words (or (base-words f) "") 'turn (base-turn f)))
           'binding_statement (if binding (hash-remove (hash-remove binding 'order) 'options) 'null)
           'consistent_chains (length live)
           'targets (for/list ([t targets])

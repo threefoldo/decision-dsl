@@ -1,6 +1,7 @@
-;; general-v11 (functional-v0.4) · 2026-09-29 · global layer · released under standing instruction; review pending
-;; general-v10 without the reason-for / reason-against / weighing layer (Norman, 2026-09-29). Predicates are general-v9's;
-;; the derived ones are wants-served, will-not-take, kept, and v9's limits.
+;; general-v11 · functional-v0.5 · global layer (updated in place, 2026-09-30)
+;; Rules: no reason-for / reason-against layer; content-bearing conclusions (wants-served, will-not-take, ...).
+;; Case vocabulary as of 2026-09-30: events stopped-giving and life-event; all feelings are states (moved-by-need,
+;; feels-duty, worries-too-little); judgments approves and doubts are statements. See design/functional-v0.5/DESIGN.md.
 (library general-v11
   (constants essentials nothing)
 
@@ -28,13 +29,13 @@
   (predicate committed-elsewhere 2 person (category state) (says "?1 has already committed part of ?2 to other uses"))
   ;; v4: facts and preferences no rule reads yet
   (predicate considers 2 person (category preference) (says "?1 is considering option ?2, not yet committed to it"))
-  (predicate worries-too-little 2 person (category preference) (says "?1 worries that option ?2 is not enough"))
+  (predicate worries-too-little 2 person (category state) (says "?1 worries that option ?2 is not enough"))
   (predicate interested-in 2 person (category preference) (says "?1 is interested in taking some option serving goal ?2"))
   (predicate asks-about 2 person (category event) (says "?1 asks about ?2 before deciding"))
   (predicate pays-by 2 person (category preference) (says "?1 would pay by means ?2"))
   ;; v5
   (predicate gave-example 2 person (category event) (says "?1, someone other than the decision-maker, has given to kind of goal ?2"))
-  (predicate moved-by-need 2 person (category preference) (says "?1 is moved by the need behind kind of goal ?2"))
+  (predicate moved-by-need 2 person (category state) (says "?1 is moved by the need behind kind of goal ?2"))
   (predicate requires 2 person (category preference) (says "?1 takes an option only if what it serves has property ?2"))
   (predicate has-property 2 world (says "goal ?1 has property ?2"))
   (predicate rejects 2 person (category preference) (says "?1 rejects what ?2 offered: a claim, a reason, a source, or the request"))
@@ -42,6 +43,9 @@
   (predicate takes-task-as 2 person (category belief) (says "?1 takes the task to be ?2, not the decision posed"))
   (predicate names-amount 2 person (category event) (says "?1 names amount ?2, which none of the options is"))
   (predicate approves 2 statement (says "?1 approves of ?2: a statement, which constrains chains and is never read by a rule"))
+  ;; v13: a doubt about this recipient or gift is a judgment, a statement (Norman, 2026-09-30)
+  (predicate doubts 2 statement (says "?1 doubts that ?2 (this recipient, goal or gift) does what it is for: a judgment, never read by a rule"))
+  (conflicts (doubts person ?x) (believes-effective person ?x))
   ;; v8: what contradicts an approval. A chain that rests on it fails.
   (conflicts (approves person ?x) (doubts-effect person ?x))
   (conflicts (approves person ?x) (rejects person ?x))
@@ -49,11 +53,14 @@
   ;; the organisations that serve it is consistent (functional-v0.2 pilot 01, 10991).
   ;; v7
   (predicate means-limited 2 person (category state) (says "?1 has limited means in ?2: not all of it is free, though a little may be"))
-  (predicate feels-duty 2 person (category preference) (says "?1 feels a duty to help toward kind of goal ?2"))
+  (predicate feels-duty 2 person (category state) (says "?1 feels a duty to help toward kind of goal ?2"))
   (predicate seldom-gives 2 person (category habit) (says "?1 seldom gives toward kind of goal ?2"))
   (predicate rapport-with 2 person (category state) (says "?1 has friendly rapport with ?2"))
   (predicate distrusts 2 person (category belief) (says "?1 distrusts recipients of kind ?2 (for example non-profits in general)"))
   (predicate holds-choice 1 person (category habit) (says "?1 holds to a choice already stated when asked again"))
+  ;; v12
+  (predicate stopped-giving 2 person (category event) (says "?1 stopped a regular gift toward kind of goal ?2"))
+  (predicate life-event 2 person (category event) (says "?1 went through ?2, a change in their life (for example new-baby, job-loss, move)"))
 
   ;; the options and general knowledge (closed world)
   (predicate costs 2 world (says "option ?1 costs ?2"))

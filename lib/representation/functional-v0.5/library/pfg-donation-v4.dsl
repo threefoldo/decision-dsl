@@ -1,4 +1,4 @@
-;; pfg-donation-v4 · scenario layer (functional-v0.4); as pfg-donation-v2, extending giving-v4 · 2026-09-29
+;; pfg-donation-v4 · functional-v0.5 · scenario layer, extending giving-v4 · 2026-09-30
 ;; Universal within one scenario: the PersuasionForGood task, where a persuadee may give part of a $2 task payment to
 ;; Save the Children. It is shared by every person in the scenario, and holds for no other.
 (library pfg-donation-v4

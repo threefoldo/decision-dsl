@@ -1,4 +1,4 @@
-;; giving-v4 · domain layer (functional-v0.4); as giving-v2, extending general-v11 · 2026-09-29
+;; giving-v4 · functional-v0.5 · domain layer, extending general-v11 · 2026-09-30
 ;; Universal within the domain of giving: not about one person or one time, and not true of every domain.
 (library giving-v4
   (extends general-v11)

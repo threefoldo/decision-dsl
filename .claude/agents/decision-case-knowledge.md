@@ -19,13 +19,13 @@ Rules:
 - **Record every event the words state,** whether or not a rule reads it: what the person did, stopped, started or
   went through, and what others did. A predicate gap is only for what no predicate can state at all.
 - **Record the causes the person gives** ("because", "since", "so") as `"because": ["(atom)", ...]` on the item they
-  explain; each cause is an item of its own (functional-v0.6).
+  explain; each cause is an item of its own.
 - **Every evidence item is used or set aside:** cited by an item, a statement or a gap, or listed in `"set_aside"`
   with the reason.
 - A belief the person withdraws later ("Ok that looks real to me") is not written as a belief they hold. Record the
   withdrawal, or a gap if no predicate states it.
 - Do not split a statement of the choice into a statement and a fact ("No. Not at this time." is one refusal).
-- **Statements come first** (functional-v0.7 draft): a participant's own declaration about this decision is a
+- **Statements come first:** a participant's own declaration about this decision is a
   statement: the choice (theirs or another participant's), a judgment of the recipient or gift, a reason given for a
   choice, or a claim the decision rests on. Record it as said, and link a reason to its choice. Never ask for a rule
   to derive what the person stated. Feelings ("I feel good about this") are states; wants are preferences. See the

@@ -25,8 +25,10 @@ Design: `design/functional-v0.1/NOTE.md`, the "Library maintenance" section. Run
    and never write a rule to make a particular decision's statement of the choice come out.
 2. **Recurrence.** A candidate answers a gap raised in **at least 3 decisions**. A gap seen once is recorded and
    left for later.
-3. **A released version is never edited.** A change is a new file, `general-vN+1.dsl`. Earlier versions stay
-   runnable, because programs and results name the version they used.
+3. **Change the current library in place** (Norman, 2026-09-30: "Don't create a new version/sub-version every time
+   to solve a problem"; "Any progress should be reflected in notebooks, instead of creating a new version"). Edit
+   the current files (`lib/representation/functional-v0.5/library/`). Record each change as a dated row in the
+   notebook's Progress table and a dated section of `design/functional-v0.5/DESIGN.md`. Git keeps the history.
 4. **Norman reviews every candidate before release.** Present the candidates; do not release them on your own.
 5. **Conclusions with content, and no weighing** (Norman, 2026-09-29: "There should not use anything like 'reason
    for', or 'reason against'"). A rule concludes what follows from what it reads: "wants that goal served", "will not

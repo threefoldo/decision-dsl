@@ -39,7 +39,7 @@ or makes a choice. A chain ends in a choice. The chains are the process; a progr
 Do the steps in order, and write each step's output before starting the next. **Step 3 must be written by someone
 who has not seen the library,** so that the functions come from the evidence rather than from the rules on offer.
 
-## Agents and the manager (functional-v0.4; Norman, 2026-09-29)
+## Agents and the manager (Norman, 2026-09-29)
 
 "Create one agent for each task, then let Claude manage them and decide what to select when there is conflict or
 ambiguity." One agent per step, defined in `.claude/agents/`:

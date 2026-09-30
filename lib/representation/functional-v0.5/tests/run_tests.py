@@ -1,4 +1,4 @@
-"""Conformance tests for functional-v0.5 (v0.4's, with case knowledge written by kind; plus the kind check) (design/functional-v0.1/NOTE.md §4).
+"""Conformance tests for functional-v0.5 (design/functional-v0.1/NOTE.md §4).
 
     python3 lib/representation/functional-v0.5/tests/run_tests.py
 
@@ -280,7 +280,7 @@ def _():
 @case('27 approval constrains: a chain resting on a fact that conflicts with it fails')
 def _():
     lib = rule('from-p', '(p a)', '(choose o2)') + rule('from-q', '(q a)', '(choose o1)')
-    r = run(lib, program(fact('(p a)') + fact('(q a)'), extra='(statements (approval (ok a) (words "they do great work") (evidence E5)))'))
+    r = run(lib, program(fact('(p a)') + fact('(q a)'), extra='(statements (judgment (ok a) (words "they do great work") (evidence E5)))'))
     st = {c['option']: c['status'] for c in r['chains']}
     return st == {'o2': 'conflicts with an approval', 'o1': 'consistent'} and r['prediction']['answer'] == 'o1'
 
@@ -301,7 +301,7 @@ def _():
     with tempfile.TemporaryDirectory() as d:
         (Path(d) / 'lib.dsl').write_text(t % lib)
         prog = program(fact('(p o2)') + fact('(q a)') + '(world (w a))',
-                       extra='(statements (approval (ok a) (words "good cause") (evidence E5)))').replace('"LIB"', '"lib.dsl"')
+                       extra='(statements (judgment (ok a) (words "good cause") (evidence E5)))').replace('"LIB"', '"lib.dsl"')
         r = json.loads(subprocess.run(['racket', str(RUN)], input=prog, capture_output=True, text=True, cwd=d).stdout)
     st = {c['option']: c['status'] for c in r['chains']}
     return st == {'o2': 'conflicts with an approval', 'o1': 'consistent'}
@@ -400,6 +400,45 @@ def _():
     right = run(rule('r', '(q a)', '(choose o1)'), program(fact('(q a)')))
     return (wrong['status'] == 'rejected' and 'written (belief' in wrong['reason'] and old['status'] == 'rejected'
             and 'by kind' in old['reason'] and [c['option'] for c in right['chains']] == ['o1'])
+
+
+
+@case('40 (because ...) records the cause the person gives; the cause must be an item too, and chains show the link')
+def _():
+    ok = run(rule('r', '(p a)', '(choose o1)'), program('(preference (p a) (words "w") (evidence E2) (turn 2) (because (ev a)))'
+                                                        + '(event (ev a) (words "since") (evidence E2) (turn 2))'))
+    missing = run(rule('r', '(p a)', '(choose o1)'), program('(preference (p a) (words "w") (evidence E2) (because (ev a)))'))
+    return (ok['reasons'] == [{'fact': '(p a)', 'because': ['(ev a)'], 'words': 'w', 'turn': 2}]
+            and ok['chains'][0]['facts'][0]['because'] == ['(ev a)']
+            and missing['status'] == 'rejected' and 'must also be an item' in missing['reason'])
+
+
+
+@case('41 only the person\'s choice binds: another participant\'s declared choice is recorded as theirs')
+def _():
+    lib = rule('r1', '(p a)', '(choose o1)') + rule('r2', '(q a)', '(choose o2)')
+    r = run(lib, program(fact('(p a)') + fact('(q a)'),
+                         extra='(statements (choice o2 (by persuader) (words "I will do o2") (evidence E3) (turn 3)) (choice o1 (words "o1 for me") (evidence E4) (turn 4)))'))
+    st = {c['option']: c['status'] for c in r['chains']}
+    return (st == {'o1': 'consistent', 'o2': 'contradicts the statement'} and r['binding_statement']['option'] == 'o1'
+            and [c['by'] for c in r['statements']['choices']] == ['persuader', 'person'])
+
+
+@case('42 a reason is linked to the choice it gives a reason for, and is listed as the stated reason for the binding choice')
+def _():
+    r = run(rule('r1', '(p a)', '(choose o1)'), program(fact('(p a)'),
+            extra='(statements (choice o2 (words "no") (evidence E9) (turn 9)) (reason (for E9) (says "suspects the asker gains") (words "maybe you get something") (evidence E9) (turn 9)))'))
+    bad = run(rule('r1', '(p a)', '(choose o1)'), program(fact('(p a)'), extra='(statements (reason (for E7) (says "x") (evidence E7)))'))
+    return ([x['says'] for x in r['stated_reasons']] == ['suspects the asker gains'] and r['consistent_chains'] == 0
+            and bad['status'] == 'rejected' and 'must name the evidence of a choice' in bad['reason'])
+
+
+@case('43 claims are recorded as said, with who said them; (approval ...) is rejected in favour of (judgment ...)')
+def _():
+    r = run(rule('r1', '(p a)', '(choose o1)'), program(fact('(p a)'), extra='(statements (claim (says "the pay is 30 cents") (by persuader) (words "30 cents") (evidence E2) (turn 2)))'))
+    old = run(rule('r1', '(p a)', '(choose o1)'), program(fact('(p a)'), extra='(statements (approval (ok a) (words "w") (evidence E5)))'))
+    return (r['statements']['claims'][0]['by'] == 'persuader' and r['statements']['claims'][0]['says'] == 'the pay is 30 cents'
+            and old['status'] == 'rejected' and 'judgment' in old['reason'])
 
 
 if __name__ == '__main__':

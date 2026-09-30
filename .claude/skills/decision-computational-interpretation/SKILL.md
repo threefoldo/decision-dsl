@@ -13,7 +13,7 @@ description: >-
 Part of `decision-pipeline`. Inputs: the record's `evidence` and `functions`, and the shared library
 (`lib/representation/functional-v0.1/library/`). Output: the record's case knowledge by kind (`events`, `states`, `beliefs`, `preferences`, `habits`, `biases`), its `statements` (`choice`, `approval`) and `gaps`, and the program.
 
-## Categories (functional-v0.7; Norman, 2026-09-30)
+## Categories (Norman, 2026-09-30)
 
 The **universal** side is not written by extraction. It is layered: global rules, then domain knowledge, then the
 scenario (its options and world facts). None of it is unique to one person or one time. Everything extraction

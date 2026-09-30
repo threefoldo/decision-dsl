@@ -18,8 +18,9 @@ from IPython.display import HTML, Markdown, display
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
 RUNTIME = ROOT / 'lib/representation/functional-v0.5'
-PILOT = HERE.parent / 'functional-v0.4-agents-pilot-02'   # evidence, functions, review, decisions (as run)
-CASE = HERE / 'data' / 'case'                               # step 4, one list per kind (v0.5 format)
+PILOT = HERE                                                # conversations, evidence, functions, review: data/
+RERUN = HERE                                                # step 4, programs, results, decisions
+CASE = RERUN / 'data' / 'case'
 KINDS = [('events', 'event'), ('states', 'state'), ('beliefs', 'belief'), ('preferences', 'preference'), ('habits', 'habit'), ('biases', 'bias')]
 
 
@@ -49,8 +50,9 @@ def dsl(line, cell):
     reach = ', '.join(f'{x["option"]}: {x["chains"]}' for x in r['reachable'])
     b = r['binding_statement']
     print(f'Search ran. Distinct paths per option: {reach}.\n'
-          f'Binding statement: {b["option"] + " (turn " + str(b["turn"]) + ")" if b else "none"}; '
-          f'chains agreeing with it: {r["consistent_chains"]}.  Kept as `{name}`.')
+          f'Binding choice: {b["option"] + " (turn " + str(b["turn"]) + ")" if b else "none"}; '
+          f'chains agreeing with it: {r["consistent_chains"]}; reasons the person gave for it: '
+          f'{"; ".join(x["says"] for x in r.get("stated_reasons", [])) or "none"}.  Kept as `{name}`.')
 
 
 if get_ipython() is not None:
@@ -86,8 +88,8 @@ def chains(r, option=None, only=None):
                 f'`{s["add"]}`' if 'add' in s else f'**chooses {s["choose"]}**'] for i, s in enumerate(c['steps'], 1)])
         people = [f for f in c['facts'] if f['kind'] == 'person']
         if people:
-            table(['fact about the person', 'kind', 'turn', 'their words'],
-                  [[f'`{f["fact"]}`', f.get('category'), f['turn'], f['words']] for f in people])
+            table(['fact about the person', 'kind', 'turn', 'their words', 'because'],
+                  [[f'`{f["fact"]}`', f.get('category'), f['turn'], f['words'], '<br>'.join(f'`{b}`' for b in f.get('because') or [])] for f in people])
 
 
 def _lines(folder):
@@ -145,14 +147,19 @@ def step(cid, name):
                 md(f'**{plural}**: none')
                 continue
             md(f'**{plural}** ({len(items)})')
-            table(['turn', kind, 'their words', 'other reading'],
+            table(['turn', kind, 'their words', 'because (the cause they give)', 'other reading'],
                   [[ev.get(x['evidence'], {}).get('turn'), f'`{x["atom"]}`', ev.get(x['evidence'], {}).get('words'),
+                    '<br>'.join(f'`{b}`' for b in x.get('because') or []),
                     x.get('hypothesis') or (f'`{x["alternative"]}`' if x.get('alternative') else '')] for x in items])
         st = r.get('statements', {})
-        md('**statements** (constraints; no rule reads them)')
-        table(['turn', 'statement', 'their words'],
-              [[ev.get(t['evidence'], {}).get('turn'), f'choice: **{t["option"]}**', ev.get(t['evidence'], {}).get('words')] for t in st.get('choice', [])]
-              + [[ev.get(a['evidence'], {}).get('turn'), f'approval: `{a["atom"]}`', ev.get(a['evidence'], {}).get('words')] for a in st.get('approval', [])])
+        md('**statements**: the participants\' own declarations about this decision, taken as said; no rule reads them')
+        W = lambda x: ev.get(x['evidence'], {}).get('words')
+        T = lambda x: ev.get(x['evidence'], {}).get('turn')
+        rows = [[T(c), 'choice', c.get('by', 'person'), f'**{c["option"]}**', W(c)] for c in st.get('choice', [])]
+        rows += [[T(x), 'reason', 'person', f'for the choice at {x["for"]}: {x["says"]}', W(x)] for x in st.get('reason', [])]
+        rows += [[T(x), 'judgment', 'person', f'`{x["atom"]}`', W(x)] for x in st.get('judgment', [])]
+        rows += [[T(x), 'claim', x.get('by', 'person'), x['says'], W(x)] for x in st.get('claim', [])]
+        table(['turn', 'statement', 'by', 'what', 'their words'], sorted(rows, key=lambda r: r[0] or 0))
         if r.get('gaps'):
             table(['gap', 'function', 'note'], [[g['kind'], g['function'], g['note']] for g in r['gaps']])
     elif name == 'review':
@@ -168,7 +175,7 @@ def step(cid, name):
 
 def decisions(cid=None, step_name=None):
     rows = []
-    for l in (PILOT / 'decisions.jsonl').open():
+    for l in (HERE / 'decisions.jsonl').open():
         d = json.loads(l)
         if (cid is None or cid in d['id'].split(',') or d['id'] == 'all') and step_name in (None, d['step']):
             rows.append(d)
