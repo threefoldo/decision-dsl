@@ -1,0 +1,22 @@
+{
+ "records with a problem": 0,
+ "programs the runtime accepts": 20,
+ "with a statement of the choice": 19,
+ "explained": 18,
+ "explained without an uncertain reading": 14,
+ "the rules pick the stated option alone": 8,
+ "decisions with chains to different options": 16,
+ "distinct paths": 131,
+ "person facts per consistent chain": {
+  "1": 45,
+  "2": 38,
+  "3": 1
+ },
+ "facts by category": {
+  "event": 95,
+  "preference": 54,
+  "belief": 26,
+  "state": 12,
+  "habit": 11
+ }
+}

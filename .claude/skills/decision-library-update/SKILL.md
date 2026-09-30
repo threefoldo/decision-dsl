@@ -28,6 +28,11 @@ Design: `design/functional-v0.1/NOTE.md`, the "Library maintenance" section. Run
 3. **A released version is never edited.** A change is a new file, `general-vN+1.dsl`. Earlier versions stay
    runnable, because programs and results name the version they used.
 4. **Norman reviews every candidate before release.** Present the candidates; do not release them on your own.
+5. **Conclusions with content, and no weighing** (Norman, 2026-09-29: "There should not use anything like 'reason
+   for', or 'reason against'"). A rule concludes what follows from what it reads: "wants that goal served", "will not
+   take this option", "cannot pay for it". It never concludes a generic pro or con. No rule weighs one chain against
+   another. Competing chains may both hold; the person's statement settles between them, and then the pipeline
+   manager, who records why.
 
 ## Step 1: collect the gaps
 

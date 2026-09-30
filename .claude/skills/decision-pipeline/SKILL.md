@@ -11,7 +11,7 @@ description: >-
 # Decision pipeline: evidence → function → facts → chains
 
 Design records: `design/process-v0.1/DISCUSSION.md` §5 (the pipeline) and `design/functional-v0.1/NOTE.md` (the
-representation: condition–action rules that chain). Runtime: `lib/representation/functional-v0.2/` (v0.1 stays as Milestone 1 used it).
+representation: condition–action rules that chain). Runtime: `lib/representation/functional-v0.4/` (earlier versions stay as their pilots used them).
 
 ## The boundary
 
@@ -33,15 +33,36 @@ or makes a choice. A chain ends in a choice. The chains are the process; a progr
 | 3. Write the functional specification | Claude, **without the library** | `decision-functional-spec` |
 | 4. State the situation as facts and preferences; record statements of the choice and gaps | Claude | `decision-computational-interpretation` |
 | 5. Assemble the program | Claude or code | `decision-computational-interpretation` |
-| 6. Search for chains | runtime | `racket lib/representation/functional-v0.2/run.rkt` |
+| 6. Search for chains | runtime | `racket lib/representation/functional-v0.4/run.rkt` |
 | 7. Trace each chain back to the evidence | Claude or code | `decision-trace-compare` |
 
 Do the steps in order, and write each step's output before starting the next. **Step 3 must be written by someone
 who has not seen the library,** so that the functions come from the evidence rather than from the rules on offer.
-When subagents do the work, use two per batch:
-- one does steps 1–3 with no library anywhere in its instructions;
-- a different one does step 4, receiving the step-3 records and the library, and may not change the step-3
-  records.
+
+## Agents and the manager (functional-v0.4; Norman, 2026-09-29)
+
+"Create one agent for each task, then let Claude manage them and decide what to select when there is conflict or
+ambiguity." One agent per step, defined in `.claude/agents/`:
+
+| Step | Agent | Sees the library? |
+|---|---|---|
+| 1–2 evidence matrix | `decision-evidence` | no |
+| 3 functional spec | `decision-function` | no |
+| 4 case knowledge | `decision-case-knowledge` | yes |
+| 6 search | the runtime | — |
+| 7 chains against the words | `decision-trace-review` | yes |
+
+Claude, in the main session, is the **manager**. It never writes the steps' records. It decides what the agents
+report:
+- **Ambiguity or disagreement between steps:** an evidence item a later step thinks is wrong, a sentence with two
+  readings, two categories, or a misreading found in review. The manager decides. It either accepts the record, or
+  sends the item back to that step's agent with the decision, for one revision.
+- **Conflict between chains:** first the person's statement, so that chains contradicting it fail. Then the manager
+  chooses among the chains that remain (different options, an open amount, a chain resting on words said after the
+  choice), or declares that the case stays open.
+- **Every decision** is one line in the pilot's `decisions.jsonl`: `{"id", "step", "question", "options", "chosen",
+  "why"}`. The manager's decisions are case judgements. They are never written into the library. A kind of decision
+  that recurs is a candidate for library maintenance.
 
 ## Rules that hold at every step
 
