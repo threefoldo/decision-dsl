@@ -38,6 +38,56 @@ Design: `design/functional-v0.1/NOTE.md`, the "Library maintenance" section. Run
    another. Competing chains may both hold; the person's statement settles between them, and then the pipeline
    manager, who records why.
 
+## The rule checklist (quality and MECE)
+
+Run it on every library change, and on the whole library after each pilot. Items marked (auto) are reported by
+`python3 lib/representation/functional-v0.5/check_library.py general-v11 --fired <run>/results.jsonl`. The rest are
+checked by reading, and the result is recorded in the design note.
+
+**A. Each rule is sound on its own**
+1. (auto) **Functional:** the rule names no domain, person or scenario, and has an `elsewhere` showing it in another
+   domain.
+2. **Content, not tallies:** it concludes something with meaning ("will not take", "wants served", "cannot pay"),
+   never a pro, a con or a score, and it weighs nothing.
+3. **One step:** it adds one conclusion, from the fewest conditions that make it true. A condition it does not need
+   is removed.
+4. **Says what it does:** its `says` is true of its `when` and `then`, and reads as a general claim a person could
+   dispute.
+5. **Sourced:** it cites the cases that motivated it (at least 3, or Norman's request), with their words.
+6. (auto) **Choice comes last:** a choose rule reads only derived conclusions and built-ins.
+
+**B. Mutually exclusive: no overlap**
+7. (auto) **No subsumption:** no rule fires whenever another fires, with the same conclusion and a superset of its
+   conditions. A narrower rule must conclude something the broader one does not, or be removed.
+8. **One meaning per conclusion:** two derived predicates do not mean the same thing (for example `kept` and
+   `withheld`: one is a preference that can be overcome, the other a state that cannot).
+9. (auto) **Renames justified:** a rule that only turns one fact into one conclusion is kept only where it is the
+   single entry from one kind of case knowledge into a shared conclusion. Renames between two derived predicates are
+   merged.
+10. **One path per item:** a single item of case knowledge reaches a given conclusion by one rule, not several
+    parallel ones.
+
+**C. Collectively exhaustive: no gap**
+11. (auto) **Every predicate is read:** each person predicate is read by some rule or constraint. Otherwise it gets
+    a rule, or it is removed from the vocabulary (Norman: "anything in the program should be usable by chains").
+12. (auto) **Every conclusion is used:** each derived predicate is concluded by some rule and read by some rule or
+    choice.
+13. (auto) **Every kind has readers:** event, state, belief, preference, habit and bias are each read by at least
+    one rule.
+14. **Every option is reachable** both by support (a choose rule) and by elimination (`the-one-they-would-take`),
+    and each layer of a chain (what the person can pay, what they want served, what the options are to them, what
+    they will not take, the choice) has rules.
+15. **Counterparts:** where the decision admits both directions, a reason toward an option has a counterpart away
+    from it (believes it works ↔ doubts it works; gave before ↔ stopped giving; wants a goal served ↔ puts another
+    goal first). A missing counterpart is a gap or a stated exception.
+16. **Recurring gaps answered:** every gap raised in 3 or more decisions of the latest run is answered by a rule or
+    predicate, or declined with the reason recorded.
+
+**D. Behaviour**
+17. (auto) **Every rule fires somewhere:** in a conformance test or a recorded decision. Rules that fired in no
+    decision of the latest run are listed. A rule that never fires across pilots is reviewed for removal.
+18. (auto) **Stratified:** no cycle through `(no ...)`, and the runtime loads the library.
+
 ## Step 1: collect the gaps
 
 Collect every gap record (`{"function", "kind": "predicate"|"rule", "note"}`) and every blocked need

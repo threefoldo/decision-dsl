@@ -12,6 +12,15 @@ Errors (exit 1):
 Warnings:
 - a person predicate that no rule reads: extraction can state it, but nothing follows from it;
 - a derived predicate that is concluded but never read.
+
+MECE report (the checklist in the skill decision-library-update, items B and C; printed, not errors):
+- overlap: a rule subsumed by another (same conclusion; its conditions include all of the other's), so whenever it
+  fires the other fires too;
+- rename: a rule with one condition and one conclusion that only renames a fact;
+- gap: a kind of case knowledge (event, state, belief, preference, habit, bias) no rule reads;
+- with --fired RESULTS.jsonl: rules that fired in no chain or elimination of a run.
+
+    python3 lib/representation/functional-v0.5/check_library.py general-v11 [--fired path/to/results.jsonl]
 """
 import re
 import subprocess
@@ -75,6 +84,7 @@ def main(name):
         if k == 'person' and p not in cats:
             errors.append(f'person predicate {p}: no (category ...)')
     read, concluded = set(), set()
+    shapes = []   # (rule, conclusion predicate, set of condition predicates)
     for r in forms_in(text, 'rule'):
         rname = re.match(r'\(rule ([\w-]+)', r).group(1)
         when = forms_in(r, 'when')[0] if forms_in(r, 'when') else ''
@@ -85,6 +95,8 @@ def main(name):
         body = atoms(when) + re.findall(r'\(all-others \S+ ([\w-]+)\)', when)
         read.update(body)
         concluded.update(re.findall(r'\(add \(([\w-]+)', then))
+        goal = (re.findall(r'\(add \(([\w-]+)', then) or ['choose'])[0]
+        shapes.append((rname, goal, frozenset(x for x in body if x not in ('option',))))
         if '(choose' in then:
             direct = [p for p in body if kinds.get(p) in ('person', 'world') and p not in BUILTIN]
             if direct:
@@ -97,6 +109,31 @@ def main(name):
             warnings.append(f'derived predicate {p}: concluded but never read')
         if k in ('person',) and p not in read:
             warnings.append(f'person predicate {p}: no rule reads it')
+    # MECE report
+    report = []
+    for a in shapes:
+        for b in shapes:
+            if a is not b and a[1] == b[1] and b[2] < a[2]:
+                report.append(f'overlap: {a[0]} is subsumed by {b[0]} (both conclude {a[1]}; {a[0]} adds {", ".join(sorted(a[2] - b[2]))})')
+    for a in shapes:
+        if len(a[2]) == 1 and a[1] != 'choose':
+            report.append(f'rename: {a[0]} turns {next(iter(a[2]))} into {a[1]}')
+    for c in ('event', 'state', 'belief', 'preference', 'habit', 'bias'):
+        readers = [p for p, k in cats.items() if k == c and p in read]
+        if not readers:
+            report.append(f'gap: no rule reads any {c}')
+    if '--fired' in sys.argv:
+        import json
+        fired = set()
+        for line in open(sys.argv[sys.argv.index('--fired') + 1]):
+            run = json.loads(line).get('run', {})
+            for c in run.get('chains', []) + run.get('eliminations', []):
+                fired |= {st['rule'] for st in c['steps']}
+        for a in shapes:
+            if a[0] not in fired:
+                report.append(f'never fired in that run: {a[0]}')
+    for line in report:
+        print('mece   ', line)
     for e in errors:
         print('ERROR  ', e)
     for w in warnings:
@@ -106,4 +143,4 @@ def main(name):
 
 
 if __name__ == '__main__':
-    sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else 'general-v1'))
+    sys.exit(main(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else 'general-v11'))

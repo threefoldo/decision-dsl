@@ -251,3 +251,29 @@ information. that's part of the reasoning/searching -- find the strongest chains
 - **Tests:** 45 pass (42–45 are new or rewritten).
 - **Extraction:** step 4 redone for the 20 people (`data/case-new`, runs in `data/run-03`). Items that nothing can use
   went from 167 to 0. Notebook: `learning/notebooks/decision-dsl/functional-v0.5/03_strongest_chains.ipynb`.
+
+## 2026-09-30 · the rule checklist (quality and MECE)
+
+Norman: "create a checklist for rules in the library, make sure the overall quality is good, and follow the MECE
+principle, not too many overlap, and no gap." The checklist is in the skill `decision-library-update` (section "The
+rule checklist"):
+- A: each rule is sound on its own;
+- B: mutually exclusive;
+- C: collectively exhaustive;
+- D: behaviour.
+
+`check_library.py` reports the automatable items.
+
+**First run, general-v11 against the 20 decisions of notebook 03:**
+
+| item | finding |
+|---|---|
+| B7 overlap | `serve-a-wanted-goal-by-what-works`, `double-a-wanted-gift` and `join-others-in-a-wanted-goal` are each subsumed by `serve-a-wanted-goal`: whenever one fires, the broader one fires too, with the same choice |
+| B9 renames | 13 single-condition rules. Most are the single entry from a kind into a shared conclusion (`needed-for` → `not-free`). Two only move between derived predicates (`withheld-is-not-free`, `not-what-one-cannot-pay`), and two merge into `gave-before` |
+| C11 unread predicates | 12: `asks-about`, `considers`, `holds-choice`, `leaves-undecided`, `life-event` (read only as a cause), `names-amount`, `pays-by`, `rapport-with`, `rejects`, `seldom-gives`, `takes-task-as`, `worries-too-little` |
+| C13 kinds | no predicate or rule for **bias** |
+| C15 counterparts | `seldom-gives` (habit) has no rule, though `contributes-regularly` does; `worries-too-little` (a feeling) has no rule, though `small-is-enough` does |
+| D17 never fired | `only-the-spare-part`, `wants-what-they-feel-bound-to`, `not-from-whom-they-distrust`, `not-more-than-enough`, `what-comes-first`, `a-peer-choice`, `do-as-a-peer-does` |
+
+The fixes wait for Norman's review.
+
