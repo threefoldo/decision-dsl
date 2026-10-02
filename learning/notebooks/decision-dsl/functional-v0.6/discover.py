@@ -28,7 +28,7 @@ HERE = Path(__file__).resolve().parent
 NB = HERE.parent
 RUNTIME = HERE.parents[3] / 'lib/representation/functional-v0.6'
 LIBDIR = RUNTIME / 'library'
-OUT = HERE / 'data' / ('discovery-run-concepts' if '--concepts-only' in sys.argv else 'discovery-run')
+OUT = HERE / 'data' / (sys.argv[sys.argv.index('--out') + 1] if '--out' in sys.argv else 'discovery-run-2')
 KINDS = [('events', 'event'), ('states', 'state'), ('beliefs', 'belief'), ('preferences', 'preference'), ('habits', 'habit'),
          ('biases', 'bias'), ('goals', 'goal'), ('relations', 'relation'), ('actions', 'action')]
 SETS = {
@@ -39,6 +39,13 @@ SETS = {
 }
 TOP = 'discovered-v1'
 KIND_OF = {}   # predicate -> category, filled in main
+MERGES = json.loads((HERE / 'vocabulary-merges.json').read_text())['merges'] if (HERE / 'vocabulary-merges.json').exists() else {}
+
+
+def canonical(atom):
+    """An atom with its predicate replaced by the canonical one (vocabulary-merges.json)."""
+    m = re.match(r'\(([\w-]+)', atom or '')
+    return atom.replace(m.group(1), MERGES[m.group(1)], 1) if m and m.group(1) in MERGES else atom
 ONLY_CONCEPTS = '--concepts-only' in sys.argv
 ARITY = {}     # predicate -> (arity, kind), filled in main
 BUILD_LOG = []
@@ -73,6 +80,7 @@ def q(x):
 
 def program(case, evidence, lib):
     ev = {e['id']: e for e in evidence['evidence']}
+    case = merged(case)
 
     def tail(eid):
         e = ev.get(eid, {})
@@ -156,6 +164,27 @@ def vocabulary():
     return added, skipped
 
 
+def merged(case):
+    """The case with merged predicates, each item moved to its canonical predicate's kind."""
+    if not MERGES:
+        return case
+    out = dict(case)
+    for p, _ in KINDS:
+        out[p] = []
+    for p, kind in KINDS:
+        for x in case.get(p) or []:
+            y = dict(x, atom=canonical(x.get('atom', '')))
+            if y.get('alternative'):
+                y['alternative'] = canonical(y['alternative'])
+            k = KIND_OF.get(y['atom'][1:].split()[0], kind)
+            out[dict((kk, pp) for pp, kk in KINDS).get(k, p)].append(y)
+    st = dict(case.get('statements') or {})
+    for k in ('reason', 'claim'):
+        st[k] = [dict(x, atom=canonical(x['atom'])) if x.get('atom') else x for x in st.get(k, [])]
+    out['statements'] = st
+    return out
+
+
 def racket(text):
     r = subprocess.run(['racket', str(RUNTIME / 'run.rkt')], input=text, capture_output=True, text=True, cwd=RUNTIME).stdout
     return json.loads(r) if r.strip() else {'status': 'rejected', 'reason': 'no output'}
@@ -177,8 +206,9 @@ def summarise(results):
             out[cid] = {'status': 'rejected', 'reason': r.get('reason', '')[:200]}
             continue
         b = r['binding_statement']
+        clean = [c for c in r['chains'] if c['status'] == 'consistent' and isinstance(c.get('strength'), dict) and c['strength'].get('clean')]
         out[cid] = {'status': 'ok', 'stated': b['options'] if b and 'options' in b else (b['option'].split(' or ') if b else None),
-                    'explained': r['consistent_chains'] > 0,
+                    'explained': r['consistent_chains'] > 0, 'explained_clean': bool(clean),
                     'strongest': [{'rules': [s['rule'] for s in c['steps']], 'strength': c.get('strength')} for c in r['chains'] if c.get('strongest')],
                     'fires': [(c['option'], c['status'], [s['rule'] for s in c['steps']]) for c in r['chains']]}
     return out
@@ -293,6 +323,7 @@ def stage3(rules, preds, failures, stores):
 
 def atoms_of(case):
     """The decision's observation atoms with their turns: items of every kind, reasons, claims and judgments."""
+    case = merged(case)
     out = []
     for p, _ in KINDS:
         for x in case.get(p) or []:
@@ -408,24 +439,35 @@ def match_body(body, store_atoms, turns, options, serves, kindof):
 
 # ------------------------------------------------------------------------------------------------ scoring
 
-def score(cand, base_sum, set_name):
-    concepts = [concept_text(cand['concept'], ['?o'], cand['body'], 'discovered: ' + show(['and'] + cand['body']))] if cand['kind'] == 'concept' else []
-    lib = write_candidate(concepts, [rule_text(cand['name'], cand['when'], cand['then'], cand['says'], 'discovery engine')])
-    res = summarise(run_set(set_name, lib))
-    rejected = [c for c, r in res.items() if r['status'] != 'ok']
-    if rejected:
-        return dict(cand, rejected=res[rejected[0]].get('reason'))
-    gain = sum(1 for c, r in res.items() if r['stated'] and r['explained'] and not base_sum[c].get('explained'))
-    right = wrong = 0
-    reuse = 0
-    for c, r in res.items():
-        fired = [f for f in r['fires'] if cand['name'] in f[2]]
+def firing(res, name, ids):
+    right = wrong = reuse = 0
+    for c in ids:
+        r = res.get(c, {})
+        if r.get('status') != 'ok':
+            continue
+        fired = [f for f in r['fires'] if name in f[2]]
         reuse += bool(fired)
         if r['stated']:
             right += sum(1 for f in fired if f[1] == 'consistent')
             wrong += sum(1 for f in fired if f[1] != 'consistent')
-    acc = right / (right + wrong) if right + wrong else 0.0
-    return dict(cand, gain=gain, reuse=reuse, accuracy=round(acc, 2), lib=lib)
+    return right, wrong, reuse
+
+
+def score(cand, base_sum, propose, validate):
+    """Gain = failures in the propose fold now explained by a clean chain; accuracy and reuse on the propose fold;
+    generalisation = how its chains fare on the validate fold, which played no part in proposing it."""
+    concepts = [concept_text(cand['concept'], ['?o'], cand['body'], 'discovered: ' + show(['and'] + cand['body']))] if cand['kind'] == 'concept' else []
+    lib = write_candidate(concepts, [rule_text(cand['name'], cand['when'], cand['then'], cand['says'], 'discovery engine')])
+    res = summarise(run_set('discovery', lib))
+    rejected = [c for c, r in res.items() if r['status'] != 'ok']
+    if rejected:
+        return dict(cand, rejected=res[rejected[0]].get('reason'))
+    gain = sum(1 for c in propose if res[c].get('stated') and res[c]['explained_clean'] and not base_sum[c].get('explained_clean'))
+    lost = sum(1 for c in propose + validate if base_sum[c].get('explained_clean') and not res[c].get('explained_clean'))
+    right, wrong, reuse = firing(res, cand['name'], propose)
+    vr, vw, vreuse = firing(res, cand['name'], validate)
+    return dict(cand, gain=gain, lost=lost, reuse=reuse, accuracy=round(right / (right + wrong), 2) if right + wrong else 0.0,
+                validation={'fires in': vreuse, 'agree': vr, 'contradict': vw}, lib=lib)
 
 
 def accept_into_library(c):
@@ -482,10 +524,16 @@ def main(cmd):
     if cmd == 'baseline':
         return
     obs, ev, ids = load('discovery')
+    import random
+    order = sorted(i for i in ids if i in obs)
+    random.Random(20261003).shuffle(order)
+    validate, propose = sorted(order[:6], key=int), sorted(order[6:], key=int)
+    print('propose fold', propose, '| validate fold', validate)
     log, accepted = [], []
     for rnd in range(5):
         cur = summarise(run_set('discovery', TOP))
-        failures = [c for c, r in cur.items() if r.get('stated') and not r['explained']]
+        # a failure: a stated choice that no clean chain reaches (no event after the choice, not the choice's own words)
+        failures = [c for c in propose if cur[c].get('stated') and not cur[c]['explained_clean']]
         print(f'round {rnd}: failures {failures}')
         if not failures:
             break
@@ -517,15 +565,19 @@ def main(cmd):
             concepts = [concept_text(c['concept'], ['?o'], c['body'], 'x')] if c['kind'] == 'concept' else []
             lib = write_candidate(concepts, [rule_text(c['name'], c['when'], c['then'], c['says'], 'x')])
             res = summarise({f: racket(program(obs[f], ev[f], lib)) for f in failures})
-            return any(r.get('explained') for r in res.values())
+            return any(r.get('explained_clean') for r in res.values())
         with ThreadPoolExecutor(12) as pool:
             ok = [c for c, good in zip(c3 + c4, pool.map(repairs, c3 + c4)) if good]
         print(f'  repair at least one failure: {len(ok)}')
-        scored = [score(c, cur, 'discovery') for c in ok]
+        with ThreadPoolExecutor(3) as pool:
+            scored = list(pool.map(lambda c: score(c, cur, propose, validate), ok))
         scored = [c for c in scored if 'gain' in c]
         for c in scored:
             log.append(dict({k: v for k, v in c.items() if k != 'lib'}, round=rnd))
-        good = [c for c in scored if c['gain'] >= MIN_GAIN and c['reuse'] >= MIN_REUSE and c['accuracy'] >= MIN_ACCURACY]
+        # acceptance: the design's minimum on the propose fold, nothing lost, and generalisation on the validate fold:
+        # it fires there and its chains agree with the statements at least as often as they contradict them
+        good = [c for c in scored if c['gain'] >= MIN_GAIN and c['reuse'] >= MIN_REUSE and c['accuracy'] >= MIN_ACCURACY
+                and c['lost'] == 0 and c['validation']['fires in'] >= 1 and c['validation']['agree'] >= c['validation']['contradict']]
         if not good:
             break
         # stage order first (cheaper theory change), then gain, accuracy, reuse, simplicity
@@ -538,12 +590,14 @@ def main(cmd):
             f.write(json.dumps(c, ensure_ascii=False) + '\n')
     final = {s: summarise(run_set(s, TOP)) for s in SETS}
     (OUT / 'final.json').write_text(json.dumps(final, indent=1) + '\n')
-    report = {'accepted': accepted, 'rule_sequences': rule_sequences(final['discovery'])}
+    report = {'accepted': accepted, 'rule_sequences': rule_sequences(final['discovery']), 'folds': {'propose': propose, 'validate': validate}}
     for s in SETS:
         st = [c for c, x in final[s].items() if x.get('stated')]
         report[s] = {'with a stated choice': len(st),
                      'explained before': sum(base[s][c]['explained'] for c in st if base[s][c]['status'] == 'ok'),
-                     'explained after': sum(final[s][c]['explained'] for c in st)}
+                     'explained after': sum(final[s][c]['explained'] for c in st),
+                     'explained by a clean chain before': sum(base[s][c].get('explained_clean', False) for c in st if base[s][c]['status'] == 'ok'),
+                     'explained by a clean chain after': sum(final[s][c]['explained_clean'] for c in st)}
     # held-out accuracy of the accepted rules
     ho = final['heldout']
     for a in accepted:

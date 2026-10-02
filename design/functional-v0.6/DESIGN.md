@@ -282,3 +282,24 @@ The two accepted candidates:
    holds in fewer than 3 decisions. Merge equivalent predicates after extraction, or fix the list of moments that
    recur.
 4. **A repair should be clean:** no event after the choice.
+
+## 14. Stricter acceptance, re-run (2026-10-02; notebook `02_stricter_acceptance.ipynb`)
+
+The four changes from §13 were made:
+- a failure is a stated choice that no **clean** chain reaches;
+- a repair must be clean;
+- acceptance requires generalisation on a 6-decision validate fold (14 to propose from);
+- 8 equivalent predicates are merged (`vocabulary-merges.json`).
+
+**Result:** one failure in the propose fold, 8302. Clean explanations on the discovery set went from 16 to 17, and none
+was lost.
+
+**The accepted rule means nothing.** It is `not-without-what-they-require` with "requires" replaced by "moved by a
+need".
+- It passed validation: 4 chains agreeing, 1 contradicting.
+- On held-out decisions, **all 10 of its chains contradict the stated choice**.
+
+The manager removed it, so `discovered-v1` is empty.
+
+**Next:** argument types on predicates, so that rule extension substitutes only like for like. Also more decisions
+for validation.

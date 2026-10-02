@@ -1,0 +1,198 @@
+17 build corrections (data/discovery-run/build-log.txt)
+discovery decisions 20 | with a stated choice 19 | explained 18 | rejected []
+heldout decisions 20 | with a stated choice 16 | explained 14 | rejected []
+propose fold ['3771', '4405', '5480', '8302', '10077', '11831', '12167', '14769', '14830', '15308', '16955', '17913', '18704', '19552'] | validate fold ['4814', '11933', '11953', '14596', '18083', '18311']
+round 0: failures ['8302']
+  stage 3 candidates 279; concept bodies 329, holding in >= 3 decisions 33; stage 4 candidates 528
+  repair at least one failure: 47
+  accepted not-without-what-they-require~via-moved-by-need: gain 1 reuse 6 accuracy 0.5
+round 1: failures []
+{
+ "accepted": [
+  {
+   "stage": 3,
+   "kind": "alternative",
+   "name": "not-without-what-they-require~via-moved-by-need",
+   "says": "not-without-what-they-require, with (moved-by-need person ?q) in place of (requires person ?q)",
+   "when": [
+    [
+     "moved-by-need",
+     "person",
+     "?q"
+    ],
+    [
+     "option",
+     "?o"
+    ],
+    [
+     "serves",
+     "?o",
+     "?g"
+    ],
+    [
+     "no",
+     [
+      "has-property",
+      "?g",
+      "?q"
+     ]
+    ]
+   ],
+   "then": [
+    [
+     "add",
+     [
+      "will-not-take",
+      "?o"
+     ]
+    ]
+   ],
+   "base": "not-without-what-they-require",
+   "complexity": 4,
+   "gain": 1,
+   "lost": 0,
+   "reuse": 6,
+   "accuracy": 0.5,
+   "validation": {
+    "fires in": 2,
+    "agree": 4,
+    "contradict": 1
+   },
+   "heldout": {
+    "fires in": 4,
+    "consistent": 0,
+    "contradicts": 10
+   }
+  }
+ ],
+ "rule_sequences": [
+  [
+   "what-serves-a-want",
+   "affordable-if-free",
+   [
+    "10077",
+    "11831",
+    "11933",
+    "14769",
+    "15308",
+    "17913",
+    "19552",
+    "4405"
+   ]
+  ],
+  [
+   "affordable-if-free",
+   "serve-a-wanted-goal",
+   [
+    "10077",
+    "11831",
+    "11933",
+    "14769",
+    "15308",
+    "17913",
+    "19552",
+    "4405"
+   ]
+  ],
+  [
+   "a-named-request",
+   "affordable-if-free",
+   [
+    "12167",
+    "15308",
+    "18704",
+    "3771",
+    "4405"
+   ]
+  ],
+  [
+   "affordable-if-free",
+   "do-what-is-asked",
+   [
+    "12167",
+    "15308",
+    "18704",
+    "3771",
+    "4405"
+   ]
+  ],
+  [
+   "wants-what-they-are-interested-in",
+   "what-serves-a-want",
+   [
+    "10077",
+    "11933",
+    "14769",
+    "17913",
+    "4405"
+   ]
+  ],
+  [
+   "cannot-pay",
+   "not-what-one-cannot-pay",
+   [
+    "11953",
+    "14596",
+    "5480"
+   ]
+  ],
+  [
+   "withheld-is-not-free",
+   "cannot-pay",
+   [
+    "11953",
+    "14596",
+    "5480"
+   ]
+  ],
+  [
+   "wants-what-they-gave-to",
+   "what-serves-a-want",
+   [
+    "15308",
+    "16955",
+    "19552"
+   ]
+  ]
+ ],
+ "folds": {
+  "propose": [
+   "3771",
+   "4405",
+   "5480",
+   "8302",
+   "10077",
+   "11831",
+   "12167",
+   "14769",
+   "14830",
+   "15308",
+   "16955",
+   "17913",
+   "18704",
+   "19552"
+  ],
+  "validate": [
+   "4814",
+   "11933",
+   "11953",
+   "14596",
+   "18083",
+   "18311"
+  ]
+ },
+ "discovery": {
+  "with a stated choice": 19,
+  "explained before": 18,
+  "explained after": 18,
+  "explained by a clean chain before": 16,
+  "explained by a clean chain after": 17
+ },
+ "heldout": {
+  "with a stated choice": 16,
+  "explained before": 14,
+  "explained after": 14,
+  "explained by a clean chain before": 13,
+  "explained by a clean chain after": 13
+ }
+}

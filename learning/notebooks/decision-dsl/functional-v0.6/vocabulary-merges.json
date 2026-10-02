@@ -1,0 +1,14 @@
+{
+ "merges": {
+  "knew-of": "knows-of",
+  "heard-of": "knows-of",
+  "had-not-heard-of": "knows-little-about",
+  "unfamiliar-with": "knows-little-about",
+  "reassured-about": "feels-good-about",
+  "says-reaches-recipient": "claims-effective",
+  "says-rated-well": "cites-rating",
+  "never-gives-to": "seldom-gives"
+ },
+ "decided": "2026-10-02",
+ "why": "equivalent predicates proposed by different extraction agents fragment the vocabulary and block reuse (validation, DESIGN \u00a713); a feeling (feels-good-about) is not merged with a judgment (approves): Norman's definitions keep them apart"
+}
