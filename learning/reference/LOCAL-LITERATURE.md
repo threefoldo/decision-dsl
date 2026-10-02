@@ -90,3 +90,12 @@ without deleting them. Overlapping content in different files still requires sem
 
 The current literature boundary is settled. Completing its requirement inventory and evaluating
 it are unfinished tasks within that boundary, not reasons to keep expanding the corpus.
+
+## Additions after local-literature-v1
+
+These are added at Norman's request. They are outside the frozen `local-literature-v1` snapshot, and they inform
+design rather than the v1 requirement inventory.
+
+| Added | Source | Stored | Review | Used by |
+|---|---|---|---|---|
+| 2026-10-02 | Fang, Jian, Li, Ma. AI-Newton: A Concept-Driven Physical Law Discovery System without Prior Physical Knowledge. arXiv:2504.01538 (v2, 2025) | [ai-newton-review/2504.01538.pdf](ai-newton-review/2504.01538.pdf) (Letter only) | [ai-newton-review/REVIEW.md](ai-newton-review/REVIEW.md) | [functional-v0.6 design](../../design/functional-v0.6/DESIGN.md) |
