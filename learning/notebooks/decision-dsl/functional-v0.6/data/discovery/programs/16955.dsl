@@ -11,7 +11,7 @@
     (event (answers persuader person use-of-funds) (words "Save the Children also provides assistance to children that go through natural disasters or conflicts, along with protection from abuse, and access to healthcare.") (evidence E16) (turn 15))
     (event (asks-for persuader donate-a-little) (words "However, would you be willing to donate, even if it's just a small amount?") (evidence E21) (turn 19) (hypothesis "the words may instead be read as (asks-for-some persuader helping-children-abroad)") (alternative (asks-for-some persuader helping-children-abroad))))
   (states
-    (state (had-not-heard-of person helping-children-abroad) (words "no I have not") (evidence E4) (turn 4)))
+    (state (knows-little-about person helping-children-abroad) (words "no I have not") (evidence E4) (turn 4)))
   (beliefs
     (belief (says-covered person helping-children) (words "I donate to children charity right here in the United States already") (evidence E8) (turn 8) (hypothesis "'already' may only report the gift, not say that it covers children's charity"))
     (belief (believes-neglected person child-protection-and-disaster-relief) (words "People don't usually think about protection from abuse and natural disaster relief.") (evidence E18) (turn 16))

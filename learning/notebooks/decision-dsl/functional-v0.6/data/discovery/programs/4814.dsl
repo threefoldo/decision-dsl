@@ -24,5 +24,5 @@
   (statements
     (choice donate-a-little (words "I will donate 10 cents.") (evidence E14) (turn 10))
     (choice donate-a-little (words "o.k. 20 cents for now agreed and regular for 6 months, o.k.?") (evidence E19) (turn 14))
-    (claim (says-rated-well persuader helping-children-abroad) (by persuader) (words "As of Feb 2018 they were rated 97% transparant and an 88% total rating.") (evidence E8) (turn 5))
-    (claim (says-reaches-recipient persuader helping-children-abroad) (by persuader) (words "Save the Children donations go straight to the needy.") (evidence E11) (turn 7))))
+    (claim (cites-rating persuader helping-children-abroad) (by persuader) (words "As of Feb 2018 they were rated 97% transparant and an 88% total rating.") (evidence E8) (turn 5))
+    (claim (claims-effective persuader helping-children-abroad) (by persuader) (words "Save the Children donations go straight to the needy.") (evidence E11) (turn 7))))

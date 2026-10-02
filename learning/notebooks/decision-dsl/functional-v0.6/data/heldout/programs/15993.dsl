@@ -10,7 +10,7 @@
     (event (appeals-to persuader guilt) (words "How can you be so cruel!") (evidence E19) (turn 19))
     (event (appeals-to persuader pity) (words "'Where\\'s my Mama?' asks the poor orphan girl.") (evidence E21) (turn 21)))
   (states
-    (state (unfamiliar-with person helping-children-abroad) (words "Awww...I will give the unknown charity $10 I guess.") (evidence E6) (turn 10))
+    (state (knows-little-about person helping-children-abroad) (words "Awww...I will give the unknown charity $10 I guess.") (evidence E6) (turn 10))
     (state (needed-for task-pay essentials) (words "Me too.") (evidence E13) (turn 14) (hypothesis "'Me too' after 'I need these two dollars to pay my bills': the person also needs the pay for bills; other reading: agreement with 'you should give two dollars' (would be approves person donate-all)"))
     (state (feels-pressured person persuader) (words "I feel sort of ambushed, but I don't know what else to do.") (evidence E14) (turn 14))
     (state (feels-pressured person persuader) (words "That' swhy I feel ambushed.") (evidence E18) (turn 18) (because (requires person known-legit))))

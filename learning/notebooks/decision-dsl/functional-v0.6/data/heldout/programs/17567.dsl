@@ -21,8 +21,8 @@
     (preference (values person environment) (words "Homeless shelters, food pantries, environmental stuff....") (evidence E13) (turn 12))
     (preference (rejects person workforce-argument) (words "There are probably less doctors because the education is expensive not because there aren't enought children") (evidence E15) (turn 16)))
   (habits
-    (habit (never-gives-to person helping-children) (words "There are three kinds of charities I never donate to:   children, diseases and veterans") (evidence E7) (turn 6) (hypothesis "the words may instead be read as (seldom-gives person helping-children)") (alternative (seldom-gives person helping-children)))
-    (habit (never-gives-to person disease-charities) (words "There are three kinds of charities I never donate to:   children, diseases and veterans") (evidence E7) (turn 6))
-    (habit (never-gives-to person veterans-charities) (words "There are three kinds of charities I never donate to:   children, diseases and veterans") (evidence E7) (turn 6)))
+    (habit (seldom-gives person helping-children) (words "There are three kinds of charities I never donate to:   children, diseases and veterans") (evidence E7) (turn 6) (hypothesis "the words may instead be read as (seldom-gives person helping-children)") (alternative (seldom-gives person helping-children)))
+    (habit (seldom-gives person disease-charities) (words "There are three kinds of charities I never donate to:   children, diseases and veterans") (evidence E7) (turn 6))
+    (habit (seldom-gives person veterans-charities) (words "There are three kinds of charities I never donate to:   children, diseases and veterans") (evidence E7) (turn 6)))
   (statements
     (claim (small-is-enough persuader helping-children-abroad) (by persuader) (words "Every cent helps") (evidence E10) (turn 9))))

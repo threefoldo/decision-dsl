@@ -8,7 +8,7 @@
     (event (asks-about person asker-motive) (words "how did you learn about this particular charity?") (evidence E16) (turn 14))
     (event (asks-about person asker-motive) (words "So many charities just wondering what drew you to this one") (evidence E17) (turn 16)))
   (states
-    (state (unfamiliar-with person helping-children-abroad) (words "I am not sure what Save the children is.") (evidence E3) (turn 2))
+    (state (knows-little-about person helping-children-abroad) (words "I am not sure what Save the children is.") (evidence E3) (turn 2))
     (state (worries-too-little persuader donate-a-little) (words "that sounds like a nominal amount.  are you sure?") (evidence E11) (turn 9))
     (state (hopes-effective person donate-a-little) (words "yes but hopefully this helps some") (evidence E20) (turn 20)))
   (beliefs

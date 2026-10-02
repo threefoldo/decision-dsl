@@ -10,8 +10,9 @@
     (event (asks-about person how-to-give) (words "So do i send a blank check or who do i make it out to?") (evidence E12) (turn 12))
     (event (asks-about person other-charities) (words "Any other good charities that i can donate to?") (evidence E13) (turn 14))
     (event (asks-about person recipient) (words "Yeah, i would love more information!") (evidence E14) (turn 16))
-    (event (heard-of person helping-children-abroad) (words "So just like their commercials say") (evidence E15) (turn 18))
     (event (names-amount person 75) (words "How about i donate $75 now? Agreed?") (evidence E17) (turn 20)))
+  (states
+    (state (knows-of person helping-children-abroad) (words "So just like their commercials say") (evidence E15) (turn 18)))
   (preferences
     (preference (interested-in person charity) (words "I would love to") (evidence E3) (turn 2))
     (preference (pays-by person check) (words "So do i send a blank check or who do i make it out to?") (evidence E12) (turn 12) (hypothesis "'do i send a blank check' says the person would pay by check; other reading: only asks how a check would be made out")))

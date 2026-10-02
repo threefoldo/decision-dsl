@@ -9,7 +9,7 @@
     (event (asks-for-some persuader helping-children-abroad) (words "Would you like to make a donation today?") (evidence E2) (turn 19))
     (event (offers-to-match persuader) (words "i will match your amount too.") (evidence E20) (turn 21)))
   (states
-    (state (reassured-about person helping-children-abroad) (words "Well that makes me feel better.") (evidence E10) (turn 12)))
+    (state (feels-good-about person helping-children-abroad) (words "Well that makes me feel better.") (evidence E10) (turn 12)))
   (beliefs
     (belief (distrusts person charity) (words "I always wonder about charities though and how much really goes to the people they are claiming to help.") (evidence E8) (turn 10) (hypothesis "wondering about charities in general, not distrust of them")))
   (preferences

@@ -2,13 +2,13 @@
   (uses discovered-v1)
   (events
     (event (asks-about persuader giving-habit) (words "Do you donate at all?") (evidence E1) (turn 3))
-    (event (heard-of person helping-children-abroad) (words "I have, but I don't know much about it.") (evidence E7) (turn 8))
     (event (asks-about person persuader-gift) (words "Do you donate to them when you can?") (evidence E8) (turn 10))
     (event (asks-for persuader donate-a-little) (words "And you can donate just a few cents today after we finish!") (evidence E2) (turn 17))
     (event (asks-for-some persuader helping-children-abroad) (words "How much would you like to donate today?") (evidence E16) (turn 19)))
   (states
     (state (means-limited person money) (words "I don't always have extra money to give but even a dollar helps right?") (evidence E4) (turn 4))
-    (state (unfamiliar-with person helping-children-abroad) (words "I have, but I don't know much about it.") (evidence E7) (turn 8))
+    (state (knows-of person helping-children-abroad) (words "I have, but I don't know much about it.") (evidence E7) (turn 8))
+    (state (knows-little-about person helping-children-abroad) (words "I have, but I don't know much about it.") (evidence E7) (turn 8))
     (state (moved-by-need person helping-children) (words "I feel bad for children that grow up with nothing.") (evidence E10) (turn 12))
     (state (moved-by-need person helping-children) (words "It's sad.") (evidence E12) (turn 14)))
   (beliefs

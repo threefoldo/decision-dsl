@@ -15,7 +15,7 @@
     (event (asks-for persuader donate-a-little) (words "But would you like to double that to fifty cents?") (evidence E22) (turn 19))
     (event (acknowledges-gift persuader person) (words "I will take your donation of fifty cents and give to them.") (evidence E23) (turn 21)))
   (states
-    (state (reassured-about person helping-children-abroad) (words "Well that's definitely very comforting.") (evidence E14) (turn 10)))
+    (state (feels-good-about person helping-children-abroad) (words "Well that's definitely very comforting.") (evidence E14) (turn 10)))
   (beliefs
     (belief (distrusts person charity) (words "I know that some charities keep a lot of the money for themselves.") (evidence E19) (turn 10) (hypothesis "a caution about some charities, not distrust of charities as a kind"))
     (belief (small-is-enough person helping-children) (words "I was just making sure that even a little will help.") (evidence E15) (turn 18)))

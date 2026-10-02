@@ -23,4 +23,4 @@
     (judgment (approves person helping-children-abroad) (words "Yes, I feel the exact same way too!") (evidence E5) (turn 10))
     (claim (says-right persuader helping-children-abroad) (by persuader) (words "Yes I believe that making a donation to save the children is moral and helps children that are in need of clothing food and shelter") (evidence E4) (turn 9))
     (claim (small-is-enough persuader helping-children-abroad) (by persuader) (words "Yes, that is adequate") (evidence E14) (turn 17))
-    (claim (says-reaches-recipient persuader helping-children-abroad) (by persuader) (words "I think it would be sent the same day to Save the Children") (evidence E17) (turn 19))))
+    (claim (claims-effective persuader helping-children-abroad) (by persuader) (words "I think it would be sent the same day to Save the Children") (evidence E17) (turn 19))))

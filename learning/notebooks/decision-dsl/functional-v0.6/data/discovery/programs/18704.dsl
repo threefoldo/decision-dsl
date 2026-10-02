@@ -8,7 +8,7 @@
     (event (asks-for persuader donate-a-little) (words "Are you sure even the little amount could help? And it will come right out of the pay you make from this task.") (evidence E13) (turn 11))
     (event (offers-to-match persuader) (words "And since you are willing to help I will match your donate with my pay also") (evidence E18) (turn 15)))
   (states
-    (state (knew-of person helping-children-abroad) (words "Oh, I know that actually.") (evidence E7) (turn 8))
+    (state (knows-of person helping-children-abroad) (words "Oh, I know that actually.") (evidence E7) (turn 8))
     (state (committed-elsewhere person money) (words "I have that for monthly donation with them but I cancelled it at the moment since I just had a baby and trying to save money for my baby.") (evidence E8) (turn 8) (because (life-event person new-baby)))
     (state (rapport-with person persuader) (words "Oh wonderful babies are amazing!") (evidence E11) (turn 10) (hypothesis "a feeling about babies, said in reply to the persuader's own children, not rapport"))
     (state (rapport-with person persuader) (words "oh wow! thank you!") (evidence E19) (turn 16)))

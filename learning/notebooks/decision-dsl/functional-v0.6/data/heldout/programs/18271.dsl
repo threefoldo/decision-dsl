@@ -12,7 +12,7 @@
   (states
     (state (put-off-by person persuader) (words "that is rather abrupt") (evidence E2) (turn 2))
     (state (moved-by-need person helping-children) (words "i do agree they need help") (evidence E3) (turn 4) (hypothesis "'i do agree they need help' agrees with the persuader's claim; it may acknowledge the need without being moved by it"))
-    (state (unfamiliar-with person helping-children-abroad) (words "i have only heard of save the children, but not sure what its for exactly.") (evidence E7) (turn 10))
+    (state (knows-little-about person helping-children-abroad) (words "i have only heard of save the children, but not sure what its for exactly.") (evidence E7) (turn 10))
     (state (feels-good-about person helping-children-abroad) (words "it is so nice to help the innocent children.") (evidence E17) (turn 20)))
   (habits
     (habit (contributes-regularly person charity) (words "i do often donate to charities through my kids school fundraisers.") (evidence E4) (turn 6)))

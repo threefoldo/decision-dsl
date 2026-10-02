@@ -13,4 +13,4 @@
     (choice (one-of donate-all donate-a-little) (words "I sure would!") (evidence E5) (turn 18))
     (choice donate-a-little (words "I will donate a dollar!") (evidence E10) (turn 20))
     (judgment (approves person helping-children-abroad) (words "That sounds great!") (evidence E9) (turn 20))
-    (claim (says-reaches-recipient persuader helping-children-abroad) (by persuader) (words "I'm not sure but the research team will collect all donations and send it to Save the Children.") (evidence E8) (turn 19))))
+    (claim (claims-effective persuader helping-children-abroad) (by persuader) (words "I'm not sure but the research team will collect all donations and send it to Save the Children.") (evidence E8) (turn 19))))
