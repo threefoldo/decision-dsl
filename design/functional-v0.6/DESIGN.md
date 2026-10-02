@@ -1,133 +1,228 @@
-# functional-v0.6: concepts, rules, and discovery through failure
+# functional-v0.6: concepts and reasoning-rule discovery
 
-2026-10-02. From Norman's "DecisionDSL: Concept and Reasoning Rule Discovery Architecture" (pasted 2026-10-02; the
-paste ends partway through its §17, "Conclusion accuracy is not enough"). He said: "Make it v0.6, which is quite
-different from previous versions."
+2026-10-02. **The design is Norman's "DecisionDSL: Concept and Reasoning Rule Discovery Architecture"** (pasted
+2026-10-02; the paste ends partway through its §17). He said: "Make it v0.6, which is quite different from previous
+versions", and "The idea I pasted before contains the general design. Don't rely only the paper."
+
+Each section below takes one part of the paste (its section numbers in brackets) and says how v0.6 builds it. The
+AI-Newton paper (arXiv:2504.01538) is a supporting reference only (§12 below).
 
 His answers before building:
 - the 4814 walk-through is the idea;
-- support / oppose / outweigh rules are **not seeded**: the discovery engine may propose them, if they repair
-  failures and are reused;
+- support / oppose / outweigh are **not seeded**, and only the discovery engine may propose them;
 - candidate concepts come from **enumerative search** over primitives, not from the LLM.
 
-## 1. The problem
+## 1. Purpose and first milestone [paste §1, §17]
 
-Observed context → **? reasoning process ?** → observed conclusion. The first milestone, as the paste states it:
+Observed context → **? reasoning process ?** → observed conclusion. The person's internal trajectory is not
+observable. The LLM is limited to semantic extraction, and it does not invent the reasoning.
 
-> Construct at least one plausible, executable, reusable reasoning program that transforms the observed context into
-> the observed conclusion.
+First milestone: **at least one plausible, executable, reusable reasoning program per decision** that turns the
+observed context into the observed conclusion.
 
-The paste also separates outcome correctness from reasoning-process plausibility. A program that reaches the stated
-choice is not thereby the person's reasoning.
+Later stages:
+- several candidate programs per decision;
+- comparison of the alternatives;
+- process evidence;
+- coverage of the major reasoning families.
 
-## 2. Three layers, and a loop
+Outcome correctness is kept apart from process plausibility [§17]. Two programs that both reach the stated choice
+are both reported, and neither counts as the person's reasoning because it reaches the choice.
 
-| layer | what it holds | who writes it |
-|---|---|---|
-| observations | what the evidence states, in kinds: event, state, belief, preference, habit, goal, relation, action, statement (the choice, judgments, reasons, claims), with words and turn | the LLM (extraction), and nothing else |
-| concepts | executable functions over observations and other concepts: what reasoning-relevant property can be computed | the concept library; new ones come from the discovery engine |
-| rules | how observations, concepts and reasoning states produce new states, and finally a choice | the rule library; new or extended ones come from the discovery engine |
+## 2. Three layers [paste §2]
 
-The loop:
+Semantic observations → functional concepts → reasoning rules.
+
+| layer | answers | example (from the paste) | example (PersuasionForGood) |
+|---|---|---|---|
+| observation | what the evidence states | `requires_relocation(JobA)`, `prefers(Alice, family_stability)` | `(needed-for task-pay essentials)` at turn 12, "I also need the money for gas" |
+| concept | what reasoning-relevant property can be computed from the observations | `family-disruption(person, option)` = high if relocation and settled children | `condition-met(person, option)`: a condition the person set was answered, then approved, in that order (4814) |
+| rule | given these conditions, what inference or reasoning operation comes next | `IF preference(P,X) AND option-threatens(O,X) THEN oppose(P,O,X)` | `IF condition-met(P,O) AND serves-a-want(O) THEN choose O` |
+
+**The rule library is the intellectual centre** [§2]. Concepts exist to make good, reusable rules possible [§3].
+
+## 3. Architecture [paste §4]
 
 ```text
-observations ─▶ concepts ─▶ rules ─▶ search ─▶ chains ─▶ compare with the stated choice
-                                                              │
-                                     match: keep, rank the strongest
-                                     failure ─▶ discovery engine:
-                                        1. another combination of existing rules (the search already does this)
-                                        2. a different composition of existing rules
-                                        3. an existing rule, minimally extended (one condition relaxed)
-                                        4. a new concept: a small function over the observations that supplies a
-                                           premise some existing rule is missing
-                                     ─▶ score across all cases ─▶ accept or reject ─▶ search again
+text → LLM extractor → semantic data store → concept library → rule library → reasoning search
+     → predicted conclusion → compare with the observed one
+         match   → simplify, validate
+         failure → discovery engine → new rule | rule extension | new concept → search again
 ```
 
-The principle carried over from AI-Newton: **a concept is not invented on its own. It exists because it lets an
-existing, or minimally changed, rule reconstruct a decision, and because it does so in more than one case.**
+## 4. Semantic observations [paste §5]
 
-## 3. How each layer is built here
+**Ontology.** The paste's kinds, merged with the kinds Norman settled on 2026-09-30:
 
-**Observations (the semantic data store).**
-- One store per decision, holding everything the evidence states, at its turn. This is richer than a v0.5 program:
-  the store keeps what no current rule reads, because discovery searches over it.
-- Norman's rule "anything in the program should be usable by chains" applies to the **program**. A concept or rule
-  enters the program only when the search can use it, and the store is what the search draws from.
-- The vocabulary is controlled. It starts from the v0.5 predicates, and a new observation predicate is added only
-  when none fits. It is named generally, so it can recur across cases. Without a shared vocabulary, nothing can be
-  reused.
+| kind | from | example |
+|---|---|---|
+| event | paste, Norman | `offered(Alice, JobA)`; "I cancelled it" |
+| state | paste, Norman (all feelings are states) | `children_settled(...)`; "I feel good about this" |
+| preference | paste, Norman (wants are preferences) | `prefers(Alice, higher_income)`; "I'd rather donate locally" |
+| belief | paste, Norman (general views) | |
+| statement | paste, Norman (choice, judgment, reason, claim) | "Maybe you are getting something if I donate, but no" |
+| goal | paste | what the person is trying to achieve |
+| relation | paste | between entities ("my own grandchildren") |
+| option | paste | the options and their properties (scenario) |
+| action | paste | what the person does in the conversation (asks, changes the subject) |
+| habit, bias | Norman | "every year I give to St Jude" |
+| time | paste | the turn of each observation |
+| conclusion | paste | the observed choice: the target, never an input |
 
-**Concepts.**
-- A concept is `(concept NAME (says "...") (when ...) (then (add (NAME ...))))`. Its body is a composition of
-  primitives over observations and other concepts:
-  - `and` (conjunction);
-  - `exists` (a pattern);
-  - `no` (absence);
-  - `before` (turn order);
-  - `same` (shared arguments).
-- Concepts are relational (true or false of their arguments), not numeric.
-- A concept may read a statement observation (a judgment, a claim, the other side's choice). It never reads the
-  person's own choice, because that is the conclusion being explained.
+**Observations, not inferences.** "Alice values family more than money" is not written unless it was said. It is a
+candidate inference, and the search may derive it [§5].
 
-**Rules.** These are the v0.5 rules, which read concepts as well as observations. No support, oppose or outweigh
-rules are seeded.
+**The store is richer than any program.** The store keeps every observation, including ones no current rule or
+concept reads, because discovery searches over it. Norman's rule "anything in the program should be usable by
+chains" applies to the program, which holds what a found chain uses. The vocabulary is controlled: a new observation
+predicate is named generally, so it can recur across decisions.
 
-**Search.** This is the v0.5 runtime: chains, statements as constraints, and the strongest chains.
+## 5. Concepts as functions [paste §6–§8]
 
-## 4. The discovery engine
+**Definition [§6].** A concept is an executable function `C : X1 × … × Xn → Y`. Its inputs are observations,
+entities, context, other concepts and intermediate reasoning states. Its value is boolean, categorical (`'high`,
+`'low`) or numeric (an amount, a count, a difference). In the DSL:
 
-- **Failure:** no chain agrees with the person's stated choice.
-- **Stage 3 (rule extension):** for each rule whose conclusion leads to the stated choice, drop one of its conditions
-  and see whether a chain now reaches the choice.
-- **Stage 4 (concept discovery):** for each rule that would reach the choice, take the premise that is missing in this
-  case. Then enumerate candidate concepts that would supply it. A candidate is a conjunction of 1 to 3 observation
-  patterns from the case, generalized: constants become variables wherever two patterns share them. A `before` order
-  is optional.
-- **Scoring:** every candidate is run on **all** the cases:
+```racket
+(define-concept condition-met (person option)
+  (says "the person set a condition, the other side answered it, and the person then approved")
+  (and (exists (asks-about person ?c) (at ?t1))
+       (exists (claim ?other ?c) (at ?t2))
+       (exists (approves person option) (at ?t3))
+       (before ?t1 ?t2) (before ?t2 ?t3)))
+```
 
-  | measure | what it counts |
-  |---|---|
-  | explanatory gain | failures it repairs |
-  | breakage | cases where a chain it enables contradicts the stated choice |
-  | reuse | cases where it holds at all |
-  | compression | patterns it replaces |
-  | complexity | number of conditions |
-  | redundancy | it holds in exactly the cases an existing concept holds in |
+The runtime evaluates each concept over a decision's store, and adds `(condition-met person donate-a-little #t)` or a
+value, which rules read.
 
-  Weights are experimental. Acceptance needs gain of at least 1, reuse in at least 3 cases, and no breakage, and the
-  accepted concepts and rules are listed for Norman's review.
+**Hierarchy [§7].** Every concept records its level. Higher levels may use lower ones, so it forms a graph.
 
-## 5. What is built, and where
+| level | what | examples |
+|---|---|---|
+| 0 | observational primitives: data, not discovered | `needed-for`, `asks-about`, a choice |
+| 1 | local functional concepts | amount of an option, a request named an amount |
+| 2 | relational concepts | an option serves a goal; a condition was satisfied; one statement is consistent with a belief |
+| 3 | reasoning concepts | benefit, cost, risk, acceptability, dominance of one option over another |
+| 4 | process concepts | consider, retrieve, eliminate, compare, revise a belief, commit |
 
-- Runtime: `lib/representation/functional-v0.6/`.
-- Data and notebooks: `learning/notebooks/decision-dsl/functional-v0.6/`.
-- The 20 PersuasionForGood conversations are the first cases, with the evidence and functions of the earlier steps.
-  Observations are extracted afresh into the store.
+**Primitive vocabulary [§8].** Concepts are compositions of exactly these primitives, which the DSL implements:
 
-## 6. From the AI-Newton paper (arXiv:2504.01538; review in learning/reference/ai-newton-review/REVIEW.md)
+| group | primitives |
+|---|---|
+| selection | `match` `filter` `select` `exists` `forall` `count` |
+| comparison | `equal` `compare` `greater-than` `less-than` `difference` |
+| time | `before` `after` `during` |
+| relation | `supports` `conflicts` `satisfies` `violates` |
+| logic | `and` `or` `not` |
+| aggregation | `aggregate` `sum` `weighted-sum` `max` `min` `threshold` |
 
-1. **Two levels.**
-   - A *case program* reconstructs one decision, like AI-Newton's specific law.
-   - A *library rule* is proposed only when the same case-level pattern reconstructs several decisions, like its
-     general law.
-2. **Rule extension adds as well as relaxes.** AI-Newton's plausible reasoning restores a general law that fails by
-   **adding a term**: kinetic-energy conservation plus an elastic potential. Stage 3 therefore tries both:
-   - dropping one condition;
-   - adding one alternative condition from the case's observations.
-3. **Two sources of concepts.**
-   - Repairing a failure, as in Norman's §12.
-   - Compressing a pattern that recurs across case programs, like AI-Newton's "conserved quantity becomes a concept".
-4. **Concepts about a person record how they are observed**, as AI-Newton's intrinsic concepts (mass) record their
-   measurement procedure, so the same concept is recovered the same way in each case.
-5. **Equivalent concepts are merged, and the equivalence is reported.** Two concepts found by different routes that
-   hold in exactly the same cases are one concept (cf. inertial and gravitational mass).
-6. **Simplest first.**
-   - Work on the failed decisions with the fewest observations first.
-   - Enumerate concepts of size 1, then 2, then 3, raising the bound only when nothing is found (cf. era control).
+Candidate generation is program synthesis over this vocabulary, not natural-language brainstorming [§8].
 
-What does **not** transfer:
+## 6. Reasoning rules and rule families [paste §9–§10]
+
+Rules operate on observations, concepts and intermediate reasoning states, and may invoke concepts [§9]. The initial
+library is the v0.5 library: limits, wants, what the person will not take, and the choice.
+
+**Rule families [§10]** are the substrate from which rules are discovered. Each family is a rule template with slots
+for concepts:
+
+| family | template | in v0.6 |
+|---|---|---|
+| elimination | violates a hard constraint → remove from consideration | seeded (v0.5's `cannot-pay`, `the-one-they-would-take`) |
+| threshold | value above an acceptable level → reject | template for discovery |
+| comparison | value(A) > value(B) → prefer A | template |
+| dominance | A ≥ B on every relevant dimension and > on one → prefer A | template |
+| aggregation | several consequences → aggregate | template |
+| causal inference | A causes B, and B threatens G → A threatens G | template |
+| belief update | new evidence conflicts with a belief → revise it | template |
+| support | X promotes a preferred state → support X | template, **not seeded** (Norman) |
+| conflict | X threatens a preferred state → oppose X | template, **not seeded** |
+| outweigh | support and oppose, with importance → reject | template, **not seeded** |
+
+## 7. Reasoning reconstruction [paste §11]
+
+Search for programs `P(C) = Y`: concept evaluations and rule applications from the observed context to the observed
+choice. It uses the v0.5 search:
+- chains;
+- the person's statements as constraints;
+- the strongest chains ranked first (Norman, 2026-09-30).
+
+## 8. Discovery through failure [paste §12]
+
+A **failure** is a decision where no program reaches the observed choice. The engine searches in increasing order of
+theoretical cost:
+
+1. **Alternative existing rules:** another combination of known concepts and rules. The search does this.
+2. **Rule composition:** known rules composed differently, for example a chain the search bounds prevented.
+3. **Rule extension:** a minimally modified existing rule, with one condition relaxed, one alternative condition
+   added, or one family template instantiated with known concepts.
+4. **Concept discovery:** a new function over the observations, enumerated from the primitives (§5). The size bound
+   is raised only when nothing smaller works.
+
+A concept or rule is created because it repairs an explanatory failure [§12].
+
+## 9. Evaluating concepts [paste §13–§14]
+
+Find `F` with `(T + F)(C) = Y`, of least needed complexity, that improves reconstruction **beyond this case** [§13].
+Each candidate is run on every decision and scored on the paste's six dimensions [§14]:
+
+| dimension | measured as |
+|---|---|
+| explanatory gain | previously unexplained decisions now reconstructed |
+| reuse | rules and programs that use it, and decisions where it holds |
+| generalization | gain on held-out decisions, not used to propose it |
+| compression | how far it shortens rules: patterns it replaces |
+| complexity | number of primitives and conditions |
+| redundancy | equal to an existing concept on every decision; then merge or reject |
+
+`Score(C) = α·EG + β·Reuse + γ·Generalization + δ·Compression − λ·Complexity − μ·Redundancy`. The weights stay
+experimental, not psychological claims [§14]. The scores are reported per dimension, and acceptance is first set as a
+minimum: gain of at least 1, reuse in at least 3 decisions, no new contradiction of a stated choice, and not
+redundant. Accepted concepts are listed for Norman's review.
+
+## 10. Rule discovery and rule evaluation [paste §15–§16]
+
+**Discovery [§15].** Once several decisions have programs, look for shared structure among them: the same concepts
+leading to the same kind of conclusion. Propose a rule for that structure, then generalize. The path runs from
+case-specific program, to shared pattern, to domain rule, to general reasoning rule.
+
+**Evaluation [§16]:** `Score(R) = α·Coverage + β·ReconstructionAccuracy + γ·Transfer + δ·Compression − λ·Complexity`.
+
+| dimension | measured as |
+|---|---|
+| coverage | decisions where it can fire |
+| reconstruction accuracy | when it fires, how often the program reaches the stated choice |
+| transfer | across people, scenarios and wordings; held-out decisions |
+| compression | narrower rules it replaces |
+| complexity | predicates, concepts, branches, parameters, exceptions |
+
+The library checklist (quality and MECE, `decision-library-update`) applies to every accepted rule.
+
+## 11. Build
+
+- **Runtime:** `lib/representation/functional-v0.6/`. This is v0.5's search plus:
+  - `define-concept`, with the primitives of §5 and concept values;
+  - the observation store;
+  - rule-family templates.
+- **Discovery engine:** stages 3–4 and the scoring of §9–§10, with enumerative search.
+- **Data and notebooks:** `learning/notebooks/decision-dsl/functional-v0.6/`. The 20 PersuasionForGood decisions,
+  with observations extracted afresh into the store in the ontology of §4. Some are held out, for generalization and
+  transfer.
+
+## 12. Supporting reference: AI-Newton (arXiv:2504.01538)
+
+Review: `learning/reference/ai-newton-review/REVIEW.md`. The paste's analogy table [§3] comes from it. Points the
+build takes from the paper, all of which fit inside the paste's design:
+- **Plausible reasoning extends a failing law by adding a term.** Hence stage 3 also adds an alternative condition,
+  not only relaxes one.
+- **A quantity conserved across an experiment becomes a concept.** Hence concepts also come from patterns that recur
+  across programs, which is the paste's compression [§14.4].
+- **Intrinsic concepts are defined by their measurement procedure.** Hence a concept about a person records which
+  observations define it.
+- **Simplest experiments and smallest expressions first (era control).** Hence the size bound is raised only when
+  nothing is found.
+
+What does not transfer:
 - controlled-variable analysis, because a decision cannot be re-run;
 - a numeric noise model;
-- rediscovering known laws as the test, because there is no agreed list of human reasoning rules.
-
-Acceptance therefore rests on repairs, reuse, transfer to held-out decisions and compression.
+- a known set of laws to rediscover.

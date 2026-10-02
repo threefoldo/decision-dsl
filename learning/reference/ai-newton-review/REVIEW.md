@@ -7,7 +7,8 @@ The supplementary materials, which hold the DSL, the recommendation engine and t
 as [39] and are **not** in this folder.
 
 Read 2026-10-02 at Norman's request, while building functional-v0.6
-([design](../../../design/functional-v0.6/DESIGN.md)), which takes its structure from this system.
+([design](../../../design/functional-v0.6/DESIGN.md)). The design follows Norman's own architecture; this paper is
+the system his analogy table draws on.
 
 ## 1. What the system does, in its own numbers
 
@@ -98,9 +99,10 @@ LLMs could later replace or augment the DSL, the recommendation engine and the p
    for a different reason: so that invented explanations do not mix with observations. The paper's own outlook
    (LLMs proposing candidates later) matches the "both" option Norman declined for now.
 
-## 5. Changes to the v0.6 design that follow
+## 5. What the v0.6 build takes from it
 
-Recorded in [design/functional-v0.6/DESIGN.md](../../../design/functional-v0.6/DESIGN.md) §6:
+The v0.6 design is Norman's pasted architecture. This paper is a supporting reference, recorded in
+[design/functional-v0.6/DESIGN.md](../../../design/functional-v0.6/DESIGN.md) §12:
 - two levels, case program and library rule;
 - rule extension both relaxes a condition and adds one;
 - concepts come from repairs and from compression;
