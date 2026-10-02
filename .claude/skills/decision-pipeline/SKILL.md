@@ -64,6 +64,23 @@ report:
   "why"}`. The manager's decisions are case judgements. They are never written into the library. A kind of decision
   that recurs is a candidate for library maintenance.
 
+## functional-v0.6: observations, concepts, discovery (Norman, 2026-10-02)
+
+v0.6 (`lib/representation/functional-v0.6`, design `design/functional-v0.6/DESIGN.md`) follows Norman's "Concept and
+Reasoning Rule Discovery Architecture". v0.5 stays as its notebooks used it.
+- **Step 4 writes an observation store**, not a usable-only program. The store records everything the words state,
+  in ten kinds (event, state, belief, preference, habit, bias, goal, relation, action; statements apart), because
+  discovery searches over what no rule reads yet. Instructions: `learning/notebooks/decision-dsl/functional-v0.6/OBSERVE.md`.
+  New predicates go in `new_predicates`, and the manager adds them to `observations-v1`.
+- **Concepts** (`define-concept`) are executable functions over observations, built from the primitive vocabulary.
+  Rules read concepts as well as observations.
+- **Discovery** (`functional-v0.6/discover.py`) is triggered by failures, meaning a stated choice that no chain
+  reaches. It tries a rule extension (stage 3) before a new concept (stage 4), scores each candidate on all decisions,
+  and accepts the best into `discovered-v1`. Every run keeps held-out decisions apart, to check generalisation.
+- **Before acting on a discovery result,** check what the validation showed (DESIGN §13). A repair should be clean, with
+  no event after the choice. A candidate that does not generalise on held-out decisions is not a finding. Equivalent
+  predicates from different agents fragment the vocabulary and block reuse.
+
 ## Rules that hold at every step
 
 1. **Outcome-blind.** Steps 1–5 never see what the person finally did.

@@ -88,6 +88,14 @@ checked by reading, and the result is recorded in the design note.
     decision of the latest run are listed. A rule that never fires across pilots is reviewed for removal.
 18. (auto) **Stratified:** no cycle through `(no ...)`, and the runtime loads the library.
 
+## Candidates from the discovery engine (functional-v0.6)
+
+In v0.6, candidates also come from `learning/notebooks/decision-dsl/functional-v0.6/discover.py`: rule extensions and
+concepts, each scored for explanatory gain, reuse, accuracy, complexity and redundancy. An accepted candidate goes into
+`discovered-v1` with its scores, marked for Norman's review, and its `elsewhere` must still be written for another
+domain on review. Run the checklist above on it, and report its held-out result next to its discovery score. A
+candidate that helps the discovery set but contradicts statements on held-out decisions is rejected.
+
 ## Step 1: collect the gaps
 
 Collect every gap record (`{"function", "kind": "predicate"|"rule", "note"}`) and every blocked need
