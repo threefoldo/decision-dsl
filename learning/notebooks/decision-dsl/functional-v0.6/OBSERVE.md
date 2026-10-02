@@ -486,6 +486,14 @@ essentials)", "function": "F2", "evidence": "E6", "hypothesis": null, "alternati
   donate, but no" → `(suspects-gain person persuader)`; "im in need myself" → `(none-to-spare person money)`). The
   search reads it like any item, and a chain through it is a chain through the person's own reason, which ranks
   first. If no predicate can state the reason, propose one in "new_predicates" and use it.
+  **A reason may come after the choice** (Norman, 2026-10-02: "count the reasons that answer the refusal"): when the
+  person states a choice and, in a later turn, explains it, typically in reply to a challenge or a renewed ask, that
+  explanation is a reason `for` the first statement of the choice. Example: "No. Not at this time." (turn 6), then,
+  asked "Does your heart not go out…?", "…we're here doing bullshit for $2. The struggle is real" (turn 8) and "I also
+  donate from time to time. Just not doing it right now." (turn 10): `(means-limited person money)` and
+  `(stopped-giving person charity)` are reasons `for` the turn-6 choice. The item is still written in its own kind
+  too. A reason counts from the choice it answers, so a chain through it is not "after the choice". Only what
+  explains the choice is a reason: small talk, questions and new topics after it are not.
 - **judgment:** of this recipient or gift, as `(approves person X)` ("they do great work", "that sounds great") or
   `(doubts person X)` ("I don't know if it would actually go to a foundation"). X is the goal
   (`helping-children-abroad`) or an option.
@@ -507,8 +515,108 @@ want (preference), a feeling (state), the means of payment (preference).
 
 ## The person predicates, by category
 
+**event**
+- `(takes agent option)`: ?1 takes option ?2
+- `(has-given-to agent goal)`: ?1 has given to kind of goal ?2 before, once or more
+- `(asks-for agent option)`: ?1 asks for option ?2, as the current request
+- `(asks-for-some agent goal)`: ?1 asks the person to take some option serving goal ?2, without naming which
+- `(offers-to-match agent)`: ?1 offers to add as much as the person gives
+- `(asks-about agent topic)`: ?1 asks about ?2 before deciding *(no rule reads it yet)*
+- `(gave-example agent goal)`: ?1, someone other than the decision-maker, has given to kind of goal ?2
+- `(leaves-undecided agent)`: ?1 leaves the decision without stating a choice *(no rule reads it yet)*
+- `(names-amount agent amount)`: ?1 names amount ?2, which none of the options is *(no rule reads it yet)*
+- `(stopped-giving agent goal)`: ?1 stopped a regular gift toward kind of goal ?2
+- `(life-event agent topic)`: ?1 went through ?2, a change in their life (for example new-baby, job-loss, move) *(no rule reads it yet)*
+- `(answers agent agent topic)`: ?1 answers ?2's question about ?3 *(no rule reads it yet)*
+- `(claims-amount agent amount)`: ?1 states amount ?2 (a number of dollars) *(no rule reads it yet)*
+- `(acknowledges-gift agent agent)`: ?1 thanks ?2 for a gift as already made *(no rule reads it yet)*
+- `(answered-satisfactorily agent topic)`: ?1's question about ?2 was answered and ?1 accepted the answer *(no rule reads it yet)*
+- `(appeals-to agent topic)`: ?1 appeals to ?2 (for example moral-duty, pity, guilt) to move the person *(no rule reads it yet)*
+- `(cites-rating agent topic)`: ?1 cites an outside rating that ?2 is reliable *(no rule reads it yet)*
+- `(cites-unit-cost agent goal amount)`: ?1 says one unit of help toward goal ?2 costs ?3 dollars *(no rule reads it yet)*
+- `(claims-effective agent topic)`: ?1, who asks, tells the person that ?2 (an option or goal) achieves what it is for, or that the money reaches it *(no rule reads it yet)*
+- `(describes agent goal)`: ?1 describes what goal ?2 does, unasked *(no rule reads it yet)*
+- `(points-to-need agent goal)`: ?1, who asks, points to the need behind goal ?2 *(no rule reads it yet)*
+- `(retracts agent option)`: ?1 takes back an earlier statement of option ?2 as a mistake *(no rule reads it yet)*
+- `(states-payment agent amount)`: ?1 states that the payment at stake is ?2 dollars *(no rule reads it yet)*
+- `(treats-as-decided agent agent)`: ?1 speaks as though ?2 has already decided, before ?2 has stated a choice *(no rule reads it yet)*
 
-Judgments (statements, never facts): 
+**state**
+- `(needed-for resource topic)`: resource ?1 is needed for ?2
+- `(same-situation agent agent)`: ?1 is in the same situation as ?2
+- `(spare-only agent resource)`: ?1 has only ?2 free to spend, a part of a larger resource
+- `(none-to-spare agent resource)`: ?1 has none of ?2 to spare
+- `(committed-elsewhere agent resource)`: ?1 has already committed part of ?2 to other uses
+- `(worries-too-little agent option)`: ?1 worries that option ?2 is not enough *(no rule reads it yet)*
+- `(moved-by-need agent goal)`: ?1 is moved by the need behind kind of goal ?2
+- `(means-limited agent resource)`: ?1 has limited means in ?2: not all of it is free, though a little may be
+- `(feels-duty agent goal)`: ?1 feels a duty to help toward kind of goal ?2
+- `(rapport-with agent agent)`: ?1 has friendly rapport with ?2 *(no rule reads it yet)*
+- `(feels-good-about agent topic)`: ?1 feels glad or good about ?2 *(no rule reads it yet)*
+- `(feels-pressured agent agent)`: ?1 feels pressed by ?2 into deciding *(no rule reads it yet)*
+- `(has-condition agent topic)`: ?1 lives with condition ?2 (for example disability, illness) *(no rule reads it yet)*
+- `(hopes-effective agent option)`: ?1 hopes option ?2 achieves something, without saying they believe it *(no rule reads it yet)*
+- `(in-circumstance agent topic)`: ?1 is in passing circumstance ?2 (for example early-morning, tired) *(no rule reads it yet)*
+- `(knows-little-about agent topic)`: ?1 knows little or nothing about ?2 *(no rule reads it yet)*
+- `(knows-of agent topic)`: ?1 already knows of ?2 (a recipient or cause) before being asked *(no rule reads it yet)*
+- `(located-in agent topic)`: ?1 lives or is located in place ?2 *(no rule reads it yet)*
+- `(new-to agent topic)`: ?1 has only recently started ?2 and does not yet know what it yields *(no rule reads it yet)*
+- `(put-off-by agent agent)`: ?1 is put off by the manner in which ?2 acted or asked *(no rule reads it yet)*
+- `(receives-aid agent topic)`: ?1 receives assistance ?2 (for example food benefits) *(no rule reads it yet)*
+- `(regrets agent topic)`: ?1 deplores condition ?2 of the world *(no rule reads it yet)*
+- `(scarce-for agent resource)`: ?2 is hard for ?1 to come by *(no rule reads it yet)*
+- `(too-little-for-effort agent resource)`: ?1 holds that ?2 is already too little return for the effort it took *(no rule reads it yet)*
+- `(uncomfortable-disclosing agent topic)`: ?1 is uncomfortable telling ?2 to the other party *(no rule reads it yet)*
+
+**belief**
+- `(says-covered agent goal)`: ?1 says their existing contribution covers kind of goal ?2
+- `(doubts-effect agent option)`: ?1 doubts that option ?2 achieves what it is for
+- `(small-is-enough agent goal)`: ?1 believes a small amount achieves goal ?2
+- `(believes-effective agent option)`: ?1 believes option ?2 achieves what it is for
+- `(takes-task-as agent topic)`: ?1 takes the task to be ?2, not the decision posed *(no rule reads it yet)*
+- `(distrusts agent goal)`: ?1 distrusts recipients of kind ?2 (for example non-profits in general)
+- `(suspects-gain agent agent)`: ?1 suspects that ?2, who asks, gains from the gift
+- `(believes-neglected agent goal)`: ?1 believes that need ?2 gets little attention from most people *(no rule reads it yet)*
+- `(believes-payment-is agent amount)`: ?1 takes the payment at stake to be ?2 dollars *(no rule reads it yet)*
+- `(expects-growing-need agent goal)`: ?1 expects the need behind kind of goal ?2 to keep growing *(no rule reads it yet)*
+- `(has-alternatives agent goal)`: ?1 sees many other recipients of kind ?2 that a gift could go to *(no rule reads it yet)*
+- `(knows-need agent goal)`: ?1 knows of a need of kind ?2 from what they have seen, heard or lived *(no rule reads it yet)*
+- `(not-expected-of agent goal)`: ?1 holds that people in their situation are not expected to give toward ?2 *(no rule reads it yet)*
+- `(opposes-goal agent goal)`: ?1 holds that goal ?2 should not be served (for example, that the harm it would prevent is welcome) *(no rule reads it yet)*
+- `(pessimistic-about agent topic)`: ?1 expects condition ?2 not to change for the better *(no rule reads it yet)*
+- `(says-right agent goal)`: ?1 says that giving toward goal ?2 is the right or moral thing to do *(no rule reads it yet)*
+
+**preference**
+- `(values agent goal)`: ?1 values goal ?2
+- `(moves-action-later agent option)`: ?1 moves the action ?2 outside the decision setting
+- `(puts-first agent goal)`: ?1 puts ?2 first
+- `(keeps agent resource)`: ?1 prefers to keep all of ?2
+- `(considers agent option)`: ?1 is considering option ?2, not yet committed to it *(no rule reads it yet)*
+- `(interested-in agent goal)`: ?1 is interested in taking some option serving goal ?2
+- `(pays-by agent topic)`: ?1 would pay by means ?2 *(no rule reads it yet)*
+- `(requires agent property)`: ?1 takes an option only if what it serves has property ?2
+- `(rejects agent agent)`: ?1 rejects what ?2 offered: a claim, a reason, a source, or the request *(no rule reads it yet)*
+- `(intends agent topic)`: ?1 says they will do ?2 later, outside the conversation *(no rule reads it yet)*
+- `(recruits-others-for agent goal)`: ?1 means to ask other people to give toward ?2 *(no rule reads it yet)*
+- `(wants-assured-of agent property)`: ?1 wants to be sure that what they give to has property ?2, without saying it lacks it *(no rule reads it yet)*
+
+**habit**
+- `(contributes-regularly agent goal)`: ?1 already contributes regularly to kind of goal ?2
+- `(seldom-gives agent goal)`: ?1 seldom gives toward kind of goal ?2 *(no rule reads it yet)*
+- `(holds-choice agent)`: ?1 holds to a choice already stated when asked again *(no rule reads it yet)*
+- `(researches-first agent goal)`: ?1 habitually looks into a recipient of kind ?2 before committing to give to it *(no rule reads it yet)*
+- `(seldom-spends-on agent topic)`: ?1 seldom spends money on things of kind ?2 *(no rule reads it yet)*
+
+**goal**
+- `(aims-at agent topic)`: ?1 is trying to achieve ?2 *(no rule reads it yet)*
+
+**relation**
+- `(related-to agent topic topic)`: ?1 stands in relation ?3 to ?2 (for example supports, cares-for, works-with) *(no rule reads it yet)*
+
+**action**
+- `(does agent topic)`: ?1 does ?2 in the conversation (for example changes-subject, looks-up, jokes) *(no rule reads it yet)*
+
+Judgments (statements, never facts): `(approves agent topic)`: ?1 approves of ?2: a statement, which constrains chains and is never read by a rule; `(doubts agent topic)`: ?1 doubts that ?2 (this recipient, goal or gift) does what it is for: a judgment, never read by a rule
 
 ## The rules (for reference)
 

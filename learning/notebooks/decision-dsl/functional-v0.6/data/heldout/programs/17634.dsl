@@ -27,6 +27,7 @@
   (statements
     (choice give-nothing (words "I dont think I am going to donate today") (evidence E14) (turn 14))
     (reason (for E14) (requires person verified-by-own-research) (words "Like I said before I like to take the time to research the charity  before I donate, so I would want to do some reasearch before just agreeing to donate.") (evidence E16) (turn 16))
+    (reason (for E14) (researches-first person charity) (words "Like I said before I like to take the time to research the charity  before I donate") (evidence E17) (turn 16))
     (judgment (approves person helping-children-abroad) (words "wow that sounds like a really good charity.") (evidence E7) (turn 10))
     (claim (moves-action-later person donate-a-little) (by persuader) (words "i hoped you would give some money to this charity but for the moment you want to research.") (evidence E20) (turn 19))
     (claim (moves-action-later person donate-all) (by persuader) (words "i hoped you would give some money to this charity but for the moment you want to research.") (evidence E20) (turn 19))))

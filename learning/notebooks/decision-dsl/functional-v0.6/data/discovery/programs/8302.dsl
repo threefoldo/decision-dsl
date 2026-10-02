@@ -21,4 +21,6 @@
     (action (does person changes-subject) (words "Are you receiving any indication when this is over?") (evidence E17) (turn 10)))
   (statements
     (choice give-nothing (words "No.") (evidence E5) (turn 6))
-    (choice give-nothing (words "I would like to donate $0") (evidence E20) (turn 16))))
+    (choice give-nothing (words "I would like to donate $0") (evidence E20) (turn 16))
+    (reason (for E5) (means-limited person money) (words "The struggle is real") (evidence E12) (turn 8))
+    (reason (for E5) (stopped-giving person charity) (words "Just not doing it right now.") (evidence E15) (turn 10))))

@@ -37,7 +37,8 @@ is a statement.
 - **The choice** constrains the chains: a chain to another option fails. Its option is matched from what was
   declared by the scenario's options. For example, "0.40" of a $2 payment is `donate-a-little`.
 - **A reason** is linked to the choice it gives a reason for (`because`). A choice with a stated reason is explained
-  in the person's own words. No rule is added to derive it.
+  in the person's own words. No rule is added to derive it. A reason said in a later turn that answers the choice
+  counts from the choice (a chain through it is not "after the choice").
 - **A judgment** of the recipient or gift ("they do great work", "I don't know if it would actually go to a
   foundation") constrains which facts a chain may rest on, as approval did.
 - **A claim** the decision rests on is recorded as said, with who said it.
@@ -129,7 +130,10 @@ A statement is a participant's own declaration about this decision. Record each 
 - **judgment:** of this recipient or gift: approval ("they do great work") or doubt ("I don't know if it would actually
   go to a foundation").
 - **reason:** a ground the speaker gives for a choice. `for` names the choice's evidence. The reason may share the
-  choice's sentence ("Maybe you are getting something if I donate, but no").
+  choice's sentence ("Maybe you are getting something if I donate, but no"), or **come in a later turn that answers
+  the choice** (Norman, 2026-10-02: "count the reasons that answer the refusal"): "No. Not at this time." (turn 6), then,
+  challenged, "The struggle is real" (turn 8) is a reason `for` the turn-6 choice. It counts from the choice it
+  answers, not as something said after it. Small talk, questions and new topics after a choice are not reasons.
 - **claim:** a statement of fact the speaker makes that the decision rests on ("I donate to children charity right
   here in the United States already"; the persuader's "The payment for this HIT is 30 cents").
 

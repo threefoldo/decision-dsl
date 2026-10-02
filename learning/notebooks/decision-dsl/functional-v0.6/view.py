@@ -22,7 +22,8 @@ V5 = HERE.parent / 'functional-v0.5'
 SETDIRS = {'discovery': {'inputs': V5 / 'data' / 'inputs', 'evidence': V5 / 'data' / 'evidence', 'functions': V5 / 'data' / 'functions',
                          'case': HERE / 'data' / 'discovery' / 'observations'},
            'heldout': {'inputs': HERE / 'data' / 'heldout' / 'inputs', 'evidence': HERE / 'data' / 'heldout' / 'evidence',
-                       'functions': HERE / 'data' / 'heldout' / 'functions', 'case': HERE / 'data' / 'heldout' / 'observations'}}
+                       'functions': HERE / 'data' / 'heldout' / 'functions', 'case': HERE / 'data' / 'heldout' / 'observations'},
+           'heldout-2': {k: HERE / 'data' / 'heldout-2' / v for k, v in (('inputs', 'inputs'), ('evidence', 'evidence'), ('functions', 'functions'), ('case', 'observations'))}}
 PILOT = HERE
 RERUN = HERE
 CASE = SETDIRS['discovery']['case']

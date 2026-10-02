@@ -22,4 +22,6 @@
     (preference (interested-in person helping-children-abroad) (words "I would like to donate.") (evidence E10) (turn 4)))
   (statements
     (choice donate-a-little (words "I guess I will donate 1.00.") (evidence E11) (turn 10))
+    (reason (for E11) (means-limited person money) (words "I am glad my donation will help but I wish I could help more.") (evidence E13) (turn 16))
+    (reason (for E11) (feels-duty person charity) (words "We all need to do our part to help those that are struggling.") (evidence E14) (turn 18))
     (judgment (approves person donate-a-little) (words "I am glad my donation will help but I wish I could help more.") (evidence E13) (turn 16))))

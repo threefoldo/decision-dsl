@@ -575,6 +575,17 @@ def _():
     good = run_lib(decl, rule('requirement', '(req person ?q) ' + body, '(choose ?o)'), program())
     return bad['status'] == 'rejected' and 'is a goal in one place and a property' in bad['reason'] and good['status'] == 'ok'
 
+
+@case('57 a reason the person states for the choice in a later turn answers it: it counts from the choice, not after it')
+def _():
+    lib = rule('r1', '(ev a)', '(choose o1)')
+    choice = '(choice o1 (words "no") (evidence E4) (turn 4))'
+    plain = run(lib, program(tfact('(ev a)', 9), extra=f'(statements {choice})'))['chains'][0]
+    answered = run(lib, program(tfact('(ev a)', 9), extra=f'(statements {choice} (reason (for E4) (ev a) (words "because") (evidence E9) (turn 9)))'))['chains'][0]
+    return plain['said_after_the_choice'] == ['(ev a)'] and not plain['strength']['clean'] \
+        and answered['said_after_the_choice'] == [] and answered['voiced_after_the_choice'] == [] and answered['strength']['clean'] \
+        and answered['strength']['through_reason'] == ['(ev a)']
+
 if __name__ == '__main__':
     failed = 0
     for name, f in CASES:

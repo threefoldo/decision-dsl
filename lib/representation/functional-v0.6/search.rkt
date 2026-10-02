@@ -831,6 +831,17 @@
   (define first-turn
     (and binding (for/fold ([m #f]) ([t targets] #:when (and (number? (hash-ref t 'turn)) (for/or ([o (hash-ref t 'options)]) (member o (hash-ref binding 'options)))))
                    (if m (min m (hash-ref t 'turn)) (hash-ref t 'turn)))))
+  ;; Norman, 2026-10-02: "count the reasons that answer the refusal". A reason the person states for the binding choice
+  ;; (reason (for E) ...), even in a later turn, answers that choice: it counts from the choice, not after it.
+  (define answers-the-choice
+    (if binding
+        (for/list ([r (hash-ref said-statements 'reasons)] #:when (and (equal? (hash-ref r 'by) "person")
+                                            (for/or ([t targets]) (and (equal? (hash-ref t 'evidence) (hash-ref r 'for))
+                                                                       (for/or ([o (hash-ref t 'options)]) (member o (hash-ref binding 'options)))))))
+          (hash-ref r 'atom))
+        '()))
+  (define (after-the-choice? f) (and first-turn (number? (hash-ref f 'turn)) (> (hash-ref f 'turn) first-turn)
+                                     (not (member (hash-ref f 'fact) answers-the-choice))))
   (define (agrees? c) (and (null? (hash-ref c 'conflicts)) (or (not binding) (member (hash-ref c 'option) (hash-ref binding 'options)))))
   (set! chains (for/list ([c chains])
                  (hash-set* c 'said_after_the_choice
@@ -838,9 +849,9 @@
                             ;; binds (the earliest statement naming any of its options). An event after the choice cannot
                             ;; have led to it. A state, belief, preference or habit voiced after it may have been held
                             ;; before: those are listed in voiced_after_the_choice, and still count.
-                            (if (and binding first-turn) (for/list ([f (hash-ref c 'facts)] #:when (and (number? (hash-ref f 'turn)) (> (hash-ref f 'turn) first-turn) (equal? (hash-ref f 'category) "event"))) (hash-ref f 'fact)) '())
+                            (if (and binding first-turn) (for/list ([f (hash-ref c 'facts)] #:when (and (after-the-choice? f) (equal? (hash-ref f 'category) "event"))) (hash-ref f 'fact)) '())
                             'voiced_after_the_choice
-                            (if (and binding first-turn) (for/list ([f (hash-ref c 'facts)] #:when (and (number? (hash-ref f 'turn)) (> (hash-ref f 'turn) first-turn) (not (equal? (hash-ref f 'category) "event")) (equal? (hash-ref f 'kind) "person"))) (hash-ref f 'fact)) '())
+                            (if (and binding first-turn) (for/list ([f (hash-ref c 'facts)] #:when (and (after-the-choice? f) (not (equal? (hash-ref f 'category) "event")) (equal? (hash-ref f 'kind) "person"))) (hash-ref f 'fact)) '())
                             ;; facts the chain uses that cite the very words of a choice (a stated reason is an item the
                             ;; chain may use, so it is not counted here)
                             'from_a_statement

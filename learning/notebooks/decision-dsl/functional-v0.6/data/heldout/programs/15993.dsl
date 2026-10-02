@@ -31,4 +31,5 @@
     (choice give-nothing (by persuader) (words "Okay, you should give two dollars.  I can't give anything.  I need these two dollars to pay my bills.") (evidence E12) (turn 13))
     (choice donate-all (words "You're the one who isn't willing to donate. Last time I checked I am at least trying to give $2") (evidence E20) (turn 20))
     (choice donate-all (words "Okay, my explicit agreement is to donate $2.") (evidence E22) (turn 22))
-    (reason (for E12) (needed-for persuader-pay essentials) (words "Okay, you should give two dollars.  I can't give anything.  I need these two dollars to pay my bills.") (evidence E12) (turn 13))))
+    (reason (for E12) (needed-for persuader-pay essentials) (words "Okay, you should give two dollars.  I can't give anything.  I need these two dollars to pay my bills.") (evidence E12) (turn 13))
+    (reason (for E9) (feels-pressured person persuader) (words "I feel sort of ambushed, but I don't know what else to do.") (evidence E14) (turn 14))))

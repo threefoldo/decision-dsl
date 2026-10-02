@@ -22,4 +22,7 @@
     (choice give-nothing (words "no sorry im trying to keep a roof over my head and not be homeless") (evidence E12) (turn 14))
     (reason (for E6) (none-to-spare person money) (words "sorry i cant im in need myself") (evidence E6) (turn 8))
     (reason (for E8) (none-to-spare person money) (words "i would love to but i have 0 too my name.") (evidence E8) (turn 10))
-    (reason (for E12) (needed-for money essentials) (words "no sorry im trying to keep a roof over my head and not be homeless") (evidence E12) (turn 14))))
+    (reason (for E12) (needed-for money essentials) (words "no sorry im trying to keep a roof over my head and not be homeless") (evidence E12) (turn 14))
+    (reason (for E6) (has-condition person disability) (words "iim disabled i have a ebt card") (evidence E10) (turn 12))
+    (reason (for E6) (receives-aid person food-benefits) (words "iim disabled i have a ebt card") (evidence E10) (turn 12))
+    (reason (for E12) (aims-at person keep-housing) (words "no sorry im trying to keep a roof over my head and not be homeless") (evidence E12) (turn 14))))

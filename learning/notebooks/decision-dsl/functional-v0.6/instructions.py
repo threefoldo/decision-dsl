@@ -13,6 +13,7 @@ PHASE2.md gives, in order:
 
     python instructions.py pfg-donation-v1
 """
+import json
 import re
 import shutil
 import sys
@@ -39,10 +40,14 @@ if __name__ == '__main__':
         readable |= set(re.findall(r'\((?:no \()?([\w-]+)', m.group(1)))
     preds = {}
     for _, text in layers:
-        for m in re.finditer(r'\(predicate ([\w-]+) (\d+) person \(category (\w+)\) \(says "([^"]*)"\)\)', text):
-            preds.setdefault(m.group(3), []).append(f'`({m.group(1)} ...)` [{m.group(2)}]: {m.group(4)}' + ('' if m.group(1) in readable else ' *(no rule reads it yet)*'))
-    statements = [f'`({m.group(1)} ...)` [{m.group(2)}]: {m.group(3)}'
-                  for _, text in layers for m in re.finditer(r'\(predicate ([\w-]+) (\d+) statement \(says "([^"]*)"\)\)', text)]
+        # (args ...) is optional (argument types, 2026-10-02); without it in the pattern every typed predicate was missed
+        for m in re.finditer(r'\(predicate ([\w-]+) (\d+) person \(category (\w+)\)(?: \(args ([\w ]+)\))? \(says "([^"]*)"\)\)', text):
+            preds.setdefault(m.group(3), []).append(f'`({m.group(1)} {m.group(4) or "..."})`: {m.group(5)}' + ('' if m.group(1) in readable else ' *(no rule reads it yet)*'))
+    statements = [f'`({m.group(1)} {m.group(3) or "..."})`: {m.group(4)}'
+                  for _, text in layers for m in re.finditer(r'\(predicate ([\w-]+) (\d+) statement(?: \(args ([\w ]+)\))? \(says "([^"]*)"\)\)', text)]
+    assert sum(map(len, preds.values())) > 50 and statements, 'the predicate list is empty: the declaration pattern no longer matches the library'
+    merged = set(json.loads((HERE / 'vocabulary-merges.json').read_text())['merges']) if (HERE / 'vocabulary-merges.json').exists() else set()
+    preds = {c: [p for p in ps if p[2:].split()[0] not in merged] for c, ps in preds.items()}
     scenario_text = '\n\n'.join(t for _, t in layers[1:])
     order = ['event', 'state', 'belief', 'preference', 'habit', 'bias', 'goal', 'relation', 'action']
     vocab = '\n'.join(f'**{c}**\n' + '\n'.join(f'- {p}' for p in preds.get(c, [])) + '\n' for c in order if c in preds)
@@ -156,6 +161,14 @@ essentials)", "function": "F2", "evidence": "E6", "hypothesis": null, "alternati
   donate, but no" → `(suspects-gain person persuader)`; "im in need myself" → `(none-to-spare person money)`). The
   search reads it like any item, and a chain through it is a chain through the person's own reason, which ranks
   first. If no predicate can state the reason, propose one in "new_predicates" and use it.
+  **A reason may come after the choice** (Norman, 2026-10-02: "count the reasons that answer the refusal"): when the
+  person states a choice and, in a later turn, explains it, typically in reply to a challenge or a renewed ask, that
+  explanation is a reason `for` the first statement of the choice. Example: "No. Not at this time." (turn 6), then,
+  asked "Does your heart not go out…?", "…we're here doing bullshit for $2. The struggle is real" (turn 8) and "I also
+  donate from time to time. Just not doing it right now." (turn 10): `(means-limited person money)` and
+  `(stopped-giving person charity)` are reasons `for` the turn-6 choice. The item is still written in its own kind
+  too. A reason counts from the choice it answers, so a chain through it is not "after the choice". Only what
+  explains the choice is a reason: small talk, questions and new topics after it are not.
 - **judgment:** of this recipient or gift, as `(approves person X)` ("they do great work", "that sounds great") or
   `(doubts person X)` ("I don't know if it would actually go to a foundation"). X is the goal
   (`helping-children-abroad`) or an option.

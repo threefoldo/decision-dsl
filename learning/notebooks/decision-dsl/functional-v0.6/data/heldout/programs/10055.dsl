@@ -25,4 +25,8 @@
   (statements
     (choice (one-of donate-all donate-a-little) (words "Absolutely.") (evidence E10) (turn 16))
     (choice donate-all (words "Whatever my task payment will be.") (evidence E12) (turn 18))
+    (reason (for E12) (none-to-spare person money) (words "I have no money right now which is why I'm on Mturk tonight.") (evidence E13) (turn 18))
+    (reason (for E12) (committed-elsewhere person money) (words "I live with my parents and I just bought a car last week which caused me an overdraft which I won't be caught up on until this coming Friday.") (evidence E19) (turn 18))
+    (reason (for E12) (means-limited person money) (words "I'm very sorry I can't donate more tonight.") (evidence E14) (turn 20))
+    (reason (for E12) (means-limited person money) (words "I would if I had at least $200 in my bank account.") (evidence E15) (turn 20))
     (judgment (approves person helping-children-abroad) (words "I like that it's non-governmental.") (evidence E6) (turn 6))))

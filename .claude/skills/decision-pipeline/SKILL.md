@@ -77,6 +77,10 @@ Reasoning Rule Discovery Architecture". v0.5 stays as its notebooks used it.
 - **Discovery** (`functional-v0.6/discover.py`) is triggered by failures, meaning a stated choice that no chain
   reaches. It tries a rule extension (stage 3) before a new concept (stage 4), scores each candidate on all decisions,
   and accepts the best into `discovered-v1`. Every run keeps held-out decisions apart, to check generalisation.
+- **OBSERVE.md is generated** (`instructions.py`); check its person-predicate list is not empty before launching step-4
+  agents (a pattern that missed `(args ...)` once left it empty, and the agents guessed a vocabulary).
+- **A reason that answers the choice** in a later turn counts from the choice (runtime test 57); step 4 records it as a
+  reason `for` that choice.
 - **Before acting on a discovery result,** check what the validation showed (DESIGN §13). A repair should be clean, with
   no event after the choice. A candidate that does not generalise on held-out decisions is not a finding. Equivalent
   predicates from different agents fragment the vocabulary and block reuse.

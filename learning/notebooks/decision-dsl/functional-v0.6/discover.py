@@ -31,12 +31,17 @@ LIBDIR = RUNTIME / 'library'
 OUT = HERE / 'data' / (sys.argv[sys.argv.index('--out') + 1] if '--out' in sys.argv else 'discovery-run-2')
 KINDS = [('events', 'event'), ('states', 'state'), ('beliefs', 'belief'), ('preferences', 'preference'), ('habits', 'habit'),
          ('biases', 'bias'), ('goals', 'goal'), ('relations', 'relation'), ('actions', 'action')]
-SETS = {
+SOURCES = {   # where each group of 20 decisions lives; its programs are written to data/<name>/programs
     'discovery': {'obs': HERE / 'data/discovery/observations', 'evidence': NB / 'functional-v0.5/data/evidence',
                   'ids': NB / 'functional-v0.5/data/ids.json'},
     'heldout': {'obs': HERE / 'data/heldout/observations', 'evidence': HERE / 'data/heldout/evidence',
                 'ids': HERE / 'data/heldout/ids.json'},
+    'heldout-2': {'obs': HERE / 'data/heldout-2/observations', 'evidence': HERE / 'data/heldout-2/evidence',
+                  'ids': HERE / 'data/heldout-2/ids.json'},
 }
+# --sets 2 (notebook 05 on): the first held-out decisions join discovery, and a fresh 20 are held out
+SETS = ({'discovery': ['discovery', 'heldout'], 'heldout': ['heldout-2']} if '--sets' in sys.argv and sys.argv[sys.argv.index('--sets') + 1] == '2'
+        else {'discovery': ['discovery'], 'heldout': ['heldout']})
 TOP = 'discovered-v1'
 KIND_OF = {}   # predicate -> category, filled in main
 MERGES = json.loads((HERE / 'vocabulary-merges.json').read_text())['merges'] if (HERE / 'vocabulary-merges.json').exists() else {}
@@ -69,9 +74,18 @@ def lines(folder):
     return out
 
 
-def load(set_name):
-    s = SETS[set_name]
+def load_source(src):
+    s = SOURCES[src]
     return lines(s['obs']), lines(s['evidence']), [str(i) for i in json.loads(s['ids'].read_text())['ids']]
+
+
+def load(set_name):
+    """A set: the union of its sources (SETS)."""
+    obs, ev, ids = {}, {}, []
+    for src in SETS[set_name]:
+        o, e, i = load_source(src)
+        obs.update(o); ev.update(e); ids += i
+    return obs, ev, ids
 
 
 def q(x):
@@ -141,8 +155,8 @@ def vocabulary():
     text = path.read_text()
     have = set(re.findall(r'\(predicate ([\w-]+) ', library_text()))
     added, skipped = {}, []
-    for s in SETS.values():
-        for rec in lines(s['obs']).values():
+    for s in SOURCES.values():
+        for rec in (lines(s['obs']) if s['obs'].exists() else {}).values():
             for p in rec.get('new_predicates') or []:
                 n = p.get('name')
                 if not n or n in have:
@@ -542,8 +556,10 @@ def main(cmd):
     _t = library_text(); _p = predicates(_t)
     KIND_OF.update({k: v[2] for k, v in _p.items() if v[2]}); ARITY.update({k: (v[0], v[1]) for k, v in _p.items()})
     if cmd == 'programs':
-        for name in SETS:
-            obs, ev, ids = load(name)
+        for name in SOURCES:
+            if not SOURCES[name]['obs'].exists():
+                continue
+            obs, ev, ids = load_source(name)
             d = HERE / 'data' / name / 'programs'
             d.mkdir(parents=True, exist_ok=True)
             for i in ids:
@@ -575,7 +591,8 @@ def main(cmd):
     import random
     order = sorted(i for i in ids if i in obs)
     random.Random(20261003).shuffle(order)
-    validate, propose = sorted(order[:6], key=int), sorted(order[6:], key=int)
+    n_val = round(len(order) * 0.3)   # 6 of 20 (notebooks 02-03), 12 of 40
+    validate, propose = sorted(order[:n_val], key=int), sorted(order[n_val:], key=int)
     print('propose fold', propose, '| validate fold', validate)
     log, accepted = [], []
     for rnd in range(5):

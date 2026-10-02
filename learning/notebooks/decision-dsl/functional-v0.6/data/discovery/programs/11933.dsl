@@ -22,5 +22,6 @@
     (action (does person withholds-amount) (words "I'm going to keep the amount I'm going to donate to myself.") (evidence E21) (turn 20) (because (uncomfortable-disclosing person gift-amount))))
   (statements
     (choice (one-of donate-all donate-a-little) (words "I'm going to keep the amount I'm going to donate to myself.") (evidence E19) (turn 20))
+    (reason (for E19) (aims-at person helping-children) (words "I want to be part of the answer.") (evidence E17) (turn 18))
     (judgment (approves person helping-children-abroad) (words "that is a great cause and i love to help out charities that promote children's rights") (evidence E8) (turn 10))
     (judgment (approves person helping-children-abroad) (words "i agree, its very important that 100% of my donation goes towards the cause") (evidence E12) (turn 14))))

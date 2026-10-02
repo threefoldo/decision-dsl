@@ -32,7 +32,9 @@ Rules:
 - **Statements come first:** a participant's own declaration about this decision is a
   statement: the choice (theirs or another participant's), a judgment of the recipient or gift, a reason given for a
   choice, or a claim the decision rests on. A reason or claim is written as an item in a person predicate the search
-  reads (never free text, never a judgment predicate); link a reason to its choice. Never ask for a rule
+  reads (never free text, never a judgment predicate); link a reason to its choice, including a reason the person gives
+  in a later turn that answers the choice (a reply to a challenge or renewed ask: Norman, 2026-10-02, "count the reasons
+  that answer the refusal"). Never ask for a rule
   to derive what the person stated. Feelings ("I feel good about this") are states; wants are preferences. See the
   skill's Categories and Statements sections.
 - Do not change evidence or functions. If a function is wrong or missing, record a gap and report it.

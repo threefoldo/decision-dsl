@@ -35,6 +35,8 @@
   (statements
     (choice give-nothing (words "$0 for today.") (evidence E34) (turn 20))
     (reason (for E34) (requires person researched) (words "I appreciate what you're trying to do, but at this point I feel like I need more information.") (evidence E35) (turn 20))
+    (reason (for E34) (requires person researched) (words "Like I said, I already donate to other children's organizations, and feel that I need to do a bit more research before adding another one.") (evidence E26) (turn 16))
+    (reason (for E34) (requires person researched) (words "I just feel like I need to research this one further before committing.") (evidence E31) (turn 18))
     (judgment (approves person helping-children-abroad) (words "That seems to be a good cause.") (evidence E10) (turn 8))
     (claim (contributes-regularly person helping-children) (words "The thing is that I already donate to CHOC on a regular basis.") (evidence E11) (turn 8))
     (claim (contributes-regularly person helping-children) (words "Like I said, I already donate to other children's organizations, and feel that I need to do a bit more research before adding another one.") (evidence E26) (turn 16))

@@ -326,3 +326,18 @@ Discovery needs more decisions.
 
 The skills are updated: library checklist item 19, and the `args` field on proposed predicates in the observation
 instructions.
+
+## 16. Reasons that answer the choice (2026-10-02)
+
+Norman: "count the reasons that answer the refusal". In 8302 the person refused at turn 6 ("No. Not at this time.")
+and explained only when challenged: "The struggle is real" (turn 8), "I also donate from time to time. Just not doing
+it right now." (turn 10). Every chain reaching "give nothing" used those later words, so none was clean, and no rule
+or concept could repair it.
+
+- **Runtime:** a reason the person states for the binding choice, `(reason (for E) ...)`, counts from the choice it
+  answers: its item is listed neither as said nor as voiced after the choice (test 57).
+- **Extraction:** OBSERVE.md asks for reasons given in a later turn that explain a choice; small talk, questions and
+  new topics after it are not reasons. A reasons-only pass added them to the 40 earlier records.
+- **Found on the way:** OBSERVE.md's predicate list had been empty since argument types (§15): the generator's pattern
+  did not allow `(args ...)`. It now does, shows the types, leaves out merged-away names, and refuses an empty list.
+  Step 4 for the new held-out set was redone with the list.

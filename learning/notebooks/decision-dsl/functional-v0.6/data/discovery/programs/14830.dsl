@@ -23,5 +23,6 @@
   (statements
     (choice donate-a-little (words "Ok, well then I can certainly donate the 30 cents  as well.") (evidence E19) (turn 18))
     (reason (for E19) (offers-to-match persuader) (words "Ok, well then I can certainly donate the 30 cents  as well.") (evidence E19) (turn 18))
+    (reason (for E19) (believes-payment-is person 0.30) (words "Ok, well then I can certainly donate the 30 cents  as well.") (evidence E19) (turn 18))
     (judgment (approves person helping-children-abroad) (words "That's a pretty good percentage, I think it's one of the highest for charitable organizations.") (evidence E9) (turn 10))
     (claim (states-payment persuader 0.30) (by persuader) (words "The payment for this HIT is 30 cents (at least on my end) and I don't think we can exceed that amount.") (evidence E17) (turn 17))))

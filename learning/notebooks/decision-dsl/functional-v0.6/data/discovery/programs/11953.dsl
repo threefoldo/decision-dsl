@@ -20,5 +20,6 @@
     (reason (for E9) (same-situation persuader person) (words "Yet, we are both here to make money.") (evidence E17) (turn 16))
     (reason (for E9) (takes persuader give-nothing) (words "I do not see you donating your compensation.") (evidence E18) (turn 16))
     (reason (for E22) (suspects-gain person persuader) (words "Maybe you are getting something if I donate, but no.") (evidence E23) (turn 20))
+    (reason (for E9) (contributes-regularly person charity) (words "I also help at homeless shelters, work at Salvations army without compensation.") (evidence E20) (turn 18))
     (judgment (approves person helping-children-abroad) (words "I think that charity is a good organization that helps children who have low resources") (evidence E5) (turn 6))
     (claim (believes-effective persuader donate-all) (by persuader) (words "2 dollars given to this charity can help buy a vaccine for two children.") (evidence E12) (turn 11))))
