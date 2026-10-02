@@ -10,7 +10,7 @@
   ;; v3
   ;; v4: facts and preferences no rule reads yet
   ;; v5
-  (predicate has-property 2 world (says "goal ?1 has property ?2"))
+  (predicate has-property 2 world (args goal property) (says "goal ?1 has property ?2"))
   ;; v13: a doubt about this recipient or gift is a judgment, a statement (Norman, 2026-09-30)
   (conflicts (doubts person ?x) (believes-effective person ?x))
   ;; v8: what contradicts an approval. A chain that rests on it fails.
@@ -21,31 +21,31 @@
   ;; v7
   ;; v12
   ;; 2026-09-30: the reason 11953 gave ("Maybe you are getting something if I donate, but no")
-  (predicate serves-what-comes-first 1 derived (says "option ?1 serves a kind of goal the person puts first"))
+  (predicate serves-what-comes-first 1 derived (args option) (says "option ?1 serves a kind of goal the person puts first"))
 
   ;; the options and general knowledge (closed world)
-  (predicate costs 2 world (says "option ?1 costs ?2"))
-  (predicate serves 2 world (says "option ?1 serves goal ?2"))
-  (predicate part-of 2 world (says "?1 is a part of ?2"))
-  (predicate small 1 world (says "?1 is small"))
+  (predicate costs 2 world (args option resource) (says "option ?1 costs ?2"))
+  (predicate serves 2 world (args option goal) (says "option ?1 serves goal ?2"))
+  (predicate part-of 2 world (args resource resource) (says "?1 is a part of ?2"))
+  (predicate small 1 world (args resource) (says "?1 is small"))
 
   ;; only rules conclude these (closed world)
-  (predicate not-free 1 derived (says "?1 is not free to spend"))
-  (predicate ruled-out 1 derived (says "option ?1 is ruled out: the person cannot pay for it"))
-  (predicate need-met 1 derived (says "the need behind goal ?1 is already met"))
-  (predicate affordable 1 derived (says "option ?1 costs only what is free to spend"))
+  (predicate not-free 1 derived (args resource) (says "?1 is not free to spend"))
+  (predicate ruled-out 1 derived (args option) (says "option ?1 is ruled out: the person cannot pay for it"))
+  (predicate need-met 1 derived (args goal) (says "the need behind goal ?1 is already met"))
+  (predicate affordable 1 derived (args option) (says "option ?1 costs only what is free to spend"))
   ;; v11: conclusions say what they mean; there is no reason-for / reason-against layer
-  (predicate wants-served 1 derived (says "the person wants goal ?1 served"))
-  (predicate will-not-take 1 derived (says "the person will not take option ?1 now"))
-  (predicate kept 1 derived (says "?1 is something the person prefers to keep"))
-  (predicate serves-a-want 1 derived (says "option ?1 serves a goal the person wants served"))
-  (predicate believed-to-work 1 derived (says "the person believes option ?1 achieves what it is for"))
-  (predicate would-be-matched 1 derived (says "someone would add as much as the person gives through option ?1"))
-  (predicate others-give-to 1 derived (says "others are known to give to what option ?1 serves"))
-  (predicate asked-for 1 derived (says "someone present asked for option ?1 by name"))
-  (predicate a-peer-takes 1 derived (says "someone in the person's situation takes option ?1"))
-  (predicate gave-before 1 derived (says "the person has given to kind of goal ?1 before"))
-  (predicate withheld 1 derived (says "?1 is withheld: the person has none of it to spare"))
+  (predicate wants-served 1 derived (args goal) (says "the person wants goal ?1 served"))
+  (predicate will-not-take 1 derived (args option) (says "the person will not take option ?1 now"))
+  (predicate kept 1 derived (args resource) (says "?1 is something the person prefers to keep"))
+  (predicate serves-a-want 1 derived (args option) (says "option ?1 serves a goal the person wants served"))
+  (predicate believed-to-work 1 derived (args option) (says "the person believes option ?1 achieves what it is for"))
+  (predicate would-be-matched 1 derived (args option) (says "someone would add as much as the person gives through option ?1"))
+  (predicate others-give-to 1 derived (args option) (says "others are known to give to what option ?1 serves"))
+  (predicate asked-for 1 derived (args option) (says "someone present asked for option ?1 by name"))
+  (predicate a-peer-takes 1 derived (args option) (says "someone in the person's situation takes option ?1"))
+  (predicate gave-before 1 derived (args goal) (says "the person has given to kind of goal ?1 before"))
+  (predicate withheld 1 derived (args resource) (says "?1 is withheld: the person has none of it to spare"))
 
 ;; ================================================================ v11: chains of content, and they may compete
 ;; Norman, 2026-09-29: "There should not use anything like 'reason for', or 'reason against'. Claude should extract

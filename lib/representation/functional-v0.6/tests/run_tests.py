@@ -563,6 +563,18 @@ def _():
     return [ch['option'] for ch in r['chains']] == ['o1'] and r['chains'][0]['status'] == 'conflicts with an approval' \
         and bad['status'] == 'rejected'
 
+
+@case('56 argument types: a variable used as a goal in one place and a property in another is rejected; like for like is accepted')
+def _():
+    decl = ('(predicate need 2 person (category state) (args agent goal) (says "?1 is moved by the need behind ?2"))'
+            '(predicate req 2 person (category preference) (args agent property) (says "?1 requires ?2"))'
+            '(predicate prop 2 world (args goal property) (says "goal ?1 has ?2"))'
+            '(predicate gserves 2 world (args option goal) (says "?1 serves ?2"))')
+    body = '(option ?o) (gserves ?o ?g) (no (prop ?g ?q))'
+    bad = run_lib(decl, rule('meaningless', '(need person ?q) ' + body, '(choose ?o)'), program())
+    good = run_lib(decl, rule('requirement', '(req person ?q) ' + body, '(choose ?o)'), program())
+    return bad['status'] == 'rejected' and 'is a goal in one place and a property' in bad['reason'] and good['status'] == 'ok'
+
 if __name__ == '__main__':
     failed = 0
     for name, f in CASES:

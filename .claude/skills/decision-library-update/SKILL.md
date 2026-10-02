@@ -87,6 +87,11 @@ checked by reading, and the result is recorded in the design note.
 17. (auto) **Every rule fires somewhere:** in a conformance test or a recorded decision. Rules that fired in no
     decision of the latest run are listed. A rule that never fires across pilots is reviewed for removal.
 18. (auto) **Stratified:** no cycle through `(no ...)`, and the runtime loads the library.
+19. (auto, functional-v0.6) **Typed:** every predicate declares its argument types, `(args agent option goal resource
+    property amount topic ...)`, and no rule or concept uses a variable as two different types. The runtime rejects a
+    library that does. A substituted condition must have the same signature, and a substitution must not leave an
+    exception `(no (D ...))` that only the replaced predicate could conclude (Norman, 2026-10-02; notebook
+    `functional-v0.6/03_argument_types.ipynb`).
 
 ## Candidates from the discovery engine (functional-v0.6)
 

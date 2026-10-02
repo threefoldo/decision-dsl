@@ -303,3 +303,26 @@ The manager removed it, so `discovered-v1` is empty.
 
 **Next:** argument types on predicates, so that rule extension substitutes only like for like. Also more decisions
 for validation.
+
+## 15. Argument types, and keeping a rule's exceptions (2026-10-02; notebook `03_argument_types.ipynb`)
+
+- **Argument types.** Every predicate declares `(args ...)`, using the types agent, option, goal, resource, property,
+  amount and topic. 116 predicates are typed. A variable used as two different types makes a rule or concept invalid:
+  the runtime rejects it (test 56), and the engine never proposes it.
+- **Exceptions kept.** A substitution is rejected when it leaves an exception `(no (D ...))` that only the replaced
+  predicate could conclude.
+
+**Re-runs from the same starting library:**
+
+| run | accepted | held-out chains, agree / contradict |
+|---|---|---|
+| 02 | `not-without-what-they-require~via-moved-by-need` (mixes types) | 0 / 10 |
+| 03a, types only | `not-what-comes-second~via-moved-by-need` (cuts off its exception) | 0 / 10 |
+| 03b, both checks | nothing | — |
+
+**Conclusion:** both checks remove only what held-out decisions show to be wrong. With 14 propose decisions and one
+failure, nothing generalises, and the 6-decision validate fold is too small to catch bad candidates on its own.
+Discovery needs more decisions.
+
+The skills are updated: library checklist item 19, and the `args` field on proposed predicates in the observation
+instructions.

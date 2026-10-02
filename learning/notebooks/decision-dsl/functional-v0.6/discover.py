@@ -154,10 +154,12 @@ def vocabulary():
                 if p.get('kind') not in [k for _, k in KINDS]:
                     skipped.append(f'{n}: kind {p.get("kind")} is not an observation kind')
                     continue
-                added[n] = {'arity': int(p.get('arity', 2)), 'kind': p['kind'], 'says': (p.get('says') or n).replace('"', "'"), 'case': rec['id']}
+                added[n] = {'arity': int(p.get('arity', 2)), 'kind': p['kind'], 'says': (p.get('says') or n).replace('"', "'"), 'case': rec['id'],
+                            'args': p.get('args') if isinstance(p.get('args'), list) and len(p['args']) == int(p.get('arity', 2)) else None}
     if added:
         block = '\n  ;; proposed by extraction (functional-v0.6, 2026-10-02), accepted by the manager\n' + '\n'.join(
-            f'  (predicate {n} {a["arity"]} person (category {a["kind"]}) (says "{a["says"]}"))' for n, a in sorted(added.items()))
+            f'  (predicate {n} {a["arity"]} person (category {a["kind"]})' + (f' (args {" ".join(a["args"])})' if a['args'] else '') + f' (says "{a["says"]}"))'
+            for n, a in sorted(added.items()))
         text = text.rstrip()
         assert text.endswith(')')
         path.write_text(text[:-1].rstrip() + block + '\n)\n')
@@ -264,6 +266,36 @@ def rules_of(text):
     return out
 
 
+def signatures(text):
+    """Argument types: predicate -> tuple of sorts, from (args ...) declarations."""
+    sig = {'option': ('option',), 'kind-of': ('goal', 'goal')}
+    for m in re.finditer(r'\(predicate ([\w-]+) \d+ \w+(?: \(category \w+\))? \(args ([^)]*)\)', text):
+        sig[m.group(1)] = tuple(m.group(2).split())
+    return sig
+
+
+SIG = {}
+
+
+def sorts_ok(conds):
+    """No variable is used as two different sorts (the runtime checks the same)."""
+    seen = {}
+    def note(atom):
+        if isinstance(atom, list) and atom and atom[0] in SIG:
+            for x, srt in zip(atom[1:], SIG[atom[0]]):
+                if isinstance(x, str) and x.startswith('?'):
+                    if seen.setdefault(x, srt) != srt:
+                        return False
+        return True
+    for c in conds:
+        if not isinstance(c, list):
+            continue
+        inner = [c[1]] if c[0] in ('no', 'at', 'count', 'sum', 'max', 'min') else ([c[1], c[2]] if c[0] in ('forall', 'conflicts') else [c])
+        if not all(note(a) for a in inner):
+            return False
+    return True
+
+
 def predicates(text):
     return {m.group(1): (int(m.group(2)), m.group(3), m.group(4))
             for m in re.finditer(r'\(predicate ([\w-]+) (\d+) (\w+)(?: \(category (\w+)\))?', text)}
@@ -296,8 +328,20 @@ def concept_text(name, params, body, says):
             f'    {" ".join(show(c) for c in body)})')
 
 
+def orphaned(rule, replaced, rules):
+    """A substitution must not cut a rule off from its own exceptions: if the rule tests (no (D ...)) and every rule that
+    concludes D reads the replaced predicate, D can no longer hold once the rule no longer reads it, and the exception is dead."""
+    for c in rule['when']:
+        if isinstance(c, list) and c[0] == 'no' and isinstance(c[1], list):
+            d = c[1][0]
+            producers = [r for r in rules if any(isinstance(t, list) and t[0] == 'add' and t[1][0] == d for t in r['then'])]
+            if producers and all(any(isinstance(x, list) and x[0] == replaced for x in r['when']) for r in producers):
+                return True
+    return False
+
+
 def stage3(rules, preds, failures, stores):
-    """Rule extension: drop one condition; or replace one person condition by a same-arity observation predicate."""
+    """Rule extension: drop one condition; or replace one person condition by a same-signature observation predicate."""
     cands = []
     for r in rules:
         conds = r['when']
@@ -307,13 +351,14 @@ def stage3(rules, preds, failures, stores):
             rest = conds[:i] + conds[i + 1:]
             bound = {x for cc in rest if isinstance(cc, list) for x in (cc[1:] if cc[0] != 'no' else []) if isinstance(x, str) and x.startswith('?')}
             needed = {x for t in r['then'] for x in t[1:] if isinstance(t, list) for x in ([x] if isinstance(x, str) else []) if x.startswith('?')}
-            if needed <= bound:
+            if needed <= bound and sorts_ok(rest + r['then']) and not (isinstance(c, list) and c[0] != 'no' and orphaned(r, c[0], rules)):
                 cands.append({'stage': 3, 'kind': 'drop', 'name': f'{r["name"]}~without-{c[0]}',
                               'says': f'{r["name"]}, without the condition {show(c)}', 'when': rest, 'then': r['then'], 'base': r['name'], 'complexity': len(rest)})
             if preds.get(c[0], (0, ''))[1] == 'person':
                 seen = {x['atom'].split()[0][1:] for st in stores for p, _ in KINDS for x in st.get(p) or []}
                 for pname in sorted(seen):
-                    if pname != c[0] and preds.get(pname, (0, ''))[0] == len(c) - 1 and preds[pname][1] == 'person':
+                    if pname != c[0] and preds.get(pname, (0, ''))[0] == len(c) - 1 and preds[pname][1] == 'person' \
+                            and SIG.get(pname) and SIG.get(pname) == SIG.get(c[0]) and not orphaned(r, c[0], rules):
                         nc = [pname] + c[1:]
                         cands.append({'stage': 3, 'kind': 'alternative', 'name': f'{r["name"]}~via-{pname}',
                                       'says': f'{r["name"]}, with {show(nc)} in place of {show(c)}', 'when': conds[:i] + [nc] + conds[i + 1:],
@@ -345,18 +390,20 @@ def generalise_body(atoms, options, goals):
     names, out, link = {}, [], False
     for atom in atoms:
         g = [atom[0]]
-        for a in atom[1:]:
+        sig = SIG.get(atom[0], ())
+        for pos, a in enumerate(atom[1:]):
+            srt = sig[pos] if pos < len(sig) else 'topic'
             if a in KEEP:
                 g.append(a)
-            elif a in options:
+            elif a in options and srt == 'option':
                 g.append('?o')
-            elif a in goals and not link:
-                names.setdefault(a, '?k')
-                link = link or names[a] == '?k'
-                g.append(names[a])
+            elif a in goals and srt == 'goal' and (not link or names.get((a, srt)) == '?k'):
+                names.setdefault((a, srt), '?k')
+                link = True
+                g.append(names[(a, srt)])
             else:
-                names.setdefault(a, f'?x{len(names) + 1}')
-                g.append(names[a])
+                names.setdefault((a, srt), f'?x{len(names) + 1}')     # the same constant in another sort is another variable
+                g.append(names[(a, srt)])
         out.append(g)
     linked = any('?o' in g or '?k' in g for g in out)
     return out, link, linked
@@ -386,7 +433,7 @@ def stage4(rules, preds, failures, stores, evidence, options, serves, kindof, ma
                     variants.append(conds[:len(conds) - n] + timed)
                 for v in variants:
                     key = show(['and'] + v)
-                    if key not in seen:
+                    if key not in seen and sorts_ok(v):
                         seen.add(key)
                         bodies.append(v)
     return bodies, targets
@@ -512,6 +559,7 @@ def main(cmd):
     rules, preds = rules_of(text), predicates(text)
     KIND_OF.update({k: v[2] for k, v in preds.items() if v[2]})
     ARITY.update({k: (v[0], v[1]) for k, v in preds.items()})
+    SIG.update(signatures(text))
     options, serves, kindof = world(text)
     base = {s: summarise(run_set(s, TOP)) for s in SETS}
     (OUT / 'baseline.json').write_text(json.dumps(base, indent=1) + '\n')
@@ -553,6 +601,8 @@ def main(cmd):
         for v in kept:
             name = 'c-' + hashlib.sha1(show(['and'] + v).encode()).hexdigest()[:6]
             for r, i, c in targets:
+                if not sorts_ok(r['when'][:i] + r['when'][i + 1:]):
+                    continue
                 c4.append({'stage': 4, 'kind': 'concept', 'concept': name, 'body': v, 'name': f'{r["name"]}~via-{name}',
                            'says': f'{r["name"]}, with the concept {name} in place of {show(c)}',
                            'when': r['when'][:i] + [[name, '?o']] + r['when'][i + 1:], 'then': r['then'], 'base': r['name'],

@@ -78,7 +78,7 @@
   ;; name -> (arity . kind); kind-of is reflexive; only-remaining is a condition, not a stored fact
   (hash 'option '(1 . world) 'kind-of '(2 . world) 'only-remaining '(1 . builtin) 'all-others '(2 . builtin)))
 
-(struct lib (name preds consts facts rules cats conflicts options concepts) #:transparent)
+(struct lib (name preds consts facts rules cats conflicts options concepts sorts) #:transparent)
 (define CATEGORIES '(event state belief preference habit bias goal relation action))
 (struct rule (name says source conds actions stratum) #:transparent)
 
@@ -139,7 +139,42 @@
                                     (when ,@(if (and (pair? br) (eq? (car br) 'and)) (cdr br) (list br)))
                                     (then (add ,head)))
                              preds+ consts)))))
-  (define rules (append (if parent (lib-rules parent) '()) concept-rules (for/list ([r (clauses form 'rule)]) (parse-rule r preds+ consts))))
+  (define rules0 (for/list ([r (clauses form 'rule)]) (parse-rule r preds+ consts)))
+  ;; v0.6 argument types (2026-10-02): (predicate NAME N KIND ... (args SORT ...)). A variable used at two positions of
+  ;; different sorts makes a rule meaningless ("moved by a need" cannot stand in for "requires a property"), so the
+  ;; library is rejected. A concept's argument sorts are taken from how its body uses them.
+  (define sorts0
+    (for/fold ([h (if parent (lib-sorts parent) (hash 'option '(option) 'kind-of '(goal goal)))]) ([p (clauses form 'predicate)] #:when (clause p 'args))
+      (define a (cdr (clause p 'args)))
+      (unless (= (length a) (caddr p)) (fail "predicate ~a: (args ...) names ~a sorts for ~a arguments" (cadr p) (length a) (caddr p)))
+      (hash-set h (cadr p) a)))
+  (define (var-sorts conds acts sorts where)
+    (define seen (make-hasheq))
+    (define (note atom)
+      (when (and (pair? atom) (symbol? (car atom)))
+        (define ss (hash-ref sorts (car atom) #f))
+        (when ss
+          (for ([x (cdr atom)] [srt ss] #:when (var? x))
+            (define old (hash-ref seen x #f))
+            (when (and old (not (eq? old srt)))
+              (fail "~a: variable ~a is a ~a in one place and a ~a in another (~s)" where x old srt atom))
+            (hash-set! seen x srt)))))
+    (for ([c (append conds acts)])
+      (cond [(not (pair? c)) (void)]
+            [(memq (car c) '(no add)) (note (cadr c))]
+            [(memq (car c) '(at count sum max min weighted-sum)) (note (cadr c))]
+            [(memq (car c) '(forall conflicts later)) (note (cadr c)) (note (caddr c))]
+            [else (note c)]))
+    seen)
+  (define sorts
+    (for/fold ([h sorts0]) ([r concept-rules])
+      (define seen (var-sorts (rule-conds r) '() h (format "concept ~a" (rule-name r))))
+      (define head (cadr (car (rule-actions r))))
+      (if (hash-ref h (car head) #f) h
+          (hash-set h (car head) (for/list ([x (cdr head)]) (if (var? x) (hash-ref seen x 'topic) 'topic))))))
+  (for ([r (append concept-rules rules0)])
+    (var-sorts (rule-conds r) (rule-actions r) sorts (format "rule ~a" (rule-name r))))
+  (define rules (append (if parent (lib-rules parent) '()) concept-rules rules0))
   ;; statements are never read by rules (a statement is not a fact). v0.6: a concept may read a judgment (the design:
   ;; concepts are functions over observations, and a judgment is an observation); the choice is never an atom at all.
   (for* ([r rules] #:unless (hash-ref concept-levels (rule-name r) #f) [c (rule-conds r)])
@@ -157,7 +192,7 @@
         (unless (eq? (cdr (hash-ref preds+ (car w))) 'world) (fail "conflicts: (when ...) may test only world facts: ~s" c)))
       (list (cadr c) (caddr c) conds)))
   (define options (let ([o (clause form 'options)]) (if o (cdr o) (if parent (lib-options parent) '()))))
-  (lib (cadr form) preds+ consts all-facts (stratify rules preds+) cats (append (if parent (lib-conflicts parent) '()) conflicts) options concept-levels))
+  (lib (cadr form) preds+ consts all-facts (stratify rules preds+) cats (append (if parent (lib-conflicts parent) '()) conflicts) options concept-levels sorts))
 
 (define (check-atom a preds where)
   (unless (and (pair? a) (symbol? (car a))) (fail "~a: expected (PREDICATE ARG ...), got ~s" where a))

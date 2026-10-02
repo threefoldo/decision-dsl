@@ -23,7 +23,7 @@ of it is unique to one person or one time. You never write any of it. The scenar
   ;; v3
   ;; v4: facts and preferences no rule reads yet
   ;; v5
-  (predicate has-property 2 world (says "goal ?1 has property ?2"))
+  (predicate has-property 2 world (args goal property) (says "goal ?1 has property ?2"))
   ;; v13: a doubt about this recipient or gift is a judgment, a statement (Norman, 2026-09-30)
   (conflicts (doubts person ?x) (believes-effective person ?x))
   ;; v8: what contradicts an approval. A chain that rests on it fails.
@@ -34,31 +34,31 @@ of it is unique to one person or one time. You never write any of it. The scenar
   ;; v7
   ;; v12
   ;; 2026-09-30: the reason 11953 gave ("Maybe you are getting something if I donate, but no")
-  (predicate serves-what-comes-first 1 derived (says "option ?1 serves a kind of goal the person puts first"))
+  (predicate serves-what-comes-first 1 derived (args option) (says "option ?1 serves a kind of goal the person puts first"))
 
   ;; the options and general knowledge (closed world)
-  (predicate costs 2 world (says "option ?1 costs ?2"))
-  (predicate serves 2 world (says "option ?1 serves goal ?2"))
-  (predicate part-of 2 world (says "?1 is a part of ?2"))
-  (predicate small 1 world (says "?1 is small"))
+  (predicate costs 2 world (args option resource) (says "option ?1 costs ?2"))
+  (predicate serves 2 world (args option goal) (says "option ?1 serves goal ?2"))
+  (predicate part-of 2 world (args resource resource) (says "?1 is a part of ?2"))
+  (predicate small 1 world (args resource) (says "?1 is small"))
 
   ;; only rules conclude these (closed world)
-  (predicate not-free 1 derived (says "?1 is not free to spend"))
-  (predicate ruled-out 1 derived (says "option ?1 is ruled out: the person cannot pay for it"))
-  (predicate need-met 1 derived (says "the need behind goal ?1 is already met"))
-  (predicate affordable 1 derived (says "option ?1 costs only what is free to spend"))
+  (predicate not-free 1 derived (args resource) (says "?1 is not free to spend"))
+  (predicate ruled-out 1 derived (args option) (says "option ?1 is ruled out: the person cannot pay for it"))
+  (predicate need-met 1 derived (args goal) (says "the need behind goal ?1 is already met"))
+  (predicate affordable 1 derived (args option) (says "option ?1 costs only what is free to spend"))
   ;; v11: conclusions say what they mean; there is no reason-for / reason-against layer
-  (predicate wants-served 1 derived (says "the person wants goal ?1 served"))
-  (predicate will-not-take 1 derived (says "the person will not take option ?1 now"))
-  (predicate kept 1 derived (says "?1 is something the person prefers to keep"))
-  (predicate serves-a-want 1 derived (says "option ?1 serves a goal the person wants served"))
-  (predicate believed-to-work 1 derived (says "the person believes option ?1 achieves what it is for"))
-  (predicate would-be-matched 1 derived (says "someone would add as much as the person gives through option ?1"))
-  (predicate others-give-to 1 derived (says "others are known to give to what option ?1 serves"))
-  (predicate asked-for 1 derived (says "someone present asked for option ?1 by name"))
-  (predicate a-peer-takes 1 derived (says "someone in the person's situation takes option ?1"))
-  (predicate gave-before 1 derived (says "the person has given to kind of goal ?1 before"))
-  (predicate withheld 1 derived (says "?1 is withheld: the person has none of it to spare"))
+  (predicate wants-served 1 derived (args goal) (says "the person wants goal ?1 served"))
+  (predicate will-not-take 1 derived (args option) (says "the person will not take option ?1 now"))
+  (predicate kept 1 derived (args resource) (says "?1 is something the person prefers to keep"))
+  (predicate serves-a-want 1 derived (args option) (says "option ?1 serves a goal the person wants served"))
+  (predicate believed-to-work 1 derived (args option) (says "the person believes option ?1 achieves what it is for"))
+  (predicate would-be-matched 1 derived (args option) (says "someone would add as much as the person gives through option ?1"))
+  (predicate others-give-to 1 derived (args option) (says "others are known to give to what option ?1 serves"))
+  (predicate asked-for 1 derived (args option) (says "someone present asked for option ?1 by name"))
+  (predicate a-peer-takes 1 derived (args option) (says "someone in the person's situation takes option ?1"))
+  (predicate gave-before 1 derived (args goal) (says "the person has given to kind of goal ?1 before"))
+  (predicate withheld 1 derived (args resource) (says "?1 is withheld: the person has none of it to spare"))
 
 ;; ================================================================ v11: chains of content, and they may compete
 ;; Norman, 2026-09-29: "There should not use anything like 'reason for', or 'reason against'. Claude should extract
@@ -426,8 +426,9 @@ essentials)", "function": "F2", "evidence": "E6", "hypothesis": null, "alternati
   from it, so what no rule reads today is exactly what discovery needs. Write observations, never inferences: "she
   values family more than money" is not written unless it was said.
 - If no predicate fits what the words state, propose one in `"new_predicates"`: `{"name": "answered-satisfactorily",
-  "arity": 2, "kind": "event", "says": "?1's question about ?2 was answered and ?1 accepted the answer", "evidence":
-  "E9"}`. Name it generally, so it can recur in other decisions; never name a person, a charity or this task. Then use
+  "arity": 2, "kind": "event", "args": ["agent", "topic"], "says": "?1's question about ?2 was answered and ?1 accepted
+  the answer", "evidence": "E9"}`. `args` gives what each argument is: agent, option, goal, resource, property, amount
+  or topic. Name it generally, so it can recur in other decisions; never name a person, a charity or this task. Then use
   it in an item. The manager decides whether it enters the vocabulary. "I have that for monthly donation with them but I cancelled it at the moment since I just had
   a baby and trying to save money for my baby" gives `(has-given-to person helping-children-abroad)`,
   `(stopped-giving person helping-children-abroad)` and `(committed-elsewhere person money)`. The baby is the cause, a
@@ -506,68 +507,8 @@ want (preference), a feeling (state), the means of payment (preference).
 
 ## The person predicates, by category
 
-**event**
-- `(takes ...)` [2]: ?1 takes option ?2
-- `(has-given-to ...)` [2]: ?1 has given to kind of goal ?2 before, once or more
-- `(asks-for ...)` [2]: ?1 asks for option ?2, as the current request
-- `(asks-for-some ...)` [2]: ?1 asks the person to take some option serving goal ?2, without naming which
-- `(offers-to-match ...)` [1]: ?1 offers to add as much as the person gives
-- `(asks-about ...)` [2]: ?1 asks about ?2 before deciding *(no rule reads it yet)*
-- `(gave-example ...)` [2]: ?1, someone other than the decision-maker, has given to kind of goal ?2
-- `(leaves-undecided ...)` [1]: ?1 leaves the decision without stating a choice *(no rule reads it yet)*
-- `(names-amount ...)` [2]: ?1 names amount ?2, which none of the options is *(no rule reads it yet)*
-- `(stopped-giving ...)` [2]: ?1 stopped a regular gift toward kind of goal ?2
-- `(life-event ...)` [2]: ?1 went through ?2, a change in their life (for example new-baby, job-loss, move) *(no rule reads it yet)*
-- `(answers ...)` [3]: ?1 answers ?2's question about ?3 *(no rule reads it yet)*
-- `(claims-amount ...)` [2]: ?1 states amount ?2 (a number of dollars) *(no rule reads it yet)*
 
-**state**
-- `(needed-for ...)` [2]: resource ?1 is needed for ?2
-- `(same-situation ...)` [2]: ?1 is in the same situation as ?2
-- `(spare-only ...)` [2]: ?1 has only ?2 free to spend, a part of a larger resource
-- `(none-to-spare ...)` [2]: ?1 has none of ?2 to spare
-- `(committed-elsewhere ...)` [2]: ?1 has already committed part of ?2 to other uses
-- `(worries-too-little ...)` [2]: ?1 worries that option ?2 is not enough *(no rule reads it yet)*
-- `(moved-by-need ...)` [2]: ?1 is moved by the need behind kind of goal ?2
-- `(means-limited ...)` [2]: ?1 has limited means in ?2: not all of it is free, though a little may be
-- `(feels-duty ...)` [2]: ?1 feels a duty to help toward kind of goal ?2
-- `(rapport-with ...)` [2]: ?1 has friendly rapport with ?2 *(no rule reads it yet)*
-
-**belief**
-- `(says-covered ...)` [2]: ?1 says their existing contribution covers kind of goal ?2
-- `(doubts-effect ...)` [2]: ?1 doubts that option ?2 achieves what it is for
-- `(small-is-enough ...)` [2]: ?1 believes a small amount achieves goal ?2
-- `(believes-effective ...)` [2]: ?1 believes option ?2 achieves what it is for
-- `(takes-task-as ...)` [2]: ?1 takes the task to be ?2, not the decision posed *(no rule reads it yet)*
-- `(distrusts ...)` [2]: ?1 distrusts recipients of kind ?2 (for example non-profits in general)
-- `(suspects-gain ...)` [2]: ?1 suspects that ?2, who asks, gains from the gift
-
-**preference**
-- `(values ...)` [2]: ?1 values goal ?2
-- `(moves-action-later ...)` [2]: ?1 moves the action ?2 outside the decision setting
-- `(puts-first ...)` [2]: ?1 puts ?2 first
-- `(keeps ...)` [2]: ?1 prefers to keep all of ?2
-- `(considers ...)` [2]: ?1 is considering option ?2, not yet committed to it *(no rule reads it yet)*
-- `(interested-in ...)` [2]: ?1 is interested in taking some option serving goal ?2
-- `(pays-by ...)` [2]: ?1 would pay by means ?2 *(no rule reads it yet)*
-- `(requires ...)` [2]: ?1 takes an option only if what it serves has property ?2
-- `(rejects ...)` [2]: ?1 rejects what ?2 offered: a claim, a reason, a source, or the request *(no rule reads it yet)*
-
-**habit**
-- `(contributes-regularly ...)` [2]: ?1 already contributes regularly to kind of goal ?2
-- `(seldom-gives ...)` [2]: ?1 seldom gives toward kind of goal ?2 *(no rule reads it yet)*
-- `(holds-choice ...)` [1]: ?1 holds to a choice already stated when asked again *(no rule reads it yet)*
-
-**goal**
-- `(aims-at ...)` [2]: ?1 is trying to achieve ?2 *(no rule reads it yet)*
-
-**relation**
-- `(related-to ...)` [3]: ?1 stands in relation ?3 to ?2 (for example supports, cares-for, works-with) *(no rule reads it yet)*
-
-**action**
-- `(does ...)` [2]: ?1 does ?2 in the conversation (for example changes-subject, looks-up, jokes) *(no rule reads it yet)*
-
-Judgments (statements, never facts): `(approves ...)` [2]: ?1 approves of ?2: a statement, which constrains chains and is never read by a rule; `(doubts ...)` [2]: ?1 doubts that ?2 (this recipient, goal or gift) does what it is for: a judgment, never read by a rule
+Judgments (statements, never facts): 
 
 ## The rules (for reference)
 
@@ -584,7 +525,7 @@ Judgments (statements, never facts): `(approves ...)` [2]: ?1 approves of ?2: a 
   ;; v3
   ;; v4: facts and preferences no rule reads yet
   ;; v5
-  (predicate has-property 2 world (says "goal ?1 has property ?2"))
+  (predicate has-property 2 world (args goal property) (says "goal ?1 has property ?2"))
   ;; v13: a doubt about this recipient or gift is a judgment, a statement (Norman, 2026-09-30)
   (conflicts (doubts person ?x) (believes-effective person ?x))
   ;; v8: what contradicts an approval. A chain that rests on it fails.
@@ -595,31 +536,31 @@ Judgments (statements, never facts): `(approves ...)` [2]: ?1 approves of ?2: a 
   ;; v7
   ;; v12
   ;; 2026-09-30: the reason 11953 gave ("Maybe you are getting something if I donate, but no")
-  (predicate serves-what-comes-first 1 derived (says "option ?1 serves a kind of goal the person puts first"))
+  (predicate serves-what-comes-first 1 derived (args option) (says "option ?1 serves a kind of goal the person puts first"))
 
   ;; the options and general knowledge (closed world)
-  (predicate costs 2 world (says "option ?1 costs ?2"))
-  (predicate serves 2 world (says "option ?1 serves goal ?2"))
-  (predicate part-of 2 world (says "?1 is a part of ?2"))
-  (predicate small 1 world (says "?1 is small"))
+  (predicate costs 2 world (args option resource) (says "option ?1 costs ?2"))
+  (predicate serves 2 world (args option goal) (says "option ?1 serves goal ?2"))
+  (predicate part-of 2 world (args resource resource) (says "?1 is a part of ?2"))
+  (predicate small 1 world (args resource) (says "?1 is small"))
 
   ;; only rules conclude these (closed world)
-  (predicate not-free 1 derived (says "?1 is not free to spend"))
-  (predicate ruled-out 1 derived (says "option ?1 is ruled out: the person cannot pay for it"))
-  (predicate need-met 1 derived (says "the need behind goal ?1 is already met"))
-  (predicate affordable 1 derived (says "option ?1 costs only what is free to spend"))
+  (predicate not-free 1 derived (args resource) (says "?1 is not free to spend"))
+  (predicate ruled-out 1 derived (args option) (says "option ?1 is ruled out: the person cannot pay for it"))
+  (predicate need-met 1 derived (args goal) (says "the need behind goal ?1 is already met"))
+  (predicate affordable 1 derived (args option) (says "option ?1 costs only what is free to spend"))
   ;; v11: conclusions say what they mean; there is no reason-for / reason-against layer
-  (predicate wants-served 1 derived (says "the person wants goal ?1 served"))
-  (predicate will-not-take 1 derived (says "the person will not take option ?1 now"))
-  (predicate kept 1 derived (says "?1 is something the person prefers to keep"))
-  (predicate serves-a-want 1 derived (says "option ?1 serves a goal the person wants served"))
-  (predicate believed-to-work 1 derived (says "the person believes option ?1 achieves what it is for"))
-  (predicate would-be-matched 1 derived (says "someone would add as much as the person gives through option ?1"))
-  (predicate others-give-to 1 derived (says "others are known to give to what option ?1 serves"))
-  (predicate asked-for 1 derived (says "someone present asked for option ?1 by name"))
-  (predicate a-peer-takes 1 derived (says "someone in the person's situation takes option ?1"))
-  (predicate gave-before 1 derived (says "the person has given to kind of goal ?1 before"))
-  (predicate withheld 1 derived (says "?1 is withheld: the person has none of it to spare"))
+  (predicate wants-served 1 derived (args goal) (says "the person wants goal ?1 served"))
+  (predicate will-not-take 1 derived (args option) (says "the person will not take option ?1 now"))
+  (predicate kept 1 derived (args resource) (says "?1 is something the person prefers to keep"))
+  (predicate serves-a-want 1 derived (args option) (says "option ?1 serves a goal the person wants served"))
+  (predicate believed-to-work 1 derived (args option) (says "the person believes option ?1 achieves what it is for"))
+  (predicate would-be-matched 1 derived (args option) (says "someone would add as much as the person gives through option ?1"))
+  (predicate others-give-to 1 derived (args option) (says "others are known to give to what option ?1 serves"))
+  (predicate asked-for 1 derived (args option) (says "someone present asked for option ?1 by name"))
+  (predicate a-peer-takes 1 derived (args option) (says "someone in the person's situation takes option ?1"))
+  (predicate gave-before 1 derived (args goal) (says "the person has given to kind of goal ?1 before"))
+  (predicate withheld 1 derived (args resource) (says "?1 is withheld: the person has none of it to spare"))
 
 ;; ================================================================ v11: chains of content, and they may compete
 ;; Norman, 2026-09-29: "There should not use anything like 'reason for', or 'reason against'. Claude should extract

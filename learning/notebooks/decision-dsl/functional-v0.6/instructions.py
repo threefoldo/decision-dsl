@@ -96,8 +96,9 @@ essentials)", "function": "F2", "evidence": "E6", "hypothesis": null, "alternati
   from it, so what no rule reads today is exactly what discovery needs. Write observations, never inferences: "she
   values family more than money" is not written unless it was said.
 - If no predicate fits what the words state, propose one in `"new_predicates"`: `{{"name": "answered-satisfactorily",
-  "arity": 2, "kind": "event", "says": "?1's question about ?2 was answered and ?1 accepted the answer", "evidence":
-  "E9"}}`. Name it generally, so it can recur in other decisions; never name a person, a charity or this task. Then use
+  "arity": 2, "kind": "event", "args": ["agent", "topic"], "says": "?1's question about ?2 was answered and ?1 accepted
+  the answer", "evidence": "E9"}}`. `args` gives what each argument is: agent, option, goal, resource, property, amount
+  or topic. Name it generally, so it can recur in other decisions; never name a person, a charity or this task. Then use
   it in an item. The manager decides whether it enters the vocabulary. "I have that for monthly donation with them but I cancelled it at the moment since I just had
   a baby and trying to save money for my baby" gives `(has-given-to person helping-children-abroad)`,
   `(stopped-giving person helping-children-abroad)` and `(committed-elsewhere person money)`. The baby is the cause, a

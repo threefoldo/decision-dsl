@@ -1,0 +1,17 @@
+11933: event (asks-for-some persuader helping-children-abroad) kept without its hypothesis (other reading: a call to be part of the solution rather than a request to give)
+11933: set aside claim '(has-property helping-children-abroad gift-reaches-recipient)': not a person predicate
+11953: event (asks-for-some persuader helping-children-abroad) kept without its hypothesis (other reading: an offer to guarantee the persuader gains nothing, conditional on)
+12167: event (asks-for persuader donate-a-little) kept without its hypothesis (other reading: 'a buck or something is usual for hits on mturk' may describe wha)
+12935: event (asks-for persuader donate-a-little) kept without its hypothesis (other reading: a restatement of the person's own $1, not a request)
+13518: event (asks-for-some persuader charity) kept without its hypothesis (other reading: (asks-for-some persuader helping-children-abroad): the charity is)
+14596: set aside claim '(has-property helping-children-abroad gift-reaches-recipient)': not a person predicate
+14830: event (gave-example family helping-children) kept without its hypothesis (other reading: (has-given-to person helping-children): the person was a child in)
+14830: set aside claim '(has-property helping-children-abroad efficient-spending)': not a person predicate
+14830: set aside claim '(has-property helping-children-abroad gift-reaches-recipient)': not a person predicate
+14979: event (asks-for persuader donate-a-little) kept without its hypothesis (other reading: the persuader accepts the person's $1, not a request)
+17567: event (asks-for-some persuader helping-children-abroad) kept without its hypothesis (other reading: an introduction of the charity, not yet a request)
+17634: event (has-given-to person helping-children) kept without its hypothesis (the gift was volunteered time (packing food parcels), not money; read as giving )
+18825: event (asks-about persuader donate-a-little) kept without its hypothesis (other reading: (asks-about persuader donate-all): 'a dollar or 2')
+18825: event (asks-for persuader donate-a-little) kept without its hypothesis (other reading: (asks-for persuader donate-all): 'do so' refers to 'a dollar or 2)
+19183: event (asks-for-some persuader helping-children-abroad) kept without its hypothesis (other reading: an introduction of the charity, not yet a request)
+8302: event (stopped-giving person charity) kept without its hypothesis (other reading: this request declined for now: a choice of give-nothing (or moves)
