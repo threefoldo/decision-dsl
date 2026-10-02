@@ -1,0 +1,193 @@
+17 build corrections (data/discovery-run/build-log.txt)
+discovery decisions 20 | with a stated choice 19 | explained 18 | rejected []
+heldout decisions 20 | with a stated choice 16 | explained 14 | rejected []
+round 0: failures ['4814']
+  stage 3 candidates 0; concept bodies 705, holding in >= 3 decisions 71; stage 4 candidates 1136
+  repair at least one failure: 28
+  accepted serve-a-wanted-goal~via-c-cf832b: gain 1 reuse 3 accuracy 0.75
+round 1: failures []
+{
+ "accepted": [
+  {
+   "stage": 4,
+   "kind": "concept",
+   "concept": "c-cf832b",
+   "body": [
+    [
+     "option",
+     "?o"
+    ],
+    [
+     "serves",
+     "?o",
+     "?g"
+    ],
+    [
+     "kind-of",
+     "?g",
+     "?k"
+    ],
+    [
+     "asks-about",
+     "person",
+     "?k"
+    ],
+    [
+     "does",
+     "person",
+     "?x2"
+    ]
+   ],
+   "name": "serve-a-wanted-goal~via-c-cf832b",
+   "says": "serve-a-wanted-goal, with the concept c-cf832b in place of (serves-a-want ?o)",
+   "when": [
+    [
+     "c-cf832b",
+     "?o"
+    ],
+    [
+     "affordable",
+     "?o"
+    ],
+    [
+     "no",
+     [
+      "ruled-out",
+      "?o"
+     ]
+    ]
+   ],
+   "then": [
+    [
+     "choose",
+     "?o"
+    ]
+   ],
+   "base": "serve-a-wanted-goal",
+   "complexity": 8,
+   "gain": 1,
+   "reuse": 3,
+   "accuracy": 0.75,
+   "heldout": {
+    "fires in": 1,
+    "consistent": 0,
+    "contradicts": 2
+   }
+  }
+ ],
+ "rule_sequences": [
+  [
+   "what-serves-a-want",
+   "affordable-if-free",
+   [
+    "10077",
+    "11831",
+    "11933",
+    "15308",
+    "17913",
+    "19552",
+    "4405"
+   ]
+  ],
+  [
+   "affordable-if-free",
+   "serve-a-wanted-goal",
+   [
+    "10077",
+    "11831",
+    "11933",
+    "15308",
+    "17913",
+    "19552",
+    "4405"
+   ]
+  ],
+  [
+   "a-named-request",
+   "affordable-if-free",
+   [
+    "12167",
+    "15308",
+    "18704",
+    "3771",
+    "4405"
+   ]
+  ],
+  [
+   "affordable-if-free",
+   "do-what-is-asked",
+   [
+    "12167",
+    "15308",
+    "18704",
+    "3771",
+    "4405"
+   ]
+  ],
+  [
+   "wants-what-they-are-interested-in",
+   "what-serves-a-want",
+   [
+    "10077",
+    "11933",
+    "17913",
+    "4405"
+   ]
+  ],
+  [
+   "c-cf832b",
+   "affordable-if-free",
+   [
+    "11933",
+    "14769",
+    "4814"
+   ]
+  ],
+  [
+   "affordable-if-free",
+   "serve-a-wanted-goal~via-c-cf832b",
+   [
+    "11933",
+    "14769",
+    "4814"
+   ]
+  ],
+  [
+   "cannot-pay",
+   "not-what-one-cannot-pay",
+   [
+    "11953",
+    "14596",
+    "5480"
+   ]
+  ],
+  [
+   "withheld-is-not-free",
+   "cannot-pay",
+   [
+    "11953",
+    "14596",
+    "5480"
+   ]
+  ],
+  [
+   "wants-what-they-gave-to",
+   "what-serves-a-want",
+   [
+    "15308",
+    "16955",
+    "19552"
+   ]
+  ]
+ ],
+ "discovery": {
+  "with a stated choice": 19,
+  "explained before": 18,
+  "explained after": 19
+ },
+ "heldout": {
+  "with a stated choice": 16,
+  "explained before": 14,
+  "explained after": 14
+ }
+}

@@ -1,0 +1,151 @@
+17 build corrections (data/discovery-run/build-log.txt)
+discovery decisions 20 | with a stated choice 19 | explained 18 | rejected []
+heldout decisions 20 | with a stated choice 16 | explained 14 | rejected []
+round 0: failures ['4814']
+  stage 3 candidates 240, stage 4 candidates holding in >= 3 decisions 112
+  repair at least one failure: 23
+  accepted double-a-wanted-gift~without-serves-a-want: gain 1 reuse 3 accuracy 0.75
+round 1: failures []
+{
+ "accepted": [
+  {
+   "stage": 3,
+   "kind": "drop",
+   "name": "double-a-wanted-gift~without-serves-a-want",
+   "says": "double-a-wanted-gift, without the condition (serves-a-want ?o)",
+   "when": [
+    [
+     "would-be-matched",
+     "?o"
+    ],
+    [
+     "affordable",
+     "?o"
+    ],
+    [
+     "no",
+     [
+      "ruled-out",
+      "?o"
+     ]
+    ]
+   ],
+   "then": [
+    [
+     "choose",
+     "?o"
+    ]
+   ],
+   "base": "double-a-wanted-gift",
+   "complexity": 3,
+   "gain": 1,
+   "reuse": 3,
+   "accuracy": 0.75,
+   "heldout": {
+    "fires in": 3,
+    "consistent": 4,
+    "contradicts": 2
+   }
+  }
+ ],
+ "rule_sequences": [
+  [
+   "what-serves-a-want",
+   "affordable-if-free",
+   [
+    "10077",
+    "11831",
+    "11933",
+    "14769",
+    "15308",
+    "17913",
+    "19552",
+    "4405"
+   ]
+  ],
+  [
+   "affordable-if-free",
+   "serve-a-wanted-goal",
+   [
+    "10077",
+    "11831",
+    "11933",
+    "14769",
+    "15308",
+    "17913",
+    "19552",
+    "4405"
+   ]
+  ],
+  [
+   "a-named-request",
+   "affordable-if-free",
+   [
+    "12167",
+    "15308",
+    "18704",
+    "3771",
+    "4405"
+   ]
+  ],
+  [
+   "affordable-if-free",
+   "do-what-is-asked",
+   [
+    "12167",
+    "15308",
+    "18704",
+    "3771",
+    "4405"
+   ]
+  ],
+  [
+   "wants-what-they-are-interested-in",
+   "what-serves-a-want",
+   [
+    "10077",
+    "11933",
+    "14769",
+    "17913",
+    "4405"
+   ]
+  ],
+  [
+   "cannot-pay",
+   "not-what-one-cannot-pay",
+   [
+    "11953",
+    "14596",
+    "5480"
+   ]
+  ],
+  [
+   "withheld-is-not-free",
+   "cannot-pay",
+   [
+    "11953",
+    "14596",
+    "5480"
+   ]
+  ],
+  [
+   "wants-what-they-gave-to",
+   "what-serves-a-want",
+   [
+    "15308",
+    "16955",
+    "19552"
+   ]
+  ]
+ ],
+ "discovery": {
+  "with a stated choice": 19,
+  "explained before": 18,
+  "explained after": 19
+ },
+ "heldout": {
+  "with a stated choice": 16,
+  "explained before": 14,
+  "explained after": 14
+ }
+}

@@ -1,0 +1,10 @@
+# The task (PersuasionForGood)
+
+In an online study, a "persuader" asks a "persuadee" to donate part of their $2 task payment to the charity Save the
+Children. The persuadee is the decision-maker. You do not know what the persuadee finally did. Every turn of the
+conversation is numbered; cite turns by that number.
+
+Options: give the whole $2 (`donate-all`), give any smaller amount (`donate-a-little`), give nothing
+(`give-nothing`). A committed gift with no amount is `donate`.
+
+Each line of an input file is `{"id": ..., "conversation": "1 persuader: ...\n2 persuadee: ..."}`.

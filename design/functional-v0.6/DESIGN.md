@@ -226,3 +226,59 @@ What does not transfer:
 - controlled-variable analysis, because a decision cannot be re-run;
 - a numeric noise model;
 - a known set of laws to rediscover.
+
+## 13. Built and validated (2026-10-02)
+
+**Built:**
+- **Runtime** `lib/representation/functional-v0.6`:
+  - `define-concept`, with boolean, categorical and numeric values, and `or` branches;
+  - the primitive vocabulary of §5: `at`, `before`, `after`, `during`, `count`, `sum`, `max`, `min`,
+    `weighted-sum`, `aggregate`, `threshold`, `difference`, `compare`, `equal`, `forall`, `supports`, `satisfies`,
+    `violates`, `conflicts`, `not`, `and`;
+  - the observation kinds goal, relation and action;
+  - concepts may read judgments.
+
+  55 tests pass: v0.5's 45, plus 46–55.
+- **Library:** `observations-v1` (the vocabulary; 48 predicates proposed by extraction were accepted), `rules-v1`
+  (v0.5's rules), `giving-v1`, `pfg-donation-v1` and `discovered-v1`.
+- **Data** (`learning/notebooks/decision-dsl/functional-v0.6/`):
+  - the 20 decisions of v0.5 as the **discovery set**, with observations extracted afresh;
+  - **20 held-out decisions** nobody had read (seed 20261002), taken through every step: evidence, functions,
+    observations.
+  - Manager decisions are in `decisions.jsonl`. The builder logged 17 corrections (`build-log.txt`).
+- **Engine** `discover.py`:
+  - baseline;
+  - stage 3, rule extension (drop a condition, or substitute an observation predicate);
+  - stage 4, concept discovery: joint generalisation of 1–3 observation atoms, time order, a Python pre-filter
+    requiring reuse in 3 or more decisions, then the runtime;
+  - scoring on all discovery decisions;
+  - greedy acceptance;
+  - held-out evaluation, and §15 rule sequences.
+- **Notebook:** `01_concepts_and_discovery.ipynb`.
+
+**Validation:**
+
+| | discovery (20) | held-out (20) |
+|---|---|---|
+| decisions with a stated choice | 19 | 16 |
+| explained before discovery | 18 | 14 |
+| explained after | 19 | 14 (10055, 10225 still fail) |
+
+The two accepted candidates:
+- **Design run** (stage 3 before stage 4): `double-a-wanted-gift~without-serves-a-want`, "an offer to match makes an
+  affordable option worth taking".
+  - On the discovery set: gain 1 (4814), reuse 3, accuracy 0.75.
+  - On the held-out set: it fires in 3 decisions, with 4 chains agreeing and 2 contradicting.
+  - In 4814 its chain rests on an event after the choice.
+- **Concepts-only run:** `c-cf832b`, "asked about the charity, and did something".
+  - On the discovery set: gain 1, accuracy 0.75.
+  - On the held-out set: both of its chains contradict the statement, so it **does not generalise**.
+
+**What the validation shows**, and the changes it points to (for Norman):
+1. **"Explained" is too easy, so failures are rare** (1 in 19). Count a decision as a failure also when its strongest
+   chain is implausible (§17).
+2. **Acceptance must use generalisation.** Hold out part of the discovery set, and require gain there.
+3. **The observation vocabulary fragments across agents,** so the 4814 concept "asked, answered, then feels good"
+   holds in fewer than 3 decisions. Merge equivalent predicates after extraction, or fix the list of moments that
+   recur.
+4. **A repair should be clean:** no event after the choice.
