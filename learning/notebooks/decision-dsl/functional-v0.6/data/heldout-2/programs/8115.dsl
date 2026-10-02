@@ -1,0 +1,35 @@
+(decision donation-8115
+  (uses discovered-v1)
+  (events
+    (event (asks-for-some persuader helping-children-abroad) (words "Would you be willing to donate some or all of your income to a children's charity called Save the Children?") (evidence E2) (turn 1) (hypothesis "the words may instead be read as (asks-for persuader donate-all)") (alternative (asks-for persuader donate-all)))
+    (event (asks-about person helping-children-abroad) (words "what does this do for the children?") (evidence E4) (turn 2))
+    (event (asks-about person helps-own-country) (words "Do they help children in the United States?") (evidence E5) (turn 4))
+    (event (asks-about person how-it-helps) (words "Guess I need more details how they help?") (evidence E6) (turn 4))
+    (event (asks-about person share-reaching-recipients) (words "Do you know what percent goes to the children?") (evidence E7) (turn 6))
+    (event (claims-effective persuader helping-children-abroad) (words "I am a volunteer I believe 100% goes to the charity.") (evidence E9) (turn 7))
+    (event (points-to-need persuader helping-children-abroad) (words "In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence.") (evidence E11) (turn 9))
+    (event (asks-for-some persuader helping-children-abroad) (words "How much do you like to donate to the charity now?") (evidence E15) (turn 13))
+    (event (asks-about person staff-visits-and-updates) (words "do you know if the admin visits the children and reports with updates?") (evidence E17) (turn 14))
+    (event (asks-about person religious-affiliation) (words "Great, it is a Christian based non-porfit then?") (evidence E18) (turn 16))
+    (event (appeals-to persuader child-sponsorship) (words "Through the power of child sponsorship, you can help a child in need realize her dreams") (evidence E19) (turn 17))
+    (event (asks-about person child-sponsorship) (words "The sounds, awesome, to I get a photo, and address to communicate with the child?") (evidence E20) (turn 18)))
+  (states
+    (state (regrets person executive-pay) (words "Dislike when CEO's of non-profit are paid high incomes") (evidence E8) (turn 6))
+    (state (moved-by-need person helping-children-abroad) (words "That is horrible") (evidence E12) (turn 10) (hypothesis "the words may instead be read as (regrets person violence-against-children)") (alternative (regrets person violence-against-children)))
+    (state (regrets person staff-travel) (words "Dislike like it when non=profits make vacation trips visiting children in other countries") (evidence E14) (turn 12))
+    (state (knows-of person child-sponsorship) (words "I see this advertised all the time on TV?") (evidence E21) (turn 18)))
+  (preferences
+    (preference (wants-assured-of person reaches-recipients) (words "awesome if that's true, 100% really goes right to the children?") (evidence E10) (turn 8))
+    (preference (wants-assured-of person reaches-recipients) (words "I'm willing to donate some, just want to make sure, it really goes to the children, not Admin costs, or even the parents of the children.") (evidence E13) (turn 12))
+    (preference (considers person donate-a-little) (words "Still thinking") (evidence E16) (turn 14))
+    (preference (considers person donate-all) (words "Still thinking") (evidence E16) (turn 14)))
+  (habits
+    (habit (gives-share person 0.1) (words "I believe in donating by what the Bible ways, the te percent rule") (evidence E22) (turn 20))
+    (habit (gives-share person 0.1) (words "the ten percent rule .. .20 cents") (evidence E25) (turn 22)))
+  (statements
+    (choice (one-of donate-all donate-a-little) (words "Yes I would be willing to docate some of my income") (evidence E3) (turn 2))
+    (choice (one-of donate-all donate-a-little) (words "I'm willing to donate some, just want to make sure, it really goes to the children, not Admin costs, or even the parents of the children.") (evidence E13) (turn 12))
+    (choice donate-a-little (words "I'll dontate .20 cents.") (evidence E23) (turn 20))
+    (choice donate-a-little (words "the ten percent rule .. .20 cents") (evidence E25) (turn 22))
+    (reason (for E23) (gives-share person 0.1) (words "I believe in donating by what the Bible ways, the te percent rule") (evidence E22) (turn 20))
+    (reason (for E23) (gives-share person 0.1) (words "the ten percent rule .. .20 cents") (evidence E25) (turn 22))))

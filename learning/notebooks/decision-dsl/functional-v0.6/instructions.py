@@ -161,6 +161,7 @@ essentials)", "function": "F2", "evidence": "E6", "hypothesis": null, "alternati
   donate, but no" → `(suspects-gain person persuader)`; "im in need myself" → `(none-to-spare person money)`). The
   search reads it like any item, and a chain through it is a chain through the person's own reason, which ranks
   first. If no predicate can state the reason, propose one in "new_predicates" and use it.
+  A reason may also come **before** the choice, when the choice closes the exchange it belongs to.
   **A reason may come after the choice** (Norman, 2026-10-02: "count the reasons that answer the refusal"): when the
   person states a choice and, in a later turn, explains it, typically in reply to a challenge or a renewed ask, that
   explanation is a reason `for` the first statement of the choice. Example: "No. Not at this time." (turn 6), then,

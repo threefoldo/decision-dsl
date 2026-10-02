@@ -354,6 +354,19 @@ def orphaned(rule, replaced, rules):
     return False
 
 
+BUILTIN = {'option', 'no', 'all-others', 'only-remaining', 'at', 'before', 'after', 'during', 'equal', 'greater-than',
+           'less-than', 'threshold', 'count', 'sum', 'max', 'min', 'difference', 'compare', 'conflicts'}
+
+
+def reads_the_person(conds, preds):
+    """A rule about a decision must read something about the person: an observation, something derived from one, or a
+    concept. A rule left with world facts only (run 4: "any option serving any goal serves a want") holds for everyone."""
+    concepts = set(re.findall(r'\(define-concept \(?([\w~-]+)', library_text()))
+    return any(isinstance(c, list) and c[0] not in BUILTIN
+               and (preds[c[0]][1] in ('person', 'derived') if c[0] in preds else c[0] in concepts)
+               for c in conds)
+
+
 def stage3(rules, preds, failures, stores):
     """Rule extension: drop one condition; or replace one person condition by a same-signature observation predicate."""
     cands = []
@@ -365,7 +378,7 @@ def stage3(rules, preds, failures, stores):
             rest = conds[:i] + conds[i + 1:]
             bound = {x for cc in rest if isinstance(cc, list) for x in (cc[1:] if cc[0] != 'no' else []) if isinstance(x, str) and x.startswith('?')}
             needed = {x for t in r['then'] for x in t[1:] if isinstance(t, list) for x in ([x] if isinstance(x, str) else []) if x.startswith('?')}
-            if needed <= bound and sorts_ok(rest + r['then']) and not (isinstance(c, list) and c[0] != 'no' and orphaned(r, c[0], rules)):
+            if needed <= bound and sorts_ok(rest + r['then']) and reads_the_person(rest, preds) and not (isinstance(c, list) and c[0] != 'no' and orphaned(r, c[0], rules)):
                 cands.append({'stage': 3, 'kind': 'drop', 'name': f'{r["name"]}~without-{c[0]}',
                               'says': f'{r["name"]}, without the condition {show(c)}', 'when': rest, 'then': r['then'], 'base': r['name'], 'complexity': len(rest)})
             if preds.get(c[0], (0, ''))[1] == 'person':

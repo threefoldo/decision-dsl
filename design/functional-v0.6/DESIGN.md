@@ -341,3 +341,22 @@ or concept could repair it.
 - **Found on the way:** OBSERVE.md's predicate list had been empty since argument types (§15): the generator's pattern
   did not allow `(args ...)`. It now does, shows the types, leaves out merged-away names, and refuses an empty list.
   Step 4 for the new held-out set was redone with the list.
+
+## 17. More samples: 40 to learn from, 20 new held out (2026-10-02; notebook `05_more_samples.ipynb`)
+
+The 20 decisions held out so far joined discovery (`discover.py --sets 2`: 28 propose, 12 validate); 20 new decisions
+(seed 20261004) went through the three extraction agents and are held out. The starting library explains all 18 new
+ones with a stated choice by a clean chain; on the 40, 30 of 35.
+
+Three runs, each acceptance undone by the manager:
+- **4, 4b:** a rule extension that drops the one condition about the person ("wants it served", "values it") holds for
+  everyone; it passed the 12-decision validate fold and agrees 20 / contradicts 17 on the new held-out set. The engine
+  now requires an extended rule to read the person (an observation, something derived from one, or a defined
+  concept; 4b's check took the undeclared domain fact `kind-of` for a concept). 34 such drops are rejected.
+- **4c:** `a-named-request` with "the person is considering O" for "someone asks for O" (held-out 4 agree / 1
+  contradicts). Its chains claim an ask nobody made, and the "considering" items are mostly the choice said tentatively
+  first, so it explains a choice by its own hedge.
+
+Open: hedged declarations are written as `considers` by some agents and as choices by the manager (17850, 19247);
+failures in the validate fold (4814, 10225) are never proposed from; a substitution can keep a conclusion that no longer
+fits.

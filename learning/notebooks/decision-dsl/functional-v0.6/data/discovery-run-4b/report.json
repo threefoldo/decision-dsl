@@ -1,0 +1,353 @@
+{
+ "accepted": [
+  {
+   "stage": 3,
+   "kind": "drop",
+   "name": "wants-what-they-value~without-values",
+   "says": "wants-what-they-value, without the condition (values person ?v)",
+   "when": [
+    [
+     "option",
+     "?o"
+    ],
+    [
+     "serves",
+     "?o",
+     "?g"
+    ],
+    [
+     "kind-of",
+     "?g",
+     "?v"
+    ]
+   ],
+   "then": [
+    [
+     "add",
+     [
+      "wants-served",
+      "?g"
+     ]
+    ]
+   ],
+   "base": "wants-what-they-value",
+   "complexity": 3,
+   "gain": 2,
+   "lost": 0,
+   "reuse": 26,
+   "accuracy": 0.57,
+   "validation": {
+    "fires in": 9,
+    "agree": 10,
+    "contradict": 6
+   },
+   "heldout": {
+    "fires in": 18,
+    "consistent": 20,
+    "contradicts": 17
+   }
+  }
+ ],
+ "rule_sequences": [
+  [
+   "what-serves-a-want",
+   "affordable-if-free",
+   [
+    "10077",
+    "11566",
+    "11831",
+    "11933",
+    "12379",
+    "12935",
+    "14769",
+    "14979",
+    "15248",
+    "15308",
+    "15993",
+    "17913",
+    "18083",
+    "19552",
+    "20323",
+    "3751",
+    "3771",
+    "4405",
+    "4814",
+    "6444",
+    "7209",
+    "7497"
+   ]
+  ],
+  [
+   "affordable-if-free",
+   "serve-a-wanted-goal",
+   [
+    "10077",
+    "11566",
+    "11831",
+    "11933",
+    "12379",
+    "12935",
+    "14769",
+    "14979",
+    "15248",
+    "15308",
+    "15993",
+    "17913",
+    "18083",
+    "19552",
+    "20323",
+    "3751",
+    "3771",
+    "4405",
+    "4814",
+    "6444",
+    "7209",
+    "7497"
+   ]
+  ],
+  [
+   "wants-what-they-value~without-values",
+   "what-serves-a-want",
+   [
+    "12379",
+    "12935",
+    "14830",
+    "15993",
+    "16955",
+    "18083",
+    "3771",
+    "4405",
+    "4814",
+    "6444"
+   ]
+  ],
+  [
+   "wants-what-they-are-interested-in",
+   "what-serves-a-want",
+   [
+    "10077",
+    "11566",
+    "11933",
+    "13518",
+    "14769",
+    "17913",
+    "18825",
+    "19781"
+   ]
+  ],
+  [
+   "wants-what-they-gave-to",
+   "what-serves-a-want",
+   [
+    "13518",
+    "15308",
+    "18271",
+    "18825",
+    "19552",
+    "20323",
+    "7497"
+   ]
+  ],
+  [
+   "cannot-pay",
+   "not-what-one-cannot-pay",
+   [
+    "11953",
+    "14596",
+    "5480",
+    "8302"
+   ]
+  ],
+  [
+   "wants-what-they-value",
+   "what-serves-a-want",
+   [
+    "11831",
+    "14769",
+    "7209",
+    "7497"
+   ]
+  ],
+  [
+   "a-named-request",
+   "affordable-if-free",
+   [
+    "12167",
+    "15308",
+    "18704",
+    "7209"
+   ]
+  ],
+  [
+   "affordable-if-free",
+   "do-what-is-asked",
+   [
+    "12167",
+    "15308",
+    "18704",
+    "7209"
+   ]
+  ],
+  [
+   "wants-the-need-met",
+   "what-serves-a-want",
+   [
+    "14769",
+    "14979",
+    "15248",
+    "20323"
+   ]
+  ],
+  [
+   "a-past-gift-is-giving-before",
+   "wants-what-they-gave-to",
+   [
+    "18825",
+    "19552",
+    "20323",
+    "7497"
+   ]
+  ],
+  [
+   "withheld-is-not-free",
+   "cannot-pay",
+   [
+    "11953",
+    "14596",
+    "5480"
+   ]
+  ],
+  [
+   "what-serves-a-want",
+   "a-match-on-offer",
+   [
+    "14830",
+    "18271",
+    "18825"
+   ]
+  ],
+  [
+   "a-match-on-offer",
+   "affordable-if-free",
+   [
+    "14830",
+    "18271",
+    "18825"
+   ]
+  ],
+  [
+   "affordable-if-free",
+   "double-a-wanted-gift",
+   [
+    "14830",
+    "18271",
+    "18825"
+   ]
+  ],
+  [
+   "regular-giving-is-giving-before",
+   "wants-what-they-gave-to",
+   [
+    "13518",
+    "15308",
+    "18271"
+   ]
+  ],
+  [
+   "not-now",
+   "not-without-what-they-require",
+   [
+    "17634",
+    "18311",
+    "19183"
+   ]
+  ],
+  [
+   "not-without-what-they-require",
+   "the-one-they-would-take",
+   [
+    "17634",
+    "18311",
+    "19183"
+   ]
+  ],
+  [
+   "not-without-what-they-require",
+   "not-now",
+   [
+    "17634",
+    "18311",
+    "19183"
+   ]
+  ],
+  [
+   "not-now",
+   "the-one-they-would-take",
+   [
+    "17634",
+    "18311",
+    "19183"
+   ]
+  ]
+ ],
+ "folds": {
+  "propose": [
+   "3751",
+   "4405",
+   "6444",
+   "7209",
+   "7497",
+   "8302",
+   "10055",
+   "10077",
+   "11566",
+   "11831",
+   "11933",
+   "11953",
+   "12167",
+   "12935",
+   "14769",
+   "15248",
+   "15308",
+   "16955",
+   "17567",
+   "17634",
+   "17913",
+   "18083",
+   "18271",
+   "18311",
+   "18704",
+   "18825",
+   "19552",
+   "20323"
+  ],
+  "validate": [
+   "3771",
+   "4814",
+   "5480",
+   "10225",
+   "12379",
+   "13518",
+   "14596",
+   "14830",
+   "14979",
+   "15993",
+   "19183",
+   "19781"
+  ]
+ },
+ "discovery": {
+  "with a stated choice": 35,
+  "explained before": 32,
+  "explained after": 33,
+  "explained by a clean chain before": 30,
+  "explained by a clean chain after": 33
+ },
+ "heldout": {
+  "with a stated choice": 18,
+  "explained before": 18,
+  "explained after": 18,
+  "explained by a clean chain before": 18,
+  "explained by a clean chain after": 18
+ }
+}

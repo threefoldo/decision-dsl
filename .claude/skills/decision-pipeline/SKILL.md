@@ -81,6 +81,9 @@ Reasoning Rule Discovery Architecture". v0.5 stays as its notebooks used it.
   agents (a pattern that missed `(args ...)` once left it empty, and the agents guessed a vocabulary).
 - **A reason that answers the choice** in a later turn counts from the choice (runtime test 57); step 4 records it as a
   reason `for` that choice.
+- **A rule extension must still read the person** (`reads_the_person` in discover.py): dropping the one person
+  condition leaves a rule that holds for everyone (runs 4, 4b). Also check that a substituted condition still fits the
+  rule's conclusion (run 4c: "considering" in place of "asks for" kept the conclusion "asked for").
 - **Before acting on a discovery result,** check what the validation showed (DESIGN §13). A repair should be clean, with
   no event after the choice. A candidate that does not generalise on held-out decisions is not a finding. Equivalent
   predicates from different agents fragment the vocabulary and block reuse.

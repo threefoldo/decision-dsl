@@ -1,0 +1,30 @@
+(decision donation-13658
+  (uses discovered-v1)
+  (events
+    (event (asks-about person how-to-give) (words "Hello, I heard there was a fundraiser for a children's charity occurring, I was wondering how I would go about making a donation?") (evidence E3) (turn 2))
+    (event (asks-for-some persuader helping-children-abroad) (words "are you going to donate??") (evidence E4) (turn 3))
+    (event (asks-about person fundraiser-purpose) (words "I was planning on it, but first I wanted to know what exactly the fundraiser is for?") (evidence E5) (turn 4))
+    (event (asks-about person donation-options) (words "I would love to help, what are my options for donation?") (evidence E6) (turn 6))
+    (event (asks-about person helping-children-abroad) (words "Before I donate, I have just a few questions about the charity though.") (evidence E8) (turn 8))
+    (event (points-to-need persuader helping-children-abroad) (words "In the first two months of 2018 alone, 1,000 children were reportedly killed or injured in intensifying violence.") (evidence E11) (turn 11))
+    (event (appeals-to persuader good-feeling) (words "I can not personally guarantee the CEO does not get the money, but I know you would feel better helping the children.") (evidence E13) (turn 13))
+    (event (describes persuader helping-children-abroad) (words "Carolyn Miles is President & Chief Executive Officer of Save the Children, an organization that gives children in the United States and around the world a healthy start, the opportunity to learn and protection from harm.") (evidence E16) (turn 15))
+    (event (answered-satisfactorily person helping-children-abroad) (words "I feel comfortable donating now.") (evidence E18) (turn 16))
+    (event (asks-about person amount-limit) (words "Are there any restrictions when it comes to donating, or am I allowed to donate however much I want?") (evidence E19) (turn 16))
+    (event (concedes-choice persuader person) (words "From 0 to all its up to you.") (evidence E20) (turn 17))
+    (event (names-amount person 5000) (words "I have decided I would like to donate $5,000 to the children's charity!") (evidence E21) (turn 18)))
+  (states
+    (state (feels-good-about person helping-children-abroad) (words "That is true, I really would!") (evidence E14) (turn 14))
+    (state (feels-good-about person donating) (words "I feel comfortable donating now.") (evidence E17) (turn 16))
+    (state (hopes-effective person donate-all) (words "I hope I can make a difference in the children's lives.") (evidence E22) (turn 20))
+    (state (hopes-effective person donate-a-little) (words "I hope I can make a difference in the children's lives.") (evidence E22) (turn 20)))
+  (preferences
+    (preference (interested-in person helping-children-abroad) (words "Hello, I heard there was a fundraiser for a children's charity occurring, I was wondering how I would go about making a donation?") (evidence E3) (turn 2))
+    (preference (interested-in person helping-children-abroad) (words "I was planning on it, but first I wanted to know what exactly the fundraiser is for?") (evidence E5) (turn 4) (hypothesis "'I was planning on it' is a plan already made (a commitment held until answered), not a want"))
+    (preference (interested-in person helping-children-abroad) (words "I would love to help, what are my options for donation?") (evidence E6) (turn 6))
+    (preference (wants-assured-of person ethically-run) (words "Is it an ethically run group?") (evidence E9) (turn 10))
+    (preference (wants-assured-of person reaches-recipient) (words "And can you guarantee all the money donated will actually go to the children, and not the CEO?") (evidence E10) (turn 10))
+    (preference (rejects person persuader) (words "That doesn't really answer either of my questions about the charity, is the money going to Syrian children?") (evidence E12) (turn 12))
+    (preference (intends person research-recipient) (words "Maybe I will do some more research on the charity's CEO.") (evidence E15) (turn 14)))
+  (statements
+    (choice (one-of donate-all donate-a-little) (words "I have decided I would like to donate $5,000 to the children's charity!") (evidence E21) (turn 18))))
