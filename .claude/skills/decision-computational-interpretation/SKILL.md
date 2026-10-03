@@ -127,6 +127,11 @@ A statement is a participant's own declaration about this decision. Record each 
 
 - **choice:** a committed declaration of what the speaker does: "I'll give $1", "No, thank you", "I like to donate
   0.40". Match the option from what was declared, using the scenario's options.
+  **A hedged declaration is a consideration, not a choice** (Norman, 2026-10-02): "maybe I'll donate $.50", "How
+  about .50. Will that be ok?", "Can I donate $.30?", "I am thinking I may donate a little", "I might donate
+  something down the road" are `(considers person OPTION)` (a preference) or a deferral. A commitment with a
+  check-question ("20 cents for now agreed, o.k.?", "So each of us will donate $1?") is a choice, and so is a firm
+  gift whose amount is hedged ("Yes I will make a donation, however it might be small" is `donate`).
 - **judgment:** of this recipient or gift: approval ("they do great work") or doubt ("I don't know if it would actually
   go to a foundation").
 - **reason:** a ground the speaker gives for a choice. `for` names the choice's evidence. The reason may share the

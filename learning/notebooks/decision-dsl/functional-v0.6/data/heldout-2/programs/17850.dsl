@@ -22,14 +22,13 @@
     (preference (considers person donate-a-little) (words "I might consider that") (evidence E4) (turn 2))
     (preference (considers person donate-all) (words "I might consider that") (evidence E4) (turn 2))
     (preference (gives-only-little person helping-children-abroad) (words "I'm not familiar with the charity, so I wouldn't give much because I'm not sure how much actually goes to the children.") (evidence E5) (turn 4) (because (knows-little-about person helping-children-abroad) (doubts person helping-children-abroad)))
-    (preference (considers person donate-a-little) (words "I would consider $.50.") (evidence E6) (turn 4)))
+    (preference (considers person donate-a-little) (words "I would consider $.50.") (evidence E6) (turn 4))
+    (preference (considers person donate-a-little) (words "that's awesome, so maybe I'll donate $.50") (evidence E14) (turn 20)))
   (habits
     (habit (researches-first person charity) (words "that's wonderful, but when I donate to charity I like to look at how their donations are used.") (evidence E16) (turn 6))
     (habit (contributes-regularly person charity) (words "I would say I donate maybe $200 annually to charities which is a tiny portion of my income.") (evidence E18) (turn 16)))
   (relations
     (relation (related-to persuader helping-children-abroad volunteers-for) (words "I do mainly fundraising and outreach to increase awareness") (evidence E21) (turn 19)))
   (statements
-    (choice donate-a-little (words "that's awesome, so maybe I'll donate $.50") (evidence E14) (turn 20))
-    (reason (for E14) (gives-only-little person helping-children-abroad) (words "I'm not familiar with the charity, so I wouldn't give much because I'm not sure how much actually goes to the children.") (evidence E5) (turn 4))
     (judgment (doubts person helping-children-abroad) (words "I'm not familiar with the charity, so I wouldn't give much because I'm not sure how much actually goes to the children.") (evidence E5) (turn 4))
     (judgment (approves person helping-children-abroad) (words "that's wonderful, but when I donate to charity I like to look at how their donations are used.") (evidence E16) (turn 6))))

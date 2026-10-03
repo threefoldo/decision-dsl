@@ -156,6 +156,11 @@ essentials)", "function": "F2", "evidence": "E6", "hypothesis": null, "alternati
   it would be $0"), with `by`. The persuader's own declared amount ("I think I will donate .40") is a choice `by:
   persuader`. Match the option from the declared amount: any amount below $2 is `donate-a-little`, $2 is
   `donate-all`, $0 is `give-nothing`, and a committed gift with no amount is `donate`.
+  **A hedged declaration is a consideration, not a choice** (Norman, 2026-10-02): "maybe I'll donate $.50", "How
+  about .50. Will that be ok?", "Can I donate $.30?", "I am thinking I may donate a little", "I might donate
+  something down the road" are `(considers person OPTION)` (a preference) or a deferral. A commitment with a
+  check-question ("20 cents for now agreed, o.k.?", "So each of us will donate $1?") is a choice, and so is a firm
+  gift whose amount is hedged ("Yes I will make a donation, however it might be small" is `donate`).
 - **reason:** a ground the speaker gives for a choice, **written as an item in the predicates below** (any kind). `for`
   is the evidence id of that choice. It may share the choice's sentence ("Maybe you are getting something if I
   donate, but no" → `(suspects-gain person persuader)`; "im in need myself" → `(none-to-spare person money)`). The

@@ -28,8 +28,5 @@
     (preference (moves-action-later person donate-a-little) (words "Like I said, I might donate something down the road.") (evidence E19) (turn 24))
     (preference (moves-action-later person donate-all) (words "Like I said, I might donate something down the road.") (evidence E19) (turn 24)))
   (statements
-    (choice give-nothing (words "Like I said, I might donate something down the road.") (evidence E18) (turn 24))
     (choice donate-a-little (by persuader) (words "86% goes to program services. I'm going to donate $1 of my earnings on this HIT.") (evidence E10) (turn 17))
-    (reason (for E18) (requires person well-spent) (words "but I like to make sure any money I give is well spent.") (evidence E16) (turn 22))
-    (reason (for E18) (has-alternatives person charity) (words "There are a lot of causes out there.") (evidence E20) (turn 24))
     (judgment (doubts person donate-a-little) (words "50 cents isn't going to help much") (evidence E15) (turn 22))))

@@ -360,3 +360,19 @@ Three runs, each acceptance undone by the manager:
 Open: hedged declarations are written as `considers` by some agents and as choices by the manager (17850, 19247);
 failures in the validate fold (4814, 10225) are never proposed from; a substitution can keep a conclusion that no longer
 fits.
+
+## 18. Considerations, and a substitution keeps the kind (2026-10-02; notebook `06_considerations.ipynb`)
+
+Norman, answering notebook 05: a hedged declaration ("I am thinking I may donate a little") is a **consideration**,
+not a choice; and the engine should stop a substitution whose conclusion no longer fits.
+
+- **Extraction:** `(considers person OPTION)` (a preference) or a deferral for "maybe I'll donate $.50", "How about
+  .50?", "Can I donate $.30?", "I might donate something down the road". A commitment with a check-question ("20
+  cents for now agreed, o.k.?") and a firm gift of hedged size ("I will make a donation, however it might be small")
+  stay choices. Four statements changed (17850, 19247, 19183 lose their stated choice; 15226 keeps a firm one).
+- **Engine:** a substitute condition must have the same argument types **and the same kind** as the one it replaces.
+  Every substitution the manager undid crossed kinds: asks-for (event) → considers (preference), run 4c; requires and
+  puts-first (preference) → moved-by-need (state), runs 2 and 3a.
+- **Run 4d** accepted a concept, "the person is considering O", feeding `serve-a-wanted-goal`: take an affordable
+  option the person is considering. It repairs 12935, loses nothing, and on the 20 new held-out decisions fires in 4
+  with 4 chains agreeing and 1 contradicting. **Kept**, the first discovered rule kept; flagged for Norman's review.

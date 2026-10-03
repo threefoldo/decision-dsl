@@ -15,8 +15,7 @@
   (beliefs
     (belief (knows-need person helping-children-abroad) (words "I bet they can use the help.") (evidence E6) (turn 12) (hypothesis "a guess ('I bet') that the villages need help, not knowledge of the need")))
   (preferences
-    (preference (interested-in person helping-children-abroad) (words "I would like that.") (evidence E8) (turn 16)))
+    (preference (interested-in person helping-children-abroad) (words "I would like that.") (evidence E8) (turn 16))
+    (preference (considers person donate-a-little) (words "How about .50.") (evidence E9) (turn 18)))
   (relations
-    (relation (related-to person children parent-of) (words "I do. 2 of them.") (evidence E13) (turn 2)))
-  (statements
-    (choice donate-a-little (words "How about .50.") (evidence E9) (turn 18))))
+    (relation (related-to person children parent-of) (words "I do. 2 of them.") (evidence E13) (turn 2))))

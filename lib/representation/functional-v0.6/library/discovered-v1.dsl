@@ -3,4 +3,14 @@
 ;; motivated it. Programs use this layer; it extends the scenario.
 (library discovered-v1
   (extends pfg-donation-v1)
+
+  ;; accepted serve-a-wanted-goal~via-c-1e10cb: stage 4 (concept); gain 1, reuse 3, accuracy 0.75, complexity 5
+  (define-concept c-1e10cb (?o) (level 2) (says "discovered: (and (option ?o) (considers person ?o))") (source "discovery engine")
+    (option ?o) (considers person ?o))
+  (rule serve-a-wanted-goal~via-c-1e10cb
+    (says "serve-a-wanted-goal, with the concept c-1e10cb in place of (serves-a-want ?o)")
+    (source "discovery engine (accepted)")
+    (elsewhere "a rule proposed by the discovery engine, to be stated for another domain on review")
+    (when (c-1e10cb ?o) (affordable ?o) (no (ruled-out ?o)))
+    (then (choose ?o)))
 )

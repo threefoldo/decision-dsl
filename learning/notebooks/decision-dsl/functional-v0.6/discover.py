@@ -385,7 +385,11 @@ def stage3(rules, preds, failures, stores):
                 seen = {x['atom'].split()[0][1:] for st in stores for p, _ in KINDS for x in st.get(p) or []}
                 for pname in sorted(seen):
                     if pname != c[0] and preds.get(pname, (0, ''))[0] == len(c) - 1 and preds[pname][1] == 'person' \
-                            and SIG.get(pname) and SIG.get(pname) == SIG.get(c[0]) and not orphaned(r, c[0], rules):
+                            and SIG.get(pname) and SIG.get(pname) == SIG.get(c[0]) and not orphaned(r, c[0], rules) \
+                            and KIND_OF.get(pname) == KIND_OF.get(c[0]):
+                        # same kind as well as same argument types (Norman, 2026-10-02): a rule built on an event keeps
+                        # a conclusion about that event, so a preference in its place no longer fits it (run 4c:
+                        # "considering O" for "someone asks for O" kept "asked for O"; runs 2, 3a: a state for a preference)
                         nc = [pname] + c[1:]
                         cands.append({'stage': 3, 'kind': 'alternative', 'name': f'{r["name"]}~via-{pname}',
                                       'says': f'{r["name"]}, with {show(nc)} in place of {show(c)}', 'when': conds[:i] + [nc] + conds[i + 1:],
