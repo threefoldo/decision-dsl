@@ -1,0 +1,195 @@
+{
+  "evidence_class": "exploratory paired constructor-only timing; no LLM or semantic-review cost metering",
+  "not_preregistered_as_timing_protocol": true,
+  "seed": 20261003,
+  "trials_each": 12,
+  "fixed": "Same fresh observations, schema, search bounds and helper implementation.",
+  "changed": "Prior concept library; reusable calls expand the warm candidate space.",
+  "results": {
+    "warm": {
+      "median_seconds": 0.0009901495650410652,
+      "min_seconds": 0.000978316180408001,
+      "max_seconds": 0.0011155502870678902,
+      "samples_seconds": [
+        0.0010762838646769524,
+        0.0010401299223303795,
+        0.001000753603875637,
+        0.0009914524853229523,
+        0.0009922059252858162,
+        0.0011155502870678902,
+        0.0009816093370318413,
+        0.0009874878451228142,
+        0.000978316180408001,
+        0.0009888466447591782,
+        0.0009838016703724861,
+        0.0009878724813461304
+      ],
+      "candidate_count": 5,
+      "aliases": 3,
+      "ground_sets": {
+        "material_rows": 6,
+        "ground_sets_visited": 6,
+        "ground_sets_total": 6,
+        "unvisited_ground_sets": 0,
+        "unvisited_variants": 0,
+        "stop_reason": null,
+        "alias_count": 3,
+        "composition_count": 5
+      },
+      "status": "complete"
+    },
+    "cold": {
+      "median_seconds": 0.0004861322231590748,
+      "min_seconds": 0.0004694787785410881,
+      "max_seconds": 0.0006030062213540077,
+      "samples_seconds": [
+        0.0006030062213540077,
+        0.0004906030371785164,
+        0.0004837503656744957,
+        0.00048570428043603897,
+        0.0004873257130384445,
+        0.0004738103598356247,
+        0.0004694787785410881,
+        0.0004901401698589325,
+        0.0004766033962368965,
+        0.00048080645501613617,
+        0.0004865601658821106,
+        0.0004974519833922386
+      ],
+      "candidate_count": 2,
+      "aliases": 2,
+      "ground_sets": {
+        "material_rows": 4,
+        "ground_sets_visited": 2,
+        "ground_sets_total": 2,
+        "unvisited_ground_sets": 0,
+        "unvisited_variants": 0,
+        "stop_reason": null,
+        "alias_count": 2,
+        "composition_count": 2
+      },
+      "status": "complete"
+    }
+  },
+  "prior_current_evaluations": [
+    {
+      "case_id": "ci-transfer-positive",
+      "bindings": {
+        "v0": {
+          "type": "DependentJob",
+          "value": "publish"
+        },
+        "v1": {
+          "type": "PrerequisiteJob",
+          "value": "lint"
+        },
+        "v2": {
+          "type": "Run",
+          "value": "F"
+        }
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-transfer-positive:E-context"
+      ],
+      "observation_ids": [
+        "ci-transfer-positive:O-needs-lint",
+        "ci-transfer-positive:O-succeeded-lint-F"
+      ],
+      "missing": [],
+      "qualifications": [
+        {
+          "observation_id": "ci-transfer-positive:O-needs-lint",
+          "modality": "asserted",
+          "uncertainty": "certain",
+          "event_time": null,
+          "utterance_time": null
+        },
+        {
+          "observation_id": "ci-transfer-positive:O-succeeded-lint-F",
+          "modality": "asserted",
+          "uncertainty": "certain",
+          "event_time": null,
+          "utterance_time": null
+        }
+      ]
+    },
+    {
+      "case_id": "ci-transfer-unknown",
+      "bindings": {
+        "v0": null,
+        "v1": {
+          "type": "PrerequisiteJob",
+          "value": "lint"
+        },
+        "v2": {
+          "type": "Run",
+          "value": "F"
+        }
+      },
+      "value": "unknown",
+      "evidence_ids": [
+        "ci-transfer-unknown:E-context"
+      ],
+      "observation_ids": [
+        "ci-transfer-unknown:O-succeeded-lint-F"
+      ],
+      "missing": [
+        {
+          "atom": 0,
+          "reason": "missing_observation"
+        }
+      ],
+      "qualifications": [
+        {
+          "observation_id": "ci-transfer-unknown:O-succeeded-lint-F",
+          "modality": "asserted",
+          "uncertainty": "certain",
+          "event_time": null,
+          "utterance_time": null
+        }
+      ]
+    },
+    {
+      "case_id": "ci-transfer-unknown",
+      "bindings": {
+        "v0": {
+          "type": "DependentJob",
+          "value": "publish"
+        },
+        "v1": {
+          "type": "PrerequisiteJob",
+          "value": "lint"
+        },
+        "v2": {
+          "type": "Run",
+          "value": "G"
+        }
+      },
+      "value": "unknown",
+      "evidence_ids": [
+        "ci-transfer-unknown:E-context"
+      ],
+      "observation_ids": [
+        "ci-transfer-unknown:O-needs-lint"
+      ],
+      "missing": [
+        {
+          "atom": 1,
+          "reason": "missing_observation"
+        }
+      ],
+      "qualifications": [
+        {
+          "observation_id": "ci-transfer-unknown:O-needs-lint",
+          "modality": "asserted",
+          "uncertainty": "certain",
+          "event_time": null,
+          "utterance_time": null
+        }
+      ]
+    }
+  ],
+  "cold_exact_definition_rediscovered": "c_bdda15f30edb077a24b1",
+  "conclusion": "This tiny constructor benchmark cannot establish whole-workflow discovery efficiency; retaining prior calls changes candidate space and costs must be reported separately from scoped usefulness."
+}

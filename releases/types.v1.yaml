@@ -1,0 +1,103 @@
+# Artifact Graph types for DecisionDSL (Ratchet 5.4).
+# General Ratchet management types come first; DecisionDSL domain artifact types follow.
+types:
+  # General Ratchet management types
+  - id: scope
+    what: What the project is for, its goals each with a measure and a target, its boundary and limits, who decides
+    defined_in: {release: ratchet, file: skills/types/scope.md, requirements: S-1}
+    versions: [{release: "4.12", change: defined}]
+  - id: criterion
+    what: One row of a problem's success criteria, with its target, how it is measured, and its measured value
+    defined_in: {release: ratchet, file: skills/types/criterion.md, requirements: C-1}
+    versions: [{release: "4.12", change: defined}]
+  - id: target
+    what: What one round sets out to reach, written before the round, and the time it is expected to take
+    defined_in: {release: ratchet, file: skills/types/target.md, requirements: T-1}
+    versions: [{release: "4.12", change: defined}]
+  - id: round-result
+    what: What a round reached against its target, every step as done or as left, and the counted time
+    defined_in: {release: ratchet, file: skills/types/round-result.md, requirements: RR-1}
+    versions: [{release: "4.12", change: defined}]
+  - id: left
+    what: One piece of work that is known and not done, with its problem and where it came from
+    defined_in: {release: ratchet, file: skills/types/left.md, requirements: L-1}
+    versions: [{release: "4.12", change: defined}]
+  - id: risk
+    what: Something that may stop the work or spoil its result, or that has, with its sign in the record and a response
+    defined_in: {release: ratchet, file: skills/types/risk.md, requirements: RK-1}
+    versions: [{release: "4.12", change: defined}]
+  - id: change
+    what: A target, a milestone, the scope, a criterion or a thing left that was changed, with what replaces it and why
+    defined_in: {release: ratchet, file: skills/types/change.md, requirements: CH-1}
+    versions: [{release: "4.12", change: defined}]
+  - id: question
+    what: One decision put to the owner, with an example, its options, a recommendation and what it holds up
+    defined_in: {release: ratchet, file: skills/types/question.md, requirements: Q-1}
+    versions: [{release: "4.12", change: defined}]
+  - id: input
+    what: One input of the owner, in his words, with how and when it arrived and what it concerns
+    defined_in: {release: ratchet, file: skills/types/input.md, requirements: IN-1}
+    versions: [{release: "4.16.1", change: defined}]
+  - id: rule
+    what: An owner policy, a checked derived rule or a case ruling, with its scope and authority
+    defined_in: {release: ratchet, file: skills/types/rule.md, requirements: RU-1}
+    versions: [{release: "4.12", change: defined}]
+  - id: report
+    what: What moved in a period, in the status form
+    defined_in: {release: ratchet, file: skills/types/report.md, requirements: RP-1}
+    versions: [{release: "4.12", change: defined}]
+  - id: closure
+    what: A problem closed, with the measured value of each criterion or the owner's words; the project closed
+    defined_in: {release: ratchet, file: skills/types/closure.md, requirements: CL-1}
+    versions: [{release: "4.12", change: defined}]
+  - id: skill
+    what: "One version of a skill: a folder with the instructions for one kind of work and the scripts they depend on"
+    version: "1"
+    defined_in: {file: skills/types/skill.md}
+
+  # DecisionDSL domain artifact types (Release r1)
+  - id: source-case
+    problem: extract-observations
+    what: Frozen original decision evidence (dialogue, survey profile, or behavioral trial) with separated target choice
+    defined_in: {release: "1", file: releases/r1/artifacts.md, requirements: SC-1}
+    versions: [{release: "1", change: defined}]
+  - id: observation-store
+    problem: extract-observations
+    what: Structured semantic observations preserving exact spans, actors, entities, times, modality, and explicit unknowns
+    defined_in: {release: "1", file: releases/r1/artifacts.md, requirements: OS-1}
+    versions: [{release: "1", change: defined}]
+  - id: concept-synthesis
+    problem: discover-concepts
+    what: Executable typed concept definitions enumerated over observations with bindings, aliases, and search bounds
+    defined_in: {release: "1", file: releases/r1/artifacts.md, requirements: CS-1}
+    versions: [{release: "1", change: defined}]
+  - id: representation-review
+    problem: discover-concepts
+    what: Independent phase-1 gate verdict checking source fidelity, semantic coverage, concept meaning, and uncertainty
+    defined_in: {release: "1", file: releases/r1/artifacts.md, requirements: RV-1}
+    versions: [{release: "1", change: defined}]
+  - id: rule-search
+    problem: discover-rules
+    what: Executable candidate rules and positive proof DAGs / rival conclusions over reviewed observations and concepts
+    defined_in: {release: "1", file: releases/r1/artifacts.md, requirements: RS-1}
+    versions: [{release: "1", change: defined}]
+  - id: explanation-review
+    problem: discover-rules
+    what: Independent phase-2 gate verdict checking intermediate grounding, executable validity, applicability, reconstruction, and counterexamples
+    defined_in: {release: "1", file: releases/r1/artifacts.md, requirements: EV-1}
+    versions: [{release: "1", change: defined}]
+  - id: theory-library
+    problem: accumulate-theory
+    what: Scoped workspace theory entries with executable definitions, dependency hashes, supporting cases, and counterexamples
+    defined_in: {release: "1", file: releases/r1/artifacts.md, requirements: TL-1}
+    versions: [{release: "1", change: defined}]
+  - id: discovery-run
+    problem: evaluate-generalization
+    what: Complete immutable two-loop discovery run bundle with receipts, gate outcomes, metrics, and terminal disposition
+    defined_in: {release: "1", file: releases/r1/artifacts.md, requirements: DR-1}
+    versions: [{release: "1", change: defined}]
+  - id: dsl-program
+    problem: discover-rules
+    what: Executable DecisionDSL / Racket program linking context, concepts, rules, and forward trace without leaking target answers
+    defined_in: {release: "1", file: releases/r1/artifacts.md, requirements: DP-1}
+    versions: [{release: "1", change: defined}]

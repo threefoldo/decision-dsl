@@ -1,0 +1,16 @@
+{
+  "id": "REP1-M2",
+  "from_stage": "evaluation",
+  "to_stage": "manager",
+  "kind": "source-absent-evidence-disposition",
+  "basis": "proposal",
+  "affected_ids": [
+    "3771"
+  ],
+  "problem": "Transcript supplies a future one-dollar commitment but no donation occurrence, exact allocation, national currency, or explicit causal reason for choosing that amount.",
+  "evidence": [
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json | sha256=1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14 | $.conversation turns 18\u201320",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/observation/semantic-store.json | sha256=3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124 | $.gaps; $.targets[0]"
+  ],
+  "requested_change": "Preserve these facts as unavailable/unknown. Any further evidence requires a separately authorized source revision; do not manufacture observations or a desired-outcome repair."
+}

@@ -1,0 +1,19 @@
+{
+  "stage": "rule",
+  "status": "complete",
+  "finished": "2026-10-03T18:16:26.361354+00:00",
+  "hashes": {
+    "active-selection.json": "08eae45dc9c8fd17c8bd5075ebfd4c901db34994e483f228b9377dcb3b553edc",
+    "candidate-registry-active.json": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+    "candidate-registry.json": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+    "constructor-result.json": "643679cde899cd59ca4c514d0e1340a6a8fe6ed5a54040b63ee8ce31643c664b",
+    "rejection-log.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "result.json": "feece1331c8382dda4962a61a0608e4ccb6ace60438519a0ac015db9c21795fd",
+    "search-all.json": "54a8345e9b49a688747e8b7679a7cd4be67a3c51bd1a88ac30a533a4e2176c00",
+    "search-input-all.json": "5b76c0112f1f4072fe389e3d2aa2d1f320d00bfb8c76daff5fb14d618971ea98",
+    "search-input.json": "5b76c0112f1f4072fe389e3d2aa2d1f320d00bfb8c76daff5fb14d618971ea98",
+    "search.json": "54a8345e9b49a688747e8b7679a7cd4be67a3c51bd1a88ac30a533a4e2176c00",
+    "worker-provenance.json": "17061e1cd58251165671248c08ac9dd62a43e5791616bcee54b480b3774d72bc"
+  },
+  "request_sha256": "af374c694f93c120d54683bfc0e005dd3c7264abbac0ba37ee7d2b339c113381"
+}

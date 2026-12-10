@@ -1,0 +1,9 @@
+{
+  "lib/representation/functional-v0.6/run.rkt": "3264ef096240569bba4f936affd26de43b2d0dc77681ece8b00a6df741bbb6ac",
+  "lib/representation/functional-v0.6/search.rkt": "e7c88b3d25e85bfb13f3364ae7832fd06657229f57eceb1efe226ed4b4e1d397",
+  "lib/representation/functional-v0.6/library/discovered-v1.dsl": "32c34c7ada546bfa8befeb7484ac445a1cb20b139046b2ce84e44444a9a9be8b",
+  "lib/representation/functional-v0.6/library/giving-v1.dsl": "3e3f35bb3a1f49745c1ee2e791f4b1b60ab6e177571ba4d86170c5b492c59782",
+  "lib/representation/functional-v0.6/library/observations-v1.dsl": "61e39de1db3414ccddeb6584b612a99d450bf4dbf74ed84472853f5fdf01eb4d",
+  "lib/representation/functional-v0.6/library/pfg-donation-v1.dsl": "95708fedb164a3bfbf9ccf7c6f6caa6cf1d56011f1a4944091638e0f4b001e65",
+  "lib/representation/functional-v0.6/library/rules-v1.dsl": "bc6b20714d5c165440684fed1ae2c6dd200d3e43cfa9de9da668042ce555f40c"
+}

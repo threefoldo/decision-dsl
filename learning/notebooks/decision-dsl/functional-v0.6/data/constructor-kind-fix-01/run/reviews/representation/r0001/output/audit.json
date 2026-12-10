@@ -1,0 +1,105 @@
+{
+  "snapshot_hashes_checked": 23,
+  "evidence_spans_checked": 51,
+  "observations_checked": 39,
+  "claims_checked": 16,
+  "turns_retained": 23,
+  "target_evidence_absent_from_premises": true,
+  "synthesis_records_preserved_exactly": true,
+  "registry_definitions_agree": true,
+  "evaluation_records_checked": 423,
+  "concepts": [
+    {
+      "id": "c_2a1c9df63efe54ad3df4",
+      "kind": "alias",
+      "true": 1,
+      "unknown": 0,
+      "full_positive_join_agrees": true,
+      "all_evidence_and_qualifications_agree": true
+    },
+    {
+      "id": "c_3e9f8b05859e4d91c1ff",
+      "kind": "alias",
+      "true": 1,
+      "unknown": 0,
+      "full_positive_join_agrees": true,
+      "all_evidence_and_qualifications_agree": true
+    },
+    {
+      "id": "c_67cfda9e1ba99ca9695f",
+      "kind": "alias",
+      "true": 10,
+      "unknown": 0,
+      "full_positive_join_agrees": true,
+      "all_evidence_and_qualifications_agree": true
+    },
+    {
+      "id": "c_739e00854f2fdff87eae",
+      "kind": "alias",
+      "true": 1,
+      "unknown": 0,
+      "full_positive_join_agrees": true,
+      "all_evidence_and_qualifications_agree": true
+    },
+    {
+      "id": "c_e960c3243c27e7f64fc0",
+      "kind": "alias",
+      "true": 10,
+      "unknown": 0,
+      "full_positive_join_agrees": true,
+      "all_evidence_and_qualifications_agree": true
+    },
+    {
+      "id": "c_fd617cc676a7bab3e10f",
+      "kind": "alias",
+      "true": 16,
+      "unknown": 0,
+      "full_positive_join_agrees": true,
+      "all_evidence_and_qualifications_agree": true
+    },
+    {
+      "id": "c_55ae9d5ae08d4259bcb8",
+      "kind": "composition",
+      "true": 78,
+      "unknown": 0,
+      "full_positive_join_agrees": true,
+      "all_evidence_and_qualifications_agree": true
+    },
+    {
+      "id": "c_8c32a66b7569c4c389a7",
+      "kind": "composition",
+      "true": 130,
+      "unknown": 0,
+      "full_positive_join_agrees": true,
+      "all_evidence_and_qualifications_agree": true
+    },
+    {
+      "id": "c_9631dce62cc223dc1a43",
+      "kind": "composition",
+      "true": 82,
+      "unknown": 0,
+      "full_positive_join_agrees": true,
+      "all_evidence_and_qualifications_agree": true
+    },
+    {
+      "id": "c_aedb804a6b202e57c4cf",
+      "kind": "composition",
+      "true": 78,
+      "unknown": 0,
+      "full_positive_join_agrees": true,
+      "all_evidence_and_qualifications_agree": true
+    },
+    {
+      "id": "c_f5c77ffc053164ec0ee8",
+      "kind": "composition",
+      "true": 9,
+      "unknown": 7,
+      "full_positive_join_agrees": true,
+      "all_evidence_and_qualifications_agree": true
+    }
+  ],
+  "limits": [
+    "Literal positive-conjunction evaluation only; no engine replay or unseen counterexample execution.",
+    "Does not independently establish psychological process, prediction, transfer, usefulness, or source truth."
+  ]
+}

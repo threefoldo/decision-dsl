@@ -1,0 +1,16 @@
+{
+  "id": "18083:F-semantic-boundary",
+  "from_stage": "observation",
+  "to_stage": "manager",
+  "kind": "semantic-evidence-boundary",
+  "basis": "proposal",
+  "affected_ids": [
+    "18083"
+  ],
+  "problem": "Source contains destination doubt and final $1 declaration without an explicit intervening resolution or justification.",
+  "evidence": [
+    "18083:E16",
+    "18083:E20"
+  ],
+  "requested_change": "Keep unresolved evidence as a review limitation. Do not create satisfaction, certainty or transfer execution from the final choice."
+}

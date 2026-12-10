@@ -1,0 +1,8 @@
+{
+  "date": "2026-10-02",
+  "question": "Can separately repeatable observation, concept, rule, and evaluation agents discover useful executable relations without using a stated choice as its own premise?",
+  "source_scope": "20 original proposal conversations; 20 historical validation and 20 historical test conversations, both previously exposed during development.",
+  "mode": "target-conditioned reconstruction; no masked prediction dataset",
+  "shared_library_policy": "Frozen; candidate overlays only",
+  "dialogue_validation": "Existing adapter registration, empty no-call prompt and fixture preceding-cell context checked; live backend untested."
+}

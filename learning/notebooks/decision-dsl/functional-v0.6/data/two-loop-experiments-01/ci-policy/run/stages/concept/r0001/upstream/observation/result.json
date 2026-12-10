@@ -1,0 +1,118 @@
+{
+  "stage": "observation",
+  "status": "complete",
+  "summary": "Policy and five authored contexts accounted for; 10 typed needs/succeeded assertions and 6 separate per-dependency query targets. Missing results, overrides and execution remain explicit.",
+  "payload": {
+    "semantic_store": "semantic-store.json",
+    "snapshots": {
+      "source": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/source.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+          "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9"
+        }
+      ],
+      "scenario": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/scenario.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/scenario/r0001/000-scenario.json",
+          "sha256": "c84a78579688904f48475c062ede2256dc0a6bf8e02b13a40342b245a232da3d"
+        }
+      ],
+      "vocabulary": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/vocabulary.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/vocabulary/r0001/000-vocabulary.json",
+          "sha256": "98db037f9f7fd5c6c6d136df3e838521b81b40343f1f44c2b56fa5130268cdd6"
+        }
+      ]
+    },
+    "gaps": [
+      {
+        "id": "ci-other-run:G-result",
+        "case_id": "ci-other-run",
+        "evidence_ids": [
+          "ci-other-run:E-context"
+        ],
+        "problem": "Success for job1 in run B is not supplied. Job1 success in run A is retained only for run A."
+      },
+      {
+        "id": "ci-other-job:G-result",
+        "case_id": "ci-other-job",
+        "evidence_ids": [
+          "ci-other-job:E-context"
+        ],
+        "problem": "No success for test in run C is supplied. Build success is for build, not test."
+      },
+      {
+        "id": "ci-missing:G-result",
+        "case_id": "ci-missing",
+        "evidence_ids": [
+          "ci-missing:E-context"
+        ],
+        "problem": "The test result is explicitly unavailable. This is not an observed test failure."
+      },
+      {
+        "id": "ci-two-prerequisites:G-result",
+        "case_id": "ci-two-prerequisites",
+        "evidence_ids": [
+          "ci-two-prerequisites:E-context"
+        ],
+        "problem": "No result for job2 in run E is supplied. Job1 success alone is not observation that all prerequisites succeeded."
+      },
+      {
+        "id": "github-needs:G-scope",
+        "evidence_ids": [
+          "github-needs:E-policy",
+          "github-needs:E-summary",
+          "ci-positive:E-context",
+          "ci-two-prerequisites:E-context"
+        ],
+        "problem": "Per-dependency success is distinct from aggregate all-prerequisites satisfaction and dependent-job execution. Override conditions are noted in summary and no override is specified in two contexts; none of this is represented as job_started. Fixed vocabulary lacks explicit override-condition or all-dependencies aggregation predicates."
+      }
+    ],
+    "vocabulary_proposals": [],
+    "revision_log": [
+      {
+        "kind": "initial-pass",
+        "case_ids": [
+          "ci-positive",
+          "ci-other-run",
+          "ci-other-job",
+          "ci-missing",
+          "ci-two-prerequisites"
+        ],
+        "source_sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9"
+      }
+    ],
+    "execution": {
+      "method": "Agent extraction of explicit supplied policy/context evidence and named query scopes; no concepts, executable rules or reasoning search."
+    }
+  },
+  "feedback": [
+    {
+      "id": "github-needs:F-scope-boundary",
+      "from_stage": "observation",
+      "to_stage": "manager",
+      "kind": "source-and-vocabulary-boundary",
+      "basis": "proposal",
+      "affected_ids": [
+        "ci-positive",
+        "ci-other-run",
+        "ci-other-job",
+        "ci-missing",
+        "ci-two-prerequisites"
+      ],
+      "problem": "Missing prerequisite results, conditional override scope, and execution are not fully supplied or represented by fixed needs/succeeded vocabulary.",
+      "evidence": [
+        "github-needs:E-policy",
+        "github-needs:E-summary",
+        "ci-other-run:E-context",
+        "ci-other-job:E-context",
+        "ci-missing:E-context",
+        "ci-two-prerequisites:E-context"
+      ],
+      "requested_change": "Retain source-absent results as unknown and constrain review to per-dependency queries. Do not infer all-dependency success or scheduler execution; additional operators or evidence require a separately versioned input."
+    }
+  ]
+}

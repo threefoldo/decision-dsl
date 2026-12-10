@@ -1,0 +1,9 @@
+{
+  "case_id": "18083",
+  "all_permitted_artifact_hashes_valid": true,
+  "all_pinned_contract_hashes_valid": true,
+  "source_spans_checked": 20,
+  "evaluation_values_checked": 344,
+  "span_errors": [],
+  "evaluation_mismatches": []
+}

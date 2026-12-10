@@ -1,0 +1,66 @@
+# The Skill Library index for DecisionDSL (Ratchet 5.4).
+# General skills are released with Ratchet (~/.ratchet-console/tools/current/skills/).
+# Project-specific skills, scripts, checks, and Process Models are listed beneath them.
+entries:
+  # General Ratchet management skills
+  - {id: write-scope, version: "4.12", kind: skill, file: skills/write-scope/SKILL.md, status: in use}
+  - {id: map-problems, version: "4.12", kind: skill, file: skills/map-problems/SKILL.md, status: in use}
+  - {id: list-risks, version: "4.12", kind: skill, file: skills/list-risks/SKILL.md, status: in use}
+  - {id: judge-time, version: "4.12", kind: skill, file: skills/judge-time/SKILL.md, status: in use}
+  - {id: write-target, version: "4.12", kind: skill, file: skills/write-target/SKILL.md, status: in use}
+  - {id: ask-owner, version: "4.12", kind: skill, file: skills/ask-owner/SKILL.md, status: in use}
+  - {id: record-input, version: "4.16.1", kind: skill, file: skills/record-input/SKILL.md, status: in use}
+  - {id: record-answer, version: "4.12", kind: skill, file: skills/record-answer/SKILL.md, status: in use}
+  - {id: derive-decision, version: "4.16.1", kind: skill, file: skills/derive-decision/SKILL.md, status: in use}
+  - {id: end-round, version: "4.12", kind: skill, file: skills/end-round/SKILL.md, status: in use}
+  - {id: keep-left, version: "4.12", kind: skill, file: skills/keep-left/SKILL.md, status: in use}
+  - {id: measure-criteria, version: "4.12", kind: skill, file: skills/measure-criteria/SKILL.md, status: in use}
+  - {id: record-change, version: "4.12", kind: skill, file: skills/record-change/SKILL.md, status: in use}
+  - {id: review-risks, version: "4.12", kind: skill, file: skills/review-risks/SKILL.md, status: in use}
+  - {id: write-report, version: "4.12", kind: skill, file: skills/write-report/SKILL.md, status: in use}
+  - {id: close-problem, version: "4.12", kind: skill, file: skills/close-problem/SKILL.md, status: in use}
+  - {id: close-project, version: "4.12", kind: skill, file: skills/close-project/SKILL.md, status: in use}
+  - {id: write-skill, version: "1", kind: skill, file: skills/write-skill/SKILL.md, status: in use}
+  # General Ratchet checks
+  - {id: check-scope, version: "4.12", kind: check, file: skills/write-scope/scripts/record.py, status: in use, latest_test: "the labelled cases in skills/cases/scope/"}
+  - {id: check-criterion, version: "4.12", kind: check, file: skills/map-problems/scripts/record.py, status: in use, latest_test: "the labelled cases in skills/cases/criterion/"}
+  - {id: check-target, version: "4.12", kind: check, file: skills/write-target/scripts/record.py, status: in use, latest_test: "the labelled cases in skills/cases/target/"}
+  - {id: check-round-result, version: "4.12", kind: check, file: skills/end-round/scripts/record.py, status: in use, latest_test: "the labelled cases in skills/cases/round-result/"}
+  - {id: check-left, version: "4.12", kind: check, file: skills/keep-left/scripts/record.py, status: in use, latest_test: "the labelled cases in skills/cases/left/"}
+  - {id: check-risk, version: "4.12", kind: check, file: skills/list-risks/scripts/record.py, status: in use, latest_test: "the labelled cases in skills/cases/risk/"}
+  - {id: check-change, version: "4.12", kind: check, file: skills/record-change/scripts/record.py, status: in use, latest_test: "the labelled cases in skills/cases/change/"}
+  - {id: check-question, version: "4.12", kind: check, file: skills/ask-owner/scripts/record.py, status: in use, latest_test: "the labelled cases in skills/cases/question/"}
+  - {id: check-input, version: "4.16.1", kind: check, file: skills/record-input/scripts/record.py, status: in use, latest_test: "the labelled cases in skills/cases/input/"}
+  - {id: check-rule, version: "4.12", kind: check, file: skills/record-answer/scripts/record.py, status: in use, latest_test: "the labelled cases in skills/cases/rule/"}
+  - {id: check-report, version: "4.12", kind: check, file: skills/write-report/scripts/record.py, status: in use, latest_test: "the labelled cases in skills/cases/report/"}
+  - {id: check-closure, version: "4.12", kind: check, file: skills/close-problem/scripts/record.py, status: in use, latest_test: "the labelled cases in skills/cases/closure/"}
+  - {id: check-skill, version: "1", kind: check, file: skills/write-skill/scripts/record.py, status: in use, latest_test: "the labelled cases in skills/cases/skill/"}
+  # General life-cycle Process Model
+  - {id: life-cycle, version: "4.12", kind: process-model, file: skills/life-cycle.md, status: in use}
+
+  # DecisionDSL domain skills (functional-v0.6 two-loop discovery)
+  - {id: decision-observation-stage, version: "1.1", kind: skill, file: .claude/skills/decision-observation-stage/SKILL.md, status: in use}
+  - {id: decision-concept-stage, version: "1.0", kind: skill, file: .claude/skills/decision-concept-stage/SKILL.md, status: in use}
+  - {id: decision-rule-stage, version: "1.1", kind: skill, file: .claude/skills/decision-rule-stage/SKILL.md, status: in use}
+  - {id: decision-evaluation-stage, version: "1.1", kind: skill, file: .claude/skills/decision-evaluation-stage/SKILL.md, status: in use}
+  - {id: decision-discovery-cycle, version: "2.2", kind: skill, file: .claude/skills/decision-discovery-cycle/SKILL.md, status: in use}
+
+  # DecisionDSL scripts (deterministic synthesis, search, handoff, runtime, and page generation)
+  - {id: cycle-controller, version: "2.2", kind: skill, file: .claude/skills/decision-discovery-cycle/scripts/cycle.py, status: in use}
+  - {id: stage-handoff-runner, version: "1.0", kind: skill, file: .claude/skills/decision-discovery-cycle/scripts/stages.py, status: in use}
+  - {id: typed-constructors, version: "2.0", kind: skill, file: .claude/skills/decision-discovery-cycle/scripts/constructors.py, status: in use}
+  - {id: concept-synthesis, version: "1.0", kind: skill, file: .claude/skills/decision-concept-stage/scripts/synthesis.py, status: in use}
+  - {id: rule-search, version: "1.0", kind: skill, file: .claude/skills/decision-rule-stage/scripts/search.py, status: in use}
+  - {id: build-pages, version: "1", kind: skill, file: pages/build_pages.py, status: in use}
+  - {id: racket-functional-v06, version: "0.6", kind: skill, file: lib/representation/functional-v0.6/search.rkt, status: in use}
+  - {id: racket-decision-v02, version: "0.2", kind: skill, file: lib/representation/run.rkt, status: historical}
+
+  # DecisionDSL automated behavioral checks (82 checks)
+  - {id: check-stages, version: "1.0", kind: check, file: .claude/skills/decision-discovery-cycle/scripts/test_stages.py, status: in use, latest_test: "10/10 passed on 2026-12-10"}
+  - {id: check-cycle, version: "2.2", kind: check, file: .claude/skills/decision-discovery-cycle/scripts/test_cycle.py, status: in use, latest_test: "29/29 passed on 2026-12-10"}
+  - {id: check-constructors, version: "2.0", kind: check, file: .claude/skills/decision-discovery-cycle/scripts/test_constructors.py, status: in use, latest_test: "12/12 passed on 2026-12-10"}
+  - {id: check-synthesis, version: "1.0", kind: check, file: .claude/skills/decision-concept-stage/scripts/test_synthesis.py, status: in use, latest_test: "17/17 passed on 2026-12-10"}
+  - {id: check-search, version: "1.0", kind: check, file: .claude/skills/decision-rule-stage/scripts/test_search.py, status: in use, latest_test: "14/14 passed on 2026-12-10"}
+
+  # DecisionDSL domain Process Model
+  - {id: process-two-loop-discovery, version: "1", kind: process-model, file: library/processes/two-loop-discovery.v1.md, status: in use}

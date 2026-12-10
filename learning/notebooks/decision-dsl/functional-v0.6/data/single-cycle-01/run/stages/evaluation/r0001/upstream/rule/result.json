@@ -1,0 +1,179 @@
+{
+  "stage": "rule",
+  "status": "complete",
+  "summary": "Executed the declared bounded JSON constructor; independent semantic review required.",
+  "payload": {
+    "search": "search.json",
+    "registry": "candidate-registry.json",
+    "prior_theory_scopes": [],
+    "search_status": "partial",
+    "target_checks": [
+      {
+        "target_id": "3771:T20-01",
+        "case_id": "3771",
+        "matched_fact_ids": [],
+        "rival_fact_ids": [],
+        "value": "unknown"
+      }
+    ],
+    "unsupported": [
+      {
+        "fact_id": "3771:O02-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O03-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O03-02",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O03-03",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O04-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O04-02",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O05-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O06-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O06-02",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O07-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O08-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O09-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O10-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O10-02",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O10-03",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O11-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O11-02",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O11-03",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O12-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O12-02",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O12-03",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O13-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O13-02",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O13-03",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O14-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O15-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O15-02",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O16-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O16-02",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O17-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O18-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O18-02",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O18-03",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O19-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O19-02",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O19-03",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O19-04",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O20-01",
+        "reason": "unsupported fact kind"
+      },
+      {
+        "fact_id": "3771:O22-01",
+        "reason": "unsupported fact kind"
+      }
+    ]
+  },
+  "feedback": []
+}

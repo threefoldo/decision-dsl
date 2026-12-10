@@ -1,0 +1,107 @@
+{
+  "stage": "observation",
+  "revision": 1,
+  "created": "2026-10-04T21:36:51.807066+00:00",
+  "mode": "reconstruction",
+  "splits": {
+    "propose": [
+      "3771"
+    ],
+    "validate": [],
+    "test": []
+  },
+  "bounds": {
+    "max_iterations": 2,
+    "max_dispatches": 12,
+    "worker_timeout_seconds": 120,
+    "synthesis": {
+      "max_body_size": 2,
+      "max_candidates": 50,
+      "max_ground_sets": 300
+    },
+    "rule_search": {
+      "max_candidates": 30,
+      "max_steps": 10000
+    }
+  },
+  "inputs": {
+    "source": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/source.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/000-source.json",
+        "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14"
+      },
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/observation-store.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/001-observation-store.json",
+        "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124"
+      }
+    ],
+    "scenario": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/scenario.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/scenario/r0001/000-scenario.json",
+        "sha256": "85c8ce1ff29ed23a4e653a8c029a27cdc2c2229ead6aab47f9916d9e34ab8ea3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/vocabulary.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/vocabulary/r0001/000-vocabulary.json",
+        "sha256": "b125f29f73da0ac3c6b33c6aab49bf4b4b4b198f0b17a27d78457e60ceaa59fa"
+      }
+    ]
+  },
+  "contracts": [
+    {
+      "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/implementation/.claude/skills/decision-discovery-cycle/SKILL.md",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/observation/r0001/contracts/000-SKILL.md",
+      "sha256": "f5588192ed0130ea55f0b898f177fc01b1e1a7474ad7b2bfd5d23b4b94fea688"
+    },
+    {
+      "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/implementation/.claude/skills/decision-discovery-cycle/references/protocol.md",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/observation/r0001/contracts/001-protocol.md",
+      "sha256": "08d5ccdbc2c7088c952241e758ad1866209735fcc17b6c174513959a8c60756d"
+    },
+    {
+      "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/implementation/.claude/skills/decision-discovery-cycle/scripts/stages.py",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/observation/r0001/contracts/002-stages.py",
+      "sha256": "ff39d6783d2d3f18c47121521cf166c31bebfa923bafd9e339ddfd1ec3251629"
+    },
+    {
+      "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/implementation/.claude/skills/decision-discovery-cycle/references/two-loops.md",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/observation/r0001/contracts/003-two-loops.md",
+      "sha256": "3032fe28cc4dc78761791fe87020f369be22efd31c0032e2fc0a7def968c6291"
+    },
+    {
+      "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/implementation/.claude/skills/decision-discovery-cycle/scripts/cycle.py",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/observation/r0001/contracts/004-cycle.py",
+      "sha256": "14ddfc23b1f204492403fad827e8cb182f224c20c92f8e141c0b15f52221a3a3"
+    },
+    {
+      "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/observation/r0001/contracts/005-constructors.py",
+      "sha256": "e5f7159916c308fb179878a022742458fe47d9af25861134243d106a150e485e"
+    },
+    {
+      "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/implementation/.claude/agents/decision-observation.md",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/observation/r0001/contracts/006-decision-observation.md",
+      "sha256": "854823f6d1b5919c02d586d6a651b4a9acd234b05b3570f947a990eae9dfd494"
+    },
+    {
+      "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/implementation/.claude/skills/decision-observation-stage/SKILL.md",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/observation/r0001/contracts/007-SKILL.md",
+      "sha256": "9fefdf4afed3533063290e2016393c62a50d13248b52532a858d99d159959436"
+    },
+    {
+      "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/implementation/.claude/skills/decision-evidence-matrix/SKILL.md",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/observation/r0001/contracts/008-SKILL.md",
+      "sha256": "a9992f407fd90cae054e5763b270e4da9281519e044c375d6512300d633fbfba"
+    }
+  ],
+  "upstream": {},
+  "output": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/observation/r0001/output",
+  "previous_attempt": null,
+  "feedback": [],
+  "phase": "observation"
+}

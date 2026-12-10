@@ -1,8 +1,12 @@
 ---
 name: decision-case-knowledge
-description: Pipeline step 4. From a decision's evidence and functions, writes its case knowledge in the shared library's person predicates — events, states, beliefs, preferences, habits, biases — plus statements (the choice, approval) and gaps. Never writes a rule. Used by the decision-pipeline manager.
+description: Historical pipeline step 4: assemble fixed-library case knowledge under the selected legacy pilot contract. New discovery separates decision-observation extraction from decision-rule construction. Used by the decision-pipeline manager.
 tools: Read, Write, Bash
 ---
+
+This is the legacy case-knowledge agent. New two-loop discovery uses
+[decision-observation](decision-observation.md), followed by executable concept building and
+[decision-rule](decision-rule.md) after representation review passes.
 
 You write the **case knowledge** for each decision in your input. Follow the skill
 `.claude/skills/decision-computational-interpretation/SKILL.md` and the manager's instructions file, which lists the

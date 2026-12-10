@@ -1,0 +1,348 @@
+;; rules-v1 · functional-v0.6 · the starting rule library (2026-10-02)
+;; v0.5's general-v11 rules, unchanged: limits, wants, what the person will not take, the choice. Its person predicates
+;; are declared in observations-v1, which this layer extends. Discovered concepts and rules go in discovered-v1.
+(library rules-v1
+  (extends observations-v1)
+  (constants essentials nothing)
+
+  ;; evidence about the people in the decision (open world: absent means unknown)
+  ;; v2
+  ;; v3
+  ;; v4: facts and preferences no rule reads yet
+  ;; v5
+  (predicate has-property 2 world (args goal property) (says "goal ?1 has property ?2"))
+  ;; v13: a doubt about this recipient or gift is a judgment, a statement (Norman, 2026-09-30)
+  (conflicts (doubts person ?x) (believes-effective person ?x))
+  ;; v8: what contradicts an approval. A chain that rests on it fails.
+  (conflicts (approves person ?x) (doubts-effect person ?x))
+  (conflicts (approves person ?x) (rejects person ?x))
+  ;; v9: an approval conflicts only with doubting or rejecting the same thing. Approving a cause while distrusting
+  ;; the organisations that serve it is consistent (functional-v0.2 pilot 01, 10991).
+  ;; v7
+  ;; v12
+  ;; 2026-09-30: the reason 11953 gave ("Maybe you are getting something if I donate, but no")
+  (predicate serves-what-comes-first 1 derived (args option) (says "option ?1 serves a kind of goal the person puts first"))
+
+  ;; the options and general knowledge (closed world)
+  (predicate costs 2 world (args option resource) (says "option ?1 costs ?2"))
+  (predicate serves 2 world (args option goal) (says "option ?1 serves goal ?2"))
+  (predicate part-of 2 world (args resource resource) (says "?1 is a part of ?2"))
+  (predicate small 1 world (args resource) (says "?1 is small"))
+
+  ;; only rules conclude these (closed world)
+  (predicate not-free 1 derived (args resource) (says "?1 is not free to spend"))
+  (predicate ruled-out 1 derived (args option) (says "option ?1 is ruled out: the person cannot pay for it"))
+  (predicate need-met 1 derived (args goal) (says "the need behind goal ?1 is already met"))
+  (predicate affordable 1 derived (args option) (says "option ?1 costs only what is free to spend"))
+  ;; v11: conclusions say what they mean; there is no reason-for / reason-against layer
+  (predicate wants-served 1 derived (args goal) (says "the person wants goal ?1 served"))
+  (predicate will-not-take 1 derived (args option) (says "the person will not take option ?1 now"))
+  (predicate kept 1 derived (args resource) (says "?1 is something the person prefers to keep"))
+  (predicate serves-a-want 1 derived (args option) (says "option ?1 serves a goal the person wants served"))
+  (predicate believed-to-work 1 derived (args option) (says "the person believes option ?1 achieves what it is for"))
+  (predicate would-be-matched 1 derived (args option) (says "someone would add as much as the person gives through option ?1"))
+  (predicate others-give-to 1 derived (args option) (says "others are known to give to what option ?1 serves"))
+  (predicate asked-for 1 derived (args option) (says "someone present asked for option ?1 by name"))
+  (predicate a-peer-takes 1 derived (args option) (says "someone in the person's situation takes option ?1"))
+  (predicate gave-before 1 derived (args goal) (says "the person has given to kind of goal ?1 before"))
+  (predicate withheld 1 derived (args resource) (says "?1 is withheld: the person has none of it to spare"))
+
+;; ================================================================ v11: chains of content, and they may compete
+;; Norman, 2026-09-29: "There should not use anything like 'reason for', or 'reason against'. Claude should extract
+;; different kinds of facts/beliefs/preferences, then the program will search a logical chain."
+;; Each rule concludes something with content: what the person can pay, what goal they want served, what they will
+;; not take. A chain to a gift and a chain to giving nothing may both hold; the statement settles between them, and
+;; then Claude, who records why. No rule here weighs one against the other.
+
+  ;; ---------------------------------------------------------------- what the person can pay (states)
+  (rule essentials-first
+    (says "Something needed for essentials is not free to spend on anything else.")
+    (source "illustrative: functional-v0.1 NOTE §3")
+    (elsewhere "a renter who needs this month’s wages for rent does not treat them as free for a holiday")
+    (when (needed-for ?r essentials))
+    (then (add (not-free ?r))))
+
+  (rule large-part-is-not-free
+    (says "A part of something not free to spend is not free either, unless the part is small.")
+    (source "illustrative: functional-v0.1 NOTE §3")
+    (elsewhere "a student who needs most of their savings for tuition can still spend a few dollars of it on a book")
+    (when (not-free ?r) (part-of ?p ?r) (no (small ?p)))
+    (then (add (not-free ?p))))
+
+  (rule only-the-spare-part
+    (says "When only a part of a resource is free to spend, the whole of it is not.")
+    (source "v2 candidate A: pilot-01 12036, 15624, 18473")
+    (elsewhere "a diner who has only twenty dollars of their wallet to spare will not order a sixty-dollar meal")
+    (when (spare-only person ?p) (part-of ?p ?r))
+    (then (add (not-free ?r))))
+
+  (rule partly-committed
+    (says "When part of a resource is already committed to other uses, the whole of it is not free to spend; a small part may still be.")
+    (source "v3 candidate J: pilot-01 17018; pilot-02 6281, 17322, 18621")
+    (elsewhere "someone whose paycheck is partly committed to a loan will not spend all of it on a holiday")
+    (when (committed-elsewhere person ?r))
+    (then (add (not-free ?r))))
+
+  (rule limited-means
+    (says "When a person's means are limited, the whole of the resource is not free to spend; a small part may still be.")
+    (source "v7 candidate U: pilot-06 19740, 20892; pilot-07 8489, 10534, 17425, 17201")
+    (elsewhere "someone between jobs will not spend their whole savings on a holiday, though a small treat may be fine")
+    (when (means-limited person ?r))
+    (then (add (not-free ?r))))
+
+  (rule nothing-to-spare
+    (says "A resource the person has none of to spare is withheld.")
+    (source "v2 candidate B: pilot-01 14535, 17383")
+    (elsewhere "someone with no free evenings withholds every evening from a new evening class")
+    (when (none-to-spare person ?r))
+    (then (add (withheld ?r))))
+
+  (rule withheld-reaches-parts
+    (says "Every part of a withheld resource is withheld too, however deep.")
+    (source "v6 candidate T: pilot-04 9730; pilot-01 14535, 10246, 4650")
+    (elsewhere "a household with no savings to spare has none to spare in any account")
+    (when (withheld ?r) (part-of ?p ?r))
+    (then (add (withheld ?p))))
+
+  (rule withheld-is-not-free
+    (says "A withheld resource is not free to spend.")
+    (source "v2 candidate B")
+    (elsewhere "a car its owner cannot do without is not available for a friend's move")
+    (when (withheld ?r))
+    (then (add (not-free ?r))))
+
+  (rule cannot-pay
+    (says "An option that costs something not free to spend is ruled out.")
+    (source "illustrative: functional-v0.1 NOTE §3")
+    (elsewhere "a buyer rules out a car that would take money they need for rent")
+    (when (option ?o) (costs ?o ?r) (not-free ?r))
+    (then (add (ruled-out ?o))))
+
+  (rule affordable-if-free
+    (says "An option is affordable when what it costs is free to spend.")
+    (source "illustrative: functional-v0.1 NOTE §3")
+    (elsewhere "a laptop costing only money set aside for spending is affordable to its buyer")
+    (when (option ?o) (costs ?o ?r) (no (not-free ?r)))
+    (then (add (affordable ?o))))
+
+  ;; ---------------------------------------------------------------- what goal the person wants served
+  (rule wants-what-they-value
+    (says "A person who values a kind of goal wants a goal of that kind served.")
+    (source "illustrative: functional-v0.1 NOTE §3 (as reason-from-a-valued-goal)")
+    (elsewhere "someone who values staying healthy wants their health looked after")
+    (when (values person ?v) (option ?o) (serves ?o ?g) (kind-of ?g ?v))
+    (then (add (wants-served ?g))))
+  (rule wants-the-need-met
+    (says "A person moved by the need behind a kind of goal wants a goal of that kind served.")
+    (source "v5 candidate M (as reason-from-need)")
+    (elsewhere "someone moved by a friend’s struggle wants the friend helped")
+    (when (moved-by-need person ?k) (option ?o) (serves ?o ?g) (kind-of ?g ?k))
+    (then (add (wants-served ?g))))
+  (rule wants-what-they-feel-bound-to
+    (says "A person who feels a duty toward a kind of goal wants a goal of that kind served.")
+    (source "v7 candidate V (as reason-from-duty)")
+    (elsewhere "a neighbour who feels a duty after a storm wants the street cleared")
+    (when (feels-duty person ?k) (option ?o) (serves ?o ?g) (kind-of ?g ?k))
+    (then (add (wants-served ?g))))
+  (rule wants-what-they-are-interested-in
+    (says "A person interested in taking some option serving a kind of goal wants a goal of that kind served.")
+    (source "v6 candidate S (as reason-from-interest)")
+    (elsewhere "someone interested in learning an instrument wants to learn one")
+    (when (interested-in person ?k) (option ?o) (serves ?o ?g) (kind-of ?g ?k))
+    (then (add (wants-served ?g))))
+  (rule a-past-gift-is-giving-before
+    (says "Having given to a kind of goal once is having given to it before.")
+    (source "v2 candidate C")
+    (elsewhere "someone who donated blood once has given blood before")
+    (when (has-given-to person ?k))
+    (then (add (gave-before ?k))))
+  (rule regular-giving-is-giving-before
+    (says "Contributing regularly to a kind of goal is having given to it before.")
+    (source "v2 candidate C")
+    (elsewhere "a monthly blood donor has given blood before")
+    (when (contributes-regularly person ?k))
+    (then (add (gave-before ?k))))
+  (rule wants-what-they-gave-to
+    (says "A person who has given to a kind of goal before wants a goal of that kind served, unless they say that giving already covers it.")
+    (source "v2 candidate C (as reason-from-giving-before)")
+    (elsewhere "someone who has volunteered at a food bank wants the hungry fed")
+    (when (gave-before ?k) (option ?o) (serves ?o ?g) (kind-of ?g ?k) (no (need-met ?g)))
+    (then (add (wants-served ?g))))
+  ;; ---------------------------------------------------------------- what the person will not take (beliefs, preferences)
+  (rule keeping-it
+    (says "A resource the person prefers to keep is kept.")
+    (source "v2 candidate B, a preference since v10")
+    (elsewhere "a collector who prefers to keep their paintings keeps each one")
+    (when (keeps person ?r))
+    (then (add (kept ?r))))
+  (rule kept-reaches-parts
+    (says "Every part of a kept resource is kept too.")
+    (source "v10")
+    (elsewhere "someone who prefers to keep their savings keeps each account")
+    (when (kept ?r) (part-of ?p ?r))
+    (then (add (kept ?p))))
+  (rule not-spending-what-one-keeps
+    (says "A person will not take an option that costs something they prefer to keep.")
+    (source "v10 spending-what-one-keeps")
+    (elsewhere "a saver who prefers to keep their savings will not spend them on a holiday")
+    (when (option ?o) (costs ?o ?r) (kept ?r))
+    (then (add (will-not-take ?o))))
+  (rule not-now
+    (says "A person who moves an action outside the decision setting will not take it now.")
+    (source "illustrative: functional-v0.1 NOTE §3 (as moved-outside-the-setting)")
+    (elsewhere "a shopper who says they will come back tomorrow does not buy today")
+    (when (moves-action-later person ?o))
+    (then (add (will-not-take ?o))))
+  (rule not-what-does-not-work
+    (says "A person will not take an option they doubt achieves what it is for.")
+    (source "v2 candidate D")
+    (elsewhere "a patient who doubts a treatment works turns it down")
+    (when (doubts-effect person ?o))
+    (then (add (will-not-take ?o))))
+  (rule not-without-what-they-require
+    (says "A person will not take an option serving a goal that lacks a property they require.")
+    (source "v5 candidate R")
+    (elsewhere "a shopper who buys only locally made goods will not buy an imported chair")
+    (when (requires person ?q) (option ?o) (serves ?o ?g) (no (has-property ?g ?q)))
+    (then (add (will-not-take ?o))))
+  (rule not-from-whom-they-distrust
+    (says "A person will not take an option serving a kind of recipient they distrust.")
+    (source "v9 candidate W")
+    (elsewhere "a buyer who distrusts used-car dealers will not buy from a dealer lot")
+    (when (distrusts person ?k) (option ?o) (serves ?o ?g) (kind-of ?g ?k))
+    (then (add (will-not-take ?o))))
+  (rule already-covered
+    (says "Someone who contributes regularly to a kind of goal, and says that covers it, treats the need as met.")
+    (source "illustrative: functional-v0.1 NOTE §3; v2 candidate C")
+    (elsewhere "someone who says their gym fee covers exercise treats exercise as covered")
+    (when (contributes-regularly person ?k) (says-covered person ?k) (option ?o) (serves ?o ?g) (kind-of ?g ?k))
+    (then (add (need-met ?g))))
+  (rule not-for-a-met-need
+    (says "A person will not take an option whose goal they treat as already met.")
+    (source "illustrative: functional-v0.1 NOTE §3 (as no-reason-to-pay)")
+    (elsewhere "a job seeker with an offer in hand skips a second interview")
+    (when (option ?o) (serves ?o ?g) (need-met ?g))
+    (then (add (will-not-take ?o))))
+  (rule not-more-than-enough
+    (says "When a person believes a small amount achieves a goal, they will not take the option costing the whole, of which that small amount is a part.")
+    (source "v3 candidate F")
+    (elsewhere "someone who believes one coat of paint covers the wall does not buy a second can")
+    (when (small-is-enough person ?v) (option ?o) (serves ?o ?g) (kind-of ?g ?v) (costs ?o ?r) (option ?s) (serves ?s ?g) (costs ?s ?p) (part-of ?p ?r) (small ?p))
+    (then (add (will-not-take ?o))))
+  (rule not-what-one-cannot-pay
+    (says "A person will not take an option they cannot pay for.")
+    (source "v11")
+    (elsewhere "someone who cannot afford a car does not buy it")
+    (when (ruled-out ?o))
+    (then (add (will-not-take ?o))))
+  ;; 2026-09-30: rules that read items extraction was already writing but no rule read (Norman: "anything in the
+  ;; program should be usable by chains")
+  (rule what-comes-first
+    (says "An option serving a goal of a kind the person puts first serves what comes first for them.")
+    (source "2026-09-30: puts-first was written (\"I'd rather donate locally\") but no rule read it")
+    (elsewhere "for someone who puts family first, a family holiday serves what comes first")
+    (when (puts-first person ?k) (option ?o) (serves ?o ?g) (kind-of ?g ?k))
+    (then (add (serves-what-comes-first ?o))))
+
+  (rule not-what-comes-second
+    (says "A person who puts one kind of goal first will not take an option that serves another kind instead.")
+    (source "2026-09-30: 14596 \"I'd rather donate locally\", 15308; 16955 \"right here in the United States\"")
+    (elsewhere "a buyer who puts local produce first will not buy the imported brand")
+    (when (puts-first person ?k) (option ?o) (serves ?o ?g) (no (serves-what-comes-first ?o)))
+    (then (add (will-not-take ?o))))
+
+  (rule not-what-they-stopped
+    (says "A person who has stopped giving to a kind of goal will not take an option serving it now.")
+    (source "2026-09-30: 18704 \"I cancelled it at the moment since I just had a baby\"")
+    (elsewhere "someone who has cancelled a gym membership does not sign up for a class there this week")
+    (when (stopped-giving person ?k) (option ?o) (serves ?o ?g) (kind-of ?g ?k))
+    (then (add (will-not-take ?o))))
+
+  (rule not-for-one-who-gains
+    (says "A person who suspects the one asking gains from the gift will not take what is asked.")
+    (source "2026-09-30: 11953 \"Maybe you are getting something if I donate, but no\"")
+    (elsewhere "a customer who suspects the salesperson earns a commission on the upgrade declines the upgrade")
+    (when (suspects-gain person ?p) (asks-for-some ?p ?g) (option ?o) (serves ?o ?g))
+    (then (add (will-not-take ?o))))
+
+  ;; ---------------------------------------------------------------- what the options are to the person
+  (rule what-serves-a-want
+    (says "An option serving a goal the person wants served serves a want of theirs.")
+    (source "v11")
+    (elsewhere "a gym near home serves a person who wants to be fit")
+    (when (wants-served ?g) (option ?o) (serves ?o ?g))
+    (then (add (serves-a-want ?o))))
+  (rule what-they-believe-works
+    (says "An option the person believes achieves what it is for is believed to work.")
+    (source "v3 candidate G (as reason-from-trust)")
+    (elsewhere "a patient who says a treatment works believes it works")
+    (when (believes-effective person ?o) (option ?o))
+    (then (add (believed-to-work ?o))))
+  (rule a-match-on-offer
+    (says "When someone offers to add as much as the person gives, each option serving a goal would be matched.")
+    (source "v3 candidate I (as reason-from-a-match)")
+    (elsewhere "an employer matching pension savings matches each contribution")
+    (when (offers-to-match ?p) (option ?o) (serves ?o ?g))
+    (then (add (would-be-matched ?o))))
+  (rule others-already-give
+    (says "When others are known to give to a kind of goal, they give to what an option serving it serves.")
+    (source "v5 candidate L (as reason-from-an-example)")
+    (elsewhere "neighbours who planted trees give to a greener street")
+    (when (gave-example ?p ?k) (option ?o) (serves ?o ?g) (kind-of ?g ?k))
+    (then (add (others-give-to ?o))))
+  (rule a-named-request
+    (says "Someone present asking for an option by name has asked for it.")
+    (source "v2 candidate E (as reason-from-a-request)")
+    (elsewhere "a neighbour asked to water plants for a week has been asked for that")
+    (when (asks-for ?p ?o) (option ?o))
+    (then (add (asked-for ?o))))
+  (rule a-peer-choice
+    (says "Someone in the same situation taking an option is a peer taking it.")
+    (source "illustrative: functional-v0.1 NOTE §3 (as reason-from-a-peer)")
+    (elsewhere "a colleague in the same job joining the union is a peer joining")
+    (when (takes ?p ?o) (same-situation ?p person) (option ?o))
+    (then (add (a-peer-takes ?o))))
+  ;; ---------------------------------------------------------------- the choice
+  (rule serve-a-wanted-goal
+    (says "Take an affordable option that serves a goal the person wants served.")
+    (source "illustrative: functional-v0.1 NOTE §3")
+    (elsewhere "someone who wants their garden watered, and can, waters it")
+    (when (serves-a-want ?o) (affordable ?o) (no (ruled-out ?o)))
+    (then (choose ?o)))
+  (rule serve-a-wanted-goal-by-what-works
+    (says "Take an affordable option that serves a goal the person wants served, and that they believe achieves it.")
+    (source "v11: a preference and a belief together (practical syllogism)")
+    (elsewhere "someone who wants to be fit, and believes this gym works, joins it")
+    (when (serves-a-want ?o) (believed-to-work ?o) (affordable ?o) (no (ruled-out ?o)))
+    (then (choose ?o)))
+  (rule double-a-wanted-gift
+    (says "Take an affordable option serving a wanted goal when someone would match it.")
+    (source "v3 candidate I, now needing the want")
+    (elsewhere "an employee who wants to save joins the matched pension plan")
+    (when (serves-a-want ?o) (would-be-matched ?o) (affordable ?o) (no (ruled-out ?o)))
+    (then (choose ?o)))
+  (rule join-others-in-a-wanted-goal
+    (says "Take an affordable option serving a wanted goal that others are known to give to.")
+    (source "v5 candidate L, now needing the want")
+    (elsewhere "a neighbour who wants the street greener plants a tree when others on the street have")
+    (when (serves-a-want ?o) (others-give-to ?o) (affordable ?o) (no (ruled-out ?o)))
+    (then (choose ?o)))
+  (rule do-what-is-asked
+    (says "Take an affordable option someone present asked for by name.")
+    (source "v2 candidate E")
+    (elsewhere "a neighbour asked to water plants for a week agrees")
+    (when (asked-for ?o) (affordable ?o) (no (ruled-out ?o)))
+    (then (choose ?o)))
+  (rule do-as-a-peer-does
+    (says "Take an affordable option that someone in the same situation takes.")
+    (source "illustrative: functional-v0.1 NOTE §3")
+    (elsewhere "a worker whose colleague in the same job joins the union joins too")
+    (when (a-peer-takes ?o) (affordable ?o) (no (ruled-out ?o)))
+    (then (choose ?o)))
+  (rule the-one-they-would-take
+    (says "When the person will not take any option but one, take that one.")
+    (source "v11, replacing the-only-option-left")
+    (elsewhere "a traveller who will not take any flight but the last one takes the last one")
+    (when (all-others ?o will-not-take))
+    (then (choose ?o)))
+)

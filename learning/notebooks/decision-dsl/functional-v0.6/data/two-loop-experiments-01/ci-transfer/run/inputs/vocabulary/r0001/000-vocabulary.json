@@ -1,0 +1,43 @@
+{
+  "schema": {
+    "predicates": {
+      "needs": {
+        "arguments": [
+          "DependentJob",
+          "PrerequisiteJob",
+          "Run"
+        ]
+      },
+      "succeeded": {
+        "arguments": [
+          "PrerequisiteJob",
+          "Run"
+        ]
+      },
+      "dependency_satisfied": {
+        "arguments": [
+          "DependentJob",
+          "PrerequisiteJob",
+          "Run"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0,
+          1,
+          2
+        ]
+      },
+      "job_started": {
+        "arguments": [
+          "DependentJob",
+          "Run"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0,
+          1
+        ]
+      }
+    }
+  }
+}

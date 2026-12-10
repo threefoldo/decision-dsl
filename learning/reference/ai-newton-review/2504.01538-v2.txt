@@ -1,0 +1,357 @@
+                                               AI-Newton: A Concept-Driven Physical Law Discovery System without Prior
+                                                                        Physical Knowledge
+
+                                                                            You-Le Fang,∗ Dong-Shan Jian,† and Xiang Li‡
+                                                                        School of Physics, Peking University, Beijing 100871, China
+
+                                                                                               Yan-Qing Ma§
+                                                                    School of Physics, Peking University, Beijing 100871, China and
+                                                                Center for High Energy Physics, Peking University, Beijing 100871, China
+                                                                                       (Dated: December 12, 2025)
+                                                        While current AI-driven methods excel at deriving empirical models from individual experiments,
+                                                      a significant challenge remains in uncovering the common fundamental physics that underlie these
+                                                      models—a task at which human physicists are adept. To bridge this gap, we introduce AI-Newton,
+                                                      a novel framework for concept-driven scientific discovery. Our system autonomously derives general
+                                                      physical laws directly from raw, multi-experiment data, operating without supervision or prior
+arXiv:2504.01538v2 [cs.AI] 11 Dec 2025
+
+
+
+
+                                                      physical knowledge. Its core innovations are twofold: (1) proposing interpretable physical concepts
+                                                      to construct laws, and (2) progressively generalizing these laws to broader domains. Applied to
+                                                      a large, noisy dataset of mechanics experiments, AI-Newton successfully rediscovers foundational
+                                                      and universal laws, such as Newton’s second law, the conservation of energy, and the universal
+                                                      gravitation. This work represents a significant advance toward autonomous, human-like scientific
+                                                      discovery.
+
+
+                                            Introduction. — For centuries, the ultimate goal of             In this Letter, we present AI-Newton, a concept-driven
+                                         fundamental physics research has been to describe a wide        discovery system, which is designed for the critical ques-
+                                         range of phenomena through a small number of discov-            tion: how to extract concepts and general laws from
+                                         ered laws. Advances in artificial intelligence (AI) have        problem-specific models. AI-Newton integrates an au-
+                                         made AI-driven scientific discovery a highly promising          tonomous discovery workflow which is fundamentally
+                                         new paradigm [1]. Although AI has achieved remarkable           built upon plausible reasoning and physical concepts.
+                                         results in tackling domain-specific challenges [2, 3], the      Given a collection of physical experiments, AI-Newton
+                                         ultimate aspiration from a paradigm-shifting perspective        can gradually formulate a set of general laws applicable
+                                         still lies in developing reliable AI systems capable of au-     across a wide problem scope with neither supervision nor
+                                         tonomous scientific discovery directly from a large collec-     any prior physical knowledge. As a proof-of-concept im-
+                                         tion of raw data without supervision [4, 5].                    plementation1 , by applying it to 46 different classical me-
+                                            Current approaches to automated physics discovery fo-        chanics experiments, it can rediscover Newton’s second
+                                         cus on individual experiments, employing either neural          law, energy conservation, law of gravitation and others
+                                         network (NN)-based methods [6–25] or symbolic tech-             in classical mechanics.
+                                         niques [26–33]. By analyzing data from a single experi-            Knowledge base and knowledge representation.
+                                         ment, these methods can construct a specific model capa-        — AI-Newton contains an experiment base and a the-
+                                         ble of predicting future data from the same experiment;         ory base, as shown in Fig. 1. The experiment base
+                                         if sufficiently simple, such a model may even be expressed      stores physical experiments and corresponding simulated
+                                         in symbolic form [34–36]. Although these methods rep-           data generators. The inputs for each experiment include
+                                         resent a crucial and successful stage towards automated         only the physical objects involved, geometric informa-
+                                         scientific discovery, they have not yet reached a discovery     tion, experimental parameters, and space-time coordi-
+                                         capacity comparable to that of human physicists.                nates, which define an experiment. To emphasize that
+                                                                                                         no prior physical knowledge is used, all other concepts,
+                                            Human scientists advance further by discerning com-          such as mass or energy, are autonomously discovered in
+                                         mon patterns across specific models from different ex-          AI-Newton. The output of each experiment is simulated
+                                         periments and, on that basis, formulating general mod-          data with statistical errors.
+                                         els that account for data from all such experiments. For           The theory base stores physical knowledge explicitly
+                                         instance, Newtonian mechanics provides a unifying and           in an interconnected library of symbols, concepts, and
+                                         interpretable framework by defining meaningful physi-           laws. This design mirrors how human physicists con-
+                                         cal concepts and formulating general laws that are valid        struct concise, universal laws from conceptual building
+                                         across diverse phenomena. Therefore, a central challenge
+                                         for the AI-driven physics discovery field is to evolve be-
+                                         yond problem-specific model fitting towards AI systems
+                                                                                                          1 Code
+                                         capable of discovering knowledge that is inherently gen-                available at https://github.com/Science-Discovery/
+                                         eralizable and universally applicable.                            AI-Newton
+                                                                                                                         2
+
+
+
+
+                  FIG. 1. AI-Newton’s experiment base, theory base, and autonomous discovery workflow.
+
+
+blocks. In contrast to prior work, which interprets la-        could be defined as:
+tent features in NNs as physical concepts [23, 37, 38],
+AI-Newton represents concepts and laws in an explicit,             C2 :=∀i: Ball, Intrinsic[
+                                                                                                                        (2)
+symbolic form. This greatly enhances interpretability                    ExpName(o1 → i, o2 → s), L[s] − L0 [s]],
+and makes the acquired knowledge easier to transfer to
+new problems. Moreover, the introduction of power-             where ExpName is the name of an experiment. In this
+ful intermediate concepts allows complex physical laws         experiment, the measured ball i is suspended from a fixed
+to be expressed concisely, which in turn makes them            spring s, and the spring elongation L[s] − L0 [s] serves as
+more amenable to discovery through techniques like sym-        the measurement of the mass. Recording the measure-
+bolic regression (SR)[26–36]. Initially, the concept layer     ment procedures of intrinsic concepts is essential, since it
+contains only space-time coordinates; new concepts are         allows the value of an intrinsic property to be retrieved
+autonomously defined and registered using a dedicated          by invoking its defining experiment, ensuring conceptual
+physical domain-specific language (DSL). (See Supple-          consistency across different problems.
+mental Materials (SMs)[39] for details.)                          These explicit concepts serve as the building blocks
+                                                               for the laws layer, which stores discovered physical laws,
+   A robust knowledge representation is crucial because        such as conserved quantities and dynamical equations.
+our goal is for the AI to discover generalizable knowledge     The laws are categorized into specific laws (valid for one
+across diverse systems, which requires transferring knowl-     experiment with specific forms) and general laws (valid
+edge between different problems. To achieve this, we de-       across diverse experiments with general forms). Within
+signed a physical DSL with a well-defined structure. This      this framework, prior research in AI-driven physics dis-
+DSL not only formulates equations but also encodes the         covery has concentrated on identifying specific laws. The
+properties of physical objects and the relationships be-       introduction of general laws enables AI-Newton to simul-
+tween physical quantities. For instance, given the known       taneously describe physics in various complex systems
+concepts of coordinate x and time t, the velocity of a ball    with compact and concise formulations. For instance,
+can be defined in the DSL as:                                  consider a system with a ball on an inclined plane con-
+                                                               nected to a fixed end via a spring. By applying the gen-
+                 C1 := ∀i: Ball, dx[i]/dt,              (1)    eral law discovered by AI-Newton (Newton’s second law
+                                                               in the x-direction):
+
+where i indexes the balls and C1 denotes the symbol of                ∀i : Ball, mi ai,x + (∇i Vg )x + (∇i Vk )x = 0,   (3)
+velocity, with the subscript 1 varying across tests. In ad-
+dition to dynamical concepts like velocity, the system also    the more complex dynamical equation of the ball can be
+automatically identifies two other types: intrinsic con-       concretely derived as:
+cepts (e.g., mass, spring constant), which depend solely                             cx cz
+on specific physical objects, and universal constants (e.g.,             max −                  mg
+                                                                                c2x + c2y + c2z
+the gravitational constant), which are independent of all                 2                                          (4)
+other quantities. Both are defined by documenting their                    cy + c2z x − cx (cy y + cz z)
+                                                                       +                                 k∆L = 0,
+measurement procedures. For example, mass of a ball                              c2x + c2y + c2z L
+                                                                                                                          3
+
+where (cx , cy , cz ) is the normal vector defining the in-     and search space that severely hinders continuous discov-
+clined plane. For multi-object systems, concrete dynami-        ery under limited resources. To address this, AI-Newton
+cal equations can be much more complex than the general         simplifies physical laws into minimal representations in
+laws, making them hard to be obtained using previous            each trial. For the example shown in this paper, we em-
+symbolic approaches. These cases highlight the efficacy         ploy the Rosenfeld Gröbner algorithm [51–54] from differ-
+of our concept-driven hierarchical approach.                    ential algebra to perform the simplification (See SMs[39]
+   Autonomous discovery workflow. — The au-                     for more details). Furthermore, through controlled-
+tonomous discovery workflow in AI-Newton continuously           variable analysis, AI-Newton numerically identifies the
+distill knowledge—expressed as physical concepts and            dependencies of relations on physical objects and experi-
+laws—from experimental data, as shown in Fig. 1. Plau-          mental parameters, using these dependencies as the basis
+sible reasoning, a method based on rational inference           for classification.
+from partial evidence [40, 41], is the key to discovering          After identifying new laws, AI-Newton extracts new
+knowledge. Unlike deductive logic, it produces contex-          concepts from the processed results through plausible
+tually reasonable rather than universally certain conclu-       reasoning: a conserved quantity in the current experi-
+sions, mirroring scientific practice where hypotheses pre-      ment suggests broader utility, triggering its extraction as
+cede rigorous verification.                                     a new concept. Similarly, it proposes new general laws
+   The workflow initiates each trial by selecting an ex-        from directly-searched specific laws that also hold in mul-
+periment and a few concepts from the theory base. This          tiple other experiments. All accumulated knowledge are
+selection is governed by a recommendation engine that           updated to the theory base.
+integrates a UCB-inspired value function [42–46] with a            Rediscovering Laws of Newtonian Mechanics.
+dynamically adapted NN. The NN’s architecture is up-            — To evaluate AI-Newton’s performance, we apply it to
+dated in real-time to favor configurations that lead to effi-   Newtonian mechanics problems, focusing on a set of 46
+cient knowledge extraction. This mechanism enables the          predefined experiments. These experiments involve three
+system to emulate human-like learning, naturally balanc-        primary types of physical objects: balls (either small balls
+ing the trade-off between exploration and exploitation.         or celestial bodies), springs, and inclined planes. The
+   To ensure the workflow establishes foundational knowl-       experiments are designed to investigate both isolated and
+edge before tackling complex experiments, we introduce          coupled systems, as illustrated in Fig. 2, including:
+an era-control strategy. Within a given era, every trial
+must conclude within a specific wall-clock time limit. If          1. Free motion of individual balls and springs;
+no new knowledge is acquired after a sufficient number
+of trials, the system advances to a new era with an expo-          2. Elastic collision of balls;
+nentially increased time limit. Consequently, this strat-
+                                                                   3. Coupled systems demonstrating translational vi-
+egy keeps the system focused on simpler experiments in
+                                                                      brations, rotational oscillations, and pendulum-like
+the early phases. (See SMs[39] for more details.)
+                                                                      motions;
+   The next step of each trial is to explore new laws
+from the selected experiment and concepts. Specific laws           4. Gravity-related problems, such as projectile motion
+can be discovered through direct searching for relations              and motion on inclined planes, along with complex
+among the selected concepts within the allowed oper-                  spring-ball systems;
+ational space, which is nothing but SR. Our SR im-
+plementation combines direct instantiation-verification            5. Celestial mechanics problems involving gravita-
+and PCA-based differential polynomial regression[47–50].              tional interactions.
+Furthermore, new general laws may emerge by extending
+existing ones through plausible reasoning. The core idea        The complexities of experiments are systematically in-
+of plausible reasoning here is that, if a general law holds     creased by varying the number of physical objects and
+across multiple experiments but fails in the current one,       spatial dimensions, encompassing high-degree-of-freedom
+there is a possibility to derive a valid modified law by        problems such as coupled oscillations of chained 2-ball-
+adding simple terms to the original formulation via SR.         2-spring systems on inclined planes, rotational dynam-
+For instance, while kinetic energy conservation governs         ics of 4-ball-4-spring systems, and other complex con-
+elastic collisions, it fails in spring systems. Through plau-   figurations. To simulate realistic experimental condi-
+sible reasoning, AI-Newton introduces additional terms          tions, all test data are generated by solving differen-
+(elastic potential) to restore conservation. Mirroring hu-      tial equations and incorporating Gaussian-distributed
+man research practice, the system heuristically leverages       errors. This comprehensive experimental setup covers
+existing general laws and selected concepts to search for       three types of forces in Newtonian mechanics, elastic
+physical laws that explain new experimental data.               forces, gravity near Earth’s surface, and universal gravi-
+   The aforementioned process may generate redundant            tational forces, while incorporating realistic measurement
+knowledge causing an explosion in both the theory base          uncertainties. In this way, it enables rigorous evaluation
+                                                                                                                          4
+
+
+
+
+FIG. 2. Schematic of tested experiments and main general laws discovered. Some complex configurations are omitted for
+clarity. See text for details.
+
+
+of AI-Newton’s capability to discover physical laws from
+noisy experimental data.
+   We evaluated the performance of our proof-of-concept
+implementation on an Intel Xeon Platinum 8370C (128
+threads @ 3.500GHz) platform with NVIDIA A40 GPU,
+configured with 64 cores for parallel processing. With
+max trials set to 1200 and an average runtime of 48 hours,
+the system demonstrated robust knowledge discovery ca-
+pabilities, identifying approximately 90 physical concepts
+and 50 general laws on average across the test cases. The
+discoveries include significant general laws such as energy
+conservation and Newton’s second law along with their
+relevant concepts, as shown in Fig. 2, providing com-
+plete explanatory for all experiments covering systems
+from simple to high-degree-of-freedom complex configu-
+rations.
+                                                                FIG. 3. Statistical analysis of concept discovery timing on
+   Statistical discovery progression on 10 test cases is il-    10 test cases, recording the mean and standard deviation of
+lustrated in Fig. 3, showing the timing distribution of im-     discovery timings for key concepts. Number of trials means
+portant concept discoveries. This discovery progression         the number of analysis trial attempt has been done, not dis-
+exhibits an incremental pattern, where AI-Newton first          tinguishing which experiment. Roman numerals (I, II, ...) in
+explores simple concepts (e.g., mass) before advancing          the background indicate the eras defined by the era-control
+to more complex ones (e.g., force). For instance, gravita-      strategy.
+tional acceleration g is defined as a constant by analyzing
+free-fall or projectile motion, where the vertical accelera-
+tion az of the ball is invariant. In experiments with elastic   porated with kinetic energy conservation to ultimately
+collisions between balls, conservation of kinetic energy T      formulate the complete law of energy conservation. The
+is discovered and proposed as a general law. Through            discovery of Newton’s second law follows an analogous
+plausible reasoning, elastic potential energy Vk , gravita-     progression: it is first proposed in a simple experimental
+tional potential energy near Earth’s surface Vg , and uni-      context and then generalized through plausible reason-
+versal gravitational potential energy VG are progressively      ing.
+defined when trying to apply the conservation of kinetic          It is important to emphasize that the system is able
+energy to inelastic experiments. These are then incor-          to independently discover and unify fundamental con-
+                                                                                                                           5
+
+cepts from disparate physical contexts. For instance, AI-         intelligence: A powerful paradigm for scientific research,
+Newton can derive the concept of ‘mass’ through two               The Innovation 2 (2021) .
+distinct experimental routes: from the static elongation      [2] H. Wang, T. Fu, Y. Du, W. Gao, K. Huang, Z. Liu,
+of a spring under gravity (defining gravitational mass,           P. Chandak, S. Liu, P. Van Katwyk, A. Deac, et al.,
+                                                                  Scientific discovery in the age of artificial intelligence,
+mg ) and from the experiment of a horizontal spring-mass          Nature 620 (2023) 47–60.
+oscillation system (defining inertial mass, mi ). Criti-      [3] X. Zhang, L. Wang, J. Helwig, Y. Luo, C. Fu, Y. Xie,
+cally, the system then autonomously verify the numer-             M. Liu, Y. Lin, Z. Xu, K. Yan, et al., Artificial
+ical equivalence of mg and mi , effectively indicating a          intelligence for science in quantum, atomistic, and
+cornerstone of general relativity—the weak equivalence            continuum systems, Foundations and Trends® in
+principle—from raw data alone.                                    Machine Learning 18 (2025) 385–912.
+                                                              [4] C. Lu, C. Lu, R. T. Lange, J. Foerster, J. Clune, and
+   Summary. — We introduce AI-Newton, a novel
+                                                                  D. Ha, The ai scientist: Towards fully automated
+framework for the autonomous discovery of general phys-           open-ended scientific discovery, [arXiv:2408.06292].
+ical laws from raw data across a large set of experiments,    [5] C. K. Reddy and P. Shojaee, Towards scientific
+without supervision or pre-existing physical knowledge.           discovery with generative ai: Progress, opportunities,
+This approach transcends current AI-driven methods,               and challenges, Proceedings of the AAAI Conference on
+which are limited to extracting specific laws from indi-          Artificial Intelligence 39 (Apr., 2025) 28601–28609.
+vidual experiments. Our main contributions are based on       [6] M. Schmidt and H. Lipson, Distilling free-form natural
+                                                                  laws from experimental data, science 324 (2009) 81–85.
+plausible reasoning, enabling us to: (1) propose physical
+                                                              [7] S. Brunton, J. Proctor, and J. Kutz, Discovering
+concepts from the extracted laws; and (2) extend an ex-           governing equations from data: Sparse identification of
+isting general law by adding new terms, thereby adapting          nonlinear dynamical systems, Proceedings of the
+it to describe a wider range of experiments. Introducing          National Academy of Sciences 113 (09, 2015)
+interpretable physical concepts allows discovered laws to         3932–3937.
+remain concise, making them more tractable for SR to          [8] K. Champion, B. Lusch, J. N. Kutz, and S. L. Brunton,
+identify. Furthermore, iteratively constructing general           Data-driven discovery of coordinates and governing
+                                                                  equations, Proceedings of the National Academy of
+laws from existing ones enables a gradual, scalable dis-
+                                                                  Sciences 116 (2019) 22445–22451.
+covery process. Applied to a large, noisy dataset of me-      [9] T. Wu and M. Tegmark, Toward an artificial
+chanics experiments, AI-Newton successfully rediscovers           intelligence physicist for unsupervised learning, Physical
+foundational laws, including Newton’s second law, the             Review E 100 (2019) 033311.
+conservation of energy, and the law of universal gravita-    [10] S. Greydanus, M. Dzamba, and J. Yosinski,
+tion. This work thus offers a promising pathway toward            Hamiltonian neural networks. Curran Associates Inc.,
+building AI systems capable of contributing to frontier           Red Hook, NY, USA, 2019.
+                                                             [11] M. Cranmer, S. Greydanus, S. Hoyer, P. Battaglia,
+scientific research.
+                                                                  D. Spergel, and S. Ho, Lagrangian neural networks,
+   As a first step, we employ AI-Newton to rediscover             [arXiv:2003.04630].
+known physical laws—a task where direct reliance on          [12] B. M. De Silva, D. M. Higdon, S. L. Brunton, and J. N.
+large language models (LLMs) is unsuitable, as they al-           Kutz, Discovery of physics from data: Universal laws
+ready possess this knowledge. In future applications to           and discrepancies, Frontiers in artificial intelligence 3
+frontier science, however, the DSL, the recommendation            (2020) 25.
+engine and the plausible reasoning components of the         [13] Z. Liu and M. Tegmark, Machine learning conservation
+                                                                  laws from trajectories, Physical Review Letters 126
+framework could be replaced or augmented by LLMs.                 (2021) 180604.
+This integration would grant the system direct access to     [14] G. E. Karniadakis, I. G. Kevrekidis, L. Lu,
+all existing knowledge, enabling a more informed and ef-          P. Perdikaris, S. Wang, and L. Yang, Physics-informed
+ficient discovery process.                                        machine learning, Nature Reviews Physics 3 (2021)
+   We would like to thank Hong-Fei Zhang for early par-           422–440.
+ticipant of the project and many valuable discussions.       [15] Z. Liu, V. Madhavan, and M. Tegmark, Machine
+                                                                  learning conservation laws from differential equations,
+This work is supported by the National Natural Science
+                                                                  Physical Review E 106 (2022) 045307.
+Foundation of China (No. 12325503), and the High-            [16] G. Camps-Valls, A. Gerhardus, U. Ninad, G. Varando,
+performance Computing Platform of Peking University.              G. Martius, E. Balaguer-Ballester, R. Vinuesa, E. Diaz,
+                                                                  L. Zanna, and J. Runge, Discovering causal relations
+                                                                  and equations from data, Physics Reports 1044 (2023)
+                                                                  1–68.
+                                                             [17] C. Cornelio, S. Dash, V. Austel, T. R. Josephson,
+  ∗
+     eden@stu.pku.edu.cn                                          J. Goncalves, K. L. Clarkson, N. Megiddo,
+  †
+     dsjian@stu.pku.edu.cn                                        B. El Khadir, and L. Horesh, Combining data and
+   ‡
+     lix-PHY@pku.edu.cn                                           theory for derivable scientific discovery with
+   §
+     yqma@pku.edu.cn                                              ai-descartes, Nature Communications 14 (2023) 1777.
+ [1] Y. Xu, X. Liu, X. Cao, C. Huang, E. Liu, S. Qian,       [18] P. Lemos, N. Jeffrey, M. Cranmer, S. Ho, and
+     X. Liu, Y. Wu, F. Dong, C.-W. Qiu, et al., Artificial        P. Battaglia, Rediscovering orbital mechanics with
+                                                                                                                            6
+
+     machine learning, Machine Learning: Science and             [36] S. Mežnar, S. Džeroski, and L. Todorovski, Efficient
+     Technology 4 (2023) 045002.                                      generator of mathematical expressions for symbolic
+[19] Z. Liu, P. O. Sturm, S. Bharadwaj, S. J. Silva, and              regression, Machine Learning 112 (2023) 4563–4596.
+     M. Tegmark, Interpretable conservation laws as sparse       [37] C. Wang, H. Zhai, and Y.-Z. You, Emergent schrödinger
+     invariants, Phys. Rev. E 109 (Feb, 2024) L023301.                equation in an introspective machine learning
+[20] R. Cory-Wright, C. Cornelio, S. Dash, B. El Khadir,              architecture, Science Bulletin 64 (2019) 1228–1233.
+     and L. Horesh, Evolving scientific discovery by unifying    [38] B.-B. Li, Y. Gu, and S.-F. Wu, Discover physical
+     data and background knowledge with ai hilbert, Nature            concepts and equations with machine learning,
+     Communications 15 (2024) 5922.                                   [arXiv:2412.12161].
+[21] D. Zheng, V. Luo, J. Wu, and J. B. Tenenbaum,               [39] “See the arXiv supplemental material for details on the
+     Unsupervised learning of latent physical properties using        domain-specific language, recommendation engine, and
+     perception-prediction networks, [arXiv:1807.09244].              computational engine.”.
+[22] M. Tegmark, Latent Representations of Dynamical             [40] G. Pólya, Mathematics and plausible reasoning:
+     Systems: When Two is Better Than One,                            Induction and analogy in mathematics, vol. 1. Princeton
+     [arXiv:1902.03364].                                              University Press, 1990.
+[23] R. Iten, T. Metger, H. Wilming, L. Del Rio, and             [41] G. Pólya, Mathematics and Plausible Reasoning:
+     R. Renner, Discovering physical concepts with neural             Patterns of plausible inference, vol. 2. Princeton
+     networks, Physical review letters 124 (2020) 010508.             University Press, 1990.
+[24] B. Chen, K. Huang, S. Raghupathi, I. Chandratreya,          [42] T. Lai and H. Robbins, Asymptotically efficient adaptive
+     Q. Du, and H. Lipson, Automated discovery of                     allocation rules, Adv. Appl. Math. 6 (Mar., 1985) 4–22.
+     fundamental variables hidden in experimental data,          [43] T. L. Lai, Adaptive treatment allocation and the
+     Nature Computational Science 2 (2022) 433–442.                   multi-armed bandit problem, The Annals of Statistics 15
+[25] Q. Li, T. Wang, V. Roychowdhury, and M. K. Jawed,                (1987) 1091–1114.
+     Metalearning generalizable dynamics from trajectories,           http://www.jstor.org/stable/2241818.
+     Physical Review Letters 131 (2023) 067301.                  [44] R. Agrawal, Sample mean based index policies by o (log
+[26] S.-M. Udrescu and M. Tegmark, Ai feynman: A                      n) regret for the multi-armed bandit problem, Advances
+     physics-inspired method for symbolic regression, Science         in applied probability 27 (1995) 1054–1078.
+     Advances 6 (2020) eaay2631.                                 [45] M. N. Katehakis and H. Robbins, Sequential choice
+[27] S.-M. Udrescu, A. Tan, J. Feng, O. Neto, T. Wu, and              from several populations., Proceedings of the National
+     M. Tegmark, Ai feynman 2.0: Pareto-optimal symbolic              Academy of Sciences 92 (1995) 8584–8585.
+     regression exploiting graph modularity, Advances in         [46] P. Auer, Using confidence bounds for
+     Neural Information Processing Systems 33 (2020)                  exploitation-exploration trade-offs, Journal of Machine
+     4860–4871.                                                       Learning Research 3 (2002) 397–422. https://www.
+[28] T. Bendinelli, L. Biggio, and P.-A. Kamienny,                    jmlr.org/papers/volume3/auer02a/auer02a.pdf.
+     Controllable neural symbolic regression, in                 [47] K. Pearson, Liii. on lines and planes of closest fit to
+     International Conference on Machine Learning,                    systems of points in space, The London, Edinburgh, and
+     pp. 2063–2077, PMLR. 2023.                                       Dublin Philosophical Magazine and Journal of Science 2
+[29] W. Tenachi, R. Ibata, and F. I. Diakogiannis, Deep               (1901) 559–572.
+     symbolic regression for physics guided by units             [48] L. Wang, Discovering phase transitions with
+     constraints: toward the automated discovery of physical          unsupervised learning, Phys. Rev. B 94 (Nov, 2016)
+     laws, The Astrophysical Journal 959 (2023) 99.                   195105.
+[30] Y. Tian, W. Zhou, M. Viscione, H. Dong, D. Kammer,          [49] H. Kiwata, Deriving the order parameters of a
+     and O. Fink, Interactive symbolic regression with                spin-glass model using principal component analysis,
+     co-design mechanism through offline reinforcement                Physical Review E 99 (2019) 063304.
+     learning, Nature Communications 16 (04, 2025) .             [50] D. Yevick, Conservation laws and spin system modeling
+[31] M. Cranmer, Interpretable machine learning for science           through principal component analysis, Computer Physics
+     with pysr and symbolicregression. jl,                            Communications 262 (2021) 107832.
+     [arXiv:2305.01582].                                         [51] F. Boulier, D. Lazard, F. Ollivier, and M. Petitot,
+[32] M. Du, Y. Chen, Z. Wang, L. Nie, and D. Zhang, Large             Representation for the radical of a finitely generated
+     language models for automatic equation discovery of              differential ideal, in Proceedings of the 1995
+     nonlinear dynamics, Physics of Fluids 36 (2024) .                international symposium on Symbolic and algebraic
+[33] B. Romera-Paredes, M. Barekatain, A. Novikov,                    computation, ISSAC ’95, pp. 158–166. Association for
+     M. Balog, M. P. Kumar, E. Dupont, F. J. Ruiz, J. S.              Computing Machinery, New York, NY, USA, 1995.
+     Ellenberg, P. Wang, O. Fawzi, et al., Mathematical          [52] F. Boulier, D. Lazard, F. Ollivier, and M. Petitot,
+     discoveries from program search with large language              Computing representations for radicals of finitely
+     models, Nature 625 (2024) 468–475.                               generated differential ideals, Applicable Algebra in
+[34] M. Valipour, B. You, M. Panju, and A. Ghodsi,                    Engineering, Communication and Computing 20 (2009)
+     Symbolicgpt: A generative transformer model for                  73–121.
+     symbolic regression, arXiv:2106.14131 (2021) .              [53] Maplesoft, Differential algebra in maple, Maplesoft Help
+[35] X. Chu, H. Zhao, E. Xu, H. Qi, M. Chen, and H. Shao,             Center (2024) . https://cn.maplesoft.com/support/
+     Neural symbolic regression using control variables,              help/Maple/view.aspx?path=DifferentialAlgebra.
+     [arXiv:2306.04718].                                         [54] Maplesoft, Maple 2024, 2024.
+                                                                      https://www.maplesoft.com/products/maple/.
+

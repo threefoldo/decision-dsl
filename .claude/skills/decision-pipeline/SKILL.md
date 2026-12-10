@@ -1,14 +1,25 @@
 ---
 name: decision-pipeline
 description: >-
-  The seven-step pipeline that turns evidence about one human decision (a conversation, interview, transcript,
-  diary or record) into facts and preferences for a functional-v0.1 program, which a shared rule library turns into
-  chains, with provenance from every fact back to the evidence. Use when writing a decision program from any
-  source, when writing or reviewing instructions for subagents that generate programs, or when the user says "run
-  the pipeline", "extract the decision", "write the program for this person".
+  Replay or maintain the historical seven-step functional decision pipeline, from evidence matrix to
+  fixed-library facts and traced chains. Use when this legacy pipeline or its pilot contract is explicitly
+  selected; new concept/rule discovery uses decision-discovery-cycle and its two-loop stage skills.
+metadata:
+  version: "2.0"
 ---
 
 # Decision pipeline: evidence → function → facts → chains
+
+This preserves the historical seven-step extraction workflow. For new v0.6 discovery, including
+an unqualified request to run the current discovery workflow, use
+[decision-discovery-cycle](../decision-discovery-cycle/SKILL.md): observation → executable concept
+synthesis → representation review → rule/program search → explanation review. The older functional
+specification describes source roles; it is not executable concept synthesis.
+
+The sections below apply only to the declared legacy experiment. Its outcome hiding, usable-only
+facts, shared-library rules, choice filtering, and manager adjudication do not govern new discovery.
+The two-loop workflow preserves unused relevant observations, separate targets, competing programs,
+independent phase gates, automatic scoped feedback, and reviewed run-local theory accumulation.
 
 Design records: `design/process-v0.1/DISCUSSION.md` §5 (the pipeline) and `design/functional-v0.1/NOTE.md` (the
 representation: condition–action rules that chain). Runtime: `lib/representation/functional-v0.5/` (earlier versions stay as their pilots used them).
@@ -64,30 +75,15 @@ report:
   "why"}`. The manager's decisions are case judgements. They are never written into the library. A kind of decision
   that recurs is a candidate for library maintenance.
 
-## functional-v0.6: observations, concepts, discovery (Norman, 2026-10-02)
+## Historical v0.6 generator
 
-v0.6 (`lib/representation/functional-v0.6`, design `design/functional-v0.6/DESIGN.md`) follows Norman's "Concept and
-Reasoning Rule Discovery Architecture". v0.5 stays as its notebooks used it.
-- **Step 4 writes an observation store**, not a usable-only program. The store records everything the words state,
-  in ten kinds (event, state, belief, preference, habit, bias, goal, relation, action; statements apart), because
-  discovery searches over what no rule reads yet. Instructions: `learning/notebooks/decision-dsl/functional-v0.6/OBSERVE.md`.
-  New predicates go in `new_predicates`, and the manager adds them to `observations-v1`.
-- **Concepts** (`define-concept`) are executable functions over observations, built from the primitive vocabulary.
-  Rules read concepts as well as observations.
-- **Discovery** (`functional-v0.6/discover.py`) is triggered by failures, meaning a stated choice that no chain
-  reaches. It tries a rule extension (stage 3) before a new concept (stage 4), scores each candidate on all decisions,
-  and accepts the best into `discovered-v1`. Every run keeps held-out decisions apart, to check generalisation.
-- **OBSERVE.md is generated** (`instructions.py`); check its person-predicate list is not empty before launching step-4
-  agents (a pattern that missed `(args ...)` once left it empty, and the agents guessed a vocabulary).
-- **A reason that answers the choice** in a later turn counts from the choice (runtime test 57); step 4 records it as a
-  reason `for` that choice.
-- **A rule extension must still read the person** (`reads_the_person` in discover.py): dropping the one person
-  condition leaves a rule that holds for everyone (runs 4, 4b). A substitute must have the same argument types and the
-  same kind (event for event, preference for preference): run 4c's "considering" for "asks for" kept the conclusion
-  "asked for" (Norman, 2026-10-02).
-- **Before acting on a discovery result,** check what the validation showed (DESIGN §13). A repair should be clean, with
-  no event after the choice. A candidate that does not generalise on held-out decisions is not a finding. Equivalent
-  predicates from different agents fragment the vocabulary and block reuse.
+The earlier `learning/notebooks/decision-dsl/functional-v0.6/discover.py` combined observation-vocabulary
+updates, rule extension, concept generation, answer-based ranking, and writes to `discovered-v1`.
+Its runs, generated `OBSERVE.md`, and Racket runtime remain historical artifacts. Do not run its
+discovery entry point as the current workflow. Reuse a pure helper only through a declared pinned
+adapter after checking its side effects. The current workflow is documented in
+[stage operations](../../../design/functional-v0.6/STAGES.md) and the
+[two-loop protocol](../decision-discovery-cycle/references/two-loops.md).
 
 ## Rules that hold at every step
 

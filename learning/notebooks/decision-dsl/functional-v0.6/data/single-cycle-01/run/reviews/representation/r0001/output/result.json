@@ -1,0 +1,211 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "Independent representation review passes for preserved source meaning and literal bounded concept hypotheses. No observation/concept repair supported; incomplete search, absent occurrence/causal evidence, and lack of cross-case discovery remain explicit manager dispositions.",
+  "payload": {
+    "gate": {
+      "phase": "representation",
+      "reviewer": "/root/single_representation_review: fresh independent evaluator",
+      "checks": {
+        "source_fidelity": {
+          "status": "pass",
+          "finding": "Actors, propositions, negation/qualifiers, questions/replies, attributed future plan and commitment target preserve the original transcript within stated scope. All 51 exact spans and speaker locators match.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation turns 1\u201323; especially 17\u201320"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.observations; $.claim_records; $.grounded_observations; $.targets[0]; $.evidence_records"
+            }
+          ]
+        },
+        "semantic_coverage": {
+          "status": "pass",
+          "finding": "All 23 turns accounted for; decision content retained in executable observations, claim/target/entity records, or explicit grounded observations/gaps. Nonexecutable invitation range and absent causal/occurrence evidence remain visible. Search incompleteness is disclosed rather than mistaken for omitted source.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation turns 1\u201323"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.coverage[0:23]; $.entities; $.gaps; $.vocabulary_proposals"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b",
+              "locator": "$.search"
+            }
+          ]
+        },
+        "concept_meaning": {
+          "status": "pass",
+          "finding": "Five generated bodies have determinate literal conjunction meanings; all evaluated supports/values and positive bindings recompute consistently. Broad actor joins imply no topic linkage, distinctness, chronology, causality or verified truth. Six atomic wrappers are aliases, no reusable abstraction admitted.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/concept/candidate-registry.json",
+              "sha256": "62a7a1a9fa2c33f45018475ed42efe88543a3e9a82cc2aa0174486988a97e862",
+              "locator": "all five entries: $.definition.parameters/body/dependencies/size/expanded_size/output_type/missing_evidence"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b",
+              "locator": "$.candidates[*].evaluations; $.aliases[*]; $.search"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.observations; $.claim_records"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation turns 4, 16, 18, 19, 22: unrelated joined claims establish literal co-occurrence only"
+            }
+          ]
+        },
+        "uncertainty": {
+          "status": "pass",
+          "finding": "Speaker uncertainty is certain as an utterance but allocation content remains unknown. Future plan/commitment do not become occurred events; currency and causal reason stay unknown. Seven missing-willingness evaluations remain unknown; target excluded from premises.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation turns 17\u201320"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.observations IDs 3771:O19-01 through O19-04; $.targets[0]; $.gaps; $.claim_records IDs 3771:C19-01 and C20-01"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b",
+              "locator": "$.candidates[id=c_f5c77ffc053164ec0ee8].evaluations[value=unknown]; $.aliases[id=c_3e9f8b05859e4d91c1ff]"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/concept/synthesis-input.json",
+              "sha256": "bb2e14006fdd3f4b942682a08547624aa8c16b84c4eab3c931face2371de3f04",
+              "locator": "$.observations; targets field absent; $.entities and $.gaps retain labelled target-related metadata"
+            }
+          ]
+        }
+      }
+    },
+    "review": "review.json",
+    "audit": "audit.json",
+    "audit_script": "audit.py",
+    "independence": {
+      "kind": "fresh-context independent representation review",
+      "construction_participation": false,
+      "source_access": "Read original complete 23-turn conversation directly from request-pinned source. Did not inspect other runs, predictions, root notes, rule outputs or protected checks.",
+      "limits": "Reviewer and construction agents share platform and filesystem. This is instruction-level separation, not enforced process isolation or empirical model independence. The assigned upstream results disclose construction provenance but no construction conversation history was used."
+    },
+    "commands": [
+      {
+        "command": "python /home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/output/audit.py",
+        "result": "exit 0; 23 pinned files verified, 51 spans checked, 423 evaluations checked, no audit errors"
+      }
+    ],
+    "metrics": {
+      "unique_decisions_reviewed": 1,
+      "proposal": 1,
+      "validate": 0,
+      "test": 0,
+      "source_turns_reviewed": 23,
+      "source_spans_checked": 51,
+      "observations": 39,
+      "claims": 16,
+      "grounded_nonexecutable_observations": 9,
+      "targets": 1,
+      "compositions": 5,
+      "aliases": 6,
+      "evaluations_checked": 423,
+      "positive_evaluations": 416,
+      "unknown_evaluations": 7,
+      "canonical_rule_instances": null,
+      "proof_paths": null,
+      "theory_entries_proposed": 0
+    },
+    "candidate_dispositions": [
+      {
+        "id": "c_55ae9d5ae08d4259bcb8",
+        "literal_meaning": "The same person asks about a topic and reports a claim.",
+        "boundary": "Turn-18 allocation question joins turn-22 compliment through persuadee; this does not mean the claim answers that topic or precedes a choice."
+      },
+      {
+        "id": "c_8c32a66b7569c4c389a7",
+        "literal_meaning": "The same person reports two claims.",
+        "boundary": "Claim arguments can be identical: 16 self-pairs are included among 130 positive ordered bindings. This does not imply two distinct reports or an explanation."
+      },
+      {
+        "id": "c_9631dce62cc223dc1a43",
+        "literal_meaning": "A responder responds to an asker/topic and also reports a claim.",
+        "boundary": "The claim need not be the response content: charity-familiarity response at turn 16 joins compliment at turn 22."
+      },
+      {
+        "id": "c_aedb804a6b202e57c4cf",
+        "literal_meaning": "A responder responds to an asker/topic and that asker reports a claim.",
+        "boundary": "Turn-19 allocation reply joins persuadee wellbeing claim at turn 4. No semantic connection between that claim and topic is entailed."
+      },
+      {
+        "id": "c_f5c77ffc053164ec0ee8",
+        "literal_meaning": "The same person reports a claim and states willingness for a donation.",
+        "boundary": "Turn-22 compliment joins turn-18 willingness; no precedence, reason or one-dollar amount follows. Seven persuader report bindings have null donation and unknown value because no persuader willingness is recorded."
+      }
+    ],
+    "unavailable_checks": [
+      "No rule artifacts, rule instances, proof paths or explanations exist within this representation-phase permitted scope.",
+      "No held-out validation/test cases or protected checks supplied.",
+      "No observation of completed donation, collection, transfer, national currency or true human causal decision process.",
+      "No original constructor-engine replay; independent literal definition audit performed instead.",
+      "No cross-domain usefulness or reuse measurement; no theory admission proposed."
+    ],
+    "limitations": {
+      "candidate_generation": "Partial; 300 of 741 ground sets visited, 441 unvisited; no claim of exhaustive candidate generation or absence of a useful candidate.",
+      "concept_limits": "Maximum body size 2, candidates 50, ground sets 300; 5 compositions and 6 aliases. All definitions depth 1, expanded size 2 for compositions, no dependencies or temporal relations.",
+      "runtime": "Pinned backend supports positive Boolean rules and connected conjunctions; numerical comparison false, prediction false. No unsupported operation was invoked by these definitions."
+    },
+    "theory_candidates": []
+  },
+  "feedback": [
+    {
+      "id": "REP1-M1",
+      "from_stage": "evaluation",
+      "to_stage": "manager",
+      "kind": "bounded-search-and-scope-disposition",
+      "basis": "proposal",
+      "affected_ids": [
+        "3771"
+      ],
+      "problem": "Generated set is incomplete: only 300/741 ground sets visited. Five hypotheses mean actor-connected co-occurrence only; one source case cannot establish reusable domain abstractions or cross-domain discovery.",
+      "evidence": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/concept/synthesis.json | sha256=08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b | $.search; $.candidates[*].body; $.aliases[*].equivalence",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json | sha256=1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14 | $.id; $.evidence_class"
+      ],
+      "requested_change": "Retain these search and scope limits in completion reporting. Do not treat unvisited candidates as absent or aliases as discovered abstractions; no same-run artifact repair requested."
+    },
+    {
+      "id": "REP1-M2",
+      "from_stage": "evaluation",
+      "to_stage": "manager",
+      "kind": "source-absent-evidence-disposition",
+      "basis": "proposal",
+      "affected_ids": [
+        "3771"
+      ],
+      "problem": "Transcript supplies a future one-dollar commitment but no donation occurrence, exact allocation, national currency, or explicit causal reason for choosing that amount.",
+      "evidence": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json | sha256=1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14 | $.conversation turns 18\u201320",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/observation/semantic-store.json | sha256=3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124 | $.gaps; $.targets[0]"
+      ],
+      "requested_change": "Preserve these facts as unavailable/unknown. Any further evidence requires a separately authorized source revision; do not manufacture observations or a desired-outcome repair."
+    }
+  ]
+}

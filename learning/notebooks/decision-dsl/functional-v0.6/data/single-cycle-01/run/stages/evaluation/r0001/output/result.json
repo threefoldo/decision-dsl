@@ -1,0 +1,325 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "Fresh independent review complete; explanation gate fails. All 377 actual concept proofs are grounded, but 39 raw facts are rejected, no rule executes and no donation target is reconstructed; counterexample sufficiency remains unknown.",
+  "payload": {
+    "gate": {
+      "phase": "explanation",
+      "reviewer": "fresh-independent-single-explanation-review",
+      "checks": {
+        "intermediate_grounding": {
+          "status": "pass",
+          "reason": "Every actual retained concept fact/proof is a source-grounded literal conjunction. No rule intermediate or outcome inference occurred. Flattened proofs were traced through upstream concept evaluations; broad joins are not upgraded into topical, causal or chronological relations.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation turns 2\u201322; exact evidence character spans checked for all 51 records"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.observations; $.evidence_records; $.chronology"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/concept/synthesis.json",
+              "sha256": "08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b",
+              "locator": "$.candidates[*].body and evaluations; $.aliases[*].evaluations; 423 evaluations independently audited"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "4b8c2a4a8e6d332d89d8a3fe0fe52b42fce13de07bcc4fa80e97dd6cb9279cc0",
+              "locator": "$.cases[0].facts[0:377]; $.cases[0].proofs[0:377], all concept leaves"
+            }
+          ]
+        },
+        "executable_validity": {
+          "status": "fail",
+          "reason": "Search rejected all 39 source facts as unsupported fact kind. The sole candidate could not execute on its source-backed premises; closure contains only concept leaf facts. This is a demonstrated adapter/runtime failure, not an unsound candidate head. Engine replay is additionally unavailable because imported engine modules are not pinned.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "4b8c2a4a8e6d332d89d8a3fe0fe52b42fce13de07bcc4fa80e97dd6cb9279cc0",
+              "locator": "$.errors[0:39]; $.cases[0].blocked[0]; $.cases[0].proofs[*].kind; $.status"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search-input.json",
+              "sha256": "79648cf8fa5878f9b3218048c1b011c30d6f12ddcbd520bf3f3c6b7a829325fd",
+              "locator": "$.facts[0:39].kind"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/runtime/r0001/000-runtime.json",
+              "sha256": "e251aee74bf7c798b44d4b8837b9482434d1f2fc1911bd4220fda2ded7e4a93d",
+              "locator": "$.backend; no pinned executable engine file"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/result.json",
+              "sha256": "80160fa2f5c1978d9e208969d3fae3e61ae95225c6b162094311afeb4002564b",
+              "locator": "$.payload.unsupported[0:39]: all source observation IDs rejected for unsupported fact kind; $.payload.search_status = partial; $.payload.target_checks[0].matched_fact_ids = []"
+            }
+          ]
+        },
+        "applicability": {
+          "status": "fail",
+          "reason": "The rule has a defensible response-only meaning and the original source contains ten linked question/reply pairs, but none is executable after ingestion. Generated concepts have no selected slots and do not support the donation head. Operational applicability of the frozen explanation is not established.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation turns 2\u201319, especially question turn 18 and uncertain response turn 19"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.observations: asks_about/responds_to pairs, including 3771:O18-03 and 3771:O19-02"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "a3715ed9d413454f4e90bdc5e1046675a9fb807982431a0e66a1e1bc21d7222e",
+              "locator": "$[0].definition; response-only head and exact asker/topic join"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "4b8c2a4a8e6d332d89d8a3fe0fe52b42fce13de07bcc4fa80e97dd6cb9279cc0",
+              "locator": "$.cases[0].blocked; no rule proof or outcome"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/operators/r0001/000-operators.json",
+              "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+              "locator": "$: empty concept-slot declarations"
+            }
+          ]
+        },
+        "reconstruction": {
+          "status": "fail",
+          "reason": "Zero of one stated donation targets is reconstructed. The actual target check is unknown with empty matched/rival sets. A rule rejection blocks responses; independently, the only declared head is question_has_response and cannot derive commits_donation. Matching a target was not achieved or assumed.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation turn 20: source-stated one-dollar future commitment"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.targets[0], comparison_only=true; premise_allowed=false; $.gaps including U-reason/U-occurrence"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "4b8c2a4a8e6d332d89d8a3fe0fe52b42fce13de07bcc4fa80e97dd6cb9279cc0",
+              "locator": "$.target_checks[0]; $.cases[0].facts[*].atom.predicate"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/seeds/r0001/000-seeds.json",
+              "sha256": "9bbc01a1268899006bc10c508fe776678cf6256e805f9719872fc3cecee315d8",
+              "locator": "$.templates[0].head.predicate = question_has_response; no donation rule"
+            }
+          ]
+        },
+        "counterexamples": {
+          "status": "unknown",
+          "reason": "Natural uncertainty, future-plan and broad-join boundaries were inspected; no actual unsupported conclusion occurs. With zero executed rule instances and no independent checks, frozen executable boundary/counterexample adequacy, rival-choice discrimination and reuse remain unestablished. No counterfactual trial is claimed.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation turns 18\u201320: willingness, allocation uncertainty, future collective plan, future commitment"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/concept/synthesis.json",
+              "sha256": "08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b",
+              "locator": "$.candidates[0].evaluations[0] combines allocation question turn 18 with ivy report turn 4; literal conjunction only"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "4b8c2a4a8e6d332d89d8a3fe0fe52b42fce13de07bcc4fa80e97dd6cb9279cc0",
+              "locator": "$.cases[0].proofs: concept only; $.target_checks[0].rival_fact_ids=[]"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/scenario/r0001/000-scenario.json",
+              "sha256": "85c8ce1ff29ed23a4e653a8c029a27cdc2c2229ead6aab47f9916d9e34ab8ea3",
+              "locator": "$.case_scope: complete dialogue; no donation occurrence"
+            }
+          ]
+        }
+      }
+    },
+    "review": "review.md",
+    "audit": "audit.json",
+    "evaluation_traces": "evaluation-traces.json",
+    "proof_traces": "proof-traces.json",
+    "source_response_pairs": "source-response-pairs.json",
+    "audit_script": "review_audit.py",
+    "independence": {
+      "type": "fresh independent evaluation context",
+      "construction_participation": false,
+      "representation_judgments_accessed": false,
+      "prior_runs_accessed": false,
+      "diagnostic_controls_accessed": false,
+      "limits": "Same coordinator/platform and shared filesystem; no OS isolation, different model or independent vendor replication. Live evaluation skill/protocol read for procedure; case evidence uses pinned permitted files only."
+    },
+    "commands": [
+      {
+        "command": "python3 /home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/output/review_audit.py",
+        "exit_code": 0,
+        "result": "All permitted artifact hashes, 51 source spans, 423 evaluation values and 377 actual concept facts/proofs audited; ten source-linked response pairs identified; zero rule proofs/outcomes."
+      },
+      {
+        "command": "python3 /home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/output/validate_gate.py",
+        "exit_code": 0,
+        "result": "Full unchanged pinned cycle.gate_check and pinned handoff result validators accept structure, feedback and permitted hashed evidence; semantic gate returns false as intended. Controller not advanced."
+      }
+    ],
+    "metrics": {
+      "unique_cases": 1,
+      "stated_decisions": 1,
+      "stated_targets": 1,
+      "targets_reconstructed": 0,
+      "target_contradictions": 0,
+      "target_rivals": 0,
+      "candidate_rules": 1,
+      "canonical_executed_rule_instances": 0,
+      "proof_paths": 377,
+      "concept_facts": 377,
+      "source_observations": 39,
+      "source_observations_rejected": 39,
+      "source_supported_response_pairs": 10,
+      "executed_response_outcomes": 0,
+      "generated_compositions": 5,
+      "aliases": 6,
+      "concept_ground_sets_visited": 300,
+      "concept_ground_sets_total": 741,
+      "concept_ground_sets_unvisited": 441,
+      "rule_variants_visited": 1,
+      "rule_variants_counted": 1,
+      "case_closure_steps": 377,
+      "comparative_improvements": null,
+      "lost_explanations": null,
+      "unchanged_baseline_cases": null
+    },
+    "split_access": {
+      "propose": [
+        "3771"
+      ],
+      "validate": [],
+      "test": [],
+      "checks_supplied": false,
+      "protected_access": false,
+      "data_class": "Previously used natural development dialogue; not unseen evaluation"
+    },
+    "chronology": {
+      "willingness_turn": 18,
+      "allocation_question_turn": 18,
+      "uncertain_response_and_future_plan_turn": 19,
+      "commitment_target_turn": 20,
+      "donation_occurrence": "unknown",
+      "exact_amount_causal_reason": "unknown",
+      "causal_order_inference": "none; body temporal lists are empty"
+    },
+    "candidate_dispositions": [
+      {
+        "id": "c_55ae9d5ae08d4259bcb8",
+        "meaning": "Grounded literal conjunction within this source; broad or diagonal joins retain their explicitly weak meaning.",
+        "use_in_rule": false,
+        "reuse": "unknown",
+        "theory_admission": "not proposed"
+      },
+      {
+        "id": "c_8c32a66b7569c4c389a7",
+        "meaning": "Grounded literal conjunction within this source; broad or diagonal joins retain their explicitly weak meaning.",
+        "use_in_rule": false,
+        "reuse": "unknown",
+        "theory_admission": "not proposed"
+      },
+      {
+        "id": "c_9631dce62cc223dc1a43",
+        "meaning": "Grounded literal conjunction within this source; broad or diagonal joins retain their explicitly weak meaning.",
+        "use_in_rule": false,
+        "reuse": "unknown",
+        "theory_admission": "not proposed"
+      },
+      {
+        "id": "c_aedb804a6b202e57c4cf",
+        "meaning": "Grounded literal conjunction within this source; broad or diagonal joins retain their explicitly weak meaning.",
+        "use_in_rule": false,
+        "reuse": "unknown",
+        "theory_admission": "not proposed"
+      },
+      {
+        "id": "c_f5c77ffc053164ec0ee8",
+        "meaning": "Grounded literal conjunction within this source; broad or diagonal joins retain their explicitly weak meaning.",
+        "use_in_rule": false,
+        "reuse": "unknown",
+        "theory_admission": "not proposed"
+      },
+      {
+        "id": "r_9d3f4c9fd4026a3508e6cd9a",
+        "meaning": "Defensible question/response-existence relation; neither answer satisfaction nor donation.",
+        "executed_instances": 0,
+        "disposition": "Blocked at frozen raw-fact ingestion boundary; no theory admission"
+      }
+    ],
+    "unavailable_checks": [
+      "Pinned-engine replay: engine modules not supplied in permitted runtime snapshots",
+      "Executable response-rule boundary/counterexample trials",
+      "Independent validate/test measurements and comparative prior-run metrics",
+      "Donation-hypothesis execution: no commits_donation head declared",
+      "Human reasoning identification and exact amount-selection reason",
+      "Prediction: full retrospective dialogue, runtime prediction=false",
+      "Meaningful concept/rule case reuse or transfer"
+    ],
+    "feedback_routing_rationale": "No evidenced source misrepresentation, available computed-relation omission or unsupported rule head warrants construction repair. Earliest demonstrated defect is the frozen constructor/runtime boundary; unsupported capabilities and source-absent causes remain manager dispositions.",
+    "limitations": [
+      "Completion means the bounded review is accounted for, not that the gate passed.",
+      "Hash audit establishes identity; independent source tracing establishes only the reviewed literal semantic support.",
+      "Concept proofs are flattened leaves with no observation-DAG edges; grounding was reconstructed from permitted upstream evaluations.",
+      "One prior-development proposal case cannot establish unseen-domain reliability, prediction or human-process identity.",
+      "No candidate, frozen input, accepted theory, prior run or controller state was changed.",
+      "The initial envelope cited a readable contract as gate evidence, which the pinned gate checker disallows; corrected before receipt freezing. Judgments are unchanged, and gate evidence now cites only permitted inputs/upstream outputs."
+    ],
+    "gate_validation": "gate-validation.json",
+    "gate_validation_script": "validate_gate.py"
+  },
+  "feedback": [
+    {
+      "id": "3771:F-EXPL-INTERFACE-01",
+      "from_stage": "evaluation",
+      "to_stage": "manager",
+      "kind": "frozen-adapter-runtime-incompatibility",
+      "basis": "proposal",
+      "affected_ids": [
+        "3771",
+        "r_9d3f4c9fd4026a3508e6cd9a"
+      ],
+      "problem": "All 39 source observations have semantic kinds action/state/event/habit/statement/belief/preference that the frozen search rejects as unsupported fact kind. The constructor forwards them unchanged and accepts only the generated concept facts in this attempt. No rule proof exists. Runtime JSON names a backend but does not pin its imported search/synthesis engine modules or declare accepted raw fact kinds.",
+      "evidence": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search.json#$.errors[0:39]; $.cases[0].blocked",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search-input.json#$.facts[0:39].kind",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/contracts/005-constructors.py#construct rule branch forwards doc observations and imports relative engine",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/runtime/r0001/000-runtime.json#$.backend"
+      ],
+      "requested_change": "Preserve as unresolved manager disposition. Determine and explicitly pin the compatible constructor/runtime fact-kind boundary in a separately authorized fresh cycle, preserving semantic observation kinds and provenance. Do not rewrite these frozen candidate/source artifacts or claim response-rule execution. No automatic unchanged-stage retry is warranted."
+    },
+    {
+      "id": "3771:F-EXPL-SCOPE-02",
+      "from_stage": "evaluation",
+      "to_stage": "manager",
+      "kind": "unsupported-required-hypothesis-and-source-boundary",
+      "basis": "proposal",
+      "affected_ids": [
+        "3771",
+        "3771:T20-01",
+        "3771:U-reason",
+        "3771:U-occurrence"
+      ],
+      "problem": "The only declared template derives response existence and no declared operator creates a donation head. The target is stated in speech but no explicit causal reason for choosing one dollar or completed donation is supplied. Correcting ingestion alone would not make this bounded rule set reconstruct the donation target; independent executable counterexample/transfer checks are also unavailable.",
+      "evidence": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/seeds/r0001/000-seeds.json#$.templates[0].head",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/operators/r0001/000-operators.json#empty declarations",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json#$.conversation turns 18\u201320",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search.json#$.target_checks[0]"
+      ],
+      "requested_change": "Record target reconstruction and counterexample adequacy unresolved under the current hypothesis/evidence scope. Any future declared hypothesis-language or evidence extension needs a separately grounded fresh cycle. Do not invent the amount-selection cause, transfer occurrence, target premise or prediction capability."
+    }
+  ]
+}

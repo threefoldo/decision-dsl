@@ -1,0 +1,17 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "finished": "2026-10-04T21:28:13.901084+00:00",
+  "hashes": {
+    "audit.json": "5dcb8b3ab15dd688ae7797f04ed62a1db4048f3f06bfacaa40472f289ecbc778",
+    "evaluation-traces.json": "cc25b3578f230b4f8717573f1592714aa74b7d23ab59409978868297158642c9",
+    "gate-validation.json": "632b9e227aaa5018f55b8d9e3ac57d08186761927ccb4da33c0d05a8c070416c",
+    "proof-traces.json": "fe0cbff1a8a4a2ace8266251d76c5f51c42b07bf885c1f4a4ea96cb820190fa4",
+    "result.json": "d798f66d49ecee282225e66501091373765986756493c90cb81fba9871b1ac06",
+    "review.md": "fc4cc4133c5bd2f101acae2697f039124f32c7f98ab059bf01767ae1cd144a7b",
+    "review_audit.py": "87b2e5bcd1ed67d26d95c87b918d217330fe7e5b57146c2447a4cbd992acd452",
+    "source-response-pairs.json": "65c2cdec2e8bd56f2e2a5093b808db8e260ff5c4ed004ee5e14933e12fd71347",
+    "validate_gate.py": "09e18f674e30391e75d43b30767035d36cb28cbbbddf4fcbe94095a0eca572ed"
+  },
+  "request_sha256": "5f2391ec38ac903dff426a83151538608fec3e9ad53600ac9ac33383b5b8c2e7"
+}

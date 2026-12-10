@@ -1,0 +1,22 @@
+{
+  "mode": "full_declared_pool",
+  "full_candidate_ids": [
+    "r_070342d827e78cae2b023929",
+    "r_ca4b4a104279ae8d4ccac8c4"
+  ],
+  "explicitly_rejected_candidate_ids": [],
+  "excluded_template_ids": [],
+  "selected_template_ids": [
+    "dependency-implies-execution",
+    "dependency-status"
+  ],
+  "handled_feedback_ids": [],
+  "unresolved_feedback_ids": [],
+  "feedback_provenance": [],
+  "selection_reads_targets": false,
+  "active_candidate_ids": [
+    "r_070342d827e78cae2b023929",
+    "r_ca4b4a104279ae8d4ccac8c4"
+  ],
+  "other_candidates_excluded_by_template_selection": []
+}

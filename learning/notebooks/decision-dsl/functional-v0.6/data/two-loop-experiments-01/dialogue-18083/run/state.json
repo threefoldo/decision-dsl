@@ -1,0 +1,154 @@
+{
+  "protocol_version": "1.0",
+  "config": {
+    "mode": "reconstruction",
+    "splits": {
+      "propose": [
+        "18083"
+      ],
+      "validate": [],
+      "test": []
+    },
+    "bounds": {
+      "max_iterations": 2,
+      "max_dispatches": 12,
+      "worker_timeout_seconds": 120,
+      "synthesis": {
+        "max_body_size": 2,
+        "max_candidates": 50,
+        "max_ground_sets": 300
+      },
+      "rule_search": {
+        "max_candidates": 30,
+        "max_steps": 10000
+      }
+    },
+    "inputs": {
+      "source": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/source.json"
+      ],
+      "scenario": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/scenario.json"
+      ],
+      "vocabulary": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/vocabulary.json"
+      ],
+      "seeds": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/seeds.json"
+      ],
+      "operators": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/operators.json"
+      ],
+      "primitives": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/primitives.json"
+      ],
+      "runtime": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/runtime.json"
+      ]
+    },
+    "workers": {
+      "concept": [
+        "python3",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+        "{request}"
+      ],
+      "rule": [
+        "python3",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+        "{request}"
+      ]
+    }
+  },
+  "inputs": {
+    "source": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/source.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+        "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8"
+      }
+    ],
+    "scenario": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/scenario.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/scenario/r0001/000-scenario.json",
+        "sha256": "85c8ce1ff29ed23a4e653a8c029a27cdc2c2229ead6aab47f9916d9e34ab8ea3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/vocabulary.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/vocabulary/r0001/000-vocabulary.json",
+        "sha256": "b125f29f73da0ac3c6b33c6aab49bf4b4b4b198f0b17a27d78457e60ceaa59fa"
+      }
+    ],
+    "seeds": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/seeds.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/seeds/r0001/000-seeds.json",
+        "sha256": "9bbc01a1268899006bc10c508fe776678cf6256e805f9719872fc3cecee315d8"
+      }
+    ],
+    "operators": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/operators.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/operators/r0001/000-operators.json",
+        "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+      }
+    ],
+    "primitives": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/primitives.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/primitives/r0001/000-primitives.json",
+        "sha256": "0c95c490acc30bc70dbb66ba72a1425f212d5b50f9d772d8bd6df9230012f187"
+      }
+    ],
+    "runtime": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/runtime.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/runtime/r0001/000-runtime.json",
+        "sha256": "e251aee74bf7c798b44d4b8837b9482434d1f2fc1911bd4220fda2ded7e4a93d"
+      }
+    ]
+  },
+  "current": {
+    "observation": "stages/observation/r0002",
+    "concept": "stages/concept/r0002",
+    "rule": "stages/rule/r0001",
+    "evaluation": "stages/evaluation/r0001"
+  },
+  "history": [
+    {
+      "stage": "observation",
+      "attempt": "stages/observation/r0001",
+      "reason": "Feedback 18083:F-review-currency: Four quantity records assert USD although the original dialogue supplies only the symbol $ and no national currency. Preserve the actual unit evidence without upgrading a plausible contextual reading to certainty.",
+      "at": "2026-10-03T18:14:54.166638+00:00"
+    },
+    {
+      "stage": "concept",
+      "attempt": "stages/concept/r0001",
+      "reason": "Feedback 18083:F-review-currency: Four quantity records assert USD although the original dialogue supplies only the symbol $ and no national currency. Preserve the actual unit evidence without upgrading a plausible contextual reading to certainty.",
+      "at": "2026-10-03T18:14:54.166642+00:00"
+    }
+  ],
+  "feedback": [
+    "feedback/0001.json",
+    "feedback/0002.json",
+    "feedback/0003.json"
+  ],
+  "requests": {
+    "stages/observation/r0001": "3ff0eb17a41e10ad63ec71cee03e8aaeba7c3fda33908c20353e1f54b0e68d8f",
+    "stages/concept/r0001": "91050085018197343a7cf15379c088d9f49078ff16e7b58d8a273fbd41b3883f",
+    "stages/observation/r0002": "3a886097cb20f7c940d4b21fe612b338f2e3b47499015047bbae6d054e122d25",
+    "stages/concept/r0002": "2143dae3a27c5ca3650f6efa5139318e8f4848745963985d66e558ddd48dc175",
+    "stages/rule/r0001": "26918eee79f3aa2eb5d3ce22457a6e712d9b9e3369d921d64340a298324f3c04",
+    "stages/evaluation/r0001": "a999d819bbeecb698c60c94a947017a8beba30a92b9f534e7bfc60329ab15adf"
+  },
+  "receipts": {
+    "stages/observation/r0001": "e2fbf5ec61480e448c40f40cd1248ba3e5a3fb3bed9eb5ddef16c31f2535e2c9",
+    "stages/concept/r0001": "02c8b630882ef41108364509b3adad3f6dc6fbae9d0239d08514c431069df722",
+    "stages/observation/r0002": "06d841d89e4313891694738834e4ef99a31adafc4a152850a9d5016aea513a16",
+    "stages/concept/r0002": "a1ddfb25c33788b6380351bb83a3269e7bc5320ce31e7a2b91bb05b676f395ab",
+    "stages/rule/r0001": "802ca474dc926c9dd1b380447074b7d003985d16b71d0936377da6aa6fd796d9",
+    "stages/evaluation/r0001": "cbc90e37e575956675ddd0f2ee8aed3924b45986000d6da88cd76b8798ae7f00"
+  }
+}

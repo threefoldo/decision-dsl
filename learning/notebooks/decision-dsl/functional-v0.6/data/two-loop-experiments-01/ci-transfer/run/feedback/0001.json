@@ -1,0 +1,18 @@
+{
+  "id": "ci-transfer:F-evidence-boundary",
+  "from_stage": "observation",
+  "to_stage": "manager",
+  "kind": "source-and-vocabulary-boundary",
+  "basis": "proposal",
+  "affected_ids": [
+    "ci-transfer-positive",
+    "ci-transfer-unknown"
+  ],
+  "problem": "Run G prerequisite result and dependent-job execution are not supplied; override scope is only described in policy prose.",
+  "evidence": [
+    "ci-transfer-unknown:E-context",
+    "ci-transfer:E-policy",
+    "ci-transfer:E-summary"
+  ],
+  "requested_change": "Preserve unknown run G result and scope evaluation to per-dependency diagnostic queries. Do not transfer run F success into G or invent observed execution."
+}

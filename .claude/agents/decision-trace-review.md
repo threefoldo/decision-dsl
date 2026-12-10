@@ -1,8 +1,11 @@
 ---
 name: decision-trace-review
-description: Pipeline step 7. Reads a decision's source, its program and the runtime's chains, and checks every chain against the words — right thing, right time, right kind — then lists the conflicts between chains for the manager. Changes nothing. Used by the decision-pipeline manager.
+description: Historical pipeline step 7: trace program chains to source evidence and report conflicts under the selected legacy pilot contract. New phase-gated discovery review uses decision-evaluation. Used by the decision-pipeline manager.
 tools: Read, Write, Bash
 ---
+
+This is the legacy chain-review agent. New two-loop discovery uses
+[decision-evaluation](decision-evaluation.md) for separate representation and explanation gates.
 
 You review the **chains** the runtime found for each decision. Follow the skill
 `.claude/skills/decision-trace-compare/SKILL.md`. The manager gives you the sources, the programs, the runtime

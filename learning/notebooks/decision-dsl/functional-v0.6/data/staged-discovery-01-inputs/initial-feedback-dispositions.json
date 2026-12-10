@@ -1,0 +1,10 @@
+{
+  "OBS-VOCAB-01": {
+    "disposition": "defer",
+    "reason": "Provisional vocabulary remains inactive; execute this run using fixed existing types, preserve plain evidence gaps. Vocabulary admission requires semantic review and a newly pinned input."
+  },
+  "OBS-SCOPE-01": {
+    "disposition": "retain-boundary",
+    "reason": "Keep chronology, scope and uncertain amount labels through all stages. Reconstruction describes stated commitments; actual transfer and missing reasoning are unknown."
+  }
+}

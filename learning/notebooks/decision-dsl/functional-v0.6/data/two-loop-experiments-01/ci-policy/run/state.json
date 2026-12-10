@@ -1,0 +1,152 @@
+{
+  "protocol_version": "1.0",
+  "config": {
+    "mode": "reconstruction",
+    "splits": {
+      "propose": [
+        "ci-positive",
+        "ci-other-run",
+        "ci-other-job",
+        "ci-missing",
+        "ci-two-prerequisites"
+      ],
+      "validate": [],
+      "test": []
+    },
+    "bounds": {
+      "max_iterations": 3,
+      "max_dispatches": 20,
+      "worker_timeout_seconds": 120,
+      "synthesis": {
+        "max_body_size": 2,
+        "max_candidates": 50,
+        "max_ground_sets": 300
+      },
+      "rule_search": {
+        "max_candidates": 50,
+        "max_steps": 10000
+      }
+    },
+    "inputs": {
+      "source": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/source.json"
+      ],
+      "scenario": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/scenario.json"
+      ],
+      "vocabulary": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/vocabulary.json"
+      ],
+      "seeds": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/seeds.json"
+      ],
+      "operators": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/operators.json"
+      ],
+      "primitives": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/primitives.json"
+      ],
+      "runtime": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/runtime.json"
+      ]
+    },
+    "workers": {
+      "concept": [
+        "python3",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+        "{request}"
+      ]
+    }
+  },
+  "inputs": {
+    "source": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/source.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+        "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9"
+      }
+    ],
+    "scenario": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/scenario.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/scenario/r0001/000-scenario.json",
+        "sha256": "c84a78579688904f48475c062ede2256dc0a6bf8e02b13a40342b245a232da3d"
+      }
+    ],
+    "vocabulary": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/vocabulary.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/vocabulary/r0001/000-vocabulary.json",
+        "sha256": "98db037f9f7fd5c6c6d136df3e838521b81b40343f1f44c2b56fa5130268cdd6"
+      }
+    ],
+    "seeds": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/seeds.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/seeds/r0001/000-seeds.json",
+        "sha256": "f514ccb0da0c9b6002ae4d0c35588ad478e02183b107696fc80662ea7f40cb88"
+      }
+    ],
+    "operators": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/operators.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/operators/r0001/000-operators.json",
+        "sha256": "0c11c0f00674c38713c151bcc573f8fa0acdef3f4efd0fcbbf22a537c461bf5e"
+      }
+    ],
+    "primitives": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/primitives.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/primitives/r0001/000-primitives.json",
+        "sha256": "29a0297a3cf20f65ea4e50c8d874758c23e09d8b4afe6f66e852b0530c131841"
+      }
+    ],
+    "runtime": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/runtime.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/runtime/r0001/000-runtime.json",
+        "sha256": "e251aee74bf7c798b44d4b8837b9482434d1f2fc1911bd4220fda2ded7e4a93d"
+      }
+    ]
+  },
+  "current": {
+    "observation": "stages/observation/r0001",
+    "concept": "stages/concept/r0001",
+    "rule": "stages/rule/r0002",
+    "evaluation": "stages/evaluation/r0002"
+  },
+  "history": [
+    {
+      "stage": "rule",
+      "attempt": "stages/rule/r0001",
+      "reason": "Feedback ci:F-execution-not-warranted: Generated candidate r_ca4b4a104279ae8d4ccac8c4 concludes job_started from one linked prerequisite success. Its proofs assert job2/A and job3/E started even though no start observation is supplied; in E a second prerequisite result is absent. The policy provides necessary prerequisites, not sufficiency or observed execution.",
+      "at": "2026-10-03T18:20:15.098007+00:00"
+    },
+    {
+      "stage": "evaluation",
+      "attempt": "stages/evaluation/r0001",
+      "reason": "Feedback ci:F-execution-not-warranted: Generated candidate r_ca4b4a104279ae8d4ccac8c4 concludes job_started from one linked prerequisite success. Its proofs assert job2/A and job3/E started even though no start observation is supplied; in E a second prerequisite result is absent. The policy provides necessary prerequisites, not sufficiency or observed execution.",
+      "at": "2026-10-03T18:20:15.098012+00:00"
+    }
+  ],
+  "feedback": [
+    "feedback/0001.json",
+    "feedback/0002.json"
+  ],
+  "requests": {
+    "stages/observation/r0001": "59de2657d848e022ce52956a38bc55e777016d7a03e5228dca600a4bf11c2fda",
+    "stages/concept/r0001": "514f7c8a1736ba549d8ab92957325da070f53c52c67c31441c96ca05dfbaaf76",
+    "stages/rule/r0001": "af374c694f93c120d54683bfc0e005dd3c7264abbac0ba37ee7d2b339c113381",
+    "stages/evaluation/r0001": "19a10214d3b2f0475b95f10504386f924fb7caa7d727528eb45556dbbcfd86c4",
+    "stages/rule/r0002": "9f4fef6b104d04f8e4c798584b7c294870d83ad9aedaa2f87ee88a5d569bd356",
+    "stages/evaluation/r0002": "101f0fe09a80394f658a0d6db246c5d5a8f6089d463e3174986aa8fb0d32f0df"
+  },
+  "receipts": {
+    "stages/observation/r0001": "f886352eb05d733eff30db35f8c9ae780d239b57c4a9c70e688ed6d0b177effd",
+    "stages/concept/r0001": "cbdbc5aaf38516601372e356a62199752e216c656d0f5e1a761c7d63cee27897",
+    "stages/rule/r0001": "d1f7a13d8a687dfe6238f106ccf378600e0fe4f57789943c20f210090482027b",
+    "stages/evaluation/r0001": "ea8f0d40aae8dd998ebb8e2201de1d172bc09e0a95759c1d8847ce4602c77675",
+    "stages/rule/r0002": "2bc5288b2cd23b922fca95169f47689461948484f6122a492cfae3727e6c8661",
+    "stages/evaluation/r0002": "25f26c0017ed08a6a36307a1307daefcfc3a0c7fb57d3a945637b55ef1c309a0"
+  }
+}

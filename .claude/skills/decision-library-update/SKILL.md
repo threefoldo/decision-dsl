@@ -6,11 +6,21 @@ description: >-
   that each is
   functional (names no domain, person or situation; applies in another domain; small and composable), get Norman's
   review, release a new library version, and measure its effect on decisions already extracted. Use when asked to
-  "update the library", "add rules", "library maintenance", "fix the gaps", or after a pilot reports recurring
-  gaps. Never used inside extraction.
+  maintain or release this legacy shared library. New scoped candidate discovery uses decision-rule-stage;
+  staged theory registration does not release a shared library. Never used inside extraction.
+metadata:
+  version: "1.1"
 ---
 
 # Updating the shared rule library
+
+This skill governs explicit legacy shared-library maintenance. For new discovery use
+[decision-rule-stage](../decision-rule-stage/SKILL.md) and
+[decision-evaluation-stage](../decision-evaluation-stage/SKILL.md). The rule stage reuses only
+the semantic checklist, with its stated overrides. A case-local hypothesis need not meet the
+legacy recurrence threshold; admission requires current scoped evidence and independent checks.
+Historical in-place release and human review instructions below do not apply to run-local
+`theory.json` registration, which the two-loop controller manages without library mutation.
 
 The rules are **functional**: each states something that holds in many situations, so it is shared by every
 program. Extraction never writes rules (`decision-pipeline`). This skill is the only way rules change, and it

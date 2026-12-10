@@ -1,0 +1,7 @@
+{
+  "validation": "Pinned full cycle.gate_check executed with unchanged extracted function bodies and original pinned handoff validators.",
+  "structure_and_evidence_valid": true,
+  "semantic_gate_passed": false,
+  "controller_advanced": false,
+  "inputs_accessed": "request, own result, pinned contracts and gate-evidence snapshots only"
+}

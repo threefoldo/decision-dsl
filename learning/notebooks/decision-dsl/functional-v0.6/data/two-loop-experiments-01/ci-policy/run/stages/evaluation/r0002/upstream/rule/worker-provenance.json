@@ -1,0 +1,100 @@
+{
+  "request": {
+    "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/rule/r0002/request.json",
+    "sha256": "9f4fef6b104d04f8e4c798584b7c294870d83ad9aedaa2f87ee88a5d569bd356"
+  },
+  "worker": {
+    "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/rule_worker.py",
+    "sha256": "89edcccbd7a77a6e4a6ff155caef03d1799c4cb478917047bc42da3989a0d7aa"
+  },
+  "implementations": [
+    {
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+      "sha256": "9d9e93cc75ea9a32018c222b52eea0e78b43b7076cd5886f8312ef0bf0a51bba"
+    },
+    {
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/implementation/.claude/skills/decision-rule-stage/scripts/search.py",
+      "sha256": "50b8c9e8a40a17bed2858ff3349d51de2bdc97f744b7b1f5524f1720fb227775"
+    },
+    {
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/implementation/.claude/skills/decision-discovery-cycle/scripts/stages.py",
+      "sha256": "ff39d6783d2d3f18c47121521cf166c31bebfa923bafd9e339ddfd1ec3251629"
+    }
+  ],
+  "inputs": {
+    "scenario": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/scenario.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/scenario/r0001/000-scenario.json",
+        "sha256": "c84a78579688904f48475c062ede2256dc0a6bf8e02b13a40342b245a232da3d"
+      }
+    ],
+    "vocabulary": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/vocabulary.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/vocabulary/r0001/000-vocabulary.json",
+        "sha256": "98db037f9f7fd5c6c6d136df3e838521b81b40343f1f44c2b56fa5130268cdd6"
+      }
+    ],
+    "seeds": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/seeds.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/seeds/r0001/000-seeds.json",
+        "sha256": "f514ccb0da0c9b6002ae4d0c35588ad478e02183b107696fc80662ea7f40cb88"
+      }
+    ],
+    "operators": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/operators.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/operators/r0001/000-operators.json",
+        "sha256": "0c11c0f00674c38713c151bcc573f8fa0acdef3f4efd0fcbbf22a537c461bf5e"
+      }
+    ],
+    "primitives": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/primitives.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/primitives/r0001/000-primitives.json",
+        "sha256": "29a0297a3cf20f65ea4e50c8d874758c23e09d8b4afe6f66e852b0530c131841"
+      }
+    ],
+    "runtime": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/inputs/runtime.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/runtime/r0001/000-runtime.json",
+        "sha256": "e251aee74bf7c798b44d4b8837b9482434d1f2fc1911bd4220fda2ded7e4a93d"
+      }
+    ]
+  },
+  "upstream": {
+    "observation": {
+      "attempt": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/observation/r0001",
+      "output": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/rule/r0002/upstream/observation",
+      "hashes": {
+        "result.json": "ba857fc34d8f916f303a6f11277a09686874ef5d086cb7530f6dde1ff2f88b22",
+        "semantic-store.json": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15"
+      }
+    },
+    "concept": {
+      "attempt": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/concept/r0001",
+      "output": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/rule/r0002/upstream/concept",
+      "hashes": {
+        "candidate-registry.json": "99d95689d3b63fa9bb6d5c8fa1e583667dc526e4d1ec7599868855af9411c81b",
+        "result.json": "45748ba24255af262235d5fd012b08309ea81cd300e2ecd33a2d4f1341d9010c",
+        "synthesis-input.json": "b8a5f67631025cd195e92ab54cf81902750ba4f3e78f16d1de7ec6b897989d4c",
+        "synthesis.json": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8"
+      }
+    }
+  },
+  "selection_policy": "Only explicit proposal unsupported-inference candidate rejections remove originating declared templates.",
+  "semantic_evaluation_performed": false,
+  "previous_frozen_registry": {
+    "attempt": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/rule/r0001",
+    "request_sha256": "af374c694f93c120d54683bfc0e005dd3c7264abbac0ba37ee7d2b339c113381",
+    "registry_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/rule/r0001/output/candidate-registry.json",
+    "registry_sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+    "execution_input_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/rule/r0001/output/search-input-all.json",
+    "execution_input_sha256": "5b76c0112f1f4072fe389e3d2aa2d1f320d00bfb8c76daff5fb14d618971ea98",
+    "receipt_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/rule/r0001/receipt.json",
+    "receipt_sha256": "d1f7a13d8a687dfe6238f106ccf378600e0fe4f57789943c20f210090482027b"
+  }
+}

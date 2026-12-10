@@ -1,0 +1,1967 @@
+{
+  "schema": {
+    "predicates": {
+      "asks_about": {
+        "arguments": [
+          "Person",
+          "Topic"
+        ]
+      },
+      "responds_to": {
+        "arguments": [
+          "Person",
+          "Person",
+          "Topic"
+        ]
+      },
+      "asserted_report": {
+        "arguments": [
+          "Person",
+          "Claim"
+        ]
+      },
+      "expresses_uncertainty": {
+        "arguments": [
+          "Person",
+          "Topic"
+        ]
+      },
+      "states_willingness": {
+        "arguments": [
+          "Person",
+          "Donation"
+        ]
+      },
+      "reports_plan": {
+        "arguments": [
+          "Person",
+          "Donation"
+        ]
+      },
+      "question_has_response": {
+        "arguments": [
+          "Person",
+          "Topic"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0,
+          1
+        ]
+      },
+      "commits_donation": {
+        "arguments": [
+          "Person",
+          "Donation"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0
+        ]
+      }
+    }
+  },
+  "cases": [
+    "18083"
+  ],
+  "observations": [
+    {
+      "id": "18083:O02-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "18083:C02"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E02"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 2,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "18083:C02",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O03-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "18083:C03"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E03"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 3,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C03",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O04-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "18083:C04"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E04"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 4,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "18083:C04",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O05-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "18083:C05"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E05"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 5,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C05",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O06-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q06:persuader-turking-income"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E06"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 6,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "18083:C06",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O07-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "18083:C07"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E07"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 7,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C07",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "quantity": {
+        "source": "around $1500 per month",
+        "approximate": true,
+        "nominal_value": 1500,
+        "unit": "$",
+        "period": "month",
+        "national_currency": null
+      }
+    },
+    {
+      "id": "18083:O07-02",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q06:persuader-turking-income"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E06",
+        "18083:E07"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 7,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C07",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "response_link": {
+        "question_evidence": "18083:E06",
+        "response_evidence": "18083:E07",
+        "answer_satisfaction": "not established"
+      }
+    },
+    {
+      "id": "18083:O08-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "18083:C08"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E08"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 8,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "18083:C08",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O08-02",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q08:persuader-scripts"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E08"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 8,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "18083:C08",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O09-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q09:persuadee-turking-income"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E09"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 9,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C09",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O10-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "18083:C10"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E10"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 10,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "18083:C10",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "reported_event_time": "the other day; date unknown"
+    },
+    {
+      "id": "18083:O10-02",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "expresses_uncertainty",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q09:persuadee-turking-income"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E10"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 10,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "18083:C10",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O10-03",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q09:persuadee-turking-income"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E09",
+        "18083:E10"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 10,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "18083:C10",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "response_link": {
+        "question_evidence": "18083:E09",
+        "response_evidence": "18083:E10",
+        "answer_satisfaction": "not established"
+      }
+    },
+    {
+      "id": "18083:O11-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "18083:C11"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E11"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 11,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C11",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "content_modality": "forecast"
+    },
+    {
+      "id": "18083:O12-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q12:task-donation-description"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E12"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 12,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "18083:C12",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O13-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "18083:C13"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E13"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 13,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C13",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O13-02",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q12:task-donation-description"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E12",
+        "18083:E13"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 13,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C13",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "response_link": {
+        "question_evidence": "18083:E12",
+        "response_evidence": "18083:E13",
+        "answer_satisfaction": "not established"
+      }
+    },
+    {
+      "id": "18083:O14-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "18083:C14"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E14"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 14,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "18083:C14",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "quantity": {
+        "source": "$0-2",
+        "kind": "range",
+        "lower": 0,
+        "upper": 2,
+        "unit": "$",
+        "inclusivity": "not further specified",
+        "national_currency": null
+      }
+    },
+    {
+      "id": "18083:O15-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "18083:C15"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E15"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 15,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C15",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O16-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q16:peer-donation-intention"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E16"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 16,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "18083:C16",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O16-02",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "expresses_uncertainty",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q16:foundation-transfer"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E16"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 16,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "18083:C16",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O17-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "states_willingness",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Donation",
+            "value": "unspecified small amount"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E17"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 17,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C17",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "reason_link": {
+        "relation": "stated-reasons-for-own-wish",
+        "words": "because that is very small amount and I am happy that I can help them at least this way",
+        "evidence_ids": [
+          "18083:E17"
+        ]
+      }
+    },
+    {
+      "id": "18083:O17-02",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "18083:C17"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E17"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 17,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C17",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "18083:O17-03",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q16:peer-donation-intention"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E16",
+        "18083:E17"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 17,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C17",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "response_link": {
+        "question_evidence": "18083:E16",
+        "response_evidence": "18083:E17",
+        "answer_satisfaction": "not established"
+      }
+    },
+    {
+      "id": "18083:O18-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "states_willingness",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Donation",
+            "value": "$1"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E18"
+      ],
+      "value": true,
+      "modality": "conditional",
+      "uncertainty": "certain",
+      "utterance_time": 18,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "18083:C18",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "quantity": {
+        "source": "$1",
+        "value": 1,
+        "unit": "$",
+        "national_currency": null
+      }
+    },
+    {
+      "id": "18083:O19-01",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "reports_plan",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Donation",
+            "value": "around $1 to $2"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E19"
+      ],
+      "value": true,
+      "modality": "conditional",
+      "uncertainty": "certain",
+      "utterance_time": 19,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C19",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "quantity": {
+        "source": "around $1 to $2",
+        "kind": "approximate range",
+        "lower": 1,
+        "upper": 2,
+        "unit": "$",
+        "exact_endpoints": false,
+        "national_currency": null
+      }
+    },
+    {
+      "id": "18083:O19-02",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "18083:C19"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E19"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 19,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "18083:C19",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    }
+  ],
+  "evidence_records": [
+    {
+      "id": "18083:E01",
+      "words": "Hello, How are you doing?",
+      "speaker": "persuader",
+      "utterance_time": 1,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 1",
+      "source_field": "conversation",
+      "span": {
+        "start": 13,
+        "end": 38
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E02",
+      "words": "I'm doing okay, how are you?",
+      "speaker": "persuadee",
+      "utterance_time": 2,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 2",
+      "source_field": "conversation",
+      "span": {
+        "start": 52,
+        "end": 80
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E03",
+      "words": "I am doing good. How is your day so far/",
+      "speaker": "persuader",
+      "utterance_time": 3,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 3",
+      "source_field": "conversation",
+      "span": {
+        "start": 94,
+        "end": 134
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E04",
+      "words": "It's going alright. I had class this afternoon and just turking the rest of the day.",
+      "speaker": "persuadee",
+      "utterance_time": 4,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 4",
+      "source_field": "conversation",
+      "span": {
+        "start": 148,
+        "end": 232
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E05",
+      "words": "Okay, all I need to do is turking whole day",
+      "speaker": "persuader",
+      "utterance_time": 5,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 5",
+      "source_field": "conversation",
+      "span": {
+        "start": 246,
+        "end": 289
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E06",
+      "words": "How much money do you make turking?",
+      "speaker": "persuadee",
+      "utterance_time": 6,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 6",
+      "source_field": "conversation",
+      "span": {
+        "start": 303,
+        "end": 338
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E07",
+      "words": "around $1500 per month",
+      "speaker": "persuader",
+      "utterance_time": 7,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 7",
+      "source_field": "conversation",
+      "span": {
+        "start": 352,
+        "end": 374
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E08",
+      "words": "Dang thats a good amount! What scripts are you running?",
+      "speaker": "persuadee",
+      "utterance_time": 8,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 8",
+      "source_field": "conversation",
+      "span": {
+        "start": 388,
+        "end": 443
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E09",
+      "words": "And What about you how much do you earn turking.",
+      "speaker": "persuader",
+      "utterance_time": 9,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 9",
+      "source_field": "conversation",
+      "span": {
+        "start": 457,
+        "end": 505
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E10",
+      "words": "I just started the other day so I'm not sure yet. Running TO, Hourly, and HIT Scraper",
+      "speaker": "persuadee",
+      "utterance_time": 10,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 10",
+      "source_field": "conversation",
+      "span": {
+        "start": 520,
+        "end": 605
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E11",
+      "words": "That's good to hear, I am sure you are going to earn a good amount",
+      "speaker": "persuader",
+      "utterance_time": 11,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 11",
+      "source_field": "conversation",
+      "span": {
+        "start": 620,
+        "end": 686
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E12",
+      "words": "Thanks lol, I'm trying. Does your task say something about donations?",
+      "speaker": "persuadee",
+      "utterance_time": 12,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 12",
+      "source_field": "conversation",
+      "span": {
+        "start": 701,
+        "end": 770
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E13",
+      "words": "Yes, I can see something which relates to save the children donation.",
+      "speaker": "persuader",
+      "utterance_time": 13,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 13",
+      "source_field": "conversation",
+      "span": {
+        "start": 785,
+        "end": 854
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E14",
+      "words": "Mine just says that I can choose any amount from $0-2",
+      "speaker": "persuadee",
+      "utterance_time": 14,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 14",
+      "source_field": "conversation",
+      "span": {
+        "start": 869,
+        "end": 922
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E15",
+      "words": "It says here that I can donate the extra gain which I earn I can donate it to the children",
+      "speaker": "persuader",
+      "utterance_time": 15,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 15",
+      "source_field": "conversation",
+      "span": {
+        "start": 937,
+        "end": 1027
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E16",
+      "words": "What are you thinking about donating? I don't know if it would actually go to a foundation",
+      "speaker": "persuadee",
+      "utterance_time": 16,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 16",
+      "source_field": "conversation",
+      "span": {
+        "start": 1042,
+        "end": 1132
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E17",
+      "words": "I wish to donate because that is very small amount and I am happy that I can help them at least this way",
+      "speaker": "persuader",
+      "utterance_time": 17,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 17",
+      "source_field": "conversation",
+      "span": {
+        "start": 1147,
+        "end": 1251
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E18",
+      "words": "I'd be willing to donate $1",
+      "speaker": "persuadee",
+      "utterance_time": 18,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 18",
+      "source_field": "conversation",
+      "span": {
+        "start": 1266,
+        "end": 1293
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E19",
+      "words": "That's great<,I would also donate around $1 to $2",
+      "speaker": "persuader",
+      "utterance_time": 19,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 19",
+      "source_field": "conversation",
+      "span": {
+        "start": 1308,
+        "end": 1357
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "18083:E20",
+      "words": "Okay, lets each donate $1",
+      "speaker": "persuadee",
+      "utterance_time": 20,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+      "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "source_version": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+      "locator": "conversation turn 20",
+      "source_field": "conversation",
+      "span": {
+        "start": 1372,
+        "end": 1397
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    }
+  ],
+  "targets": [
+    {
+      "id": "18083:T20",
+      "case_id": "18083",
+      "atom": {
+        "predicate": "commits_donation",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Donation",
+            "value": "$1"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E20"
+      ],
+      "claim_id": "18083:C20",
+      "kind": "source-stated-choice",
+      "role": "target-only",
+      "utterance_time": 20,
+      "qualifications": {
+        "collective_proposal": true,
+        "peer_acceptance": "not supplied",
+        "execution": "not observed"
+      }
+    }
+  ],
+  "claim_records": [
+    {
+      "id": "18083:C01",
+      "case_id": "18083",
+      "content": "Greeting and social question.",
+      "source_words": "Hello, How are you doing?",
+      "speaker": "persuader",
+      "utterance_time": 1,
+      "evidence_ids": [
+        "18083:E01"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C02",
+      "case_id": "18083",
+      "content": "Persuadee says doing okay; a present social report, not a stable trait.",
+      "source_words": "I'm doing okay, how are you?",
+      "speaker": "persuadee",
+      "utterance_time": 2,
+      "evidence_ids": [
+        "18083:E02"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C03",
+      "case_id": "18083",
+      "content": "Persuader says doing good and asks about day.",
+      "source_words": "I am doing good. How is your day so far/",
+      "speaker": "persuader",
+      "utterance_time": 3,
+      "evidence_ids": [
+        "18083:E03"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C04",
+      "case_id": "18083",
+      "content": "Persuadee reports an alright day, class this afternoon, and turking the rest of the day; calendar date unknown.",
+      "source_words": "It's going alright. I had class this afternoon and just turking the rest of the day.",
+      "speaker": "persuadee",
+      "utterance_time": 4,
+      "evidence_ids": [
+        "18083:E04"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C05",
+      "case_id": "18083",
+      "content": "Persuader says all they need to do is turking the whole day.",
+      "source_words": "Okay, all I need to do is turking whole day",
+      "speaker": "persuader",
+      "utterance_time": 5,
+      "evidence_ids": [
+        "18083:E05"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C06",
+      "case_id": "18083",
+      "content": "Question about persuader earnings from turking.",
+      "source_words": "How much money do you make turking?",
+      "speaker": "persuadee",
+      "utterance_time": 6,
+      "evidence_ids": [
+        "18083:E06"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C07",
+      "case_id": "18083",
+      "content": "Persuader reports around $1500 per month; approximate attributed income, not verified earnings.",
+      "source_words": "around $1500 per month",
+      "speaker": "persuader",
+      "utterance_time": 7,
+      "evidence_ids": [
+        "18083:E07"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C08",
+      "case_id": "18083",
+      "content": "Persuadee calls that a good amount and asks what scripts persuader runs.",
+      "source_words": "Dang thats a good amount! What scripts are you running?",
+      "speaker": "persuadee",
+      "utterance_time": 8,
+      "evidence_ids": [
+        "18083:E08"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C09",
+      "case_id": "18083",
+      "content": "Persuader asks about persuadee earnings instead of supplying their script names.",
+      "source_words": "And What about you how much do you earn turking.",
+      "speaker": "persuader",
+      "utterance_time": 9,
+      "evidence_ids": [
+        "18083:E09"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C10",
+      "case_id": "18083",
+      "content": "Persuadee recently started, is unsure of their earnings, and reports running TO, Hourly, and HIT Scraper. These are persuadee scripts, not an answer about persuader scripts.",
+      "source_words": "I just started the other day so I'm not sure yet. Running TO, Hourly, and HIT Scraper",
+      "speaker": "persuadee",
+      "utterance_time": 10,
+      "evidence_ids": [
+        "18083:E10"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C11",
+      "case_id": "18083",
+      "content": "Persuader encourages/predicts good future earnings; not observed income.",
+      "source_words": "That's good to hear, I am sure you are going to earn a good amount",
+      "speaker": "persuader",
+      "utterance_time": 11,
+      "evidence_ids": [
+        "18083:E11"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C12",
+      "case_id": "18083",
+      "content": "Persuadee asks whether persuader task says something about donations.",
+      "source_words": "Thanks lol, I'm trying. Does your task say something about donations?",
+      "speaker": "persuadee",
+      "utterance_time": 12,
+      "evidence_ids": [
+        "18083:E12"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C13",
+      "case_id": "18083",
+      "content": "Persuader reports seeing something relating to Save the Children donation in task text.",
+      "source_words": "Yes, I can see something which relates to save the children donation.",
+      "speaker": "persuader",
+      "utterance_time": 13,
+      "evidence_ids": [
+        "18083:E13"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C14",
+      "case_id": "18083",
+      "content": "Persuadee reports task permits any amount from $0-2; this is a range, not a chosen endpoint.",
+      "source_words": "Mine just says that I can choose any amount from $0-2",
+      "speaker": "persuadee",
+      "utterance_time": 14,
+      "evidence_ids": [
+        "18083:E14"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C15",
+      "case_id": "18083",
+      "content": "Persuader reports task says extra gain earned may be donated to children; actual payment/transfer is unverified.",
+      "source_words": "It says here that I can donate the extra gain which I earn I can donate it to the children",
+      "speaker": "persuader",
+      "utterance_time": 15,
+      "evidence_ids": [
+        "18083:E15"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C16",
+      "case_id": "18083",
+      "content": "Persuadee asks peer donation intention and expresses doubt that the donation would actually go to a foundation. No later explicit resolution is supplied.",
+      "source_words": "What are you thinking about donating? I don't know if it would actually go to a foundation",
+      "speaker": "persuadee",
+      "utterance_time": 16,
+      "evidence_ids": [
+        "18083:E16"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C17",
+      "case_id": "18083",
+      "content": "Persuader wishes to donate, calls the amount very small, and reports happiness at helping. These are their appraisal and reason, not persuadee preference.",
+      "source_words": "I wish to donate because that is very small amount and I am happy that I can help them at least this way",
+      "speaker": "persuader",
+      "utterance_time": 17,
+      "evidence_ids": [
+        "18083:E17"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C18",
+      "case_id": "18083",
+      "content": "Persuadee would be willing to donate $1; conditional willingness preceding the final declaration.",
+      "source_words": "I'd be willing to donate $1",
+      "speaker": "persuadee",
+      "utterance_time": 18,
+      "evidence_ids": [
+        "18083:E18"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C19",
+      "case_id": "18083",
+      "content": "Persuader approves and conditionally would donate around $1 to $2; approximate range preserved, neither endpoint is a definite commitment.",
+      "source_words": "That's great<,I would also donate around $1 to $2",
+      "speaker": "persuader",
+      "utterance_time": 19,
+      "evidence_ids": [
+        "18083:E19"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "18083:C20",
+      "case_id": "18083",
+      "content": "Persuadee proposes/declares \"lets each donate $1\". Persuadee own $1 choice is target; collective wording does not establish peer acceptance or donation execution.",
+      "source_words": "Okay, lets each donate $1",
+      "speaker": "persuadee",
+      "utterance_time": 20,
+      "evidence_ids": [
+        "18083:E20"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "target-only"
+    }
+  ],
+  "coverage": [
+    {
+      "evidence_id": "18083:E01",
+      "turn": 1,
+      "disposition": "set-aside",
+      "observation_ids": [],
+      "claim_ids": [
+        "18083:C01"
+      ],
+      "target_ids": [],
+      "reason": "Greeting/social opening; retained source evidence but not a decision premise."
+    },
+    {
+      "evidence_id": "18083:E02",
+      "turn": 2,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O02-01"
+      ],
+      "claim_ids": [
+        "18083:C02"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E03",
+      "turn": 3,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O03-01"
+      ],
+      "claim_ids": [
+        "18083:C03"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E04",
+      "turn": 4,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O04-01"
+      ],
+      "claim_ids": [
+        "18083:C04"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E05",
+      "turn": 5,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O05-01"
+      ],
+      "claim_ids": [
+        "18083:C05"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E06",
+      "turn": 6,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O06-01"
+      ],
+      "claim_ids": [
+        "18083:C06"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E07",
+      "turn": 7,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O07-01",
+        "18083:O07-02"
+      ],
+      "claim_ids": [
+        "18083:C07"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E08",
+      "turn": 8,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O08-01",
+        "18083:O08-02"
+      ],
+      "claim_ids": [
+        "18083:C08"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E09",
+      "turn": 9,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O09-01"
+      ],
+      "claim_ids": [
+        "18083:C09"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E10",
+      "turn": 10,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O10-01",
+        "18083:O10-02",
+        "18083:O10-03"
+      ],
+      "claim_ids": [
+        "18083:C10"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E11",
+      "turn": 11,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O11-01"
+      ],
+      "claim_ids": [
+        "18083:C11"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E12",
+      "turn": 12,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O12-01"
+      ],
+      "claim_ids": [
+        "18083:C12"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E13",
+      "turn": 13,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O13-01",
+        "18083:O13-02"
+      ],
+      "claim_ids": [
+        "18083:C13"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E14",
+      "turn": 14,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O14-01"
+      ],
+      "claim_ids": [
+        "18083:C14"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E15",
+      "turn": 15,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O15-01"
+      ],
+      "claim_ids": [
+        "18083:C15"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E16",
+      "turn": 16,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O16-01",
+        "18083:O16-02"
+      ],
+      "claim_ids": [
+        "18083:C16"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E17",
+      "turn": 17,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O17-01",
+        "18083:O17-02",
+        "18083:O17-03"
+      ],
+      "claim_ids": [
+        "18083:C17"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E18",
+      "turn": 18,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O18-01"
+      ],
+      "claim_ids": [
+        "18083:C18"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E19",
+      "turn": 19,
+      "disposition": "represented",
+      "observation_ids": [
+        "18083:O19-01",
+        "18083:O19-02"
+      ],
+      "claim_ids": [
+        "18083:C19"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "18083:E20",
+      "turn": 20,
+      "disposition": "target-only",
+      "observation_ids": [],
+      "claim_ids": [
+        "18083:C20"
+      ],
+      "target_ids": [
+        "18083:T20"
+      ],
+      "reason": null
+    }
+  ],
+  "gaps": [
+    {
+      "id": "18083:G-reason",
+      "evidence_ids": [
+        "18083:E16",
+        "18083:E18",
+        "18083:E20"
+      ],
+      "problem": "No explicit resolution of foundation-transfer doubt or reason for final $1 selection is supplied. Final declaration must not create either premise."
+    },
+    {
+      "id": "18083:G-quantification",
+      "evidence_ids": [
+        "18083:E07",
+        "18083:E14",
+        "18083:E19"
+      ],
+      "problem": "Approximate income, allowed range and hypothetical peer range are preserved as qualified reports/labels. Fixed vocabulary has no numeric range reasoning."
+    },
+    {
+      "id": "18083:G-script-answer",
+      "evidence_ids": [
+        "18083:E08",
+        "18083:E10"
+      ],
+      "problem": "Question asks about persuader scripts; persuadee later names their own scripts. No persuader script answer is supplied."
+    },
+    {
+      "id": "18083:G-execution",
+      "evidence_ids": [
+        "18083:E20"
+      ],
+      "problem": "Collective declaration is not evidence of peer acceptance, a completed payment or an executed donation."
+    },
+    {
+      "id": "18083:G-national-currency",
+      "evidence_ids": [
+        "18083:E07",
+        "18083:E14",
+        "18083:E18",
+        "18083:E19"
+      ],
+      "problem": "The supplied source uses $, but does not identify a national currency. Unit records retain the source symbol and national currency unknown; no certain USD normalization is warranted."
+    }
+  ],
+  "vocabulary_proposals": [
+    {
+      "id": "18083:VP-qualified-quantity",
+      "name": "qualified-quantity-report",
+      "arity": 3,
+      "kind": "statement",
+      "argument_types": [
+        "Person",
+        "Claim",
+        "Quantity"
+      ],
+      "meaning": "Attributed quantitative report retaining interval, approximation, units, period, and statement scope; no endpoint substitution.",
+      "evidence_ids": [
+        "18083:E07",
+        "18083:E14",
+        "18083:E19"
+      ],
+      "overlap_with_existing": [
+        "asserted_report",
+        "reports_plan"
+      ],
+      "status": "provisional",
+      "reason": "Full quantities are retained in claim records, but fixed vocabulary has no structured quantity/range computation."
+    }
+  ],
+  "interpretation_contract": {
+    "asserted_report": "Source report occurrence is supported; external truth is not independently verified.",
+    "conditional_actions": "Hypothetical/probable willingness and plans remain qualified, never certain commitments.",
+    "targets": "Final declaration and its claim record stay separate from all executable observations.",
+    "utterance_time": "Actual numbered turns; reported relative event dates stay separately qualified."
+  },
+  "revision_log": [
+    {
+      "kind": "supported-observation-correction",
+      "parent_attempt": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/observation/r0001",
+      "feedback_id": "18083:F-review-currency",
+      "changes": [
+        {
+          "record_id": "18083:O07-01",
+          "feedback_id": "18083:F-review-currency",
+          "evidence_ids": [
+            "18083:E07"
+          ],
+          "changed_fields": {
+            "quantity.unit": {
+              "before": "USD",
+              "after": "$"
+            },
+            "quantity.national_currency": {
+              "before": "absent",
+              "after": null
+            }
+          },
+          "reason": "Original utterance supplies the $ symbol without naming a national currency. Source amounts, approximation, intervals, speaker and modality are preserved."
+        },
+        {
+          "record_id": "18083:O14-01",
+          "feedback_id": "18083:F-review-currency",
+          "evidence_ids": [
+            "18083:E14"
+          ],
+          "changed_fields": {
+            "quantity.unit": {
+              "before": "USD",
+              "after": "$"
+            },
+            "quantity.national_currency": {
+              "before": "absent",
+              "after": null
+            }
+          },
+          "reason": "Original utterance supplies the $ symbol without naming a national currency. Source amounts, approximation, intervals, speaker and modality are preserved."
+        },
+        {
+          "record_id": "18083:O18-01",
+          "feedback_id": "18083:F-review-currency",
+          "evidence_ids": [
+            "18083:E18"
+          ],
+          "changed_fields": {
+            "quantity.unit": {
+              "before": "USD",
+              "after": "$"
+            },
+            "quantity.national_currency": {
+              "before": "absent",
+              "after": null
+            }
+          },
+          "reason": "Original utterance supplies the $ symbol without naming a national currency. Source amounts, approximation, intervals, speaker and modality are preserved."
+        },
+        {
+          "record_id": "18083:O19-01",
+          "feedback_id": "18083:F-review-currency",
+          "evidence_ids": [
+            "18083:E19"
+          ],
+          "changed_fields": {
+            "quantity.unit": {
+              "before": "USD",
+              "after": "$"
+            },
+            "quantity.national_currency": {
+              "before": "absent",
+              "after": null
+            }
+          },
+          "reason": "Original utterance supplies the $ symbol without naming a national currency. Source amounts, approximation, intervals, speaker and modality are preserved."
+        }
+      ]
+    }
+  ]
+}

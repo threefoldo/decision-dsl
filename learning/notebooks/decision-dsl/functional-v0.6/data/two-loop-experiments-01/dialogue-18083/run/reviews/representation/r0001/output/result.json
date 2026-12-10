@@ -1,0 +1,253 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "Bounded representation review completed; unsupported USD normalization requires observation repair before rules.",
+  "payload": {
+    "gate": {
+      "phase": "representation",
+      "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+      "checks": {
+        "source_fidelity": {
+          "status": "fail",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+              "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+              "locator": "conversation turns 7, 14, 16-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "c03cdc5cf6a4c523015ad63d944fe365965ce141727e6dc0f247009e387b8c03",
+              "locator": "observations, claim_records, evidence_records, coverage, gaps and targets"
+            }
+          ],
+          "reason": "Source uses dollar signs but never identifies a national currency. O07-01, O14-01, O18-01 and O19-01 nevertheless normalize quantity.unit to USD. This is an unsupported extra semantic assertion. Remaining attributions, exact source spans, ranges and target separation are adequate."
+        },
+        "semantic_coverage": {
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+              "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+              "locator": "conversation turns 7, 14, 16-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "c03cdc5cf6a4c523015ad63d944fe365965ce141727e6dc0f247009e387b8c03",
+              "locator": "observations, claim_records, evidence_records, coverage, gaps and targets"
+            }
+          ],
+          "reason": "All 20 turns have explicit dispositions and full claim records. Decision-relevant recipient, amounts, reasons, response links and final declaration remain available; missing distinctions are explicit gaps rather than silently supplied."
+        },
+        "concept_meaning": {
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+              "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+              "locator": "conversation turns 7, 14, 16-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "c03cdc5cf6a4c523015ad63d944fe365965ce141727e6dc0f247009e387b8c03",
+              "locator": "observations, claim_records, evidence_records, coverage, gaps and targets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "0da4d82e54dccd372f2edfc6a03d8638f645ff5551d0e9b621be0ebe75d49ed7",
+              "locator": "all aliases/candidates executable bodies and evaluations; search.stop_reason and unvisited_ground_sets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0001/upstream/concept/candidate-registry.json",
+              "sha256": "6bb4820e9f2512fd08567d83f7f77b52dd43c39bff81fc135288a014900b739e",
+              "locator": "all generated candidate definitions; no outcome predicates in concept bodies"
+            }
+          ],
+          "reason": "All generated bodies are typed Boolean conjunctions, not inferred causal reasons or satisfaction. Independent direct matching of every alias/candidate evaluation against frozen observations agrees with recorded values. The linked question/response composition preserves asker and topic. Broad actor-only conjunctions mean co-presence only and need separate explanation review before supporting a stronger head."
+        },
+        "uncertainty": {
+          "status": "fail",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+              "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+              "locator": "conversation turns 7, 14, 16-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "c03cdc5cf6a4c523015ad63d944fe365965ce141727e6dc0f247009e387b8c03",
+              "locator": "observations, claim_records, evidence_records, coverage, gaps and targets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "0da4d82e54dccd372f2edfc6a03d8638f645ff5551d0e9b621be0ebe75d49ed7",
+              "locator": "all aliases/candidates executable bodies and evaluations; search.stop_reason and unvisited_ground_sets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0001/upstream/concept/candidate-registry.json",
+              "sha256": "6bb4820e9f2512fd08567d83f7f77b52dd43c39bff81fc135288a014900b739e",
+              "locator": "all generated candidate definitions; no outcome predicates in concept bodies"
+            }
+          ],
+          "reason": "Approximation, intervals, conditional willingness, unresolved foundation transfer and lack of execution are retained. However unspecified dollar currency is silently resolved as USD in four quantity records; that uncertainty must remain explicit."
+        }
+      }
+    },
+    "provenance": {
+      "independence": "Independent of extraction/construction of these cases; reviewer previously authored harness tests and is not external-human validation.",
+      "inputs_accessed": "Pinned request contracts, original source and permitted observation/concept artifacts only; no preregistration, hypotheses, fixture judgments, manager expected verdicts or protected checks.",
+      "method": "Full dialogue and claim/observation reading plus independent direct body/evaluation and exact-span/hash audit. No LLM semantic worker was replayed; no network or model backend invoked."
+    },
+    "metrics": {
+      "unique_cases_reviewed": 1,
+      "source_turns_reviewed": 20,
+      "typed_observations": 27,
+      "aliases": 6,
+      "composed_candidates": 23,
+      "evaluation_value_counts": {
+        "unknown": 58,
+        "true": 286
+      },
+      "exact_span_mismatches": 0,
+      "independent_boolean_evaluation_mismatches": 0
+    },
+    "bounds": {
+      "material_rows": 27,
+      "ground_sets_visited": 300,
+      "ground_sets_total": 351,
+      "unvisited_ground_sets": 51,
+      "unvisited_variants": 0,
+      "stop_reason": "max_ground_sets",
+      "alias_count": 6,
+      "composition_count": 23
+    },
+    "candidate_dispositions": [
+      {
+        "id": "c_12d700b921023bf2b865",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_1c323ce70cc68a8bb9bf",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_1ceeef87b111d2b289ed",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_21846f51f049e72fbec4",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_24ba7dca3cf3549d0253",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_3d9bed277acef4731f1d",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_4e0bb1639818cb675e47",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_529dd925f69f8faa5f75",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_55ae9d5ae08d4259bcb8",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_5edb493fbd5f441978c4",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_6e053366746bf687085c",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_8c32a66b7569c4c389a7",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_9337f742499f8ca631c0",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_9631dce62cc223dc1a43",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_96677658074c2a46a800",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_aedb804a6b202e57c4cf",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_b31312b59d031c45452d",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_cc82d3121c961800ed22",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_d4a174d42e3533fbbe4b",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_dbd732bd6b821266484e",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_f17240508c9e37b343e0",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_f5c77ffc053164ec0ee8",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_fe049421bdbaa03c8c60",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      }
+    ],
+    "limits": [
+      "Concept search stopped at 300 of 351 ground sets, leaving 51 unvisited. Passing bounded review does not claim exhaustive abstraction.",
+      "No rules or protected check artifacts are available in this phase.",
+      "No source independently proves actual donation execution or the persuadee hidden reasoning.",
+      "Full claims and gaps are preserved in semantic sidecars; fixed executable vocabulary cannot compute quantity ranges, recipient identity or qualification-specific donation commitments."
+    ],
+    "artifacts": [
+      "audit.json"
+    ]
+  },
+  "feedback": [
+    {
+      "id": "18083:F-review-currency",
+      "from_stage": "evaluation",
+      "to_stage": "observation",
+      "kind": "unsupported-unit-normalization",
+      "basis": "proposal",
+      "affected_ids": [
+        "18083",
+        "18083:O07-01",
+        "18083:O14-01",
+        "18083:O18-01",
+        "18083:O19-01"
+      ],
+      "problem": "Four quantity records assert USD although the original dialogue supplies only the symbol $ and no national currency. Preserve the actual unit evidence without upgrading a plausible contextual reading to certainty.",
+      "evidence": [
+        "18083:E07",
+        "18083:E14",
+        "18083:E18",
+        "18083:E19",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0001/upstream/observation/semantic-store.json#observations.quantity.unit"
+      ],
+      "requested_change": "Retain source currency symbol $ with national currency unknown, or record USD only as an explicitly uncertain interpretation; revise corresponding quantity records consistently. Keep amounts, approximation, intervals, speakers and conditional modalities unchanged."
+    }
+  ]
+}

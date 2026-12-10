@@ -1,0 +1,121 @@
+{
+  "stage": "observation",
+  "status": "complete",
+  "summary": "All 20 turns accounted for; 27 typed attributed observations, one separate final declaration target and explicit source/vocabulary gaps.",
+  "payload": {
+    "semantic_store": "semantic-store.json",
+    "snapshots": {
+      "source": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/inputs/source.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+          "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5"
+        }
+      ],
+      "scenario": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/inputs/scenario.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/scenario/r0001/000-scenario.json",
+          "sha256": "85c8ce1ff29ed23a4e653a8c029a27cdc2c2229ead6aab47f9916d9e34ab8ea3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/inputs/vocabulary.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/vocabulary/r0001/000-vocabulary.json",
+          "sha256": "b125f29f73da0ac3c6b33c6aab49bf4b4b4b198f0b17a27d78457e60ceaa59fa"
+        }
+      ]
+    },
+    "gaps": [
+      {
+        "id": "10077:G-recipient",
+        "evidence_ids": [
+          "10077:E04",
+          "10077:E05",
+          "10077:E10",
+          "10077:E18",
+          "10077:E20"
+        ],
+        "problem": "Initial response names only children; later \"this charity\" follows Shriners discussion. No uniquely resolved organization is supplied."
+      },
+      {
+        "id": "10077:G-amount",
+        "evidence_ids": [
+          "10077:E06",
+          "10077:E14",
+          "10077:E19",
+          "10077:E20"
+        ],
+        "problem": "Approximate monthly 25, hypothetical 50 dollars/month, peer 5 and final 25 have distinct amount/scope. Final currency and schedule are not supplied; do not numerically collapse labels."
+      },
+      {
+        "id": "10077:G-reason",
+        "evidence_ids": [
+          "10077:E15",
+          "10077:E16",
+          "10077:E20"
+        ],
+        "problem": "Persuader explains their hypothetical willingness. No explicit persuadee reason chain for final amount is supplied."
+      }
+    ],
+    "vocabulary_proposals": [
+      {
+        "id": "10077:VP-donation-scope",
+        "name": "qualified-donation-expression",
+        "arity": 3,
+        "kind": "statement",
+        "argument_types": [
+          "Person",
+          "Donation",
+          "Commitment"
+        ],
+        "meaning": "An attributed donation expression linked to one utterance/commitment, retaining recipient, amount units, schedule and modality as separate qualifications.",
+        "evidence_ids": [
+          "10077:E06",
+          "10077:E18",
+          "10077:E19",
+          "10077:E20"
+        ],
+        "overlap_with_existing": [
+          "states_willingness",
+          "reports_plan",
+          "commits_donation"
+        ],
+        "status": "provisional",
+        "reason": "Fixed Donation labels retain source text, but the vocabulary lacks structured recipient/schedule/commitment links."
+      }
+    ],
+    "revision_log": [
+      {
+        "kind": "initial-pass",
+        "case_ids": [
+          "10077"
+        ],
+        "source_sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5"
+      }
+    ],
+    "execution": {
+      "method": "Agent source reading and semantic extraction, followed by mechanical evidence/schema checks only; no concepts, executable rule bodies or reasoning search."
+    }
+  },
+  "feedback": [
+    {
+      "id": "10077:F-semantic-boundary",
+      "from_stage": "observation",
+      "to_stage": "manager",
+      "kind": "semantic-evidence-boundary",
+      "basis": "proposal",
+      "affected_ids": [
+        "10077"
+      ],
+      "problem": "Recipient, currency, final donation schedule and internal reasoning are not uniquely supplied.",
+      "evidence": [
+        "10077:E06",
+        "10077:E18",
+        "10077:E20"
+      ],
+      "requested_change": "Preserve evidence limitations during review. Clarification requires new evidence; do not backfill recipient, units, satisfaction or a hidden chain."
+    }
+  ]
+}

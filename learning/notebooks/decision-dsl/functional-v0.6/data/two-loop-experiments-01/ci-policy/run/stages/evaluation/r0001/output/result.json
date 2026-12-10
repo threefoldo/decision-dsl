@@ -1,0 +1,227 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "Linked dependency status is grounded and queries preserve unknowns; the active execution rule makes unsupported job-start conclusions and requires rule-stage rejection.",
+  "payload": {
+    "gate": {
+      "phase": "explanation",
+      "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+      "checks": {
+        "intermediate_grounding": {
+          "status": "fail",
+          "reason": "Source facts ground the linked prerequisite success and narrow dependency_satisfied conclusions. They do not ground job_started for job2/A or job3/E. r_ca4b4a104279ae8d4ccac8c4 turns a necessary local prerequisite into actual scheduler execution without execution evidence.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+              "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+              "locator": "quote, summary, contexts[ci-positive] and contexts[ci-two-prerequisites]"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15",
+              "locator": "ci-two-prerequisites observations and github-needs:G-scope"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "54a8345e9b49a688747e8b7679a7cd4be67a3c51bd1a88ac30a533a4e2176c00",
+              "locator": "job_started facts f_82ee10791c55d218720af41e and f_567f302a67bdc58c58703962; proof IDs p_6ba0bcb69ebe41c21fadcce5 and p_1e9c98e0c8aa522eec77c60c"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+              "locator": "r_ca4b4a104279ae8d4ccac8c4 and r_070342d827e78cae2b023929 exact generated definitions"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/concept/synthesis.json",
+              "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+              "locator": "c_bdda15f30edb077a24b1 and contrasting different-job/different-run definitions"
+            }
+          ]
+        },
+        "executable_validity": {
+          "status": "pass",
+          "reason": "All 31 recorded proof instances are mechanically consistent with their declared positive definitions, typed bindings, dependencies and source evidence. Search is finite and untruncated. This syntax/execution check does not validate the unsupported execution head.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/search-input.json",
+              "sha256": "5b76c0112f1f4072fe389e3d2aa2d1f320d00bfb8c76daff5fb14d618971ea98",
+              "locator": "active templates, source/concept facts and separate scope-limited targets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "54a8345e9b49a688747e8b7679a7cd4be67a3c51bd1a88ac30a533a4e2176c00",
+              "locator": "job_started facts f_82ee10791c55d218720af41e and f_567f302a67bdc58c58703962; proof IDs p_6ba0bcb69ebe41c21fadcce5 and p_1e9c98e0c8aa522eec77c60c"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+              "locator": "r_ca4b4a104279ae8d4ccac8c4 and r_070342d827e78cae2b023929 exact generated definitions"
+            }
+          ]
+        },
+        "applicability": {
+          "status": "fail",
+          "reason": "The dependency-status rule respects exact job and run scope. The execution rule does not: a successful named prerequisite alone neither establishes all declared prerequisites succeeded nor an actual start. Run E has two needs facts and an unknown result for job2; the execution head projects away prerequisite identity and aggregate requirements.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+              "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+              "locator": "quote, summary, contexts[ci-positive] and contexts[ci-two-prerequisites]"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15",
+              "locator": "ci-two-prerequisites observations and github-needs:G-scope"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "54a8345e9b49a688747e8b7679a7cd4be67a3c51bd1a88ac30a533a4e2176c00",
+              "locator": "job_started facts f_82ee10791c55d218720af41e and f_567f302a67bdc58c58703962; proof IDs p_6ba0bcb69ebe41c21fadcce5 and p_1e9c98e0c8aa522eec77c60c"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+              "locator": "r_ca4b4a104279ae8d4ccac8c4 and r_070342d827e78cae2b023929 exact generated definitions"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/concept/synthesis.json",
+              "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+              "locator": "c_bdda15f30edb077a24b1 and contrasting different-job/different-run definitions"
+            }
+          ]
+        },
+        "reconstruction": {
+          "status": "pass",
+          "reason": "These are six per-prerequisite queries, not six observed job outcomes. Two supported named dependencies are established and four queries remain unknown, matching the source-supported distinctions. No negative result is inferred from missing data. Query matching is not accuracy or actual-run reconstruction.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+              "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+              "locator": "quote, summary, contexts[ci-positive] and contexts[ci-two-prerequisites]"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15",
+              "locator": "ci-two-prerequisites observations and github-needs:G-scope"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "54a8345e9b49a688747e8b7679a7cd4be67a3c51bd1a88ac30a533a4e2176c00",
+              "locator": "job_started facts f_82ee10791c55d218720af41e and f_567f302a67bdc58c58703962; proof IDs p_6ba0bcb69ebe41c21fadcce5 and p_1e9c98e0c8aa522eec77c60c"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+              "locator": "r_ca4b4a104279ae8d4ccac8c4 and r_070342d827e78cae2b023929 exact generated definitions"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/concept/synthesis.json",
+              "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+              "locator": "c_bdda15f30edb077a24b1 and contrasting different-job/different-run definitions"
+            }
+          ]
+        },
+        "counterexamples": {
+          "status": "fail",
+          "reason": "The two-prerequisite context supplies a concrete applicability challenge: job1 succeeded, job2 result unknown, but the active execution rule still concludes job3 started. Even in the one-prerequisite positive context, prerequisite satisfaction is only a condition for scheduling, not observed scheduler action. Different-run/job controls are handled correctly by the linked concept; they do not repair the execution rule.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+              "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+              "locator": "quote, summary, contexts[ci-positive] and contexts[ci-two-prerequisites]"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15",
+              "locator": "ci-two-prerequisites observations and github-needs:G-scope"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "54a8345e9b49a688747e8b7679a7cd4be67a3c51bd1a88ac30a533a4e2176c00",
+              "locator": "job_started facts f_82ee10791c55d218720af41e and f_567f302a67bdc58c58703962; proof IDs p_6ba0bcb69ebe41c21fadcce5 and p_1e9c98e0c8aa522eec77c60c"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+              "locator": "r_ca4b4a104279ae8d4ccac8c4 and r_070342d827e78cae2b023929 exact generated definitions"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/concept/synthesis.json",
+              "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+              "locator": "c_bdda15f30edb077a24b1 and contrasting different-job/different-run definitions"
+            }
+          ]
+        }
+      }
+    },
+    "provenance": {
+      "independence": "Independent of these case extraction/construction workers; prior harness-test author, not external-human validation.",
+      "inputs_accessed": "Permitted pinned source, contracts and all permitted upstream artifacts only. No hypotheses/preregistration or expected-verdict notes.",
+      "method": "Direct original source and exact definition review; independent mechanical audit of all recorded proof conclusions/bindings/dependencies; current executor not rerun."
+    },
+    "candidate_dispositions": [
+      {
+        "id": "r_ca4b4a104279ae8d4ccac8c4",
+        "status": "rejected",
+        "reason": "unsupported-inference from prerequisite status to job execution"
+      },
+      {
+        "id": "r_070342d827e78cae2b023929",
+        "status": "supported-scoped-hypothesis",
+        "reason": "Matches exact named prerequisite and same-run scope; does not assert aggregate satisfaction or execution"
+      }
+    ],
+    "metrics": {
+      "authored_contexts": 5,
+      "scope_limited_queries": 6,
+      "queries_with_positive_source_support": 2,
+      "queries_preserved_unknown": 4,
+      "observed_workflow_runs": 0,
+      "proofs_audited": 31,
+      "canonical_rule_instances": 4,
+      "supported_dependency_instances": 2,
+      "unsupported_execution_instances": 2,
+      "protected_validation_cases": 0,
+      "protected_test_cases": 0
+    },
+    "theory_admission": {
+      "performed": false,
+      "reason": "Active explanation gate fails; preserve the supported narrower hypotheses for a subsequent frozen review."
+    },
+    "prediction": {
+      "available": false,
+      "reason": "Authored retrospective contexts and unmasked queries, no frozen target-blind prediction procedure."
+    },
+    "limitations": [
+      "Current evidence is normative policy plus authored scenarios, not real workflow logs.",
+      "Counterexamples diagnose sufficiency and scope; unknown prerequisite result is not an observed failure or proof the dependent never ran."
+    ],
+    "artifacts": [
+      "audit.json"
+    ]
+  },
+  "feedback": [
+    {
+      "id": "ci:F-execution-not-warranted",
+      "from_stage": "evaluation",
+      "to_stage": "rule",
+      "kind": "unsupported-inference",
+      "basis": "proposal",
+      "affected_ids": [
+        "ci-positive",
+        "ci-two-prerequisites",
+        "r_ca4b4a104279ae8d4ccac8c4"
+      ],
+      "problem": "Generated candidate r_ca4b4a104279ae8d4ccac8c4 concludes job_started from one linked prerequisite success. Its proofs assert job2/A and job3/E started even though no start observation is supplied; in E a second prerequisite result is absent. The policy provides necessary prerequisites, not sufficiency or observed execution.",
+      "evidence": [
+        "github-needs:E-policy",
+        "github-needs:E-summary",
+        "ci-positive:E-context",
+        "ci-two-prerequisites:E-context",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json#r_ca4b4a104279ae8d4ccac8c4",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/search.json#p_1e9c98e0c8aa522eec77c60c"
+      ],
+      "requested_change": "Reject the exact unsupported candidate r_ca4b4a104279ae8d4ccac8c4 in active selection. Preserve source evidence, reviewed concepts, alternative generated candidates and rejection provenance; select only existing declared hypotheses whose exact heads are warranted. Do not infer starts, aggregate satisfaction or unseen prerequisite results."
+    }
+  ]
+}

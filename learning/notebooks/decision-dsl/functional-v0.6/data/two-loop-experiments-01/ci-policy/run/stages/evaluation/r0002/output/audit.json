@@ -1,0 +1,16 @@
+{
+  "permitted_hashes_valid": true,
+  "contracts_valid": true,
+  "proof_counts": {
+    "active": 29,
+    "full": 31
+  },
+  "rule_instance_counts": {
+    "active": 2,
+    "full": 4
+  },
+  "active_unknown_queries": 4,
+  "active_job_started": 0,
+  "active_query_and_nonstart_facts_unchanged_from_full": true,
+  "mechanical_proof_errors": []
+}

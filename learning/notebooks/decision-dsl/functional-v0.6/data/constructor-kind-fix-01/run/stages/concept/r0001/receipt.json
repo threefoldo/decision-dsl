@@ -1,0 +1,12 @@
+{
+  "stage": "concept",
+  "status": "complete",
+  "finished": "2026-10-04T21:36:51.894752+00:00",
+  "hashes": {
+    "candidate-registry.json": "62a7a1a9fa2c33f45018475ed42efe88543a3e9a82cc2aa0174486988a97e862",
+    "result.json": "4e6e314af422e05077ba3c4997d3f86d6a626dca3488a411d4ab02d392899d69",
+    "synthesis-input.json": "bb2e14006fdd3f4b942682a08547624aa8c16b84c4eab3c931face2371de3f04",
+    "synthesis.json": "08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b"
+  },
+  "request_sha256": "00b66938884071e2c940efc5aa278be6324001dd8052db17eca1c77f838b5d19"
+}

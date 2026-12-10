@@ -1,0 +1,7 @@
+{
+  "status": "pending",
+  "reason": "Configure explanation worker or dispatch the request through agent tools",
+  "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/request.json",
+  "stage": "evaluation",
+  "phase": "explanation"
+}

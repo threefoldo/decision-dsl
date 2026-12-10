@@ -1,0 +1,21 @@
+{
+  "id": "E-F1",
+  "from_stage": "evaluation",
+  "to_stage": "manager",
+  "kind": "unresolved-explanation-scope-and-source-reason",
+  "basis": "proposal",
+  "affected_ids": [
+    "3771",
+    "3771:T20-01",
+    "r_9d3f4c9fd4026a3508e6cd9a"
+  ],
+  "problem": "Earliest evidenced explanation boundary: the only frozen seed head is question_has_response and operators supplies no alternative or concept slots; completed search therefore never produces the commits_donation target. Source turn 20 states the future one-dollar commitment but supplies no explicit causal reason for choosing that amount. No supported observation, concept, or rule-stage semantic defect has been demonstrated that can fill this boundary without changing manager-owned inputs or inventing reasoning.",
+  "evidence": [
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/seeds/r0001/000-seeds.json#$.templates[0].head",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/operators/r0001/000-operators.json#{}",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/000-source.json#$.conversation turn 20",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/rule/search.json#$.target_checks[0]",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/observation/semantic-store.json#$.gaps U-reason"
+  ],
+  "requested_change": "Preserve this reconstruction as unresolved. Manager may define a newly authorized explanatory scope or supply independently grounded decision hypotheses/evidence in a fresh run; do not request an outcome-fitting commitment rule or fabricated causal/amount premise in this run."
+}

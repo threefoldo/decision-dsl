@@ -1,0 +1,1113 @@
+[
+  {
+    "id": "c_12d700b921023bf2b865",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Topic"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "expresses_uncertainty",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "expresses_uncertainty",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_1c323ce70cc68a8bb9bf",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Topic"
+        },
+        {
+          "name": "v2",
+          "type": "Donation"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "asks_about",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "states_willingness",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_1ceeef87b111d2b289ed",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        },
+        {
+          "name": "v3",
+          "type": "Topic"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v1",
+              "v0",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_21846f51f049e72fbec4",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Topic"
+        },
+        {
+          "name": "v2",
+          "type": "Person"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "asks_about",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "expresses_uncertainty",
+            "arguments": [
+              "v2",
+              "v1"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_24ba7dca3cf3549d0253",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        },
+        {
+          "name": "v3",
+          "type": "Topic"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "asks_about",
+            "arguments": [
+              "v1",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_3d9bed277acef4731f1d",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "asks_about",
+            "arguments": [
+              "v1",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_4e0bb1639818cb675e47",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Topic"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "asks_about",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "asks_about",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_529dd925f69f8faa5f75",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Topic"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "asks_about",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "expresses_uncertainty",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_55ae9d5ae08d4259bcb8",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Topic"
+        },
+        {
+          "name": "v2",
+          "type": "Claim"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "asks_about",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_5edb493fbd5f441978c4",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Claim"
+        },
+        {
+          "name": "v2",
+          "type": "Donation"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "reports_plan",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_6e053366746bf687085c",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        },
+        {
+          "name": "v3",
+          "type": "Topic"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "expresses_uncertainty",
+            "arguments": [
+              "v0",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_8c32a66b7569c4c389a7",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Claim"
+        },
+        {
+          "name": "v2",
+          "type": "Claim"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_9337f742499f8ca631c0",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Topic"
+        },
+        {
+          "name": "v2",
+          "type": "Donation"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "expresses_uncertainty",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "states_willingness",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_9631dce62cc223dc1a43",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        },
+        {
+          "name": "v3",
+          "type": "Claim"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v0",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_96677658074c2a46a800",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        },
+        {
+          "name": "v3",
+          "type": "Topic"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "asks_about",
+            "arguments": [
+              "v0",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_aedb804a6b202e57c4cf",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        },
+        {
+          "name": "v3",
+          "type": "Claim"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v1",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_b31312b59d031c45452d",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        },
+        {
+          "name": "v3",
+          "type": "Topic"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "expresses_uncertainty",
+            "arguments": [
+              "v1",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_cc82d3121c961800ed22",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "expresses_uncertainty",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_d4a174d42e3533fbbe4b",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        },
+        {
+          "name": "v3",
+          "type": "Donation"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "states_willingness",
+            "arguments": [
+              "v0",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_dbd732bd6b821266484e",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Claim"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "expresses_uncertainty",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_f17240508c9e37b343e0",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        },
+        {
+          "name": "v3",
+          "type": "Donation"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "states_willingness",
+            "arguments": [
+              "v1",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_f5c77ffc053164ec0ee8",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Claim"
+        },
+        {
+          "name": "v2",
+          "type": "Donation"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "states_willingness",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_fe049421bdbaa03c8c60",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        },
+        {
+          "name": "v3",
+          "type": "Donation"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "reports_plan",
+            "arguments": [
+              "v1",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  }
+]

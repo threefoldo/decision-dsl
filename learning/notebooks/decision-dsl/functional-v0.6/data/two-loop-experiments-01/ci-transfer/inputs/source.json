@@ -1,0 +1,19 @@
+{
+  "id": "github-needs",
+  "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-jobs",
+  "retrieved": "2026-10-03",
+  "locator": "Defining prerequisite jobs, lines 59\u201371",
+  "quote": "Use `jobs.<job_id>.needs` to identify any jobs that must complete successfully before this job will run.",
+  "summary": "For the ordinary dependency gate, every declared prerequisite must succeed. The documented job3 example has two prerequisites. Conditions such as always() can permit continuation despite a prerequisite not succeeding. Dependency success is a prerequisite check; it does not establish execution of the dependent job.",
+  "evidence_class": "official normative policy with authored scenario facts; no observed workflow run",
+  "contexts": [
+    {
+      "id": "ci-transfer-positive",
+      "words": "In run F, publish needs lint. lint completed successfully in run F. No overriding condition is specified."
+    },
+    {
+      "id": "ci-transfer-unknown",
+      "words": "In run G, publish needs lint. lint completed successfully in run F. No success for lint in run G is supplied."
+    }
+  ]
+}

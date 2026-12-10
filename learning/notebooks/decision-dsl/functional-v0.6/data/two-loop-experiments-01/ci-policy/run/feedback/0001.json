@@ -1,0 +1,24 @@
+{
+  "id": "github-needs:F-scope-boundary",
+  "from_stage": "observation",
+  "to_stage": "manager",
+  "kind": "source-and-vocabulary-boundary",
+  "basis": "proposal",
+  "affected_ids": [
+    "ci-positive",
+    "ci-other-run",
+    "ci-other-job",
+    "ci-missing",
+    "ci-two-prerequisites"
+  ],
+  "problem": "Missing prerequisite results, conditional override scope, and execution are not fully supplied or represented by fixed needs/succeeded vocabulary.",
+  "evidence": [
+    "github-needs:E-policy",
+    "github-needs:E-summary",
+    "ci-other-run:E-context",
+    "ci-other-job:E-context",
+    "ci-missing:E-context",
+    "ci-two-prerequisites:E-context"
+  ],
+  "requested_change": "Retain source-absent results as unknown and constrain review to per-dependency queries. Do not infer all-dependency success or scheduler execution; additional operators or evidence require a separately versioned input."
+}

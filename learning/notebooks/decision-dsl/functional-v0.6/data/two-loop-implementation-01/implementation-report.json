@@ -1,0 +1,68 @@
+{
+  "date": "2026-10-03",
+  "design": "design/functional-v0.6/DESIGN.md",
+  "protocol": "two-loops-2.0",
+  "status": "implemented",
+  "tests": {
+    "legacy_handoffs": 10,
+    "two_loop_controller": 29,
+    "constructor_integration": 10,
+    "typed_synthesis": 17,
+    "typed_rule_search": 14,
+    "total": 80,
+    "result": "passed"
+  },
+  "notebook": {
+    "path": "learning/notebooks/decision-dsl/functional-v0.6/08_two_loop_discovery.ipynb",
+    "sha256": "3a60176e29aa7f5af018323b9814927577b9da6f82ca35a840870263cee074a2",
+    "fresh_kernel_replay": "passed",
+    "cells": 23,
+    "controls": "authored theoretical logistics; same-author gate envelopes",
+    "counterfactual_checks": {
+      "Monday": {
+        "conclusions": [
+          [
+            "A",
+            "T",
+            "Monday"
+          ]
+        ],
+        "target_check": "reconstructed"
+      },
+      "Tuesday": {
+        "conclusions": [
+          [
+            "B",
+            "T",
+            "Tuesday"
+          ]
+        ],
+        "target_check": "unknown"
+      },
+      "None": {
+        "conclusions": [],
+        "target_check": "unknown"
+      }
+    }
+  },
+  "archived_dependencies": 21,
+  "historical_frozen_files_verified_unchanged": 34666,
+  "implemented": [
+    "two loop gates",
+    "bounded argv worker dispatch and retries",
+    "immutable evidence and feedback routing",
+    "representation reuse on rule revision",
+    "resuming written results without repeat worker calls",
+    "tested scoped theory registry",
+    "typed Boolean concept synthesis",
+    "positive typed rule template and proof search",
+    "constructor integration",
+    "tested theory reuse with fresh evidence and preserved prior scopes"
+  ],
+  "limitations": [
+    "Extraction and independent semantic judgments require configured workers; live model backend not exercised.",
+    "JSON adapter does not automatically translate legacy DSL libraries or change Racket runtime semantics.",
+    "Numerical comparisons, negation and exception operators are unsupported in this adapter.",
+    "Synthetic harness checks do not establish natural cross-domain discovery performance."
+  ]
+}

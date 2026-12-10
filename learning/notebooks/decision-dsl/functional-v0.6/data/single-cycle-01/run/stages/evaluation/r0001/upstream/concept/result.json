@@ -1,0 +1,25 @@
+{
+  "stage": "concept",
+  "status": "complete",
+  "summary": "Executed the declared bounded JSON constructor; independent semantic review required.",
+  "payload": {
+    "synthesis": "synthesis.json",
+    "execution_input": "synthesis-input.json",
+    "registry": "candidate-registry.json",
+    "search_status": "partial",
+    "search": {
+      "material_rows": 39,
+      "ground_sets_visited": 300,
+      "ground_sets_total": 741,
+      "unvisited_ground_sets": 441,
+      "unvisited_variants": 0,
+      "stop_reason": "max_ground_sets",
+      "alias_count": 6,
+      "composition_count": 5
+    },
+    "unsupported": [],
+    "aliases": 6,
+    "prior_theory_scopes": []
+  },
+  "feedback": []
+}

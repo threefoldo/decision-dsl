@@ -1,0 +1,23 @@
+{
+  "id": "18083:F-review-currency",
+  "from_stage": "evaluation",
+  "to_stage": "observation",
+  "kind": "unsupported-unit-normalization",
+  "basis": "proposal",
+  "affected_ids": [
+    "18083",
+    "18083:O07-01",
+    "18083:O14-01",
+    "18083:O18-01",
+    "18083:O19-01"
+  ],
+  "problem": "Four quantity records assert USD although the original dialogue supplies only the symbol $ and no national currency. Preserve the actual unit evidence without upgrading a plausible contextual reading to certainty.",
+  "evidence": [
+    "18083:E07",
+    "18083:E14",
+    "18083:E18",
+    "18083:E19",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0001/upstream/observation/semantic-store.json#observations.quantity.unit"
+  ],
+  "requested_change": "Retain source currency symbol $ with national currency unknown, or record USD only as an explicitly uncertain interpretation; revise corresponding quantity records consistently. Keep amounts, approximation, intervals, speakers and conditional modalities unchanged."
+}

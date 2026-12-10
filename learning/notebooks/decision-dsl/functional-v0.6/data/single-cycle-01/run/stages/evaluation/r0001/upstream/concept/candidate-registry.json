@@ -1,0 +1,242 @@
+[
+  {
+    "id": "c_55ae9d5ae08d4259bcb8",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Topic"
+        },
+        {
+          "name": "v2",
+          "type": "Claim"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "asks_about",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_8c32a66b7569c4c389a7",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Claim"
+        },
+        {
+          "name": "v2",
+          "type": "Claim"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_9631dce62cc223dc1a43",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        },
+        {
+          "name": "v3",
+          "type": "Claim"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v0",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_aedb804a6b202e57c4cf",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Person"
+        },
+        {
+          "name": "v2",
+          "type": "Topic"
+        },
+        {
+          "name": "v3",
+          "type": "Claim"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "responds_to",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v1",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_f5c77ffc053164ec0ee8",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "Person"
+        },
+        {
+          "name": "v1",
+          "type": "Claim"
+        },
+        {
+          "name": "v2",
+          "type": "Donation"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "asserted_report",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "states_willingness",
+            "arguments": [
+              "v0",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "stage": "rule",
+  "status": "complete",
+  "summary": "Executed the declared bounded JSON constructor; independent semantic review required.",
+  "payload": {
+    "search": "search.json",
+    "registry": "candidate-registry.json",
+    "prior_theory_scopes": [
+      {
+        "id": "r_070342d827e78cae2b023929",
+        "kind": "rule",
+        "scope": {
+          "domain": "workflow-prerequisites",
+          "cases": [
+            "ci-positive",
+            "ci-other-run",
+            "ci-other-job",
+            "ci-missing",
+            "ci-two-prerequisites"
+          ]
+        },
+        "use": "hypothesis-requiring-current-review"
+      }
+    ],
+    "search_status": "complete",
+    "target_checks": [
+      {
+        "target_id": "ci-transfer-positive:T-dependency-lint",
+        "case_id": "ci-transfer-positive",
+        "matched_fact_ids": [
+          "f_1d7e9ef3d2b561766eac00af"
+        ],
+        "rival_fact_ids": [],
+        "value": "reconstructed"
+      },
+      {
+        "target_id": "ci-transfer-unknown:T-dependency-lint",
+        "case_id": "ci-transfer-unknown",
+        "matched_fact_ids": [],
+        "rival_fact_ids": [],
+        "value": "unknown"
+      }
+    ],
+    "unsupported": []
+  },
+  "feedback": []
+}

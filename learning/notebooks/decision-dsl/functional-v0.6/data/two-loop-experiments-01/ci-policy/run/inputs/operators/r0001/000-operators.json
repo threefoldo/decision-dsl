@@ -1,0 +1,18 @@
+{
+  "concept_slots": {
+    "dependency-status": {
+      "linked": [
+        "DependentJob",
+        "PrerequisiteJob",
+        "Run"
+      ]
+    },
+    "dependency-implies-execution": {
+      "linked": [
+        "DependentJob",
+        "PrerequisiteJob",
+        "Run"
+      ]
+    }
+  }
+}

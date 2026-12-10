@@ -1,0 +1,148 @@
+{
+  "protocol_version": "1.0",
+  "config": {
+    "mode": "reconstruction",
+    "splits": {
+      "propose": [
+        "3771"
+      ],
+      "validate": [],
+      "test": []
+    },
+    "bounds": {
+      "max_iterations": 2,
+      "max_dispatches": 12,
+      "worker_timeout_seconds": 120,
+      "synthesis": {
+        "max_body_size": 2,
+        "max_candidates": 50,
+        "max_ground_sets": 300
+      },
+      "rule_search": {
+        "max_candidates": 30,
+        "max_steps": 10000
+      }
+    },
+    "inputs": {
+      "source": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/source.json",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/observation-store.json"
+      ],
+      "scenario": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/scenario.json"
+      ],
+      "vocabulary": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/vocabulary.json"
+      ],
+      "seeds": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/seeds.json"
+      ],
+      "operators": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/operators.json"
+      ],
+      "primitives": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/primitives.json"
+      ],
+      "runtime": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/runtime.json"
+      ]
+    },
+    "workers": {
+      "concept": [
+        "/home/norman/anaconda3/envs/cc/bin/python",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+        "{request}"
+      ],
+      "rule": [
+        "/home/norman/anaconda3/envs/cc/bin/python",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+        "{request}"
+      ],
+      "observation": [
+        "/home/norman/anaconda3/envs/cc/bin/python",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/observation_replay.py",
+        "{request}"
+      ]
+    },
+    "parent_run": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run",
+    "rationale": "Fix computational provenance mapping while holding the original 23-turn source, observation account, vocabulary, rule family and search budgets fixed; fresh phase reviews required."
+  },
+  "inputs": {
+    "source": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/source.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/000-source.json",
+        "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14"
+      },
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/observation-store.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/001-observation-store.json",
+        "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124"
+      }
+    ],
+    "scenario": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/scenario.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/scenario/r0001/000-scenario.json",
+        "sha256": "85c8ce1ff29ed23a4e653a8c029a27cdc2c2229ead6aab47f9916d9e34ab8ea3"
+      }
+    ],
+    "vocabulary": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/vocabulary.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/vocabulary/r0001/000-vocabulary.json",
+        "sha256": "b125f29f73da0ac3c6b33c6aab49bf4b4b4b198f0b17a27d78457e60ceaa59fa"
+      }
+    ],
+    "seeds": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/seeds.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/seeds/r0001/000-seeds.json",
+        "sha256": "9bbc01a1268899006bc10c508fe776678cf6256e805f9719872fc3cecee315d8"
+      }
+    ],
+    "operators": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/operators.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/operators/r0001/000-operators.json",
+        "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+      }
+    ],
+    "primitives": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/primitives.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/primitives/r0001/000-primitives.json",
+        "sha256": "0c95c490acc30bc70dbb66ba72a1425f212d5b50f9d772d8bd6df9230012f187"
+      }
+    ],
+    "runtime": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/runtime.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/runtime/r0001/000-runtime.json",
+        "sha256": "e251aee74bf7c798b44d4b8837b9482434d1f2fc1911bd4220fda2ded7e4a93d"
+      }
+    ]
+  },
+  "current": {
+    "observation": "stages/observation/r0001",
+    "concept": "stages/concept/r0001",
+    "rule": "stages/rule/r0001",
+    "evaluation": "stages/evaluation/r0001"
+  },
+  "history": [],
+  "feedback": [
+    "feedback/0001.json"
+  ],
+  "requests": {
+    "stages/observation/r0001": "04233212052817e114f6227b3e2991246137d7df534bbbe9698b10faddb166c7",
+    "stages/concept/r0001": "00b66938884071e2c940efc5aa278be6324001dd8052db17eca1c77f838b5d19",
+    "stages/rule/r0001": "fd3caada4fe30d5be81d5e6b754c5840cefe7004d3c317a40a45821647d13461",
+    "stages/evaluation/r0001": "0d64b04a7b607fc240902ffa2badc86d04c316b48842d2c79dead122967a20bd"
+  },
+  "receipts": {
+    "stages/observation/r0001": "f568c39aa83dfd551f44e46a7c439830477c25e344626906aa101a87fa733f2a",
+    "stages/concept/r0001": "8369fbb04509fb7ea6b16273ce3de2dc8692ccc60a806ec904df7f09d8b20769",
+    "stages/rule/r0001": "e741002634a542e5575999c9dbcbe549a68756b6667bc5a387731f1407811ead",
+    "stages/evaluation/r0001": "2624cccc68ca415b7698585536d5cabc3c80ad4643b32c8a4bc297828aaa209c"
+  }
+}

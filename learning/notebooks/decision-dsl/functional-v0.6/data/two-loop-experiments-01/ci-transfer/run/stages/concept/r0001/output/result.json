@@ -1,0 +1,41 @@
+{
+  "stage": "concept",
+  "status": "complete",
+  "summary": "Executed the declared bounded JSON constructor; independent semantic review required.",
+  "payload": {
+    "synthesis": "synthesis.json",
+    "execution_input": "synthesis-input.json",
+    "registry": "candidate-registry.json",
+    "search_status": "complete",
+    "search": {
+      "material_rows": 6,
+      "ground_sets_visited": 6,
+      "ground_sets_total": 6,
+      "unvisited_ground_sets": 0,
+      "unvisited_variants": 0,
+      "stop_reason": null,
+      "alias_count": 3,
+      "composition_count": 5
+    },
+    "unsupported": [],
+    "aliases": 3,
+    "prior_theory_scopes": [
+      {
+        "id": "c_bdda15f30edb077a24b1",
+        "kind": "concept",
+        "scope": {
+          "domain": "workflow-prerequisites",
+          "cases": [
+            "ci-positive",
+            "ci-other-run",
+            "ci-other-job",
+            "ci-missing",
+            "ci-two-prerequisites"
+          ]
+        },
+        "use": "hypothesis-requiring-current-review"
+      }
+    ]
+  },
+  "feedback": []
+}

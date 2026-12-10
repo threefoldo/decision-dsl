@@ -1,0 +1,10 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "finished": "2026-10-03T18:45:28.892217+00:00",
+  "hashes": {
+    "result.json": "f5258d1b8778994f98df03a3023f78d967085aa57e45467563f5081b45887041",
+    "review.json": "4311bb2830ac911aba4d622f8f2903f10a7afb86a889fa867ab9676e4c73c5ce"
+  },
+  "request_sha256": "a269e4c1efe8f0bb438137e4891e9345f7d0295b98a0f34df496bc5857056a58"
+}

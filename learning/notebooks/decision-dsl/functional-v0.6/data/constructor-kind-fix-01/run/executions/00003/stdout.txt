@@ -1,0 +1,17 @@
+{
+  "search": "search.json",
+  "registry": "candidate-registry.json",
+  "prior_theory_scopes": [],
+  "search_status": "complete",
+  "target_checks": [
+    {
+      "target_id": "3771:T20-01",
+      "case_id": "3771",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    }
+  ],
+  "unsupported": [],
+  "constructor": "json-constructors-2"
+}

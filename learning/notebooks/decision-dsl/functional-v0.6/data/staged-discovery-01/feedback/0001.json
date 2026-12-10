@@ -1,0 +1,37 @@
+{
+  "id": "OBS-VOCAB-01",
+  "from_stage": "observation",
+  "to_stage": "manager",
+  "kind": "vocabulary-boundary",
+  "affected_ids": [
+    "VP-prefers-aid-channel",
+    "VP-reports-giving-frequency",
+    "VP-reports-family-giving",
+    "VP-assesses-recipient-existence",
+    "VP-claims-program-share",
+    "VP-evaluates-program-share",
+    "VP-knows-donation-incentive",
+    "VP-states-uncertain-amount-unit",
+    "VP-prefers-saving-for-dependent"
+  ],
+  "problem": "Some source distinctions lack an exact fixed-vocabulary atom and are preserved in plain observations; proposals remain provisional.",
+  "evidence": [
+    "4814:E6-0-211",
+    "8302:E10-14-46",
+    "19552:E12-0-27",
+    "14830:E6-22-129",
+    "14596:E4-43-137",
+    "14596:E6-0-29",
+    "14830:E9-77-206",
+    "16955:E11-0-60",
+    "17913:E9-0-64",
+    "14830:E10-0-94",
+    "16955:E12-0-40",
+    "10077:E12-0-75",
+    "10077:E14-0-68",
+    "4405:E11-0-58",
+    "4405:E15-6-39",
+    "18704:E8-130-163"
+  ],
+  "requested_change": "Consider vocabulary reconciliation in a separately pinned input revision if needed; do not coerce the present plain observations into stronger existing predicates."
+}

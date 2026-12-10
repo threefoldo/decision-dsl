@@ -1,0 +1,482 @@
+{
+  "method": "Independent source-span, metadata, concept-body, proof-DAG and exact positive-join closure audit; not a re-execution of the constructor helper.",
+  "pinned_files_checked": 27,
+  "source_spans_checked": 51,
+  "observations_normalized": 39,
+  "concepts": [
+    {
+      "id": "c_55ae9d5ae08d4259bcb8",
+      "alias": false,
+      "true_evaluations": 78,
+      "unknown_evaluations": 0,
+      "expanded_size": 2,
+      "temporal_constraints": []
+    },
+    {
+      "id": "c_8c32a66b7569c4c389a7",
+      "alias": false,
+      "true_evaluations": 130,
+      "unknown_evaluations": 0,
+      "expanded_size": 2,
+      "temporal_constraints": []
+    },
+    {
+      "id": "c_9631dce62cc223dc1a43",
+      "alias": false,
+      "true_evaluations": 82,
+      "unknown_evaluations": 0,
+      "expanded_size": 2,
+      "temporal_constraints": []
+    },
+    {
+      "id": "c_aedb804a6b202e57c4cf",
+      "alias": false,
+      "true_evaluations": 78,
+      "unknown_evaluations": 0,
+      "expanded_size": 2,
+      "temporal_constraints": []
+    },
+    {
+      "id": "c_f5c77ffc053164ec0ee8",
+      "alias": false,
+      "true_evaluations": 9,
+      "unknown_evaluations": 7,
+      "expanded_size": 2,
+      "temporal_constraints": []
+    },
+    {
+      "id": "c_2a1c9df63efe54ad3df4",
+      "alias": true,
+      "true_evaluations": 1,
+      "unknown_evaluations": 0,
+      "expanded_size": 1,
+      "temporal_constraints": []
+    },
+    {
+      "id": "c_3e9f8b05859e4d91c1ff",
+      "alias": true,
+      "true_evaluations": 1,
+      "unknown_evaluations": 0,
+      "expanded_size": 1,
+      "temporal_constraints": []
+    },
+    {
+      "id": "c_67cfda9e1ba99ca9695f",
+      "alias": true,
+      "true_evaluations": 10,
+      "unknown_evaluations": 0,
+      "expanded_size": 1,
+      "temporal_constraints": []
+    },
+    {
+      "id": "c_739e00854f2fdff87eae",
+      "alias": true,
+      "true_evaluations": 1,
+      "unknown_evaluations": 0,
+      "expanded_size": 1,
+      "temporal_constraints": []
+    },
+    {
+      "id": "c_e960c3243c27e7f64fc0",
+      "alias": true,
+      "true_evaluations": 10,
+      "unknown_evaluations": 0,
+      "expanded_size": 1,
+      "temporal_constraints": []
+    },
+    {
+      "id": "c_fd617cc676a7bab3e10f",
+      "alias": true,
+      "true_evaluations": 16,
+      "unknown_evaluations": 0,
+      "expanded_size": 1,
+      "temporal_constraints": []
+    }
+  ],
+  "input_fact_kinds": {
+    "observation": 39,
+    "concept": 377
+  },
+  "facts": 426,
+  "proof_kinds": {
+    "rule": 10,
+    "concept": 377,
+    "observation": 39
+  },
+  "canonical_rule_instances": 10,
+  "rule_proofs": [
+    {
+      "proof_id": "p_006b04663fb1e87aafc6a58a",
+      "conclusion": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:midwest-character"
+          }
+        ]
+      },
+      "observations": [
+        "3771:O11-03",
+        "3771:O12-02"
+      ],
+      "evidence_ids": [
+        "3771:E11-03",
+        "3771:E12-02"
+      ],
+      "source_words": [
+        "What is the Midwest like?",
+        "Its nice. Cold about half the year. Can't complain though."
+      ]
+    },
+    {
+      "proof_id": "p_02f37419a12746bf6892078f",
+      "conclusion": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:persuader-wellbeing"
+          }
+        ]
+      },
+      "observations": [
+        "3771:O02-01",
+        "3771:O03-02"
+      ],
+      "evidence_ids": [
+        "3771:E02-03",
+        "3771:E03-02"
+      ],
+      "source_words": [
+        "how are you",
+        "I'm great."
+      ]
+    },
+    {
+      "proof_id": "p_28c779ee15ce49f9a4a25c65",
+      "conclusion": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:persuadee-origin"
+          }
+        ]
+      },
+      "observations": [
+        "3771:O09-01",
+        "3771:O10-02"
+      ],
+      "evidence_ids": [
+        "3771:E09-01",
+        "3771:E10-02"
+      ],
+      "source_words": [
+        "So where are you from?",
+        "The great midwest!"
+      ]
+    },
+    {
+      "proof_id": "p_4c131668c7381c45cd01c316",
+      "conclusion": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:donation-invitation"
+          }
+        ]
+      },
+      "observations": [
+        "3771:O17-01",
+        "3771:O18-02"
+      ],
+      "evidence_ids": [
+        "3771:E17-01",
+        "3771:E18-02"
+      ],
+      "source_words": [
+        "I was wondering if you would like to donate some of your payment(between $0 and $2) to them?",
+        "I sure would!"
+      ]
+    },
+    {
+      "proof_id": "p_5bdacfcd87b6fb1958a2d182",
+      "conclusion": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:donation-allocation"
+          }
+        ]
+      },
+      "observations": [
+        "3771:O18-03",
+        "3771:O19-02"
+      ],
+      "evidence_ids": [
+        "3771:E18-03",
+        "3771:E19-01"
+      ],
+      "source_words": [
+        "Do you know what part of the charity my donation would go to?",
+        "I'm not sure but the research team will collect all donations and send it to Save the Children."
+      ]
+    },
+    {
+      "proof_id": "p_73a671c97b0ac1578807f1a8",
+      "conclusion": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:south-character"
+          }
+        ]
+      },
+      "observations": [
+        "3771:O12-03",
+        "3771:O13-03"
+      ],
+      "evidence_ids": [
+        "3771:E12-03",
+        "3771:E13-01"
+      ],
+      "source_words": [
+        "What about the south?",
+        "It's really hot here, pretty much all the time. I like the mix of urban and rural that we have going on so that's good."
+      ]
+    },
+    {
+      "proof_id": "p_79f53f84781c2d2592b4702b",
+      "conclusion": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:persuadee-wellbeing"
+          }
+        ]
+      },
+      "observations": [
+        "3771:O03-03",
+        "3771:O04-02"
+      ],
+      "evidence_ids": [
+        "3771:E03-03",
+        "3771:E04-02"
+      ],
+      "source_words": [
+        "What about you?",
+        "Doing well other than poison ivy on my arms."
+      ]
+    },
+    {
+      "proof_id": "p_b49a54405349e46d4835869c",
+      "conclusion": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:persuader-origin"
+          }
+        ]
+      },
+      "observations": [
+        "3771:O10-03",
+        "3771:O11-02"
+      ],
+      "evidence_ids": [
+        "3771:E10-03",
+        "3771:E11-02"
+      ],
+      "source_words": [
+        "You?",
+        "The South. North Carolina, specifically."
+      ]
+    },
+    {
+      "proof_id": "p_ef92e9668a8f73766f149883",
+      "conclusion": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:ivy-cause"
+          }
+        ]
+      },
+      "observations": [
+        "3771:O05-01",
+        "3771:O06-02"
+      ],
+      "evidence_ids": [
+        "3771:E05-03",
+        "3771:E06-01"
+      ],
+      "source_words": [
+        "How did that happen?",
+        "Weed wacking some tall grass and not realizing I was getting it all over my arms"
+      ]
+    },
+    {
+      "proof_id": "p_f851c99f19a6c892f1a06df9",
+      "conclusion": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:charity-familiarity"
+          }
+        ]
+      },
+      "observations": [
+        "3771:O15-02",
+        "3771:O16-02"
+      ],
+      "evidence_ids": [
+        "3771:E15-03",
+        "3771:E16-01"
+      ],
+      "source_words": [
+        "Have you heard of a charity called Save the Children?",
+        "I sure have!"
+      ]
+    }
+  ],
+  "unused_observation_ids": [
+    "3771:O03-01",
+    "3771:O04-01",
+    "3771:O06-01",
+    "3771:O07-01",
+    "3771:O08-01",
+    "3771:O10-01",
+    "3771:O11-01",
+    "3771:O12-01",
+    "3771:O13-01",
+    "3771:O13-02",
+    "3771:O14-01",
+    "3771:O15-01",
+    "3771:O16-01",
+    "3771:O18-01",
+    "3771:O19-01",
+    "3771:O19-03",
+    "3771:O19-04",
+    "3771:O20-01",
+    "3771:O22-01"
+  ],
+  "counterexample_audits": [
+    {
+      "intervention": "remove 3771:O18-03",
+      "kind": "synthetic source-derived boundary audit",
+      "response_conclusions": 9,
+      "donation_conclusions": 0
+    },
+    {
+      "intervention": "remove 3771:O19-02",
+      "kind": "synthetic source-derived boundary audit",
+      "response_conclusions": 9,
+      "donation_conclusions": 0
+    },
+    {
+      "intervention": "change allocation response asker",
+      "kind": "synthetic source-derived boundary audit",
+      "response_conclusions": 9,
+      "donation_conclusions": 0
+    },
+    {
+      "intervention": "change allocation response topic",
+      "kind": "synthetic source-derived boundary audit",
+      "response_conclusions": 9,
+      "donation_conclusions": 0
+    }
+  ],
+  "target_checks": [
+    {
+      "target_id": "3771:T20-01",
+      "case_id": "3771",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    }
+  ],
+  "synthesis_bounds": {
+    "max_body_size": 2,
+    "max_candidates": 50,
+    "max_ground_sets": 300,
+    "max_observations": 10000,
+    "max_rows_per_case": 1000,
+    "max_variables": 12,
+    "max_dependency_depth": 8,
+    "temporal": true,
+    "time_field": "event_time"
+  },
+  "synthesis_search": {
+    "material_rows": 39,
+    "ground_sets_visited": 300,
+    "ground_sets_total": 741,
+    "unvisited_ground_sets": 441,
+    "unvisited_variants": 0,
+    "stop_reason": "max_ground_sets",
+    "alias_count": 6,
+    "composition_count": 5
+  },
+  "rule_bounds": {
+    "max_candidates": 30,
+    "max_template_variants": 1000,
+    "max_input_facts": 10000,
+    "max_steps": 10000,
+    "max_facts": 1000,
+    "max_proofs": 2000,
+    "max_depth": 8
+  },
+  "rule_search": {
+    "steps": 9262,
+    "stop_reasons": [],
+    "exhausted": true,
+    "unvisited": 0
+  },
+  "errors": []
+}

@@ -1,0 +1,252 @@
+{
+  "version": "1.0",
+  "date": "2026-10-04",
+  "case_id": "3771",
+  "mode": "reconstruction",
+  "scope": "One additional real 23-turn development dialogue; fixed vocabulary and rule family, one discovery cycle with bounded repairs; not an unseen prediction test.",
+  "terminal": {
+    "status": "unresolved",
+    "reason": "explanation did not pass; no source-supported revision available",
+    "at": "2026-10-04T21:28:13.902728+00:00"
+  },
+  "metrics": {
+    "worker_calls": 2,
+    "worker_seconds": 0.1277088401839137,
+    "review_cache_hits": 0,
+    "human_interventions_recorded": 0
+  },
+  "attempt_counts": {
+    "observation": 1,
+    "concept": 1,
+    "rule": 1,
+    "evaluation": 1
+  },
+  "representation_review_attempts": 1,
+  "gates": [
+    {
+      "phase": "representation",
+      "reviewer": "/root/single_representation_review: fresh independent evaluator",
+      "checks": {
+        "source_fidelity": "pass",
+        "semantic_coverage": "pass",
+        "concept_meaning": "pass",
+        "uncertainty": "pass"
+      },
+      "summary": "Independent representation review passes for preserved source meaning and literal bounded concept hypotheses. No observation/concept repair supported; incomplete search, absent occurrence/causal evidence, and lack of cross-case discovery remain explicit manager dispositions.",
+      "artifact": "run/reviews/representation/r0001/output/result.json"
+    },
+    {
+      "phase": "explanation",
+      "reviewer": "fresh-independent-single-explanation-review",
+      "checks": {
+        "intermediate_grounding": "pass",
+        "executable_validity": "fail",
+        "applicability": "fail",
+        "reconstruction": "fail",
+        "counterexamples": "unknown"
+      },
+      "summary": "Fresh independent review complete; explanation gate fails. All 377 actual concept proofs are grounded, but 39 raw facts are rejected, no rule executes and no donation target is reconstructed; counterexample sufficiency remains unknown.",
+      "artifact": "run/stages/evaluation/r0001/output/result.json"
+    }
+  ],
+  "observations": 39,
+  "grounded_observations": 9,
+  "evidence_records": 51,
+  "claim_records": 16,
+  "generated_compositions": 5,
+  "aliases": 6,
+  "synthesis_search": {
+    "material_rows": 39,
+    "ground_sets_visited": 300,
+    "ground_sets_total": 741,
+    "unvisited_ground_sets": 441,
+    "unvisited_variants": 0,
+    "stop_reason": "max_ground_sets",
+    "alias_count": 6,
+    "composition_count": 5
+  },
+  "rule_candidates": 1,
+  "rule_search_status": "partial",
+  "target_checks": [
+    {
+      "target_id": "3771:T20-01",
+      "case_id": "3771",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    }
+  ],
+  "derived_response_conclusions": 0,
+  "theory_entries": [],
+  "feedback": [
+    {
+      "id": "3771:F-OBS-UNKNOWN-01",
+      "from_stage": "observation",
+      "to_stage": "manager",
+      "kind": "source-absent-evidence",
+      "basis": "proposal",
+      "affected_ids": [
+        "3771:U-allocation",
+        "3771:U-occurrence",
+        "3771:U-currency",
+        "3771:U-timing",
+        "3771:U-reason",
+        "3771:U-understanding",
+        "3771:U-context"
+      ],
+      "problem": "The frozen dialogue does not supply allocation part, completed donation/transfer, national currency, wall-clock/event dates, explicit cause of the one-dollar amount, answer satisfaction, or independent corroboration of attributed reports. These are preserved as unknown rather than negative or certain external facts.",
+      "evidence": [
+        "3771:E18-01",
+        "3771:E19-01",
+        "3771:E20-01"
+      ],
+      "requested_change": "Record these as unresolved source boundaries for this cycle. Retain turn-based timing and source-qualified denominations. Do not fabricate missing facts or rerun unchanged extraction; any later evidence enrichment requires a separately authorized new source snapshot/cycle.",
+      "disposition": "unresolved evidence boundary; no observation repair requested"
+    },
+    {
+      "id": "REP1-M1",
+      "from_stage": "evaluation",
+      "to_stage": "manager",
+      "kind": "bounded-search-and-scope-disposition",
+      "basis": "proposal",
+      "affected_ids": [
+        "3771"
+      ],
+      "problem": "Generated set is incomplete: only 300/741 ground sets visited. Five hypotheses mean actor-connected co-occurrence only; one source case cannot establish reusable domain abstractions or cross-domain discovery.",
+      "evidence": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/concept/synthesis.json | sha256=08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b | $.search; $.candidates[*].body; $.aliases[*].equivalence",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json | sha256=1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14 | $.id; $.evidence_class"
+      ],
+      "requested_change": "Retain these search and scope limits in completion reporting. Do not treat unvisited candidates as absent or aliases as discovered abstractions; no same-run artifact repair requested."
+    },
+    {
+      "id": "REP1-M2",
+      "from_stage": "evaluation",
+      "to_stage": "manager",
+      "kind": "source-absent-evidence-disposition",
+      "basis": "proposal",
+      "affected_ids": [
+        "3771"
+      ],
+      "problem": "Transcript supplies a future one-dollar commitment but no donation occurrence, exact allocation, national currency, or explicit causal reason for choosing that amount.",
+      "evidence": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json | sha256=1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14 | $.conversation turns 18\u201320",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/observation/semantic-store.json | sha256=3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124 | $.gaps; $.targets[0]"
+      ],
+      "requested_change": "Preserve these facts as unavailable/unknown. Any further evidence requires a separately authorized source revision; do not manufacture observations or a desired-outcome repair."
+    },
+    {
+      "id": "3771:F-EXPL-INTERFACE-01",
+      "from_stage": "evaluation",
+      "to_stage": "manager",
+      "kind": "frozen-adapter-runtime-incompatibility",
+      "basis": "proposal",
+      "affected_ids": [
+        "3771",
+        "r_9d3f4c9fd4026a3508e6cd9a"
+      ],
+      "problem": "All 39 source observations have semantic kinds action/state/event/habit/statement/belief/preference that the frozen search rejects as unsupported fact kind. The constructor forwards them unchanged and accepts only the generated concept facts in this attempt. No rule proof exists. Runtime JSON names a backend but does not pin its imported search/synthesis engine modules or declare accepted raw fact kinds.",
+      "evidence": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search.json#$.errors[0:39]; $.cases[0].blocked",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search-input.json#$.facts[0:39].kind",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/contracts/005-constructors.py#construct rule branch forwards doc observations and imports relative engine",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/runtime/r0001/000-runtime.json#$.backend"
+      ],
+      "requested_change": "Preserve as unresolved manager disposition. Determine and explicitly pin the compatible constructor/runtime fact-kind boundary in a separately authorized fresh cycle, preserving semantic observation kinds and provenance. Do not rewrite these frozen candidate/source artifacts or claim response-rule execution. No automatic unchanged-stage retry is warranted."
+    },
+    {
+      "id": "3771:F-EXPL-SCOPE-02",
+      "from_stage": "evaluation",
+      "to_stage": "manager",
+      "kind": "unsupported-required-hypothesis-and-source-boundary",
+      "basis": "proposal",
+      "affected_ids": [
+        "3771",
+        "3771:T20-01",
+        "3771:U-reason",
+        "3771:U-occurrence"
+      ],
+      "problem": "The only declared template derives response existence and no declared operator creates a donation head. The target is stated in speech but no explicit causal reason for choosing one dollar or completed donation is supplied. Correcting ingestion alone would not make this bounded rule set reconstruct the donation target; independent executable counterexample/transfer checks are also unavailable.",
+      "evidence": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/seeds/r0001/000-seeds.json#$.templates[0].head",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/operators/r0001/000-operators.json#empty declarations",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json#$.conversation turns 18\u201320",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search.json#$.target_checks[0]"
+      ],
+      "requested_change": "Record target reconstruction and counterexample adequacy unresolved under the current hypothesis/evidence scope. Any future declared hypothesis-language or evidence extension needs a separately grounded fresh cycle. Do not invent the amount-selection cause, transfer occurrence, target premise or prediction capability."
+    }
+  ],
+  "output_format_corrections": [
+    {
+      "at": "2026-10-04T21:19:34.732658+00:00",
+      "phase": "representation",
+      "event": "format-correction-requested",
+      "agent": "/root/single_representation_review",
+      "request": "run/reviews/representation/r0001/request.json",
+      "controller_rejection": "Feedback evidence must be a list of strings",
+      "before_freezing": true,
+      "semantic_revision_requested": false
+    },
+    {
+      "at": "2026-10-04T21:26:34.201730+00:00",
+      "phase": "explanation",
+      "event": "format-correction-requested",
+      "agent": "/root/single_explanation_review",
+      "controller_rejection": "Gate evidence must refer to pinned inputs or upstream artifacts; own generated audit artifacts not admitted as gate evidence.",
+      "rejected_artifact": "manager-output-submissions/explanation-r0001-evidence-rejected.json",
+      "before_freezing": true,
+      "semantic_revision_requested": false,
+      "unpermitted_refs": [
+        {
+          "check": "executable_validity",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/contracts/005-constructors.py"
+        }
+      ]
+    }
+  ],
+  "adapter_diagnostic": {
+    "original_rejected_observations": 39,
+    "normalized_errors": 0,
+    "normalized_response_conclusions": 10,
+    "normalized_target_checks": [
+      {
+        "target_id": "3771:T20-01",
+        "case_id": "3771",
+        "matched_fact_ids": [],
+        "rival_fact_ids": [],
+        "value": "unknown"
+      }
+    ],
+    "artifact": "kind-control.json"
+  },
+  "constructor_metering_limit": "worker_calls and worker_seconds count configured concept/rule subprocesses only. Three fresh-context agent tasks perform extraction and separate phase reviews; model calls, tokens, costs and human setup time were not metered. No additional user clarification requested.",
+  "source_reuse_limit": "Source was already in a development corpus. Prior case outputs, verdicts and predictions were not passed to stage agents. Root selected sources, vocabulary, rule family and budgets.",
+  "findings": [
+    {
+      "finding": "Source account separates willingness, uncertain allocation response, attributed future collection/transfer plan, target-only commitment and unknown payment.",
+      "artifact": "run/stages/observation/r0001/output/semantic-store.json"
+    },
+    {
+      "finding": "At the fixed ground-set budget, all five generated compositions involve attributed reports; the linked question/reply concept is absent.",
+      "evidence": "300 of 741 ground sets inspected; 441 unvisited. Definitions are hypotheses, and six atomic wrappers are aliases."
+    },
+    {
+      "finding": "A separate exploratory budget control recovers the missing question/reply concept from unchanged source data.",
+      "artifact": "budget-control.json",
+      "limit": "Additional helper computation outside the closed run; no new review or theory admission, and no donor-choice rule introduced."
+    },
+    {
+      "finding": "All 39 direct observations were rejected because semantic kind values occupied the computational-origin field. A local normalization control restores response proofs while preserving the donation unknown.",
+      "artifact": "kind-control.json",
+      "limit": "Frozen cycle remains unchanged and unrepaired; a versioned constructor integration fix is required."
+    },
+    {
+      "finding": "Current response rule uses direct observations; it does not demonstrate useful new-concept consumption or reconstruct a donation commitment.",
+      "evidence": "Actual final gate, supported response conclusions and target checks are recorded above."
+    }
+  ],
+  "next_work": "First separate semantic kind from computational provenance in the rule constructor and verify a fresh versioned run. Improve how the concept budget covers useful relations, then test a richer source-grounded explanatory rule family against controls that reject invented causal reasoning. Broadening the budget alone does not add a commitment rule.",
+  "implementation_manifest": "implementation-manifest.json",
+  "preregistration": "preregistration.json",
+  "agent_dispatches": "agent-dispatches.jsonl"
+}

@@ -1,16 +1,24 @@
 ---
 name: decision-trace-compare
 description: >-
-  Steps 6–7 of the decision pipeline (functional-v0.1): run a program's search, read every chain of rule firings to
+  Steps 6–7 of the historical decision pipeline (functional-v0.1): run a program's search, read every chain of rule firings to
   each option, check each chain against the person's statement of the choice, trace each fact on each chain to the
   person's words, and report what the chains rest on — evidence, hypotheses, or nothing (blocked, with what was
-  needed). Works for any decision. Use after a program is assembled, or when asked to "run and compare", "check the
-  chains", or "trace it back".
+  needed). Use for legacy program execution and source-to-chain tracing;
+  new phase-gated discovery review uses decision-evaluation-stage.
+metadata:
+  version: "1.1"
 ---
 
 # Search and trace back (pipeline steps 6–7)
 
 Part of `decision-pipeline`.
+
+For new discovery follow [decision-evaluation-stage](../decision-evaluation-stage/SKILL.md).
+Reuse the evidence/dependency tracing here under its phase and split boundaries. The Racket
+`prediction` below is selected among choice-consistent chains and measures reconstruction.
+The JSON backend preserves proof DAGs and rivals; neither representation licenses independent
+prediction, and a matching target alone does not pass explanation review.
 
 ## Step 6: search (runtime)
 

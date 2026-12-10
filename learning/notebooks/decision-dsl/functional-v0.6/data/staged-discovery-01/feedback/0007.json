@@ -1,0 +1,22 @@
+{
+  "id": "R-F2",
+  "from_stage": "rule",
+  "to_stage": "manager",
+  "kind": "evidence-and-scope-boundary",
+  "affected_ids": [
+    "10077",
+    "4814",
+    "12167",
+    "19552",
+    "4405"
+  ],
+  "problem": "Monthly/out-of-task pledges, combined totals, theoretical agreement and absent target do not supply a final bounded $2-task choice. Uncertain .50 units also do not supply an exact dollar target.",
+  "evidence": [
+    "preserved/choice-targets.jsonl:10077:T20-01",
+    "preserved/choice-targets.jsonl:4814:T18-01",
+    "preserved/choice-targets.jsonl:12167:T22-01",
+    "preserved/cases.jsonl:19552",
+    "preserved/choice-targets.jsonl:4405:T16-01"
+  ],
+  "requested_change": "Retain unresolved/excluded target dispositions and coarse option-versus-exact-amount distinction; any later scope or evidence change requires a new pinned upstream snapshot. Do not infer or manufacture an outcome."
+}

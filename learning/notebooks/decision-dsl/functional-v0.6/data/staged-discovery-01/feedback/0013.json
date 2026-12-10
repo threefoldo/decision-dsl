@@ -1,0 +1,33 @@
+{
+  "id": "E-MGR-HISTORICAL-01",
+  "from_stage": "evaluation",
+  "to_stage": "manager",
+  "kind": "historical-encoding-and-development-boundary",
+  "affected_ids": [
+    "3751",
+    "11566",
+    "12935",
+    "14979",
+    "17567",
+    "17634",
+    "18825",
+    "19781",
+    "7843",
+    "8531",
+    "11505",
+    "13658",
+    "10658",
+    "12379",
+    "20323",
+    "19247",
+    "20771"
+  ],
+  "problem": "Both check splits are historical v0.6 development evidence. Legacy source defects and unavailable task scopes prevent source-valid passing claims; generic donate transport repairs packaging only. Any check-driven revision would contaminate this run.",
+  "evidence": [
+    "audit/historical-semantic-reviews.jsonl",
+    "audit/historical-transport.jsonl",
+    "audit/legacy-original.jsonl",
+    "inputs/checks/r0001/000-evaluation-policy.md"
+  ],
+  "requested_change": "Keep findings diagnostic. Do not use these check observations or target-conditioned chains to guide the same run repair. Future semantic/encoding revisions need a new pinned development run and new explicitly target-masked prediction evidence if prediction is requested."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "R-F5",
+  "from_stage": "rule",
+  "to_stage": "manager",
+  "kind": "runtime-default-and-chronology-boundary",
+  "affected_ids": [
+    "affordable-if-free",
+    "run-program",
+    "all-proposal-cases"
+  ],
+  "problem": "Runtime no(not-free) and no(ruled-out) use absence defaults, and latest statements do not interpret supersedes/reaffirms themselves. Native constraints for explicit reaffirms were canonicalized using supplied links; all originals remain checks. Runtime hypothesis-free support does not by itself establish personal affordability or an outcome-blind forecast.",
+  "evidence": [
+    "proof-dependencies.jsonl",
+    "hypotheses.jsonl",
+    "program-records.jsonl",
+    "target-checks.jsonl",
+    "runtime/search.rkt"
+  ],
+  "requested_change": "Keep negative-default assumptions and chronology canonicalization visible in evaluation. Independent prediction requires a separately specified target-masked procedure, beyond this frozen reconstruction stage."
+}

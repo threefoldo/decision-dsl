@@ -1,0 +1,7 @@
+{
+  "envelope_valid": true,
+  "gate_structure_and_evidence_valid": true,
+  "feedback_scope_valid": true,
+  "semantic_gate_passed": false,
+  "controller_advanced": false
+}

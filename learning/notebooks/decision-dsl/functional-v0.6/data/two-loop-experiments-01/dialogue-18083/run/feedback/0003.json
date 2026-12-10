@@ -1,0 +1,21 @@
+{
+  "id": "18083:F-explanation-unresolved-choice",
+  "from_stage": "evaluation",
+  "to_stage": "manager",
+  "kind": "source-absent-reasoning",
+  "affected_ids": [
+    "18083",
+    "18083:T20"
+  ],
+  "problem": "The response-only executable hypothesis does not reconstruct the final $1 collective proposal. Source supplies neither foundation-doubt resolution nor an explicit sufficient selection rationale.",
+  "evidence": [
+    "18083:E16",
+    "18083:E17",
+    "18083:E18",
+    "18083:E20",
+    "18083:G-reason",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/upstream/rule/search.json#target_checks[0]"
+  ],
+  "requested_change": "Preserve the bounded reconstruction as unresolved and retain the collective proposal with peer acceptance/payment unknown. Do not promote the final target, conditional willingness or peer wishes into sufficient choice premises. Expanded hypotheses require independently source-supported reasoning and fresh bounded review.",
+  "basis": "proposal"
+}

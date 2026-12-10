@@ -1,5 +1,10 @@
 .venv/
 __pycache__/
+*.pyc
 .ipynb_checkpoints/
 compiled/
 /corpus/psych-101/raw/
+/pages/own/site/
+.ratchet-initialize.lock
+/learning/notebooks/decision-dsl/functional-v0.6/data/staged-discovery-01/stages/
+/learning/reference/The Neuroscience of Emotion A New Synthesis (Ralph Adolphs David J. Anderson) (z-library.sk, 1lib.sk, z-lib.sk).pdf

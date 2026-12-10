@@ -1,0 +1,92 @@
+[
+  {
+    "question_id": "3771:O02-01",
+    "response_id": "3771:O03-02",
+    "question_turn": 2,
+    "response_turn": 3,
+    "topic": "3771:topic:persuader-wellbeing",
+    "executable_firing_present": false,
+    "semantic_premises_available_in_original_observations": true
+  },
+  {
+    "question_id": "3771:O03-03",
+    "response_id": "3771:O04-02",
+    "question_turn": 3,
+    "response_turn": 4,
+    "topic": "3771:topic:persuadee-wellbeing",
+    "executable_firing_present": false,
+    "semantic_premises_available_in_original_observations": true
+  },
+  {
+    "question_id": "3771:O05-01",
+    "response_id": "3771:O06-02",
+    "question_turn": 5,
+    "response_turn": 6,
+    "topic": "3771:topic:ivy-cause",
+    "executable_firing_present": false,
+    "semantic_premises_available_in_original_observations": true
+  },
+  {
+    "question_id": "3771:O09-01",
+    "response_id": "3771:O10-02",
+    "question_turn": 9,
+    "response_turn": 10,
+    "topic": "3771:topic:persuadee-origin",
+    "executable_firing_present": false,
+    "semantic_premises_available_in_original_observations": true
+  },
+  {
+    "question_id": "3771:O10-03",
+    "response_id": "3771:O11-02",
+    "question_turn": 10,
+    "response_turn": 11,
+    "topic": "3771:topic:persuader-origin",
+    "executable_firing_present": false,
+    "semantic_premises_available_in_original_observations": true
+  },
+  {
+    "question_id": "3771:O11-03",
+    "response_id": "3771:O12-02",
+    "question_turn": 11,
+    "response_turn": 12,
+    "topic": "3771:topic:midwest-character",
+    "executable_firing_present": false,
+    "semantic_premises_available_in_original_observations": true
+  },
+  {
+    "question_id": "3771:O12-03",
+    "response_id": "3771:O13-03",
+    "question_turn": 12,
+    "response_turn": 13,
+    "topic": "3771:topic:south-character",
+    "executable_firing_present": false,
+    "semantic_premises_available_in_original_observations": true
+  },
+  {
+    "question_id": "3771:O15-02",
+    "response_id": "3771:O16-02",
+    "question_turn": 15,
+    "response_turn": 16,
+    "topic": "3771:topic:charity-familiarity",
+    "executable_firing_present": false,
+    "semantic_premises_available_in_original_observations": true
+  },
+  {
+    "question_id": "3771:O17-01",
+    "response_id": "3771:O18-02",
+    "question_turn": 17,
+    "response_turn": 18,
+    "topic": "3771:topic:donation-invitation",
+    "executable_firing_present": false,
+    "semantic_premises_available_in_original_observations": true
+  },
+  {
+    "question_id": "3771:O18-03",
+    "response_id": "3771:O19-02",
+    "question_turn": 18,
+    "response_turn": 19,
+    "topic": "3771:topic:donation-allocation",
+    "executable_firing_present": false,
+    "semantic_premises_available_in_original_observations": true
+  }
+]

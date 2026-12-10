@@ -1,0 +1,91 @@
+{
+  "review_date": "2026-10-02",
+  "scope": "AI-Newton main paper, supplement, selected official implementation functions, and DecisionDSL functional-v0.6 architecture; no experimental reproduction",
+  "paper": {
+    "title": "AI-Newton: A Concept-Driven Physical Law Discovery System without Prior Physical Knowledge",
+    "authors": [
+      "You-Le Fang",
+      "Dong-Shan Jian",
+      "Xiang Li",
+      "Yan-Qing Ma"
+    ],
+    "identifier": "arXiv:2504.01538v2",
+    "version_date": "2025-12-11",
+    "landing_url": "https://arxiv.org/abs/2504.01538v2",
+    "pdf_url": "https://arxiv.org/pdf/2504.01538v2",
+    "path": "learning/reference/ai-newton-review/2504.01538.pdf",
+    "access": "existing six-page PDF fully reread; arXiv metadata verified",
+    "sha256": "bce6758e3ec33fe715b2df7132733107f98f1e928abb9ead89b9b7e2b3a8cdc1"
+  },
+  "supplement": {
+    "source_url": "https://arxiv.org/src/2504.01538v2",
+    "archive_member": "AI-Newton-SM.pdf",
+    "path": "learning/reference/ai-newton-review/AI-Newton-SM-v2.pdf",
+    "pages": 4,
+    "access": "acquired from versioned source archive; all text read; page 1 figure visually inspected",
+    "sha256": "bbe80e5309a7aabf6a1319bf1a22f37463f3b0b760c44f026b1cf5297ba0319a"
+  },
+  "implementation": {
+    "repository": "https://github.com/Science-Discovery/AI-Newton",
+    "commit": "c143e865be42e067faf64cd8117cbeffd0fccfb6",
+    "files": [
+      {
+        "path": "learning/reference/ai-newton-review/source/aiphy/main.py",
+        "url": "https://github.com/Science-Discovery/AI-Newton/blob/c143e865be42e067faf64cd8117cbeffd0fccfb6/aiphy/main.py",
+        "access": "selected functions inspected; implementation not executed",
+        "sha256": "0829820bba11afd3d7e3625a6e251e323cb082b1165e080a7a714c7f58d552a2"
+      },
+      {
+        "path": "learning/reference/ai-newton-review/source/aiphy/general_model.py",
+        "url": "https://github.com/Science-Discovery/AI-Newton/blob/c143e865be42e067faf64cd8117cbeffd0fccfb6/aiphy/general_model.py",
+        "access": "selected functions inspected; implementation not executed",
+        "sha256": "8bf9437def252b4ea14ceb003b9874aa5ac387361c755e5a39a7ef2313e97c2f"
+      },
+      {
+        "path": "learning/reference/ai-newton-review/source/aiphy/specific_model.py",
+        "url": "https://github.com/Science-Discovery/AI-Newton/blob/c143e865be42e067faf64cd8117cbeffd0fccfb6/aiphy/specific_model.py",
+        "access": "selected functions inspected; implementation not executed",
+        "sha256": "135a8e641fa128658a1f7bd8a81a1f9f8d5a42801f510a794373ce376985de41"
+      },
+      {
+        "path": "learning/reference/ai-newton-review/source/aiphy/manager.py",
+        "url": "https://github.com/Science-Discovery/AI-Newton/blob/c143e865be42e067faf64cd8117cbeffd0fccfb6/aiphy/manager.py",
+        "access": "selected functions inspected; implementation not executed",
+        "sha256": "e013ad8135e03f95c28226d40ff1b05ed81096e02caa8244c1d01b07d9be3396"
+      },
+      {
+        "path": "learning/reference/ai-newton-review/source/src/semantic/generalize.rs",
+        "url": "https://github.com/Science-Discovery/AI-Newton/blob/c143e865be42e067faf64cd8117cbeffd0fccfb6/src/semantic/generalize.rs",
+        "access": "selected functions inspected; implementation not executed",
+        "sha256": "c37522d92d8f18be0d0b9b35b7de6b9535c309e35bd867c4a408fcf7d794a645"
+      }
+    ]
+  },
+  "research_log": [
+    {
+      "action": "reuse",
+      "result": "Existing REVIEW.md and six-page PDF found; earlier review explicitly lacked supplementary material."
+    },
+    {
+      "action": "verify",
+      "result": "Opened arXiv abstract, v2 HTML, and official repository; API tree supplied pinned commit."
+    },
+    {
+      "action": "acquire",
+      "result": "Downloaded versioned arXiv source archive; extracted supplemental PDF only."
+    },
+    {
+      "action": "read",
+      "result": "Parsed both PDFs with pdftotext; visually checked supplement Figure 1; inspected selected official source functions."
+    },
+    {
+      "action": "compare",
+      "result": "Inspected v0.6 design, discovery stages, scoring, acceptance, strongest-chain filtering, retained library entry, and run-4d report."
+    },
+    {
+      "action": "exclude",
+      "result": "Broader literature survey, execution of AI-Newton, new discovery experiments, and implementation changes outside this bounded architecture review."
+    }
+  ],
+  "report": "learning/reference/ai-newton-review/ARCHITECTURE-REVIEW-20261002.md"
+}

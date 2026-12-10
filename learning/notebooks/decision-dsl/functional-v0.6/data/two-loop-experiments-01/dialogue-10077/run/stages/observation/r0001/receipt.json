@@ -1,0 +1,10 @@
+{
+  "stage": "observation",
+  "status": "complete",
+  "finished": "2026-10-03T18:10:22.061608+00:00",
+  "hashes": {
+    "result.json": "46ea3d12668aa7f6777c6e9f9bf93a3a961fe757f9ee4b04decda886027c6fb6",
+    "semantic-store.json": "79b09ee7733fd178a5261a44f5892df38f6d66a3781705dc86d52d3647b9e6c9"
+  },
+  "request_sha256": "e4e3164c63972075066eb3a1f6490027afe08bf4f893a3b8039f64b17d1b8507"
+}

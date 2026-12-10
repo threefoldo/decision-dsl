@@ -1,0 +1,138 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "Fresh full representation review passes: currency is source-grounded, qualifications and unresolved gaps retained, and concept values match their exact operational definitions within bounds.",
+  "payload": {
+    "gate": {
+      "phase": "representation",
+      "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+      "checks": {
+        "source_fidelity": {
+          "status": "pass",
+          "reason": "Full current dialogue/claim/observation comparison preserves speaker attributions, questioned propositions and reports as source occurrences rather than verified external facts. All four quantity records now retain source symbol $ and national_currency null, supported directly by source words. Source spans all match. Final collective $1 expression is explicitly qualified as proposal/declaration and not peer acceptance or execution.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+              "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+              "locator": "full conversation turns 1-20; especially 7, 8-10, 14, 16-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0002/upstream/observation/semantic-store.json",
+              "sha256": "e18b5eaceb34efb3d6f5cb1c3abf871c4246b6da96964815966f3b383542069d",
+              "locator": "O07-01, O14-01, O18-01, O19-01.quantity; full observations/claims/coverage/gaps/targets"
+            }
+          ]
+        },
+        "semantic_coverage": {
+          "status": "pass",
+          "reason": "Every turn has a coverage disposition and full claim record. Earnings, task description, permitted amount range, destination doubt, persuader own reasons, conditional willingness/plan and final choice remain distinguishable. The unanswered question about persuader scripts is not answered by the persuadee own script report. Five gaps explicitly preserve absent information and unsupported quantity computation.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+              "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+              "locator": "full conversation turns 1-20; especially 7, 8-10, 14, 16-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0002/upstream/observation/semantic-store.json",
+              "sha256": "e18b5eaceb34efb3d6f5cb1c3abf871c4246b6da96964815966f3b383542069d",
+              "locator": "O07-01, O14-01, O18-01, O19-01.quantity; full observations/claims/coverage/gaps/targets"
+            }
+          ]
+        },
+        "concept_meaning": {
+          "status": "pass",
+          "reason": "Every alias/candidate evaluation independently agrees with direct frozen-observation matching. Executable bodies are conjunctions; speaker-only joins mean co-presence, not causal explanations. The asker/responder same-topic composition is operationally sound; no derived body asserts foundation transfer, target commitment or conditional willingness as certain.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+              "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+              "locator": "full conversation turns 1-20; especially 7, 8-10, 14, 16-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0002/upstream/observation/semantic-store.json",
+              "sha256": "e18b5eaceb34efb3d6f5cb1c3abf871c4246b6da96964815966f3b383542069d",
+              "locator": "O07-01, O14-01, O18-01, O19-01.quantity; full observations/claims/coverage/gaps/targets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0002/upstream/concept/synthesis.json",
+              "sha256": "ea5438bb49380137ab45b7b94c9e5fdf8d0e9af025d2d1f631902bcd6592e395",
+              "locator": "all alias/candidate bodies and evaluations; search.stop_reason/max_ground_sets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0002/upstream/concept/candidate-registry.json",
+              "sha256": "6bb4820e9f2512fd08567d83f7f77b52dd43c39bff81fc135288a014900b739e",
+              "locator": "23 exact composed definitions"
+            }
+          ]
+        },
+        "uncertainty": {
+          "status": "pass",
+          "reason": "The current store explicitly preserves unknown national currency, approximate income/range, conditional willingness and peer plan, unqualified relative event dates, unresolved foundation-transfer doubt and unobserved execution. Concept evaluations preserve conditional/missing distinctions as unknown; no final declaration is converted into a premise.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+              "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+              "locator": "full conversation turns 1-20; especially 7, 8-10, 14, 16-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0002/upstream/observation/semantic-store.json",
+              "sha256": "e18b5eaceb34efb3d6f5cb1c3abf871c4246b6da96964815966f3b383542069d",
+              "locator": "O07-01, O14-01, O18-01, O19-01.quantity; full observations/claims/coverage/gaps/targets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0002/upstream/concept/synthesis.json",
+              "sha256": "ea5438bb49380137ab45b7b94c9e5fdf8d0e9af025d2d1f631902bcd6592e395",
+              "locator": "all alias/candidate bodies and evaluations; search.stop_reason/max_ground_sets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0002/upstream/concept/candidate-registry.json",
+              "sha256": "6bb4820e9f2512fd08567d83f7f77b52dd43c39bff81fc135288a014900b739e",
+              "locator": "23 exact composed definitions"
+            }
+          ]
+        }
+      }
+    },
+    "provenance": {
+      "independence": "Independent of this case extraction/construction; reviewer previously authored harness tests and is not external-human validation.",
+      "inputs_accessed": "Current request permitted original source, observation/concept snapshots and contracts only. No manager assertions of correction, preregistration, expected-verdict notes or protected checks used as evidence.",
+      "method": "Full current source/account review, source-span/hash audit and direct independent matching of every Boolean evaluation. Did not treat revision_log claims as proof."
+    },
+    "metrics": {
+      "unique_cases": 1,
+      "source_turns": 20,
+      "observations": 27,
+      "aliases": 6,
+      "composed_candidates": 23,
+      "quantity_records_source_checked": 4,
+      "evaluation_counts": {
+        "unknown": 58,
+        "true": 286
+      },
+      "evaluation_mismatches": 0
+    },
+    "bounded_search": {
+      "material_rows": 27,
+      "ground_sets_visited": 300,
+      "ground_sets_total": 351,
+      "unvisited_ground_sets": 51,
+      "unvisited_variants": 0,
+      "stop_reason": "max_ground_sets",
+      "alias_count": 6,
+      "composition_count": 23
+    },
+    "limitations": [
+      "51 of 351 ground sets remain unvisited; this is bounded adequacy, not exhaustive abstraction.",
+      "The fixed executable vocabulary cannot perform numeric interval/recipient/commitment-scope reasoning; full source claims and gaps remain available to downstream review.",
+      "No source evidence establishes actual donation execution, peer acceptance or the persuadee hidden final-choice reasoning."
+    ],
+    "theory_admission": {
+      "performed": false,
+      "reason": "Representation phase only."
+    },
+    "artifacts": [
+      "audit.json"
+    ]
+  },
+  "feedback": []
+}

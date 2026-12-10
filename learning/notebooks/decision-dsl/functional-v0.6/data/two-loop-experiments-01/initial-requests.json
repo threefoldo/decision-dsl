@@ -1,0 +1,23 @@
+[
+  {
+    "experiment": "dialogue-10077",
+    "status": "pending",
+    "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/observation/r0001/request.json",
+    "stage": "observation",
+    "phase": "observation"
+  },
+  {
+    "experiment": "dialogue-18083",
+    "status": "pending",
+    "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/observation/r0001/request.json",
+    "stage": "observation",
+    "phase": "observation"
+  },
+  {
+    "experiment": "ci-policy",
+    "status": "pending",
+    "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/observation/r0001/request.json",
+    "stage": "observation",
+    "phase": "observation"
+  }
+]

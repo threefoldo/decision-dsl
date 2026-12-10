@@ -1,0 +1,19 @@
+{
+  "notebook": "learning/notebooks/decision-dsl/functional-v0.6/07_staged_discovery.ipynb",
+  "fresh_kernel_replay": "passed",
+  "editable_control_counts": {
+    "natural": 2,
+    "reverse_order": 1,
+    "different_topic": 0,
+    "remove_answer": 0,
+    "unknown_question_time": 2
+  },
+  "missing_time_acceptance": "known runtime defect; guarded report yields unknown",
+  "dialogue_registration": "tested; empty prompt no-call tested previously",
+  "live_dialogue_backend": "not tested",
+  "notebook_sha256": "392c05f7428ad448c44fcf8ed68d901efcd8fe9cb58664b29ed59dedefa4691b",
+  "receipt_count": 8,
+  "frozen_output_files_verified": 34666,
+  "source_cells_hidden": false,
+  "saved_error_outputs": false
+}

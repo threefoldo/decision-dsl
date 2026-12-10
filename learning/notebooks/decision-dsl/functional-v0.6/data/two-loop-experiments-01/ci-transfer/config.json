@@ -1,0 +1,63 @@
+{
+  "mode": "reconstruction",
+  "splits": {
+    "propose": [
+      "ci-transfer-positive",
+      "ci-transfer-unknown"
+    ],
+    "validate": [],
+    "test": []
+  },
+  "bounds": {
+    "max_iterations": 3,
+    "max_dispatches": 20,
+    "worker_timeout_seconds": 120,
+    "synthesis": {
+      "max_body_size": 2,
+      "max_candidates": 50,
+      "max_ground_sets": 300
+    },
+    "rule_search": {
+      "max_candidates": 50,
+      "max_steps": 10000
+    }
+  },
+  "inputs": {
+    "vocabulary": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/inputs/vocabulary.json"
+    ],
+    "primitives": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/inputs/primitives.json"
+    ],
+    "runtime": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/inputs/runtime.json"
+    ],
+    "source": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/inputs/source.json"
+    ],
+    "scenario": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/inputs/scenario.json"
+    ],
+    "operators": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/inputs/operators.json"
+    ],
+    "seeds": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/inputs/seeds.json"
+    ],
+    "concepts": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/inputs/concepts.json"
+    ]
+  },
+  "workers": {
+    "concept": [
+      "/home/norman/anaconda3/envs/cc/bin/python3",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+      "{request}"
+    ],
+    "rule": [
+      "/home/norman/anaconda3/envs/cc/bin/python3",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+      "{request}"
+    ]
+  }
+}

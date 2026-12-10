@@ -1,0 +1,130 @@
+{
+  "mode": "reconstruction",
+  "splits": {
+    "propose": [
+      "3771",
+      "4405",
+      "4814",
+      "5480",
+      "8302",
+      "10077",
+      "11831",
+      "11933",
+      "11953",
+      "12167",
+      "14596",
+      "14769",
+      "14830",
+      "15308",
+      "16955",
+      "17913",
+      "18083",
+      "18311",
+      "18704",
+      "19552"
+    ],
+    "validate": [
+      "3751",
+      "6444",
+      "7209",
+      "7497",
+      "10055",
+      "10225",
+      "11566",
+      "12379",
+      "12935",
+      "13518",
+      "14979",
+      "15248",
+      "15993",
+      "17567",
+      "17634",
+      "18271",
+      "18825",
+      "19183",
+      "19781",
+      "20323"
+    ],
+    "test": [
+      "5725",
+      "6527",
+      "7042",
+      "7313",
+      "7843",
+      "8115",
+      "8448",
+      "8531",
+      "9568",
+      "10658",
+      "11505",
+      "13078",
+      "13658",
+      "15226",
+      "16208",
+      "17850",
+      "19247",
+      "19902",
+      "20590",
+      "20771"
+    ]
+  },
+  "bounds": {
+    "max_iterations": 2,
+    "concept_size": 3,
+    "max_concepts": 100,
+    "max_rule_candidates": 60,
+    "runtime_timeout_seconds": 30,
+    "random_seed": 20261002
+  },
+  "inputs": {
+    "source": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.5/data/inputs/batch-0.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.5/data/inputs/batch-1.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.5/data/inputs/batch-2.jsonl"
+    ],
+    "scenario": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/staged-discovery-01-inputs/scenario.md"
+    ],
+    "vocabulary": [
+      "/home/norman/work/paper-copilot/decision-dsl/lib/representation/functional-v0.6/library/observations-v1.dsl"
+    ],
+    "primitives": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/staged-discovery-01-inputs/primitives.md"
+    ],
+    "seeds": [
+      "/home/norman/work/paper-copilot/decision-dsl/lib/representation/functional-v0.6/library/rules-v1.dsl",
+      "/home/norman/work/paper-copilot/decision-dsl/lib/representation/functional-v0.6/library/giving-v1.dsl",
+      "/home/norman/work/paper-copilot/decision-dsl/lib/representation/functional-v0.6/library/pfg-donation-v1.dsl"
+    ],
+    "operators": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/staged-discovery-01-inputs/operators.md"
+    ],
+    "runtime": [
+      "/home/norman/work/paper-copilot/decision-dsl/lib/representation/functional-v0.6/run.rkt",
+      "/home/norman/work/paper-copilot/decision-dsl/lib/representation/functional-v0.6/search.rkt"
+    ],
+    "checks": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/staged-discovery-01-inputs/evaluation-policy.md",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout/inputs/batch-0.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout/inputs/batch-1.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout/inputs/batch-2.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout/evidence/batch-0.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout/evidence/batch-1.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout/evidence/batch-2.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout/observations/batch-0.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout/observations/batch-1.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout/observations/batch-2.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout/ids.json",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout-2/inputs/batch-0.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout-2/inputs/batch-1.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout-2/inputs/batch-2.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout-2/evidence/batch-0.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout-2/evidence/batch-1.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout-2/evidence/batch-2.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout-2/observations/batch-0.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout-2/observations/batch-1.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout-2/observations/batch-2.jsonl",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/heldout-2/ids.json"
+    ]
+  }
+}

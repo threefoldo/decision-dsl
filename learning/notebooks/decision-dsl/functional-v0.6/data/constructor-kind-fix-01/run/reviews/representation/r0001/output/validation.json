@@ -1,0 +1,8 @@
+{
+  "envelope_valid": true,
+  "feedback_shape_and_scope_valid": true,
+  "required_gate_checks_and_permitted_hashed_citations_valid": true,
+  "gate_returned": true,
+  "controller_advanced": false,
+  "note": "Structural validation does not verify semantic judgments or independence."
+}

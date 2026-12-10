@@ -1,0 +1,24 @@
+{
+  "id": "3771:F-OBS-UNKNOWN-01",
+  "from_stage": "observation",
+  "to_stage": "manager",
+  "kind": "source-absent-evidence",
+  "basis": "proposal",
+  "affected_ids": [
+    "3771:U-allocation",
+    "3771:U-occurrence",
+    "3771:U-currency",
+    "3771:U-timing",
+    "3771:U-reason",
+    "3771:U-understanding",
+    "3771:U-context"
+  ],
+  "problem": "The frozen dialogue does not supply allocation part, completed donation/transfer, national currency, wall-clock/event dates, explicit cause of the one-dollar amount, answer satisfaction, or independent corroboration of attributed reports. These are preserved as unknown rather than negative or certain external facts.",
+  "evidence": [
+    "3771:E18-01",
+    "3771:E19-01",
+    "3771:E20-01"
+  ],
+  "requested_change": "Record these as unresolved source boundaries for this cycle. Retain turn-based timing and source-qualified denominations. Do not fabricate missing facts or rerun unchanged extraction; any later evidence enrichment requires a separately authorized new source snapshot/cycle.",
+  "disposition": "unresolved evidence boundary; no observation repair requested"
+}

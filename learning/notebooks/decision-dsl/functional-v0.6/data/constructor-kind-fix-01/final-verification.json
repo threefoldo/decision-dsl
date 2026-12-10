@@ -1,0 +1,59 @@
+{
+  "notebook": "learning/notebooks/decision-dsl/functional-v0.6/11_constructor_kind_repair.ipynb",
+  "notebook_sha256": "c46a52291cbaf01b190c7ae2f0734a062e991371ca9094c60ad2daf5b712a857",
+  "fresh_kernel_replay": "pass without errors or live model calls",
+  "visible_cells": true,
+  "executed_code_cells": 5,
+  "interactive_evidence_controls": [
+    {
+      "mode": "asserted",
+      "allocation_response_supported": true,
+      "donation_unknown": true,
+      "assertions": "pass"
+    },
+    {
+      "mode": "hypothetical",
+      "allocation_response_supported": false,
+      "donation_unknown": true,
+      "assertions": "pass"
+    },
+    {
+      "mode": "false",
+      "allocation_response_supported": false,
+      "donation_unknown": true,
+      "assertions": "pass"
+    },
+    {
+      "mode": "unknown",
+      "allocation_response_supported": false,
+      "donation_unknown": true,
+      "assertions": "pass"
+    },
+    {
+      "mode": "uncertain",
+      "allocation_response_supported": false,
+      "donation_unknown": true,
+      "assertions": "pass"
+    },
+    {
+      "mode": "unevidenced",
+      "allocation_response_supported": false,
+      "donation_unknown": true,
+      "assertions": "pass"
+    }
+  ],
+  "verified_artifacts": 163,
+  "historical_artifacts_preserved": {
+    "single-cycle-01": 168,
+    "two-loop-experiments-01": 667
+  },
+  "frozen_receipts": "verified",
+  "terminal": {
+    "status": "unresolved",
+    "reason": "explanation did not pass; no source-supported revision available",
+    "at": "2026-10-04T21:48:57.046376+00:00"
+  },
+  "current_source_errors": 0,
+  "current_response_conclusions": 10,
+  "test_scope": "51 relevant integration/controller tests plus source-account/projection invariants, six evidence-disposition controls, frozen-run integrity and executable notebook replay. No broad helper tests repeated because helper semantics unchanged."
+}

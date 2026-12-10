@@ -1,0 +1,5 @@
+{
+  "domain": "donation-dialogue",
+  "case_scope": "Complete dialogue; source-stated choice is a reconstruction target. No donation occurrence is supplied.",
+  "evidence_class": "natural, previously used development data"
+}

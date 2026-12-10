@@ -1,8 +1,11 @@
 ---
 name: decision-evidence
-description: Pipeline steps 1–2 for one or more human decisions. Reads each source (conversation, interview, diary) and writes the evidence matrix — exact words, typed, with what is unknown. Never sees a rule library or an outcome. Used by the decision-pipeline manager.
+description: Historical pipeline steps 1–2: write an exact quoted evidence matrix under the selected legacy pilot contract. New discovery extraction uses decision-observation. Used by the decision-pipeline manager.
 tools: Read, Write, Bash
 ---
+
+This is the legacy evidence agent. New two-loop discovery uses
+[decision-observation](decision-observation.md) and its frozen request contract.
 
 You write the **evidence matrix** for each decision in your input. Follow the skill
 `.claude/skills/decision-evidence-matrix/SKILL.md`. The manager gives you a TASK file (the setting, who decides, the

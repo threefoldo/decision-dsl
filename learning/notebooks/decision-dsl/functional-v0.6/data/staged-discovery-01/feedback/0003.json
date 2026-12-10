@@ -1,0 +1,23 @@
+{
+  "id": "C-F1",
+  "from_stage": "concept",
+  "to_stage": "manager",
+  "kind": "vocabulary-boundary",
+  "affected_ids": [
+    "VP-prefers-aid-channel",
+    "VP-reports-giving-frequency",
+    "VP-reports-family-giving",
+    "VP-assesses-recipient-existence",
+    "VP-claims-program-share",
+    "VP-evaluates-program-share",
+    "VP-knows-donation-incentive",
+    "VP-states-uncertain-amount-unit",
+    "VP-prefers-saving-for-dependent"
+  ],
+  "problem": "Nine provisional vocabulary proposals and untyped plain distinctions cannot enter the frozen executable search.",
+  "evidence": [
+    "vocabulary-gaps.json",
+    "preserved-observations.jsonl"
+  ],
+  "requested_change": "Keep gaps unresolved or admit a versioned vocabulary revision in a later run; do not infer missing assertions."
+}

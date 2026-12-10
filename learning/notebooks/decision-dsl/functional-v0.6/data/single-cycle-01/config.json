@@ -1,0 +1,61 @@
+{
+  "mode": "reconstruction",
+  "splits": {
+    "propose": [
+      "3771"
+    ],
+    "validate": [],
+    "test": []
+  },
+  "bounds": {
+    "max_iterations": 2,
+    "max_dispatches": 12,
+    "worker_timeout_seconds": 120,
+    "synthesis": {
+      "max_body_size": 2,
+      "max_candidates": 50,
+      "max_ground_sets": 300
+    },
+    "rule_search": {
+      "max_candidates": 30,
+      "max_steps": 10000
+    }
+  },
+  "inputs": {
+    "source": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/inputs/source.json"
+    ],
+    "scenario": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/inputs/scenario.json"
+    ],
+    "vocabulary": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/inputs/vocabulary.json"
+    ],
+    "seeds": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/inputs/seeds.json"
+    ],
+    "operators": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/inputs/operators.json"
+    ],
+    "primitives": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/inputs/primitives.json"
+    ],
+    "runtime": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/inputs/runtime.json"
+    ]
+  },
+  "workers": {
+    "concept": [
+      "/home/norman/anaconda3/envs/cc/bin/python",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+      "{request}"
+    ],
+    "rule": [
+      "/home/norman/anaconda3/envs/cc/bin/python",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+      "{request}"
+    ]
+  },
+  "parent_run": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run",
+  "rationale": "One additional real proposal dialogue using the same frozen input family and bounds, selected as the lowest numeric development ID not used in experiments 01."
+}

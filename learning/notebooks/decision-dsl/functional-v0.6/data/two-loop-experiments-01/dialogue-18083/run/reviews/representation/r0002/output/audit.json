@@ -1,0 +1,41 @@
+{
+  "permitted_hashes_valid": true,
+  "contracts_valid": true,
+  "source_spans_checked": 20,
+  "source_currency_records": {
+    "18083:O07-01": {
+      "source": "around $1500 per month",
+      "approximate": true,
+      "nominal_value": 1500,
+      "unit": "$",
+      "period": "month",
+      "national_currency": null
+    },
+    "18083:O14-01": {
+      "source": "$0-2",
+      "kind": "range",
+      "lower": 0,
+      "upper": 2,
+      "unit": "$",
+      "inclusivity": "not further specified",
+      "national_currency": null
+    },
+    "18083:O18-01": {
+      "source": "$1",
+      "value": 1,
+      "unit": "$",
+      "national_currency": null
+    },
+    "18083:O19-01": {
+      "source": "around $1 to $2",
+      "kind": "approximate range",
+      "lower": 1,
+      "upper": 2,
+      "unit": "$",
+      "exact_endpoints": false,
+      "national_currency": null
+    }
+  },
+  "evaluation_values_checked": 344,
+  "evaluation_mismatches": []
+}

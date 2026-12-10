@@ -1,0 +1,227 @@
+{
+  "phase": "explanation",
+  "verdict": "supported_bounded_diagnostic_explanation_with_unknown_retained",
+  "scope": "Named per-prerequisite status in two authored same-policy contexts; no observed workflow execution or human decision reconstruction.",
+  "case_records": [
+    {
+      "case_id": "ci-transfer-positive",
+      "status": "source_supported_diagnostic_derivation",
+      "rule_id": "r_070342d827e78cae2b023929",
+      "binding": {
+        "dependent": "publish",
+        "prerequisite": "lint",
+        "run": "F"
+      },
+      "proof_trace": [
+        {
+          "stage": "original_current_source",
+          "evidence_id": "ci-transfer-positive:E-context",
+          "support": "The authored F context explicitly supplies needs(publish,lint,F) and succeeded(lint,F)."
+        },
+        {
+          "stage": "current_observations",
+          "ids": [
+            "ci-transfer-positive:O-needs-lint",
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ]
+        },
+        {
+          "stage": "current_concept_evaluation",
+          "concept_id": "c_bdda15f30edb077a24b1",
+          "value": "true",
+          "source_row": "c_bdda15f30edb077a24b1:0",
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint",
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ]
+        },
+        {
+          "stage": "recorded_concept_fact",
+          "fact_id": "f_b652a5b53b25c22f68ef1c8c",
+          "proof_id": "p_5c7377fbb187030620df7aef"
+        },
+        {
+          "stage": "rule_instance",
+          "rule_id": "r_070342d827e78cae2b023929",
+          "proof_id": "p_9aa89a92b603ff6c4c0110f5",
+          "dependencies": [
+            "f_b652a5b53b25c22f68ef1c8c"
+          ]
+        },
+        {
+          "stage": "conclusion",
+          "fact_id": "f_1d7e9ef3d2b561766eac00af",
+          "atom": "dependency_satisfied(publish,lint,F)"
+        }
+      ],
+      "interpretation": "The named prerequisite succeeded in the dependent job run. This does not entail observed publish execution or completion of every prerequisite."
+    },
+    {
+      "case_id": "ci-transfer-unknown",
+      "status": "evidence_limited_unknown",
+      "rule_id": "r_070342d827e78cae2b023929",
+      "source_facts": [
+        "needs(publish,lint,G)",
+        "succeeded(lint,F)"
+      ],
+      "current_same_run_value": "unknown",
+      "missing": "succeeded(lint,G)",
+      "recorded_same_run_row": "c_bdda15f30edb077a24b1:2",
+      "recorded_exclusion": "not-positive-certain-evidence",
+      "blocked_reason": "c_bdda15f30edb077a24b1",
+      "broad_relation": {
+        "concept_id": "c_5d3a945fa61f11f288d0",
+        "value": "true",
+        "binding": [
+          "publish",
+          "lint",
+          "G",
+          "F"
+        ],
+        "fact_id": "f_9e7dd047f4cea79e8fe817eb",
+        "used_by_rule": false
+      },
+      "dependency_conclusion_derived": false,
+      "job_started_derived": false,
+      "qualification": "No derivation does not establish dependency failure; no success observation for G is supplied."
+    }
+  ],
+  "candidate_dispositions": [
+    {
+      "id": "r_070342d827e78cae2b023929",
+      "kind": "rule",
+      "disposition": "current_scoped_hypothesis_supported",
+      "current_scope": [
+        "ci-transfer-positive",
+        "ci-transfer-unknown"
+      ],
+      "operational_meaning": "A semantic status head over the same-run linked concept; no additional whole-workflow computation.",
+      "current_positive_rule_instances": 1,
+      "current_blocked_scope_challenges": 1,
+      "prior_scope_use": "Prior workflow-prerequisites case scope retained as provenance, not inherited evidence of current applicability.",
+      "admission": "not_proposed"
+    },
+    {
+      "id": "c_bdda15f30edb077a24b1",
+      "kind": "concept",
+      "disposition": "current_linked_computation_supported",
+      "current_positive_bindings": 1,
+      "current_fully_bound_unknown_query_bindings": 1,
+      "current_partial_unknown_bindings": 1,
+      "usefulness": "Preserves dependent/prerequisite/run linkage and prevents observed F success from supplying G evidence.",
+      "admission": "not_proposed"
+    }
+  ],
+  "theory_admission": {
+    "candidates": [],
+    "reason": "Current literal applicability and same-policy reuse behavior are supported, but this evaluation does not demonstrate additional positive multi-case reuse or a new useful rule computation/compression beyond the already-pinned theory. The sole rule gives a semantic name to its concept result. No general transfer, discovery or independent implementation-validity claim is warranted. Exact prior definitions remain hypotheses in current review; no new admission is inferred from their inherited status or one target match."
+  },
+  "metrics": {
+    "proposal_contexts": 2,
+    "diagnostic_queries": 2,
+    "diagnostic_query_positive_matches": 1,
+    "diagnostic_query_unknowns": 1,
+    "observed_decisions": 0,
+    "observed_workflow_outcomes": 0,
+    "rule_candidates": 1,
+    "canonical_fired_rule_instances": 1,
+    "rule_proof_paths": 1,
+    "blocked_rule_case_pairs": 1,
+    "derived_dependency_facts": 1,
+    "derived_job_started_facts": 0,
+    "rival_target_facts": 0,
+    "positive_case_facts": 8,
+    "unknown_case_facts": 3,
+    "positive_case_proofs": 8,
+    "unknown_case_proofs": 3,
+    "search_steps": 18,
+    "template_variants_visited": 1,
+    "unvisited_template_variants": 0,
+    "search_errors": 0
+  },
+  "retained_limits": [
+    "Both cases are authored within-policy controls, not independent workflow logs or observed personal decisions.",
+    "The G success result is absent; override status in that context is unspecified.",
+    "All-prerequisite aggregation, conditional overrides, temporal ordering and workflow eligibility are not executable conclusions of this program.",
+    "Recorded concept proofs are flattened source leaves in search; this review stitched their current synthesis bindings and original observations into the provenance trace.",
+    "No independent prediction, external source revalidation, benchmark, helper replay or cross-domain transfer evaluation performed.",
+    "Review is independent of this case extraction/construction execution, with prior helper/worker authorship, prior seed-format exposure, same-system and same-reviewer-across-phases limitations."
+  ],
+  "provenance": {
+    "request": {
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/request.json",
+      "sha256": "a269e4c1efe8f0bb438137e4891e9345f7d0295b98a0f34df496bc5857056a58"
+    },
+    "reviewer": "concept_implementation agent in current-case evaluator role",
+    "current_case_extraction_authored_by_reviewer": false,
+    "current_case_constructor_execution_performed_by_reviewer": false,
+    "prior_implementation_authorship": [
+      "Initial synthesis.py helper and tests",
+      "CI-policy rule_worker.py"
+    ],
+    "prior_seed_format_exposure": true,
+    "earlier_representation_review_by_same_agent": true,
+    "independence": "Independent of this transfer experiment case extraction and constructor executions; not external, implementation-independent, or independent between its two evaluator phases.",
+    "prior_verdicts_consulted_for_this_explanation": false,
+    "prior_theory_review_conclusions_read": false,
+    "prior_theory_scope_used_as_current_proof": false,
+    "prohibited_material_accessed": [],
+    "split_access": {
+      "propose": [
+        "ci-transfer-positive",
+        "ci-transfer-unknown"
+      ],
+      "validate": [],
+      "test": []
+    },
+    "mechanical_checks": {
+      "pinned_files_hash_verified": 27,
+      "current_registry_equals_search_candidates": true,
+      "schema_bound_head_checks": 1,
+      "exact_recorded_rule_substitution_checks": 1,
+      "source_leaf_rows_match_current_input": true,
+      "all_proof_endpoints_resolve": true,
+      "input_outcome_facts": 0
+    },
+    "actions": "Read current pinned source, scenario, instructions and observation/concept/rule artifacts; inspect exact recorded definitions and values; mechanically check hashes, types, proof endpoints, source rows and rule substitutions; write this review only.",
+    "generator_search_or_benchmark_executed": false,
+    "controller_advanced": false,
+    "repairs_performed": false
+  },
+  "prior_scopes_retained_as_hypotheses": {
+    "concept": [
+      {
+        "id": "c_bdda15f30edb077a24b1",
+        "kind": "concept",
+        "scope": {
+          "domain": "workflow-prerequisites",
+          "cases": [
+            "ci-positive",
+            "ci-other-run",
+            "ci-other-job",
+            "ci-missing",
+            "ci-two-prerequisites"
+          ]
+        },
+        "use": "hypothesis-requiring-current-review"
+      }
+    ],
+    "rule": [
+      {
+        "id": "r_070342d827e78cae2b023929",
+        "kind": "rule",
+        "scope": {
+          "domain": "workflow-prerequisites",
+          "cases": [
+            "ci-positive",
+            "ci-other-run",
+            "ci-other-job",
+            "ci-missing",
+            "ci-two-prerequisites"
+          ]
+        },
+        "use": "hypothesis-requiring-current-review"
+      }
+    ]
+  }
+}

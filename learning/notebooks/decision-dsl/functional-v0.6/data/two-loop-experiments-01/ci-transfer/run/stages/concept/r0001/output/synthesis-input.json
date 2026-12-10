@@ -1,0 +1,390 @@
+{
+  "schema": {
+    "predicates": {
+      "needs": {
+        "arguments": [
+          "DependentJob",
+          "PrerequisiteJob",
+          "Run"
+        ]
+      },
+      "succeeded": {
+        "arguments": [
+          "PrerequisiteJob",
+          "Run"
+        ]
+      },
+      "dependency_satisfied": {
+        "arguments": [
+          "DependentJob",
+          "PrerequisiteJob",
+          "Run"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0,
+          1,
+          2
+        ]
+      },
+      "job_started": {
+        "arguments": [
+          "DependentJob",
+          "Run"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "cases": [
+    "ci-transfer-positive",
+    "ci-transfer-unknown"
+  ],
+  "observations": [
+    {
+      "id": "ci-transfer-positive:O-needs-lint",
+      "case_id": "ci-transfer-positive",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "publish"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "lint"
+          },
+          {
+            "type": "Run",
+            "value": "F"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-transfer-positive:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "kind": "observation",
+      "semantic_kind": "authored-context-assertion",
+      "utterance_time": null,
+      "event_time": null,
+      "claim_id": "ci-transfer-positive:C-context",
+      "truth_scope": "Explicit supplied authored assertion; not empirical verification from workflow logs"
+    },
+    {
+      "id": "ci-transfer-positive:O-succeeded-lint-F",
+      "case_id": "ci-transfer-positive",
+      "atom": {
+        "predicate": "succeeded",
+        "arguments": [
+          {
+            "type": "PrerequisiteJob",
+            "value": "lint"
+          },
+          {
+            "type": "Run",
+            "value": "F"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-transfer-positive:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "kind": "observation",
+      "semantic_kind": "authored-context-assertion",
+      "utterance_time": null,
+      "event_time": null,
+      "claim_id": "ci-transfer-positive:C-context",
+      "truth_scope": "Explicit supplied authored assertion; not empirical verification from workflow logs"
+    },
+    {
+      "id": "ci-transfer-unknown:O-needs-lint",
+      "case_id": "ci-transfer-unknown",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "publish"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "lint"
+          },
+          {
+            "type": "Run",
+            "value": "G"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-transfer-unknown:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "kind": "observation",
+      "semantic_kind": "authored-context-assertion",
+      "utterance_time": null,
+      "event_time": null,
+      "claim_id": "ci-transfer-unknown:C-context",
+      "truth_scope": "Explicit supplied authored assertion; not empirical verification from workflow logs"
+    },
+    {
+      "id": "ci-transfer-unknown:O-succeeded-lint-F",
+      "case_id": "ci-transfer-unknown",
+      "atom": {
+        "predicate": "succeeded",
+        "arguments": [
+          {
+            "type": "PrerequisiteJob",
+            "value": "lint"
+          },
+          {
+            "type": "Run",
+            "value": "F"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-transfer-unknown:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "kind": "observation",
+      "semantic_kind": "authored-context-assertion",
+      "utterance_time": null,
+      "event_time": null,
+      "claim_id": "ci-transfer-unknown:C-context",
+      "truth_scope": "Explicit supplied authored assertion; not empirical verification from workflow logs"
+    }
+  ],
+  "evidence_records": [
+    {
+      "id": "ci-transfer:E-policy",
+      "words": "Use `jobs.<job_id>.needs` to identify any jobs that must complete successfully before this job will run.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+      "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "source_version": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "locator": "quote; Defining prerequisite jobs, lines 59\u201371",
+      "speaker": "GitHub documentation",
+      "evidence_class": "official-policy",
+      "utterance_time": null,
+      "event_time": null,
+      "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-jobs",
+      "retrieved": "2026-10-03"
+    },
+    {
+      "id": "ci-transfer:E-summary",
+      "words": "For the ordinary dependency gate, every declared prerequisite must succeed. The documented job3 example has two prerequisites. Conditions such as always() can permit continuation despite a prerequisite not succeeding. Dependency success is a prerequisite check; it does not establish execution of the dependent job.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+      "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "source_version": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "locator": "summary",
+      "speaker": "provided authored material",
+      "evidence_class": "provided explanatory summary; distinct from verbatim official quote",
+      "utterance_time": null,
+      "event_time": null
+    },
+    {
+      "id": "ci-transfer-positive:E-context",
+      "words": "In run F, publish needs lint. lint completed successfully in run F. No overriding condition is specified.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+      "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "source_version": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "locator": "contexts[ci-transfer-positive].words",
+      "speaker": "provided authored material",
+      "evidence_class": "authored scenario assertions; no observed workflow run",
+      "utterance_time": null,
+      "event_time": null
+    },
+    {
+      "id": "ci-transfer-unknown:E-context",
+      "words": "In run G, publish needs lint. lint completed successfully in run F. No success for lint in run G is supplied.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+      "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "source_version": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "locator": "contexts[ci-transfer-unknown].words",
+      "speaker": "provided authored material",
+      "evidence_class": "authored scenario assertions; no observed workflow run",
+      "utterance_time": null,
+      "event_time": null
+    }
+  ],
+  "claim_records": [
+    {
+      "id": "ci-transfer:C-policy",
+      "content": "The supplied quote describes needs prerequisites that must complete successfully before dependent jobs run. The supplied summary says every declared prerequisite must succeed under the ordinary gate and notes conditional overrides such as always(). This is normative policy evidence; it does not record dependent-job execution.",
+      "evidence_ids": [
+        "ci-transfer:E-policy",
+        "ci-transfer:E-summary"
+      ],
+      "semantic_kind": "normative-policy",
+      "policy_scope": "ordinary gate with exceptions noted in provided summary"
+    },
+    {
+      "id": "ci-transfer-positive:C-context",
+      "case_id": "ci-transfer-positive",
+      "content": "In run F, publish needs lint. lint completed successfully in run F. No overriding condition is specified.",
+      "evidence_ids": [
+        "ci-transfer-positive:E-context"
+      ],
+      "semantic_kind": "authored-context",
+      "truth_scope": "Explicit facts supplied in this context, not verified execution-log events",
+      "utterance_time": null,
+      "event_time": null
+    },
+    {
+      "id": "ci-transfer-unknown:C-context",
+      "case_id": "ci-transfer-unknown",
+      "content": "In run G, publish needs lint. lint completed successfully in run F. No success for lint in run G is supplied.",
+      "evidence_ids": [
+        "ci-transfer-unknown:E-context"
+      ],
+      "semantic_kind": "authored-context",
+      "truth_scope": "Explicit facts supplied in this context, not verified execution-log events",
+      "utterance_time": null,
+      "event_time": null
+    }
+  ],
+  "coverage": [
+    {
+      "evidence_id": "ci-transfer:E-policy",
+      "disposition": "natural-language-policy",
+      "claim_ids": [
+        "ci-transfer:C-policy"
+      ]
+    },
+    {
+      "evidence_id": "ci-transfer:E-summary",
+      "disposition": "qualified-summary",
+      "claim_ids": [
+        "ci-transfer:C-policy"
+      ]
+    },
+    {
+      "case_id": "ci-transfer-positive",
+      "evidence_id": "ci-transfer-positive:E-context",
+      "disposition": "represented",
+      "observation_ids": [
+        "ci-transfer-positive:O-needs-lint",
+        "ci-transfer-positive:O-succeeded-lint-F"
+      ],
+      "claim_ids": [
+        "ci-transfer-positive:C-context"
+      ],
+      "target_ids": [
+        "ci-transfer-positive:T-dependency-lint"
+      ],
+      "scope": "Publish is DependentJob, lint is PrerequisiteJob; success is explicitly in run F in both source contexts."
+    },
+    {
+      "case_id": "ci-transfer-unknown",
+      "evidence_id": "ci-transfer-unknown:E-context",
+      "disposition": "represented",
+      "observation_ids": [
+        "ci-transfer-unknown:O-needs-lint",
+        "ci-transfer-unknown:O-succeeded-lint-F"
+      ],
+      "claim_ids": [
+        "ci-transfer-unknown:C-context"
+      ],
+      "target_ids": [
+        "ci-transfer-unknown:T-dependency-lint"
+      ],
+      "scope": "Publish is DependentJob, lint is PrerequisiteJob; success is explicitly in run F in both source contexts."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "ci-transfer-unknown:G-result",
+      "case_id": "ci-transfer-unknown",
+      "evidence_ids": [
+        "ci-transfer-unknown:E-context"
+      ],
+      "problem": "No lint success in run G is supplied. Lint success in run F is retained as F; absence of G result is unknown, not observed failure."
+    },
+    {
+      "id": "ci-transfer:G-execution-scope",
+      "evidence_ids": [
+        "ci-transfer:E-policy",
+        "ci-transfer:E-summary",
+        "ci-transfer-positive:E-context",
+        "ci-transfer-unknown:E-context"
+      ],
+      "problem": "No dependent-job execution or workflow log is supplied. Dependency queries do not imply job_started. No override is specified in the positive context; unknown-context override status is not supplied. Policy exceptions are retained in claim records, not computed in this vocabulary."
+    }
+  ],
+  "vocabulary_proposals": [],
+  "interpretation_contract": {
+    "evidence_class": "official normative policy with authored scenario facts; no observed workflow run",
+    "fresh_grounding": "All observations grounded directly in this pinned source with new case/job/run identities; no previous positive values reused.",
+    "query_targets": "Separate per-dependency diagnostic queries only, no observed gate outcome or start.",
+    "absence": "Unknown; no negative succeeded facts invented.",
+    "policy": "Normative text retained as grounded account, not executable concepts/rule bodies."
+  },
+  "bounds": {
+    "max_body_size": 2,
+    "max_candidates": 50,
+    "max_ground_sets": 300
+  },
+  "prior_concepts": [
+    {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "DependentJob"
+        },
+        {
+          "name": "v1",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v2",
+          "type": "Run"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "needs",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "succeeded",
+            "arguments": [
+              "v1",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown",
+      "id": "c_bdda15f30edb077a24b1"
+    }
+  ],
+  "proof_patterns": []
+}

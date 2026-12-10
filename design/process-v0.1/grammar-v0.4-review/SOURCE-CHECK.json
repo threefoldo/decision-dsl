@@ -1,0 +1,129 @@
+{
+  "source": "../data/decision-corpus/dialogue-persuasion-for-good/persuasionforgood.zip",
+  "sha256": "8d400dcb57e3c45ee7553742562679614abbc197536e9ed57ff77def6e176621",
+  "member": "persuasionforgood_corpus/utterances.jsonl",
+  "conversation": "4365",
+  "scope": "Dialogue only; no outcome or other participant records used for this source check.",
+  "records": [
+    {
+      "line": 4366,
+      "id": "4365",
+      "role": 0,
+      "text": "Have you ever heard of \"Save the Children\"? It an agency that helps children in underdeveloped and developing countries."
+    },
+    {
+      "line": 4367,
+      "id": "4366",
+      "role": 1,
+      "text": "No, I actually haven't . Do you have any more information about the organization that you could tell me?"
+    },
+    {
+      "line": 4368,
+      "id": "4367",
+      "role": 0,
+      "text": "it is not sponsored or supported by any governmental agencies and it helps children abroad and within the US. You would be shocked at how many children live in poverty here in the United States."
+    },
+    {
+      "line": 4369,
+      "id": "4368",
+      "role": 1,
+      "text": "I have an idea. Whats a more specific idea of what you do? How do you help? Whats their overall goal?"
+    },
+    {
+      "line": 4370,
+      "id": "4369",
+      "role": 0,
+      "text": "Well, a very specific goal right is to help the children that are separated from their parents due to our current immigration problem. Can you imagine someone taking your small child away from you and not knowing where they are going, who is going to be caring for them, or if you will ever be able to see them again? As a mother, that thought is horrifying. "
+    },
+    {
+      "line": 4371,
+      "id": "4370",
+      "role": 1,
+      "text": "It is horrifying, I could not even imagine. What do you need me to do?"
+    },
+    {
+      "line": 4372,
+      "id": "4371",
+      "role": 0,
+      "text": "Save the Children has committed to providing some of the care and needs for these children until they can be reunited with their parents. Would you be willing to donate your pay for this task to Save the Children so they can continue to provide care for these misplaced children? "
+    },
+    {
+      "line": 4373,
+      "id": "4372",
+      "role": 1,
+      "text": "My pay? As in my weekly paycheck? Or are there any other payment options, as I have bills to pay."
+    },
+    {
+      "line": 4374,
+      "id": "4373",
+      "role": 0,
+      "text": "No, but you could donate part of your pay for this particular task here. Say, maybe half of your payment for this task or even the whole thing?"
+    },
+    {
+      "line": 4375,
+      "id": "4374",
+      "role": 1,
+      "text": "I will happily donate my whole payment for this task. :)"
+    },
+    {
+      "line": 4376,
+      "id": "4375",
+      "role": 0,
+      "text": "Thank you! Save the Children is a very reputable charity and your donation will mean so much!"
+    },
+    {
+      "line": 4377,
+      "id": "4376",
+      "role": 1,
+      "text": "I am so grateful there is a way for me to help financially!!!"
+    },
+    {
+      "line": 4378,
+      "id": "4377",
+      "role": 0,
+      "text": "It really is a great charity and has been around for over 100 years! And while the current immigration crisis is a relatively new problem, they stand ready to help in whatever capacity they can."
+    },
+    {
+      "line": 4379,
+      "id": "4378",
+      "role": 1,
+      "text": "That is fantastic to hear!!"
+    },
+    {
+      "line": 4380,
+      "id": "4379",
+      "role": 0,
+      "text": "It has been a pleasure chatting with you and donating your task pay to this fine cause should get you some good Karma for the remainder of your day!!"
+    },
+    {
+      "line": 4381,
+      "id": "4380",
+      "role": 1,
+      "text": "Thank you! You will as well for all the hard work you're putting towards this magnificent charity. "
+    },
+    {
+      "line": 4382,
+      "id": "4381",
+      "role": 0,
+      "text": "You are quite welcome!!"
+    },
+    {
+      "line": 4383,
+      "id": "4382",
+      "role": 1,
+      "text": "You can send me the information with the email you have on file for me. :)"
+    },
+    {
+      "line": 4384,
+      "id": "4383",
+      "role": 0,
+      "text": "ok, I will get it out to as soon as possible!"
+    },
+    {
+      "line": 4385,
+      "id": "4384",
+      "role": 1,
+      "text": "Thank you so much for your time and the effort you are putting towards this very reputable charity!!"
+    }
+  ]
+}

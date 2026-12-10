@@ -1,0 +1,54 @@
+{
+  "notebook": "learning/notebooks/decision-dsl/functional-v0.6/10_single_discovery_cycle.ipynb",
+  "notebook_sha256": "163a6cf866d4024e3c1344b3526f5ba353c8f0ed35e846b9b2fc17f29410337d",
+  "fresh_kernel_replay": "pass; all nonblank code cells executed top to bottom without model calls or errors",
+  "executed_code_cells": 7,
+  "visible_cells": true,
+  "solveit_registration": "line/cell prompt and line context verified; live backend untested",
+  "interactive_controls": [
+    {
+      "remove_reply": false,
+      "replace_target": false,
+      "affected_response_supported": true,
+      "report_concept_unchanged": true,
+      "donation_unknown": true,
+      "assertions": "pass"
+    },
+    {
+      "remove_reply": false,
+      "replace_target": true,
+      "affected_response_supported": true,
+      "report_concept_unchanged": true,
+      "donation_unknown": true,
+      "assertions": "pass"
+    },
+    {
+      "remove_reply": true,
+      "replace_target": false,
+      "affected_response_supported": false,
+      "report_concept_unchanged": true,
+      "donation_unknown": true,
+      "assertions": "pass"
+    },
+    {
+      "remove_reply": true,
+      "replace_target": true,
+      "affected_response_supported": false,
+      "report_concept_unchanged": true,
+      "donation_unknown": true,
+      "assertions": "pass"
+    }
+  ],
+  "verified_artifact_files": 168,
+  "previous_archive_files_preserved": 667,
+  "frozen_receipts": "verified using archived cycle.status",
+  "terminal": {
+    "status": "unresolved",
+    "reason": "explanation did not pass; no source-supported revision available",
+    "at": "2026-10-04T21:28:13.902728+00:00"
+  },
+  "original_search_rejected_observations": 39,
+  "local_control_response_conclusions": 10,
+  "local_control_donation": "unknown",
+  "test_scope": "Offline notebook replay, local schema-repair and budget controls, frozen artifact identity. No live constructor source or contracts changed; no broad implementation test rerun."
+}

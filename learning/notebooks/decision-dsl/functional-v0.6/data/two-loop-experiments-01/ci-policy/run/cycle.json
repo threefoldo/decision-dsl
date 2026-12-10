@@ -1,0 +1,85 @@
+{
+  "version": "2.0",
+  "pending": null,
+  "reviews": {
+    "11867a2f850561fd51dd6f9a52722044e2f24e96741bb21c69d1fbbb7c6be06b": "reviews/representation/r0001"
+  },
+  "review_requests": {
+    "reviews/representation/r0001": "438a7b3f6d7b7fd77a82a15c73ea658d93a6976df96208ba01a3cd37d160009d"
+  },
+  "review_receipts": {
+    "reviews/representation/r0001": "c2eae61e1fdbf392a0d3bed7a0e4046dbf255b5ef7d62bb785ddca7f96bb2681"
+  },
+  "review_uses": {
+    "11867a2f850561fd51dd6f9a52722044e2f24e96741bb21c69d1fbbb7c6be06b": 2
+  },
+  "feedback_seen": [
+    "a3d37c92a565e0e7617ac9ac796911d75580f7a685cdf4db110c1f98d74fead3",
+    "5a016d2f8fd524924f168213e17c9846ae6b5031a6a670d94e3459399fc2caaf"
+  ],
+  "events": [
+    {
+      "event": "finished",
+      "phase": "observation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/observation/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "feedback",
+      "id": "github-needs:F-scope-boundary",
+      "to_stage": "manager"
+    },
+    {
+      "event": "finished",
+      "phase": "concept",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/concept/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "representation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/reviews/representation/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "rule",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/rule/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "explanation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/request.json",
+      "passed": false
+    },
+    {
+      "event": "feedback",
+      "id": "ci:F-execution-not-warranted",
+      "to_stage": "rule"
+    },
+    {
+      "event": "finished",
+      "phase": "rule",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/rule/r0002/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "explanation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/request.json",
+      "passed": true
+    }
+  ],
+  "terminal": {
+    "status": "complete",
+    "reason": "Both loop gates passed with recorded reviewer evidence",
+    "at": "2026-10-03T18:25:09.613493+00:00"
+  },
+  "metrics": {
+    "worker_calls": 1,
+    "worker_seconds": 0.03199406526982784,
+    "review_cache_hits": 1,
+    "human_interventions_recorded": 0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "C-F2",
+  "from_stage": "concept",
+  "to_stage": "manager",
+  "kind": "runtime-time-boundary",
+  "affected_ids": [
+    "at",
+    "before"
+  ],
+  "problem": "Pinned at maps absent time to zero, and ground-atom repetitions collapse to one runtime turn. Temporal acceptance needs actual evidence times.",
+  "evidence": [
+    "runtime/search.rkt:523",
+    "runtime/search.rkt:393",
+    "generate_execute.py"
+  ],
+  "requested_change": "Retain unknown for missing-time temporal values; use a later versioned runtime if event-occurrence identity or unknown time is required."
+}

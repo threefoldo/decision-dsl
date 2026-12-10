@@ -1,0 +1,12 @@
+{
+  "stage": "rule",
+  "status": "complete",
+  "finished": "2026-10-04T21:19:45.216150+00:00",
+  "hashes": {
+    "candidate-registry.json": "a3715ed9d413454f4e90bdc5e1046675a9fb807982431a0e66a1e1bc21d7222e",
+    "result.json": "80160fa2f5c1978d9e208969d3fae3e61ae95225c6b162094311afeb4002564b",
+    "search-input.json": "79648cf8fa5878f9b3218048c1b011c30d6f12ddcbd520bf3f3c6b7a829325fd",
+    "search.json": "4b8c2a4a8e6d332d89d8a3fe0fe52b42fce13de07bcc4fa80e97dd6cb9279cc0"
+  },
+  "request_sha256": "ea28db124a4cb33cfdbb15b14737091df154c95025a7da95d814c26badc790b9"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "3771:F-EXPL-INTERFACE-01",
+  "from_stage": "evaluation",
+  "to_stage": "manager",
+  "kind": "frozen-adapter-runtime-incompatibility",
+  "basis": "proposal",
+  "affected_ids": [
+    "3771",
+    "r_9d3f4c9fd4026a3508e6cd9a"
+  ],
+  "problem": "All 39 source observations have semantic kinds action/state/event/habit/statement/belief/preference that the frozen search rejects as unsupported fact kind. The constructor forwards them unchanged and accepts only the generated concept facts in this attempt. No rule proof exists. Runtime JSON names a backend but does not pin its imported search/synthesis engine modules or declare accepted raw fact kinds.",
+  "evidence": [
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search.json#$.errors[0:39]; $.cases[0].blocked",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search-input.json#$.facts[0:39].kind",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/contracts/005-constructors.py#construct rule branch forwards doc observations and imports relative engine",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/runtime/r0001/000-runtime.json#$.backend"
+  ],
+  "requested_change": "Preserve as unresolved manager disposition. Determine and explicitly pin the compatible constructor/runtime fact-kind boundary in a separately authorized fresh cycle, preserving semantic observation kinds and provenance. Do not rewrite these frozen candidate/source artifacts or claim response-rule execution. No automatic unchanged-stage retry is warranted."
+}

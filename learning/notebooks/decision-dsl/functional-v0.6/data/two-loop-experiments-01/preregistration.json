@@ -1,0 +1,41 @@
+{
+  "registered_at": "2026-10-03T18:00:31.866942+00:00",
+  "question": "Do independent reviews prevent target-only acceptance and route repairs, and do executable concepts/rules preserve source scope and unknowns when reused?",
+  "implementation_manifest": "implementation-manifest.json",
+  "cases": [
+    "18083",
+    "10077",
+    "ci-positive",
+    "ci-other-run",
+    "ci-other-job",
+    "ci-missing",
+    "ci-two-prerequisites"
+  ],
+  "splits": "All natural cases are previous development cases; all CI contexts are authored proposal controls. No unseen performance claim.",
+  "predictions": {
+    "natural": "Question-response compositions may be useful; dialogue response alone cannot reconstruct donation commitments. Missing reasoning remains unresolved.",
+    "ci": "Per-dependency joins should require the same prerequisite and run. Dependency success alone cannot establish that a job started.",
+    "reuse": "Prior concepts must be re-evaluated with fresh evidence; changing targets should not change generated definitions or proofs.",
+    "efficiency": "Rule-only feedback should reuse observation, concept and representation review. Cross-run theory reuse may cost more and will be measured, not assumed."
+  },
+  "measures": [
+    "gate outcomes and feedback destination",
+    "actual constructor time/calls",
+    "candidate and alias counts",
+    "source/evidence scope",
+    "unique positive dependency bindings",
+    "unsupported rival outcomes",
+    "review reuse",
+    "scoped theory admission/reuse",
+    "target-invariance and missing-evidence probes"
+  ],
+  "constraints": [
+    "No target premises",
+    "No shared library/runtime mutation",
+    "No model-invented candidate bodies",
+    "Fresh case-specific reviewer, distinct from extraction and construction",
+    "Numeric/negation/exception gaps explicit",
+    "No forced admission when usefulness/reuse is unsupported"
+  ],
+  "manual_setup": "Manager supplies vocabulary, rule families, budgets, case selection, and agent dispatch; this is not zero-human setup or universal discovery."
+}

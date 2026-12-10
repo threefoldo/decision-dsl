@@ -1,0 +1,21 @@
+{
+  "id": "10077:F-explanation-unresolved-choice",
+  "from_stage": "evaluation",
+  "to_stage": "manager",
+  "kind": "source-absent-reasoning",
+  "basis": "proposal",
+  "affected_ids": [
+    "10077",
+    "10077:T20"
+  ],
+  "problem": "The active source-grounded response rule yields seven response occurrences but no donation commitment reconstruction. The dialogue states the final 25 declaration while leaving the persuadee reason chain and recipient/currency/final schedule unresolved.",
+  "evidence": [
+    "10077:E06",
+    "10077:E15",
+    "10077:E18",
+    "10077:E20",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/rule/search.json#target_checks[10077:T20]",
+    "10077:G-reason"
+  ],
+  "requested_change": "Preserve this bounded run as unresolved for donation-choice reconstruction. Do not convert final target atoms into premises or erase probable/conditional qualifications to force a match. A new sourced reasoning account or deliberately different explanatory scope requires a fresh declared input/run."
+}

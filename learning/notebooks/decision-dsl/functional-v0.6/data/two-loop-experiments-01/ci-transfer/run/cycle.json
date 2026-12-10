@@ -1,0 +1,67 @@
+{
+  "version": "2.0",
+  "pending": null,
+  "reviews": {
+    "60f4a13ed8140cc76302c2ea734b85ee56f1555416c420cce5f1886ee6064952": "reviews/representation/r0001"
+  },
+  "review_requests": {
+    "reviews/representation/r0001": "f48fbfe450365225e7bf7216159e9d0725a2017d1f73a313dc0fc61db3974b97"
+  },
+  "review_receipts": {
+    "reviews/representation/r0001": "290e67b4b9337141a6d2662a35512319c4ae18740e1dba4a9596b734ed105617"
+  },
+  "review_uses": {
+    "60f4a13ed8140cc76302c2ea734b85ee56f1555416c420cce5f1886ee6064952": 1
+  },
+  "feedback_seen": [
+    "27886295ad3c5b58e6b7792b4c0f0fde466e9f8dee6c47593a219261f57d576f"
+  ],
+  "events": [
+    {
+      "event": "finished",
+      "phase": "observation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/observation/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "feedback",
+      "id": "ci-transfer:F-evidence-boundary",
+      "to_stage": "manager"
+    },
+    {
+      "event": "finished",
+      "phase": "concept",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/concept/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "representation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/reviews/representation/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "rule",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/rule/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "explanation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/request.json",
+      "passed": true
+    }
+  ],
+  "terminal": {
+    "status": "complete",
+    "reason": "Both loop gates passed with recorded reviewer evidence",
+    "at": "2026-10-03T18:45:28.892967+00:00"
+  },
+  "metrics": {
+    "worker_calls": 2,
+    "worker_seconds": 0.0635923920199275,
+    "review_cache_hits": 0,
+    "human_interventions_recorded": 0
+  }
+}

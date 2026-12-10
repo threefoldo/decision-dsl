@@ -1,0 +1,616 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "Revised active dependency rule passes the scoped explanation gate. Unsupported execution candidate remains rejected and preserved. Two candidates qualify only as tested scoped workspace hypotheses on these authored controls.",
+  "payload": {
+    "gate": {
+      "phase": "explanation",
+      "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+      "checks": {
+        "intermediate_grounding": {
+          "status": "pass",
+          "reason": "Current active dependency_satisfied claims preserve exact named prerequisite and run, grounded in current needs/succeeded source assertions. Unsupported starts remain in the labelled full candidate pool but no active fact/proof asserts them.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+              "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+              "locator": "quote, separately authored summary and all five authored contexts"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/observation/semantic-store.json",
+              "sha256": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15",
+              "locator": "needs/succeeded Run and PrerequisiteJob bindings, query-only targets, gaps"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/concept/synthesis.json",
+              "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+              "locator": "c_bdda15f30edb077a24b1 evaluations in all five contexts; c_5d3a945fa61f11f288d0 and c_8c28efc19f83d1063274 wider joins"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search.json",
+              "sha256": "6f6fb15c9eaab67fd6f4bda11011ff0c667b1a08ceffa7923deb0a718d4ff7e0",
+              "locator": "current active cases, two grounded dependency_satisfied proofs and four unknown queries; zero job_started"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/candidate-registry.json",
+              "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+              "locator": "r_070342d827e78cae2b023929 generated definition"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/active-selection.json",
+              "sha256": "ceab03d86b2cb0a56721ad233765c897165b13416705509ba4c31eda516869cc",
+              "locator": "explicit rejected candidate ID, active IDs, preserved feedback provenance"
+            }
+          ]
+        },
+        "executable_validity": {
+          "status": "pass",
+          "reason": "Independent direct proof audit finds all 29 active and 31 full-pool proof records consistent with their written definitions and positive source/concept bindings. Active selection preserves generated definitions and records the exact proposal-feedback rejection; finite searches complete within declared bounds.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search-input.json",
+              "sha256": "c5a34c26214c9a610e41870380e5a1bcc0d14668642290d10031eefc4b9dad22",
+              "locator": "current source/concept premises, active declared template and separate queries"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search.json",
+              "sha256": "6f6fb15c9eaab67fd6f4bda11011ff0c667b1a08ceffa7923deb0a718d4ff7e0",
+              "locator": "current active cases, two grounded dependency_satisfied proofs and four unknown queries; zero job_started"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/candidate-registry.json",
+              "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+              "locator": "r_070342d827e78cae2b023929 generated definition"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/active-selection.json",
+              "sha256": "ceab03d86b2cb0a56721ad233765c897165b13416705509ba4c31eda516869cc",
+              "locator": "explicit rejected candidate ID, active IDs, preserved feedback provenance"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search-all.json",
+              "sha256": "54a8345e9b49a688747e8b7679a7cd4be67a3c51bd1a88ac30a533a4e2176c00",
+              "locator": "preserved full-pool job_started hypotheses and narrow dependency facts"
+            }
+          ]
+        },
+        "applicability": {
+          "status": "pass",
+          "reason": "Active rule is scoped to a named prerequisite success in one run; it preserves prerequisite identity in the head and does not imply all prerequisites or scheduler execution. Both supported current instances obey this scope. Other-run/job and missing evidence stay unbound/unknown.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+              "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+              "locator": "quote, separately authored summary and all five authored contexts"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/observation/semantic-store.json",
+              "sha256": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15",
+              "locator": "needs/succeeded Run and PrerequisiteJob bindings, query-only targets, gaps"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/concept/synthesis.json",
+              "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+              "locator": "c_bdda15f30edb077a24b1 evaluations in all five contexts; c_5d3a945fa61f11f288d0 and c_8c28efc19f83d1063274 wider joins"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search.json",
+              "sha256": "6f6fb15c9eaab67fd6f4bda11011ff0c667b1a08ceffa7923deb0a718d4ff7e0",
+              "locator": "current active cases, two grounded dependency_satisfied proofs and four unknown queries; zero job_started"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/candidate-registry.json",
+              "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+              "locator": "r_070342d827e78cae2b023929 generated definition"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/active-selection.json",
+              "sha256": "ceab03d86b2cb0a56721ad233765c897165b13416705509ba4c31eda516869cc",
+              "locator": "explicit rejected candidate ID, active IDs, preserved feedback provenance"
+            }
+          ]
+        },
+        "reconstruction": {
+          "status": "pass",
+          "reason": "Six scope-limited authored queries receive two positive source-grounded dependency statuses and four unknown results. These are correct source distinctions under the declared narrow query; they are not six observed workflow outcomes or empirical prediction. All query statuses remain unchanged after the unsupported execution rule is removed.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+              "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+              "locator": "quote, separately authored summary and all five authored contexts"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/observation/semantic-store.json",
+              "sha256": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15",
+              "locator": "needs/succeeded Run and PrerequisiteJob bindings, query-only targets, gaps"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/concept/synthesis.json",
+              "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+              "locator": "c_bdda15f30edb077a24b1 evaluations in all five contexts; c_5d3a945fa61f11f288d0 and c_8c28efc19f83d1063274 wider joins"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search.json",
+              "sha256": "6f6fb15c9eaab67fd6f4bda11011ff0c667b1a08ceffa7923deb0a718d4ff7e0",
+              "locator": "current active cases, two grounded dependency_satisfied proofs and four unknown queries; zero job_started"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/candidate-registry.json",
+              "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+              "locator": "r_070342d827e78cae2b023929 generated definition"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/active-selection.json",
+              "sha256": "ceab03d86b2cb0a56721ad233765c897165b13416705509ba4c31eda516869cc",
+              "locator": "explicit rejected candidate ID, active IDs, preserved feedback provenance"
+            }
+          ]
+        },
+        "counterexamples": {
+          "status": "pass",
+          "reason": "Same job in another run, another job in the same run, missing result, and two-prerequisite incomplete result are explicitly inspected. Active inference preserves unknowns and makes no start/all-prerequisites claim. Full-pool starts identify why the rejected sufficiency inference is unsupported, without interpreting absence as an observed failure.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+              "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+              "locator": "quote, separately authored summary and all five authored contexts"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/observation/semantic-store.json",
+              "sha256": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15",
+              "locator": "needs/succeeded Run and PrerequisiteJob bindings, query-only targets, gaps"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/concept/synthesis.json",
+              "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+              "locator": "c_bdda15f30edb077a24b1 evaluations in all five contexts; c_5d3a945fa61f11f288d0 and c_8c28efc19f83d1063274 wider joins"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search.json",
+              "sha256": "6f6fb15c9eaab67fd6f4bda11011ff0c667b1a08ceffa7923deb0a718d4ff7e0",
+              "locator": "current active cases, two grounded dependency_satisfied proofs and four unknown queries; zero job_started"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/candidate-registry.json",
+              "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+              "locator": "r_070342d827e78cae2b023929 generated definition"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/active-selection.json",
+              "sha256": "ceab03d86b2cb0a56721ad233765c897165b13416705509ba4c31eda516869cc",
+              "locator": "explicit rejected candidate ID, active IDs, preserved feedback provenance"
+            }
+          ]
+        }
+      }
+    },
+    "provenance": {
+      "independence": "Independent of case extraction/construction; previously authored harness tests, not external-human validation.",
+      "inputs_accessed": "Current permitted pinned source/upstream/contracts, including full pool, active selection and rejection records only; no preregistration or expected verdict notes.",
+      "method": "Fresh source/definition/scope reading and independent direct mechanical proof audit; admission checks separately assess meaning, applicability, counterexamples, operational usefulness and actual within-domain reuse."
+    },
+    "metrics": {
+      "authored_contexts": 5,
+      "scope_limited_queries": 6,
+      "positive_supported_queries": 2,
+      "unknown_queries": 4,
+      "observed_workflow_runs": 0,
+      "active_candidates": 1,
+      "full_pool_candidates": 2,
+      "active_rule_instances": 2,
+      "full_rule_instances": 4,
+      "active_proofs_audited": 29,
+      "full_pool_proofs_audited": 31,
+      "active_job_start_conclusions": 0,
+      "archived_unsupported_job_start_conclusions": 2,
+      "scoped_theory_candidates": 2
+    },
+    "theory_candidates": [
+      {
+        "id": "c_bdda15f30edb077a24b1",
+        "kind": "concept",
+        "definition": {
+          "parameters": [
+            {
+              "name": "v0",
+              "type": "DependentJob"
+            },
+            {
+              "name": "v1",
+              "type": "PrerequisiteJob"
+            },
+            {
+              "name": "v2",
+              "type": "Run"
+            }
+          ],
+          "body": {
+            "atoms": [
+              {
+                "kind": "observation",
+                "predicate": "needs",
+                "arguments": [
+                  "v0",
+                  "v1",
+                  "v2"
+                ]
+              },
+              {
+                "kind": "observation",
+                "predicate": "succeeded",
+                "arguments": [
+                  "v1",
+                  "v2"
+                ]
+              }
+            ],
+            "temporal": []
+          },
+          "dependencies": {},
+          "depth": 1,
+          "size": 2,
+          "expanded_size": 2,
+          "output_type": "Boolean",
+          "missing_evidence": "unknown"
+        },
+        "artifact": {
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/concept/candidate-registry.json",
+          "sha256": "99d95689d3b63fa9bb6d5c8fa1e583667dc526e4d1ec7599868855af9411c81b",
+          "locator": "c_bdda15f30edb077a24b1 exact generated definition"
+        },
+        "scope": {
+          "domain": "workflow-prerequisites",
+          "cases": [
+            "ci-positive",
+            "ci-other-run",
+            "ci-other-job",
+            "ci-missing",
+            "ci-two-prerequisites"
+          ]
+        },
+        "dependencies": [
+          {
+            "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+            "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+            "locator": "quote, separately authored summary and all five authored contexts"
+          },
+          {
+            "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/vocabulary/r0001/000-vocabulary.json",
+            "sha256": "98db037f9f7fd5c6c6d136df3e838521b81b40343f1f44c2b56fa5130268cdd6",
+            "locator": "typed schema and per-dependency outcome scope"
+          },
+          {
+            "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/primitives/r0001/000-primitives.json",
+            "sha256": "29a0297a3cf20f65ea4e50c8d874758c23e09d8b4afe6f66e852b0530c131841",
+            "locator": "connected-conjunction backend"
+          }
+        ],
+        "checks": {
+          "meaning": {
+            "status": "pass",
+            "evidence": [
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/concept/candidate-registry.json",
+                "sha256": "99d95689d3b63fa9bb6d5c8fa1e583667dc526e4d1ec7599868855af9411c81b",
+                "locator": "c_bdda15f30edb077a24b1 exact generated definition"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/vocabulary/r0001/000-vocabulary.json",
+                "sha256": "98db037f9f7fd5c6c6d136df3e838521b81b40343f1f44c2b56fa5130268cdd6",
+                "locator": "typed schema and per-dependency outcome scope"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+                "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+                "locator": "quote, separately authored summary and all five authored contexts"
+              }
+            ],
+            "reason": "Exact connected Boolean conjunction shares both named prerequisite and run; no outcome atoms, causal interpretation, or execution claim."
+          },
+          "applicability": {
+            "status": "pass",
+            "evidence": [
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+                "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+                "locator": "quote, separately authored summary and all five authored contexts"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/observation/semantic-store.json",
+                "sha256": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15",
+                "locator": "needs/succeeded Run and PrerequisiteJob bindings, query-only targets, gaps"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/concept/synthesis.json",
+                "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+                "locator": "c_bdda15f30edb077a24b1 evaluations in all five contexts; c_5d3a945fa61f11f288d0 and c_8c28efc19f83d1063274 wider joins"
+              }
+            ],
+            "reason": "Inputs require typed needs and evidenced succeeded for the same prerequisite/run; missing results remain unknown. Review scope is the five authored contexts and narrow dependency relation."
+          },
+          "counterexamples": {
+            "status": "pass",
+            "evidence": [
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+                "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+                "locator": "quote, separately authored summary and all five authored contexts"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/concept/synthesis.json",
+                "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+                "locator": "c_bdda15f30edb077a24b1 evaluations in all five contexts; c_5d3a945fa61f11f288d0 and c_8c28efc19f83d1063274 wider joins"
+              }
+            ],
+            "reason": "ci-other-run, ci-other-job, ci-missing and job2/E lack matching success and do not evaluate as true; broader generated joins retain different variables rather than being conflated."
+          },
+          "usefulness": {
+            "status": "pass",
+            "evidence": [
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/concept/synthesis.json",
+                "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+                "locator": "c_bdda15f30edb077a24b1 evaluations in all five contexts; c_5d3a945fa61f11f288d0 and c_8c28efc19f83d1063274 wider joins"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search.json",
+                "sha256": "6f6fb15c9eaab67fd6f4bda11011ff0c667b1a08ceffa7923deb0a718d4ff7e0",
+                "locator": "current active cases, two grounded dependency_satisfied proofs and four unknown queries; zero job_started"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search-all.json",
+                "sha256": "54a8345e9b49a688747e8b7679a7cd4be67a3c51bd1a88ac30a533a4e2176c00",
+                "locator": "preserved full-pool job_started hypotheses and narrow dependency facts"
+              }
+            ],
+            "reason": "The composed job-and-run link supplies exactly the consumed rule premise and distinguishes two supported named dependencies from four unsupported queries; comparison with wider same-job/different-run and same-run/different-job compositions demonstrates required relational discrimination beyond matching one final answer. Expanded definition size is 2; this is not an atomic alias."
+          },
+          "reuse": {
+            "status": "pass",
+            "evidence": [
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+                "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+                "locator": "quote, separately authored summary and all five authored contexts"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/concept/synthesis.json",
+                "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+                "locator": "c_bdda15f30edb077a24b1 evaluations in all five contexts; c_5d3a945fa61f11f288d0 and c_8c28efc19f83d1063274 wider joins"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search.json",
+                "sha256": "6f6fb15c9eaab67fd6f4bda11011ff0c667b1a08ceffa7923deb0a718d4ff7e0",
+                "locator": "current active cases, two grounded dependency_satisfied proofs and four unknown queries; zero job_started"
+              }
+            ],
+            "reason": "The identical parameterized definition is actually evaluated and consumed in two distinct contexts: job2/job1/A and job3/job1/E, with different dependent and Run bindings and current evidence. This is within-domain authored-case reuse only; transfer beyond the five controls is unreviewed."
+          }
+        }
+      },
+      {
+        "id": "r_070342d827e78cae2b023929",
+        "kind": "rule",
+        "definition": {
+          "parameters": [
+            {
+              "name": "dependent",
+              "type": "DependentJob"
+            },
+            {
+              "name": "prerequisite",
+              "type": "PrerequisiteJob"
+            },
+            {
+              "name": "run",
+              "type": "Run"
+            }
+          ],
+          "premises": [
+            {
+              "predicate": "c_bdda15f30edb077a24b1",
+              "arguments": [
+                "dependent",
+                "prerequisite",
+                "run"
+              ]
+            }
+          ],
+          "head": {
+            "predicate": "dependency_satisfied",
+            "arguments": [
+              "dependent",
+              "prerequisite",
+              "run"
+            ]
+          },
+          "meaning": "The named prerequisite succeeded in the same run for the dependent job; this does not establish execution or success of all other prerequisites."
+        },
+        "artifact": {
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/candidate-registry.json",
+          "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+          "locator": "r_070342d827e78cae2b023929 generated definition"
+        },
+        "scope": {
+          "domain": "workflow-prerequisites",
+          "cases": [
+            "ci-positive",
+            "ci-other-run",
+            "ci-other-job",
+            "ci-missing",
+            "ci-two-prerequisites"
+          ]
+        },
+        "dependencies": [
+          {
+            "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+            "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+            "locator": "quote, separately authored summary and all five authored contexts"
+          },
+          {
+            "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/vocabulary/r0001/000-vocabulary.json",
+            "sha256": "98db037f9f7fd5c6c6d136df3e838521b81b40343f1f44c2b56fa5130268cdd6",
+            "locator": "typed schema and per-dependency outcome scope"
+          },
+          {
+            "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/seeds/r0001/000-seeds.json",
+            "sha256": "f514ccb0da0c9b6002ae4d0c35588ad478e02183b107696fc80662ea7f40cb88",
+            "locator": "dependency-status declared operational meaning"
+          },
+          {
+            "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/concept/candidate-registry.json",
+            "sha256": "99d95689d3b63fa9bb6d5c8fa1e583667dc526e4d1ec7599868855af9411c81b",
+            "locator": "c_bdda15f30edb077a24b1 exact generated definition"
+          },
+          {
+            "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/runtime/r0001/000-runtime.json",
+            "sha256": "e251aee74bf7c798b44d4b8837b9482434d1f2fc1911bd4220fda2ded7e4a93d",
+            "locator": "typed-positive-rules backend; prediction false"
+          }
+        ],
+        "checks": {
+          "meaning": {
+            "status": "pass",
+            "evidence": [
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/candidate-registry.json",
+                "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+                "locator": "r_070342d827e78cae2b023929 generated definition"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/seeds/r0001/000-seeds.json",
+                "sha256": "f514ccb0da0c9b6002ae4d0c35588ad478e02183b107696fc80662ea7f40cb88",
+                "locator": "dependency-status declared operational meaning"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+                "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+                "locator": "quote, separately authored summary and all five authored contexts"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/concept/candidate-registry.json",
+                "sha256": "99d95689d3b63fa9bb6d5c8fa1e583667dc526e4d1ec7599868855af9411c81b",
+                "locator": "c_bdda15f30edb077a24b1 exact generated definition"
+              }
+            ],
+            "reason": "Exact head records successful completion of the named prerequisite for this dependent/run. It states no all-dependencies gate or actual job start."
+          },
+          "applicability": {
+            "status": "pass",
+            "evidence": [
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+                "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+                "locator": "quote, separately authored summary and all five authored contexts"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search.json",
+                "sha256": "6f6fb15c9eaab67fd6f4bda11011ff0c667b1a08ceffa7923deb0a718d4ff7e0",
+                "locator": "current active cases, two grounded dependency_satisfied proofs and four unknown queries; zero job_started"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/candidate-registry.json",
+                "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+                "locator": "r_070342d827e78cae2b023929 generated definition"
+              }
+            ],
+            "reason": "Both fired instances use the fully linked concept; complete typed head retains dependency identity. Unknown inputs do not trigger the rule."
+          },
+          "counterexamples": {
+            "status": "pass",
+            "evidence": [
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+                "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+                "locator": "quote, separately authored summary and all five authored contexts"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search.json",
+                "sha256": "6f6fb15c9eaab67fd6f4bda11011ff0c667b1a08ceffa7923deb0a718d4ff7e0",
+                "locator": "current active cases, two grounded dependency_satisfied proofs and four unknown queries; zero job_started"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search-all.json",
+                "sha256": "54a8345e9b49a688747e8b7679a7cd4be67a3c51bd1a88ac30a533a4e2176c00",
+                "locator": "preserved full-pool job_started hypotheses and narrow dependency facts"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/active-selection.json",
+                "sha256": "ceab03d86b2cb0a56721ad233765c897165b13416705509ba4c31eda516869cc",
+                "locator": "explicit rejected candidate ID, active IDs, preserved feedback provenance"
+              }
+            ],
+            "reason": "Same-run wrong-job, same-job wrong-run, missing result and job2/E stay unknown. In E the supported job1 result does not imply job3 started; active selection excludes the unsupported execution candidate while retaining its provenance."
+          },
+          "usefulness": {
+            "status": "pass",
+            "evidence": [
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+                "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+                "locator": "quote, separately authored summary and all five authored contexts"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search.json",
+                "sha256": "6f6fb15c9eaab67fd6f4bda11011ff0c667b1a08ceffa7923deb0a718d4ff7e0",
+                "locator": "current active cases, two grounded dependency_satisfied proofs and four unknown queries; zero job_started"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search-all.json",
+                "sha256": "54a8345e9b49a688747e8b7679a7cd4be67a3c51bd1a88ac30a533a4e2176c00",
+                "locator": "preserved full-pool job_started hypotheses and narrow dependency facts"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/active-selection.json",
+                "sha256": "ceab03d86b2cb0a56721ad233765c897165b13416705509ba4c31eda516869cc",
+                "locator": "explicit rejected candidate ID, active IDs, preserved feedback provenance"
+              }
+            ],
+            "reason": "The rule supplies source-warranted named dependency status in the query interface while leaving four source-unsupported statuses unresolved. Paired active/full searches preserve supported status facts but remove two unwarranted execution conclusions, evidencing proper logical scope rather than an answer-fitted change."
+          },
+          "reuse": {
+            "status": "pass",
+            "evidence": [
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+                "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+                "locator": "quote, separately authored summary and all five authored contexts"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/search.json",
+                "sha256": "6f6fb15c9eaab67fd6f4bda11011ff0c667b1a08ceffa7923deb0a718d4ff7e0",
+                "locator": "current active cases, two grounded dependency_satisfied proofs and four unknown queries; zero job_started"
+              },
+              {
+                "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0002/upstream/rule/candidate-registry.json",
+                "sha256": "ec4ffc65637dfb4fd9a7c2ec080b7190b912b96bb8a4122d935bb3db8ac408d3",
+                "locator": "r_070342d827e78cae2b023929 generated definition"
+              }
+            ],
+            "reason": "One identical rule is executed for two different dependent jobs/runs with distinct source evidence. Review scope remains the authored five-context workspace, not unseen production workflows."
+          }
+        }
+      }
+    ],
+    "candidate_dispositions": [
+      {
+        "id": "r_ca4b4a104279ae8d4ccac8c4",
+        "status": "rejected-preserved",
+        "reason": "Necessary prerequisite does not establish observed scheduler execution."
+      }
+    ],
+    "prediction": {
+      "available": false,
+      "reason": "Authored development controls; no frozen masked predictive test."
+    },
+    "limitations": [
+      "All applicability/reuse/usefulness evidence is bounded to these five authored contexts and the provided pinned policy excerpt.",
+      "These tested-scoped workspace records do not prove cross-domain discovery, production reliability, full scheduler behavior, all-prerequisites satisfaction, or independent held-out transfer.",
+      "Review requires future cases to re-evaluate prior concepts and recheck scope; national scheduler exceptions and complete dependence aggregation remain outside the admitted meanings."
+    ],
+    "artifacts": [
+      "audit.json"
+    ]
+  },
+  "feedback": []
+}

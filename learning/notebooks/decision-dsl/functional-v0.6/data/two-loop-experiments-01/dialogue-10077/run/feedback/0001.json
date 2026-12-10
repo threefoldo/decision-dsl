@@ -1,0 +1,17 @@
+{
+  "id": "10077:F-semantic-boundary",
+  "from_stage": "observation",
+  "to_stage": "manager",
+  "kind": "semantic-evidence-boundary",
+  "basis": "proposal",
+  "affected_ids": [
+    "10077"
+  ],
+  "problem": "Recipient, currency, final donation schedule and internal reasoning are not uniquely supplied.",
+  "evidence": [
+    "10077:E06",
+    "10077:E18",
+    "10077:E20"
+  ],
+  "requested_change": "Preserve evidence limitations during review. Clarification requires new evidence; do not backfill recipient, units, satisfaction or a hidden chain."
+}

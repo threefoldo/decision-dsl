@@ -1,0 +1,263 @@
+ Supplemental Material for: “AI-Newton: A Concept-Driven Physical Law Discovery
+                   System without Prior Physical Knowledge”
+
+                                    You-Le Fang, Dong-Shan Jian, and Xiang Li
+                              School of Physics, Peking University, Beijing 100871, China
+
+                                                     Yan-Qing Ma
+                           School of Physics, Peking University, Beijing 100871, China and
+                       Center for High Energy Physics, Peking University, Beijing 100871, China
+
+
+
+      SM A: PHYSICAL DOMAIN SPECIFIC
+              LANGUAGE (DSL)
+
+  AI-Newton employs a physical DSL to achieve struc-
+tured and generalizable knowledge representation. This
+DSL builds upon expression-level syntax, formally defin-
+ing both the syntax and semantics for concepts and laws.
+Structurally, knowledge is encoded via abstract syntax
+trees, where:
+• Syntax rules govern knowledge definition (encoding),
+  ensuring concepts and laws are stored in self-consistent
+  structured forms;
+• Semantic rules regulate knowledge application (decod-
+  ing), enabling correct interpretation and utilization for
+  novel knowledge discovery.
+This DSL-based representation approach not only en-           FIG. 1. Concept types. Physical concepts are annotated in
+hances AI-Newton’s expressive power for general physi-        red, while auxiliary quantities for comprehension are marked
+cal knowledge but also, through the structured nature of      in gray.
+abstract syntax trees, guarantees consistency and com-
+putability during both encoding and decoding processes.
+                                                                             Syntax rules for concepts
+
+             Syntax rules for expressions                       Syntax rules for concepts depend on their numerical
+                                                              dependencies on both relevant objects and experimen-
+  Expressions support the following binary operations:        tal parameters, as discussed in the main text and shown
+                                                              in Fig. 1. Concepts are categorized into dynamical con-
+                                         dP
+       P + Q, P − Q, P ∗ Q, P/Q, Pn ,       , ∇P,      (1)    cepts, intrinsic concepts and universal constants natu-
+                                         dQ                   rally.
+where P, Q are any valid expressions.
+                                                                Dynamical Concepts: These concepts describe gen-
+   The basic element of an expression is an atomic expres-
+                                                                eral properties of one or more objects and exhibit gen-
+sion, which is a combination of a one-object concept (in-
+                                                                eral dependence on objects and experimental parame-
+troduced later) with an object index, such as v[1] where
+                                                                ters.
+v[i]:=d[posx[i]]/d[t], or a combination of a multi-object
+concepts with multiple object indices, such as ∆[2,3]             One-Object Concept: Defines a property for any
+where ∆[i, j] := posx[i]-posx[j]. Concepts that does not          single object i of a given type. The syntax is:
+depend on any objects, such as time t, gravitational con-
+stant G, are also atomic expressions.                                     Cn := ∀i : ObjectType, ExprCn[i].
+   We denote the value of the expression Expr evaluated
+under a specific experiment ExpName as:                           This rule defines Cn[i] as the expression ExprCn[i] for
+                                                                  any object i of type ObjectType.
+                 eval(Expr, ExpName),                  (2)
+                                                                  Multi-Object Concept: Generalizes the one-
+which is computed by substituting the experimental data           object concept to a collective property associated
+in the correct place.                                             with a group of n objects, which may be of different
+                                                                                                                          2
+
+    types. The syntax is:                                        Intrinsic Concept: For an intrinsic concept of an ob-
+                                                                 ject i, its evaluation requires modifying the experimen-
+   Cn := ∀i1 : ObjectType 1, . . . , ∀in : ObjectType n,         tal context to specify i as the object of measurement:
+         ExprCn[i1 , . . . , in ].
+                                                                             eval(Cn[i])
+    This defines Cn[i1 , ..., in ] for any set of objects i1
+                                                                            =eval(ExprCn, ExpName(o → i)).
+    to in of their respective types. Note that different
+    ObjectTypes can be identical.                                The notation ExpName(o -> i) represents a context
+  Summation Concept: Defines a concept as the sum                where the generic object placeholder o in experiment
+  of an expression over all objects of a particular type.        ExpName is instantiated as the specific object i.
+  The syntax is:
+                                                                 Beyond evaluation, concepts can be transformed
+         Cn := Sum[i : ObjectType], ExprCn[i].                 through specialization and generalization.
+
+  This defines Cn as the total sum of ExprCn[i] for all          Specialization: A concept can be specialized into a
+  instances i of ObjectType.                                     set of concrete expressions for a given experiment. For
+                                                                 example, the concept of velocity v in a two-body colli-
+  Intrinsic Concept: Represents an inherent attribute            sion specializes to the velocities of each body:
+  of an object, which must be measured by evaluating an
+  expression in a specially configured experiment. The             specialize(v, two-body collision) = [v[1], v[2]].
+  primary syntax is:
+
+      Cn := ∀i : ObjectType,                                     Generalization: Conversely, an expression observed
+                                                                 in a specific experiment can be generalized to a more
+             Intrinsic[ExpName(o → i), ExprCn].
+                                                                 abstract concept. This can result in a universally quan-
+  This defines Cn[i] for any object i by evaluating ExprCn       tified concept or a summation concept. For instance:
+  in the context of experiment ExpName, where the
+  generic object placeholder o is substituted with the          generalize(m[1] ∗ v[1], 2-body collision)
+  specific object i being measured. The definition can          = ∀i : ball, m[i] ∗ v[i]
+  be extended to include a standard object s for refer-         generalize(m[1] ∗ v[1] + m[2] ∗ v[2], 2-body collision)
+  ence during measurement:                                         X
+                                                                 =    m[i] ∗ v[i].
+  Cn := ∀i : ObjectType,                                           i:ball
+
+        Intrinsic[ExpName(o1 → i, o2 → s), ExprCn].
+                                                                                 Syntax rules for laws
+              Semantic rules for concepts
+                                                                 We define three fundamental syntax rules for repre-
+  The evaluation of a concept, denoted by the function         senting physical laws.
+eval, depends on its type. We define the following rules:
+                                                                 Conserved Quantity: The expression Expr is con-
+  Dynamical Concept: For a dynamical concept, its                served in the experiment ExpName. The syntax is:
+  evaluation reduces to the evaluation of its underlying
+  expression within the experimental context:                                IsConserved(Expr, ExpName)
+
+   eval(Cn[i], ExpName) = eval(ExprCn[i], ExpName).
+                                                                 Dynamical Equation (Zero Quantity): The ex-
+                                                                 pression Expr equals 0 in the experiment ExpName.
+  Summation Concept: For a summation concept, its
+                                                                 The syntax is:
+  evaluation is the sum of the evaluations of the expres-
+  sion for each object instance:
+                                                                                 IsZero(Expr, ExpName)
+       eval(Cn, ExpName)
+             X                                                   General Law: The concept Concept is conserved or
+     =                eval(ExprCn[i], ExpName).
+                                                                 equals zero in all experiments listed in [ValidExps].
+        i∈Index(ObjectType)
+                                                                 The syntax is:
+  Here, Index(ObjectType) denotes the set of indices
+  for all objects of type ObjectType present in the ex-        ∀ ExpName : [ValidExps], IsConserved(Concept, ExpName)
+  periment ExpName.                                            ∀ ExpName : [ValidExps], IsZero(Concept, ExpName)
+                                                                                                                           3
+
+                Semantic rules for laws                        where when experiment k yields reward rt , its exploita-
+                                                               tion term is updated using a discount factor γ (default
+  The semantic interpretation of a general law dictates        γ = 0.1), which prioritizes recent outcomes to ensure
+how it applies to specific expressions within a valid set of   adaptive response topevolving knowledge states. The ex-
+experiments.                                                   ploration channel’s 1/(1 + N (k)) term creates inverse-
+                                                               count incentives. The engine first enforces compulsory
+  Conservation Law: A general             law    of    type    exploration for under-explored experiments (N (k) <
+  isConserved is interpreted as                                1.1), and subsequently selects experiments with max-
+                                                               imal V (k) value during stable phases to balance the
+       ∀ ExpName ∈ [ValidExps],                                exploration-exploitation tradeoff. When V (k) < Ṽ is
+       ∀ Expr ∈ specialize(Concept, ExpName),                  satisfied for all experiments k (with preset threshold Ṽ ),
+          IsConserved(Expr, ExpName).                          the engine considers all experiments to have been suf-
+                                                               ficiently analyzed, triggering AI-Newton’s transition to
+                                                               the subsequent era.
+  Dynamical Equation (IsZero): A general law of
+  type isZero is interpreted as
+
+       ∀ ExpName ∈ [ValidExps],
+       ∀ Expr ∈ specialize(Concept, ExpName),
+          IsZero(Expr, ExpName).
+
+
+      SM B: RECOMMENDATION ENGINE
+
+   In AI-Newton’s autonomous discovery workflow, ex-
+periment and concept selection are governed by a recom-
+mendation engine. The engine incorporates our proposed
+era control strategy and utilizes a UCB-inspired value
+function [42–46] to maintain the exploitation-exploration
+balance. Specifically for concept selection, a neural net-     FIG. 2. Average loss across test cases. The average
+work (NN) is additionally employed.                            dynamic variation of loss function Lt during discovery process
+   The era control strategy partitions knowledge discov-       across 10 test cases.
+ery into distinct eras, each imposing an era-specific time
+constraint per trial (where an trial corresponds to a sin-
+gle analysis of one experiment). These constraints are            Concept selection employs a value function similar
+relaxed exponentially upon era transitions. This design        to Eq. 3, with two key distinctions. First, concepts are
+naturally prioritizes simpler experiments in early stages      not sampled individually but as concept groups, each
+while gradually incorporating more complex ones, emu-          containing up to three concepts. Dynamic rewards for
+lating human research practices.                               groups are obtained by summing constituent concept re-
+   At the beginning of each era, the recommendation en-        wards, while selection counts are tracked per experiment
+gine resets all experiment evaluations and performs pre-       at the group level. The recommendation engine first
+liminary filtering to retain only feasible experiments that    selects top-k concept groups with highest V (k) values,
+potentially satisfy the current era’s time limit. Subse-       then randomly samples n concepts from these groups
+quent selections are then made based on dynamically es-        (both top-k and n are preset parameters). Second, due
+timated recommendation values:                                 to concept selection’s critical and nuanced nature, re-
+                                 s                             ward weighting coefficient α in Eq. 3 is replaced by a
+                                        1                      fully-connected feedforward NN, denoted as αN N . Its
+               V (k) = αR(k) +                ,         (3)
+                                    1 + N (k)                  inputs include definition complexities of constituent con-
+                                                               cepts and current total number of concepts in the theory
+where R(k) denotes the dynamic reward, N (k) the his-          base, with single-dimensional output normalized to (0,1)
+torical selection count, and α the reward weighting coeffi-    via the sigmoid function. αN N output intuitively repre-
+cient (default α = 1.0). This value function implements a      sents the probability of obtaining non-zero reward when
+dual-channel optimization mechanism. The exploitation          selecting concept groups with specific complexity combi-
+channel is updated via exponential decay:                      nations given current theory base scale. After random
+                                                               initialization, αN N updates dynamically during the dis-
+                   R(k) ← γR(k) + rt ,                  (4)    covery process. When analyzing experiment k at trial t
+                                                                                                                         4
+
+with total reward rt , contributed loss component is:          direct evaluation of elementary ansatz (e.g., αx + βy,
+                                                               αxy 2 +βzw2 , dx/dy, etc.), which is more crucial; and (2)
+                           Ngrp
+                       1 X NN                                  principal component analysis (PCA) [47]-driven search of
+               lt =             (α − δt,i )2 ,           (5)   differential polynomial equations and conserved quanti-
+                      Ngrp i=1 t,i
+                                                               ties, as analyzed in prior studies [48–50]. For general law
+                                                               extension, only simple term addition (Approach 1) is re-
+where Ngrp denotes total concept groups involved in cur-
+                                                               quired, whereas direct search of specific laws utilizes both
+rent trial, and δt,i = 0 if rt,i = 0 else 1 (rt,i represents
+                                                               approaches.
+the actual reward contribution from i-th group). Each
+update incorporates loss components from past T trials
+(default T =256) with relative weights ωτ :                       Simplification via Rosenfeld Gröbner algorithm
+
+                                 T
+                             1 X                                  Mathematical Foundation. Let S := {a1 , a2 , · · · , an }
+                      Lt =          ωτ lτ ,              (6)
+                             T τ =1                            be the set of differential equations that are equal to 0
+                                                               in specific experiment. We define a differential equa-
+where weights are softmax-normalized with exponential          tion a′ = 0 to be redundant if and only if it can be
+decay factor η (default η=0.97):                               located in the root differential ideal formed by the set
+                                                               {a ∈ S|complexity(a) < complexity(a′ )}. In the program
+       ωτ = softmax(η t−τ ), τ = t − T + 1, · · · , t.   (7)   implementation, we use the Rosenfeld Gröbner method
+                                                               in the differential algebra package [53] of Maple [54] to
+The average dynamic variation of loss function Lt during       construct the Gröbner Basis representation of the dif-
+discovery process is plotted in fig. 2.                        ferential equation group, and then determine whether a
+                                                               differential equation can be reduced by this Gröbner Ba-
+                                                               sis to determine whether a differential equation is redun-
+        SM C: COMPUTATIONAL ENGINE                             dant.
+                                                                  Minimal Representation of Specific Laws. For laws
+   The discovery of physical equations within our frame-       discovered within a single experiment, our goal is to find
+work is driven by a two-stage computational engine de-         the most fundamental set of governing equations, void
+signed to first generate candidate laws from data and          a large number of meaningless conclusions accumulating
+then refine them into a minimal, non-redundant set.            in the theory base. We use the Rosenfeld-Gröbner algo-
+                                                               rithm to iteratively build a basis of non-redundant equa-
+   The first stage employs SR to propose a wide range of
+                                                               tions. Any proposed equation that can be derived from
+mathematical expressions that fit the observed phenom-
+                                                               this basis is discarded. A newly discovered law is first
+ena. However, this generative process can produce a large
+                                                               checked for novelty; if it cannot be derived from the cur-
+set of equations, many of which may be mathematically
+                                                               rent basis of laws, it is provisionally added. After a new
+redundant or overly complex.
+                                                               equation is accepted as a new member of the basis, the
+   Therefore, the second stage introduces a powerful
+                                                               algorithm then re-assesses the entire, now-expanded set
+algebraic simplification mechanism.         We utilize the
+                                                               of laws. Starting from the most complex, if any existing
+Rosenfeld-Gröbner algorithm to analyze the differential
+                                                               equation has become redundant in light of the new addi-
+ideals formed by the discovered laws. This allows us to
+                                                               tion. This self-correcting mechanism ensures the knowl-
+systematically identify and eliminate redundancies, dis-
+                                                               edge basis always represents the simplest, most funda-
+tilling the essential physical principles from the raw out-
+                                                               mental set of relationships.
+put of the symbolic search.
+                                                                  Reduction of General Laws. This principle of dy-
+                                                               namic refinement is even more powerful when applied to
+                                                               general laws. The process is not merely additive; it is a
+     Differential polynomial symbolic regression.              mechanism for conceptual simplification. The introduc-
+                                                               tion of a new, powerful law (e.g., one with a broad scope)
+  Benefiting from the special knowledge representation,        triggers a re-evaluation of all existing laws. The system
+AI-Newton successfully derives critical physical laws for      then systematically checks, from most to least complex,
+high-degree-of-freedom systems using only minimal SR           if any of these older, narrower-scoped, or more intricate
+configuration. We employ differential polynomial-level         laws can now be derived from the new, more fundamental
+SR, which proves fully sufficient for Newtonian mechanics      principle combined with others. If so, they are pruned
+problems under our investigation.                              as redundant. This ensures that a simpler, more uni-
+  The SR search space is constrained by allowed op-            versal law actively replaces collections of more complex,
+erations and concepts selected in each trial. Our SR           specific ones, constantly elevating the explanatory power
+implementation primarily involves two approaches: (1)          and elegance of the discovered physics.
+

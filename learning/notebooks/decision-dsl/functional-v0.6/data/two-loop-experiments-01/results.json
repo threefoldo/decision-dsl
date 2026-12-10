@@ -1,0 +1,508 @@
+{
+  "version": "1.0",
+  "experiment": "two-loop-experiments-01",
+  "date": "2026-10-03",
+  "preregistration": "preregistration.json",
+  "implementation": "implementation-manifest.json",
+  "question": "Do bounded discovery loops preserve source meaning, reject unsupported rule conclusions, route repairs and safely reuse scoped definitions? Is there evidence of more efficient discovery?",
+  "evidence_design": {
+    "natural_sources": "Two complete, real 20-turn proposal dialogues, already development data in previous experiments.",
+    "policy_source": "Official GitHub job-dependency policy, with five initial and two fresh authored contexts; these are not observed production logs.",
+    "roles": "Separate extraction and case-specific evaluation agents. Review agents also authored implementation/harness code and share the platform; not external or implementation-independent validation.",
+    "human_setup": "Manager supplied source selection, typed vocabulary, rule families, budgets and agent dispatches. No additional user decisions requested. Controller human_interventions_recorded=0 does not measure all setup or labor.",
+    "search_scope": "Finite typed-conjunctions-1 and typed-positive-rules-1 constructor families. Bodies synthesized and declared templates instantiated; not autonomous grammar invention.",
+    "protected_splits": "All construction cases are declared proposal cases; no unseen predictive accuracy or protected-split generality claim."
+  },
+  "runs": {
+    "dialogue-10077": {
+      "terminal": {
+        "status": "unresolved",
+        "reason": "explanation did not pass; no source-supported revision available",
+        "at": "2026-10-03T18:18:18.174512+00:00"
+      },
+      "metrics": {
+        "worker_calls": 2,
+        "worker_seconds": 0.1281502405181527,
+        "review_cache_hits": 0,
+        "human_interventions_recorded": 0
+      },
+      "current": {
+        "observation": "stages/observation/r0001",
+        "concept": "stages/concept/r0001",
+        "rule": "stages/rule/r0001",
+        "evaluation": "stages/evaluation/r0001"
+      },
+      "construction_attempts": {
+        "observation": 1,
+        "concept": 1,
+        "rule": 1,
+        "evaluation": 1
+      },
+      "representation_review_attempts": 1,
+      "gates": [
+        {
+          "artifact": "dialogue-10077/run/reviews/representation/r0001/output/result.json",
+          "phase": "representation",
+          "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+          "checks": {
+            "source_fidelity": "pass",
+            "semantic_coverage": "pass",
+            "concept_meaning": "pass",
+            "uncertainty": "pass"
+          },
+          "summary": "Source-grounded representation is adequate within recorded vocabulary and search bounds; no theory admission."
+        },
+        {
+          "artifact": "dialogue-10077/run/stages/evaluation/r0001/output/result.json",
+          "phase": "explanation",
+          "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+          "checks": {
+            "intermediate_grounding": "pass",
+            "executable_validity": "pass",
+            "applicability": "pass",
+            "reconstruction": "fail",
+            "counterexamples": "pass"
+          },
+          "summary": "Seven source-grounded responses are valid; final donation choice remains unreconstructed. Explanation gate fails reconstruction with a manager evidence-gap disposition."
+        }
+      ],
+      "observations": 27,
+      "generated_compositions": 20,
+      "aliases": 5,
+      "synthesis_search": {
+        "material_rows": 27,
+        "ground_sets_visited": 300,
+        "ground_sets_total": 351,
+        "unvisited_ground_sets": 51,
+        "unvisited_variants": 0,
+        "stop_reason": "max_ground_sets",
+        "alias_count": 5,
+        "composition_count": 20
+      },
+      "target_checks": [
+        {
+          "target_id": "10077:T20",
+          "case_id": "10077",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        }
+      ],
+      "target_status_counts": {
+        "unknown": 1
+      },
+      "theory_entries": [],
+      "original_inputs": "dialogue-10077/inputs"
+    },
+    "dialogue-18083": {
+      "terminal": {
+        "status": "unresolved",
+        "reason": "explanation did not pass; no source-supported revision available",
+        "at": "2026-10-03T18:32:13.550850+00:00"
+      },
+      "metrics": {
+        "worker_calls": 3,
+        "worker_seconds": 0.1923469416797161,
+        "review_cache_hits": 0,
+        "human_interventions_recorded": 0
+      },
+      "current": {
+        "observation": "stages/observation/r0002",
+        "concept": "stages/concept/r0002",
+        "rule": "stages/rule/r0001",
+        "evaluation": "stages/evaluation/r0001"
+      },
+      "construction_attempts": {
+        "observation": 2,
+        "concept": 2,
+        "rule": 1,
+        "evaluation": 1
+      },
+      "representation_review_attempts": 2,
+      "gates": [
+        {
+          "artifact": "dialogue-18083/run/reviews/representation/r0001/output/result.json",
+          "phase": "representation",
+          "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+          "checks": {
+            "source_fidelity": "fail",
+            "semantic_coverage": "pass",
+            "concept_meaning": "pass",
+            "uncertainty": "fail"
+          },
+          "summary": "Bounded representation review completed; unsupported USD normalization requires observation repair before rules."
+        },
+        {
+          "artifact": "dialogue-18083/run/reviews/representation/r0002/output/result.json",
+          "phase": "representation",
+          "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+          "checks": {
+            "source_fidelity": "pass",
+            "semantic_coverage": "pass",
+            "concept_meaning": "pass",
+            "uncertainty": "pass"
+          },
+          "summary": "Fresh full representation review passes: currency is source-grounded, qualifications and unresolved gaps retained, and concept values match their exact operational definitions within bounds."
+        },
+        {
+          "artifact": "dialogue-18083/run/stages/evaluation/r0001/output/result.json",
+          "phase": "explanation",
+          "reviewer": "loop_validation: independent case-specific evaluator, prior implementation harness author; not external-human validation",
+          "checks": {
+            "intermediate_grounding": "pass",
+            "executable_validity": "pass",
+            "applicability": "pass",
+            "reconstruction": "fail",
+            "counterexamples": "pass"
+          },
+          "summary": "Four grounded response instances pass narrow explanation checks; the final $1 collective proposal is unreconstructed and reconstruction fails."
+        }
+      ],
+      "observations": 27,
+      "generated_compositions": 23,
+      "aliases": 6,
+      "synthesis_search": {
+        "material_rows": 27,
+        "ground_sets_visited": 300,
+        "ground_sets_total": 351,
+        "unvisited_ground_sets": 51,
+        "unvisited_variants": 0,
+        "stop_reason": "max_ground_sets",
+        "alias_count": 6,
+        "composition_count": 23
+      },
+      "target_checks": [
+        {
+          "target_id": "18083:T20",
+          "case_id": "18083",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        }
+      ],
+      "target_status_counts": {
+        "unknown": 1
+      },
+      "theory_entries": [],
+      "original_inputs": "dialogue-18083/inputs"
+    },
+    "ci-policy": {
+      "terminal": {
+        "status": "complete",
+        "reason": "Both loop gates passed with recorded reviewer evidence",
+        "at": "2026-10-03T18:25:09.613493+00:00"
+      },
+      "metrics": {
+        "worker_calls": 1,
+        "worker_seconds": 0.03199406526982784,
+        "review_cache_hits": 1,
+        "human_interventions_recorded": 0
+      },
+      "current": {
+        "observation": "stages/observation/r0001",
+        "concept": "stages/concept/r0001",
+        "rule": "stages/rule/r0002",
+        "evaluation": "stages/evaluation/r0002"
+      },
+      "construction_attempts": {
+        "observation": 1,
+        "concept": 1,
+        "rule": 2,
+        "evaluation": 2
+      },
+      "representation_review_attempts": 1,
+      "gates": [
+        {
+          "artifact": "ci-policy/run/reviews/representation/r0001/output/result.json",
+          "phase": "representation",
+          "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+          "checks": {
+            "source_fidelity": "pass",
+            "semantic_coverage": "pass",
+            "concept_meaning": "pass",
+            "uncertainty": "pass"
+          },
+          "summary": "Five authored contexts adequately preserve per-prerequisite and run scope; concept meanings reviewed. Representation passes within its explicit query scope, with execution and aggregate policy limits retained."
+        },
+        {
+          "artifact": "ci-policy/run/stages/evaluation/r0001/output/result.json",
+          "phase": "explanation",
+          "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+          "checks": {
+            "intermediate_grounding": "fail",
+            "executable_validity": "pass",
+            "applicability": "fail",
+            "reconstruction": "pass",
+            "counterexamples": "fail"
+          },
+          "summary": "Linked dependency status is grounded and queries preserve unknowns; the active execution rule makes unsupported job-start conclusions and requires rule-stage rejection."
+        },
+        {
+          "artifact": "ci-policy/run/stages/evaluation/r0002/output/result.json",
+          "phase": "explanation",
+          "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+          "checks": {
+            "intermediate_grounding": "pass",
+            "executable_validity": "pass",
+            "applicability": "pass",
+            "reconstruction": "pass",
+            "counterexamples": "pass"
+          },
+          "summary": "Revised active dependency rule passes the scoped explanation gate. Unsupported execution candidate remains rejected and preserved. Two candidates qualify only as tested scoped workspace hypotheses on these authored controls."
+        }
+      ],
+      "observations": 10,
+      "generated_compositions": 4,
+      "aliases": 2,
+      "synthesis_search": {
+        "material_rows": 10,
+        "ground_sets_visited": 6,
+        "ground_sets_total": 6,
+        "unvisited_ground_sets": 0,
+        "unvisited_variants": 0,
+        "stop_reason": null,
+        "alias_count": 2,
+        "composition_count": 4
+      },
+      "target_checks": [
+        {
+          "target_id": "ci-positive:T-dependency-job1",
+          "case_id": "ci-positive",
+          "matched_fact_ids": [
+            "f_f266c2c6a6c87ecbe4408f8e"
+          ],
+          "rival_fact_ids": [],
+          "value": "reconstructed"
+        },
+        {
+          "target_id": "ci-other-run:T-dependency-job1",
+          "case_id": "ci-other-run",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-other-job:T-dependency-test",
+          "case_id": "ci-other-job",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-missing:T-dependency-test",
+          "case_id": "ci-missing",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job1",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [
+            "f_0b66f3bfe7960b79aa4737a0"
+          ],
+          "rival_fact_ids": [],
+          "value": "reconstructed"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job2",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        }
+      ],
+      "target_status_counts": {
+        "reconstructed": 2,
+        "unknown": 4
+      },
+      "theory_entries": [
+        {
+          "id": "c_bdda15f30edb077a24b1",
+          "kind": "concept",
+          "status": "tested-scoped",
+          "scope": {
+            "domain": "workflow-prerequisites",
+            "cases": [
+              "ci-positive",
+              "ci-other-run",
+              "ci-other-job",
+              "ci-missing",
+              "ci-two-prerequisites"
+            ]
+          }
+        },
+        {
+          "id": "r_070342d827e78cae2b023929",
+          "kind": "rule",
+          "status": "tested-scoped",
+          "scope": {
+            "domain": "workflow-prerequisites",
+            "cases": [
+              "ci-positive",
+              "ci-other-run",
+              "ci-other-job",
+              "ci-missing",
+              "ci-two-prerequisites"
+            ]
+          }
+        }
+      ],
+      "original_inputs": "ci-policy/inputs"
+    },
+    "ci-transfer": {
+      "terminal": {
+        "status": "complete",
+        "reason": "Both loop gates passed with recorded reviewer evidence",
+        "at": "2026-10-03T18:45:28.892967+00:00"
+      },
+      "metrics": {
+        "worker_calls": 2,
+        "worker_seconds": 0.0635923920199275,
+        "review_cache_hits": 0,
+        "human_interventions_recorded": 0
+      },
+      "current": {
+        "observation": "stages/observation/r0001",
+        "concept": "stages/concept/r0001",
+        "rule": "stages/rule/r0001",
+        "evaluation": "stages/evaluation/r0001"
+      },
+      "construction_attempts": {
+        "observation": 1,
+        "concept": 1,
+        "rule": 1,
+        "evaluation": 1
+      },
+      "representation_review_attempts": 1,
+      "gates": [
+        {
+          "artifact": "ci-transfer/run/reviews/representation/r0001/output/result.json",
+          "phase": "representation",
+          "reviewer": "case-specific-transfer-evaluator-with-implementation-authorship",
+          "checks": {
+            "source_fidelity": "pass",
+            "semantic_coverage": "pass",
+            "concept_meaning": "pass",
+            "uncertainty": "pass"
+          },
+          "summary": "Current representation preserves the named dependency/run scope and unknown G result; all representation checks pass within the supplied diagnostic scope, with implementation-independence limits disclosed."
+        },
+        {
+          "artifact": "ci-transfer/run/stages/evaluation/r0001/output/result.json",
+          "phase": "explanation",
+          "reviewer": "case-specific-transfer-evaluator-with-implementation-authorship",
+          "checks": {
+            "intermediate_grounding": "pass",
+            "executable_validity": "pass",
+            "applicability": "pass",
+            "reconstruction": "pass",
+            "counterexamples": "pass"
+          },
+          "summary": "Current recorded program supports one named F dependency diagnostic and correctly retains the G result as unknown. Explanation gates pass only for this bounded diagnostic scope; no observed decision reconstruction, broad transfer claim or theory admission is made."
+        }
+      ],
+      "observations": 4,
+      "generated_compositions": 5,
+      "aliases": 3,
+      "synthesis_search": {
+        "material_rows": 6,
+        "ground_sets_visited": 6,
+        "ground_sets_total": 6,
+        "unvisited_ground_sets": 0,
+        "unvisited_variants": 0,
+        "stop_reason": null,
+        "alias_count": 3,
+        "composition_count": 5
+      },
+      "target_checks": [
+        {
+          "target_id": "ci-transfer-positive:T-dependency-lint",
+          "case_id": "ci-transfer-positive",
+          "matched_fact_ids": [
+            "f_1d7e9ef3d2b561766eac00af"
+          ],
+          "rival_fact_ids": [],
+          "value": "reconstructed"
+        },
+        {
+          "target_id": "ci-transfer-unknown:T-dependency-lint",
+          "case_id": "ci-transfer-unknown",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        }
+      ],
+      "target_status_counts": {
+        "reconstructed": 1,
+        "unknown": 1
+      },
+      "theory_entries": [],
+      "original_inputs": "ci-transfer/inputs"
+    }
+  },
+  "findings": [
+    {
+      "finding": "A real source-fidelity defect routed to observation and was repaired.",
+      "evidence": "18083 initially assigned USD to four quantities with only source $; revision keeps $ and unknown national currency. Boolean candidate definitions/evaluations stayed identical.",
+      "artifact": "dialogue-18083/run/reviews/representation/r0001/output/result.json"
+    },
+    {
+      "finding": "Explanation review rejected an executable but unsupported job-start rule even though dependency-query reconstruction passed.",
+      "evidence": "Rule-only revision excludes the exact declared challenge template; active job-start claims fall from two to zero, dependency query statuses stay fixed, and unchanged representation review is reused once.",
+      "artifact": "ci-policy/run/stages/evaluation/r0001/output/result.json"
+    },
+    {
+      "finding": "Neither dialogue reconstructs the final donation declaration within the supplied rule family.",
+      "evidence": "Both final targets unknown. Question-response conclusions are supported; no source-grounded donor-choice mechanism in the allowed family. Searches bounded; not an impossibility result. Natural rule programs use direct observations and do not demonstrate usefulness of new concepts."
+    },
+    {
+      "finding": "Fresh same-policy reuse re-evaluates definitions on F/G evidence, without importing old positive values.",
+      "evidence": "One fresh named dependency has positive support and the different-run requirement remains unknown; current gate decisions and any theory admission are in ci-transfer.",
+      "artifact": "ci-transfer/run/stages/rule/r0001/output/search.json"
+    },
+    {
+      "finding": "Six authored controls preserve scope and target isolation.",
+      "evidence": "Missing success, other job or other run remove support; replacing targets changes checks while exact candidates/facts/proofs remain unchanged; repeated input is deterministic.",
+      "artifact": "probe-results.json"
+    },
+    {
+      "finding": "No overall discovery-efficiency or compression improvement demonstrated.",
+      "evidence": "Exploratory warm/cold constructor medians are about 0.990/0.486 ms, with 5/2 candidates. Cold synthesis rediscovers the exact definition. Direct inlining gives identical dependency outcomes with two primitive nodes versus two concept nodes plus one call. Agent/token/review costs unmetered.",
+      "artifacts": [
+        "reuse-compute-benchmark.json",
+        "direct-alternative.json"
+      ]
+    }
+  ],
+  "metering": {
+    "configured_constructor_worker_calls": 8,
+    "configured_constructor_worker_seconds": 0.41608363948762417,
+    "manual_constructor_dispatches": 2,
+    "manual_constructor_dispatch_seconds": 0.059165457263588905,
+    "representation_review_reuses": 1,
+    "model_calls_tokens_and_agent_cost": "Not metered; configured-worker metrics exclude agent extraction/review and manager dispatch overhead.",
+    "timing_protocol": "12 paired randomized-order trials, seed 20261003; exploratory constructor-only timing, not preregistered end-to-end cost experiment."
+  },
+  "limitations": [
+    "Small diagnostic development pilot, authored controls and a deliberately invalid declared challenge template.",
+    "Scoped Boolean per-dependency computation does not cover full scheduler policy, conditional overrides, all-prerequisite aggregation or actual job starts.",
+    "Dialogue quantities, modality and propositions retain richer metadata than the current executable adapter can reason over.",
+    "Prior-call candidates may be redundant with expanded primitive compositions; no cross-domain discovery efficiency claim.",
+    "Separate case reviewers are not independent of implementation authorship."
+  ],
+  "next_experiments": [
+    {
+      "proposal": "Add currency-source constraints to extraction, then measure source-error and repair rates.",
+      "motivation": "Actual four-record unsupported USD annotation."
+    },
+    {
+      "proposal": "Preregister a richer scoped hypothesis/operator family for donation accounts, with unsupported reasoning and modality controls.",
+      "motivation": "Current response family cannot reconstruct either donation declaration; do not encode the target as a premise."
+    },
+    {
+      "proposal": "Compare candidate prioritization and expanded-definition deduplication with direct compositions, including agent/review/token costs.",
+      "motivation": "Warm reuse expanded candidates and was slower; direct rule remained adequate."
+    }
+  ]
+}

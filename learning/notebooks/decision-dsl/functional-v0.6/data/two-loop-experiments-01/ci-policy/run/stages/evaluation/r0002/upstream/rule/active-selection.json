@@ -1,0 +1,63 @@
+{
+  "mode": "feedback_selected_declared_templates",
+  "full_candidate_ids": [
+    "r_070342d827e78cae2b023929",
+    "r_ca4b4a104279ae8d4ccac8c4"
+  ],
+  "explicitly_rejected_candidate_ids": [
+    "r_ca4b4a104279ae8d4ccac8c4"
+  ],
+  "excluded_template_ids": [
+    "dependency-implies-execution"
+  ],
+  "selected_template_ids": [
+    "dependency-status"
+  ],
+  "handled_feedback_ids": [
+    "ci:F-execution-not-warranted"
+  ],
+  "unresolved_feedback_ids": [],
+  "feedback_provenance": [
+    {
+      "feedback": {
+        "id": "ci:F-execution-not-warranted",
+        "from_stage": "evaluation",
+        "to_stage": "rule",
+        "kind": "unsupported-inference",
+        "basis": "proposal",
+        "affected_ids": [
+          "ci-positive",
+          "ci-two-prerequisites",
+          "r_ca4b4a104279ae8d4ccac8c4"
+        ],
+        "problem": "Generated candidate r_ca4b4a104279ae8d4ccac8c4 concludes job_started from one linked prerequisite success. Its proofs assert job2/A and job3/E started even though no start observation is supplied; in E a second prerequisite result is absent. The policy provides necessary prerequisites, not sufficiency or observed execution.",
+        "evidence": [
+          "github-needs:E-policy",
+          "github-needs:E-summary",
+          "ci-positive:E-context",
+          "ci-two-prerequisites:E-context",
+          "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json#r_ca4b4a104279ae8d4ccac8c4",
+          "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/evaluation/r0001/upstream/rule/search.json#p_1e9c98e0c8aa522eec77c60c"
+        ],
+        "requested_change": "Reject the exact unsupported candidate r_ca4b4a104279ae8d4ccac8c4 in active selection. Preserve source evidence, reviewed concepts, alternative generated candidates and rejection provenance; select only existing declared hypotheses whose exact heads are warranted. Do not infer starts, aggregate satisfaction or unseen prerequisite results."
+      },
+      "provenance": {
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/stages/rule/r0002/request.json",
+        "sha256": "9f4fef6b104d04f8e4c798584b7c294870d83ad9aedaa2f87ee88a5d569bd356",
+        "locator": "feedback[0]"
+      },
+      "explicit_candidate_ids": [
+        "r_ca4b4a104279ae8d4ccac8c4"
+      ],
+      "excluded_template_ids": [
+        "dependency-implies-execution"
+      ],
+      "disposition": "declared_templates_excluded_by_explicit_candidate_rejection"
+    }
+  ],
+  "selection_reads_targets": false,
+  "active_candidate_ids": [
+    "r_070342d827e78cae2b023929"
+  ],
+  "other_candidates_excluded_by_template_selection": []
+}

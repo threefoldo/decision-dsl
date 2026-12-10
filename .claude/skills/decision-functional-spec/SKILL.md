@@ -1,15 +1,21 @@
 ---
 name: decision-functional-spec
 description: >-
-  Step 3 of the decision pipeline: turn an evidence matrix into a functional specification — the roles that parts of
+  Step 3 of the historical seven-step decision pipeline: turn an evidence matrix into a functional specification — the roles that parts of
   the evidence played in one person's decision (what each takes in, what it favours or blocks, how it relates to
   the others), each citing evidence ids, with no weights or mechanisms. Written without the rule library. Use after
-  the evidence matrix, or when asked for "the functional spec" or "what functions were involved".
+  a legacy evidence matrix or when explicitly reviewing source roles; executable concept synthesis uses decision-concept-stage.
+metadata:
+  version: "1.1"
 ---
 
 # Functional specification (pipeline step 3)
 
 Part of `decision-pipeline`. Input: the record's `evidence` and `unknown`. Output: the record's `functions`.
+
+This produces an interpretation of evidence roles. New discovery uses
+[decision-concept-stage](../decision-concept-stage/SKILL.md) to generate and evaluate executable
+concept bodies before independent representation review; prose roles do not supply those bodies.
 
 **Do not look at the rule library or its predicates during this step.** The functions must come from the
 evidence. If they are shaped to the rules on offer, step 4 can no longer find what the library lacks.

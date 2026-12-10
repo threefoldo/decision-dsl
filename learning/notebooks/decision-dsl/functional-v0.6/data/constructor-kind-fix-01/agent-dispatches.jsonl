@@ -1,0 +1,4 @@
+{"at": "2026-10-04T21:40:44.573288+00:00", "phase": "representation", "agent": "/root/kind_fix_representation", "fresh_context": true, "request": "run/reviews/representation/r0001/request.json", "visibility": "Permitted snapshots/contracts; no old verdicts or coordinator predictions."}
+{"at": "2026-10-04T21:43:05.217053+00:00", "phase": "representation", "event": "completed", "agent": "/root/kind_fix_representation"}
+{"at": "2026-10-04T21:43:51.394897+00:00", "phase": "explanation", "agent": "/root/kind_fix_explanation", "fresh_context": true, "request": "run/stages/evaluation/r0001/request.json", "visibility": "Permitted source/inputs/upstream/contracts only; prior judgments and predictions withheld."}
+{"at": "2026-10-04T21:48:57.056583+00:00", "phase": "explanation", "event": "completed", "agent": "/root/kind_fix_explanation"}

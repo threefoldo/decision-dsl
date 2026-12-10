@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "/home/norman/anaconda3/envs/cc/bin/python",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/observation_replay.py",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/observation/r0001/request.json"
+  ],
+  "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/observation/r0001/request.json",
+  "at": "2026-10-04T21:36:51.807686+00:00"
+}

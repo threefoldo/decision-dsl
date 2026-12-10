@@ -1,0 +1,208 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "Current recorded program supports one named F dependency diagnostic and correctly retains the G result as unknown. Explanation gates pass only for this bounded diagnostic scope; no observed decision reconstruction, broad transfer claim or theory admission is made.",
+  "payload": {
+    "gate": {
+      "phase": "explanation",
+      "reviewer": "case-specific-transfer-evaluator-with-implementation-authorship",
+      "checks": {
+        "intermediate_grounding": {
+          "status": "pass",
+          "rationale": "The sole rule proof uses a freshly evidenced same-run needs/succeeded conjunction. The recorded concept leaf traces through current synthesis evaluations to both current authored F observations and their exact source. The broad G/F conjunction is preserved as a different relation and supplies no premise for the dependency rule. No inference supplies evidence for itself.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+              "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+              "locator": "quote; summary; contexts[ci-transfer-positive].words; contexts[ci-transfer-unknown].words"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b1773d098227ed5dd5ba8676526e4b1a560dba4e17e30eecef32d5dccc8fea26",
+              "locator": "observations; evidence_records; claim_records; truth_scope"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/concept/synthesis.json",
+              "sha256": "55c6b915f4502b675848f9bc06aa80be5e7d1b97507978e13aab9eea664dbd65",
+              "locator": "prior_concepts[c_bdda15f30edb077a24b1].body/evaluations; candidates[c_bdda15f30edb077a24b1].evaluations; candidates[c_5d3a945fa61f11f288d0].evaluations"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "d3d078d7298e5214c054084a3b6f77bcd08812a1ac1bb4ffb0ba98fdbc07298f",
+              "locator": "cases[ci-transfer-positive].proofs[p_5c7377fbb187030620df7aef,p_9aa89a92b603ff6c4c0110f5]; cases[ci-transfer-unknown]"
+            }
+          ]
+        },
+        "executable_validity": {
+          "status": "pass",
+          "rationale": "Current registry equals executed candidate records. The sole rule is typed, every head variable is bound, and the recorded premise/head substitution matches its proof exactly. All proof references resolve to current facts; leaf rows and evidence match current search input. There are no search errors, truncations or cyclic dependencies in this recorded one-step program. These are artifact/trace checks, not an independent replay or validation of the entire helper implementation.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "1a494ddbc9b5b8b369eb1b17e418ad27163c25f8e66b6fb2af16bfba06daa007",
+              "locator": "r_070342d827e78cae2b023929.definition"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/rule/search-input.json",
+              "sha256": "e3b4af8697450226d5a4d7fb44cd40982ef391c4384d154365497ee1314e29e1",
+              "locator": "schema; templates; facts"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "d3d078d7298e5214c054084a3b6f77bcd08812a1ac1bb4ffb0ba98fdbc07298f",
+              "locator": "candidates; errors; search; cases[*].proofs/facts/search"
+            }
+          ]
+        },
+        "applicability": {
+          "status": "pass",
+          "rationale": "For the supplied named per-prerequisite diagnostic scope, the body warrants the stated head: a dependent job needs this prerequisite and that prerequisite succeeded in the same run. The rule preserves both identities and run, contains no case/target constants, and asserts neither job_started nor success of all prerequisites. F is supported; G remains unproved. Conditional override and workflow-wide eligibility are outside this narrow result.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+              "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+              "locator": "summary; contexts"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/scenario/r0001/000-scenario.json",
+              "sha256": "714e6c695c1b14ea19004f6ae86c971823dd430ef164911ee2cdd24472ce7a58",
+              "locator": "scope; evidence_class"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "1a494ddbc9b5b8b369eb1b17e418ad27163c25f8e66b6fb2af16bfba06daa007",
+              "locator": "r_070342d827e78cae2b023929.definition.meaning/premises/head"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/concept/candidate-registry.json",
+              "sha256": "60f764a0c81fdb486abaf40248f57398f7c002f4eb60b97b1de31e703b83d370",
+              "locator": "c_bdda15f30edb077a24b1.definition.body"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "d3d078d7298e5214c054084a3b6f77bcd08812a1ac1bb4ffb0ba98fdbc07298f",
+              "locator": "cases[*].facts; cases[ci-transfer-unknown].blocked"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b1773d098227ed5dd5ba8676526e4b1a560dba4e17e30eecef32d5dccc8fea26",
+              "locator": "gaps; targets[*].scope_note"
+            }
+          ]
+        },
+        "reconstruction": {
+          "status": "pass",
+          "rationale": "Within the declared diagnostic-query scope, the source-supported publish/lint/F conclusion is derived with current evidence, while the G query remains unknown as its success premise is absent. Only one of two diagnostic queries has a positive derived answer. The raw reconstructed label denotes a query match; there are zero recorded decisions/outcomes, so observed decision reconstruction and prediction are unavailable and are not claimed.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+              "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+              "locator": "contexts[0].words; contexts[1].words"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b1773d098227ed5dd5ba8676526e4b1a560dba4e17e30eecef32d5dccc8fea26",
+              "locator": "targets[*].kind/role/observed_outcome/scope_note; gaps"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "d3d078d7298e5214c054084a3b6f77bcd08812a1ac1bb4ffb0ba98fdbc07298f",
+              "locator": "target_checks; cases[ci-transfer-positive].facts[f_1d7e9ef3d2b561766eac00af]; cases[ci-transfer-unknown].blocked"
+            }
+          ]
+        },
+        "counterexamples": {
+          "status": "pass",
+          "rationale": "The current run-mismatch/missing-result scope challenge contains needs(publish,lint,G) and succeeded(lint,F). Despite a true broader two-run concept, the same-run rule remains blocked and derives no G dependency or job-start claim. Missing success is not a negative outcome. This tests only the supplied mismatch boundary; it does not establish robustness for every prerequisite/job/override configuration.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+              "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+              "locator": "contexts[ci-transfer-unknown].words; summary"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/concept/synthesis.json",
+              "sha256": "55c6b915f4502b675848f9bc06aa80be5e7d1b97507978e13aab9eea664dbd65",
+              "locator": "prior_concepts[c_bdda15f30edb077a24b1].evaluations; candidates[c_5d3a945fa61f11f288d0].evaluations"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/rule/search-input.json",
+              "sha256": "e3b4af8697450226d5a4d7fb44cd40982ef391c4384d154365497ee1314e29e1",
+              "locator": "facts[c_bdda15f30edb077a24b1:2,c_5d3a945fa61f11f288d0:1]"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "d3d078d7298e5214c054084a3b6f77bcd08812a1ac1bb4ffb0ba98fdbc07298f",
+              "locator": "excluded_facts; cases[ci-transfer-unknown].facts/proofs/blocked; target_checks[ci-transfer-unknown]"
+            }
+          ]
+        }
+      }
+    },
+    "review": "review.json",
+    "case_ids": [
+      "ci-transfer-positive",
+      "ci-transfer-unknown"
+    ],
+    "theory_candidates": [],
+    "candidate_dispositions": [
+      {
+        "id": "r_070342d827e78cae2b023929",
+        "kind": "rule",
+        "disposition": "current_scoped_hypothesis_supported",
+        "current_scope": [
+          "ci-transfer-positive",
+          "ci-transfer-unknown"
+        ],
+        "operational_meaning": "A semantic status head over the same-run linked concept; no additional whole-workflow computation.",
+        "current_positive_rule_instances": 1,
+        "current_blocked_scope_challenges": 1,
+        "prior_scope_use": "Prior workflow-prerequisites case scope retained as provenance, not inherited evidence of current applicability.",
+        "admission": "not_proposed"
+      },
+      {
+        "id": "c_bdda15f30edb077a24b1",
+        "kind": "concept",
+        "disposition": "current_linked_computation_supported",
+        "current_positive_bindings": 1,
+        "current_fully_bound_unknown_query_bindings": 1,
+        "current_partial_unknown_bindings": 1,
+        "usefulness": "Preserves dependent/prerequisite/run linkage and prevents observed F success from supplying G evidence.",
+        "admission": "not_proposed"
+      }
+    ],
+    "metrics": {
+      "proposal_contexts": 2,
+      "diagnostic_queries": 2,
+      "diagnostic_query_positive_matches": 1,
+      "diagnostic_query_unknowns": 1,
+      "observed_decisions": 0,
+      "observed_workflow_outcomes": 0,
+      "rule_candidates": 1,
+      "canonical_fired_rule_instances": 1,
+      "rule_proof_paths": 1,
+      "blocked_rule_case_pairs": 1,
+      "derived_dependency_facts": 1,
+      "derived_job_started_facts": 0,
+      "rival_target_facts": 0,
+      "positive_case_facts": 8,
+      "unknown_case_facts": 3,
+      "positive_case_proofs": 8,
+      "unknown_case_proofs": 3,
+      "search_steps": 18,
+      "template_variants_visited": 1,
+      "unvisited_template_variants": 0,
+      "search_errors": 0
+    },
+    "limitations": [
+      "Both cases are authored within-policy controls, not independent workflow logs or observed personal decisions.",
+      "The G success result is absent; override status in that context is unspecified.",
+      "All-prerequisite aggregation, conditional overrides, temporal ordering and workflow eligibility are not executable conclusions of this program.",
+      "Recorded concept proofs are flattened source leaves in search; this review stitched their current synthesis bindings and original observations into the provenance trace.",
+      "No independent prediction, external source revalidation, benchmark, helper replay or cross-domain transfer evaluation performed.",
+      "Review is independent of this case extraction/construction execution, with prior helper/worker authorship, prior seed-format exposure, same-system and same-reviewer-across-phases limitations."
+    ],
+    "independence": "Independent of this transfer experiment case extraction and constructor executions; not external, implementation-independent, or independent between its two evaluator phases."
+  },
+  "feedback": []
+}

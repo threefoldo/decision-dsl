@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pending": null,
+  "reviews": {
+    "e06e34da18a2d2aad00eebb47f12b8144b003c5ec7f021be37ef05435fd7494f": "reviews/representation/r0001"
+  },
+  "review_requests": {
+    "reviews/representation/r0001": "4123bd09f650e866fc294c27476107df7d1b8ae9f0987a904597e0b9d67c11a7"
+  },
+  "review_receipts": {
+    "reviews/representation/r0001": "0bafa7fcdbf3b008e2096892fcaaa4da0e3f236ed747537085dbca7534c2b55a"
+  },
+  "review_uses": {
+    "e06e34da18a2d2aad00eebb47f12b8144b003c5ec7f021be37ef05435fd7494f": 1
+  },
+  "feedback_seen": [
+    "fbde7221883ad96af2c65b9d731ae668addfd5046ac3ae96052f22d12c2f2abf",
+    "e55489ef873fc245dde583f463757e495f8baa4e942a9a25d1e36101ae4936e7"
+  ],
+  "events": [
+    {
+      "event": "finished",
+      "phase": "observation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/observation/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "feedback",
+      "id": "10077:F-semantic-boundary",
+      "to_stage": "manager"
+    },
+    {
+      "event": "finished",
+      "phase": "concept",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/concept/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "representation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/reviews/representation/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "rule",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/rule/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "explanation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/request.json",
+      "passed": false
+    },
+    {
+      "event": "feedback",
+      "id": "10077:F-explanation-unresolved-choice",
+      "to_stage": "manager"
+    }
+  ],
+  "terminal": {
+    "status": "unresolved",
+    "reason": "explanation did not pass; no source-supported revision available",
+    "at": "2026-10-03T18:18:18.174512+00:00"
+  },
+  "metrics": {
+    "worker_calls": 2,
+    "worker_seconds": 0.1281502405181527,
+    "review_cache_hits": 0,
+    "human_interventions_recorded": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "E-MGR-PREDICTION-01",
+  "from_stage": "evaluation",
+  "to_stage": "manager",
+  "kind": "target-masked-evidence-and-runtime-boundary",
+  "affected_ids": [
+    "prediction",
+    "at",
+    "before",
+    "affordable-if-free"
+  ],
+  "problem": "No explicit target-masked inputs, frozen answer-blind selection procedure, actual transfer or psychological-process measurements exist. Runtime prediction selects among choice-consistent chains; no(not-free) and no(ruled-out) are absence defaults. Ground repeated events collapse to one turn.",
+  "evidence": [
+    "case-runtime-review.jsonl",
+    "runtime/search.rkt",
+    "audit/concept-generation-check.json"
+  ],
+  "requested_change": "Report independent prediction/process verification unavailable; preserve defaults and temporal uncertainty. Do not request outcome-directed missing facts or reinterpret successful execution as human process evidence."
+}

@@ -1,6 +1,33 @@
-# Evaluating reconstruction with a bounded rule library
+# Evaluating discovery and reconstruction
 
-**Active guidance under [Foundation v2.2](FOUNDATION-v2.2.md), September 25, 2026.**
+## Current discovery gates
+
+For new concept/rule discovery, use the [functional-v0.6 design](design/functional-v0.6/DESIGN.md)
+and [evaluation-stage skill](.claude/skills/decision-evaluation-stage/SKILL.md).
+Review the two phases separately with original evidence and frozen artifacts:
+
+| Phase | Required checks | Permitted revisions |
+|---|---|---|
+| Representation, before rules | Source fidelity, semantic coverage, executable concept meaning, uncertainty | Observation or concept, from proposal evidence |
+| Explanation, after program search | Intermediate grounding, executable validity, applicability, reconstruction, counterexamples | Earliest evidenced observation, concept, or rule defect, from proposal evidence |
+
+Each required check reports pass/fail/unknown and permitted hashed evidence with a locator.
+Preserving an unknown can pass uncertainty; an unanswered required review cannot pass its gate.
+Protected-check findings remain dispositions and cannot repair same-run construction.
+Use fresh independent review contexts, and label self-review or synthetic controls explicitly.
+Hashes establish artifact identity; they do not establish semantic truth or reviewer independence.
+
+A matching conclusion alone does not establish plausible intermediate reasoning. Reused theory
+must be freshly evaluated against current evidence and reviewed within its current scope.
+Scoped admission additionally needs evidenced meaning, applicability, counterexamples,
+usefulness, and reuse. Report worker cost and dependency reuse separately from discovery quality.
+The implemented harness checks do not establish autonomous cross-domain discovery performance.
+The [two-loop protocol](.claude/skills/decision-discovery-cycle/references/two-loops.md)
+defines the executable gates and feedback format.
+
+## Historical fixed-library reconstruction
+
+**Guidance under [Foundation v2.2](FOUNDATION-v2.2.md), September 25, 2026.**
 V2.2 restricts rule sources to a declared library and supplied personal preferences. It retains
 v2.1's distinction between construction fit and results on decisions withheld from construction.
 This document reports no new experiment or implemented library.

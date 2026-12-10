@@ -1,0 +1,583 @@
+{
+  "generator": "typed-positive-rules-1",
+  "status": "complete",
+  "input_digest": "b0a68c830c37fce36b8db809",
+  "bounds": {
+    "max_candidates": 50,
+    "max_template_variants": 1000,
+    "max_input_facts": 10000,
+    "max_steps": 10000,
+    "max_facts": 1000,
+    "max_proofs": 2000,
+    "max_depth": 8
+  },
+  "candidates": [
+    {
+      "id": "r_070342d827e78cae2b023929",
+      "definition": {
+        "parameters": [
+          {
+            "name": "dependent",
+            "type": "DependentJob"
+          },
+          {
+            "name": "prerequisite",
+            "type": "PrerequisiteJob"
+          },
+          {
+            "name": "run",
+            "type": "Run"
+          }
+        ],
+        "premises": [
+          {
+            "predicate": "c_bdda15f30edb077a24b1",
+            "arguments": [
+              "dependent",
+              "prerequisite",
+              "run"
+            ]
+          }
+        ],
+        "head": {
+          "predicate": "dependency_satisfied",
+          "arguments": [
+            "dependent",
+            "prerequisite",
+            "run"
+          ]
+        },
+        "meaning": "The named prerequisite succeeded in the same run for the dependent job; this does not establish execution or success of all other prerequisites."
+      },
+      "origins": [
+        {
+          "template_id": "r_070342d827e78cae2b023929",
+          "slots": {}
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "ci-transfer-positive",
+      "facts": [
+        {
+          "id": "f_0198981e52db29e680df3a38",
+          "atom": {
+            "predicate": "c_5d3a945fa61f11f288d0",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "publish"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "lint"
+              },
+              {
+                "type": "Run",
+                "value": "F"
+              },
+              {
+                "type": "Run",
+                "value": "F"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_63f9233ba58cec77161a1704"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_1d7e9ef3d2b561766eac00af",
+          "atom": {
+            "predicate": "dependency_satisfied",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "publish"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "lint"
+              },
+              {
+                "type": "Run",
+                "value": "F"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_9aa89a92b603ff6c4c0110f5"
+          ],
+          "depth": 1,
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_5d4a42fdabbd39416b5525f2",
+          "atom": {
+            "predicate": "c_6810bfc34f196b8e0012",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "publish"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "lint"
+              },
+              {
+                "type": "Run",
+                "value": "F"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_0de9fc09add1a3feee5dd4fb"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_8166a5279262bc2e6d8ba1db",
+          "atom": {
+            "predicate": "c_19425f21511b6be163c0",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "publish"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "lint"
+              },
+              {
+                "type": "Run",
+                "value": "F"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_31f58c04287066d5e13b8da0"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_95d04d1c8f726796a1b56e9e",
+          "atom": {
+            "predicate": "succeeded",
+            "arguments": [
+              {
+                "type": "PrerequisiteJob",
+                "value": "lint"
+              },
+              {
+                "type": "Run",
+                "value": "F"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_1562e4f910c83a665896943b"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_b652a5b53b25c22f68ef1c8c",
+          "atom": {
+            "predicate": "c_bdda15f30edb077a24b1",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "publish"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "lint"
+              },
+              {
+                "type": "Run",
+                "value": "F"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_5c7377fbb187030620df7aef"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_d1f96cc53736d8b9bdb13d62",
+          "atom": {
+            "predicate": "c_0f47897392d93e474f66",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "publish"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "lint"
+              },
+              {
+                "type": "Run",
+                "value": "F"
+              },
+              {
+                "type": "Run",
+                "value": "F"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_7e42921d0f98b790f0e799d1"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_d82b62aaee7cd2afda39108b",
+          "atom": {
+            "predicate": "needs",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "publish"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "lint"
+              },
+              {
+                "type": "Run",
+                "value": "F"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_fa9812130557cb761ff11556"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ]
+        }
+      ],
+      "proofs": [
+        {
+          "id": "p_0de9fc09add1a3feee5dd4fb",
+          "kind": "concept",
+          "source_id": "c_6810bfc34f196b8e0012:0",
+          "conclusion_id": "f_5d4a42fdabbd39416b5525f2",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_1562e4f910c83a665896943b",
+          "kind": "observation",
+          "source_id": "ci-transfer-positive:O-succeeded-lint-F",
+          "conclusion_id": "f_95d04d1c8f726796a1b56e9e",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_31f58c04287066d5e13b8da0",
+          "kind": "concept",
+          "source_id": "c_19425f21511b6be163c0:0",
+          "conclusion_id": "f_8166a5279262bc2e6d8ba1db",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_5c7377fbb187030620df7aef",
+          "kind": "concept",
+          "source_id": "c_bdda15f30edb077a24b1:0",
+          "conclusion_id": "f_b652a5b53b25c22f68ef1c8c",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_63f9233ba58cec77161a1704",
+          "kind": "concept",
+          "source_id": "c_5d3a945fa61f11f288d0:0",
+          "conclusion_id": "f_0198981e52db29e680df3a38",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_7e42921d0f98b790f0e799d1",
+          "kind": "concept",
+          "source_id": "c_0f47897392d93e474f66:0",
+          "conclusion_id": "f_d1f96cc53736d8b9bdb13d62",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_9aa89a92b603ff6c4c0110f5",
+          "kind": "rule",
+          "rule_id": "r_070342d827e78cae2b023929",
+          "conclusion_id": "f_1d7e9ef3d2b561766eac00af",
+          "dependencies": [
+            "f_b652a5b53b25c22f68ef1c8c"
+          ],
+          "bindings": {
+            "dependent": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "prerequisite": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "run": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "depth": 1,
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ]
+        },
+        {
+          "id": "p_fa9812130557cb761ff11556",
+          "kind": "observation",
+          "source_id": "ci-transfer-positive:O-needs-lint",
+          "conclusion_id": "f_d82b62aaee7cd2afda39108b",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "depth": 0
+        }
+      ],
+      "blocked": [],
+      "search": {
+        "steps": 15,
+        "stop_reasons": [],
+        "exhausted": true,
+        "unvisited": 0
+      }
+    },
+    {
+      "case_id": "ci-transfer-unknown",
+      "facts": [
+        {
+          "id": "f_965b833848312dd6a98fdc1c",
+          "atom": {
+            "predicate": "needs",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "publish"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "lint"
+              },
+              {
+                "type": "Run",
+                "value": "G"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_3d03be990a829854ce9c21c1"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ]
+        },
+        {
+          "id": "f_9e7dd047f4cea79e8fe817eb",
+          "atom": {
+            "predicate": "c_5d3a945fa61f11f288d0",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "publish"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "lint"
+              },
+              {
+                "type": "Run",
+                "value": "G"
+              },
+              {
+                "type": "Run",
+                "value": "F"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_5be8a819e484f211c6f47e23"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ]
+        },
+        {
+          "id": "f_b5f6f323f3ae7b6f465a0303",
+          "atom": {
+            "predicate": "succeeded",
+            "arguments": [
+              {
+                "type": "PrerequisiteJob",
+                "value": "lint"
+              },
+              {
+                "type": "Run",
+                "value": "F"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_270e10c3cea39c3be2aa605f"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ]
+        }
+      ],
+      "proofs": [
+        {
+          "id": "p_270e10c3cea39c3be2aa605f",
+          "kind": "observation",
+          "source_id": "ci-transfer-unknown:O-succeeded-lint-F",
+          "conclusion_id": "f_b5f6f323f3ae7b6f465a0303",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_3d03be990a829854ce9c21c1",
+          "kind": "observation",
+          "source_id": "ci-transfer-unknown:O-needs-lint",
+          "conclusion_id": "f_965b833848312dd6a98fdc1c",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_5be8a819e484f211c6f47e23",
+          "kind": "concept",
+          "source_id": "c_5d3a945fa61f11f288d0:1",
+          "conclusion_id": "f_9e7dd047f4cea79e8fe817eb",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "depth": 0
+        }
+      ],
+      "blocked": [
+        {
+          "rule_id": "r_070342d827e78cae2b023929",
+          "reason": "c_bdda15f30edb077a24b1",
+          "absence": "unknown",
+          "phase": "during-search"
+        }
+      ],
+      "search": {
+        "steps": 3,
+        "stop_reasons": [],
+        "exhausted": true,
+        "unvisited": 0
+      }
+    }
+  ],
+  "target_checks": [
+    {
+      "target_id": "ci-transfer-positive:T-dependency-lint",
+      "case_id": "ci-transfer-positive",
+      "matched_fact_ids": [
+        "f_1d7e9ef3d2b561766eac00af"
+      ],
+      "rival_fact_ids": [],
+      "value": "reconstructed"
+    },
+    {
+      "target_id": "ci-transfer-unknown:T-dependency-lint",
+      "case_id": "ci-transfer-unknown",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    }
+  ],
+  "excluded_facts": [
+    {
+      "id": "c_0f47897392d93e474f66:1",
+      "reason": "not-positive-certain-evidence",
+      "value": "unknown"
+    },
+    {
+      "id": "c_19425f21511b6be163c0:1",
+      "reason": "not-positive-certain-evidence",
+      "value": "unknown"
+    },
+    {
+      "id": "c_6810bfc34f196b8e0012:2",
+      "reason": "not-positive-certain-evidence",
+      "value": "unknown"
+    },
+    {
+      "id": "c_bdda15f30edb077a24b1:2",
+      "reason": "not-positive-certain-evidence",
+      "value": "unknown"
+    }
+  ],
+  "errors": [],
+  "search": {
+    "variants_visited": 1,
+    "variants_counted": 1,
+    "unvisited": 0,
+    "stop_reason": null,
+    "input_truncated": false
+  }
+}

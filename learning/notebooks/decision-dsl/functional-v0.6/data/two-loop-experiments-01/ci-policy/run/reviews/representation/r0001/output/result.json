@@ -1,0 +1,174 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "Five authored contexts adequately preserve per-prerequisite and run scope; concept meanings reviewed. Representation passes within its explicit query scope, with execution and aggregate policy limits retained.",
+  "payload": {
+    "gate": {
+      "phase": "representation",
+      "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+      "checks": {
+        "source_fidelity": {
+          "status": "pass",
+          "reason": "All ten typed facts preserve the source job roles and run identities. The normative quote, authored summary, and authored scenario assertions are explicitly distinguished. Query targets are not reported as observed scheduler outcomes.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+              "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+              "locator": "quote, authored summary, all five contexts"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15",
+              "locator": "typed observations, evidence_records, targets.query_scope, gaps and interpretation_contract"
+            }
+          ]
+        },
+        "semantic_coverage": {
+          "status": "pass",
+          "reason": "All five contexts, including unavailable, other-run, other-job and two-prerequisite cases, are represented with six separate per-prerequisite queries. Policy necessity, all-dependency aggregation, overriding conditions and execution boundaries remain in explicit claim/gap records; the declared query scope does not require pretending to implement full scheduler policy.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+              "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+              "locator": "quote, authored summary, all five contexts"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15",
+              "locator": "typed observations, evidence_records, targets.query_scope, gaps and interpretation_contract"
+            }
+          ]
+        },
+        "concept_meaning": {
+          "status": "pass",
+          "reason": "Independent direct evaluation agrees for every alias/candidate binding. c_bdda15f30edb077a24b1 expresses needs(dependent, prerequisite, run) AND succeeded(prerequisite, run), preserving both links. Other-run and other-prerequisite conjunctions retain separate typed variables and mean only their written broader relations; they are not dependency satisfaction. Double-needs conjunction has no distinctness constraint and can self-join; it must not be named two distinct prerequisites.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+              "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+              "locator": "quote, authored summary, all five contexts"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15",
+              "locator": "typed observations, evidence_records, targets.query_scope, gaps and interpretation_contract"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+              "locator": "all four composed definitions and every evaluated binding; c_bdda15f30edb077a24b1"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/reviews/representation/r0001/upstream/concept/candidate-registry.json",
+              "sha256": "99d95689d3b63fa9bb6d5c8fa1e583667dc526e4d1ec7599868855af9411c81b",
+              "locator": "four exact conjunction definitions"
+            }
+          ]
+        },
+        "uncertainty": {
+          "status": "pass",
+          "reason": "Missing results produce unknown rather than false or success. The linked concept remains unknown for run B, test in C/D, and job2 in E. Job1 success in E does not establish every prerequisite succeeded or job3 execution. Event dates remain absent; Run is an identity, not a fabricated timestamp.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+              "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+              "locator": "quote, authored summary, all five contexts"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b93c5082d1f178c7a973151f00ed124d352c73ef5a7f13a92673c081eff19b15",
+              "locator": "typed observations, evidence_records, targets.query_scope, gaps and interpretation_contract"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "80fb7bd6f55a2fc4b7cc07719610151f4d0d3806ca44430e561fa68c2ee811c8",
+              "locator": "all four composed definitions and every evaluated binding; c_bdda15f30edb077a24b1"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/reviews/representation/r0001/upstream/concept/candidate-registry.json",
+              "sha256": "99d95689d3b63fa9bb6d5c8fa1e583667dc526e4d1ec7599868855af9411c81b",
+              "locator": "four exact conjunction definitions"
+            }
+          ]
+        }
+      }
+    },
+    "provenance": {
+      "independence": "Independent of extraction/construction for these cases; reviewer previously authored controller/constructor harness tests, not external-human validation.",
+      "inputs_accessed": "Assigned request contracts, permitted source and upstream artifacts only; no hypotheses/preregistration/fixture judgments/expected-verdict notes.",
+      "method": "Full source and representation reading; original authored context comparison; direct independent Boolean matching of every executable alias/candidate binding; hash audit."
+    },
+    "scope_assessment": {
+      "domain": "workflow-prerequisites",
+      "cases": [
+        "ci-positive",
+        "ci-other-run",
+        "ci-other-job",
+        "ci-missing",
+        "ci-two-prerequisites"
+      ],
+      "queries": "Per-named-prerequisite successful completion in the named run; no expected answers inferred from targets.",
+      "evidence_classes": [
+        "provided official normative quote",
+        "provided authored explanatory summary",
+        "authored context assertions, not real execution logs"
+      ],
+      "not_established": [
+        "all-dependency scheduler gate evaluation",
+        "overriding condition evaluation",
+        "dependent job start or completed execution"
+      ]
+    },
+    "metrics": {
+      "proposal_contexts": 5,
+      "typed_observations": 10,
+      "query_targets": 6,
+      "aliases": 2,
+      "composed_candidates": 4,
+      "evaluation_values_checked": 41,
+      "evaluation_counts": {
+        "true": 27,
+        "unknown": 14
+      },
+      "evaluation_mismatches": 0
+    },
+    "bounds": {
+      "material_rows": 10,
+      "ground_sets_visited": 6,
+      "ground_sets_total": 6,
+      "unvisited_ground_sets": 0,
+      "unvisited_variants": 0,
+      "stop_reason": null,
+      "alias_count": 2,
+      "composition_count": 4
+    },
+    "candidate_dispositions": [
+      {
+        "id": "c_5d3a945fa61f11f288d0",
+        "disposition": "exact written conjunction reviewed; no stronger predicate meaning or theory admission"
+      },
+      {
+        "id": "c_802ddc107d42633f6fc2",
+        "disposition": "exact written conjunction reviewed; no stronger predicate meaning or theory admission"
+      },
+      {
+        "id": "c_8c28efc19f83d1063274",
+        "disposition": "exact written conjunction reviewed; no stronger predicate meaning or theory admission"
+      },
+      {
+        "id": "c_bdda15f30edb077a24b1",
+        "disposition": "exact written conjunction reviewed; no stronger predicate meaning or theory admission"
+      }
+    ],
+    "limitations": [
+      "No external policy page was fetched: review used the supplied pinned source quote and separately labelled authored summary.",
+      "Two-prerequisite aggregation and override handling are source-retained gaps outside the narrow named-dependency query.",
+      "Representation acceptance does not license any rule claiming dependent-job execution. Rule hypotheses need separate explanation review.",
+      "Five authored controls establish operational discrimination here, not performance on real workflow logs."
+    ],
+    "artifacts": [
+      "audit.json"
+    ]
+  },
+  "feedback": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "R-F4",
+  "from_stage": "rule",
+  "to_stage": "evaluation",
+  "kind": "dependency-abstraction-diagnostic",
+  "affected_ids": [
+    "R001",
+    "R023",
+    "R026",
+    "R035",
+    "C006",
+    "C071"
+  ],
+  "problem": "One-atom aliases realize no semantic abstraction; fixed guards duplicate narrower seed-dependent structures and direct named-request choice matches existing seed hypothesis. Extra derivations are not explanatory gain.",
+  "evidence": [
+    "candidate-rules.jsonl",
+    "candidate-by-case.jsonl",
+    "proof-dependencies.jsonl",
+    "unique-case-metrics.json"
+  ],
+  "requested_change": "Check concrete grounded dependency structures, scope and counterexamples; report unique-case changes separately from duplicate chain/derivation counts. Do not automatically promote matching overlays."
+}

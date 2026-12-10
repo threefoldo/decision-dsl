@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decision Evaluation Stage"
+  short_description: "Review representation or explanation with evidence gates"
+  default_prompt: "Use $decision-evaluation-stage to independently review the assigned phase, return its evidence-bearing gate, and route scoped feedback."

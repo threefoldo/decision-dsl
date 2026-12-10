@@ -1,0 +1,99 @@
+{
+  "version": "2.0",
+  "pending": null,
+  "reviews": {
+    "9d05088c699968e4cde14d42e6ab5846b0d6c4f86d9fa53b3f6499d457a8829e": "reviews/representation/r0002"
+  },
+  "review_requests": {
+    "reviews/representation/r0001": "fd77dba3a5b7974e20b5ed9d72b22f314bb9b1fccae25df90eb1a6a6149ee9c2",
+    "reviews/representation/r0002": "57a4dac1a179c39ac7ce95d9d6d3fbc92491c1ee250f8800016b46f4a36aaebb"
+  },
+  "review_receipts": {
+    "reviews/representation/r0001": "a857495d7d93fd516d602f54e406e29502b21f360b5882fe67d285a8738cfad2",
+    "reviews/representation/r0002": "8d87182d25c7ee63400de5f80fe703bcf14b0c438c78591aefe82a00970d85a2"
+  },
+  "review_uses": {
+    "9d05088c699968e4cde14d42e6ab5846b0d6c4f86d9fa53b3f6499d457a8829e": 1
+  },
+  "feedback_seen": [
+    "a6d40f173cac61003e1ac66a797ea73abc33359c13fee2310e442bac18399c09",
+    "7a7df91c35d8e56dccefca80f7b112f2d9fefa4fa5af2ba739e158de1e0314b9",
+    "29e95a2e1f492e202960f36e6b890fe84e3e36373b39b0331738da1b8cedf189"
+  ],
+  "events": [
+    {
+      "event": "finished",
+      "phase": "observation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/observation/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "feedback",
+      "id": "18083:F-semantic-boundary",
+      "to_stage": "manager"
+    },
+    {
+      "event": "finished",
+      "phase": "concept",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/concept/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "representation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0001/request.json",
+      "passed": false
+    },
+    {
+      "event": "feedback",
+      "id": "18083:F-review-currency",
+      "to_stage": "observation"
+    },
+    {
+      "event": "finished",
+      "phase": "observation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/observation/r0002/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "concept",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/concept/r0002/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "representation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0002/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "rule",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/rule/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "explanation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/request.json",
+      "passed": false
+    },
+    {
+      "event": "feedback",
+      "id": "18083:F-explanation-unresolved-choice",
+      "to_stage": "manager"
+    }
+  ],
+  "terminal": {
+    "status": "unresolved",
+    "reason": "explanation did not pass; no source-supported revision available",
+    "at": "2026-10-03T18:32:13.550850+00:00"
+  },
+  "metrics": {
+    "worker_calls": 3,
+    "worker_seconds": 0.1923469416797161,
+    "review_cache_hits": 0,
+    "human_interventions_recorded": 0
+  }
+}

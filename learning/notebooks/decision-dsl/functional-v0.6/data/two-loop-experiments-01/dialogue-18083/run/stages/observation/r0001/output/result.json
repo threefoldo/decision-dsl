@@ -1,0 +1,121 @@
+{
+  "stage": "observation",
+  "status": "complete",
+  "summary": "All 20 turns accounted for; 27 typed attributed observations, one separate final declaration target and explicit source/vocabulary gaps.",
+  "payload": {
+    "semantic_store": "semantic-store.json",
+    "snapshots": {
+      "source": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/source.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+          "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8"
+        }
+      ],
+      "scenario": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/scenario.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/scenario/r0001/000-scenario.json",
+          "sha256": "85c8ce1ff29ed23a4e653a8c029a27cdc2c2229ead6aab47f9916d9e34ab8ea3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/vocabulary.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/vocabulary/r0001/000-vocabulary.json",
+          "sha256": "b125f29f73da0ac3c6b33c6aab49bf4b4b4b198f0b17a27d78457e60ceaa59fa"
+        }
+      ]
+    },
+    "gaps": [
+      {
+        "id": "18083:G-reason",
+        "evidence_ids": [
+          "18083:E16",
+          "18083:E18",
+          "18083:E20"
+        ],
+        "problem": "No explicit resolution of foundation-transfer doubt or reason for final $1 selection is supplied. Final declaration must not create either premise."
+      },
+      {
+        "id": "18083:G-quantification",
+        "evidence_ids": [
+          "18083:E07",
+          "18083:E14",
+          "18083:E19"
+        ],
+        "problem": "Approximate income, allowed range and hypothetical peer range are preserved as qualified reports/labels. Fixed vocabulary has no numeric range reasoning."
+      },
+      {
+        "id": "18083:G-script-answer",
+        "evidence_ids": [
+          "18083:E08",
+          "18083:E10"
+        ],
+        "problem": "Question asks about persuader scripts; persuadee later names their own scripts. No persuader script answer is supplied."
+      },
+      {
+        "id": "18083:G-execution",
+        "evidence_ids": [
+          "18083:E20"
+        ],
+        "problem": "Collective declaration is not evidence of peer acceptance, a completed payment or an executed donation."
+      }
+    ],
+    "vocabulary_proposals": [
+      {
+        "id": "18083:VP-qualified-quantity",
+        "name": "qualified-quantity-report",
+        "arity": 3,
+        "kind": "statement",
+        "argument_types": [
+          "Person",
+          "Claim",
+          "Quantity"
+        ],
+        "meaning": "Attributed quantitative report retaining interval, approximation, units, period, and statement scope; no endpoint substitution.",
+        "evidence_ids": [
+          "18083:E07",
+          "18083:E14",
+          "18083:E19"
+        ],
+        "overlap_with_existing": [
+          "asserted_report",
+          "reports_plan"
+        ],
+        "status": "provisional",
+        "reason": "Full quantities are retained in claim records, but fixed vocabulary has no structured quantity/range computation."
+      }
+    ],
+    "revision_log": [
+      {
+        "kind": "initial-pass",
+        "case_ids": [
+          "18083"
+        ],
+        "source_sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8"
+      }
+    ],
+    "execution": {
+      "method": "Agent source reading and semantic extraction, followed by mechanical evidence/schema checks only; no concepts, executable rule bodies or reasoning search."
+    }
+  },
+  "feedback": [
+    {
+      "id": "18083:F-semantic-boundary",
+      "from_stage": "observation",
+      "to_stage": "manager",
+      "kind": "semantic-evidence-boundary",
+      "basis": "proposal",
+      "affected_ids": [
+        "18083"
+      ],
+      "problem": "Source contains destination doubt and final $1 declaration without an explicit intervening resolution or justification.",
+      "evidence": [
+        "18083:E16",
+        "18083:E20"
+      ],
+      "requested_change": "Keep unresolved evidence as a review limitation. Do not create satisfaction, certainty or transfer execution from the final choice."
+    }
+  ]
+}

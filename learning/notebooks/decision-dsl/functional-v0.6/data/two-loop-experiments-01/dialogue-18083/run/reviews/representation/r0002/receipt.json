@@ -1,0 +1,12 @@
+{
+  "stage": "evaluation",
+  "phase": "representation",
+  "status": "complete",
+  "passed": true,
+  "finished": "2026-10-03T18:21:40.113840+00:00",
+  "hashes": {
+    "audit.json": "b1d9dfd92e53fed7fa610653dad3e987f55f920aba111cb6c28a5efc06e16be3",
+    "result.json": "3c1ad62e2a7a98142957f03ff03fefda3dbe095acad46668373257d1c528de88"
+  },
+  "request_sha256": "57a4dac1a179c39ac7ce95d9d6d3fbc92491c1ee250f8800016b46f4a36aaebb"
+}

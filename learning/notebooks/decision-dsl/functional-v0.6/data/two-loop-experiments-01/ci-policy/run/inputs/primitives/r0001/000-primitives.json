@@ -1,0 +1,6 @@
+{
+  "backend": "typed-conjunctions-1",
+  "operators": [
+    "connected-conjunction"
+  ]
+}

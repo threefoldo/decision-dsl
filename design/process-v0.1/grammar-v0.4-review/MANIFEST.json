@@ -1,0 +1,51 @@
+{
+  "date": "2026-09-28",
+  "reviewed_commit": "89437e991fafae826a84c7b6937d323792548102",
+  "scope": "review only; 14 existing tests plus nine theoretical controls; source check restricted to conversation 4365 dialogue",
+  "sha256": {
+    "lib/representation/search-v0.4/GRAMMAR.md": "afc71dd1741209ec0008bb840eb0ec21452ae513267e2dd742fe283308aea374",
+    "lib/representation/search-v0.4/search.rkt": "d818a23579f28d701461862feae2d04b53cacd6839833ba39db56e7d2ceda45f",
+    "lib/representation/search-v0.4/library/donation-illustrative-v1.dsl": "55b28cba8299b85b771e5fcfd2ac309f65aeb0ad869523dc11645c1bce56150c",
+    "design/process-v0.1/DESIGN.md": "1f0418b019e3487367b87a07da0ca9edaa0bd261d90b060e5062892ebcc86822",
+    "design/process-v0.1/DISCUSSION.md": "ba406a1ce43c0e83f60491d20d0d0e23d5951635f1b480703fe6f32dae091fef",
+    "design/process-v0.1/grammar-v0.4-review/probes.rkt": "774a89772cc01a4722906f4369cc405b9d9ce4d3c3a7476a2d0ef38188571485"
+  },
+  "book_check": {
+    "path": "learning/reference/The Neuroscience of Emotion A New Synthesis (Ralph Adolphs David J. Anderson) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "sha256": "d407744ae06946337000fcc7357a1bf95cb898c3ef8654ca195d643b1f9352ca",
+    "printed_pages": [
+      16,
+      17,
+      40,
+      41,
+      116,
+      117
+    ],
+    "pdf_pages": [
+      32,
+      33,
+      56,
+      57,
+      132,
+      133
+    ],
+    "method": "pdftotext; manually read all six extracted pages"
+  },
+  "conformance_tests": {
+    "command": "python3 lib/representation/search-v0.4/tests/run_tests.py",
+    "passed": 14,
+    "failed": 0
+  },
+  "controls": {
+    "command": "racket design/process-v0.1/grammar-v0.4-review/probes.rkt",
+    "count": 9,
+    "replay": "identical JSON payloads"
+  },
+  "notebook": {
+    "path": "learning/notebooks/decision-dsl/reviews/02_search_v04_execution_contract.ipynb",
+    "cells": 21,
+    "kernel": "solveit",
+    "execution_errors": [],
+    "live_dialogue_backend_tested": false
+  }
+}

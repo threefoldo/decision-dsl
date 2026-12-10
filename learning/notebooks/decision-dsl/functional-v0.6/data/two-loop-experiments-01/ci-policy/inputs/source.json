@@ -1,0 +1,31 @@
+{
+  "id": "github-needs",
+  "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-jobs",
+  "retrieved": "2026-10-03",
+  "locator": "Defining prerequisite jobs, lines 59–71",
+  "quote": "Use `jobs.<job_id>.needs` to identify any jobs that must complete successfully before this job will run.",
+  "summary": "For the ordinary dependency gate, every declared prerequisite must succeed. The documented job3 example has two prerequisites. Conditions such as always() can permit continuation despite a prerequisite not succeeding. Dependency success is a prerequisite check; it does not establish execution of the dependent job.",
+  "evidence_class": "official normative policy with authored scenario facts; no observed workflow run",
+  "contexts": [
+    {
+      "id": "ci-positive",
+      "words": "In run A, job2 needs job1. job1 completed successfully in run A. No overriding condition is specified."
+    },
+    {
+      "id": "ci-other-run",
+      "words": "In run B, job2 needs job1. job1 completed successfully in run A. No success for job1 in run B is supplied."
+    },
+    {
+      "id": "ci-other-job",
+      "words": "In run C, job2 needs test. build completed successfully in run C. No success for test is supplied."
+    },
+    {
+      "id": "ci-missing",
+      "words": "In run D, job2 needs test. The test result is unavailable."
+    },
+    {
+      "id": "ci-two-prerequisites",
+      "words": "In run E, job3 needs job1 and job2. job1 completed successfully in run E. No result for job2 is supplied. No overriding condition is specified."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "C-F3",
+  "from_stage": "concept",
+  "to_stage": "rule",
+  "kind": "semantic-inference-boundary",
+  "affected_ids": [
+    "answers",
+    "asks-about"
+  ],
+  "problem": "A linked answering act can be incomplete, uncertain, or explicitly does-not-know; it is not satisfaction, reassurance, or commitment.",
+  "evidence": [
+    "10077:O5-02",
+    "10077:O9-02",
+    "8302:O11-02",
+    "observation-dispositions.jsonl"
+  ],
+  "requested_change": "Use computed question-answer relations only as recorded acts; do not infer satisfied requirements without a typed satisfaction assertion."
+}

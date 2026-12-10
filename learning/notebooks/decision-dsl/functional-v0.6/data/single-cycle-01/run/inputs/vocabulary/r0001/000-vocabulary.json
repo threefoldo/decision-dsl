@@ -1,0 +1,71 @@
+{
+  "schema": {
+    "predicates": {
+      "asks_about": {
+        "arguments": [
+          "Person",
+          "Topic"
+        ]
+      },
+      "responds_to": {
+        "arguments": [
+          "Person",
+          "Person",
+          "Topic"
+        ]
+      },
+      "asserted_report": {
+        "arguments": [
+          "Person",
+          "Claim"
+        ]
+      },
+      "expresses_uncertainty": {
+        "arguments": [
+          "Person",
+          "Topic"
+        ]
+      },
+      "states_willingness": {
+        "arguments": [
+          "Person",
+          "Donation"
+        ]
+      },
+      "reports_plan": {
+        "arguments": [
+          "Person",
+          "Donation"
+        ]
+      },
+      "question_has_response": {
+        "arguments": [
+          "Person",
+          "Topic"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0,
+          1
+        ]
+      },
+      "commits_donation": {
+        "arguments": [
+          "Person",
+          "Donation"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0
+        ]
+      }
+    }
+  },
+  "meaning_notes": {
+    "asserted_report": "An attributed source report, with full proposition in claim_records; never verified external truth.",
+    "responds_to": "Source-supported response addressing asker/topic; no assertion of satisfactory answer.",
+    "reports_plan": "A reported plan, qualified as in the original text.",
+    "commits_donation": "Target declaration only; never a premise.",
+    "Donation": "Exact source amount/qualification as a typed label; no numeric calculation."
+  }
+}

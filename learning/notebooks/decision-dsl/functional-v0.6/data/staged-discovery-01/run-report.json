@@ -1,0 +1,246 @@
+{
+  "status": "complete",
+  "date": "2026-10-02",
+  "mode": "reconstruction",
+  "iterations_used": 2,
+  "max_iterations": 2,
+  "stage_attempts": {
+    "observation": "stages/observation/r0002",
+    "concept": "stages/concept/r0002",
+    "rule": "stages/rule/r0002",
+    "evaluation": "stages/evaluation/r0002"
+  },
+  "stage_receipt_hashes": {
+    "stages/observation/r0001": "11884a929fbdf189c2197ffbb538995bcc25dee0b94104c69373c4583eeb9d91",
+    "stages/concept/r0001": "9b61fdcdef928b049065be11bd34633a519e793c6e647d3452a28b9ada30917f",
+    "stages/rule/r0001": "8548eefc19e67a6337d6436f9840d9bbc1154c654c478e9115f9f90a6de75c84",
+    "stages/evaluation/r0001": "e8c30bffa778287c8fdbdedbdd54d301480b788f43f45d76fc4ac43a7fde92b6",
+    "stages/observation/r0002": "b8b6ba050f7e44eaa9e72fae50251ae4c62d0a4c685db069b47d9c2219a976ec",
+    "stages/concept/r0002": "ab97fd132aa76e1204d51c882d8db7e1ac16d82625dd9d869fa1cb2db7e6b2c3",
+    "stages/rule/r0002": "e6d3d06ed983b5862de1162cc95c31a16e5c83dbc5854e94bd84d5f92235f1aa",
+    "stages/evaluation/r0002": "a3ca9ca52d700f2e22e9ec40a1c95f9fd16cbd931fb50bdde64c5997c68e74a6"
+  },
+  "proposal_cases": 20,
+  "historical_check_cases": 40,
+  "historical_checks_previously_used_in_development": true,
+  "observations": {
+    "records": 678,
+    "typed": 349,
+    "plain": 329,
+    "source_turns": 412,
+    "distinct_evidence_spans": 491,
+    "choice_targets": 47,
+    "inactive_vocabulary_proposals": 10
+  },
+  "concepts": {
+    "candidate_bodies": 100,
+    "aliases": 67,
+    "compositions": 33,
+    "evaluations_per_pass": 2000,
+    "depth": 1,
+    "candidate_cap_reached": true,
+    "accepted_shared_concepts": 0,
+    "question_answer_relation_distinct_cases": 9
+  },
+  "rules": {
+    "candidate_bodies": 60,
+    "rejected_before_scoring": 14,
+    "seed_relative_diagnostics": 46,
+    "accepted_new_rules": 0,
+    "unique_case_reconstruction_gain": 0
+  },
+  "split_baselines": [
+    {
+      "split": "propose",
+      "transport": false,
+      "declared_cases": 20,
+      "attempted_baselines": 20,
+      "runtime_executable": 20,
+      "rejected": 0,
+      "executable_with_native_person_target": 17,
+      "target_conditioned_reconstruction_cases": 9,
+      "no_native_person_target": 3,
+      "cases_with_raw_rivals": 7,
+      "source_valid_case_passes": "not claimed: historical source fidelity and inference validity are separate from executable matching",
+      "independent_prediction": "unavailable"
+    },
+    {
+      "split": "validate",
+      "transport": false,
+      "declared_cases": 20,
+      "attempted_baselines": 20,
+      "runtime_executable": 13,
+      "rejected": 7,
+      "executable_with_native_person_target": 9,
+      "target_conditioned_reconstruction_cases": 7,
+      "no_native_person_target": 4,
+      "cases_with_raw_rivals": 5,
+      "source_valid_case_passes": "not claimed: historical source fidelity and inference validity are separate from executable matching",
+      "independent_prediction": "unavailable"
+    },
+    {
+      "split": "validate",
+      "transport": true,
+      "declared_cases": 20,
+      "attempted_baselines": 20,
+      "runtime_executable": 19,
+      "rejected": 1,
+      "executable_with_native_person_target": 13,
+      "target_conditioned_reconstruction_cases": 10,
+      "no_native_person_target": 6,
+      "cases_with_raw_rivals": 8,
+      "source_valid_case_passes": "not claimed: historical source fidelity and inference validity are separate from executable matching",
+      "independent_prediction": "unavailable"
+    },
+    {
+      "split": "test",
+      "transport": false,
+      "declared_cases": 20,
+      "attempted_baselines": 20,
+      "runtime_executable": 14,
+      "rejected": 6,
+      "executable_with_native_person_target": 10,
+      "target_conditioned_reconstruction_cases": 10,
+      "no_native_person_target": 4,
+      "cases_with_raw_rivals": 7,
+      "source_valid_case_passes": "not claimed: historical source fidelity and inference validity are separate from executable matching",
+      "independent_prediction": "unavailable"
+    },
+    {
+      "split": "test",
+      "transport": true,
+      "declared_cases": 20,
+      "attempted_baselines": 20,
+      "runtime_executable": 20,
+      "rejected": 0,
+      "executable_with_native_person_target": 14,
+      "target_conditioned_reconstruction_cases": 14,
+      "no_native_person_target": 6,
+      "cases_with_raw_rivals": 10,
+      "source_valid_case_passes": "not claimed: historical source fidelity and inference validity are separate from executable matching",
+      "independent_prediction": "unavailable"
+    }
+  ],
+  "source_feedback": {
+    "id": "E-OBS-RANGE-01",
+    "case": "18083",
+    "turn": 19,
+    "withdrawn": "18083:O19-02",
+    "replacement": "18083:O19-03",
+    "unchanged_other_records": 677,
+    "choice_targets_unchanged": true,
+    "runtime_outputs_unchanged": true,
+    "reason": "The qualified scalar was already excluded from execution; the repair improves source fidelity."
+  },
+  "independent_evaluation": {
+    "concept_values_confirmed": 2000,
+    "fresh_replay_artifacts_canonically_equal_to_r1": 9400,
+    "new_proposal_defects_unresolved": []
+  },
+  "prediction": "unavailable; no target-masked evidence or answer-blind selection",
+  "shared_runtime_and_library_integrity": {
+    "lib/representation/functional-v0.6/run.rkt": true,
+    "lib/representation/functional-v0.6/search.rkt": true,
+    "lib/representation/functional-v0.6/library/discovered-v1.dsl": true,
+    "lib/representation/functional-v0.6/library/giving-v1.dsl": true,
+    "lib/representation/functional-v0.6/library/observations-v1.dsl": true,
+    "lib/representation/functional-v0.6/library/pfg-donation-v1.dsl": true,
+    "lib/representation/functional-v0.6/library/rules-v1.dsl": true
+  },
+  "feedback_dispositions": [
+    {
+      "id": "OBS-VOCAB-01",
+      "routed_record": "feedback/0001.json",
+      "to_stage": "manager",
+      "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+    },
+    {
+      "id": "OBS-SCOPE-01",
+      "routed_record": "feedback/0002.json",
+      "to_stage": "manager",
+      "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+    },
+    {
+      "id": "C-F1",
+      "routed_record": "feedback/0003.json",
+      "to_stage": "manager",
+      "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+    },
+    {
+      "id": "C-F2",
+      "routed_record": "feedback/0004.json",
+      "to_stage": "manager",
+      "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+    },
+    {
+      "id": "C-F3",
+      "routed_record": "feedback/0005.json",
+      "to_stage": "rule",
+      "disposition": "applied in both rule passes: answering never treated as satisfaction or commitment"
+    },
+    {
+      "id": "R-F1",
+      "routed_record": "feedback/0006.json",
+      "to_stage": "evaluation",
+      "disposition": "evaluated in both evaluation passes; seed scope and duplicate paths retained explicitly; no candidate admitted"
+    },
+    {
+      "id": "R-F2",
+      "routed_record": "feedback/0007.json",
+      "to_stage": "manager",
+      "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+    },
+    {
+      "id": "R-F3",
+      "routed_record": "feedback/0008.json",
+      "to_stage": "manager",
+      "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+    },
+    {
+      "id": "R-F4",
+      "routed_record": "feedback/0009.json",
+      "to_stage": "evaluation",
+      "disposition": "evaluated in both evaluation passes; seed scope and duplicate paths retained explicitly; no candidate admitted"
+    },
+    {
+      "id": "R-F5",
+      "routed_record": "feedback/0010.json",
+      "to_stage": "manager",
+      "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+    },
+    {
+      "id": "E-OBS-RANGE-01",
+      "routed_record": "feedback/0011.json",
+      "to_stage": "observation",
+      "disposition": "resolved in observation r0002; skill 1.1; independent evaluation r0002 confirms source fidelity"
+    },
+    {
+      "id": "E-MGR-SEED-SCOPE-01",
+      "routed_record": "feedback/0012.json",
+      "to_stage": "manager",
+      "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+    },
+    {
+      "id": "E-MGR-HISTORICAL-01",
+      "routed_record": "feedback/0013.json",
+      "to_stage": "manager",
+      "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+    },
+    {
+      "id": "E-MGR-PREDICTION-01",
+      "routed_record": "feedback/0014.json",
+      "to_stage": "manager",
+      "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+    }
+  ],
+  "limitations": [
+    "Historical checks were previously used for development; no unseen performance claim.",
+    "Reconstruction is target-conditioned; matching a chain is not actual reasoning or source-valid accuracy.",
+    "Seed scope counterexamples, absence defaults, unknown/repeated time, and inactive vocabulary gaps remain explicit.",
+    "Concept enumeration uses shallow observation compositions; no seed proof-subgraph mining or hierarchical/aggregate discovery.",
+    "No rule or concept promoted; the bounded cycle stops after two completed attempts."
+  ],
+  "notebook": "../../07_staged_discovery.ipynb",
+  "evaluation": "stages/evaluation/r0002/output/result.json",
+  "verification": "notebook-verification.json"
+}

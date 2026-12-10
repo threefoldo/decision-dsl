@@ -1,0 +1,28 @@
+{
+  "id": "OBS-SCOPE-01",
+  "from_stage": "observation",
+  "to_stage": "manager",
+  "kind": "source-scope-boundary",
+  "affected_ids": [
+    "4814",
+    "10077",
+    "12167",
+    "14830",
+    "19552"
+  ],
+  "problem": "Some commitments are above task payment, monthly/theoretical/combined totals, based on mistaken payment claims, or absent. Actual transfer and complete reasoning are not in source.",
+  "evidence": [
+    "4814:T8-01",
+    "4814:T10-01",
+    "4814:T14-01",
+    "4814:T16-01",
+    "4814:T18-01",
+    "10077:T6-01",
+    "10077:T20-01",
+    "12167:T20-01",
+    "12167:T22-01",
+    "14830:T16-01",
+    "14830:T18-01"
+  ],
+  "requested_change": "Keep scope/uncertainty dispositions through downstream stages; report unsupported in-task target mappings and absent choice instead of inventing an amount or explanation."
+}

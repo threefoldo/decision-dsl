@@ -1,0 +1,17 @@
+{
+  "id": "E-OBS-RANGE-01",
+  "from_stage": "evaluation",
+  "to_stage": "observation",
+  "kind": "source-range-narrowed-to-scalar",
+  "affected_ids": [
+    "18083:O19-02",
+    "18083:E19-0-49"
+  ],
+  "problem": "The typed claims-amount other 1 narrows the explicit other-speaker range around $1 to $2 into one scalar; plain source words retain the range but the executable atom loses it. Found solely from proposal source, independent of historical checks.",
+  "evidence": [
+    "upstream/observation/observations.jsonl:18083:O19-02",
+    "inputs/source/r0001/002-batch-2.jsonl:case18083:turn19",
+    "audit/source-inventory.txt:case18083:turn19"
+  ],
+  "requested_change": "Preserve the explicit amount range and its uncertainty. Use a source-grounded plain observation if the pinned scalar claims-amount predicate cannot carry a range; do not select an endpoint or add any choice-directed facts."
+}

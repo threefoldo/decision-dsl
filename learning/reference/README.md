@@ -49,3 +49,16 @@ All **47 numbered chapter bodies** in the three working editions are now availab
 The [comparison of the three foundations](THEORETICAL-FOUNDATIONS.md) explains their different roles. The [research log](RESEARCH-LOG.md) documents searches, source selection, acquisition, exclusions, and missing access. [FOUNDATIONS.bib](FOUNDATIONS.bib) contains the three working book citations, the archived Baron edition, and the supplementary booklet citation. Each book directory has a `SOURCES.json` manifest with chapter coverage and hashes for locally archived material.
 
 The earlier [Reasoning with Concepts critical review](<Reasoning with Concepts/REVIEW.md>) is retained, including its unresolved mathematical concerns. The locally stored paper behind the [concept-operations material](<Concept operations/>) and the paper discussed in the [Centaur review](centaur-review/REVIEW.md) are part of the current literature boundary alongside the books. Their inclusion does not establish completed concept/problem inventories or DSL coverage.
+
+## AI-assisted discovery and research tools
+
+These supplemental web references were added on 2026-10-03 for discovery-workflow
+and architecture research, outside the frozen `local-literature-v1` collection.
+Their landing pages were read; linked proofs, software and application results
+have not been independently reviewed or reproduced here. Bibliographic entries
+are in [FOUNDATIONS.bib](FOUNDATIONS.bib).
+
+| Reference | Relevance |
+|---|---|
+| The Omega Project, [*Derive, Discover, Name*](https://the-omega-institute.github.io/automath/) (2026-03-27) | Project account of AI-assisted mathematical derivation, human recognition and naming, Lean verification, a provenance graph, and staged publication agents. |
+| [*BootLoops: A Toolkit for Exact Quantitative Science*](https://bootloops.ai/) (undated; accessed 2026-10-03) | Scientific LLM harness combining reusable tools with protocols, acceptance gates, independent numerical checks, and reproducible standalone scripts. |

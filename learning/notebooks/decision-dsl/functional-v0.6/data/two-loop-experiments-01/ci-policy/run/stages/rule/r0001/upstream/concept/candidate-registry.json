@@ -1,0 +1,203 @@
+[
+  {
+    "id": "c_5d3a945fa61f11f288d0",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "DependentJob"
+        },
+        {
+          "name": "v1",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v2",
+          "type": "Run"
+        },
+        {
+          "name": "v3",
+          "type": "Run"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "needs",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "succeeded",
+            "arguments": [
+              "v1",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_802ddc107d42633f6fc2",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "DependentJob"
+        },
+        {
+          "name": "v1",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v2",
+          "type": "Run"
+        },
+        {
+          "name": "v3",
+          "type": "PrerequisiteJob"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "needs",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "needs",
+            "arguments": [
+              "v0",
+              "v3",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_8c28efc19f83d1063274",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "DependentJob"
+        },
+        {
+          "name": "v1",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v2",
+          "type": "Run"
+        },
+        {
+          "name": "v3",
+          "type": "PrerequisiteJob"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "needs",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "succeeded",
+            "arguments": [
+              "v3",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  },
+  {
+    "id": "c_bdda15f30edb077a24b1",
+    "definition": {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "DependentJob"
+        },
+        {
+          "name": "v1",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v2",
+          "type": "Run"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "needs",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "succeeded",
+            "arguments": [
+              "v1",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown"
+    }
+  }
+]

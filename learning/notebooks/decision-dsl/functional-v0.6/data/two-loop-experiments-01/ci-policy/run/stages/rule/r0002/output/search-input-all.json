@@ -1,0 +1,1306 @@
+{
+  "schema": {
+    "predicates": {
+      "needs": {
+        "arguments": [
+          "DependentJob",
+          "PrerequisiteJob",
+          "Run"
+        ]
+      },
+      "succeeded": {
+        "arguments": [
+          "PrerequisiteJob",
+          "Run"
+        ]
+      },
+      "dependency_satisfied": {
+        "arguments": [
+          "DependentJob",
+          "PrerequisiteJob",
+          "Run"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0,
+          1,
+          2
+        ]
+      },
+      "job_started": {
+        "arguments": [
+          "DependentJob",
+          "Run"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0,
+          1
+        ]
+      },
+      "c_5d3a945fa61f11f288d0": {
+        "arguments": [
+          "DependentJob",
+          "PrerequisiteJob",
+          "Run",
+          "Run"
+        ],
+        "role": "premise"
+      },
+      "c_802ddc107d42633f6fc2": {
+        "arguments": [
+          "DependentJob",
+          "PrerequisiteJob",
+          "Run",
+          "PrerequisiteJob"
+        ],
+        "role": "premise"
+      },
+      "c_8c28efc19f83d1063274": {
+        "arguments": [
+          "DependentJob",
+          "PrerequisiteJob",
+          "Run",
+          "PrerequisiteJob"
+        ],
+        "role": "premise"
+      },
+      "c_bdda15f30edb077a24b1": {
+        "arguments": [
+          "DependentJob",
+          "PrerequisiteJob",
+          "Run"
+        ],
+        "role": "premise"
+      }
+    }
+  },
+  "cases": [
+    "ci-positive",
+    "ci-other-run",
+    "ci-other-job",
+    "ci-missing",
+    "ci-two-prerequisites"
+  ],
+  "facts": [
+    {
+      "id": "ci-positive:O-needs-job1",
+      "case_id": "ci-positive",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "A"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-positive:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-dependency-context",
+      "truth_scope": "Explicit scenario assertion; no observed scheduler action",
+      "claim_id": "ci-positive:C-context"
+    },
+    {
+      "id": "ci-positive:O-succeeded-job1-A",
+      "case_id": "ci-positive",
+      "atom": {
+        "predicate": "succeeded",
+        "arguments": [
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "A"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-positive:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-success-context",
+      "truth_scope": "Explicit authored success assertion; not independently verified from run logs",
+      "claim_id": "ci-positive:C-context"
+    },
+    {
+      "id": "ci-other-run:O-needs-job1",
+      "case_id": "ci-other-run",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "B"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-other-run:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-dependency-context",
+      "truth_scope": "Explicit scenario assertion; no observed scheduler action",
+      "claim_id": "ci-other-run:C-context"
+    },
+    {
+      "id": "ci-other-run:O-succeeded-job1-A",
+      "case_id": "ci-other-run",
+      "atom": {
+        "predicate": "succeeded",
+        "arguments": [
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "A"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-other-run:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-success-context",
+      "truth_scope": "Explicit authored success assertion; not independently verified from run logs",
+      "claim_id": "ci-other-run:C-context"
+    },
+    {
+      "id": "ci-other-job:O-needs-test",
+      "case_id": "ci-other-job",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "test"
+          },
+          {
+            "type": "Run",
+            "value": "C"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-other-job:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-dependency-context",
+      "truth_scope": "Explicit scenario assertion; no observed scheduler action",
+      "claim_id": "ci-other-job:C-context"
+    },
+    {
+      "id": "ci-other-job:O-succeeded-build-C",
+      "case_id": "ci-other-job",
+      "atom": {
+        "predicate": "succeeded",
+        "arguments": [
+          {
+            "type": "PrerequisiteJob",
+            "value": "build"
+          },
+          {
+            "type": "Run",
+            "value": "C"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-other-job:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-success-context",
+      "truth_scope": "Explicit authored success assertion; not independently verified from run logs",
+      "claim_id": "ci-other-job:C-context"
+    },
+    {
+      "id": "ci-missing:O-needs-test",
+      "case_id": "ci-missing",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "test"
+          },
+          {
+            "type": "Run",
+            "value": "D"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-missing:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-dependency-context",
+      "truth_scope": "Explicit scenario assertion; no observed scheduler action",
+      "claim_id": "ci-missing:C-context"
+    },
+    {
+      "id": "ci-two-prerequisites:O-needs-job1",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-dependency-context",
+      "truth_scope": "Explicit scenario assertion; no observed scheduler action",
+      "claim_id": "ci-two-prerequisites:C-context"
+    },
+    {
+      "id": "ci-two-prerequisites:O-needs-job2",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job2"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-dependency-context",
+      "truth_scope": "Explicit scenario assertion; no observed scheduler action",
+      "claim_id": "ci-two-prerequisites:C-context"
+    },
+    {
+      "id": "ci-two-prerequisites:O-succeeded-job1-E",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "succeeded",
+        "arguments": [
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-success-context",
+      "truth_scope": "Explicit authored success assertion; not independently verified from run logs",
+      "claim_id": "ci-two-prerequisites:C-context"
+    },
+    {
+      "id": "c_5d3a945fa61f11f288d0:3",
+      "case_id": "ci-other-run",
+      "atom": {
+        "predicate": "c_5d3a945fa61f11f288d0",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "B"
+          },
+          {
+            "type": "Run",
+            "value": "A"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-other-run:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_5d3a945fa61f11f288d0:4",
+      "case_id": "ci-positive",
+      "atom": {
+        "predicate": "c_5d3a945fa61f11f288d0",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "A"
+          },
+          {
+            "type": "Run",
+            "value": "A"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-positive:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_5d3a945fa61f11f288d0:5",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "c_5d3a945fa61f11f288d0",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_802ddc107d42633f6fc2:0",
+      "case_id": "ci-missing",
+      "atom": {
+        "predicate": "c_802ddc107d42633f6fc2",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "test"
+          },
+          {
+            "type": "Run",
+            "value": "D"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "test"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-missing:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_802ddc107d42633f6fc2:1",
+      "case_id": "ci-other-job",
+      "atom": {
+        "predicate": "c_802ddc107d42633f6fc2",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "test"
+          },
+          {
+            "type": "Run",
+            "value": "C"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "test"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-other-job:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_802ddc107d42633f6fc2:2",
+      "case_id": "ci-other-run",
+      "atom": {
+        "predicate": "c_802ddc107d42633f6fc2",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "B"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-other-run:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_802ddc107d42633f6fc2:3",
+      "case_id": "ci-positive",
+      "atom": {
+        "predicate": "c_802ddc107d42633f6fc2",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "A"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-positive:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_802ddc107d42633f6fc2:4",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "c_802ddc107d42633f6fc2",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_802ddc107d42633f6fc2:5",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "c_802ddc107d42633f6fc2",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job2"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_802ddc107d42633f6fc2:6",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "c_802ddc107d42633f6fc2",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job2"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_802ddc107d42633f6fc2:7",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "c_802ddc107d42633f6fc2",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job2"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job2"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_8c28efc19f83d1063274:1",
+      "case_id": "ci-other-job",
+      "atom": {
+        "predicate": "c_8c28efc19f83d1063274",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "test"
+          },
+          {
+            "type": "Run",
+            "value": "C"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "build"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-other-job:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_8c28efc19f83d1063274:4",
+      "case_id": "ci-positive",
+      "atom": {
+        "predicate": "c_8c28efc19f83d1063274",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "A"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-positive:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_8c28efc19f83d1063274:5",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "c_8c28efc19f83d1063274",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_8c28efc19f83d1063274:6",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "c_8c28efc19f83d1063274",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job2"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_bdda15f30edb077a24b1:0",
+      "case_id": "ci-missing",
+      "atom": {
+        "predicate": "c_bdda15f30edb077a24b1",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "test"
+          },
+          {
+            "type": "Run",
+            "value": "D"
+          }
+        ]
+      },
+      "value": "unknown",
+      "evidence_ids": [
+        "ci-missing:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "unknown"
+    },
+    {
+      "id": "c_bdda15f30edb077a24b1:2",
+      "case_id": "ci-other-job",
+      "atom": {
+        "predicate": "c_bdda15f30edb077a24b1",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "test"
+          },
+          {
+            "type": "Run",
+            "value": "C"
+          }
+        ]
+      },
+      "value": "unknown",
+      "evidence_ids": [
+        "ci-other-job:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "unknown"
+    },
+    {
+      "id": "c_bdda15f30edb077a24b1:4",
+      "case_id": "ci-other-run",
+      "atom": {
+        "predicate": "c_bdda15f30edb077a24b1",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "B"
+          }
+        ]
+      },
+      "value": "unknown",
+      "evidence_ids": [
+        "ci-other-run:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "unknown"
+    },
+    {
+      "id": "c_bdda15f30edb077a24b1:5",
+      "case_id": "ci-positive",
+      "atom": {
+        "predicate": "c_bdda15f30edb077a24b1",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "A"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-positive:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_bdda15f30edb077a24b1:6",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "c_bdda15f30edb077a24b1",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          }
+        ]
+      },
+      "value": "true",
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "certain"
+    },
+    {
+      "id": "c_bdda15f30edb077a24b1:7",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "c_bdda15f30edb077a24b1",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job2"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          }
+        ]
+      },
+      "value": "unknown",
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "kind": "concept",
+      "modality": "asserted",
+      "uncertainty": "unknown"
+    }
+  ],
+  "templates": [
+    {
+      "id": "dependency-status",
+      "meaning": "The named prerequisite succeeded in the same run for the dependent job; this does not establish execution or success of all other prerequisites.",
+      "parameters": [
+        {
+          "name": "dependent",
+          "type": "DependentJob"
+        },
+        {
+          "name": "prerequisite",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "run",
+          "type": "Run"
+        }
+      ],
+      "premises": [
+        {
+          "predicate": "$linked",
+          "arguments": [
+            "dependent",
+            "prerequisite",
+            "run"
+          ]
+        }
+      ],
+      "head": {
+        "predicate": "dependency_satisfied",
+        "arguments": [
+          "dependent",
+          "prerequisite",
+          "run"
+        ]
+      },
+      "slots": {
+        "linked": [
+          "c_bdda15f30edb077a24b1"
+        ]
+      }
+    },
+    {
+      "id": "dependency-implies-execution",
+      "meaning": "Challenge hypothesis: a successful linked prerequisite establishes that the dependent job started.",
+      "parameters": [
+        {
+          "name": "dependent",
+          "type": "DependentJob"
+        },
+        {
+          "name": "prerequisite",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "run",
+          "type": "Run"
+        }
+      ],
+      "premises": [
+        {
+          "predicate": "$linked",
+          "arguments": [
+            "dependent",
+            "prerequisite",
+            "run"
+          ]
+        }
+      ],
+      "head": {
+        "predicate": "job_started",
+        "arguments": [
+          "dependent",
+          "run"
+        ]
+      },
+      "slots": {
+        "linked": [
+          "c_bdda15f30edb077a24b1"
+        ]
+      }
+    }
+  ],
+  "targets": [
+    {
+      "id": "ci-positive:T-dependency-job1",
+      "case_id": "ci-positive",
+      "atom": {
+        "predicate": "dependency_satisfied",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "A"
+          }
+        ]
+      },
+      "kind": "scope-limited-query",
+      "role": "target-only",
+      "query_scope_evidence_ids": [
+        "ci-positive:E-context"
+      ],
+      "observed_outcome": false,
+      "scope_note": "Query per named prerequisite only, not a claim that a gate passed or that dependent job execution occurred."
+    },
+    {
+      "id": "ci-other-run:T-dependency-job1",
+      "case_id": "ci-other-run",
+      "atom": {
+        "predicate": "dependency_satisfied",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "B"
+          }
+        ]
+      },
+      "kind": "scope-limited-query",
+      "role": "target-only",
+      "query_scope_evidence_ids": [
+        "ci-other-run:E-context"
+      ],
+      "observed_outcome": false,
+      "scope_note": "Query per named prerequisite only, not a claim that a gate passed or that dependent job execution occurred."
+    },
+    {
+      "id": "ci-other-job:T-dependency-test",
+      "case_id": "ci-other-job",
+      "atom": {
+        "predicate": "dependency_satisfied",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "test"
+          },
+          {
+            "type": "Run",
+            "value": "C"
+          }
+        ]
+      },
+      "kind": "scope-limited-query",
+      "role": "target-only",
+      "query_scope_evidence_ids": [
+        "ci-other-job:E-context"
+      ],
+      "observed_outcome": false,
+      "scope_note": "Query per named prerequisite only, not a claim that a gate passed or that dependent job execution occurred."
+    },
+    {
+      "id": "ci-missing:T-dependency-test",
+      "case_id": "ci-missing",
+      "atom": {
+        "predicate": "dependency_satisfied",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "test"
+          },
+          {
+            "type": "Run",
+            "value": "D"
+          }
+        ]
+      },
+      "kind": "scope-limited-query",
+      "role": "target-only",
+      "query_scope_evidence_ids": [
+        "ci-missing:E-context"
+      ],
+      "observed_outcome": false,
+      "scope_note": "Query per named prerequisite only, not a claim that a gate passed or that dependent job execution occurred."
+    },
+    {
+      "id": "ci-two-prerequisites:T-dependency-job1",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "dependency_satisfied",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          }
+        ]
+      },
+      "kind": "scope-limited-query",
+      "role": "target-only",
+      "query_scope_evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "observed_outcome": false,
+      "scope_note": "Query per named prerequisite only, not a claim that a gate passed or that dependent job execution occurred."
+    },
+    {
+      "id": "ci-two-prerequisites:T-dependency-job2",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "dependency_satisfied",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job2"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          }
+        ]
+      },
+      "kind": "scope-limited-query",
+      "role": "target-only",
+      "query_scope_evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "observed_outcome": false,
+      "scope_note": "Query per named prerequisite only, not a claim that a gate passed or that dependent job execution occurred."
+    }
+  ],
+  "bounds": {
+    "max_candidates": 50,
+    "max_steps": 10000
+  }
+}

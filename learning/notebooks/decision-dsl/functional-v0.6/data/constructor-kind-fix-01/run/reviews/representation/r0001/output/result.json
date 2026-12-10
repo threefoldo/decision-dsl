@@ -1,0 +1,355 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "Independent representation review passes for this one frozen development case under literal observation and conjunction meanings. All 23 turns and 423 evaluations were accounted for; no reusable theory or psychological explanation is admitted.",
+  "payload": {
+    "gate": {
+      "phase": "representation",
+      "reviewer": "/root/kind_fix_representation: fresh construction-independent review context",
+      "checks": {
+        "source_fidelity": {
+          "status": "pass",
+          "finding": "For the supplied development dialogue, source-supported actors, speech acts, exact spans, qualified reports and question-response links are preserved. Turn 18 willingness is not a donation occurrence or exact amount; turn 19 uncertainty and future team plan remain distinct; turn 20 one-dollar commitment is comparison-only. External truth and hidden causal reasons are not inferred.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation, numbered turns 1–23; especially turns 17–20 (characters [1015,1364))"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.evidence_records (51 exact spans); $.observations (39); $.claim_records (16); $.targets[0] id 3771:T20-01"
+            }
+          ]
+        },
+        "semantic_coverage": {
+          "status": "pass",
+          "finding": "All 23 source turns have explicit retained coverage. Casual context and source qualifications remain in the semantic account even when not computationally used. All 39 executable observations, 16 attributed claim records and evidence content survive concept input/output; target declaration is removed from synthesis input without deleting its separate observation-stage account. Bounded search coverage is explicitly partial, not claimed complete.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation turns 1–23"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.coverage[0:23], $.grounded_observations, $.claim_records, $.gaps, $.targets_policy"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/reviews/representation/r0001/upstream/concept/synthesis-input.json",
+              "sha256": "bb2e14006fdd3f4b942682a08547624aa8c16b84c4eab3c931face2371de3f04",
+              "locator": "$.observations, $.grounded_observations, $.claim_records, $.coverage, $.gaps; targets key absent"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b",
+              "locator": "$.observation_records, $.evidence_records, $.excluded_observations (empty), $.search"
+            }
+          ]
+        },
+        "concept_meaning": {
+          "status": "pass",
+          "finding": "Pass is restricted to the explicit typed Boolean conjunction definitions and current proposal-case bindings. Five size-two compositions and six atomic aliases have well-defined literal meanings; all 423 recorded evaluations agree with those meanings and the pinned source observations. No topic linkage, temporal precedence, distinct-claim constraint, sufficient answer, causal reason, or donation result is hidden in these definitions. Their broad bindings do not independently justify stronger interpretations or theory admission.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/vocabulary/r0001/000-vocabulary.json",
+              "sha256": "b125f29f73da0ac3c6b33c6aab49bf4b4b4b198f0b17a27d78457e60ceaa59fa",
+              "locator": "$.schema.predicates and $.meaning_notes"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/primitives/r0001/000-primitives.json",
+              "sha256": "0c95c490acc30bc70dbb66ba72a1425f212d5b50f9d772d8bd6df9230012f187",
+              "locator": "$.backend=typed-conjunctions-1; $.operators[0]=connected-conjunction"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/reviews/representation/r0001/upstream/concept/candidate-registry.json",
+              "sha256": "62a7a1a9fa2c33f45018475ed42efe88543a3e9a82cc2aa0174486988a97e862",
+              "locator": "$[0:5].definition.parameters/body/dependencies/output_type/missing_evidence"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b",
+              "locator": "$.aliases[0:6]; $.candidates[0:5].evaluations; c_8c32a66b7569c4c389a7 evaluations[0] (same Claim in v1/v2); c_f5c77ffc053164ec0ee8 evaluations[8] (turn-22 report with turn-18 willingness)"
+            }
+          ]
+        },
+        "uncertainty": {
+          "status": "pass",
+          "finding": "Unknown allocation, occurrence, denomination, event times, amount-choice reason, answer satisfaction, and missing context are retained. A true expresses_uncertainty fact asserts the utterance, not known allocation. Seven missing-willingness evaluations remain unknown with null Donation bindings and missing-observation diagnostics. No recorded unknown is a positive concept result. This does not establish behavior on unprovided contradictory/false-input cases.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation turns 18–20: allocation question, \"I'm not sure\", future plan, future commitment"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.gaps[0:7]; $.observations ids 3771:O19-01/3771:O19-04; $.claim_records id 3771:C19-01; $.targets[0]"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b",
+              "locator": "$.aliases id c_3e9f8b05859e4d91c1ff; $.candidates id c_f5c77ffc053164ec0ee8, evaluations[9:16] missing atom 1, value unknown, bindings.v2 null"
+            }
+          ]
+        }
+      }
+    },
+    "independence": {
+      "review_type": "independent of case construction within this session",
+      "construction_participation": "Reviewer did not construct the extraction, constructor changes, concept definitions or supplied case. Only this request, permitted input/upstream snapshots and contracts were read.",
+      "excluded_access": [
+        "prior runs and verdicts",
+        "coordinator predictions and controls",
+        "rule artifacts",
+        "protected checks"
+      ],
+      "shared_platform_limits": "Reviewer uses the same Codex model/tool platform and shared filesystem as the coordinator. Snapshot access discipline and separate context do not establish independent data collection, model-family independence, independent corroboration or an empirical reliability estimate. Original extraction is replayed; this review independently assesses its frozen contents."
+    },
+    "split_access": {
+      "propose": [
+        "3771"
+      ],
+      "validate": [],
+      "test": [],
+      "evidence_class": "Natural dialogue from a previously used development pool, as declared by the pinned source/scenario. No unseen test access or estimate."
+    },
+    "records": {
+      "observation_review": "All 51 exact spans and linked actors/turns checked. All 39 executable observations, 16 claim records, nine grounded context records and comparison target manually interpreted against the complete source. Question-linked replies do not establish answer satisfaction. General source reports do not verify embedded propositions.",
+      "concept_reviews": [
+        {
+          "id": "c_55ae9d5ae08d4259bcb8",
+          "literal_meaning": "The same person asks about a Topic and makes an attributed report of a Claim.",
+          "scope_boundary": "No constraint links the Claim to the Topic or places the report before/after the question; evaluation[0] joins allocation question with turn-4 wellbeing report.",
+          "disposition": "retain as literal candidate hypothesis; no theory admission"
+        },
+        {
+          "id": "c_8c32a66b7569c4c389a7",
+          "literal_meaning": "The same person makes attributed reports in two Claim slots.",
+          "scope_boundary": "Slots may refer to the same Claim. evaluation[0] uses only O04-01; 16 reflexive Claim bindings occur among 130 true bindings. Two distinct utterances or independent corroboration are not established.",
+          "disposition": "retain as literal candidate hypothesis; no theory admission"
+        },
+        {
+          "id": "c_9631dce62cc223dc1a43",
+          "literal_meaning": "A person responds to another person on a Topic and makes an attributed report of a Claim.",
+          "scope_boundary": "The Claim need not express the response or answer the Topic; evaluation[7] joins turn-16 familiarity response with turn-20 appraisal.",
+          "disposition": "retain as literal candidate hypothesis; no theory admission"
+        },
+        {
+          "id": "c_aedb804a6b202e57c4cf",
+          "literal_meaning": "A person responds to another person on a Topic, and that other person makes an attributed report of a Claim.",
+          "scope_boundary": "The report need not be the question or a reason for the response; evaluation[6] combines turn-16 familiarity response with turn-19 team-plan report.",
+          "disposition": "retain as literal candidate hypothesis; no theory admission"
+        },
+        {
+          "id": "c_f5c77ffc053164ec0ee8",
+          "literal_meaning": "The same person makes an attributed report of a Claim and states willingness concerning a Donation.",
+          "scope_boundary": "Does not make the Claim a reason or enforce chronology: evaluation[8] includes turn-22 praise after willingness; evaluations[9:16] preserve absence of persuader willingness as unknown.",
+          "disposition": "retain as literal candidate hypothesis; no theory admission"
+        }
+      ],
+      "aliases": "Six exact atomic wrappers reproduce reports_plan, expresses_uncertainty, asks_about, states_willingness, responds_to and asserted_report. They are aliases, not six new meanings.",
+      "provenance_note": "Embedded evidence source_path values preserve an archival parent path. These were not dereferenced; exact span, source_version and row identifiers were reviewed against the permitted current source snapshot. Gate citations use the current permitted snapshot paths."
+    },
+    "metrics": {
+      "unique_decisions": 1,
+      "source_turns_reviewed": 23,
+      "executable_observations": 39,
+      "grounded_context_records": 9,
+      "claim_records": 16,
+      "evidence_records": 51,
+      "comparison_targets": 1,
+      "aliases": 6,
+      "compositions": 5,
+      "evaluation_records_reviewed": 423,
+      "true_alias_evaluations": 39,
+      "true_composition_evaluations": 377,
+      "unknown_composition_evaluations": 7,
+      "false_evaluations_supplied": 0,
+      "canonical_rule_instances": null,
+      "proof_paths": null,
+      "prior_comparison": {
+        "unaffected_cases": null,
+        "improvements": null,
+        "lost_explanations": null,
+        "new_rival_conclusions": null,
+        "reason": "No prior run/verdict or rule artifacts were read; these measurements are outside this representation request."
+      },
+      "split_denominators": {
+        "propose": 1,
+        "validate": 0,
+        "test": 0
+      }
+    },
+    "search_scope": {
+      "material_rows": 39,
+      "ground_sets_visited": 300,
+      "ground_sets_total": 741,
+      "unvisited_ground_sets": 441,
+      "unvisited_variants": 0,
+      "stop_reason": "max_ground_sets",
+      "alias_count": 6,
+      "composition_count": 5
+    },
+    "commands_and_results": [
+      {
+        "command": "python /home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/reviews/representation/r0001/output/audit.py",
+        "result": "exit 0; 23 pinned hashes, 51 spans, 39 observations, 16 claims, source-turn coverage and all 423 current concept evaluations checked. An initial strict list-order check of evidence records was corrected to compare stable-ID records after confirming only order differs."
+      },
+      {
+        "command": "python /home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/reviews/representation/r0001/output/validate.py",
+        "result": "See validation.json for nonmutating pinned envelope and gate validation."
+      }
+    ],
+    "supporting_artifacts": [
+      "audit.py",
+      "audit.json",
+      "validate.py",
+      "validation.json"
+    ],
+    "unavailable_checks": [
+      "No engine replay: independent audit evaluates the explicit literal positive conjunctions rather than importing unpinned synthesis code.",
+      "No unseen or independent final-test cases, no false/contradictory observations, and no explicit counterexample experiment are supplied. Current boundary cases include missing willingness, same-Claim binding, cross-topic binding and later utterances.",
+      "No rule/program reconstruction, rivals or causal-process verification at this phase.",
+      "Prediction is disabled in the pinned runtime; retrospective source contains the target declaration.",
+      "No concept usefulness/reuse across independent natural decisions or complete enumeration claim: 441 of 741 ground sets remain unvisited."
+    ],
+    "candidate_dispositions": [
+      {
+        "id": "c_55ae9d5ae08d4259bcb8",
+        "disposition": "literal meaning and current bindings supported; usefulness and broader reuse unestablished"
+      },
+      {
+        "id": "c_8c32a66b7569c4c389a7",
+        "disposition": "literal meaning and current bindings supported; usefulness and broader reuse unestablished"
+      },
+      {
+        "id": "c_9631dce62cc223dc1a43",
+        "disposition": "literal meaning and current bindings supported; usefulness and broader reuse unestablished"
+      },
+      {
+        "id": "c_aedb804a6b202e57c4cf",
+        "disposition": "literal meaning and current bindings supported; usefulness and broader reuse unestablished"
+      },
+      {
+        "id": "c_f5c77ffc053164ec0ee8",
+        "disposition": "literal meaning and current bindings supported; usefulness and broader reuse unestablished"
+      }
+    ],
+    "limitations": [
+      "Passing this gate certifies only bounded source/representation adequacy. It does not establish reconstruction success, transferable theory, autonomous discovery reliability or human reasoning.",
+      "Complete evaluator status means bounded review performed; concept search itself remains partial at the declared cap.",
+      "Positive cross-topic co-occurrence and idempotent pair bindings must retain their literal meanings in subsequent inference review.",
+      "No external browsing or external source corroboration was performed: the assigned evidence boundary is the pinned dialogue."
+    ],
+    "audit": {
+      "snapshot_hashes_checked": 23,
+      "evidence_spans_checked": 51,
+      "observations_checked": 39,
+      "claims_checked": 16,
+      "turns_retained": 23,
+      "target_evidence_absent_from_premises": true,
+      "synthesis_records_preserved_exactly": true,
+      "registry_definitions_agree": true,
+      "evaluation_records_checked": 423,
+      "concepts": [
+        {
+          "id": "c_2a1c9df63efe54ad3df4",
+          "kind": "alias",
+          "true": 1,
+          "unknown": 0,
+          "full_positive_join_agrees": true,
+          "all_evidence_and_qualifications_agree": true
+        },
+        {
+          "id": "c_3e9f8b05859e4d91c1ff",
+          "kind": "alias",
+          "true": 1,
+          "unknown": 0,
+          "full_positive_join_agrees": true,
+          "all_evidence_and_qualifications_agree": true
+        },
+        {
+          "id": "c_67cfda9e1ba99ca9695f",
+          "kind": "alias",
+          "true": 10,
+          "unknown": 0,
+          "full_positive_join_agrees": true,
+          "all_evidence_and_qualifications_agree": true
+        },
+        {
+          "id": "c_739e00854f2fdff87eae",
+          "kind": "alias",
+          "true": 1,
+          "unknown": 0,
+          "full_positive_join_agrees": true,
+          "all_evidence_and_qualifications_agree": true
+        },
+        {
+          "id": "c_e960c3243c27e7f64fc0",
+          "kind": "alias",
+          "true": 10,
+          "unknown": 0,
+          "full_positive_join_agrees": true,
+          "all_evidence_and_qualifications_agree": true
+        },
+        {
+          "id": "c_fd617cc676a7bab3e10f",
+          "kind": "alias",
+          "true": 16,
+          "unknown": 0,
+          "full_positive_join_agrees": true,
+          "all_evidence_and_qualifications_agree": true
+        },
+        {
+          "id": "c_55ae9d5ae08d4259bcb8",
+          "kind": "composition",
+          "true": 78,
+          "unknown": 0,
+          "full_positive_join_agrees": true,
+          "all_evidence_and_qualifications_agree": true
+        },
+        {
+          "id": "c_8c32a66b7569c4c389a7",
+          "kind": "composition",
+          "true": 130,
+          "unknown": 0,
+          "full_positive_join_agrees": true,
+          "all_evidence_and_qualifications_agree": true
+        },
+        {
+          "id": "c_9631dce62cc223dc1a43",
+          "kind": "composition",
+          "true": 82,
+          "unknown": 0,
+          "full_positive_join_agrees": true,
+          "all_evidence_and_qualifications_agree": true
+        },
+        {
+          "id": "c_aedb804a6b202e57c4cf",
+          "kind": "composition",
+          "true": 78,
+          "unknown": 0,
+          "full_positive_join_agrees": true,
+          "all_evidence_and_qualifications_agree": true
+        },
+        {
+          "id": "c_f5c77ffc053164ec0ee8",
+          "kind": "composition",
+          "true": 9,
+          "unknown": 7,
+          "full_positive_join_agrees": true,
+          "all_evidence_and_qualifications_agree": true
+        }
+      ],
+      "limits": [
+        "Literal positive-conjunction evaluation only; no engine replay or unseen counterexample execution.",
+        "Does not independently establish psychological process, prediction, transfer, usefulness, or source truth."
+      ]
+    }
+  },
+  "feedback": []
+}

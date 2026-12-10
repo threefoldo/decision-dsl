@@ -1,0 +1,18 @@
+[
+  {
+    "experiment": "dialogue-10077",
+    "status": "pending",
+    "reason": "Configure representation worker or dispatch the request through agent tools",
+    "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/reviews/representation/r0001/request.json",
+    "stage": "evaluation",
+    "phase": "representation"
+  },
+  {
+    "experiment": "dialogue-18083",
+    "status": "pending",
+    "reason": "Configure representation worker or dispatch the request through agent tools",
+    "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/reviews/representation/r0001/request.json",
+    "stage": "evaluation",
+    "phase": "representation"
+  }
+]

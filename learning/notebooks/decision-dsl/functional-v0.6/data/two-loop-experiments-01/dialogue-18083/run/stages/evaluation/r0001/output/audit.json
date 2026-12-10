@@ -1,0 +1,156 @@
+{
+  "method": "Python standard-library direct source, Boolean and proof audit over only permitted frozen snapshots and contracts; no helper executor, LLM or network called.",
+  "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/request.json",
+  "verified_permitted_hashes": 26,
+  "source_spans_checked": 20,
+  "concept_evaluations_checked": 317,
+  "facts": 290,
+  "proofs": 290,
+  "proof_kinds": {
+    "concept": 261,
+    "rule": 4,
+    "observation": 25
+  },
+  "canonical_rule_instances": 4,
+  "response_instances": [
+    {
+      "atom": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q06:persuader-turking-income"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E06",
+        "18083:E07"
+      ]
+    },
+    {
+      "atom": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q09:persuadee-turking-income"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E09",
+        "18083:E10"
+      ]
+    },
+    {
+      "atom": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q16:peer-donation-intention"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E16",
+        "18083:E17"
+      ]
+    },
+    {
+      "atom": {
+        "predicate": "question_has_response",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "18083:Q12:task-donation-description"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "18083:E12",
+        "18083:E13"
+      ]
+    }
+  ],
+  "currency_records_checked": 4,
+  "target": {
+    "id": "18083:T20",
+    "case_id": "18083",
+    "atom": {
+      "predicate": "commits_donation",
+      "arguments": [
+        {
+          "type": "Person",
+          "value": "persuadee"
+        },
+        {
+          "type": "Donation",
+          "value": "$1"
+        }
+      ]
+    },
+    "evidence_ids": [
+      "18083:E20"
+    ],
+    "claim_id": "18083:C20",
+    "kind": "source-stated-choice",
+    "role": "target-only",
+    "utterance_time": 20,
+    "qualifications": {
+      "collective_proposal": true,
+      "peer_acceptance": "not supplied",
+      "execution": "not observed"
+    }
+  },
+  "target_checks": [
+    {
+      "target_id": "18083:T20",
+      "case_id": "18083",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    }
+  ],
+  "rule_search": {
+    "variants_visited": 1,
+    "variants_counted": 1,
+    "unvisited": 0,
+    "stop_reason": null,
+    "input_truncated": false
+  },
+  "case_search": {
+    "steps": 3456,
+    "stop_reasons": [],
+    "exhausted": true,
+    "unvisited": 0
+  },
+  "concept_search": {
+    "material_rows": 27,
+    "ground_sets_visited": 300,
+    "ground_sets_total": 351,
+    "unvisited_ground_sets": 51,
+    "unvisited_variants": 0,
+    "stop_reason": "max_ground_sets",
+    "alias_count": 6,
+    "composition_count": 23
+  },
+  "independence": "Independent of current case extraction/construction; previously authored implementation harness tests. Not external-human validation."
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "r_070342d827e78cae2b023929",
+    "definition": {
+      "parameters": [
+        {
+          "name": "dependent",
+          "type": "DependentJob"
+        },
+        {
+          "name": "prerequisite",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "run",
+          "type": "Run"
+        }
+      ],
+      "premises": [
+        {
+          "predicate": "c_bdda15f30edb077a24b1",
+          "arguments": [
+            "dependent",
+            "prerequisite",
+            "run"
+          ]
+        }
+      ],
+      "head": {
+        "predicate": "dependency_satisfied",
+        "arguments": [
+          "dependent",
+          "prerequisite",
+          "run"
+        ]
+      },
+      "meaning": "The named prerequisite succeeded in the same run for the dependent job; this does not establish execution or success of all other prerequisites."
+    },
+    "origins": [
+      {
+        "template_id": "dependency-status",
+        "slots": {
+          "linked": "c_bdda15f30edb077a24b1"
+        }
+      }
+    ]
+  }
+]

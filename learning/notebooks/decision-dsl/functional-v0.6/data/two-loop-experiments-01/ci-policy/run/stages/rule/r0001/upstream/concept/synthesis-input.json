@@ -1,0 +1,682 @@
+{
+  "schema": {
+    "predicates": {
+      "needs": {
+        "arguments": [
+          "DependentJob",
+          "PrerequisiteJob",
+          "Run"
+        ]
+      },
+      "succeeded": {
+        "arguments": [
+          "PrerequisiteJob",
+          "Run"
+        ]
+      },
+      "dependency_satisfied": {
+        "arguments": [
+          "DependentJob",
+          "PrerequisiteJob",
+          "Run"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0,
+          1,
+          2
+        ]
+      },
+      "job_started": {
+        "arguments": [
+          "DependentJob",
+          "Run"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "cases": [
+    "ci-positive",
+    "ci-other-run",
+    "ci-other-job",
+    "ci-missing",
+    "ci-two-prerequisites"
+  ],
+  "observations": [
+    {
+      "id": "ci-positive:O-needs-job1",
+      "case_id": "ci-positive",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "A"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-positive:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-dependency-context",
+      "truth_scope": "Explicit scenario assertion; no observed scheduler action",
+      "claim_id": "ci-positive:C-context"
+    },
+    {
+      "id": "ci-positive:O-succeeded-job1-A",
+      "case_id": "ci-positive",
+      "atom": {
+        "predicate": "succeeded",
+        "arguments": [
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "A"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-positive:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-success-context",
+      "truth_scope": "Explicit authored success assertion; not independently verified from run logs",
+      "claim_id": "ci-positive:C-context"
+    },
+    {
+      "id": "ci-other-run:O-needs-job1",
+      "case_id": "ci-other-run",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "B"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-other-run:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-dependency-context",
+      "truth_scope": "Explicit scenario assertion; no observed scheduler action",
+      "claim_id": "ci-other-run:C-context"
+    },
+    {
+      "id": "ci-other-run:O-succeeded-job1-A",
+      "case_id": "ci-other-run",
+      "atom": {
+        "predicate": "succeeded",
+        "arguments": [
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "A"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-other-run:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-success-context",
+      "truth_scope": "Explicit authored success assertion; not independently verified from run logs",
+      "claim_id": "ci-other-run:C-context"
+    },
+    {
+      "id": "ci-other-job:O-needs-test",
+      "case_id": "ci-other-job",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "test"
+          },
+          {
+            "type": "Run",
+            "value": "C"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-other-job:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-dependency-context",
+      "truth_scope": "Explicit scenario assertion; no observed scheduler action",
+      "claim_id": "ci-other-job:C-context"
+    },
+    {
+      "id": "ci-other-job:O-succeeded-build-C",
+      "case_id": "ci-other-job",
+      "atom": {
+        "predicate": "succeeded",
+        "arguments": [
+          {
+            "type": "PrerequisiteJob",
+            "value": "build"
+          },
+          {
+            "type": "Run",
+            "value": "C"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-other-job:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-success-context",
+      "truth_scope": "Explicit authored success assertion; not independently verified from run logs",
+      "claim_id": "ci-other-job:C-context"
+    },
+    {
+      "id": "ci-missing:O-needs-test",
+      "case_id": "ci-missing",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job2"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "test"
+          },
+          {
+            "type": "Run",
+            "value": "D"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-missing:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-dependency-context",
+      "truth_scope": "Explicit scenario assertion; no observed scheduler action",
+      "claim_id": "ci-missing:C-context"
+    },
+    {
+      "id": "ci-two-prerequisites:O-needs-job1",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-dependency-context",
+      "truth_scope": "Explicit scenario assertion; no observed scheduler action",
+      "claim_id": "ci-two-prerequisites:C-context"
+    },
+    {
+      "id": "ci-two-prerequisites:O-needs-job2",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "job3"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "job2"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-dependency-context",
+      "truth_scope": "Explicit scenario assertion; no observed scheduler action",
+      "claim_id": "ci-two-prerequisites:C-context"
+    },
+    {
+      "id": "ci-two-prerequisites:O-succeeded-job1-E",
+      "case_id": "ci-two-prerequisites",
+      "atom": {
+        "predicate": "succeeded",
+        "arguments": [
+          {
+            "type": "PrerequisiteJob",
+            "value": "job1"
+          },
+          {
+            "type": "Run",
+            "value": "E"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": null,
+      "event_time": null,
+      "kind": "observation",
+      "semantic_kind": "authored-success-context",
+      "truth_scope": "Explicit authored success assertion; not independently verified from run logs",
+      "claim_id": "ci-two-prerequisites:C-context"
+    }
+  ],
+  "evidence_records": [
+    {
+      "id": "github-needs:E-policy",
+      "words": "Use `jobs.<job_id>.needs` to identify any jobs that must complete successfully before this job will run.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+      "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "source_version": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "locator": "quote; Defining prerequisite jobs, lines 59\u201371",
+      "utterance_time": null,
+      "event_time": null,
+      "speaker": "GitHub documentation",
+      "evidence_class": "official-policy",
+      "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-jobs",
+      "retrieved": "2026-10-03"
+    },
+    {
+      "id": "github-needs:E-summary",
+      "words": "For the ordinary dependency gate, every declared prerequisite must succeed. The documented job3 example has two prerequisites. Conditions such as always() can permit continuation despite a prerequisite not succeeding. Dependency success is a prerequisite check; it does not establish execution of the dependent job.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+      "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "source_version": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "locator": "summary",
+      "utterance_time": null,
+      "event_time": null,
+      "speaker": "provided authored material",
+      "evidence_class": "provided explanatory summary; distinct from verbatim policy quote"
+    },
+    {
+      "id": "ci-positive:E-context",
+      "words": "In run A, job2 needs job1. job1 completed successfully in run A. No overriding condition is specified.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+      "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "source_version": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "locator": "contexts[ci-positive].words",
+      "utterance_time": null,
+      "event_time": null,
+      "speaker": "provided authored material",
+      "evidence_class": "authored scenario assertions, not workflow execution logs"
+    },
+    {
+      "id": "ci-other-run:E-context",
+      "words": "In run B, job2 needs job1. job1 completed successfully in run A. No success for job1 in run B is supplied.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+      "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "source_version": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "locator": "contexts[ci-other-run].words",
+      "utterance_time": null,
+      "event_time": null,
+      "speaker": "provided authored material",
+      "evidence_class": "authored scenario assertions, not workflow execution logs"
+    },
+    {
+      "id": "ci-other-job:E-context",
+      "words": "In run C, job2 needs test. build completed successfully in run C. No success for test is supplied.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+      "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "source_version": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "locator": "contexts[ci-other-job].words",
+      "utterance_time": null,
+      "event_time": null,
+      "speaker": "provided authored material",
+      "evidence_class": "authored scenario assertions, not workflow execution logs"
+    },
+    {
+      "id": "ci-missing:E-context",
+      "words": "In run D, job2 needs test. The test result is unavailable.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+      "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "source_version": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "locator": "contexts[ci-missing].words",
+      "utterance_time": null,
+      "event_time": null,
+      "speaker": "provided authored material",
+      "evidence_class": "authored scenario assertions, not workflow execution logs"
+    },
+    {
+      "id": "ci-two-prerequisites:E-context",
+      "words": "In run E, job3 needs job1 and job2. job1 completed successfully in run E. No result for job2 is supplied. No overriding condition is specified.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run/inputs/source/r0001/000-source.json",
+      "sha256": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "source_version": "cbdc1076d16096fcb0e9ae9433416eb111c4c344e40612c68ac0ddce9cb74fd9",
+      "locator": "contexts[ci-two-prerequisites].words",
+      "utterance_time": null,
+      "event_time": null,
+      "speaker": "provided authored material",
+      "evidence_class": "authored scenario assertions, not workflow execution logs"
+    }
+  ],
+  "claim_records": [
+    {
+      "id": "github-needs:C-policy",
+      "content": "The supplied official quote requires needs dependencies to complete successfully before the dependent job runs. The supplied summary says all declared prerequisites must succeed and notes conditional overrides such as always(). This is normative policy evidence, not an executable rule or an observed workflow run.",
+      "evidence_ids": [
+        "github-needs:E-policy",
+        "github-needs:E-summary"
+      ],
+      "semantic_kind": "normative-policy",
+      "policy_scope": "ordinary prerequisite gate; exceptions retained from provided summary"
+    },
+    {
+      "id": "ci-positive:C-context",
+      "case_id": "ci-positive",
+      "content": "In run A, job2 needs job1. job1 completed successfully in run A. No overriding condition is specified.",
+      "evidence_ids": [
+        "ci-positive:E-context"
+      ],
+      "semantic_kind": "authored-context",
+      "truth_scope": "Explicit facts supplied for this authored scenario; not empirically verified execution",
+      "utterance_time": null,
+      "event_time": null
+    },
+    {
+      "id": "ci-other-run:C-context",
+      "case_id": "ci-other-run",
+      "content": "In run B, job2 needs job1. job1 completed successfully in run A. No success for job1 in run B is supplied.",
+      "evidence_ids": [
+        "ci-other-run:E-context"
+      ],
+      "semantic_kind": "authored-context",
+      "truth_scope": "Explicit facts supplied for this authored scenario; not empirically verified execution",
+      "utterance_time": null,
+      "event_time": null
+    },
+    {
+      "id": "ci-other-job:C-context",
+      "case_id": "ci-other-job",
+      "content": "In run C, job2 needs test. build completed successfully in run C. No success for test is supplied.",
+      "evidence_ids": [
+        "ci-other-job:E-context"
+      ],
+      "semantic_kind": "authored-context",
+      "truth_scope": "Explicit facts supplied for this authored scenario; not empirically verified execution",
+      "utterance_time": null,
+      "event_time": null
+    },
+    {
+      "id": "ci-missing:C-context",
+      "case_id": "ci-missing",
+      "content": "In run D, job2 needs test. The test result is unavailable.",
+      "evidence_ids": [
+        "ci-missing:E-context"
+      ],
+      "semantic_kind": "authored-context",
+      "truth_scope": "Explicit facts supplied for this authored scenario; not empirically verified execution",
+      "utterance_time": null,
+      "event_time": null
+    },
+    {
+      "id": "ci-two-prerequisites:C-context",
+      "case_id": "ci-two-prerequisites",
+      "content": "In run E, job3 needs job1 and job2. job1 completed successfully in run E. No result for job2 is supplied. No overriding condition is specified.",
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "semantic_kind": "authored-context",
+      "truth_scope": "Explicit facts supplied for this authored scenario; not empirically verified execution",
+      "utterance_time": null,
+      "event_time": null
+    }
+  ],
+  "coverage": [
+    {
+      "evidence_id": "github-needs:E-policy",
+      "disposition": "natural-language-policy",
+      "claim_ids": [
+        "github-needs:C-policy"
+      ]
+    },
+    {
+      "evidence_id": "github-needs:E-summary",
+      "disposition": "qualified-summary",
+      "claim_ids": [
+        "github-needs:C-policy"
+      ]
+    },
+    {
+      "case_id": "ci-positive",
+      "evidence_id": "ci-positive:E-context",
+      "disposition": "represented",
+      "observation_ids": [
+        "ci-positive:O-needs-job1",
+        "ci-positive:O-succeeded-job1-A"
+      ],
+      "claim_ids": [
+        "ci-positive:C-context"
+      ],
+      "target_ids": [
+        "ci-positive:T-dependency-job1"
+      ],
+      "scope": "Named prerequisite and run preserved; absent results remain unknown."
+    },
+    {
+      "case_id": "ci-other-run",
+      "evidence_id": "ci-other-run:E-context",
+      "disposition": "represented",
+      "observation_ids": [
+        "ci-other-run:O-needs-job1",
+        "ci-other-run:O-succeeded-job1-A"
+      ],
+      "claim_ids": [
+        "ci-other-run:C-context"
+      ],
+      "target_ids": [
+        "ci-other-run:T-dependency-job1"
+      ],
+      "scope": "Named prerequisite and run preserved; absent results remain unknown."
+    },
+    {
+      "case_id": "ci-other-job",
+      "evidence_id": "ci-other-job:E-context",
+      "disposition": "represented",
+      "observation_ids": [
+        "ci-other-job:O-needs-test",
+        "ci-other-job:O-succeeded-build-C"
+      ],
+      "claim_ids": [
+        "ci-other-job:C-context"
+      ],
+      "target_ids": [
+        "ci-other-job:T-dependency-test"
+      ],
+      "scope": "Named prerequisite and run preserved; absent results remain unknown."
+    },
+    {
+      "case_id": "ci-missing",
+      "evidence_id": "ci-missing:E-context",
+      "disposition": "represented",
+      "observation_ids": [
+        "ci-missing:O-needs-test"
+      ],
+      "claim_ids": [
+        "ci-missing:C-context"
+      ],
+      "target_ids": [
+        "ci-missing:T-dependency-test"
+      ],
+      "scope": "Named prerequisite and run preserved; absent results remain unknown."
+    },
+    {
+      "case_id": "ci-two-prerequisites",
+      "evidence_id": "ci-two-prerequisites:E-context",
+      "disposition": "represented",
+      "observation_ids": [
+        "ci-two-prerequisites:O-needs-job1",
+        "ci-two-prerequisites:O-needs-job2",
+        "ci-two-prerequisites:O-succeeded-job1-E"
+      ],
+      "claim_ids": [
+        "ci-two-prerequisites:C-context"
+      ],
+      "target_ids": [
+        "ci-two-prerequisites:T-dependency-job1",
+        "ci-two-prerequisites:T-dependency-job2"
+      ],
+      "scope": "Named prerequisite and run preserved; absent results remain unknown."
+    }
+  ],
+  "gaps": [
+    {
+      "id": "ci-other-run:G-result",
+      "case_id": "ci-other-run",
+      "evidence_ids": [
+        "ci-other-run:E-context"
+      ],
+      "problem": "Success for job1 in run B is not supplied. Job1 success in run A is retained only for run A."
+    },
+    {
+      "id": "ci-other-job:G-result",
+      "case_id": "ci-other-job",
+      "evidence_ids": [
+        "ci-other-job:E-context"
+      ],
+      "problem": "No success for test in run C is supplied. Build success is for build, not test."
+    },
+    {
+      "id": "ci-missing:G-result",
+      "case_id": "ci-missing",
+      "evidence_ids": [
+        "ci-missing:E-context"
+      ],
+      "problem": "The test result is explicitly unavailable. This is not an observed test failure."
+    },
+    {
+      "id": "ci-two-prerequisites:G-result",
+      "case_id": "ci-two-prerequisites",
+      "evidence_ids": [
+        "ci-two-prerequisites:E-context"
+      ],
+      "problem": "No result for job2 in run E is supplied. Job1 success alone is not observation that all prerequisites succeeded."
+    },
+    {
+      "id": "github-needs:G-scope",
+      "evidence_ids": [
+        "github-needs:E-policy",
+        "github-needs:E-summary",
+        "ci-positive:E-context",
+        "ci-two-prerequisites:E-context"
+      ],
+      "problem": "Per-dependency success is distinct from aggregate all-prerequisites satisfaction and dependent-job execution. Override conditions are noted in summary and no override is specified in two contexts; none of this is represented as job_started. Fixed vocabulary lacks explicit override-condition or all-dependencies aggregation predicates."
+    }
+  ],
+  "vocabulary_proposals": [],
+  "interpretation_contract": {
+    "evidence_class": "official normative policy with authored scenario facts; no observed workflow run",
+    "query_targets": "Named dependency_satisfied checks are scope-limited queries, not extracted gate outcomes. No expected answer is assigned.",
+    "absent_results": "Unknown; no invented negative succeeded assertions.",
+    "policy": "Retained in human-readable claim records only. No concepts or rule bodies constructed.",
+    "scope": "Job roles and Run identity appear explicitly in typed atoms."
+  },
+  "bounds": {
+    "max_body_size": 2,
+    "max_candidates": 50,
+    "max_ground_sets": 300
+  },
+  "prior_concepts": [],
+  "proof_patterns": []
+}

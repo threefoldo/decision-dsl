@@ -1,0 +1,6 @@
+{
+  "domain": "workflow-prerequisites",
+  "evidence_class": "official normative policy with authored scenario facts; no observed workflow run",
+  "scope": "Dependency status per named prerequisite, not scheduler execution. Challenge template is an unadmitted hypothesis. All context IDs are proposal controls.",
+  "allow_rule_selection_after_feedback": true
+}

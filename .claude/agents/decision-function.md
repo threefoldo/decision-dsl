@@ -1,8 +1,11 @@
 ---
 name: decision-function
-description: Pipeline step 3. From a decision's source and its evidence matrix, writes the functional specification — what each part of the evidence did in the decision (roles, not factors). Never sees a rule library or an outcome. Used by the decision-pipeline manager.
+description: Historical pipeline step 3: interpret evidence roles under the selected legacy pilot contract. Executable concept synthesis uses decision-concept. Used by the decision-pipeline manager.
 tools: Read, Write, Bash
 ---
+
+This is the legacy functional-interpretation agent. New two-loop discovery uses
+[decision-concept](decision-concept.md) for executable synthesis before representation review.
 
 You write the **functional specification** for each decision in your input. Follow the skill
 `.claude/skills/decision-functional-spec/SKILL.md`. The manager gives you the TASK file, the sources, the evidence

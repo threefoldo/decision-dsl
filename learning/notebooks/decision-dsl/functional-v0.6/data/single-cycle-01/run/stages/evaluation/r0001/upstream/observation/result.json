@@ -1,0 +1,314 @@
+{
+  "stage": "observation",
+  "status": "complete",
+  "summary": "All 23 source turns covered; willingness, allocation question and uncertain response, reported future collective plan, and later one-dollar commitment preserved separately. Commitment is target-only; donation occurrence and national currency remain unknown.",
+  "payload": {
+    "semantic_store": "semantic-store.json",
+    "input_snapshots": {
+      "source": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/inputs/source.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+          "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14"
+        }
+      ],
+      "scenario": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/inputs/scenario.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/scenario/r0001/000-scenario.json",
+          "sha256": "85c8ce1ff29ed23a4e653a8c029a27cdc2c2229ead6aab47f9916d9e34ab8ea3"
+        }
+      ],
+      "vocabulary": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/inputs/vocabulary.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/vocabulary/r0001/000-vocabulary.json",
+          "sha256": "b125f29f73da0ac3c6b33c6aab49bf4b4b4b198f0b17a27d78457e60ceaa59fa"
+        }
+      ]
+    },
+    "contract_snapshots": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/implementation/.claude/skills/decision-discovery-cycle/SKILL.md",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/observation/r0001/contracts/000-SKILL.md",
+        "sha256": "139ebf9abcaada35ffc2a500f1bfd69471ea709927dee564091b4c90252959b7"
+      },
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/implementation/.claude/skills/decision-discovery-cycle/references/protocol.md",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/observation/r0001/contracts/001-protocol.md",
+        "sha256": "08d5ccdbc2c7088c952241e758ad1866209735fcc17b6c174513959a8c60756d"
+      },
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/implementation/.claude/skills/decision-discovery-cycle/scripts/stages.py",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/observation/r0001/contracts/002-stages.py",
+        "sha256": "ff39d6783d2d3f18c47121521cf166c31bebfa923bafd9e339ddfd1ec3251629"
+      },
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/implementation/.claude/skills/decision-discovery-cycle/references/two-loops.md",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/observation/r0001/contracts/003-two-loops.md",
+        "sha256": "69d171804d06732bbab1dea788fd221719e135a88d5582169b411d86229d2750"
+      },
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/implementation/.claude/skills/decision-discovery-cycle/scripts/cycle.py",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/observation/r0001/contracts/004-cycle.py",
+        "sha256": "14ddfc23b1f204492403fad827e8cb182f224c20c92f8e141c0b15f52221a3a3"
+      },
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/observation/r0001/contracts/005-constructors.py",
+        "sha256": "9d9e93cc75ea9a32018c222b52eea0e78b43b7076cd5886f8312ef0bf0a51bba"
+      },
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/implementation/.claude/agents/decision-observation.md",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/observation/r0001/contracts/006-decision-observation.md",
+        "sha256": "854823f6d1b5919c02d586d6a651b4a9acd234b05b3570f947a990eae9dfd494"
+      },
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/implementation/.claude/skills/decision-observation-stage/SKILL.md",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/observation/r0001/contracts/007-SKILL.md",
+        "sha256": "a2166d21715940a25782103bd0bf2b0f7e0c84538f559b78824f03bb29eb0104"
+      },
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/implementation/.claude/skills/decision-evidence-matrix/SKILL.md",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/observation/r0001/contracts/008-SKILL.md",
+        "sha256": "a9992f407fd90cae054e5763b270e4da9281519e044c375d6512300d633fbfba"
+      }
+    ],
+    "schema_source": {
+      "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/inputs/vocabulary.json",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/vocabulary/r0001/000-vocabulary.json",
+      "sha256": "b125f29f73da0ac3c6b33c6aab49bf4b4b4b198f0b17a27d78457e60ceaa59fa"
+    },
+    "schema_summary_provenance": "Coordinator supplied required field summary of frozen typed-conjunctions-1 / typed-positive-rules-1 schemas; no downstream results inspected.",
+    "cases": [
+      "3771"
+    ],
+    "observation_records": {
+      "path": "semantic-store.json",
+      "field": "observations"
+    },
+    "original_evidence": {
+      "path": "semantic-store.json",
+      "field": "evidence_records"
+    },
+    "choice_targets": {
+      "path": "semantic-store.json",
+      "field": "targets"
+    },
+    "claim_records": {
+      "path": "semantic-store.json",
+      "field": "claim_records"
+    },
+    "coverage": {
+      "path": "semantic-store.json",
+      "field": "coverage",
+      "covered_turns": 23,
+      "total_turns": 23,
+      "omitted_passages": []
+    },
+    "gaps": [
+      {
+        "id": "3771:U-allocation",
+        "status": "unknown",
+        "meaning": "Specific charity part receiving donation; question at turn 18 has an uncertain response at turn 19 rather than a specified allocation.",
+        "evidence_ids": [
+          "3771:E18-01",
+          "3771:E19-01"
+        ]
+      },
+      {
+        "id": "3771:U-occurrence",
+        "status": "unknown",
+        "meaning": "Whether persuadee donated or any money was collected/transferred; only willingness, a reported future plan, and future commitment appear.",
+        "evidence_ids": [
+          "3771:E18-01",
+          "3771:E19-01",
+          "3771:E20-01"
+        ]
+      },
+      {
+        "id": "3771:U-currency",
+        "status": "unknown",
+        "meaning": "National currency denoted by $ and dollar is unstated. Geography does not supply this missing denomination.",
+        "evidence_ids": [
+          "3771:E17-01",
+          "3771:E20-03"
+        ]
+      },
+      {
+        "id": "3771:U-timing",
+        "status": "unknown",
+        "meaning": "Wall-clock utterance times, prior yard-work event date, and future collection/transfer/donation times are absent; turn indices preserve utterance order.",
+        "evidence_ids": [
+          "3771:E06-01",
+          "3771:E19-01",
+          "3771:E20-03"
+        ]
+      },
+      {
+        "id": "3771:U-reason",
+        "status": "unknown",
+        "meaning": "No explicit stated causal reason for choosing the one-dollar amount; adjacent positive appraisal is preserved at turn 20 without a causal reason link.",
+        "evidence_ids": [
+          "3771:E20-01"
+        ]
+      },
+      {
+        "id": "3771:U-understanding",
+        "status": "unknown",
+        "meaning": "Whether persuadee regards the allocation question as satisfactorily answered, or knows exact allocation, is not asserted.",
+        "evidence_ids": [
+          "3771:E18-01",
+          "3771:E19-01",
+          "3771:E20-01"
+        ]
+      },
+      {
+        "id": "3771:U-context",
+        "status": "unknown",
+        "meaning": "Payment total, donation execution mechanism, personal identities, past donations, durable charitable preference, and independent truth of all reports are unavailable.",
+        "evidence_ids": [
+          "3771:E17-01",
+          "3771:E20-01"
+        ]
+      }
+    ],
+    "vocabulary_proposals": [
+      {
+        "id": "3771:V1",
+        "status": "provisional",
+        "name": "invites_donation_with_source_amount_range",
+        "arity": 3,
+        "kind": "action",
+        "argument_types": [
+          "Person",
+          "Person",
+          "Donation"
+        ],
+        "meaning": "Speaker invites addressee to donate within the exact source-qualified range carried by the Donation label. Invitation alone establishes neither willingness nor commitment.",
+        "supporting_evidence": [
+          "3771:E17-01"
+        ],
+        "overlap": "asks_about preserves interrogative act; states_willingness concerns addressee response, not invitation. Current source proposition retained as nonexecutable grounded observation."
+      },
+      {
+        "id": "3771:V2",
+        "status": "provisional",
+        "name": "positively_evaluates_report",
+        "arity": 2,
+        "kind": "statement",
+        "argument_types": [
+          "Person",
+          "Claim"
+        ],
+        "meaning": "Speaker expresses a positive evaluation of an identified preceding report, without establishing belief in its truth, answer satisfaction, or a causal reason for a commitment.",
+        "supporting_evidence": [
+          "3771:E20-02",
+          "3771:E19-01"
+        ],
+        "overlap": "asserted_report retains appraisal content with explicit reference evidence; no silently admitted new predicate is necessary for current preservation."
+      }
+    ],
+    "revision_log": [
+      {
+        "revision": 1,
+        "operation": "initial source-grounded extraction",
+        "added_ids": [
+          "3771:O02-01",
+          "3771:O03-01",
+          "3771:O03-02",
+          "3771:O03-03",
+          "3771:O04-01",
+          "3771:O04-02",
+          "3771:O05-01",
+          "3771:O06-01",
+          "3771:O06-02",
+          "3771:O07-01",
+          "3771:O08-01",
+          "3771:O09-01",
+          "3771:O10-01",
+          "3771:O10-02",
+          "3771:O10-03",
+          "3771:O11-01",
+          "3771:O11-02",
+          "3771:O11-03",
+          "3771:O12-01",
+          "3771:O12-02",
+          "3771:O12-03",
+          "3771:O13-01",
+          "3771:O13-02",
+          "3771:O13-03",
+          "3771:O14-01",
+          "3771:O15-01",
+          "3771:O15-02",
+          "3771:O16-01",
+          "3771:O16-02",
+          "3771:O17-01",
+          "3771:O18-01",
+          "3771:O18-02",
+          "3771:O18-03",
+          "3771:O19-01",
+          "3771:O19-02",
+          "3771:O19-03",
+          "3771:O19-04",
+          "3771:O20-01",
+          "3771:O22-01",
+          "3771:G01-01",
+          "3771:G02-01",
+          "3771:G04-01",
+          "3771:G05-01",
+          "3771:G07-01",
+          "3771:G14-01",
+          "3771:G17-01",
+          "3771:G21-01",
+          "3771:G23-01",
+          "3771:T20-01"
+        ],
+        "replaced_ids": [],
+        "withdrawn_ids": [],
+        "feedback_ids": []
+      }
+    ],
+    "feedback_dispositions": [
+      {
+        "id": "3771:F-OBS-UNKNOWN-01",
+        "status": "unresolved",
+        "owner": "manager",
+        "reason": "Missing facts are absent from the permitted source; extraction is complete."
+      }
+    ],
+    "limits": "Previously used proposal dialogue only. Exact donation realization, allocation and national currency unavailable. No traits, causal commitment reason, concepts or rules inferred.",
+    "validation": {
+      "all_source_turns_covered": true,
+      "exact_words_checked": true,
+      "typed_arguments_match_pinned_schema": true,
+      "target_predicates_excluded_from_observations": true
+    }
+  },
+  "feedback": [
+    {
+      "id": "3771:F-OBS-UNKNOWN-01",
+      "from_stage": "observation",
+      "to_stage": "manager",
+      "kind": "source-absent-evidence",
+      "basis": "proposal",
+      "affected_ids": [
+        "3771:U-allocation",
+        "3771:U-occurrence",
+        "3771:U-currency",
+        "3771:U-timing",
+        "3771:U-reason",
+        "3771:U-understanding",
+        "3771:U-context"
+      ],
+      "problem": "The frozen dialogue does not supply allocation part, completed donation/transfer, national currency, wall-clock/event dates, explicit cause of the one-dollar amount, answer satisfaction, or independent corroboration of attributed reports. These are preserved as unknown rather than negative or certain external facts.",
+      "evidence": [
+        "3771:E18-01",
+        "3771:E19-01",
+        "3771:E20-01"
+      ],
+      "requested_change": "Record these as unresolved source boundaries for this cycle. Retain turn-based timing and source-qualified denominations. Do not fabricate missing facts or rerun unchanged extraction; any later evidence enrichment requires a separately authorized new source snapshot/cycle.",
+      "disposition": "unresolved evidence boundary; no observation repair requested"
+    }
+  ]
+}

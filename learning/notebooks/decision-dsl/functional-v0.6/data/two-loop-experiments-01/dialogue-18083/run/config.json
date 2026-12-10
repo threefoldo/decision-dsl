@@ -1,0 +1,59 @@
+{
+  "mode": "reconstruction",
+  "splits": {
+    "propose": [
+      "18083"
+    ],
+    "validate": [],
+    "test": []
+  },
+  "bounds": {
+    "max_iterations": 2,
+    "max_dispatches": 12,
+    "worker_timeout_seconds": 120,
+    "synthesis": {
+      "max_body_size": 2,
+      "max_candidates": 50,
+      "max_ground_sets": 300
+    },
+    "rule_search": {
+      "max_candidates": 30,
+      "max_steps": 10000
+    }
+  },
+  "inputs": {
+    "source": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/source.json"
+    ],
+    "scenario": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/scenario.json"
+    ],
+    "vocabulary": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/vocabulary.json"
+    ],
+    "seeds": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/seeds.json"
+    ],
+    "operators": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/operators.json"
+    ],
+    "primitives": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/primitives.json"
+    ],
+    "runtime": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/inputs/runtime.json"
+    ]
+  },
+  "workers": {
+    "concept": [
+      "python3",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+      "{request}"
+    ],
+    "rule": [
+      "python3",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+      "{request}"
+    ]
+  }
+}

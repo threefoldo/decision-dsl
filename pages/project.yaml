@@ -1,0 +1,70 @@
+# Ratchet 5.4 project configuration for DecisionDSL.
+name: decision-dsl
+owner: Norman
+ratchet: "5.4"
+
+# Required Ratchet task representation and record sources (all paths relative to workspace root).
+sources:
+  log: log/events.jsonl
+  inbox: inbox/owner-answers.jsonl
+  library_index: library/index.v*.yaml
+  type_index: releases/types.v*.yaml
+  problem_map: releases/r1/map.md
+
+# Domain processes and skill catalog.
+work:
+  catalog: library/catalog.v1.md
+  processes:
+    two-loop-discovery:
+      dir: .claude/skills/decision-discovery-cycle
+      index: process-two-loop-discovery
+      problem: discover-rules
+      runs: learning/notebooks/decision-dsl/functional-v0.6/data
+
+# Existing artifact instances on disk from adopted DecisionDSL work.
+instances:
+  problem-map: [releases/r1/map.md]
+  source-case:
+    - corpus/decision-v0.2/controls/*.dsl
+    - corpus/decision-v0.2/survey/*.dsl
+    - corpus/psych-101/experiments.csv
+  discovery-run:
+    - learning/notebooks/decision-dsl/functional-v0.6/data/*/results.json
+  dsl-program:
+    - lib/representation/functional-v0.6/search.rkt
+    - lib/representation/decision-v0.2/core.rkt
+    - lib/representation/concepts-v0.2/core.rkt
+
+# Explicit gaps carried over from pre-Ratchet adoption.
+record_lacks:
+  - ["Pre-adoption event history (Sep–Oct 2026)", "DecisionDSL rounds before 10 Dec 2026 ran outside Ratchet's event journal; their frozen artifacts, manifests, and 11 functional-v0.6 notebooks remain intact under learning/notebooks/decision-dsl/functional-v0.6/."]
+  - ["Ratchet Project Planning scope approval", "Adopted into Ratchet 5.4 on 10 Dec 2026; formal write-scope, map-problems criteria rows, and list-risks events are ready for Round 1 planning."]
+
+# Project-owned Console pages built deterministically and synced over the worker queue.
+pages:
+  own:
+    build: ["/usr/bin/python3", "pages/build_pages.py"]
+    folder: pages/own/site
+    index: index.html
+    script: build-pages
+    version: "1"
+    watch:
+      - pages/build_pages.py
+      - pages/style.css
+      - pages/project.yaml
+      - README.md
+      - DESIGN.md
+      - FOUNDATION.md
+      - EVALUATION.md
+      - log/events.jsonl
+      - releases/r1/map.md
+      - releases/r1/artifacts.md
+      - releases/types.v1.yaml
+      - library/index.v1.yaml
+      - library/catalog.v1.md
+      - library/processes/two-loop-discovery.v1.md
+      - design/functional-v0.6/DESIGN.md
+      - design/functional-v0.6/STAGES.md
+      - learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/results.json
+      - learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/results.json
+      - learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/results.json

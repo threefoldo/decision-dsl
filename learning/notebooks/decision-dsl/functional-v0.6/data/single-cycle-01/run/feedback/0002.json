@@ -1,0 +1,16 @@
+{
+  "id": "REP1-M1",
+  "from_stage": "evaluation",
+  "to_stage": "manager",
+  "kind": "bounded-search-and-scope-disposition",
+  "basis": "proposal",
+  "affected_ids": [
+    "3771"
+  ],
+  "problem": "Generated set is incomplete: only 300/741 ground sets visited. Five hypotheses mean actor-connected co-occurrence only; one source case cannot establish reusable domain abstractions or cross-domain discovery.",
+  "evidence": [
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/reviews/representation/r0001/upstream/concept/synthesis.json | sha256=08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b | $.search; $.candidates[*].body; $.aliases[*].equivalence",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json | sha256=1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14 | $.id; $.evidence_class"
+  ],
+  "requested_change": "Retain these search and scope limits in completion reporting. Do not treat unvisited candidates as absent or aliases as discovered abstractions; no same-run artifact repair requested."
+}

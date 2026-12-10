@@ -1,14 +1,22 @@
 ---
 name: decision-computational-interpretation
 description: >-
-  Steps 4–5 of the decision pipeline: state one person's situation as case knowledge of seven kinds (statement,
+  Steps 4–5 of the historical seven-step decision pipeline: state one person's situation as case knowledge of seven kinds (statement,
   event, state, belief, preference, habit, bias), each quoting the source; statements are the participants' own
   declarations about the decision (the choice, judgments, stated reasons, claims); mark readings the words leave open
-  as hypotheses; record a gap where the library cannot state or carry a function; then assemble the program. Never writes a rule. Works for any decision and any source. Use after the
-  functional specification, or when asked to "translate to DSL", "write the facts", or "write the program".
+  as hypotheses; record gaps and assemble a fixed-library program. Use after a legacy functional specification
+  or for a selected historical pilot; new staged extraction uses decision-observation-stage and rule search uses decision-rule-stage.
+metadata:
+  version: "1.1"
 ---
 
 # Facts, preferences, statements and gaps (pipeline steps 4–5)
+
+For new discovery follow [decision-observation-stage](../decision-observation-stage/SKILL.md)
+and [decision-rule-stage](../decision-rule-stage/SKILL.md). The legacy usable-only categories,
+library paths, and choice-linked timing below belong to their original pilot contracts.
+New observation extraction preserves relevant unused evidence, actual utterance time, separate
+event time, unknowns, and targets independently of later inference needs.
 
 Part of `decision-pipeline`. Inputs: the record's `evidence` and `functions`, and the shared library
 (`lib/representation/functional-v0.1/library/`). Output: the record's case knowledge by kind (`events`, `states`, `beliefs`, `preferences`, `habits`, `biases`), its `statements` (`choice`, `approval`) and `gaps`, and the program.

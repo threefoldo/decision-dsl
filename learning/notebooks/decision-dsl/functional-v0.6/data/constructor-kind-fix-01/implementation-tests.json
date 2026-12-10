@@ -1,0 +1,15 @@
+{
+  "constructor_integration": {
+    "tests": 12,
+    "status": "pass"
+  },
+  "cycle": {
+    "tests": 29,
+    "status": "pass"
+  },
+  "handoff": {
+    "tests": 10,
+    "status": "pass"
+  },
+  "scope": "Includes real direct-premise rules with semantic labels, negative/uncertain/hypothetical/unevidenced cases, exact metadata preservation, conflict and spoofed-origin rejection. Synthetic semantic review fixtures are execution tests only."
+}

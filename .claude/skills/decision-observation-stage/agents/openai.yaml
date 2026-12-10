@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decision Observation Stage"
+  short_description: "Extract source-faithful evidence for representation"
+  default_prompt: "Use $decision-observation-stage to extract or revise the assigned frozen observations, preserving uncertainty and separate targets."

@@ -1,0 +1,208 @@
+# Seed sources for the F (Fetch) stage.
+#
+# Purpose: a starter corpus chosen for *variety* over coverage. Each source
+# is from a real, publicly accessible e-commerce content series. Specific
+# episode / article URLs are left null on purpose — series change content
+# faster than this file does, and the next concrete step is to walk the
+# live series_url, pick an item matching the `notes` guidance, and fill in
+# entry_url + entry_title before fetching.
+#
+# Diversity targets (intentional, used to stress-test the A-stage prompt):
+#
+#   source_type:       4 podcast_transcript, 2 case_study, 2 blog_post,
+#                      2 reddit_thread, 1 interview, 0 book_excerpt (later)
+#   facet coverage:    every facet in DOMAIN_TAXONOMY.md appears at least once
+#   evidence quality:  mix of A/B-tested (CXL), founder anecdote (podcasts,
+#                      reddit), and growth-team writeups (Ahrefs, Lenny)
+#   decision density:  varies from ~1-3 per reddit post to ~15-30 per
+#                      hour-long podcast — exercises the atomizer's range
+#
+# Workflow: pick `priority: 1` items first, fetch one, run A on it by hand,
+# inspect the atomized decisions before automating. Do NOT batch-fetch all
+# ten until A produces clean output on at least two source_types.
+
+schema_version: 0.1.0
+generated_at: 2026-05-22
+
+defaults:
+  language: en
+  license_note: |
+    Public web content fetched for private research use under fair-use
+    extraction. Do not redistribute source text verbatim outside this
+    repository. Pattern cards in C may quote brief spans with citation.
+
+sources:
+
+  # --- podcast_transcript ----------------------------------------------------
+
+  - source_id: shopify_masters__pdp_iteration
+    series: Shopify Masters
+    series_url: https://www.shopify.com/blog/topics/shopify-masters
+    entry_url: null
+    entry_title: null
+    source_type: podcast_transcript
+    expected_facets: [product_page, ads_channels]
+    priority: 1
+    notes: |
+      Founder-interview podcast run by Shopify. Pick an episode where the
+      operator describes concrete product-page iteration (new photos,
+      copy rewrites, layout swaps) AND cites numbers (conversion lift,
+      AOV change). Episodes that read like brand puff-pieces with no
+      metrics should be skipped — they will A-stage cleanly but produce
+      empty `metrics_after` fields at B.
+
+  - source_id: ecomcrew__logistics_3pl_transition
+    series: EcomCrew Podcast
+    series_url: https://www.ecomcrew.com/category/podcast/
+    entry_url: null
+    entry_title: null
+    source_type: podcast_transcript
+    expected_facets: [logistics, cac_ltv]
+    priority: 2
+    notes: |
+      Mike Jackness's operator-focused show. Look for an episode covering
+      a 3PL switch, supplier negotiation, or fulfillment-cost surprise.
+      EcomCrew episodes tend to be heavy on numbers; expect 10–20 atomic
+      decisions per hour-long episode.
+
+  - source_id: my_first_million__ecom_business_breakdown
+    series: My First Million
+    series_url: https://www.mfmpod.com/
+    entry_url: null
+    entry_title: null
+    source_type: podcast_transcript
+    expected_facets: [pricing, ads_channels, cac_ltv]
+    priority: 3
+    notes: |
+      Pick an episode that *teardowns* a specific DTC business rather than
+      pure idea-brainstorming. Expect higher-level strategic decisions
+      (pricing positioning, channel choice, exit timing) and fewer tactical
+      ones than Shopify Masters or EcomCrew. Useful stress test of whether
+      A captures strategic decisions vs. tactical-only.
+
+  - source_id: 2x_ecommerce__paid_scaling
+    series: 2X eCommerce Podcast
+    series_url: https://2xecommerce.com/
+    entry_url: null
+    entry_title: null
+    source_type: podcast_transcript
+    expected_facets: [ads_channels, cac_ltv, lead_gen]
+    priority: 2
+    notes: |
+      Kunle Campbell interviews operators about scaling. Look for an
+      episode on paid-acquisition scaling: channel mix shifts, creative
+      cadence, attribution decisions. Often features post-iOS-14
+      attribution-strategy decisions which are well-documented operator
+      pain points.
+
+  # --- interview ------------------------------------------------------------
+
+  - source_id: indiehackers__bootstrapped_dtc_founder
+    series: IndieHackers Interviews
+    series_url: https://www.indiehackers.com/interviews
+    entry_url: null
+    entry_title: null
+    source_type: interview
+    expected_facets: [lead_gen, cac_ltv, product_page]
+    priority: 1
+    notes: |
+      Pick a written interview with a bootstrapped DTC founder who shares
+      revenue figures. IndieHackers interviews follow a stable template
+      (origin → product → marketing → metrics → mistakes) which makes
+      this format the *easiest* atomization target — useful as the
+      prompt-development starting point. Test the A-prompt here first
+      before tackling messier transcript sources.
+
+  # --- case_study ----------------------------------------------------------
+
+  - source_id: cxl__pdp_cro_case_study
+    series: CXL Blog
+    series_url: https://cxl.com/blog/
+    entry_url: null
+    entry_title: null
+    source_type: case_study
+    expected_facets: [product_page, pricing]
+    priority: 1
+    notes: |
+      CXL publishes write-ups of A/B test programs with statistical detail.
+      Pick a case study with an explicit experimental design, n, and
+      lift figures — gives you ground-truth `evidence_strength.design:
+      a_b_test` and `metrics_after` filled in. Highest-confidence input
+      in the seed set.
+
+  - source_id: shopify_plus__replatform_case
+    series: Shopify Plus Customer Stories
+    series_url: https://www.shopify.com/plus/customers
+    entry_url: null
+    entry_title: null
+    source_type: case_study
+    expected_facets: [site_build, logistics]
+    priority: 3
+    notes: |
+      Vendor-produced case studies — strong on platform-level decisions
+      (replatform, headless adoption, B2B add-on) but biased toward
+      Shopify-positive outcomes. Useful precisely *because* of the bias:
+      it stress-tests whether the B-stage `counterfactual_caveats` field
+      catches vendor-marketing framing. Tag B records with
+      `vendor_authored: true` for downstream confidence weighting.
+
+  # --- blog_post -----------------------------------------------------------
+
+  - source_id: ahrefs__seo_content_strategy_case
+    series: Ahrefs Blog
+    series_url: https://ahrefs.com/blog/
+    entry_url: null
+    entry_title: null
+    source_type: blog_post
+    expected_facets: [keyword_research, lead_gen]
+    priority: 2
+    notes: |
+      Ahrefs blog publishes long-form case studies of their own and
+      customer SEO programs — keyword cluster construction, topical
+      authority bets, content-pruning decisions. Densely structured;
+      may over-extract at A (every numbered tip looks like a decision).
+      Useful stress test of whether A distinguishes "decision the
+      operator made" from "best practice the writer advocates."
+
+  - source_id: lennys_newsletter__growth_case
+    series: Lenny's Newsletter
+    series_url: https://www.lennysnewsletter.com/
+    entry_url: null
+    entry_title: null
+    source_type: blog_post
+    expected_facets: [lead_gen, cac_ltv, pricing]
+    priority: 3
+    notes: |
+      Long-form interviews and case-study posts from Lenny Rachitsky.
+      Skews B2B SaaS but features e-commerce growth pieces — pick one
+      explicitly about a DTC / e-commerce growth lever. Useful for
+      cross-checking whether pattern cards generalize across SaaS and
+      e-commerce framings of the same underlying decision (e.g.,
+      onboarding-as-acquisition).
+
+  # --- reddit_thread -------------------------------------------------------
+
+  - source_id: r_ecommerce__operator_retrospective
+    series: r/ecommerce
+    series_url: https://www.reddit.com/r/ecommerce/top/?t=all
+    entry_url: null
+    entry_title: null
+    source_type: reddit_thread
+    expected_facets: [logistics, ads_channels, product_page, pricing]
+    priority: 2
+    notes: |
+      Pick a top-of-all-time "what I learned from $0 to $X" or "what
+      I'd do differently" thread. Include the top ~30 comments — they
+      often contain the most candid decision-with-outcome statements.
+      Decision density is low (~1–3 per top-level post) but honesty
+      about failure is high. Stress test for whether B's
+      `evidence_strength.self_reported: true` is consistently applied.
+
+# Notes for future extension (not seed sources, deferred):
+#   - book_excerpt: defer until pipeline is stable; licensing handling
+#     deserves its own design pass.
+#   - paid-podcast premium content (e.g., Trends.co): out of scope for
+#     reproducible research; the corpus must be re-fetchable by a third
+#     party in principle.
+#   - YouTube creator transcripts: viable but adds a transcript-cleanup
+#     step that complicates F. Defer.

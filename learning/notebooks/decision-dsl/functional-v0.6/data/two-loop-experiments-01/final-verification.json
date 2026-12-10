@@ -1,0 +1,56 @@
+{
+  "notebook": "learning/notebooks/decision-dsl/functional-v0.6/09_two_loop_experiments.ipynb",
+  "notebook_sha256": "eb93148b2d763c67e7fbedd4a1342c940fc466a48e016e65de5070c0312a5a6a",
+  "fresh_kernel_replay": "pass; all nonblank code cells executed top to bottom without model calls or errors",
+  "visible_cells": true,
+  "cell_count": 33,
+  "executed_code_cells": 8,
+  "interactive_controls": [
+    {
+      "success_run": "A",
+      "targets_replaced": false,
+      "dependency_supported": true,
+      "assertions": "pass"
+    },
+    {
+      "success_run": "A",
+      "targets_replaced": true,
+      "dependency_supported": true,
+      "assertions": "pass"
+    },
+    {
+      "success_run": "B",
+      "targets_replaced": false,
+      "dependency_supported": false,
+      "assertions": "pass"
+    },
+    {
+      "success_run": "B",
+      "targets_replaced": true,
+      "dependency_supported": false,
+      "assertions": "pass"
+    },
+    {
+      "success_run": null,
+      "targets_replaced": false,
+      "dependency_supported": false,
+      "assertions": "pass"
+    },
+    {
+      "success_run": null,
+      "targets_replaced": true,
+      "dependency_supported": false,
+      "assertions": "pass"
+    }
+  ],
+  "verified_experiment_artifacts": 667,
+  "artifact_manifest_sha256": "721605946223e0d17342ad10b20f7dcb9f5bc7a807e20619615740c937b75c20",
+  "controller_receipts_and_frozen_outputs": "verified for all four runs using archived controller",
+  "terminal_statuses": {
+    "dialogue-10077": "unresolved",
+    "dialogue-18083": "unresolved",
+    "ci-policy": "complete",
+    "ci-transfer": "complete"
+  },
+  "test_scope": "Notebook replay, editable mechanism controls and frozen experiment integrity; existing broad implementation tests not repeated for new experiment artifacts."
+}

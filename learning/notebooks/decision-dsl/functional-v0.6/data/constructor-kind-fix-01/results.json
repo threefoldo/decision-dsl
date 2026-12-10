@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "date": "2026-10-04",
+  "constructor": "json-constructors-2",
+  "instruction_protocol": "2.2",
+  "parent": "single-cycle-01/run",
+  "case_id": "3771",
+  "terminal": {
+    "status": "unresolved",
+    "reason": "explanation did not pass; no source-supported revision available",
+    "at": "2026-10-04T21:48:57.046376+00:00"
+  },
+  "metrics": {
+    "worker_calls": 3,
+    "worker_seconds": 0.14322356134653091,
+    "review_cache_hits": 0,
+    "human_interventions_recorded": 0
+  },
+  "gates": [
+    {
+      "phase": "representation",
+      "checks": {
+        "source_fidelity": "pass",
+        "semantic_coverage": "pass",
+        "concept_meaning": "pass",
+        "uncertainty": "pass"
+      },
+      "summary": "Independent representation review passes for this one frozen development case under literal observation and conjunction meanings. All 23 turns and 423 evaluations were accounted for; no reusable theory or psychological explanation is admitted.",
+      "reviewer": "/root/kind_fix_representation: fresh construction-independent review context",
+      "artifact": "run/reviews/representation/r0001/output/result.json"
+    },
+    {
+      "phase": "explanation",
+      "checks": {
+        "intermediate_grounding": "pass",
+        "executable_validity": "pass",
+        "applicability": "pass",
+        "reconstruction": "fail",
+        "counterexamples": "pass"
+      },
+      "summary": "All ten linked-response inferences are source-grounded and the frozen execution is valid within its finite bounds. The recorded one-dollar commitment has no matching proof, so the explanation gate does not pass. Missing decision-capable hypotheses and unstated amount reasoning remain manager dispositions.",
+      "reviewer": "/root/kind_fix_explanation: fresh-context independent explanation evaluator",
+      "artifact": "run/stages/evaluation/r0001/output/result.json"
+    }
+  ],
+  "theory_entries": [],
+  "source_account_unchanged": true,
+  "complete_synthesis_unchanged": true,
+  "observations": 39,
+  "old_rejected_observations": 39,
+  "new_search_errors": [],
+  "response_conclusions": 10,
+  "target_checks": [
+    {
+      "target_id": "3771:T20-01",
+      "case_id": "3771",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    }
+  ],
+  "projection": "All source fields preserved; source kind moved to semantic_kind and computational origin set to observation. Original store unmodified. Generated concept origin remains concept. Conflicting labels or forged concept origin fail.",
+  "attempt_counts": {
+    "observation": 1,
+    "concept": 1,
+    "rule": 1,
+    "evaluation": 1
+  },
+  "semantic_review_design": "Same source/development case. Existing extraction replayed unchanged; fresh case-specific phase agents, separate from construction and old reviews; shared platform, not external validation.",
+  "validation": "51 implementation/controller tests pass; source preservation and negative evidence controls included. Four changed skills validated. Final notebook replay recorded separately.",
+  "remaining_limits": [
+    "Donation explanation remains unavailable in this fixed response-only rule family.",
+    "Concept synthesis still visits 300/741 ground sets and misses the linked question/reply concept; five compositions and six aliases are unchanged.",
+    "No new concept utility, cross-domain reliability or total discovery-efficiency claim; review/token costs not metered."
+  ],
+  "changes": [
+    ".claude/skills/decision-discovery-cycle/scripts/constructors.py",
+    ".claude/skills/decision-discovery-cycle/scripts/test_constructors.py",
+    ".claude/skills/decision-discovery-cycle/SKILL.md",
+    ".claude/skills/decision-discovery-cycle/references/two-loops.md",
+    ".claude/skills/decision-observation-stage/SKILL.md",
+    ".claude/skills/decision-rule-stage/SKILL.md",
+    ".claude/skills/decision-evaluation-stage/SKILL.md"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "domain": "workflow-prerequisites",
+  "evidence_class": "authored within-policy transfer controls, fresh job/run identifiers and evidence",
+  "scope": "Named per-prerequisite status only. Prior theory is hypothesis requiring current review; no job execution evidence.",
+  "parent_run": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-policy/run"
+}

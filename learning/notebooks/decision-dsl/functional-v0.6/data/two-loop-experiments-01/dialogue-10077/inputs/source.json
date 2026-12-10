@@ -1,0 +1,7 @@
+{
+  "id": "10077",
+  "conversation": "1 persuader: hello\n2 persuadee: hello\n3 persuader: would you donate\n4 persuadee: to what charity?\n5 persuader: im saying for children\n6 persuadee: ok, yes I probably would. About 25 a month\n7 persuader: me too even its 5 dollar\n8 persuadee: Do you think it's about children needing food or about disabilities in children?\n9 persuader: to be honest i dont really know\n10 persuadee: Ever see the Shriners Hospital commercials?\n11 persuader: i use to yes\n12 persuadee: Where you get the commemorative bear blanket if you donate a certain amount\n13 persuader: that i dont know do you know\n14 persuadee: Yes, they ask for 50 dollars a month, would you ever give that much?\n15 persuader: i would because i know they need it\n16 persuadee: Yes they do, many children with many different types of disabilities.\n17 persuader: that right to\n18 persuadee: So, we're in agreement, we would both contribute to this charity?\n19 persuader: i would do 5\n20 persuadee: I will donate 25",
+  "origin": "learning/notebooks/decision-dsl/functional-v0.5/data/inputs/batch-0.jsonl",
+  "origin_sha256": "cc535feb6f61debf0a325f144db1a5b942534c252a5bf7e6458c9de02a30958b",
+  "evidence_class": "natural dialogue, previously used development data"
+}

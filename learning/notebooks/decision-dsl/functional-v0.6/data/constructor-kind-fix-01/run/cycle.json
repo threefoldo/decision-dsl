@@ -1,0 +1,67 @@
+{
+  "version": "2.0",
+  "pending": null,
+  "reviews": {
+    "77dee093a290b04b8dd8db8db1457a8a96a8ed1a9a5033a31c3cf956df871def": "reviews/representation/r0001"
+  },
+  "review_requests": {
+    "reviews/representation/r0001": "73e8a1012ec794004fe06329af7500e7afb713044d5f77a74790f4d2eee88c80"
+  },
+  "review_receipts": {
+    "reviews/representation/r0001": "1a5538a87ead2749ab4429a89369ead1ed0156bff4f399461f287fc6cb3f794d"
+  },
+  "review_uses": {
+    "77dee093a290b04b8dd8db8db1457a8a96a8ed1a9a5033a31c3cf956df871def": 1
+  },
+  "feedback_seen": [
+    "c2627433ae49e29eb52943e4a775813366244021fa277b5d3eb6d43b1e1b5a84"
+  ],
+  "events": [
+    {
+      "event": "finished",
+      "phase": "observation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/observation/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "concept",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/concept/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "representation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/reviews/representation/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "rule",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/rule/r0001/request.json",
+      "passed": true
+    },
+    {
+      "event": "finished",
+      "phase": "explanation",
+      "request": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/request.json",
+      "passed": false
+    },
+    {
+      "event": "feedback",
+      "id": "E-F1",
+      "to_stage": "manager"
+    }
+  ],
+  "terminal": {
+    "status": "unresolved",
+    "reason": "explanation did not pass; no source-supported revision available",
+    "at": "2026-10-04T21:48:57.046376+00:00"
+  },
+  "metrics": {
+    "worker_calls": 3,
+    "worker_seconds": 0.14322356134653091,
+    "review_cache_hits": 0,
+    "human_interventions_recorded": 0
+  }
+}

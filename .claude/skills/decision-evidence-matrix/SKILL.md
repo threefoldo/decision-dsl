@@ -1,16 +1,21 @@
 ---
 name: decision-evidence-matrix
 description: >-
-  Steps 1–2 of the decision pipeline: collect everything available about one human decision and extract the
+  Steps 1–2 of the historical seven-step decision pipeline: collect available material about one human decision and extract the
   evidence matrix — numbered evidence items, each typed and quoted exactly, with every evidence type checked and the
-  missing ones written `unknown`. Works for any source (conversation, interview, diary, record) and any decision.
-  Use before writing a functional specification or a DSL program for a person, or when asked to "extract the
-  evidence" or "build the evidence matrix".
+  missing ones written `unknown`. Use for a legacy evidence matrix or its pilot contract;
+  new staged discovery extraction uses decision-observation-stage.
+metadata:
+  version: "1.1"
 ---
 
 # Evidence matrix (pipeline steps 1–2)
 
 Part of `decision-pipeline`. Output: the record's `evidence` and `unknown` fields.
+
+For new two-loop work, follow [decision-observation-stage](../decision-observation-stage/SKILL.md).
+It may reuse the provenance and missingness practices here, but overrides legacy outcome hiding,
+evidence deduplication, and any extraction criteria based on available rules.
 
 ## Step 1: collect
 

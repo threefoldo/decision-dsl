@@ -1,0 +1,20 @@
+{
+  "id": "E-MGR-SEED-SCOPE-01",
+  "from_stage": "evaluation",
+  "to_stage": "manager",
+  "kind": "frozen-seed-scope-counterexample",
+  "affected_ids": [
+    "8302",
+    "18704",
+    "serve-a-wanted-goal",
+    "not-what-they-stopped"
+  ],
+  "problem": "Frozen seeds map feeling for need to giving despite repeated refusal, and cancelled monthly giving to all current task exclusion. Matching $1 and rival give-nothing coexist for18704; cancellation because baby/saving is not a stated reason to decline current gift. Alias candidates inherit this scope problem.",
+  "evidence": [
+    "execution/baseline-8302.json",
+    "execution/baseline-18704.json",
+    "audit/proposal-case-links.jsonl:18704:EX8-cancelled-monthly-giving",
+    "audit/proposal-targets.jsonl:18704:T12-01"
+  ],
+  "requested_change": "Keep these seeds hypothetical and defer their general validity. If changing frozen seed scope or adding occurrence/setting relations, pin a separately reviewed revision; do not delete raw rival chains or invent a present choice reason."
+}

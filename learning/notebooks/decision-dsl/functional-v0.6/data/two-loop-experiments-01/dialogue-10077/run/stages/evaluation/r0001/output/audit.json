@@ -1,0 +1,16 @@
+{
+  "permitted_hashes_valid": true,
+  "pinned_contracts_valid": true,
+  "recorded_proofs_checked": 276,
+  "rule_proofs_checked": 7,
+  "proof_errors": [],
+  "target_checks": [
+    {
+      "target_id": "10077:T20",
+      "case_id": "10077",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    }
+  ]
+}

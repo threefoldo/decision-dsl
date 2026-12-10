@@ -1,0 +1,21 @@
+{
+  "id": "3771:F-EXPL-SCOPE-02",
+  "from_stage": "evaluation",
+  "to_stage": "manager",
+  "kind": "unsupported-required-hypothesis-and-source-boundary",
+  "basis": "proposal",
+  "affected_ids": [
+    "3771",
+    "3771:T20-01",
+    "3771:U-reason",
+    "3771:U-occurrence"
+  ],
+  "problem": "The only declared template derives response existence and no declared operator creates a donation head. The target is stated in speech but no explicit causal reason for choosing one dollar or completed donation is supplied. Correcting ingestion alone would not make this bounded rule set reconstruct the donation target; independent executable counterexample/transfer checks are also unavailable.",
+  "evidence": [
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/seeds/r0001/000-seeds.json#$.templates[0].head",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/operators/r0001/000-operators.json#empty declarations",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json#$.conversation turns 18\u201320",
+    "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/stages/evaluation/r0001/upstream/rule/search.json#$.target_checks[0]"
+  ],
+  "requested_change": "Record target reconstruction and counterexample adequacy unresolved under the current hypothesis/evidence scope. Any future declared hypothesis-language or evidence extension needs a separately grounded fresh cycle. Do not invent the amount-selection cause, transfer occurrence, target premise or prediction capability."
+}

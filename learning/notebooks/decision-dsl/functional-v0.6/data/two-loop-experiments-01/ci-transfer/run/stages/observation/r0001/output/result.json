@@ -1,0 +1,85 @@
+{
+  "stage": "observation",
+  "status": "complete",
+  "summary": "Both fresh authored contexts and supplied policy accounted for: four explicit job/run assertions and two separate named-dependency queries. Missing G result and job execution remain unknown.",
+  "payload": {
+    "semantic_store": "semantic-store.json",
+    "snapshots": {
+      "vocabulary": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/inputs/vocabulary.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/vocabulary/r0001/000-vocabulary.json",
+          "sha256": "98db037f9f7fd5c6c6d136df3e838521b81b40343f1f44c2b56fa5130268cdd6"
+        }
+      ],
+      "source": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/inputs/source.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+          "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321"
+        }
+      ],
+      "scenario": [
+        {
+          "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/inputs/scenario.json",
+          "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/scenario/r0001/000-scenario.json",
+          "sha256": "714e6c695c1b14ea19004f6ae86c971823dd430ef164911ee2cdd24472ce7a58"
+        }
+      ]
+    },
+    "gaps": [
+      {
+        "id": "ci-transfer-unknown:G-result",
+        "case_id": "ci-transfer-unknown",
+        "evidence_ids": [
+          "ci-transfer-unknown:E-context"
+        ],
+        "problem": "No lint success in run G is supplied. Lint success in run F is retained as F; absence of G result is unknown, not observed failure."
+      },
+      {
+        "id": "ci-transfer:G-execution-scope",
+        "evidence_ids": [
+          "ci-transfer:E-policy",
+          "ci-transfer:E-summary",
+          "ci-transfer-positive:E-context",
+          "ci-transfer-unknown:E-context"
+        ],
+        "problem": "No dependent-job execution or workflow log is supplied. Dependency queries do not imply job_started. No override is specified in the positive context; unknown-context override status is not supplied. Policy exceptions are retained in claim records, not computed in this vocabulary."
+      }
+    ],
+    "vocabulary_proposals": [],
+    "revision_log": [
+      {
+        "kind": "fresh-initial-pass",
+        "case_ids": [
+          "ci-transfer-positive",
+          "ci-transfer-unknown"
+        ],
+        "source_sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321"
+      }
+    ],
+    "execution": {
+      "method": "Direct agent extraction from current pinned policy/context words; mechanical schema/evidence checks only. No concepts, rule bodies, prior values or expected results accessed."
+    }
+  },
+  "feedback": [
+    {
+      "id": "ci-transfer:F-evidence-boundary",
+      "from_stage": "observation",
+      "to_stage": "manager",
+      "kind": "source-and-vocabulary-boundary",
+      "basis": "proposal",
+      "affected_ids": [
+        "ci-transfer-positive",
+        "ci-transfer-unknown"
+      ],
+      "problem": "Run G prerequisite result and dependent-job execution are not supplied; override scope is only described in policy prose.",
+      "evidence": [
+        "ci-transfer-unknown:E-context",
+        "ci-transfer:E-policy",
+        "ci-transfer:E-summary"
+      ],
+      "requested_change": "Preserve unknown run G result and scope evaluation to per-dependency diagnostic queries. Do not transfer run F success into G or invent observed execution."
+    }
+  ]
+}

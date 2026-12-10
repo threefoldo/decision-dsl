@@ -1,0 +1,7 @@
+{
+  "backend": "typed-conjunctions-1",
+  "operators": [
+    "connected-conjunction"
+  ],
+  "numerical_comparison": false
+}

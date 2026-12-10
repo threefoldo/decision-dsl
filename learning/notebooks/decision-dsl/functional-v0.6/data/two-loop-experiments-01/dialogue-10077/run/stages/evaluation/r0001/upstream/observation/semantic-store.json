@@ -1,0 +1,1908 @@
+{
+  "schema": {
+    "predicates": {
+      "asks_about": {
+        "arguments": [
+          "Person",
+          "Topic"
+        ]
+      },
+      "responds_to": {
+        "arguments": [
+          "Person",
+          "Person",
+          "Topic"
+        ]
+      },
+      "asserted_report": {
+        "arguments": [
+          "Person",
+          "Claim"
+        ]
+      },
+      "expresses_uncertainty": {
+        "arguments": [
+          "Person",
+          "Topic"
+        ]
+      },
+      "states_willingness": {
+        "arguments": [
+          "Person",
+          "Donation"
+        ]
+      },
+      "reports_plan": {
+        "arguments": [
+          "Person",
+          "Donation"
+        ]
+      },
+      "question_has_response": {
+        "arguments": [
+          "Person",
+          "Topic"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0,
+          1
+        ]
+      },
+      "commits_donation": {
+        "arguments": [
+          "Person",
+          "Donation"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0
+        ]
+      }
+    }
+  },
+  "cases": [
+    "10077"
+  ],
+  "observations": [
+    {
+      "id": "10077:O03-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q03:donation-willingness"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E03"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 3,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C03",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "10077:O04-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q04:recipient-charity"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E04"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 4,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "10077:C04",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "10077:O05-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "10077:C05"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E05"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 5,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C05",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "10077:O05-02",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q04:recipient-charity"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E04",
+        "10077:E05"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 5,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C05",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "response_link": {
+        "question_evidence": "10077:E04",
+        "response_evidence": "10077:E05",
+        "answer_satisfaction": "not established"
+      }
+    },
+    {
+      "id": "10077:O06-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "states_willingness",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Donation",
+            "value": "About 25 a month"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E06"
+      ],
+      "value": true,
+      "modality": "probable",
+      "uncertainty": "certain",
+      "utterance_time": 6,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "10077:C06",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "quantity": {
+        "source": "About 25 a month",
+        "approximate": true,
+        "unit": null,
+        "period": "month"
+      }
+    },
+    {
+      "id": "10077:O06-02",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q03:donation-willingness"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E03",
+        "10077:E06"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 6,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "10077:C06",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "response_link": {
+        "question_evidence": "10077:E03",
+        "response_evidence": "10077:E06",
+        "answer_satisfaction": "not established"
+      }
+    },
+    {
+      "id": "10077:O07-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "states_willingness",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Donation",
+            "value": "5 dollar"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E07"
+      ],
+      "value": true,
+      "modality": "conditional",
+      "uncertainty": "certain",
+      "utterance_time": 7,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C07",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "quantity": {
+        "source": "5 dollar",
+        "period": null
+      }
+    },
+    {
+      "id": "10077:O08-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q08:food-or-disabilities"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E08"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 8,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "10077:C08",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "10077:O09-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "expresses_uncertainty",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q08:food-or-disabilities"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E09"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 9,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C09",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "10077:O09-02",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q08:food-or-disabilities"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E08",
+        "10077:E09"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 9,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C09",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "response_link": {
+        "question_evidence": "10077:E08",
+        "response_evidence": "10077:E09",
+        "answer_satisfaction": "not established"
+      }
+    },
+    {
+      "id": "10077:O10-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q10:shriners-commercials"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E10"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 10,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "10077:C10",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "10077:O11-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "10077:C11"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E11"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 11,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C11",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "reported_event_time": "in the past; date unknown"
+    },
+    {
+      "id": "10077:O11-02",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q10:shriners-commercials"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E10",
+        "10077:E11"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 11,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C11",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "response_link": {
+        "question_evidence": "10077:E10",
+        "response_evidence": "10077:E11",
+        "answer_satisfaction": "not established"
+      }
+    },
+    {
+      "id": "10077:O12-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "10077:C12"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E12"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 12,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "10077:C12",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "qualification": {
+        "condition": "donate a certain amount",
+        "threshold": null
+      }
+    },
+    {
+      "id": "10077:O13-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q13:blanket-offer-knowledge"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E13"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 13,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C13",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "10077:O13-02",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "expresses_uncertainty",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q13:blanket-offer-knowledge"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E13"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 13,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C13",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "10077:O14-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "10077:C14"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E14"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 14,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "10077:C14",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "quantity": {
+        "source": "50 dollars a month",
+        "value": 50,
+        "unit": "dollar",
+        "period": "month"
+      },
+      "recipient": "Shriners context; attributed report"
+    },
+    {
+      "id": "10077:O14-02",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q13:blanket-offer-knowledge"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E13",
+        "10077:E14"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 14,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "10077:C14",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "response_link": {
+        "question_evidence": "10077:E13",
+        "response_evidence": "10077:E14",
+        "answer_satisfaction": "not established"
+      }
+    },
+    {
+      "id": "10077:O14-03",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q14:fifty-monthly-willingness"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E14"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 14,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "10077:C14",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "10077:O15-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "states_willingness",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Donation",
+            "value": "50 dollars a month"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E14",
+        "10077:E15"
+      ],
+      "value": true,
+      "modality": "conditional",
+      "uncertainty": "certain",
+      "utterance_time": 15,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C15",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "reason_link": {
+        "relation": "stated-reason-for-own-willingness",
+        "words": "because i know they need it",
+        "evidence_ids": [
+          "10077:E15"
+        ]
+      }
+    },
+    {
+      "id": "10077:O15-02",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "10077:C15"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E15"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 15,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C15",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "10077:O15-03",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q14:fifty-monthly-willingness"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E14",
+        "10077:E15"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 15,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C15",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "response_link": {
+        "question_evidence": "10077:E14",
+        "response_evidence": "10077:E15",
+        "answer_satisfaction": "not established"
+      }
+    },
+    {
+      "id": "10077:O16-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "10077:C16"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E16"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 16,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "10077:C16",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "10077:O17-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "10077:C17"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E17"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 17,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C17",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "links": [
+        {
+          "relation": "acknowledges",
+          "evidence_ids": [
+            "10077:E16",
+            "10077:E17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10077:O18-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q18:joint-charity-contribution"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E18"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 18,
+      "event_time": null,
+      "speaker": "persuadee",
+      "claim_id": "10077:C18",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified"
+    },
+    {
+      "id": "10077:O19-01",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "states_willingness",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Donation",
+            "value": "5"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E19"
+      ],
+      "value": true,
+      "modality": "conditional",
+      "uncertainty": "certain",
+      "utterance_time": 19,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C19",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "quantity": {
+        "source": "5",
+        "unit": null,
+        "period": null
+      }
+    },
+    {
+      "id": "10077:O19-02",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuader"
+          },
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "10077:Q18:joint-charity-contribution"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E18",
+        "10077:E19"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 19,
+      "event_time": null,
+      "speaker": "persuader",
+      "claim_id": "10077:C19",
+      "truth_scope": "Source-supported attributed utterance/report; external content not independently verified",
+      "response_link": {
+        "question_evidence": "10077:E18",
+        "response_evidence": "10077:E19",
+        "answer_satisfaction": "not established"
+      }
+    }
+  ],
+  "evidence_records": [
+    {
+      "id": "10077:E01",
+      "words": "hello",
+      "speaker": "persuader",
+      "utterance_time": 1,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 1",
+      "source_field": "conversation",
+      "span": {
+        "start": 13,
+        "end": 18
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E02",
+      "words": "hello",
+      "speaker": "persuadee",
+      "utterance_time": 2,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 2",
+      "source_field": "conversation",
+      "span": {
+        "start": 32,
+        "end": 37
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E03",
+      "words": "would you donate",
+      "speaker": "persuader",
+      "utterance_time": 3,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 3",
+      "source_field": "conversation",
+      "span": {
+        "start": 51,
+        "end": 67
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E04",
+      "words": "to what charity?",
+      "speaker": "persuadee",
+      "utterance_time": 4,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 4",
+      "source_field": "conversation",
+      "span": {
+        "start": 81,
+        "end": 97
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E05",
+      "words": "im saying for children",
+      "speaker": "persuader",
+      "utterance_time": 5,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 5",
+      "source_field": "conversation",
+      "span": {
+        "start": 111,
+        "end": 133
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E06",
+      "words": "ok, yes I probably would. About 25 a month",
+      "speaker": "persuadee",
+      "utterance_time": 6,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 6",
+      "source_field": "conversation",
+      "span": {
+        "start": 147,
+        "end": 189
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E07",
+      "words": "me too even its 5 dollar",
+      "speaker": "persuader",
+      "utterance_time": 7,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 7",
+      "source_field": "conversation",
+      "span": {
+        "start": 203,
+        "end": 227
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E08",
+      "words": "Do you think it's about children needing food or about disabilities in children?",
+      "speaker": "persuadee",
+      "utterance_time": 8,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 8",
+      "source_field": "conversation",
+      "span": {
+        "start": 241,
+        "end": 321
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E09",
+      "words": "to be honest i dont really know",
+      "speaker": "persuader",
+      "utterance_time": 9,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 9",
+      "source_field": "conversation",
+      "span": {
+        "start": 335,
+        "end": 366
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E10",
+      "words": "Ever see the Shriners Hospital commercials?",
+      "speaker": "persuadee",
+      "utterance_time": 10,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 10",
+      "source_field": "conversation",
+      "span": {
+        "start": 381,
+        "end": 424
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E11",
+      "words": "i use to yes",
+      "speaker": "persuader",
+      "utterance_time": 11,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 11",
+      "source_field": "conversation",
+      "span": {
+        "start": 439,
+        "end": 451
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E12",
+      "words": "Where you get the commemorative bear blanket if you donate a certain amount",
+      "speaker": "persuadee",
+      "utterance_time": 12,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 12",
+      "source_field": "conversation",
+      "span": {
+        "start": 466,
+        "end": 541
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E13",
+      "words": "that i dont know do you know",
+      "speaker": "persuader",
+      "utterance_time": 13,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 13",
+      "source_field": "conversation",
+      "span": {
+        "start": 556,
+        "end": 584
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E14",
+      "words": "Yes, they ask for 50 dollars a month, would you ever give that much?",
+      "speaker": "persuadee",
+      "utterance_time": 14,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 14",
+      "source_field": "conversation",
+      "span": {
+        "start": 599,
+        "end": 667
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E15",
+      "words": "i would because i know they need it",
+      "speaker": "persuader",
+      "utterance_time": 15,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 15",
+      "source_field": "conversation",
+      "span": {
+        "start": 682,
+        "end": 717
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E16",
+      "words": "Yes they do, many children with many different types of disabilities.",
+      "speaker": "persuadee",
+      "utterance_time": 16,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 16",
+      "source_field": "conversation",
+      "span": {
+        "start": 732,
+        "end": 801
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E17",
+      "words": "that right to",
+      "speaker": "persuader",
+      "utterance_time": 17,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 17",
+      "source_field": "conversation",
+      "span": {
+        "start": 816,
+        "end": 829
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E18",
+      "words": "So, we're in agreement, we would both contribute to this charity?",
+      "speaker": "persuadee",
+      "utterance_time": 18,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 18",
+      "source_field": "conversation",
+      "span": {
+        "start": 844,
+        "end": 909
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E19",
+      "words": "i would do 5",
+      "speaker": "persuader",
+      "utterance_time": 19,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 19",
+      "source_field": "conversation",
+      "span": {
+        "start": 924,
+        "end": 936
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    },
+    {
+      "id": "10077:E20",
+      "words": "I will donate 25",
+      "speaker": "persuadee",
+      "utterance_time": 20,
+      "event_time": null,
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+      "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "source_version": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+      "locator": "conversation turn 20",
+      "source_field": "conversation",
+      "span": {
+        "start": 951,
+        "end": 967
+      },
+      "evidence_class": "natural dialogue, previously used development data"
+    }
+  ],
+  "targets": [
+    {
+      "id": "10077:T20",
+      "case_id": "10077",
+      "atom": {
+        "predicate": "commits_donation",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "persuadee"
+          },
+          {
+            "type": "Donation",
+            "value": "25"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "10077:E20"
+      ],
+      "claim_id": "10077:C20",
+      "kind": "source-stated-choice",
+      "role": "target-only",
+      "utterance_time": 20,
+      "qualifications": {
+        "currency": null,
+        "schedule": null,
+        "recipient": "unresolved after Shriners discussion",
+        "execution": "not observed"
+      }
+    }
+  ],
+  "claim_records": [
+    {
+      "id": "10077:C01",
+      "case_id": "10077",
+      "content": "Greeting only.",
+      "source_words": "hello",
+      "speaker": "persuader",
+      "utterance_time": 1,
+      "evidence_ids": [
+        "10077:E01"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C02",
+      "case_id": "10077",
+      "content": "Greeting only.",
+      "source_words": "hello",
+      "speaker": "persuadee",
+      "utterance_time": 2,
+      "evidence_ids": [
+        "10077:E02"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C03",
+      "case_id": "10077",
+      "content": "Request for willingness to donate; recipient and amount unspecified.",
+      "source_words": "would you donate",
+      "speaker": "persuader",
+      "utterance_time": 3,
+      "evidence_ids": [
+        "10077:E03"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C04",
+      "case_id": "10077",
+      "content": "Question about which charity receives the donation.",
+      "source_words": "to what charity?",
+      "speaker": "persuadee",
+      "utterance_time": 4,
+      "evidence_ids": [
+        "10077:E04"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C05",
+      "case_id": "10077",
+      "content": "Donation is said to be for children; no organization is named.",
+      "source_words": "im saying for children",
+      "speaker": "persuader",
+      "utterance_time": 5,
+      "evidence_ids": [
+        "10077:E05"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C06",
+      "case_id": "10077",
+      "content": "Probable willingness to donate about 25 a month; approximate amount, currency unstated, no execution.",
+      "source_words": "ok, yes I probably would. About 25 a month",
+      "speaker": "persuadee",
+      "utterance_time": 6,
+      "evidence_ids": [
+        "10077:E06"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C07",
+      "case_id": "10077",
+      "content": "Persuader also expresses willingness even at 5 dollar; hypothetical, no payment schedule specified.",
+      "source_words": "me too even its 5 dollar",
+      "speaker": "persuader",
+      "utterance_time": 7,
+      "evidence_ids": [
+        "10077:E07"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C08",
+      "case_id": "10077",
+      "content": "Question contrasts food needs and disability-related needs; neither alternative is asserted as established.",
+      "source_words": "Do you think it's about children needing food or about disabilities in children?",
+      "speaker": "persuadee",
+      "utterance_time": 8,
+      "evidence_ids": [
+        "10077:E08"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C09",
+      "case_id": "10077",
+      "content": "Persuader explicitly does not know which kind of child need is involved.",
+      "source_words": "to be honest i dont really know",
+      "speaker": "persuader",
+      "utterance_time": 9,
+      "evidence_ids": [
+        "10077:E09"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C10",
+      "case_id": "10077",
+      "content": "Question about Shriners Hospital commercials.",
+      "source_words": "Ever see the Shriners Hospital commercials?",
+      "speaker": "persuadee",
+      "utterance_time": 10,
+      "evidence_ids": [
+        "10077:E10"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C11",
+      "case_id": "10077",
+      "content": "Persuader reports seeing those commercials in the past; date unknown.",
+      "source_words": "i use to yes",
+      "speaker": "persuader",
+      "utterance_time": 11,
+      "evidence_ids": [
+        "10077:E11"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C12",
+      "case_id": "10077",
+      "content": "Persuadee describes a commemorative bear blanket if a certain amount is donated; threshold unspecified.",
+      "source_words": "Where you get the commemorative bear blanket if you donate a certain amount",
+      "speaker": "persuadee",
+      "utterance_time": 12,
+      "evidence_ids": [
+        "10077:E12"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C13",
+      "case_id": "10077",
+      "content": "Persuader does not know that offer and asks whether persuadee knows.",
+      "source_words": "that i dont know do you know",
+      "speaker": "persuader",
+      "utterance_time": 13,
+      "evidence_ids": [
+        "10077:E13"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C14",
+      "case_id": "10077",
+      "content": "Persuadee reports a request for 50 dollars a month in Shriners context, then asks whether persuader would ever give that much.",
+      "source_words": "Yes, they ask for 50 dollars a month, would you ever give that much?",
+      "speaker": "persuadee",
+      "utterance_time": 14,
+      "evidence_ids": [
+        "10077:E14"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C15",
+      "case_id": "10077",
+      "content": "Persuader conditionally would give that amount because they say they know the children need it. The stated reason belongs to persuader hypothetical willingness.",
+      "source_words": "i would because i know they need it",
+      "speaker": "persuader",
+      "utterance_time": 15,
+      "evidence_ids": [
+        "10077:E15"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C16",
+      "case_id": "10077",
+      "content": "Persuadee agrees children need help and describes many children with different disabilities; attributed claims, not independently verified.",
+      "source_words": "Yes they do, many children with many different types of disabilities.",
+      "speaker": "persuadee",
+      "utterance_time": 16,
+      "evidence_ids": [
+        "10077:E16"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C17",
+      "case_id": "10077",
+      "content": "Persuader acknowledges the preceding description as right.",
+      "source_words": "that right to",
+      "speaker": "persuader",
+      "utterance_time": 17,
+      "evidence_ids": [
+        "10077:E17"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C18",
+      "case_id": "10077",
+      "content": "Question asks whether both agree they would contribute to \"this charity\". Recipient demonstrative remains unresolved after Shriners discussion.",
+      "source_words": "So, we're in agreement, we would both contribute to this charity?",
+      "speaker": "persuadee",
+      "utterance_time": 18,
+      "evidence_ids": [
+        "10077:E18"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C19",
+      "case_id": "10077",
+      "content": "Persuader conditionally would do 5; currency/schedule unspecified, not an executed donation.",
+      "source_words": "i would do 5",
+      "speaker": "persuader",
+      "utterance_time": 19,
+      "evidence_ids": [
+        "10077:E19"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "source-grounded account"
+    },
+    {
+      "id": "10077:C20",
+      "case_id": "10077",
+      "content": "Persuadee final declaration is \"I will donate 25\". Amount is 25; currency, schedule and recipient are not explicitly fixed at this turn. No giving execution is observed.",
+      "source_words": "I will donate 25",
+      "speaker": "persuadee",
+      "utterance_time": 20,
+      "evidence_ids": [
+        "10077:E20"
+      ],
+      "external_truth": "not independently verified",
+      "record_role": "target-only"
+    }
+  ],
+  "coverage": [
+    {
+      "evidence_id": "10077:E01",
+      "turn": 1,
+      "disposition": "set-aside",
+      "observation_ids": [],
+      "claim_ids": [
+        "10077:C01"
+      ],
+      "target_ids": [],
+      "reason": "Greeting/social opening; retained source evidence but not a decision premise."
+    },
+    {
+      "evidence_id": "10077:E02",
+      "turn": 2,
+      "disposition": "set-aside",
+      "observation_ids": [],
+      "claim_ids": [
+        "10077:C02"
+      ],
+      "target_ids": [],
+      "reason": "Greeting/social opening; retained source evidence but not a decision premise."
+    },
+    {
+      "evidence_id": "10077:E03",
+      "turn": 3,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O03-01"
+      ],
+      "claim_ids": [
+        "10077:C03"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E04",
+      "turn": 4,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O04-01"
+      ],
+      "claim_ids": [
+        "10077:C04"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E05",
+      "turn": 5,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O05-01",
+        "10077:O05-02"
+      ],
+      "claim_ids": [
+        "10077:C05"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E06",
+      "turn": 6,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O06-01",
+        "10077:O06-02"
+      ],
+      "claim_ids": [
+        "10077:C06"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E07",
+      "turn": 7,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O07-01"
+      ],
+      "claim_ids": [
+        "10077:C07"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E08",
+      "turn": 8,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O08-01"
+      ],
+      "claim_ids": [
+        "10077:C08"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E09",
+      "turn": 9,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O09-01",
+        "10077:O09-02"
+      ],
+      "claim_ids": [
+        "10077:C09"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E10",
+      "turn": 10,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O10-01"
+      ],
+      "claim_ids": [
+        "10077:C10"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E11",
+      "turn": 11,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O11-01",
+        "10077:O11-02"
+      ],
+      "claim_ids": [
+        "10077:C11"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E12",
+      "turn": 12,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O12-01"
+      ],
+      "claim_ids": [
+        "10077:C12"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E13",
+      "turn": 13,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O13-01",
+        "10077:O13-02"
+      ],
+      "claim_ids": [
+        "10077:C13"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E14",
+      "turn": 14,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O14-01",
+        "10077:O14-02",
+        "10077:O14-03"
+      ],
+      "claim_ids": [
+        "10077:C14"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E15",
+      "turn": 15,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O15-01",
+        "10077:O15-02",
+        "10077:O15-03"
+      ],
+      "claim_ids": [
+        "10077:C15"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E16",
+      "turn": 16,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O16-01"
+      ],
+      "claim_ids": [
+        "10077:C16"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E17",
+      "turn": 17,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O17-01"
+      ],
+      "claim_ids": [
+        "10077:C17"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E18",
+      "turn": 18,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O18-01"
+      ],
+      "claim_ids": [
+        "10077:C18"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E19",
+      "turn": 19,
+      "disposition": "represented",
+      "observation_ids": [
+        "10077:O19-01",
+        "10077:O19-02"
+      ],
+      "claim_ids": [
+        "10077:C19"
+      ],
+      "target_ids": [],
+      "reason": null
+    },
+    {
+      "evidence_id": "10077:E20",
+      "turn": 20,
+      "disposition": "target-only",
+      "observation_ids": [],
+      "claim_ids": [
+        "10077:C20"
+      ],
+      "target_ids": [
+        "10077:T20"
+      ],
+      "reason": null
+    }
+  ],
+  "gaps": [
+    {
+      "id": "10077:G-recipient",
+      "evidence_ids": [
+        "10077:E04",
+        "10077:E05",
+        "10077:E10",
+        "10077:E18",
+        "10077:E20"
+      ],
+      "problem": "Initial response names only children; later \"this charity\" follows Shriners discussion. No uniquely resolved organization is supplied."
+    },
+    {
+      "id": "10077:G-amount",
+      "evidence_ids": [
+        "10077:E06",
+        "10077:E14",
+        "10077:E19",
+        "10077:E20"
+      ],
+      "problem": "Approximate monthly 25, hypothetical 50 dollars/month, peer 5 and final 25 have distinct amount/scope. Final currency and schedule are not supplied; do not numerically collapse labels."
+    },
+    {
+      "id": "10077:G-reason",
+      "evidence_ids": [
+        "10077:E15",
+        "10077:E16",
+        "10077:E20"
+      ],
+      "problem": "Persuader explains their hypothetical willingness. No explicit persuadee reason chain for final amount is supplied."
+    }
+  ],
+  "vocabulary_proposals": [
+    {
+      "id": "10077:VP-donation-scope",
+      "name": "qualified-donation-expression",
+      "arity": 3,
+      "kind": "statement",
+      "argument_types": [
+        "Person",
+        "Donation",
+        "Commitment"
+      ],
+      "meaning": "An attributed donation expression linked to one utterance/commitment, retaining recipient, amount units, schedule and modality as separate qualifications.",
+      "evidence_ids": [
+        "10077:E06",
+        "10077:E18",
+        "10077:E19",
+        "10077:E20"
+      ],
+      "overlap_with_existing": [
+        "states_willingness",
+        "reports_plan",
+        "commits_donation"
+      ],
+      "status": "provisional",
+      "reason": "Fixed Donation labels retain source text, but the vocabulary lacks structured recipient/schedule/commitment links."
+    }
+  ],
+  "interpretation_contract": {
+    "asserted_report": "Source report occurrence is supported; external truth is not independently verified.",
+    "conditional_actions": "Hypothetical/probable willingness and plans remain qualified, never certain commitments.",
+    "targets": "Final declaration and its claim record stay separate from all executable observations.",
+    "utterance_time": "Actual numbered turns; reported relative event dates stay separately qualified."
+  }
+}

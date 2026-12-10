@@ -1,0 +1,198 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "Four grounded response instances pass narrow explanation checks; the final $1 collective proposal is unreconstructed and reconstruction fails.",
+  "payload": {
+    "gate": {
+      "phase": "explanation",
+      "reviewer": "loop_validation: independent case-specific evaluator, prior implementation harness author; not external-human validation",
+      "checks": {
+        "intermediate_grounding": {
+          "status": "pass",
+          "reason": "Four active conclusions establish linked response occurrences only. Unknown income and foundation-transfer doubt remain unresolved. Every input and proof evidence set was audited against the source and frozen representation.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+              "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+              "locator": "conversation turns 6-10, 12-13 and 16-17"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "e18b5eaceb34efb3d6f5cb1c3abf871c4246b6da96964815966f3b383542069d",
+              "locator": "response_link records and attributed utterance truth_scope"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "597f0bb51a43d717a4316f92151548d3a0b902194f05e5415b4a8453755b7e98",
+              "locator": "cases[0].proofs: all 290 proofs including four rule instances"
+            }
+          ]
+        },
+        "executable_validity": {
+          "status": "pass",
+          "reason": "Independent direct audit verified typed facts, each grounded head/body, unordered dependency set, source facts, evidence union and conclusion references. The recorded search exhausted one variant without error; this review did not rerun the executor.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "a3715ed9d413454f4e90bdc5e1046675a9fb807982431a0e66a1e1bc21d7222e",
+              "locator": "r_9d3f4c9fd4026a3508e6cd9a definition"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "597f0bb51a43d717a4316f92151548d3a0b902194f05e5415b4a8453755b7e98",
+              "locator": "status, errors, search, cases[0]: 290 facts/proofs and 3456 steps"
+            }
+          ]
+        },
+        "applicability": {
+          "status": "pass",
+          "reason": "Same asker/topic links to a named responder in four supported instances. The rule declares response-only scope, not knowledge, agreement, donation or fulfillment. Exact Boolean conjunctions remain scoped compositions.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+              "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+              "locator": "conversation turns 6-10, 12-13 and 16-17"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "a3715ed9d413454f4e90bdc5e1046675a9fb807982431a0e66a1e1bc21d7222e",
+              "locator": "linked-response parameters, premises, head and meaning"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "597f0bb51a43d717a4316f92151548d3a0b902194f05e5415b4a8453755b7e98",
+              "locator": "four question_has_response facts; no commits_donation fact"
+            }
+          ]
+        },
+        "reconstruction": {
+          "status": "fail",
+          "reason": "The source-stated final $1 collective proposal is not derived by the response rule. No explicit foundation-doubt resolution or selection rationale is supplied. Conditional willingness, peer plan, collective proposal and payment remain distinct.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+              "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+              "locator": "conversation turns 16-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "e18b5eaceb34efb3d6f5cb1c3abf871c4246b6da96964815966f3b383542069d",
+              "locator": "18083:T20 qualifications and gaps G-reason, G-execution"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "597f0bb51a43d717a4316f92151548d3a0b902194f05e5415b4a8453755b7e98",
+              "locator": "target_checks[0]: unknown, no matching or rival fact"
+            }
+          ]
+        },
+        "counterexamples": {
+          "status": "pass",
+          "reason": "Persuadee own scripts do not answer the question about persuader scripts. A response can leave income unknown; a peer wish cannot establish foundation transfer. Conditional willingness and hypothetical peer plan are excluded from positive-certain inference. The collective target creates no commitment or payment proof.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/inputs/source/r0001/000-source.json",
+              "sha256": "bd44f1cb059ad7c6a9d550ec38c668cc66cb3a499c447d9559759c801cf3baf8",
+              "locator": "conversation turns 8-10 and 16-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "e18b5eaceb34efb3d6f5cb1c3abf871c4246b6da96964815966f3b383542069d",
+              "locator": "G-script-answer, G-reason, G-execution and O18-01/O19-01 modalities"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "597f0bb51a43d717a4316f92151548d3a0b902194f05e5415b4a8453755b7e98",
+              "locator": "excluded_facts and four response facts; no Q08 response or donation fact"
+            }
+          ]
+        }
+      }
+    },
+    "audit": "audit.json",
+    "review_records": [
+      {
+        "case_id": "18083",
+        "candidate_ids": [
+          "r_9d3f4c9fd4026a3508e6cd9a"
+        ],
+        "disposition": "retain response-only hypothesis; final-choice explanation unresolved",
+        "theory_admission": "omitted: additional usefulness and reuse as a decision explanation are not separately evidenced"
+      }
+    ],
+    "metrics": {
+      "unique_decisions": 1,
+      "canonical_rule_instances": 4,
+      "proof_paths": 290,
+      "active_candidates": 1,
+      "reconstructed_source_choices": 0,
+      "source_choice_targets": 1,
+      "unresolved_cases": [
+        "18083"
+      ],
+      "rival_choice_conclusions": 0,
+      "unaffected_cases": [],
+      "lost_explanations": []
+    },
+    "split_access": {
+      "propose": [
+        "18083"
+      ],
+      "validate": [],
+      "test": [],
+      "denominators": {
+        "propose": 1,
+        "validate": 0,
+        "test": 0
+      },
+      "protected_check_access": false
+    },
+    "commands_and_results": [
+      {
+        "command": "Python standard-library audit of assigned request, permitted snapshots and pinned contracts",
+        "result": "All hashes and 20 source spans checked; all bounded composed evaluations recomputed; 290 facts/proofs and four rule instances audited. See audit.json."
+      }
+    ],
+    "unavailable_checks": [
+      "Independent prediction: no explicitly target-masked inputs.",
+      "Held-out validation/test; external payment, recipient and national-currency verification.",
+      "Source-supported causal explanation of final $1 selection."
+    ],
+    "candidate_dispositions": [
+      {
+        "id": "r_9d3f4c9fd4026a3508e6cd9a",
+        "status": "narrowly valid response hypothesis; no final-choice reconstruction or theory admission"
+      }
+    ],
+    "limitations": [
+      "One previously used natural development dialogue; no held-out generality or hidden human reasoning claim.",
+      "Reviewer independent of current extraction/construction but authored prior harness tests; not external-human validation.",
+      "Direct mechanical proof audit without separately rerunning frozen executor.",
+      "Concept enumeration covers 300/351 ground sets; no exhaustive abstraction claim.",
+      "Collective proposal remains distinct from peer acceptance, commitment occurrence and payment."
+    ]
+  },
+  "feedback": [
+    {
+      "id": "18083:F-explanation-unresolved-choice",
+      "from_stage": "evaluation",
+      "to_stage": "manager",
+      "kind": "source-absent-reasoning",
+      "affected_ids": [
+        "18083",
+        "18083:T20"
+      ],
+      "problem": "The response-only executable hypothesis does not reconstruct the final $1 collective proposal. Source supplies neither foundation-doubt resolution nor an explicit sufficient selection rationale.",
+      "evidence": [
+        "18083:E16",
+        "18083:E17",
+        "18083:E18",
+        "18083:E20",
+        "18083:G-reason",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-18083/run/stages/evaluation/r0001/upstream/rule/search.json#target_checks[0]"
+      ],
+      "requested_change": "Preserve the bounded reconstruction as unresolved and retain the collective proposal with peer acceptance/payment unknown. Do not promote the final target, conditional willingness or peer wishes into sufficient choice premises. Expanded hypotheses require independently source-supported reasoning and fresh bounded review.",
+      "basis": "proposal"
+    }
+  ]
+}

@@ -1,0 +1,3112 @@
+{
+  "format": "typed-semantic-store-1",
+  "cases": [
+    "3771"
+  ],
+  "schema": {
+    "predicates": {
+      "asks_about": {
+        "arguments": [
+          "Person",
+          "Topic"
+        ]
+      },
+      "responds_to": {
+        "arguments": [
+          "Person",
+          "Person",
+          "Topic"
+        ]
+      },
+      "asserted_report": {
+        "arguments": [
+          "Person",
+          "Claim"
+        ]
+      },
+      "expresses_uncertainty": {
+        "arguments": [
+          "Person",
+          "Topic"
+        ]
+      },
+      "states_willingness": {
+        "arguments": [
+          "Person",
+          "Donation"
+        ]
+      },
+      "reports_plan": {
+        "arguments": [
+          "Person",
+          "Donation"
+        ]
+      },
+      "question_has_response": {
+        "arguments": [
+          "Person",
+          "Topic"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0,
+          1
+        ]
+      },
+      "commits_donation": {
+        "arguments": [
+          "Person",
+          "Donation"
+        ],
+        "role": "outcome",
+        "scope_arguments": [
+          0
+        ]
+      }
+    }
+  },
+  "observations": [
+    {
+      "id": "3771:O02-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:persuader-wellbeing"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E02-03"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 2,
+      "event_time": 2,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_words": "how are you",
+      "question_status": "asked; answer adequacy separately unknown"
+    },
+    {
+      "id": "3771:O03-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C03-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E03-02"
+      ],
+      "kind": "state",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 3,
+      "event_time": null,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C03-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O03-02",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:persuader-wellbeing"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E03-02"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 3,
+      "event_time": 3,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_observation_id": "3771:O02-01",
+      "response_quality": "reports own wellbeing",
+      "link_basis": "direct adjacent reply addressing the recorded question; does not assert satisfaction"
+    },
+    {
+      "id": "3771:O03-03",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:persuadee-wellbeing"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E03-03"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 3,
+      "event_time": 3,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_words": "What about you?",
+      "question_status": "asked; answer adequacy separately unknown"
+    },
+    {
+      "id": "3771:O04-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C04-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E04-02"
+      ],
+      "kind": "state",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 4,
+      "event_time": null,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C04-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O04-02",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:persuadee-wellbeing"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E04-02"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 4,
+      "event_time": 4,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_observation_id": "3771:O03-03",
+      "response_quality": "reports wellbeing with qualification",
+      "link_basis": "direct adjacent reply addressing the recorded question; does not assert satisfaction"
+    },
+    {
+      "id": "3771:O05-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:ivy-cause"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E05-03"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 5,
+      "event_time": 5,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_words": "How did that happen?",
+      "question_status": "asked; answer adequacy separately unknown"
+    },
+    {
+      "id": "3771:O06-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C06-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E06-01"
+      ],
+      "kind": "event",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 6,
+      "event_time": null,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C06-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O06-02",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:ivy-cause"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E06-01"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 6,
+      "event_time": 6,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_observation_id": "3771:O05-01",
+      "response_quality": "supplies attributed prior-event explanation",
+      "link_basis": "direct adjacent reply addressing the recorded question; does not assert satisfaction"
+    },
+    {
+      "id": "3771:O07-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C07-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E07-03"
+      ],
+      "kind": "habit",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 7,
+      "event_time": null,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C07-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O08-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C08-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E08-01"
+      ],
+      "kind": "habit",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 8,
+      "event_time": null,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C08-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O09-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:persuadee-origin"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E09-01"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 9,
+      "event_time": 9,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_words": "So where are you from?",
+      "question_status": "asked; answer adequacy separately unknown"
+    },
+    {
+      "id": "3771:O10-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C10-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E10-02"
+      ],
+      "kind": "statement",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 10,
+      "event_time": null,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C10-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O10-02",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:persuadee-origin"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E10-02"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 10,
+      "event_time": 10,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_observation_id": "3771:O09-01",
+      "response_quality": "gives self-reported broad region",
+      "link_basis": "direct adjacent reply addressing the recorded question; does not assert satisfaction"
+    },
+    {
+      "id": "3771:O10-03",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:persuader-origin"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E10-03"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 10,
+      "event_time": 10,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_words": "You?",
+      "question_status": "asked; answer adequacy separately unknown"
+    },
+    {
+      "id": "3771:O11-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C11-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E11-02"
+      ],
+      "kind": "statement",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 11,
+      "event_time": null,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C11-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O11-02",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:persuader-origin"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E11-02"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 11,
+      "event_time": 11,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_observation_id": "3771:O10-03",
+      "response_quality": "gives self-reported region and specific place",
+      "link_basis": "direct adjacent reply addressing the recorded question; does not assert satisfaction"
+    },
+    {
+      "id": "3771:O11-03",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:midwest-character"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E11-03"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 11,
+      "event_time": 11,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_words": "What is the Midwest like?",
+      "question_status": "asked; answer adequacy separately unknown"
+    },
+    {
+      "id": "3771:O12-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C12-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E12-02"
+      ],
+      "kind": "belief",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 12,
+      "event_time": null,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C12-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O12-02",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:midwest-character"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E12-02"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 12,
+      "event_time": 12,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_observation_id": "3771:O11-03",
+      "response_quality": "gives attributed regional assessment with approximation",
+      "link_basis": "direct adjacent reply addressing the recorded question; does not assert satisfaction"
+    },
+    {
+      "id": "3771:O12-03",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:south-character"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E12-03"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 12,
+      "event_time": 12,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_words": "What about the south?",
+      "question_status": "asked; answer adequacy separately unknown"
+    },
+    {
+      "id": "3771:O13-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C13-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E13-02"
+      ],
+      "kind": "belief",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 13,
+      "event_time": null,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C13-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O13-02",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C13-02"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E13-03"
+      ],
+      "kind": "preference",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 13,
+      "event_time": null,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C13-02",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O13-03",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:south-character"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E13-01"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 13,
+      "event_time": 13,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_observation_id": "3771:O12-03",
+      "response_quality": "gives attributed local climate and preference assessment",
+      "link_basis": "direct adjacent reply addressing the recorded question; does not assert satisfaction"
+    },
+    {
+      "id": "3771:O14-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C14-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E14-03"
+      ],
+      "kind": "preference",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 14,
+      "event_time": null,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C14-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O15-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C15-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E15-02"
+      ],
+      "kind": "state",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 15,
+      "event_time": null,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C15-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O15-02",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:charity-familiarity"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E15-03"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 15,
+      "event_time": 15,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_words": "Have you heard of a charity called Save the Children?",
+      "question_status": "asked; answer adequacy separately unknown"
+    },
+    {
+      "id": "3771:O16-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C16-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E16-01"
+      ],
+      "kind": "belief",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 16,
+      "event_time": null,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C16-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O16-02",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:charity-familiarity"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E16-01"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 16,
+      "event_time": 16,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_observation_id": "3771:O15-02",
+      "response_quality": "asserts familiarity only; does not establish prior donation or knowledge of operations",
+      "link_basis": "direct adjacent reply addressing the recorded question; does not assert satisfaction"
+    },
+    {
+      "id": "3771:O17-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:donation-invitation"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E17-01"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 17,
+      "event_time": 17,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_words": "I was wondering if you would like to donate some of your payment(between $0 and $2) to them?",
+      "question_status": "asked; answer adequacy separately unknown"
+    },
+    {
+      "id": "3771:O18-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "states_willingness",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Donation",
+            "value": "3771:donation:some-payment-unspecified"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E18-02"
+      ],
+      "kind": "preference",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 18,
+      "event_time": 18,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "scope": "willingness to invited donation; amount unspecified and no commitment or occurrence established",
+      "invitation_observation_id": "3771:O17-01"
+    },
+    {
+      "id": "3771:O18-02",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:donation-invitation"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E18-02"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 18,
+      "event_time": 18,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_observation_id": "3771:O17-01",
+      "response_quality": "affirmative willingness; leaves amount unspecified",
+      "link_basis": "direct adjacent reply addressing the recorded question; does not assert satisfaction"
+    },
+    {
+      "id": "3771:O18-03",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asks_about",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:donation-allocation"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E18-03"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 18,
+      "event_time": 18,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_words": "Do you know what part of the charity my donation would go to?",
+      "question_status": "asked; answer adequacy separately unknown"
+    },
+    {
+      "id": "3771:O19-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "expresses_uncertainty",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:donation-allocation"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E19-02"
+      ],
+      "kind": "state",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 19,
+      "event_time": 19,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "uncertain_content": "specific part of the charity receiving donation",
+      "question_observation_id": "3771:O18-03",
+      "embedded_uncertainty": "allocation unknown to speaker"
+    },
+    {
+      "id": "3771:O19-02",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "responds_to",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Topic",
+            "value": "3771:topic:donation-allocation"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E19-01"
+      ],
+      "kind": "action",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 19,
+      "event_time": 19,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "question_observation_id": "3771:O18-03",
+      "response_quality": "addresses question with explicit uncertainty; no charity part supplied",
+      "link_basis": "direct adjacent reply addressing the recorded question; does not assert satisfaction"
+    },
+    {
+      "id": "3771:O19-03",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C19-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E19-03"
+      ],
+      "kind": "statement",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 19,
+      "event_time": null,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C19-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O19-04",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "reports_plan",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuader"
+          },
+          {
+            "type": "Donation",
+            "value": "3771:donation:all-collected-donations"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E19-03"
+      ],
+      "kind": "statement",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 19,
+      "event_time": null,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "plan_actor": "3771:research-team",
+      "proposition_modality": "reported future plan",
+      "plan_is_occurrence": false,
+      "qualification": "reported plan, not a guarantee or observed collection/transfer"
+    },
+    {
+      "id": "3771:O20-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C20-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E20-02"
+      ],
+      "kind": "statement",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 20,
+      "event_time": null,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C20-01",
+      "reported_event_time": null
+    },
+    {
+      "id": "3771:O22-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "asserted_report",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Claim",
+            "value": "3771:C22-01"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E22-01"
+      ],
+      "kind": "statement",
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "utterance_time": 22,
+      "event_time": null,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "certainty_scope": "certainty concerns the transcript-supported utterance, not external truth of any reported proposition",
+      "claim_id": "3771:C22-01",
+      "reported_event_time": null
+    }
+  ],
+  "grounded_observations": [
+    {
+      "id": "3771:G01-01",
+      "case_id": "3771",
+      "turn": 1,
+      "kind": "action",
+      "proposition": "Persuader greets persuadee.",
+      "evidence_ids": [
+        "3771:E01-01"
+      ],
+      "speaker": "3771:persuader",
+      "utterance_time": 1,
+      "event_time": null,
+      "modality": "attributed utterance",
+      "uncertainty": "external truth unverified",
+      "executable": false
+    },
+    {
+      "id": "3771:G02-01",
+      "case_id": "3771",
+      "turn": 2,
+      "kind": "action",
+      "proposition": "Persuadee greets persuader.",
+      "evidence_ids": [
+        "3771:E02-02"
+      ],
+      "speaker": "3771:persuadee",
+      "utterance_time": 2,
+      "event_time": null,
+      "modality": "attributed utterance",
+      "uncertainty": "external truth unverified",
+      "executable": false
+    },
+    {
+      "id": "3771:G04-01",
+      "case_id": "3771",
+      "turn": 4,
+      "kind": "action",
+      "proposition": "Persuadee thanks persuader.",
+      "evidence_ids": [
+        "3771:E04-03"
+      ],
+      "speaker": "3771:persuadee",
+      "utterance_time": 4,
+      "event_time": null,
+      "modality": "attributed utterance",
+      "uncertainty": "external truth unverified",
+      "executable": false
+    },
+    {
+      "id": "3771:G05-01",
+      "case_id": "3771",
+      "turn": 5,
+      "kind": "action",
+      "proposition": "Persuader reacts to report of poison ivy.",
+      "evidence_ids": [
+        "3771:E05-02"
+      ],
+      "speaker": "3771:persuader",
+      "utterance_time": 5,
+      "event_time": null,
+      "modality": "attributed utterance",
+      "uncertainty": "external truth unverified",
+      "executable": false
+    },
+    {
+      "id": "3771:G07-01",
+      "case_id": "3771",
+      "turn": 7,
+      "kind": "action",
+      "proposition": "Persuader reacts to the explanation.",
+      "evidence_ids": [
+        "3771:E07-02"
+      ],
+      "speaker": "3771:persuader",
+      "utterance_time": 7,
+      "event_time": null,
+      "modality": "attributed utterance",
+      "uncertainty": "external truth unverified",
+      "executable": false
+    },
+    {
+      "id": "3771:G14-01",
+      "case_id": "3771",
+      "turn": 14,
+      "kind": "statement",
+      "proposition": "Persuadee positively acknowledges the preceding description.",
+      "evidence_ids": [
+        "3771:E14-02"
+      ],
+      "speaker": "3771:persuadee",
+      "utterance_time": 14,
+      "event_time": null,
+      "modality": "attributed utterance",
+      "uncertainty": "external truth unverified",
+      "executable": false
+    },
+    {
+      "id": "3771:G17-01",
+      "case_id": "3771",
+      "turn": 17,
+      "kind": "statement",
+      "proposition": "Persuader invites donation of some payment between $0 and $2 to Save the Children.",
+      "evidence_ids": [
+        "3771:E17-01"
+      ],
+      "speaker": "3771:persuader",
+      "utterance_time": 17,
+      "event_time": null,
+      "modality": "attributed utterance",
+      "uncertainty": "external truth unverified",
+      "executable": false,
+      "offer_scope": {
+        "amount": {
+          "minimum": 0,
+          "maximum": 2,
+          "source_words": "between $0 and $2",
+          "unit": "$",
+          "national_currency": null
+        },
+        "funding_source": "some of your payment",
+        "recipient": "3771:charity:save-the-children",
+        "conditionality": "question inviting willingness; no donation occurrence"
+      }
+    },
+    {
+      "id": "3771:G21-01",
+      "case_id": "3771",
+      "turn": 21,
+      "kind": "statement",
+      "proposition": "Persuader positively reacts and praises persuadee.",
+      "evidence_ids": [
+        "3771:E21-01"
+      ],
+      "speaker": "3771:persuader",
+      "utterance_time": 21,
+      "event_time": null,
+      "modality": "attributed utterance",
+      "uncertainty": "external truth unverified",
+      "executable": false
+    },
+    {
+      "id": "3771:G23-01",
+      "case_id": "3771",
+      "turn": 23,
+      "kind": "action",
+      "proposition": "Persuader thanks persuadee, offers a night/evening farewell, and positively assesses the conversation.",
+      "evidence_ids": [
+        "3771:E23-01"
+      ],
+      "speaker": "3771:persuader",
+      "utterance_time": 23,
+      "event_time": null,
+      "modality": "attributed utterance",
+      "uncertainty": "external truth unverified",
+      "executable": false
+    }
+  ],
+  "evidence_records": [
+    {
+      "id": "3771:E01-01",
+      "case_id": "3771",
+      "words": "hi",
+      "turn": 1,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 1, characters [13,15)",
+      "char_start": 13,
+      "char_end": 15,
+      "utterance_time": 1,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E02-01",
+      "case_id": "3771",
+      "words": "hello how are you",
+      "turn": 2,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 2, characters [29,46)",
+      "char_start": 29,
+      "char_end": 46,
+      "utterance_time": 2,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E03-01",
+      "case_id": "3771",
+      "words": "I'm great. What about you?",
+      "turn": 3,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 3, characters [60,86)",
+      "char_start": 60,
+      "char_end": 86,
+      "utterance_time": 3,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E04-01",
+      "case_id": "3771",
+      "words": "Doing well other than poison ivy on my arms.  Thank you.",
+      "turn": 4,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 4, characters [100,156)",
+      "char_start": 100,
+      "char_end": 156,
+      "utterance_time": 4,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E05-01",
+      "case_id": "3771",
+      "words": "Oh my. How did that happen?",
+      "turn": 5,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 5, characters [170,197)",
+      "char_start": 170,
+      "char_end": 197,
+      "utterance_time": 5,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E06-01",
+      "case_id": "3771",
+      "words": "Weed wacking some tall grass and not realizing I was getting it all over my arms",
+      "turn": 6,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 6, characters [211,291)",
+      "char_start": 211,
+      "char_end": 291,
+      "utterance_time": 6,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E07-01",
+      "case_id": "3771",
+      "words": "Wow. I don't do yard work, so I have no idea.",
+      "turn": 7,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 7, characters [305,350)",
+      "char_start": 305,
+      "char_end": 350,
+      "utterance_time": 7,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E08-01",
+      "case_id": "3771",
+      "words": "I usually don't either, but lesson learned!",
+      "turn": 8,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 8, characters [364,407)",
+      "char_start": 364,
+      "char_end": 407,
+      "utterance_time": 8,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E09-01",
+      "case_id": "3771",
+      "words": "So where are you from?",
+      "turn": 9,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 9, characters [421,443)",
+      "char_start": 421,
+      "char_end": 443,
+      "utterance_time": 9,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E10-01",
+      "case_id": "3771",
+      "words": "The great midwest! You?",
+      "turn": 10,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 10, characters [458,481)",
+      "char_start": 458,
+      "char_end": 481,
+      "utterance_time": 10,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E11-01",
+      "case_id": "3771",
+      "words": "The South. North Carolina, specifically. What is the Midwest like?",
+      "turn": 11,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 11, characters [496,562)",
+      "char_start": 496,
+      "char_end": 562,
+      "utterance_time": 11,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E12-01",
+      "case_id": "3771",
+      "words": "Its nice. Cold about half the year. Can't complain though. What about the south?",
+      "turn": 12,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 12, characters [577,657)",
+      "char_start": 577,
+      "char_end": 657,
+      "utterance_time": 12,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E13-01",
+      "case_id": "3771",
+      "words": "It's really hot here, pretty much all the time. I like the mix of urban and rural that we have going on so that's good.",
+      "turn": 13,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 13, characters [672,791)",
+      "char_start": 672,
+      "char_end": 791,
+      "utterance_time": 13,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E14-01",
+      "case_id": "3771",
+      "words": "Thats awesome! I enjoy the heat, but too much and I get a little woozy.",
+      "turn": 14,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 14, characters [806,877)",
+      "char_start": 806,
+      "char_end": 877,
+      "utterance_time": 14,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E15-01",
+      "case_id": "3771",
+      "words": "Right. I know that feeling. Have you heard of a charity called Save the Children?",
+      "turn": 15,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 15, characters [892,973)",
+      "char_start": 892,
+      "char_end": 973,
+      "utterance_time": 15,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E16-01",
+      "case_id": "3771",
+      "words": "I sure have!",
+      "turn": 16,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 16, characters [988,1000)",
+      "char_start": 988,
+      "char_end": 1000,
+      "utterance_time": 16,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E17-01",
+      "case_id": "3771",
+      "words": "I was wondering if you would like to donate some of your payment(between $0 and $2) to them?",
+      "turn": 17,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 17, characters [1015,1107)",
+      "char_start": 1015,
+      "char_end": 1107,
+      "utterance_time": 17,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E18-01",
+      "case_id": "3771",
+      "words": "I sure would! Do you know what part of the charity my donation would go to?",
+      "turn": 18,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 18, characters [1122,1197)",
+      "char_start": 1122,
+      "char_end": 1197,
+      "utterance_time": 18,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E19-01",
+      "case_id": "3771",
+      "words": "I'm not sure but the research team will collect all donations and send it to Save the Children.",
+      "turn": 19,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 19, characters [1212,1307)",
+      "char_start": 1212,
+      "char_end": 1307,
+      "utterance_time": 19,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E20-01",
+      "case_id": "3771",
+      "words": "That sounds great! I will donate a dollar!",
+      "turn": 20,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 20, characters [1322,1364)",
+      "char_start": 1322,
+      "char_end": 1364,
+      "utterance_time": 20,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E21-01",
+      "case_id": "3771",
+      "words": "Great. Wow. You're awesome!",
+      "turn": 21,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 21, characters [1379,1406)",
+      "char_start": 1379,
+      "char_end": 1406,
+      "utterance_time": 21,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E22-01",
+      "case_id": "3771",
+      "words": "Well, I couldn't be awesome without my awesome partner!",
+      "turn": 22,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 22, characters [1421,1476)",
+      "char_start": 1421,
+      "char_end": 1476,
+      "utterance_time": 22,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E23-01",
+      "case_id": "3771",
+      "words": "Aww. Thanks, well have a good night/evening. It was great to talk to you.",
+      "turn": 23,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 23, characters [1491,1564)",
+      "char_start": 1491,
+      "char_end": 1564,
+      "utterance_time": 23,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E02-02",
+      "case_id": "3771",
+      "words": "hello",
+      "turn": 2,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 2, characters [29,34)",
+      "char_start": 29,
+      "char_end": 34,
+      "utterance_time": 2,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E02-03",
+      "case_id": "3771",
+      "words": "how are you",
+      "turn": 2,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 2, characters [35,46)",
+      "char_start": 35,
+      "char_end": 46,
+      "utterance_time": 2,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E03-02",
+      "case_id": "3771",
+      "words": "I'm great.",
+      "turn": 3,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 3, characters [60,70)",
+      "char_start": 60,
+      "char_end": 70,
+      "utterance_time": 3,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E03-03",
+      "case_id": "3771",
+      "words": "What about you?",
+      "turn": 3,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 3, characters [71,86)",
+      "char_start": 71,
+      "char_end": 86,
+      "utterance_time": 3,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E04-02",
+      "case_id": "3771",
+      "words": "Doing well other than poison ivy on my arms.",
+      "turn": 4,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 4, characters [100,144)",
+      "char_start": 100,
+      "char_end": 144,
+      "utterance_time": 4,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E04-03",
+      "case_id": "3771",
+      "words": "Thank you.",
+      "turn": 4,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 4, characters [146,156)",
+      "char_start": 146,
+      "char_end": 156,
+      "utterance_time": 4,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E05-02",
+      "case_id": "3771",
+      "words": "Oh my.",
+      "turn": 5,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 5, characters [170,176)",
+      "char_start": 170,
+      "char_end": 176,
+      "utterance_time": 5,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E05-03",
+      "case_id": "3771",
+      "words": "How did that happen?",
+      "turn": 5,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 5, characters [177,197)",
+      "char_start": 177,
+      "char_end": 197,
+      "utterance_time": 5,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E07-02",
+      "case_id": "3771",
+      "words": "Wow.",
+      "turn": 7,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 7, characters [305,309)",
+      "char_start": 305,
+      "char_end": 309,
+      "utterance_time": 7,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E07-03",
+      "case_id": "3771",
+      "words": "I don't do yard work, so I have no idea.",
+      "turn": 7,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 7, characters [310,350)",
+      "char_start": 310,
+      "char_end": 350,
+      "utterance_time": 7,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E10-02",
+      "case_id": "3771",
+      "words": "The great midwest!",
+      "turn": 10,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 10, characters [458,476)",
+      "char_start": 458,
+      "char_end": 476,
+      "utterance_time": 10,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E10-03",
+      "case_id": "3771",
+      "words": "You?",
+      "turn": 10,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 10, characters [477,481)",
+      "char_start": 477,
+      "char_end": 481,
+      "utterance_time": 10,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E11-02",
+      "case_id": "3771",
+      "words": "The South. North Carolina, specifically.",
+      "turn": 11,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 11, characters [496,536)",
+      "char_start": 496,
+      "char_end": 536,
+      "utterance_time": 11,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E11-03",
+      "case_id": "3771",
+      "words": "What is the Midwest like?",
+      "turn": 11,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 11, characters [537,562)",
+      "char_start": 537,
+      "char_end": 562,
+      "utterance_time": 11,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E12-02",
+      "case_id": "3771",
+      "words": "Its nice. Cold about half the year. Can't complain though.",
+      "turn": 12,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 12, characters [577,635)",
+      "char_start": 577,
+      "char_end": 635,
+      "utterance_time": 12,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E12-03",
+      "case_id": "3771",
+      "words": "What about the south?",
+      "turn": 12,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 12, characters [636,657)",
+      "char_start": 636,
+      "char_end": 657,
+      "utterance_time": 12,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E13-02",
+      "case_id": "3771",
+      "words": "It's really hot here, pretty much all the time.",
+      "turn": 13,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 13, characters [672,719)",
+      "char_start": 672,
+      "char_end": 719,
+      "utterance_time": 13,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E13-03",
+      "case_id": "3771",
+      "words": "I like the mix of urban and rural that we have going on so that's good.",
+      "turn": 13,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 13, characters [720,791)",
+      "char_start": 720,
+      "char_end": 791,
+      "utterance_time": 13,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E14-02",
+      "case_id": "3771",
+      "words": "Thats awesome!",
+      "turn": 14,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 14, characters [806,820)",
+      "char_start": 806,
+      "char_end": 820,
+      "utterance_time": 14,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E14-03",
+      "case_id": "3771",
+      "words": "I enjoy the heat, but too much and I get a little woozy.",
+      "turn": 14,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 14, characters [821,877)",
+      "char_start": 821,
+      "char_end": 877,
+      "utterance_time": 14,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E15-02",
+      "case_id": "3771",
+      "words": "Right. I know that feeling.",
+      "turn": 15,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 15, characters [892,919)",
+      "char_start": 892,
+      "char_end": 919,
+      "utterance_time": 15,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E15-03",
+      "case_id": "3771",
+      "words": "Have you heard of a charity called Save the Children?",
+      "turn": 15,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 15, characters [920,973)",
+      "char_start": 920,
+      "char_end": 973,
+      "utterance_time": 15,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E18-02",
+      "case_id": "3771",
+      "words": "I sure would!",
+      "turn": 18,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 18, characters [1122,1135)",
+      "char_start": 1122,
+      "char_end": 1135,
+      "utterance_time": 18,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E18-03",
+      "case_id": "3771",
+      "words": "Do you know what part of the charity my donation would go to?",
+      "turn": 18,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 18, characters [1136,1197)",
+      "char_start": 1136,
+      "char_end": 1197,
+      "utterance_time": 18,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E19-02",
+      "case_id": "3771",
+      "words": "I'm not sure",
+      "turn": 19,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 19, characters [1212,1224)",
+      "char_start": 1212,
+      "char_end": 1224,
+      "utterance_time": 19,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E19-03",
+      "case_id": "3771",
+      "words": "the research team will collect all donations and send it to Save the Children.",
+      "turn": 19,
+      "speaker": "3771:persuader",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 19, characters [1229,1307)",
+      "char_start": 1229,
+      "char_end": 1307,
+      "utterance_time": 19,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E20-02",
+      "case_id": "3771",
+      "words": "That sounds great!",
+      "turn": 20,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 20, characters [1322,1340)",
+      "char_start": 1322,
+      "char_end": 1340,
+      "utterance_time": 20,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    },
+    {
+      "id": "3771:E20-03",
+      "case_id": "3771",
+      "words": "I will donate a dollar!",
+      "turn": 20,
+      "speaker": "3771:persuadee",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_row_sha256": "3dc184b00b56fc860d023b407dec86f05e6ba574fc8026e575c5bc2299faef11",
+      "source_path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run/inputs/source/r0001/000-source.json",
+      "locator": "$.conversation turn 20, characters [1341,1364)",
+      "char_start": 1341,
+      "char_end": 1364,
+      "utterance_time": 20,
+      "event_time": null,
+      "attribution": "source transcript reports this utterance; no independent corroboration"
+    }
+  ],
+  "claim_records": [
+    {
+      "id": "3771:C03-01",
+      "case_id": "3771",
+      "kind": "state",
+      "proposition": "Persuader reports feeling great.",
+      "speaker": "3771:persuader",
+      "utterance_time": 3,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E03-02"
+      ],
+      "source_words": "I'm great.",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14"
+    },
+    {
+      "id": "3771:C04-01",
+      "case_id": "3771",
+      "kind": "state",
+      "proposition": "Persuadee reports doing well except poison ivy on their arms.",
+      "speaker": "3771:persuadee",
+      "utterance_time": 4,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E04-02"
+      ],
+      "source_words": "Doing well other than poison ivy on my arms.",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "body_location": "arms",
+      "health_assertion": "attributed self-report; no diagnosis independently verified"
+    },
+    {
+      "id": "3771:C06-01",
+      "case_id": "3771",
+      "kind": "event",
+      "proposition": "Persuadee attributes the exposure to weed wacking tall grass without realizing it was getting over their arms.",
+      "speaker": "3771:persuadee",
+      "utterance_time": 6,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E06-01"
+      ],
+      "source_words": "Weed wacking some tall grass and not realizing I was getting it all over my arms",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "reported_event_time": null,
+      "temporal_scope": "occurred before the utterance; exact date/time absent",
+      "causal_status": "speaker-attributed explanation only"
+    },
+    {
+      "id": "3771:C07-01",
+      "case_id": "3771",
+      "kind": "habit",
+      "proposition": "Persuader says they do not do yard work and links this to having no idea about the exposure.",
+      "speaker": "3771:persuader",
+      "utterance_time": 7,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E07-03"
+      ],
+      "source_words": "I don't do yard work, so I have no idea.",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "negation_scope": "doing yard work",
+      "causal_status": "speaker-reported reason, not established causal fact"
+    },
+    {
+      "id": "3771:C08-01",
+      "case_id": "3771",
+      "kind": "habit",
+      "proposition": "Persuadee says they usually do not do yard work and describes a lesson learned.",
+      "speaker": "3771:persuadee",
+      "utterance_time": 8,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E08-01"
+      ],
+      "source_words": "I usually don't either, but lesson learned!",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "frequency": "usually",
+      "negation_scope": "doing yard work",
+      "reported_event_time": null,
+      "temporal_scope": "utterance follows turn 7; lesson content unspecified"
+    },
+    {
+      "id": "3771:C10-01",
+      "case_id": "3771",
+      "kind": "statement",
+      "proposition": "Persuadee says they are from the midwest.",
+      "speaker": "3771:persuadee",
+      "utterance_time": 10,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E10-02"
+      ],
+      "source_words": "The great midwest!",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "geographic_scope": "source term midwest; specific location absent"
+    },
+    {
+      "id": "3771:C11-01",
+      "case_id": "3771",
+      "kind": "statement",
+      "proposition": "Persuader says they are from the South, specifically North Carolina.",
+      "speaker": "3771:persuader",
+      "utterance_time": 11,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E11-02"
+      ],
+      "source_words": "The South. North Carolina, specifically.",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14"
+    },
+    {
+      "id": "3771:C12-01",
+      "case_id": "3771",
+      "kind": "belief",
+      "proposition": "Persuadee describes the Midwest as nice, cold about half the year, and says they cannot complain.",
+      "speaker": "3771:persuadee",
+      "utterance_time": 12,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E12-02"
+      ],
+      "source_words": "Its nice. Cold about half the year. Can't complain though.",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "quantity": {
+        "source_words": "about half the year",
+        "value": 0.5,
+        "unit": "year fraction",
+        "approximation": true
+      },
+      "scope": "attributed regional description, not verified climate fact"
+    },
+    {
+      "id": "3771:C13-01",
+      "case_id": "3771",
+      "kind": "belief",
+      "proposition": "Persuader describes their location as really hot pretty much all the time.",
+      "speaker": "3771:persuader",
+      "utterance_time": 13,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E13-02"
+      ],
+      "source_words": "It's really hot here, pretty much all the time.",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "frequency": "pretty much all the time"
+    },
+    {
+      "id": "3771:C13-02",
+      "case_id": "3771",
+      "kind": "preference",
+      "proposition": "Persuader likes the local mix of urban and rural.",
+      "speaker": "3771:persuader",
+      "utterance_time": 13,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E13-03"
+      ],
+      "source_words": "I like the mix of urban and rural that we have going on so that's good.",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14"
+    },
+    {
+      "id": "3771:C14-01",
+      "case_id": "3771",
+      "kind": "preference",
+      "proposition": "Persuadee enjoys heat but reports getting a little woozy when there is too much.",
+      "speaker": "3771:persuadee",
+      "utterance_time": 14,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E14-03"
+      ],
+      "source_words": "I enjoy the heat, but too much and I get a little woozy.",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "conditional_scope": "too much heat",
+      "symptom_degree": "a little",
+      "threshold": "unspecified",
+      "scope": "self-report, not medical inference"
+    },
+    {
+      "id": "3771:C15-01",
+      "case_id": "3771",
+      "kind": "state",
+      "proposition": "Persuader acknowledges familiarity with the described feeling; does not state a current symptom.",
+      "speaker": "3771:persuader",
+      "utterance_time": 15,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E15-02"
+      ],
+      "source_words": "Right. I know that feeling.",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14"
+    },
+    {
+      "id": "3771:C16-01",
+      "case_id": "3771",
+      "kind": "belief",
+      "proposition": "Persuadee reports having heard of Save the Children.",
+      "speaker": "3771:persuadee",
+      "utterance_time": 16,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E16-01"
+      ],
+      "source_words": "I sure have!",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "reference_evidence_ids": [
+        "3771:E15-03"
+      ]
+    },
+    {
+      "id": "3771:C19-01",
+      "case_id": "3771",
+      "kind": "statement",
+      "proposition": "Persuader reports that the research team will collect all donations and send it to Save the Children.",
+      "speaker": "3771:persuader",
+      "utterance_time": 19,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E19-03"
+      ],
+      "source_words": "the research team will collect all donations and send it to Save the Children.",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "proposition_modality": "reported future plan",
+      "narrated_actor": "3771:research-team",
+      "reported_event_time": null,
+      "temporal_scope": "future relative to turn 19; no exact date or actual transfer supplied",
+      "recipient": "3771:charity:save-the-children",
+      "quantification": "all donations",
+      "allocation_part": null
+    },
+    {
+      "id": "3771:C20-01",
+      "case_id": "3771",
+      "kind": "statement",
+      "proposition": "Persuadee positively evaluates the preceding reported arrangement.",
+      "speaker": "3771:persuadee",
+      "utterance_time": 20,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E20-02"
+      ],
+      "source_words": "That sounds great!",
+      "modality": "attributed assertion",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "reference_evidence_ids": [
+        "3771:E19-01"
+      ],
+      "causal_status": "no explicit assertion that this caused the later commitment; no satisfaction inferred"
+    },
+    {
+      "id": "3771:C22-01",
+      "case_id": "3771",
+      "kind": "statement",
+      "proposition": "Persuadee reciprocates praise, referring to their awesome partner.",
+      "speaker": "3771:persuadee",
+      "utterance_time": 22,
+      "event_time": null,
+      "evidence_ids": [
+        "3771:E22-01"
+      ],
+      "source_words": "Well, I couldn't be awesome without my awesome partner!",
+      "modality": "attributed compliment with counterfactual phrasing",
+      "external_truth": "unknown",
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "partner_referent": "context supports conversational partner; specific external relationship not established",
+      "causal_status": "conversational praise, not independently established causal explanation"
+    }
+  ],
+  "targets": [
+    {
+      "id": "3771:T20-01",
+      "case_id": "3771",
+      "atom": {
+        "predicate": "commits_donation",
+        "arguments": [
+          {
+            "type": "Person",
+            "value": "3771:persuadee"
+          },
+          {
+            "type": "Donation",
+            "value": "3771:donation:one-dollar"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "3771:E20-03"
+      ],
+      "kind": "statement",
+      "value": true,
+      "speaker": "3771:persuadee",
+      "modality": "stated future commitment",
+      "uncertainty": "certain utterance; realization unknown",
+      "utterance_time": 20,
+      "event_time": null,
+      "source_version": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+      "source_words": "I will donate a dollar!",
+      "content": "Persuadee commits in speech to donate one dollar.",
+      "reported_event_time": null,
+      "available_at_turn": 20,
+      "comparison_only": true,
+      "premise_allowed": false,
+      "reason_links": []
+    }
+  ],
+  "entities": [
+    {
+      "id": "3771:persuader",
+      "type": "Person",
+      "role": "persuader",
+      "identity": "anonymous transcript role; personal identity and gender unknown"
+    },
+    {
+      "id": "3771:persuadee",
+      "type": "Person",
+      "role": "persuadee",
+      "identity": "anonymous transcript role; personal identity and gender unknown"
+    },
+    {
+      "id": "3771:topic:persuader-wellbeing",
+      "type": "Topic",
+      "meaning": "Persuader current wellbeing"
+    },
+    {
+      "id": "3771:topic:persuadee-wellbeing",
+      "type": "Topic",
+      "meaning": "Persuadee current wellbeing"
+    },
+    {
+      "id": "3771:topic:ivy-cause",
+      "type": "Topic",
+      "meaning": "How persuadee came to have poison ivy on their arms"
+    },
+    {
+      "id": "3771:topic:persuadee-origin",
+      "type": "Topic",
+      "meaning": "Where persuadee is from"
+    },
+    {
+      "id": "3771:topic:persuader-origin",
+      "type": "Topic",
+      "meaning": "Where persuader is from; reciprocal origin question"
+    },
+    {
+      "id": "3771:topic:midwest-character",
+      "type": "Topic",
+      "meaning": "What the Midwest is like"
+    },
+    {
+      "id": "3771:topic:south-character",
+      "type": "Topic",
+      "meaning": "What the South is like"
+    },
+    {
+      "id": "3771:topic:charity-familiarity",
+      "type": "Topic",
+      "meaning": "Whether persuadee has heard of Save the Children"
+    },
+    {
+      "id": "3771:topic:donation-invitation",
+      "type": "Topic",
+      "meaning": "Whether persuadee would like to donate some of their payment to Save the Children"
+    },
+    {
+      "id": "3771:topic:donation-allocation",
+      "type": "Topic",
+      "meaning": "Which part of Save the Children would receive persuadee donation"
+    },
+    {
+      "id": "3771:charity:save-the-children",
+      "type": "Organization",
+      "source_name": "Save the Children",
+      "external_identity_verified": false
+    },
+    {
+      "id": "3771:research-team",
+      "type": "Group",
+      "source_name": "the research team",
+      "identity_details": "unknown"
+    },
+    {
+      "id": "3771:donation:some-payment-unspecified",
+      "type": "Donation",
+      "meaning": "some payment invited in turn 17 and willingness expressed at turn 18; amount unspecified",
+      "source_qualification": {
+        "minimum": 0,
+        "maximum": 2,
+        "unit": "$",
+        "national_currency": null,
+        "source_words": "between $0 and $2"
+      },
+      "recipient": "3771:charity:save-the-children",
+      "occurrence": "unknown"
+    },
+    {
+      "id": "3771:donation:all-collected-donations",
+      "type": "Donation",
+      "meaning": "all donations in persuader reported future collective collection/transfer plan",
+      "amount": null,
+      "unit": null,
+      "national_currency": null,
+      "source_words": "all donations",
+      "planned_actor": "3771:research-team",
+      "recipient": "3771:charity:save-the-children",
+      "occurrence": "unknown"
+    },
+    {
+      "id": "3771:donation:one-dollar",
+      "type": "Donation",
+      "meaning": "the one-dollar future donation stated by persuadee at turn 20",
+      "amount": 1,
+      "unit": "dollar",
+      "national_currency": null,
+      "source_words": "a dollar",
+      "recipient": "3771:charity:save-the-children",
+      "recipient_link_basis": "ongoing donation invitation conversation, turns 17\u201320",
+      "occurrence": "unknown"
+    }
+  ],
+  "coverage": [
+    {
+      "turn": 1,
+      "whole_passage_evidence_id": "3771:E01-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:G01-01"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 2,
+      "whole_passage_evidence_id": "3771:E02-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O02-01",
+        "3771:G02-01"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 3,
+      "whole_passage_evidence_id": "3771:E03-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O03-01",
+        "3771:O03-02",
+        "3771:O03-03"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 4,
+      "whole_passage_evidence_id": "3771:E04-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O04-01",
+        "3771:O04-02",
+        "3771:G04-01"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 5,
+      "whole_passage_evidence_id": "3771:E05-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O05-01",
+        "3771:G05-01"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 6,
+      "whole_passage_evidence_id": "3771:E06-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O06-01",
+        "3771:O06-02"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 7,
+      "whole_passage_evidence_id": "3771:E07-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O07-01",
+        "3771:G07-01"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 8,
+      "whole_passage_evidence_id": "3771:E08-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O08-01"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 9,
+      "whole_passage_evidence_id": "3771:E09-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O09-01"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 10,
+      "whole_passage_evidence_id": "3771:E10-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O10-01",
+        "3771:O10-02",
+        "3771:O10-03"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 11,
+      "whole_passage_evidence_id": "3771:E11-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O11-01",
+        "3771:O11-02",
+        "3771:O11-03"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 12,
+      "whole_passage_evidence_id": "3771:E12-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O12-01",
+        "3771:O12-02",
+        "3771:O12-03"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 13,
+      "whole_passage_evidence_id": "3771:E13-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O13-01",
+        "3771:O13-02",
+        "3771:O13-03"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 14,
+      "whole_passage_evidence_id": "3771:E14-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O14-01",
+        "3771:G14-01"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 15,
+      "whole_passage_evidence_id": "3771:E15-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O15-01",
+        "3771:O15-02"
+      ],
+      "scope": "donation decision context"
+    },
+    {
+      "turn": 16,
+      "whole_passage_evidence_id": "3771:E16-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O16-01",
+        "3771:O16-02"
+      ],
+      "scope": "donation decision context"
+    },
+    {
+      "turn": 17,
+      "whole_passage_evidence_id": "3771:E17-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O17-01",
+        "3771:G17-01"
+      ],
+      "scope": "donation decision context"
+    },
+    {
+      "turn": 18,
+      "whole_passage_evidence_id": "3771:E18-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O18-01",
+        "3771:O18-02",
+        "3771:O18-03"
+      ],
+      "scope": "donation decision context"
+    },
+    {
+      "turn": 19,
+      "whole_passage_evidence_id": "3771:E19-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O19-01",
+        "3771:O19-02",
+        "3771:O19-03",
+        "3771:O19-04"
+      ],
+      "scope": "donation decision context"
+    },
+    {
+      "turn": 20,
+      "whole_passage_evidence_id": "3771:E20-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O20-01",
+        "3771:T20-01"
+      ],
+      "scope": "donation decision context"
+    },
+    {
+      "turn": 21,
+      "whole_passage_evidence_id": "3771:E21-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:G21-01"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 22,
+      "whole_passage_evidence_id": "3771:E22-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:O22-01"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    },
+    {
+      "turn": 23,
+      "whole_passage_evidence_id": "3771:E23-01",
+      "disposition": "retained",
+      "record_ids": [
+        "3771:G23-01"
+      ],
+      "scope": "complete dialogue conversational context; no inferred donation premise from casual content"
+    }
+  ],
+  "gaps": [
+    {
+      "id": "3771:U-allocation",
+      "status": "unknown",
+      "meaning": "Specific charity part receiving donation; question at turn 18 has an uncertain response at turn 19 rather than a specified allocation.",
+      "evidence_ids": [
+        "3771:E18-01",
+        "3771:E19-01"
+      ]
+    },
+    {
+      "id": "3771:U-occurrence",
+      "status": "unknown",
+      "meaning": "Whether persuadee donated or any money was collected/transferred; only willingness, a reported future plan, and future commitment appear.",
+      "evidence_ids": [
+        "3771:E18-01",
+        "3771:E19-01",
+        "3771:E20-01"
+      ]
+    },
+    {
+      "id": "3771:U-currency",
+      "status": "unknown",
+      "meaning": "National currency denoted by $ and dollar is unstated. Geography does not supply this missing denomination.",
+      "evidence_ids": [
+        "3771:E17-01",
+        "3771:E20-03"
+      ]
+    },
+    {
+      "id": "3771:U-timing",
+      "status": "unknown",
+      "meaning": "Wall-clock utterance times, prior yard-work event date, and future collection/transfer/donation times are absent; turn indices preserve utterance order.",
+      "evidence_ids": [
+        "3771:E06-01",
+        "3771:E19-01",
+        "3771:E20-03"
+      ]
+    },
+    {
+      "id": "3771:U-reason",
+      "status": "unknown",
+      "meaning": "No explicit stated causal reason for choosing the one-dollar amount; adjacent positive appraisal is preserved at turn 20 without a causal reason link.",
+      "evidence_ids": [
+        "3771:E20-01"
+      ]
+    },
+    {
+      "id": "3771:U-understanding",
+      "status": "unknown",
+      "meaning": "Whether persuadee regards the allocation question as satisfactorily answered, or knows exact allocation, is not asserted.",
+      "evidence_ids": [
+        "3771:E18-01",
+        "3771:E19-01",
+        "3771:E20-01"
+      ]
+    },
+    {
+      "id": "3771:U-context",
+      "status": "unknown",
+      "meaning": "Payment total, donation execution mechanism, personal identities, past donations, durable charitable preference, and independent truth of all reports are unavailable.",
+      "evidence_ids": [
+        "3771:E17-01",
+        "3771:E20-01"
+      ]
+    }
+  ],
+  "vocabulary_proposals": [
+    {
+      "id": "3771:V1",
+      "status": "provisional",
+      "name": "invites_donation_with_source_amount_range",
+      "arity": 3,
+      "kind": "action",
+      "argument_types": [
+        "Person",
+        "Person",
+        "Donation"
+      ],
+      "meaning": "Speaker invites addressee to donate within the exact source-qualified range carried by the Donation label. Invitation alone establishes neither willingness nor commitment.",
+      "supporting_evidence": [
+        "3771:E17-01"
+      ],
+      "overlap": "asks_about preserves interrogative act; states_willingness concerns addressee response, not invitation. Current source proposition retained as nonexecutable grounded observation."
+    },
+    {
+      "id": "3771:V2",
+      "status": "provisional",
+      "name": "positively_evaluates_report",
+      "arity": 2,
+      "kind": "statement",
+      "argument_types": [
+        "Person",
+        "Claim"
+      ],
+      "meaning": "Speaker expresses a positive evaluation of an identified preceding report, without establishing belief in its truth, answer satisfaction, or a causal reason for a commitment.",
+      "supporting_evidence": [
+        "3771:E20-02",
+        "3771:E19-01"
+      ],
+      "overlap": "asserted_report retains appraisal content with explicit reference evidence; no silently admitted new predicate is necessary for current preservation."
+    }
+  ],
+  "chronology": {
+    "utterance_time_unit": "source turn index",
+    "event_time_policy": "current conversation actions use turn index; external past or future event times are null, with reported temporal scope separately stated",
+    "source_turns": 23
+  },
+  "evidence_type_audit": {
+    "task": "turn 17 invitation, turns 18\u201320 decision dialogue",
+    "behaviour": "questions, direct replies, willingness, commitment target",
+    "verbal": "preserved claims and speech acts",
+    "order": "all 23 numbered turns; no causal upgrade from sequence",
+    "context": "turns 1\u201314 and 21\u201323 retained",
+    "intervention": "source-supported invitation and adjacent uncertain response",
+    "cross-case": "unknown: no other decisions by the same person supplied",
+    "exception": "unknown: no independently supported general regularity and exception supplied"
+  },
+  "attribution_policy": "Certain asserted executable values establish transcript-backed reports or speech acts only. All embedded propositions remain attributed and externally unverified.",
+  "targets_policy": "commits_donation is only a comparison target. No target content appears as an asserted_report, reports_plan, or other observation premise. question_has_response is not extracted as a premise or invented target."
+}

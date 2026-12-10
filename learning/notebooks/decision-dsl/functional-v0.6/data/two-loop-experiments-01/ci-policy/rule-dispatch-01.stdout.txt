@@ -1,0 +1,79 @@
+{
+  "search": "search.json",
+  "registry": "candidate-registry.json",
+  "prior_theory_scopes": [],
+  "search_status": "complete",
+  "target_checks": [
+    {
+      "target_id": "ci-positive:T-dependency-job1",
+      "case_id": "ci-positive",
+      "matched_fact_ids": [
+        "f_f266c2c6a6c87ecbe4408f8e"
+      ],
+      "rival_fact_ids": [],
+      "value": "reconstructed"
+    },
+    {
+      "target_id": "ci-other-run:T-dependency-job1",
+      "case_id": "ci-other-run",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    },
+    {
+      "target_id": "ci-other-job:T-dependency-test",
+      "case_id": "ci-other-job",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    },
+    {
+      "target_id": "ci-missing:T-dependency-test",
+      "case_id": "ci-missing",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    },
+    {
+      "target_id": "ci-two-prerequisites:T-dependency-job1",
+      "case_id": "ci-two-prerequisites",
+      "matched_fact_ids": [
+        "f_0b66f3bfe7960b79aa4737a0"
+      ],
+      "rival_fact_ids": [],
+      "value": "reconstructed"
+    },
+    {
+      "target_id": "ci-two-prerequisites:T-dependency-job2",
+      "case_id": "ci-two-prerequisites",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    }
+  ],
+  "unsupported": [],
+  "execution_input": "search-input.json",
+  "full_search": "search-all.json",
+  "full_execution_input": "search-input-all.json",
+  "active_registry": "candidate-registry-active.json",
+  "selection": "active-selection.json",
+  "rejection_log": "rejection-log.json",
+  "provenance": "worker-provenance.json",
+  "full_search_status": "complete",
+  "active_selection": {
+    "mode": "full_declared_pool",
+    "active_candidate_ids": [
+      "r_070342d827e78cae2b023929",
+      "r_ca4b4a104279ae8d4ccac8c4"
+    ],
+    "selected_template_ids": [
+      "dependency-implies-execution",
+      "dependency-status"
+    ],
+    "explicitly_rejected_candidate_ids": [],
+    "excluded_template_ids": []
+  },
+  "handled_feedback_ids": [],
+  "unresolved_feedback_ids": [],
+  "semantic_evaluation_performed": false
+}

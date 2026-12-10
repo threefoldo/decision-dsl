@@ -1,0 +1,61 @@
+{
+  "stage": "rule",
+  "status": "complete",
+  "summary": "Executed the declared bounded JSON constructor; independent semantic review required.",
+  "payload": {
+    "search": "search.json",
+    "registry": "candidate-registry.json",
+    "prior_theory_scopes": [],
+    "search_status": "complete",
+    "target_checks": [
+      {
+        "target_id": "ci-positive:T-dependency-job1",
+        "case_id": "ci-positive",
+        "matched_fact_ids": [
+          "f_f266c2c6a6c87ecbe4408f8e"
+        ],
+        "rival_fact_ids": [],
+        "value": "reconstructed"
+      },
+      {
+        "target_id": "ci-other-run:T-dependency-job1",
+        "case_id": "ci-other-run",
+        "matched_fact_ids": [],
+        "rival_fact_ids": [],
+        "value": "unknown"
+      },
+      {
+        "target_id": "ci-other-job:T-dependency-test",
+        "case_id": "ci-other-job",
+        "matched_fact_ids": [],
+        "rival_fact_ids": [],
+        "value": "unknown"
+      },
+      {
+        "target_id": "ci-missing:T-dependency-test",
+        "case_id": "ci-missing",
+        "matched_fact_ids": [],
+        "rival_fact_ids": [],
+        "value": "unknown"
+      },
+      {
+        "target_id": "ci-two-prerequisites:T-dependency-job1",
+        "case_id": "ci-two-prerequisites",
+        "matched_fact_ids": [
+          "f_0b66f3bfe7960b79aa4737a0"
+        ],
+        "rival_fact_ids": [],
+        "value": "reconstructed"
+      },
+      {
+        "target_id": "ci-two-prerequisites:T-dependency-job2",
+        "case_id": "ci-two-prerequisites",
+        "matched_fact_ids": [],
+        "rival_fact_ids": [],
+        "value": "unknown"
+      }
+    ],
+    "unsupported": []
+  },
+  "feedback": []
+}

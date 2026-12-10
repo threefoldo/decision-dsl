@@ -1,0 +1,67 @@
+{
+  "mode": "reconstruction",
+  "splits": {
+    "propose": [
+      "3771"
+    ],
+    "validate": [],
+    "test": []
+  },
+  "bounds": {
+    "max_iterations": 2,
+    "max_dispatches": 12,
+    "worker_timeout_seconds": 120,
+    "synthesis": {
+      "max_body_size": 2,
+      "max_candidates": 50,
+      "max_ground_sets": 300
+    },
+    "rule_search": {
+      "max_candidates": 30,
+      "max_steps": 10000
+    }
+  },
+  "inputs": {
+    "source": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/source.json",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/observation-store.json"
+    ],
+    "scenario": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/scenario.json"
+    ],
+    "vocabulary": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/vocabulary.json"
+    ],
+    "seeds": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/seeds.json"
+    ],
+    "operators": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/operators.json"
+    ],
+    "primitives": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/primitives.json"
+    ],
+    "runtime": [
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/runtime.json"
+    ]
+  },
+  "workers": {
+    "concept": [
+      "/home/norman/anaconda3/envs/cc/bin/python",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+      "{request}"
+    ],
+    "rule": [
+      "/home/norman/anaconda3/envs/cc/bin/python",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/implementation/.claude/skills/decision-discovery-cycle/scripts/constructors.py",
+      "{request}"
+    ],
+    "observation": [
+      "/home/norman/anaconda3/envs/cc/bin/python",
+      "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/observation_replay.py",
+      "{request}"
+    ]
+  },
+  "parent_run": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run",
+  "rationale": "Fix computational provenance mapping while holding the original 23-turn source, observation account, vocabulary, rule family and search budgets fixed; fresh phase reviews required."
+}

@@ -1,0 +1,186 @@
+{
+  "scope": "Only request-permitted snapshots and upstream outputs. No construction helper import or runtime replay.",
+  "pinned_files_hashed": 23,
+  "hash_errors": [],
+  "source_spans_checked": 51,
+  "span_or_speaker_errors": [],
+  "reference_errors": [],
+  "covered_turns": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "observations": 39,
+  "grounded_nonexecutable_observations": 9,
+  "claims": 16,
+  "targets": 1,
+  "candidate_audits": [
+    {
+      "id": "c_2a1c9df63efe54ad3df4",
+      "classification": "exact atomic alias",
+      "counts": {
+        "true": 1
+      },
+      "positive_bindings_recomputed": 1,
+      "body_size": 1,
+      "expanded_size": 1,
+      "temporal_constraints": [],
+      "dependencies": {}
+    },
+    {
+      "id": "c_3e9f8b05859e4d91c1ff",
+      "classification": "exact atomic alias",
+      "counts": {
+        "true": 1
+      },
+      "positive_bindings_recomputed": 1,
+      "body_size": 1,
+      "expanded_size": 1,
+      "temporal_constraints": [],
+      "dependencies": {}
+    },
+    {
+      "id": "c_67cfda9e1ba99ca9695f",
+      "classification": "exact atomic alias",
+      "counts": {
+        "true": 10
+      },
+      "positive_bindings_recomputed": 10,
+      "body_size": 1,
+      "expanded_size": 1,
+      "temporal_constraints": [],
+      "dependencies": {}
+    },
+    {
+      "id": "c_739e00854f2fdff87eae",
+      "classification": "exact atomic alias",
+      "counts": {
+        "true": 1
+      },
+      "positive_bindings_recomputed": 1,
+      "body_size": 1,
+      "expanded_size": 1,
+      "temporal_constraints": [],
+      "dependencies": {}
+    },
+    {
+      "id": "c_e960c3243c27e7f64fc0",
+      "classification": "exact atomic alias",
+      "counts": {
+        "true": 10
+      },
+      "positive_bindings_recomputed": 10,
+      "body_size": 1,
+      "expanded_size": 1,
+      "temporal_constraints": [],
+      "dependencies": {}
+    },
+    {
+      "id": "c_fd617cc676a7bab3e10f",
+      "classification": "exact atomic alias",
+      "counts": {
+        "true": 16
+      },
+      "positive_bindings_recomputed": 16,
+      "body_size": 1,
+      "expanded_size": 1,
+      "temporal_constraints": [],
+      "dependencies": {}
+    },
+    {
+      "id": "c_55ae9d5ae08d4259bcb8",
+      "classification": "literal conjunction hypothesis",
+      "counts": {
+        "true": 78
+      },
+      "positive_bindings_recomputed": 78,
+      "body_size": 2,
+      "expanded_size": 2,
+      "temporal_constraints": [],
+      "dependencies": {}
+    },
+    {
+      "id": "c_8c32a66b7569c4c389a7",
+      "classification": "literal conjunction hypothesis",
+      "counts": {
+        "true": 130
+      },
+      "positive_bindings_recomputed": 130,
+      "body_size": 2,
+      "expanded_size": 2,
+      "temporal_constraints": [],
+      "dependencies": {}
+    },
+    {
+      "id": "c_9631dce62cc223dc1a43",
+      "classification": "literal conjunction hypothesis",
+      "counts": {
+        "true": 82
+      },
+      "positive_bindings_recomputed": 82,
+      "body_size": 2,
+      "expanded_size": 2,
+      "temporal_constraints": [],
+      "dependencies": {}
+    },
+    {
+      "id": "c_aedb804a6b202e57c4cf",
+      "classification": "literal conjunction hypothesis",
+      "counts": {
+        "true": 78
+      },
+      "positive_bindings_recomputed": 78,
+      "body_size": 2,
+      "expanded_size": 2,
+      "temporal_constraints": [],
+      "dependencies": {}
+    },
+    {
+      "id": "c_f5c77ffc053164ec0ee8",
+      "classification": "literal conjunction hypothesis",
+      "counts": {
+        "true": 9,
+        "unknown": 7
+      },
+      "positive_bindings_recomputed": 9,
+      "body_size": 2,
+      "expanded_size": 2,
+      "temporal_constraints": [],
+      "dependencies": {}
+    }
+  ],
+  "evaluation_errors": [],
+  "registry_errors": [],
+  "target_errors": [],
+  "search": {
+    "material_rows": 39,
+    "ground_sets_visited": 300,
+    "ground_sets_total": 741,
+    "unvisited_ground_sets": 441,
+    "unvisited_variants": 0,
+    "stop_reason": "max_ground_sets",
+    "alias_count": 6,
+    "composition_count": 5
+  },
+  "metadata_visibility": "synthesis input retains the one-dollar entity and gaps, but targets are removed and that entity occurs in no premise/evaluation. This is reconstruction and not a masked prediction setup."
+}

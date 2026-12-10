@@ -1,0 +1,52 @@
+[
+  {
+    "id": "r_9d3f4c9fd4026a3508e6cd9a",
+    "definition": {
+      "parameters": [
+        {
+          "name": "asker",
+          "type": "Person"
+        },
+        {
+          "name": "responder",
+          "type": "Person"
+        },
+        {
+          "name": "topic",
+          "type": "Topic"
+        }
+      ],
+      "premises": [
+        {
+          "predicate": "asks_about",
+          "arguments": [
+            "asker",
+            "topic"
+          ]
+        },
+        {
+          "predicate": "responds_to",
+          "arguments": [
+            "responder",
+            "asker",
+            "topic"
+          ]
+        }
+      ],
+      "head": {
+        "predicate": "question_has_response",
+        "arguments": [
+          "asker",
+          "topic"
+        ]
+      },
+      "meaning": "A source-grounded response to this asker and topic establishes a response, without establishing knowledge, agreement, donation, or fulfillment."
+    },
+    "origins": [
+      {
+        "template_id": "linked-response",
+        "slots": {}
+      }
+    ]
+  }
+]

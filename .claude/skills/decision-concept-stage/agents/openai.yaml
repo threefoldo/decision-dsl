@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decision Concept Stage"
+  short_description: "Synthesize and re-evaluate executable concept bodies"
+  default_prompt: "Use $decision-concept-stage to synthesize executable concepts and re-evaluate pinned prior theory against current observations."

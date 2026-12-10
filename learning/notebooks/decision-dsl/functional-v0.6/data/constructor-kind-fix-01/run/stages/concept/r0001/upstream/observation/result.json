@@ -1,0 +1,22 @@
+{
+  "stage": "observation",
+  "status": "complete",
+  "summary": "Replayed pinned same-source observation account unchanged; fresh semantic reviews required.",
+  "payload": {
+    "semantic_store": "semantic-store.json",
+    "reuse": "Same complete source and observation content as parent; no new extraction or field relabeling.",
+    "source_snapshots": [
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/source.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/000-source.json",
+        "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14"
+      },
+      {
+        "original": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/inputs/observation-store.json",
+        "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/001-observation-store.json",
+        "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124"
+      }
+    ]
+  },
+  "feedback": []
+}

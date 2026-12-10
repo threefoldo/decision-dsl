@@ -1,0 +1,23 @@
+{
+  "id": "R-F1",
+  "from_stage": "rule",
+  "to_stage": "evaluation",
+  "kind": "seed-counterexample",
+  "affected_ids": [
+    "8302",
+    "18704",
+    "11831",
+    "do-what-is-asked",
+    "serve-a-wanted-goal",
+    "not-what-they-stopped"
+  ],
+  "problem": "Frozen seed procedural/want chains can conflict with refusal and change-of-context targets. Target conditioning suppresses rival chains without establishing which seed implication is valid. 18704 earlier monthly cancellation is not automatic exclusion of current one-dollar task giving.",
+  "evidence": [
+    "execution/baseline-8302.json",
+    "execution/baseline-18704.json",
+    "execution/baseline-11831.json",
+    "preserved/cases.jsonl:18704:EX8-cancelled-monthly-giving",
+    "preserved/choice-targets.jsonl:18704:T12-01"
+  ],
+  "requested_change": "Challenge seed and candidate conclusions independently; preserve scope, explicit target corrections, later matching offers, and rival chains rather than treat target-conditioned success as rule validity."
+}

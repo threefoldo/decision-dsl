@@ -1,0 +1,23 @@
+{
+  "id": "R-F3",
+  "from_stage": "rule",
+  "to_stage": "manager",
+  "kind": "frozen-vocabulary-and-option-link-boundary",
+  "affected_ids": [
+    "16955",
+    "14830",
+    "17913",
+    "VP-reports-family-giving",
+    "VP-claims-program-share",
+    "VP-evaluates-program-share"
+  ],
+  "problem": "The frozen option world serves helping-children-abroad; some source preferences concern child-protection/disaster relief or US-specific help. Family giving and overhead-share assertions remain plain/provisional. Existing bounded operators cannot invent goal-kind links, transfer family history to person, or convert reassurance/answers into commitment.",
+  "evidence": [
+    "programs/16955.dsl",
+    "programs/14830.dsl",
+    "preserved/vocabulary-proposals.json",
+    "preserved/observations.jsonl:16955:O20-02",
+    "runtime/library/pfg-donation-v1.dsl"
+  ],
+  "requested_change": "Record the expressivity/attribution boundary. If expanding the bounded scenario, independently review source-supported option/goal relations and vocabulary meanings before a new concept/rule snapshot; no outcome-directed repair."
+}

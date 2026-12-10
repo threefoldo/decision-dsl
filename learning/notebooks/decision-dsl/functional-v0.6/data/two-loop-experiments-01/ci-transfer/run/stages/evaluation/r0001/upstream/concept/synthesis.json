@@ -1,0 +1,1601 @@
+{
+  "generator": "typed-conjunctions-1",
+  "status": "complete",
+  "input_digest": "3c12bae953ed835e6727d278c7053955666ad5eb39563efbbbc598beccd2984f",
+  "dependency_hashes": {
+    "c_bdda15f30edb077a24b1": "8f6262c262eeaa2ca7ba1adbaeb48348288d5493e0dfd58e2947a3bc11517fd0"
+  },
+  "cache": {
+    "enabled": false,
+    "fresh_execution": true
+  },
+  "bounds": {
+    "max_body_size": 2,
+    "max_candidates": 50,
+    "max_ground_sets": 300,
+    "max_observations": 10000,
+    "max_rows_per_case": 1000,
+    "max_variables": 12,
+    "max_dependency_depth": 8,
+    "temporal": true,
+    "time_field": "event_time"
+  },
+  "aliases": [
+    {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "DependentJob"
+        },
+        {
+          "name": "v1",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v2",
+          "type": "Run"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "needs",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "id": "c_478e3b1c9f4b700b39a0",
+      "dependencies": {},
+      "depth": 1,
+      "size": 1,
+      "expanded_size": 1,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown",
+      "equivalence": "exact_atomic_wrapper",
+      "origins": [
+        {
+          "case_id": "ci-transfer-positive",
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint"
+          ],
+          "proof_ids": []
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "observation_ids": [
+            "ci-transfer-unknown:O-needs-lint"
+          ],
+          "proof_ids": []
+        }
+      ],
+      "evaluations": [
+        {
+          "case_id": "ci-transfer-positive",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "true",
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint"
+          ],
+          "missing": [],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-positive:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "G"
+            }
+          },
+          "value": "true",
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-unknown:O-needs-lint"
+          ],
+          "missing": [],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-unknown:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        }
+      ],
+      "supported_case_ids": [
+        "ci-transfer-positive",
+        "ci-transfer-unknown"
+      ]
+    },
+    {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v1",
+          "type": "Run"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "succeeded",
+            "arguments": [
+              "v0",
+              "v1"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "id": "c_7cdf22cf5708d38f3f7a",
+      "dependencies": {},
+      "depth": 1,
+      "size": 1,
+      "expanded_size": 1,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown",
+      "equivalence": "exact_atomic_wrapper",
+      "origins": [
+        {
+          "case_id": "ci-transfer-positive",
+          "observation_ids": [
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ],
+          "proof_ids": []
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "observation_ids": [
+            "ci-transfer-unknown:O-succeeded-lint-F"
+          ],
+          "proof_ids": []
+        }
+      ],
+      "evaluations": [
+        {
+          "case_id": "ci-transfer-positive",
+          "bindings": {
+            "v0": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v1": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "true",
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ],
+          "missing": [],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-positive:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "bindings": {
+            "v0": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v1": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "true",
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-unknown:O-succeeded-lint-F"
+          ],
+          "missing": [],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-unknown:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        }
+      ],
+      "supported_case_ids": [
+        "ci-transfer-positive",
+        "ci-transfer-unknown"
+      ]
+    },
+    {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "DependentJob"
+        },
+        {
+          "name": "v1",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v2",
+          "type": "Run"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "concept",
+            "predicate": "c_bdda15f30edb077a24b1",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "id": "c_f1c8a61d47733d49ba2b",
+      "dependencies": {
+        "c_bdda15f30edb077a24b1": "8f6262c262eeaa2ca7ba1adbaeb48348288d5493e0dfd58e2947a3bc11517fd0"
+      },
+      "depth": 2,
+      "size": 1,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown",
+      "equivalence": "exact_atomic_wrapper",
+      "origins": [
+        {
+          "case_id": "ci-transfer-positive",
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint",
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ],
+          "proof_ids": []
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "observation_ids": [
+            "ci-transfer-unknown:O-needs-lint"
+          ],
+          "proof_ids": []
+        }
+      ],
+      "evaluations": [
+        {
+          "case_id": "ci-transfer-positive",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "true",
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint",
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ],
+          "missing": [],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-positive:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            },
+            {
+              "observation_id": "ci-transfer-positive:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "G"
+            }
+          },
+          "value": "unknown",
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-unknown:O-needs-lint"
+          ],
+          "missing": [
+            {
+              "atom": 0,
+              "reason": "missing_observation"
+            }
+          ],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-unknown:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        }
+      ],
+      "supported_case_ids": [
+        "ci-transfer-positive"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "DependentJob"
+        },
+        {
+          "name": "v1",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v2",
+          "type": "Run"
+        },
+        {
+          "name": "v3",
+          "type": "Run"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "concept",
+            "predicate": "c_bdda15f30edb077a24b1",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "succeeded",
+            "arguments": [
+              "v1",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "id": "c_0f47897392d93e474f66",
+      "dependencies": {
+        "c_bdda15f30edb077a24b1": "8f6262c262eeaa2ca7ba1adbaeb48348288d5493e0dfd58e2947a3bc11517fd0"
+      },
+      "depth": 2,
+      "size": 2,
+      "expanded_size": 3,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown",
+      "origins": [
+        {
+          "case_id": "ci-transfer-unknown",
+          "observation_ids": [
+            "ci-transfer-unknown:O-needs-lint",
+            "ci-transfer-unknown:O-succeeded-lint-F"
+          ],
+          "proof_ids": []
+        }
+      ],
+      "evaluations": [
+        {
+          "case_id": "ci-transfer-positive",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "F"
+            },
+            "v3": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "true",
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint",
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ],
+          "missing": [],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-positive:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            },
+            {
+              "observation_id": "ci-transfer-positive:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "G"
+            },
+            "v3": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "unknown",
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-unknown:O-needs-lint",
+            "ci-transfer-unknown:O-succeeded-lint-F"
+          ],
+          "missing": [
+            {
+              "atom": 0,
+              "reason": "missing_observation"
+            }
+          ],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-unknown:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            },
+            {
+              "observation_id": "ci-transfer-unknown:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        }
+      ],
+      "supported_case_ids": [
+        "ci-transfer-positive"
+      ]
+    },
+    {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "DependentJob"
+        },
+        {
+          "name": "v1",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v2",
+          "type": "Run"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "concept",
+            "predicate": "c_bdda15f30edb077a24b1",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "needs",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "id": "c_19425f21511b6be163c0",
+      "dependencies": {
+        "c_bdda15f30edb077a24b1": "8f6262c262eeaa2ca7ba1adbaeb48348288d5493e0dfd58e2947a3bc11517fd0"
+      },
+      "depth": 2,
+      "size": 2,
+      "expanded_size": 3,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown",
+      "origins": [
+        {
+          "case_id": "ci-transfer-positive",
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint",
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ],
+          "proof_ids": []
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "observation_ids": [
+            "ci-transfer-unknown:O-needs-lint"
+          ],
+          "proof_ids": []
+        }
+      ],
+      "evaluations": [
+        {
+          "case_id": "ci-transfer-positive",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "true",
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint",
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ],
+          "missing": [],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-positive:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            },
+            {
+              "observation_id": "ci-transfer-positive:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "G"
+            }
+          },
+          "value": "unknown",
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-unknown:O-needs-lint"
+          ],
+          "missing": [
+            {
+              "atom": 0,
+              "reason": "missing_observation"
+            }
+          ],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-unknown:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        }
+      ],
+      "supported_case_ids": [
+        "ci-transfer-positive"
+      ]
+    },
+    {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "DependentJob"
+        },
+        {
+          "name": "v1",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v2",
+          "type": "Run"
+        },
+        {
+          "name": "v3",
+          "type": "Run"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "needs",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "succeeded",
+            "arguments": [
+              "v1",
+              "v3"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "id": "c_5d3a945fa61f11f288d0",
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown",
+      "origins": [
+        {
+          "case_id": "ci-transfer-unknown",
+          "observation_ids": [
+            "ci-transfer-unknown:O-needs-lint",
+            "ci-transfer-unknown:O-succeeded-lint-F"
+          ],
+          "proof_ids": []
+        }
+      ],
+      "evaluations": [
+        {
+          "case_id": "ci-transfer-positive",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "F"
+            },
+            "v3": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "true",
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint",
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ],
+          "missing": [],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-positive:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            },
+            {
+              "observation_id": "ci-transfer-positive:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "G"
+            },
+            "v3": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "true",
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-unknown:O-needs-lint",
+            "ci-transfer-unknown:O-succeeded-lint-F"
+          ],
+          "missing": [],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-unknown:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            },
+            {
+              "observation_id": "ci-transfer-unknown:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        }
+      ],
+      "supported_case_ids": [
+        "ci-transfer-positive",
+        "ci-transfer-unknown"
+      ]
+    },
+    {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "DependentJob"
+        },
+        {
+          "name": "v1",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v2",
+          "type": "Run"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "concept",
+            "predicate": "c_bdda15f30edb077a24b1",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "succeeded",
+            "arguments": [
+              "v1",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "id": "c_6810bfc34f196b8e0012",
+      "dependencies": {
+        "c_bdda15f30edb077a24b1": "8f6262c262eeaa2ca7ba1adbaeb48348288d5493e0dfd58e2947a3bc11517fd0"
+      },
+      "depth": 2,
+      "size": 2,
+      "expanded_size": 3,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown",
+      "origins": [
+        {
+          "case_id": "ci-transfer-positive",
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint",
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ],
+          "proof_ids": []
+        }
+      ],
+      "evaluations": [
+        {
+          "case_id": "ci-transfer-positive",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "true",
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint",
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ],
+          "missing": [],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-positive:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            },
+            {
+              "observation_id": "ci-transfer-positive:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "bindings": {
+            "v0": null,
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "unknown",
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-unknown:O-succeeded-lint-F"
+          ],
+          "missing": [
+            {
+              "atom": 0,
+              "reason": "missing_observation"
+            }
+          ],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-unknown:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "G"
+            }
+          },
+          "value": "unknown",
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-unknown:O-needs-lint"
+          ],
+          "missing": [
+            {
+              "atom": 0,
+              "reason": "missing_observation"
+            },
+            {
+              "atom": 1,
+              "reason": "missing_observation"
+            }
+          ],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-unknown:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        }
+      ],
+      "supported_case_ids": [
+        "ci-transfer-positive"
+      ]
+    },
+    {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "DependentJob"
+        },
+        {
+          "name": "v1",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v2",
+          "type": "Run"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "needs",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "succeeded",
+            "arguments": [
+              "v1",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "id": "c_bdda15f30edb077a24b1",
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown",
+      "origins": [
+        {
+          "case_id": "ci-transfer-positive",
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint",
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ],
+          "proof_ids": []
+        }
+      ],
+      "evaluations": [
+        {
+          "case_id": "ci-transfer-positive",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "true",
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint",
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ],
+          "missing": [],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-positive:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            },
+            {
+              "observation_id": "ci-transfer-positive:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "bindings": {
+            "v0": null,
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "unknown",
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-unknown:O-succeeded-lint-F"
+          ],
+          "missing": [
+            {
+              "atom": 0,
+              "reason": "missing_observation"
+            }
+          ],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-unknown:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "G"
+            }
+          },
+          "value": "unknown",
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-unknown:O-needs-lint"
+          ],
+          "missing": [
+            {
+              "atom": 1,
+              "reason": "missing_observation"
+            }
+          ],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-unknown:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        }
+      ],
+      "supported_case_ids": [
+        "ci-transfer-positive"
+      ]
+    }
+  ],
+  "observation_records": [
+    {
+      "id": "ci-transfer-positive:O-needs-lint",
+      "case_id": "ci-transfer-positive",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "publish"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "lint"
+          },
+          {
+            "type": "Run",
+            "value": "F"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-transfer-positive:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "kind": "observation",
+      "semantic_kind": "authored-context-assertion",
+      "utterance_time": null,
+      "event_time": null,
+      "claim_id": "ci-transfer-positive:C-context",
+      "truth_scope": "Explicit supplied authored assertion; not empirical verification from workflow logs"
+    },
+    {
+      "id": "ci-transfer-positive:O-succeeded-lint-F",
+      "case_id": "ci-transfer-positive",
+      "atom": {
+        "predicate": "succeeded",
+        "arguments": [
+          {
+            "type": "PrerequisiteJob",
+            "value": "lint"
+          },
+          {
+            "type": "Run",
+            "value": "F"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-transfer-positive:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "kind": "observation",
+      "semantic_kind": "authored-context-assertion",
+      "utterance_time": null,
+      "event_time": null,
+      "claim_id": "ci-transfer-positive:C-context",
+      "truth_scope": "Explicit supplied authored assertion; not empirical verification from workflow logs"
+    },
+    {
+      "id": "ci-transfer-unknown:O-needs-lint",
+      "case_id": "ci-transfer-unknown",
+      "atom": {
+        "predicate": "needs",
+        "arguments": [
+          {
+            "type": "DependentJob",
+            "value": "publish"
+          },
+          {
+            "type": "PrerequisiteJob",
+            "value": "lint"
+          },
+          {
+            "type": "Run",
+            "value": "G"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-transfer-unknown:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "kind": "observation",
+      "semantic_kind": "authored-context-assertion",
+      "utterance_time": null,
+      "event_time": null,
+      "claim_id": "ci-transfer-unknown:C-context",
+      "truth_scope": "Explicit supplied authored assertion; not empirical verification from workflow logs"
+    },
+    {
+      "id": "ci-transfer-unknown:O-succeeded-lint-F",
+      "case_id": "ci-transfer-unknown",
+      "atom": {
+        "predicate": "succeeded",
+        "arguments": [
+          {
+            "type": "PrerequisiteJob",
+            "value": "lint"
+          },
+          {
+            "type": "Run",
+            "value": "F"
+          }
+        ]
+      },
+      "evidence_ids": [
+        "ci-transfer-unknown:E-context"
+      ],
+      "value": true,
+      "modality": "asserted",
+      "uncertainty": "certain",
+      "kind": "observation",
+      "semantic_kind": "authored-context-assertion",
+      "utterance_time": null,
+      "event_time": null,
+      "claim_id": "ci-transfer-unknown:C-context",
+      "truth_scope": "Explicit supplied authored assertion; not empirical verification from workflow logs"
+    }
+  ],
+  "evidence_records": [
+    {
+      "id": "ci-transfer-positive:E-context",
+      "words": "In run F, publish needs lint. lint completed successfully in run F. No overriding condition is specified.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+      "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "source_version": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "locator": "contexts[ci-transfer-positive].words",
+      "speaker": "provided authored material",
+      "evidence_class": "authored scenario assertions; no observed workflow run",
+      "utterance_time": null,
+      "event_time": null
+    },
+    {
+      "id": "ci-transfer-unknown:E-context",
+      "words": "In run G, publish needs lint. lint completed successfully in run F. No success for lint in run G is supplied.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+      "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "source_version": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "locator": "contexts[ci-transfer-unknown].words",
+      "speaker": "provided authored material",
+      "evidence_class": "authored scenario assertions; no observed workflow run",
+      "utterance_time": null,
+      "event_time": null
+    },
+    {
+      "id": "ci-transfer:E-policy",
+      "words": "Use `jobs.<job_id>.needs` to identify any jobs that must complete successfully before this job will run.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+      "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "source_version": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "locator": "quote; Defining prerequisite jobs, lines 59\u201371",
+      "speaker": "GitHub documentation",
+      "evidence_class": "official-policy",
+      "utterance_time": null,
+      "event_time": null,
+      "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-jobs",
+      "retrieved": "2026-10-03"
+    },
+    {
+      "id": "ci-transfer:E-summary",
+      "words": "For the ordinary dependency gate, every declared prerequisite must succeed. The documented job3 example has two prerequisites. Conditions such as always() can permit continuation despite a prerequisite not succeeding. Dependency success is a prerequisite check; it does not establish execution of the dependent job.",
+      "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+      "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "source_version": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+      "locator": "summary",
+      "speaker": "provided authored material",
+      "evidence_class": "provided explanatory summary; distinct from verbatim official quote",
+      "utterance_time": null,
+      "event_time": null
+    }
+  ],
+  "excluded_observations": [],
+  "proof_patterns": [],
+  "unsupported": [],
+  "search": {
+    "material_rows": 6,
+    "ground_sets_visited": 6,
+    "ground_sets_total": 6,
+    "unvisited_ground_sets": 0,
+    "unvisited_variants": 0,
+    "stop_reason": null,
+    "alias_count": 3,
+    "composition_count": 5
+  },
+  "prior_concepts": [
+    {
+      "parameters": [
+        {
+          "name": "v0",
+          "type": "DependentJob"
+        },
+        {
+          "name": "v1",
+          "type": "PrerequisiteJob"
+        },
+        {
+          "name": "v2",
+          "type": "Run"
+        }
+      ],
+      "body": {
+        "atoms": [
+          {
+            "kind": "observation",
+            "predicate": "needs",
+            "arguments": [
+              "v0",
+              "v1",
+              "v2"
+            ]
+          },
+          {
+            "kind": "observation",
+            "predicate": "succeeded",
+            "arguments": [
+              "v1",
+              "v2"
+            ]
+          }
+        ],
+        "temporal": []
+      },
+      "dependencies": {},
+      "depth": 1,
+      "size": 2,
+      "expanded_size": 2,
+      "output_type": "Boolean",
+      "missing_evidence": "unknown",
+      "id": "c_bdda15f30edb077a24b1",
+      "evaluations": [
+        {
+          "case_id": "ci-transfer-positive",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "true",
+          "evidence_ids": [
+            "ci-transfer-positive:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-positive:O-needs-lint",
+            "ci-transfer-positive:O-succeeded-lint-F"
+          ],
+          "missing": [],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-positive:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            },
+            {
+              "observation_id": "ci-transfer-positive:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "bindings": {
+            "v0": null,
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "F"
+            }
+          },
+          "value": "unknown",
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-unknown:O-succeeded-lint-F"
+          ],
+          "missing": [
+            {
+              "atom": 0,
+              "reason": "missing_observation"
+            }
+          ],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-unknown:O-succeeded-lint-F",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        },
+        {
+          "case_id": "ci-transfer-unknown",
+          "bindings": {
+            "v0": {
+              "type": "DependentJob",
+              "value": "publish"
+            },
+            "v1": {
+              "type": "PrerequisiteJob",
+              "value": "lint"
+            },
+            "v2": {
+              "type": "Run",
+              "value": "G"
+            }
+          },
+          "value": "unknown",
+          "evidence_ids": [
+            "ci-transfer-unknown:E-context"
+          ],
+          "observation_ids": [
+            "ci-transfer-unknown:O-needs-lint"
+          ],
+          "missing": [
+            {
+              "atom": 1,
+              "reason": "missing_observation"
+            }
+          ],
+          "qualifications": [
+            {
+              "observation_id": "ci-transfer-unknown:O-needs-lint",
+              "modality": "asserted",
+              "uncertainty": "certain",
+              "event_time": null,
+              "utterance_time": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

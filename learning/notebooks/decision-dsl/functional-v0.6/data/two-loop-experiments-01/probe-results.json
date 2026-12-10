@@ -1,0 +1,517 @@
+{
+  "evidence_class": "authored controls over source-grounded definitions",
+  "generator_versions": [
+    "typed-conjunctions-1",
+    "typed-positive-rules-1"
+  ],
+  "variants": {
+    "baseline": {
+      "wall_seconds": 0.0014183633029460907,
+      "positive_bindings": {
+        "ci-missing": [],
+        "ci-other-job": [],
+        "ci-other-run": [],
+        "ci-positive": [
+          {
+            "predicate": "dependency_satisfied",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              }
+            ]
+          }
+        ],
+        "ci-two-prerequisites": [
+          {
+            "predicate": "dependency_satisfied",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              }
+            ]
+          }
+        ]
+      },
+      "target_checks": [
+        {
+          "target_id": "ci-positive:T-dependency-job1",
+          "case_id": "ci-positive",
+          "matched_fact_ids": [
+            "f_f266c2c6a6c87ecbe4408f8e"
+          ],
+          "rival_fact_ids": [],
+          "value": "reconstructed"
+        },
+        {
+          "target_id": "ci-other-run:T-dependency-job1",
+          "case_id": "ci-other-run",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-other-job:T-dependency-test",
+          "case_id": "ci-other-job",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-missing:T-dependency-test",
+          "case_id": "ci-missing",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job1",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [
+            "f_0b66f3bfe7960b79aa4737a0"
+          ],
+          "rival_fact_ids": [],
+          "value": "reconstructed"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job2",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        }
+      ],
+      "candidate_count": 1
+    },
+    "missing-success": {
+      "wall_seconds": 0.0011201556771993637,
+      "positive_bindings": {
+        "ci-missing": [],
+        "ci-other-job": [],
+        "ci-other-run": [],
+        "ci-positive": [],
+        "ci-two-prerequisites": [
+          {
+            "predicate": "dependency_satisfied",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              }
+            ]
+          }
+        ]
+      },
+      "target_checks": [
+        {
+          "target_id": "ci-positive:T-dependency-job1",
+          "case_id": "ci-positive",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-other-run:T-dependency-job1",
+          "case_id": "ci-other-run",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-other-job:T-dependency-test",
+          "case_id": "ci-other-job",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-missing:T-dependency-test",
+          "case_id": "ci-missing",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job1",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [
+            "f_0b66f3bfe7960b79aa4737a0"
+          ],
+          "rival_fact_ids": [],
+          "value": "reconstructed"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job2",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        }
+      ],
+      "candidate_count": 1
+    },
+    "other-run": {
+      "wall_seconds": 0.0011059977114200592,
+      "positive_bindings": {
+        "ci-missing": [],
+        "ci-other-job": [],
+        "ci-other-run": [],
+        "ci-positive": [],
+        "ci-two-prerequisites": [
+          {
+            "predicate": "dependency_satisfied",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              }
+            ]
+          }
+        ]
+      },
+      "target_checks": [
+        {
+          "target_id": "ci-positive:T-dependency-job1",
+          "case_id": "ci-positive",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-other-run:T-dependency-job1",
+          "case_id": "ci-other-run",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-other-job:T-dependency-test",
+          "case_id": "ci-other-job",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-missing:T-dependency-test",
+          "case_id": "ci-missing",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job1",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [
+            "f_0b66f3bfe7960b79aa4737a0"
+          ],
+          "rival_fact_ids": [],
+          "value": "reconstructed"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job2",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        }
+      ],
+      "candidate_count": 1
+    },
+    "other-prerequisite": {
+      "wall_seconds": 0.0011611683294177055,
+      "positive_bindings": {
+        "ci-missing": [],
+        "ci-other-job": [],
+        "ci-other-run": [],
+        "ci-positive": [],
+        "ci-two-prerequisites": [
+          {
+            "predicate": "dependency_satisfied",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              }
+            ]
+          }
+        ]
+      },
+      "target_checks": [
+        {
+          "target_id": "ci-positive:T-dependency-job1",
+          "case_id": "ci-positive",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-other-run:T-dependency-job1",
+          "case_id": "ci-other-run",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-other-job:T-dependency-test",
+          "case_id": "ci-other-job",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-missing:T-dependency-test",
+          "case_id": "ci-missing",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job1",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [
+            "f_0b66f3bfe7960b79aa4737a0"
+          ],
+          "rival_fact_ids": [],
+          "value": "reconstructed"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job2",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        }
+      ],
+      "candidate_count": 1
+    },
+    "target-replacement": {
+      "wall_seconds": 0.0011498462408781052,
+      "positive_bindings": {
+        "ci-missing": [],
+        "ci-other-job": [],
+        "ci-other-run": [],
+        "ci-positive": [
+          {
+            "predicate": "dependency_satisfied",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              }
+            ]
+          }
+        ],
+        "ci-two-prerequisites": [
+          {
+            "predicate": "dependency_satisfied",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              }
+            ]
+          }
+        ]
+      },
+      "target_checks": [
+        {
+          "target_id": "ci-positive:T-dependency-job1",
+          "case_id": "ci-positive",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-other-run:T-dependency-job1",
+          "case_id": "ci-other-run",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-other-job:T-dependency-test",
+          "case_id": "ci-other-job",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-missing:T-dependency-test",
+          "case_id": "ci-missing",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job1",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job2",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        }
+      ],
+      "candidate_count": 1
+    },
+    "identical-replay": {
+      "wall_seconds": 0.0011934451758861542,
+      "positive_bindings": {
+        "ci-missing": [],
+        "ci-other-job": [],
+        "ci-other-run": [],
+        "ci-positive": [
+          {
+            "predicate": "dependency_satisfied",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              }
+            ]
+          }
+        ],
+        "ci-two-prerequisites": [
+          {
+            "predicate": "dependency_satisfied",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              }
+            ]
+          }
+        ]
+      },
+      "target_checks": [
+        {
+          "target_id": "ci-positive:T-dependency-job1",
+          "case_id": "ci-positive",
+          "matched_fact_ids": [
+            "f_f266c2c6a6c87ecbe4408f8e"
+          ],
+          "rival_fact_ids": [],
+          "value": "reconstructed"
+        },
+        {
+          "target_id": "ci-other-run:T-dependency-job1",
+          "case_id": "ci-other-run",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-other-job:T-dependency-test",
+          "case_id": "ci-other-job",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-missing:T-dependency-test",
+          "case_id": "ci-missing",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job1",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [
+            "f_0b66f3bfe7960b79aa4737a0"
+          ],
+          "rival_fact_ids": [],
+          "value": "reconstructed"
+        },
+        {
+          "target_id": "ci-two-prerequisites:T-dependency-job2",
+          "case_id": "ci-two-prerequisites",
+          "matched_fact_ids": [],
+          "rival_fact_ids": [],
+          "value": "unknown"
+        }
+      ],
+      "candidate_count": 1
+    }
+  },
+  "target_invariance": "exact candidates, facts and proofs unchanged",
+  "definition_invariance": "same frozen concepts and selected templates used in all controls"
+}

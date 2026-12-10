@@ -1,0 +1,277 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "All ten linked-response inferences are source-grounded and the frozen execution is valid within its finite bounds. The recorded one-dollar commitment has no matching proof, so the explanation gate does not pass. Missing decision-capable hypotheses and unstated amount reasoning remain manager dispositions.",
+  "payload": {
+    "gate": {
+      "phase": "explanation",
+      "reviewer": "/root/kind_fix_explanation: fresh-context independent explanation evaluator",
+      "checks": {
+        "intermediate_grounding": {
+          "status": "pass",
+          "finding": "All ten rule proofs use the exact source-supported asker/topic response links and retain utterance order. Allocation reply is a response with explicit uncertainty, not knowledge or satisfaction. All generated concepts are literal co-presence conjunctions with checked source evidence; no causal, temporal, or choice claim is added.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation, turns 2\u201320; especially turns 18\u201320"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.observations O18-03/O19-02; $.evidence_records E18-03/E19-01; $.gaps U-allocation/U-reason/U-understanding; $.targets T20-01"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "16d53e950d6ecde77940b443a84b49084ddd1345ae6c847002a8c26691267b93",
+              "locator": "$.cases[0].proofs all 426 records, including ten kind=rule proofs; $.target_checks[0]"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/concept/synthesis.json",
+              "sha256": "08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b",
+              "locator": "$.candidates[*].body/evaluations/qualifications; $.search; $.aliases"
+            }
+          ]
+        },
+        "executable_validity": {
+          "status": "pass",
+          "finding": "Independent replay of all input atoms, 384 concept evaluations plus 39 alias evaluations, and all 426 proof records found no errors. Exact positive-join closure equals the frozen 426 facts. Normalization preserves every raw observation field except the documented kind separation; seven unknown concept evaluations do not enter positive facts. This validates the recorded bounded execution, not exhaustive concept discovery.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/rule/search-input.json",
+              "sha256": "8ba944b397fd6e94a22915eeea378a00bc369855ef69f85ccc00b459d4312def",
+              "locator": "$.facts (39 observation and 377 true concept facts); $.templates; $.targets; $.bounds"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "16d53e950d6ecde77940b443a84b49084ddd1345ae6c847002a8c26691267b93",
+              "locator": "$.cases[0].proofs all 426 records, including ten kind=rule proofs; $.target_checks[0]"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/concept/synthesis.json",
+              "sha256": "08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b",
+              "locator": "$.candidates[*].body/evaluations/qualifications; $.search; $.aliases"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/concept/result.json",
+              "sha256": "4e6e314af422e05077ba3c4997d3f86d6a626dca3488a411d4ab02d392899d69",
+              "locator": "$.payload.search (300/741 ground sets, stop_reason max_ground_sets)"
+            }
+          ]
+        },
+        "applicability": {
+          "status": "pass",
+          "finding": "The single rule applies narrowly to a recorded question and a response to that same asker/topic. Ten instances meet the body, and each body warrants question_has_response. No concepts, case constants, target predicate, or commitment evidence occur in the rule premises. This passing check concerns this rule's response scope and does not establish donation-decision usefulness.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "a3715ed9d413454f4e90bdc5e1046675a9fb807982431a0e66a1e1bc21d7222e",
+              "locator": "$[0].definition (r_9d3f4c9fd4026a3508e6cd9a)"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/rule/search-input.json",
+              "sha256": "8ba944b397fd6e94a22915eeea378a00bc369855ef69f85ccc00b459d4312def",
+              "locator": "$.facts (39 observation and 377 true concept facts); $.templates; $.targets; $.bounds"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation, turns 2\u201320; especially turns 18\u201320"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.observations O18-03/O19-02; $.evidence_records E18-03/E19-01; $.gaps U-allocation/U-reason/U-understanding; $.targets T20-01"
+            }
+          ]
+        },
+        "reconstruction": {
+          "status": "fail",
+          "finding": "The only comparison target is persuadee's future one-dollar commitment at turn 20. No commits_donation fact is in the final closure; matched_fact_ids and rival_fact_ids are both empty. Ten question_has_response facts do not reach this target. This is a demonstrated reconstruction failure; the person's hidden reason and the amount-selection process remain unknown.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation, turn 20: I will donate a dollar!"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.targets[0] (3771:T20-01), $.gaps U-reason"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "16d53e950d6ecde77940b443a84b49084ddd1345ae6c847002a8c26691267b93",
+              "locator": "$.cases[0].proofs all 426 records, including ten kind=rule proofs; $.target_checks[0]"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/seeds/r0001/000-seeds.json",
+              "sha256": "9bbc01a1268899006bc10c508fe776678cf6256e805f9719872fc3cecee315d8",
+              "locator": "$.templates[0].head: question_has_response"
+            }
+          ]
+        },
+        "counterexamples": {
+          "status": "pass",
+          "finding": "Within the declared response scope, the source's uncertain allocation reply tests the distinction between response and satisfactory answer, and the rule retains the narrow head. Independent source-derived boundary audits removing either linked premise or changing the response asker/topic each suppress that allocation response conclusion (ten become nine); none licenses a commitment. The five concepts allow unrelated co-presence and repeated identical claim bindings as their definitions specify; they must not be read as causal or temporally ordered relations. No external, held-out, or cross-domain counterexample evidence is available.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/000-source.json",
+              "sha256": "1c30e70d25d991721a4363cfb5396de1b917ed457a1d1716a50c9ae7130d8b14",
+              "locator": "$.conversation, turns 18\u201320: allocation question, uncertainty, positive appraisal and separate future commitment"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "a3715ed9d413454f4e90bdc5e1046675a9fb807982431a0e66a1e1bc21d7222e",
+              "locator": "$[0].definition (r_9d3f4c9fd4026a3508e6cd9a)"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "3f09c6d904cabadf074c5e35d25eacad7c327667fe417e2e944d7fcb4df6b124",
+              "locator": "$.observations O18-03/O19-02; $.evidence_records E18-03/E19-01; $.gaps U-allocation/U-reason/U-understanding; $.targets T20-01"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/concept/candidate-registry.json",
+              "sha256": "62a7a1a9fa2c33f45018475ed42efe88543a3e9a82cc2aa0174486988a97e862",
+              "locator": "$[*].definition.body: connected conjunctions with temporal=[]"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/concept/synthesis.json",
+              "sha256": "08dd4a686f7a518b60d4f975d8290cf213059751cea6b595a4a4c615b436492b",
+              "locator": "$.candidates[*].body/evaluations/qualifications; $.search; $.aliases"
+            }
+          ]
+        }
+      }
+    },
+    "review_independence": {
+      "classification": "independent of construction and earlier reviews",
+      "context": "Fresh delegated review context; only request-listed external snapshots, original source, frozen upstream outputs and pinned readable contracts accessed. Earlier run verdicts, representation judgments, root notes/predictions, and external control files were not inspected.",
+      "limits": [
+        "Same model family, tools, repository and shared execution platform as construction and other workers; no operating-system evidence isolation.",
+        "Independence is procedural and reported honestly; reviewer identity and matching hashes do not establish cognitive or statistical independence.",
+        "Pinned observation result discloses reused same-source development observations; this is not an unseen evaluation."
+      ]
+    },
+    "audit_artifacts": [
+      "audit.py",
+      "audit.json",
+      "validation.json"
+    ],
+    "commands": [
+      {
+        "command": "python /home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/output/audit.py",
+        "initial_result": "Audit script initially assumed proof dependencies were in premise order and raised KeyError; corrected the audit to compare instantiated premise sets and sort source records by predicate. This was an audit defect, not an upstream defect.",
+        "final_result": "0 audit errors; 10 canonical rule instances; 384 concept evaluations; 426 proof records. After result creation this same command validates envelope, permitted hashed gate citations and feedback strings with pinned controller functions; controller not advanced."
+      }
+    ],
+    "case_metrics": {
+      "unique_cases": 1,
+      "unique_decisions": 1,
+      "targets": 1,
+      "reconstructed_decisions": 0,
+      "unresolved_decisions": 1,
+      "rival_decision_conclusions": 0,
+      "canonical_rule_definitions": 1,
+      "canonical_rule_instances": 10,
+      "rule_proof_paths": 10,
+      "rule_conclusions": 10,
+      "facts": 426,
+      "observation_proofs": 39,
+      "concept_proofs": 377,
+      "unknown_concept_bindings": 7,
+      "generated_concepts": 5,
+      "atomic_aliases": 6,
+      "aliases_used_by_rule": 0,
+      "concepts_used_by_rule": 0,
+      "observations_used_by_rules": 20,
+      "unused_observations_retained": 19,
+      "unaffected_cases": null,
+      "improved_cases": null,
+      "lost_explanations": null,
+      "new_rival_conclusions": null,
+      "comparative_metrics_disposition": "Unavailable: earlier runs and judgments were deliberately not inspected."
+    },
+    "bounds": {
+      "synthesis": "max_body_size=2, max_candidates=50, max_ground_sets=300; 300/741 ground sets visited, 441 unvisited. Synthesis is explicitly partial, and worker complete means bounded attempt accounted for.",
+      "rule_search": "max_candidates=30, max_steps=10000; 1/1 template variants, 9262 steps, exhausted=true, no errors or blocked instances; facts=426<1000, proofs=426<2000, rule depth=1<8. Completion is finite exhaustion of the supplied rule template, not all possible explanations."
+    },
+    "source_and_qualification_review": {
+      "exact_spans": "All 51 evidence spans match pinned original conversation characters. All 39 normalized observations preserve original atoms, IDs, evidence and qualifications.",
+      "qualification_findings": "Reports remain attributed, future collection and commitment are not occurrences, willingness has unspecified amount, national currency and actual transfer remain unknown, and turn chronology does not establish causality.",
+      "provenance_limit": "Observation evidence records retain historical source_path strings from replay. This audit resolves the identical source_version hash and character spans against the permitted pinned original source; it does not open those historical paths.",
+      "concept_semantics": "All five definitions contain two literal observation atoms, no temporal constraints or nested dependencies, expanded_size=2. Same-person joins permit unrelated conversations and future/earlier co-presence; no broader meaning is admitted. The repeated-report concept also permits v1=v2, which is ordinary conjunction semantics rather than two distinct reports."
+    },
+    "candidate_dispositions": [
+      {
+        "id": "r_9d3f4c9fd4026a3508e6cd9a",
+        "disposition": "Semantically sound response-scoped hypothesis on this source; not a donation explanation. Optional tested-theory admission omitted because useful decision explanation and independent cross-case reuse are not established."
+      },
+      {
+        "ids": [
+          "c_55ae9d5ae08d4259bcb8",
+          "c_8c32a66b7569c4c389a7",
+          "c_9631dce62cc223dc1a43",
+          "c_aedb804a6b202e57c4cf",
+          "c_f5c77ffc053164ec0ee8"
+        ],
+        "disposition": "Executable co-presence candidates; none contributes to any rule instance. Do not promote broad causal, answer-satisfaction, amount-choice or temporal meanings."
+      }
+    ],
+    "split_access": {
+      "declared": {
+        "propose": [
+          "3771"
+        ],
+        "validate": [],
+        "test": []
+      },
+      "actually_read": {
+        "propose": [
+          "3771"
+        ],
+        "validate": [],
+        "test": []
+      },
+      "protected_checks_supplied": false,
+      "target_access": "Original turn-20 target and later conversational evidence are visible under reconstruction mode; no target-masked prediction claim. Concept synthesis input excludes targets and rule premises contain no target.",
+      "development_only": true
+    },
+    "unavailable_checks": [
+      "Independent held-out accuracy or transfer: no validate/test cases or checks supplied.",
+      "Prediction: runtime explicitly sets prediction=false and no masked inputs are supplied.",
+      "Actual donation occurrence, exact charity allocation, satisfaction, causal reason and amount-selection process: source does not assert them.",
+      "Cross-run improvements, lost explanations and changed rivals: prior outputs excluded.",
+      "Exhaustive concept search: 441 of 741 ground sets unvisited under fixed budget."
+    ],
+    "limitations": [
+      "Proof and metadata replay establishes current bounded execution behavior, not autonomous empirical discovery or hidden human reasoning.",
+      "Boundary interventions are synthetic audits derived from source premises; they are not extra observed decisions and are not gate evidence citations.",
+      "No scoring weights, thresholds, prior-review conclusions or admission decisions were imported.",
+      "No candidate/input/library/controller state was modified."
+    ]
+  },
+  "feedback": [
+    {
+      "id": "E-F1",
+      "from_stage": "evaluation",
+      "to_stage": "manager",
+      "kind": "unresolved-explanation-scope-and-source-reason",
+      "basis": "proposal",
+      "affected_ids": [
+        "3771",
+        "3771:T20-01",
+        "r_9d3f4c9fd4026a3508e6cd9a"
+      ],
+      "problem": "Earliest evidenced explanation boundary: the only frozen seed head is question_has_response and operators supplies no alternative or concept slots; completed search therefore never produces the commits_donation target. Source turn 20 states the future one-dollar commitment but supplies no explicit causal reason for choosing that amount. No supported observation, concept, or rule-stage semantic defect has been demonstrated that can fill this boundary without changing manager-owned inputs or inventing reasoning.",
+      "evidence": [
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/seeds/r0001/000-seeds.json#$.templates[0].head",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/operators/r0001/000-operators.json#{}",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/inputs/source/r0001/000-source.json#$.conversation turn 20",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/rule/search.json#$.target_checks[0]",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/run/stages/evaluation/r0001/upstream/observation/semantic-store.json#$.gaps U-reason"
+      ],
+      "requested_change": "Preserve this reconstruction as unresolved. Manager may define a newly authorized explanatory scope or supply independently grounded decision hypotheses/evidence in a fresh run; do not request an outcome-fitting commitment rule or fabricated causal/amount premise in this run."
+    }
+  ]
+}

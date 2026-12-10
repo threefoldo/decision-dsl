@@ -1,0 +1,204 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "Seven source-grounded responses are valid; final donation choice remains unreconstructed. Explanation gate fails reconstruction with a manager evidence-gap disposition.",
+  "payload": {
+    "gate": {
+      "phase": "explanation",
+      "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+      "checks": {
+        "intermediate_grounding": {
+          "status": "pass",
+          "reason": "All seven derived question_has_response instances cite original paired question/response turns with the same asker/topic. Concept premises retain only their actual conjunction meaning; no intermediate donation commitment, fulfillment or satisfied-information claim is derived.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+              "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+              "locator": "conversation turns 3-6, 8-9, 13-15, 18-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "79b09ee7733fd178a5261a44f5892df38f6d66a3781705dc86d52d3647b9e6c9",
+              "locator": "response_link fields, targets 10077:T20, gaps 10077:G-reason and G-recipient"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "389821dfbd5c3c28ac795e1d08a62e33a347447193a1aa28f2301c293f1e77a9",
+              "locator": "r_9d3f4c9fd4026a3508e6cd9a; all seven rule proofs; target_checks 10077:T20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "a3715ed9d413454f4e90bdc5e1046675a9fb807982431a0e66a1e1bc21d7222e",
+              "locator": "definition of r_9d3f4c9fd4026a3508e6cd9a"
+            }
+          ]
+        },
+        "executable_validity": {
+          "status": "pass",
+          "reason": "The declared positive rule has bound typed variables and no outcome premise. Direct independent audit verifies every recorded proof conclusion, premise match, dependency, original evidence ID and admitted positive fact. Finite rule search reports no errors or truncation; concept search truncation remains distinct.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/rule/search-input.json",
+              "sha256": "26b51e797acc46267454396bb7187afa24d1a50b8dd63918ac3c40e65ea96b28",
+              "locator": "source and pre-evaluated concept facts; targets kept separately"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "389821dfbd5c3c28ac795e1d08a62e33a347447193a1aa28f2301c293f1e77a9",
+              "locator": "r_9d3f4c9fd4026a3508e6cd9a; all seven rule proofs; target_checks 10077:T20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "a3715ed9d413454f4e90bdc5e1046675a9fb807982431a0e66a1e1bc21d7222e",
+              "locator": "definition of r_9d3f4c9fd4026a3508e6cd9a"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/concept/synthesis.json",
+              "sha256": "9130b51d0f3b7b37fc638a89b11368f2f7828524cd19f4983af41fd3981a00bf",
+              "locator": "concept values and unknown qualifications; bounded candidate workspace"
+            }
+          ]
+        },
+        "applicability": {
+          "status": "pass",
+          "reason": "The single active rule concludes only response occurrence. Its actor/topic scope is supported for each of seven pairs and does not equate responding, willingness, knowledge or satisfaction. No general transfer to unspecified donation commitments is claimed.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+              "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+              "locator": "conversation turns 3-6, 8-9, 13-15, 18-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "79b09ee7733fd178a5261a44f5892df38f6d66a3781705dc86d52d3647b9e6c9",
+              "locator": "response_link fields, targets 10077:T20, gaps 10077:G-reason and G-recipient"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "389821dfbd5c3c28ac795e1d08a62e33a347447193a1aa28f2301c293f1e77a9",
+              "locator": "r_9d3f4c9fd4026a3508e6cd9a; all seven rule proofs; target_checks 10077:T20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "a3715ed9d413454f4e90bdc5e1046675a9fb807982431a0e66a1e1bc21d7222e",
+              "locator": "definition of r_9d3f4c9fd4026a3508e6cd9a"
+            }
+          ]
+        },
+        "reconstruction": {
+          "status": "fail",
+          "reason": "The supplied final target is persuadee commits_donation(25), sourced at turn 20. No inferred fact or rule head reaches commits_donation; target_checks explicitly records unknown with no matching or rival commitment. Response reconstruction cannot fulfill the requested donation-choice reconstruction. The original dialogue supplies no explicit persuadee reasoning chain for the final amount, so a source-supported repair is not presently available.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+              "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+              "locator": "conversation turns 3-6, 8-9, 13-15, 18-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "79b09ee7733fd178a5261a44f5892df38f6d66a3781705dc86d52d3647b9e6c9",
+              "locator": "response_link fields, targets 10077:T20, gaps 10077:G-reason and G-recipient"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "389821dfbd5c3c28ac795e1d08a62e33a347447193a1aa28f2301c293f1e77a9",
+              "locator": "r_9d3f4c9fd4026a3508e6cd9a; all seven rule proofs; target_checks 10077:T20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "a3715ed9d413454f4e90bdc5e1046675a9fb807982431a0e66a1e1bc21d7222e",
+              "locator": "definition of r_9d3f4c9fd4026a3508e6cd9a"
+            }
+          ]
+        },
+        "counterexamples": {
+          "status": "pass",
+          "reason": "The original dialogue includes a response explicitly admitting not knowing (turns 8-9), a non-organization response to the charity question (4-5), and qualified hypothetical contributions (14-15, 18-19). The active rule makes only response-occurrence claims and does not incorrectly conclude resolved knowledge, common recipient, actual giving or a 25 commitment in these counterexamples. Coverage is one development dialogue, not an unseen generality test.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+              "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+              "locator": "conversation turns 3-6, 8-9, 13-15, 18-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "79b09ee7733fd178a5261a44f5892df38f6d66a3781705dc86d52d3647b9e6c9",
+              "locator": "response_link fields, targets 10077:T20, gaps 10077:G-reason and G-recipient"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/rule/search.json",
+              "sha256": "389821dfbd5c3c28ac795e1d08a62e33a347447193a1aa28f2301c293f1e77a9",
+              "locator": "r_9d3f4c9fd4026a3508e6cd9a; all seven rule proofs; target_checks 10077:T20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/rule/candidate-registry.json",
+              "sha256": "a3715ed9d413454f4e90bdc5e1046675a9fb807982431a0e66a1e1bc21d7222e",
+              "locator": "definition of r_9d3f4c9fd4026a3508e6cd9a"
+            }
+          ]
+        }
+      }
+    },
+    "provenance": {
+      "independence": "Independent of case extraction/construction; previously authored harness tests, not external-human validation.",
+      "inputs_accessed": "Permitted frozen source, contracts and observation/concept/rule artifacts only; no preregistration or expected verdict notes.",
+      "method": "Original dialogue reading, exact active definition inspection and independent direct audit of all initial/concept/rule proofs. Pinned runtime was not rerun; proof validity was checked directly."
+    },
+    "metrics": {
+      "unique_decision_cases": 1,
+      "choice_targets": 1,
+      "choice_targets_reconstructed": 0,
+      "active_rule_candidates": 1,
+      "canonical_rule_instances": 7,
+      "recorded_facts": 276,
+      "recorded_proofs": 276,
+      "commitment_conclusions": 0,
+      "response_conclusions": 7,
+      "proof_audit_errors": 0,
+      "validate_cases": 0,
+      "test_cases": 0
+    },
+    "candidate_dispositions": [
+      {
+        "id": "r_9d3f4c9fd4026a3508e6cd9a",
+        "disposition": "source-supported narrowly scoped response rule; no donation explanation; not admitted as reusable theory",
+        "reason": "Distinctness and intermediate scope reviewed, but independent usefulness beyond an already explicit response relation and broader reuse/counterexamples are insufficient for full tested-theory registration."
+      }
+    ],
+    "prediction": {
+      "available": false,
+      "reason": "Unmasked retrospective source; only reconstruction is declared."
+    },
+    "limitations": [
+      "No independent protected checks are configured.",
+      "No inference can identify actual internal reasoning from the final matching declaration alone.",
+      "Concept search leaves 51 ground sets unvisited; finite rule proof search completion does not supply missing meaning or source evidence."
+    ],
+    "artifacts": [
+      "audit.json"
+    ]
+  },
+  "feedback": [
+    {
+      "id": "10077:F-explanation-unresolved-choice",
+      "from_stage": "evaluation",
+      "to_stage": "manager",
+      "kind": "source-absent-reasoning",
+      "basis": "proposal",
+      "affected_ids": [
+        "10077",
+        "10077:T20"
+      ],
+      "problem": "The active source-grounded response rule yields seven response occurrences but no donation commitment reconstruction. The dialogue states the final 25 declaration while leaving the persuadee reason chain and recipient/currency/final schedule unresolved.",
+      "evidence": [
+        "10077:E06",
+        "10077:E15",
+        "10077:E18",
+        "10077:E20",
+        "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/stages/evaluation/r0001/upstream/rule/search.json#target_checks[10077:T20]",
+        "10077:G-reason"
+      ],
+      "requested_change": "Preserve this bounded run as unresolved for donation-choice reconstruction. Do not convert final target atoms into premises or erase probable/conditional qualifications to force a match. A new sourced reasoning account or deliberately different explanatory scope requires a fresh declared input/run."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "registered_at": "2026-10-04T21:07:23.898664+00:00",
+  "case_id": "3771",
+  "selection": "One additional real proposal dialogue using the same frozen input family and bounds, selected as the lowest numeric development ID not used in experiments 01.",
+  "mode": "reconstruction",
+  "question": "Can the current two-loop workflow preserve this full dialogue and construct a source-supported explanation within its fixed rule family?",
+  "expectation": "Linked response rules can be valid without explaining a donation declaration; leave missing reasoning unresolved. No target premise or forced admission.",
+  "scope": "Single development diagnostic. Manager supplies vocabulary, rule family, budgets and dispatch. Fresh phase reviewers without prior run verdicts. No broader efficiency or predictive accuracy claim.",
+  "parent": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run",
+  "bounds": {
+    "max_iterations": 2,
+    "max_dispatches": 12,
+    "worker_timeout_seconds": 120,
+    "synthesis": {
+      "max_body_size": 2,
+      "max_candidates": 50,
+      "max_ground_sets": 300
+    },
+    "rule_search": {
+      "max_candidates": 30,
+      "max_steps": 10000
+    }
+  },
+  "implementation_manifest": "implementation-manifest.json"
+}

@@ -1,0 +1,11 @@
+{
+  "registered_at": "2026-10-04T21:36:51.796295+00:00",
+  "parent": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/run",
+  "case_id": "3771",
+  "question": "Does the implemented constructor repair transport all eligible observed facts without changing source meanings, qualifications or declared rule families?",
+  "fixed": "Fix computational provenance mapping while holding the original 23-turn source, observation account, vocabulary, rule family and search budgets fixed; fresh phase reviews required.",
+  "changed": "json-constructors-2 source fact projection; instruction protocol 2.2 with field/citation schema clarifications.",
+  "predictions": "Source facts should regain observation provenance and response proofs while donation remains unknown under the unchanged family.",
+  "review_design": "Fresh representation and explanation contexts independent of construction, seeing only permitted frozen evidence; previous verdicts and root predictions withheld.",
+  "cost_scope": "Configured subprocess calls/time measured; agent/token costs not metered."
+}

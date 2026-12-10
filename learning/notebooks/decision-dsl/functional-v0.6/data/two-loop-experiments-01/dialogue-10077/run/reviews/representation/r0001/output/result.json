@@ -1,0 +1,217 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "Source-grounded representation is adequate within recorded vocabulary and search bounds; no theory admission.",
+  "payload": {
+    "gate": {
+      "phase": "representation",
+      "reviewer": "case-specific-independent-evaluator-/root/loop_validation",
+      "checks": {
+        "source_fidelity": {
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+              "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+              "locator": "conversation turns 1-20; particularly 6, 14-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "79b09ee7733fd178a5261a44f5892df38f6d66a3781705dc86d52d3647b9e6c9",
+              "locator": "observations, claim_records, evidence_records, coverage, gaps and targets"
+            }
+          ],
+          "reason": "Every source evidence span matches the original dialogue; speaker attribution, report occurrence versus external truth, and final target-only declaration are preserved."
+        },
+        "semantic_coverage": {
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+              "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+              "locator": "conversation turns 1-20; particularly 6, 14-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "79b09ee7733fd178a5261a44f5892df38f6d66a3781705dc86d52d3647b9e6c9",
+              "locator": "observations, claim_records, evidence_records, coverage, gaps and targets"
+            }
+          ],
+          "reason": "All 20 turns have explicit dispositions and full claim records. Decision-relevant recipient, amounts, reasons, response links and final declaration remain available; missing distinctions are explicit gaps rather than silently supplied."
+        },
+        "concept_meaning": {
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+              "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+              "locator": "conversation turns 1-20; particularly 6, 14-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "79b09ee7733fd178a5261a44f5892df38f6d66a3781705dc86d52d3647b9e6c9",
+              "locator": "observations, claim_records, evidence_records, coverage, gaps and targets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "9130b51d0f3b7b37fc638a89b11368f2f7828524cd19f4983af41fd3981a00bf",
+              "locator": "all aliases/candidates executable bodies and evaluations; search.stop_reason and unvisited_ground_sets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/reviews/representation/r0001/upstream/concept/candidate-registry.json",
+              "sha256": "e54a55a8e3ce2158de493d4b35a68829b07de9a79e8ed6cef1011fcb7ff63544",
+              "locator": "all generated candidate definitions; no outcome predicates in concept bodies"
+            }
+          ],
+          "reason": "All generated bodies are typed Boolean conjunctions, not inferred causal reasons or satisfaction. Independent direct matching of every alias/candidate evaluation against frozen observations agrees with recorded values. The linked question/response composition preserves asker and topic. Broad actor-only conjunctions mean co-presence only and need separate explanation review before supporting a stronger head."
+        },
+        "uncertainty": {
+          "status": "pass",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/inputs/source/r0001/000-source.json",
+              "sha256": "619865eaaf95352ab4a99aab410bf3480215f34a6ecefcd51e88bc82b80e90a5",
+              "locator": "conversation turns 1-20; particularly 6, 14-20"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "79b09ee7733fd178a5261a44f5892df38f6d66a3781705dc86d52d3647b9e6c9",
+              "locator": "observations, claim_records, evidence_records, coverage, gaps and targets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "9130b51d0f3b7b37fc638a89b11368f2f7828524cd19f4983af41fd3981a00bf",
+              "locator": "all aliases/candidates executable bodies and evaluations; search.stop_reason and unvisited_ground_sets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/dialogue-10077/run/reviews/representation/r0001/upstream/concept/candidate-registry.json",
+              "sha256": "e54a55a8e3ce2158de493d4b35a68829b07de9a79e8ed6cef1011fcb7ff63544",
+              "locator": "all generated candidate definitions; no outcome predicates in concept bodies"
+            }
+          ],
+          "reason": "Unknown event dates remain null, utterance indices remain separate, conditional/probable willingness yields unknown rather than an asserted commitment, and response occurrence does not resolve uncertainty. Recipient/schedule/execution and hidden reasoning gaps are explicit."
+        }
+      }
+    },
+    "provenance": {
+      "independence": "Independent of extraction/construction of these cases; reviewer previously authored harness tests and is not external-human validation.",
+      "inputs_accessed": "Pinned request contracts, original source and permitted observation/concept artifacts only; no preregistration, hypotheses, fixture judgments, manager expected verdicts or protected checks.",
+      "method": "Full dialogue and claim/observation reading plus independent direct body/evaluation and exact-span/hash audit. No LLM semantic worker was replayed; no network or model backend invoked."
+    },
+    "metrics": {
+      "unique_cases_reviewed": 1,
+      "source_turns_reviewed": 20,
+      "typed_observations": 27,
+      "aliases": 5,
+      "composed_candidates": 20,
+      "evaluation_value_counts": {
+        "true": 269,
+        "unknown": 95
+      },
+      "exact_span_mismatches": 0,
+      "independent_boolean_evaluation_mismatches": 0
+    },
+    "bounds": {
+      "material_rows": 27,
+      "ground_sets_visited": 300,
+      "ground_sets_total": 351,
+      "unvisited_ground_sets": 51,
+      "unvisited_variants": 0,
+      "stop_reason": "max_ground_sets",
+      "alias_count": 5,
+      "composition_count": 20
+    },
+    "candidate_dispositions": [
+      {
+        "id": "c_01c3c1c537a6e9c3a63a",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_1c323ce70cc68a8bb9bf",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_1ceeef87b111d2b289ed",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_21846f51f049e72fbec4",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_24ba7dca3cf3549d0253",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_2ae4f5a13d84ce7a9c41",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_3d741558dc68614265fb",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_3d9bed277acef4731f1d",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_4e0bb1639818cb675e47",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_55ae9d5ae08d4259bcb8",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_8c32a66b7569c4c389a7",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_9337f742499f8ca631c0",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_9631dce62cc223dc1a43",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_96677658074c2a46a800",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_aedb804a6b202e57c4cf",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_b31312b59d031c45452d",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_d4a174d42e3533fbbe4b",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_dbd732bd6b821266484e",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_f17240508c9e37b343e0",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      },
+      {
+        "id": "c_f5c77ffc053164ec0ee8",
+        "disposition": "operational-conjunction-reviewed; hypothesis only; no useful-theory admission"
+      }
+    ],
+    "limits": [
+      "Concept search stopped at 300 of 351 ground sets, leaving 51 unvisited. Passing bounded review does not claim exhaustive abstraction.",
+      "No rules or protected check artifacts are available in this phase.",
+      "No source independently proves actual donation execution or the persuadee hidden reasoning.",
+      "Full claims and gaps are preserved in semantic sidecars; fixed executable vocabulary cannot compute quantity ranges, recipient identity or qualification-specific donation commitments."
+    ],
+    "artifacts": [
+      "audit.json"
+    ]
+  },
+  "feedback": []
+}

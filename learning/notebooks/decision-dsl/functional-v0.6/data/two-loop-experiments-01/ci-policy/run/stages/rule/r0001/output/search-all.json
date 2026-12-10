@@ -1,0 +1,1574 @@
+{
+  "generator": "typed-positive-rules-1",
+  "status": "complete",
+  "input_digest": "ca4493383dc0272ed75c53ec",
+  "bounds": {
+    "max_candidates": 50,
+    "max_template_variants": 1000,
+    "max_input_facts": 10000,
+    "max_steps": 10000,
+    "max_facts": 1000,
+    "max_proofs": 2000,
+    "max_depth": 8
+  },
+  "candidates": [
+    {
+      "id": "r_070342d827e78cae2b023929",
+      "definition": {
+        "parameters": [
+          {
+            "name": "dependent",
+            "type": "DependentJob"
+          },
+          {
+            "name": "prerequisite",
+            "type": "PrerequisiteJob"
+          },
+          {
+            "name": "run",
+            "type": "Run"
+          }
+        ],
+        "premises": [
+          {
+            "predicate": "c_bdda15f30edb077a24b1",
+            "arguments": [
+              "dependent",
+              "prerequisite",
+              "run"
+            ]
+          }
+        ],
+        "head": {
+          "predicate": "dependency_satisfied",
+          "arguments": [
+            "dependent",
+            "prerequisite",
+            "run"
+          ]
+        },
+        "meaning": "The named prerequisite succeeded in the same run for the dependent job; this does not establish execution or success of all other prerequisites."
+      },
+      "origins": [
+        {
+          "template_id": "dependency-status",
+          "slots": {
+            "linked": "c_bdda15f30edb077a24b1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "r_ca4b4a104279ae8d4ccac8c4",
+      "definition": {
+        "parameters": [
+          {
+            "name": "dependent",
+            "type": "DependentJob"
+          },
+          {
+            "name": "prerequisite",
+            "type": "PrerequisiteJob"
+          },
+          {
+            "name": "run",
+            "type": "Run"
+          }
+        ],
+        "premises": [
+          {
+            "predicate": "c_bdda15f30edb077a24b1",
+            "arguments": [
+              "dependent",
+              "prerequisite",
+              "run"
+            ]
+          }
+        ],
+        "head": {
+          "predicate": "job_started",
+          "arguments": [
+            "dependent",
+            "run"
+          ]
+        },
+        "meaning": "Challenge hypothesis: a successful linked prerequisite establishes that the dependent job started."
+      },
+      "origins": [
+        {
+          "template_id": "dependency-implies-execution",
+          "slots": {
+            "linked": "c_bdda15f30edb077a24b1"
+          }
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "ci-missing",
+      "facts": [
+        {
+          "id": "f_2926a95a2be023bf87a83215",
+          "atom": {
+            "predicate": "c_802ddc107d42633f6fc2",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "test"
+              },
+              {
+                "type": "Run",
+                "value": "D"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "test"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_88b53c3db9131e3453711515"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-missing:E-context"
+          ]
+        },
+        {
+          "id": "f_5aad7e20ffe80a9291e7afbc",
+          "atom": {
+            "predicate": "needs",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "test"
+              },
+              {
+                "type": "Run",
+                "value": "D"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_35469bc62a9f85d8025c97be"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-missing:E-context"
+          ]
+        }
+      ],
+      "proofs": [
+        {
+          "id": "p_35469bc62a9f85d8025c97be",
+          "kind": "observation",
+          "source_id": "ci-missing:O-needs-test",
+          "conclusion_id": "f_5aad7e20ffe80a9291e7afbc",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-missing:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_88b53c3db9131e3453711515",
+          "kind": "concept",
+          "source_id": "c_802ddc107d42633f6fc2:0",
+          "conclusion_id": "f_2926a95a2be023bf87a83215",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-missing:E-context"
+          ],
+          "depth": 0
+        }
+      ],
+      "blocked": [
+        {
+          "rule_id": "r_070342d827e78cae2b023929",
+          "reason": "c_bdda15f30edb077a24b1",
+          "absence": "unknown",
+          "phase": "during-search"
+        },
+        {
+          "rule_id": "r_ca4b4a104279ae8d4ccac8c4",
+          "reason": "c_bdda15f30edb077a24b1",
+          "absence": "unknown",
+          "phase": "during-search"
+        }
+      ],
+      "search": {
+        "steps": 4,
+        "stop_reasons": [],
+        "exhausted": true,
+        "unvisited": 0
+      }
+    },
+    {
+      "case_id": "ci-other-job",
+      "facts": [
+        {
+          "id": "f_4cf7b26969de9d2adffade68",
+          "atom": {
+            "predicate": "needs",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "test"
+              },
+              {
+                "type": "Run",
+                "value": "C"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_d727eb4e326a9fba4a8ba3ac"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-other-job:E-context"
+          ]
+        },
+        {
+          "id": "f_82a1664494f7e66fb3a31994",
+          "atom": {
+            "predicate": "c_802ddc107d42633f6fc2",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "test"
+              },
+              {
+                "type": "Run",
+                "value": "C"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "test"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_93f1c9b48d3cf19216acfd51"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-other-job:E-context"
+          ]
+        },
+        {
+          "id": "f_8cd7720c723cb1d525bf1a7a",
+          "atom": {
+            "predicate": "succeeded",
+            "arguments": [
+              {
+                "type": "PrerequisiteJob",
+                "value": "build"
+              },
+              {
+                "type": "Run",
+                "value": "C"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_dada92b6a8e508765f815237"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-other-job:E-context"
+          ]
+        },
+        {
+          "id": "f_ae7c0f3d13c618d9b711e96c",
+          "atom": {
+            "predicate": "c_8c28efc19f83d1063274",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "test"
+              },
+              {
+                "type": "Run",
+                "value": "C"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "build"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_19c1231f2887f13f4131f50a"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-other-job:E-context"
+          ]
+        }
+      ],
+      "proofs": [
+        {
+          "id": "p_19c1231f2887f13f4131f50a",
+          "kind": "concept",
+          "source_id": "c_8c28efc19f83d1063274:1",
+          "conclusion_id": "f_ae7c0f3d13c618d9b711e96c",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-other-job:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_93f1c9b48d3cf19216acfd51",
+          "kind": "concept",
+          "source_id": "c_802ddc107d42633f6fc2:1",
+          "conclusion_id": "f_82a1664494f7e66fb3a31994",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-other-job:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_d727eb4e326a9fba4a8ba3ac",
+          "kind": "observation",
+          "source_id": "ci-other-job:O-needs-test",
+          "conclusion_id": "f_4cf7b26969de9d2adffade68",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-other-job:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_dada92b6a8e508765f815237",
+          "kind": "observation",
+          "source_id": "ci-other-job:O-succeeded-build-C",
+          "conclusion_id": "f_8cd7720c723cb1d525bf1a7a",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-other-job:E-context"
+          ],
+          "depth": 0
+        }
+      ],
+      "blocked": [
+        {
+          "rule_id": "r_070342d827e78cae2b023929",
+          "reason": "c_bdda15f30edb077a24b1",
+          "absence": "unknown",
+          "phase": "during-search"
+        },
+        {
+          "rule_id": "r_ca4b4a104279ae8d4ccac8c4",
+          "reason": "c_bdda15f30edb077a24b1",
+          "absence": "unknown",
+          "phase": "during-search"
+        }
+      ],
+      "search": {
+        "steps": 8,
+        "stop_reasons": [],
+        "exhausted": true,
+        "unvisited": 0
+      }
+    },
+    {
+      "case_id": "ci-other-run",
+      "facts": [
+        {
+          "id": "f_0c0e578a3b22de2804059324",
+          "atom": {
+            "predicate": "needs",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "B"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_1d6e7c51da7ad11cb22537a6"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-other-run:E-context"
+          ]
+        },
+        {
+          "id": "f_1b599379d246376e95cec41d",
+          "atom": {
+            "predicate": "c_5d3a945fa61f11f288d0",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "B"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_33adc4cf395ef0534da49fca"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-other-run:E-context"
+          ]
+        },
+        {
+          "id": "f_61e9fd2da235c816c41d0d13",
+          "atom": {
+            "predicate": "c_802ddc107d42633f6fc2",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "B"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_16e04d727f89d78382ddce03"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-other-run:E-context"
+          ]
+        },
+        {
+          "id": "f_d65ba387ae1052fcccf2e28a",
+          "atom": {
+            "predicate": "succeeded",
+            "arguments": [
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_13f25f5c393e7597802baeb9"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-other-run:E-context"
+          ]
+        }
+      ],
+      "proofs": [
+        {
+          "id": "p_13f25f5c393e7597802baeb9",
+          "kind": "observation",
+          "source_id": "ci-other-run:O-succeeded-job1-A",
+          "conclusion_id": "f_d65ba387ae1052fcccf2e28a",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-other-run:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_16e04d727f89d78382ddce03",
+          "kind": "concept",
+          "source_id": "c_802ddc107d42633f6fc2:2",
+          "conclusion_id": "f_61e9fd2da235c816c41d0d13",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-other-run:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_1d6e7c51da7ad11cb22537a6",
+          "kind": "observation",
+          "source_id": "ci-other-run:O-needs-job1",
+          "conclusion_id": "f_0c0e578a3b22de2804059324",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-other-run:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_33adc4cf395ef0534da49fca",
+          "kind": "concept",
+          "source_id": "c_5d3a945fa61f11f288d0:3",
+          "conclusion_id": "f_1b599379d246376e95cec41d",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-other-run:E-context"
+          ],
+          "depth": 0
+        }
+      ],
+      "blocked": [
+        {
+          "rule_id": "r_070342d827e78cae2b023929",
+          "reason": "c_bdda15f30edb077a24b1",
+          "absence": "unknown",
+          "phase": "during-search"
+        },
+        {
+          "rule_id": "r_ca4b4a104279ae8d4ccac8c4",
+          "reason": "c_bdda15f30edb077a24b1",
+          "absence": "unknown",
+          "phase": "during-search"
+        }
+      ],
+      "search": {
+        "steps": 8,
+        "stop_reasons": [],
+        "exhausted": true,
+        "unvisited": 0
+      }
+    },
+    {
+      "case_id": "ci-positive",
+      "facts": [
+        {
+          "id": "f_411adfbb6127d791e90be6a0",
+          "atom": {
+            "predicate": "succeeded",
+            "arguments": [
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_4b9d63149ee17654a3976bd3"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_4d1dcdda08ce0bf9c5913e89",
+          "atom": {
+            "predicate": "c_bdda15f30edb077a24b1",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_119edfd93f03e3e00cca378e"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_64144325bfba9a3abb3cad44",
+          "atom": {
+            "predicate": "c_8c28efc19f83d1063274",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_edf422f7397a3ac8e3f32cbd"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_8017c580d5cbdcc378446bb4",
+          "atom": {
+            "predicate": "c_5d3a945fa61f11f288d0",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_ef04e73109f7425b6ca86d37"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_82ee10791c55d218720af41e",
+          "atom": {
+            "predicate": "job_started",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_6ba0bcb69ebe41c21fadcce5"
+          ],
+          "depth": 1,
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_d2dfb89aaf2975751855639f",
+          "atom": {
+            "predicate": "needs",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_db1260acfb9cd0a2059fd021"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_e4e3a687388dda1952012af9",
+          "atom": {
+            "predicate": "c_802ddc107d42633f6fc2",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_bc9efdb087dc205f8ce210a0"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ]
+        },
+        {
+          "id": "f_f266c2c6a6c87ecbe4408f8e",
+          "atom": {
+            "predicate": "dependency_satisfied",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job2"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "A"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_f01a1db7897748bb35cda64c"
+          ],
+          "depth": 1,
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ]
+        }
+      ],
+      "proofs": [
+        {
+          "id": "p_119edfd93f03e3e00cca378e",
+          "kind": "concept",
+          "source_id": "c_bdda15f30edb077a24b1:5",
+          "conclusion_id": "f_4d1dcdda08ce0bf9c5913e89",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_4b9d63149ee17654a3976bd3",
+          "kind": "observation",
+          "source_id": "ci-positive:O-succeeded-job1-A",
+          "conclusion_id": "f_411adfbb6127d791e90be6a0",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_6ba0bcb69ebe41c21fadcce5",
+          "kind": "rule",
+          "rule_id": "r_ca4b4a104279ae8d4ccac8c4",
+          "conclusion_id": "f_82ee10791c55d218720af41e",
+          "dependencies": [
+            "f_4d1dcdda08ce0bf9c5913e89"
+          ],
+          "bindings": {
+            "dependent": {
+              "type": "DependentJob",
+              "value": "job2"
+            },
+            "prerequisite": {
+              "type": "PrerequisiteJob",
+              "value": "job1"
+            },
+            "run": {
+              "type": "Run",
+              "value": "A"
+            }
+          },
+          "depth": 1,
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ]
+        },
+        {
+          "id": "p_bc9efdb087dc205f8ce210a0",
+          "kind": "concept",
+          "source_id": "c_802ddc107d42633f6fc2:3",
+          "conclusion_id": "f_e4e3a687388dda1952012af9",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_db1260acfb9cd0a2059fd021",
+          "kind": "observation",
+          "source_id": "ci-positive:O-needs-job1",
+          "conclusion_id": "f_d2dfb89aaf2975751855639f",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_edf422f7397a3ac8e3f32cbd",
+          "kind": "concept",
+          "source_id": "c_8c28efc19f83d1063274:4",
+          "conclusion_id": "f_64144325bfba9a3abb3cad44",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_ef04e73109f7425b6ca86d37",
+          "kind": "concept",
+          "source_id": "c_5d3a945fa61f11f288d0:4",
+          "conclusion_id": "f_8017c580d5cbdcc378446bb4",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_f01a1db7897748bb35cda64c",
+          "kind": "rule",
+          "rule_id": "r_070342d827e78cae2b023929",
+          "conclusion_id": "f_f266c2c6a6c87ecbe4408f8e",
+          "dependencies": [
+            "f_4d1dcdda08ce0bf9c5913e89"
+          ],
+          "bindings": {
+            "dependent": {
+              "type": "DependentJob",
+              "value": "job2"
+            },
+            "prerequisite": {
+              "type": "PrerequisiteJob",
+              "value": "job1"
+            },
+            "run": {
+              "type": "Run",
+              "value": "A"
+            }
+          },
+          "depth": 1,
+          "evidence_ids": [
+            "ci-positive:E-context"
+          ]
+        }
+      ],
+      "blocked": [],
+      "search": {
+        "steps": 28,
+        "stop_reasons": [],
+        "exhausted": true,
+        "unvisited": 0
+      }
+    },
+    {
+      "case_id": "ci-two-prerequisites",
+      "facts": [
+        {
+          "id": "f_0b66f3bfe7960b79aa4737a0",
+          "atom": {
+            "predicate": "dependency_satisfied",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_1dc644c7c67ddc3e09403d26"
+          ],
+          "depth": 1,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "f_24420669c02f873d727dfe32",
+          "atom": {
+            "predicate": "c_802ddc107d42633f6fc2",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job2"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job2"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_3d53d1ec225dec524d96db4f"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "f_2786d3f4549da91bbaa39f62",
+          "atom": {
+            "predicate": "c_802ddc107d42633f6fc2",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job2"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_7beb53d2b363fe013af7a1dd"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "f_2cf487a7bc4a0fbe9819ce26",
+          "atom": {
+            "predicate": "succeeded",
+            "arguments": [
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_40ae89a951d15efb1fe0a268"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "f_408e9e9c0140287ab3ad8b52",
+          "atom": {
+            "predicate": "c_bdda15f30edb077a24b1",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_dafe07b310cae71a78b59812"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "f_524ffc8e146dc6b10dc1d1e1",
+          "atom": {
+            "predicate": "c_8c28efc19f83d1063274",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_639793c1afaa4c12ca8c332b"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "f_567f302a67bdc58c58703962",
+          "atom": {
+            "predicate": "job_started",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_1e9c98e0c8aa522eec77c60c"
+          ],
+          "depth": 1,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "f_60c5c0bca614176bb1724868",
+          "atom": {
+            "predicate": "needs",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_0eb219a4c00697e679f51009"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "f_89fb4e5a7733243b03002049",
+          "atom": {
+            "predicate": "c_5d3a945fa61f11f288d0",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_b693fe1336a1b1716a26d605"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "f_98466586fbe28d90c6940087",
+          "atom": {
+            "predicate": "c_802ddc107d42633f6fc2",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job2"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_93a817aaad49427ab089a214"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "f_9ffe03f367707808cfbe9c6a",
+          "atom": {
+            "predicate": "c_802ddc107d42633f6fc2",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_4a1967d208fc3211698614ad"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "f_ae2c2b29873eceb0b5012755",
+          "atom": {
+            "predicate": "needs",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job2"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_510ef1f4e39ee0a7d3d105a8"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "f_fcabb32ee64bb8070f0aadaa",
+          "atom": {
+            "predicate": "c_8c28efc19f83d1063274",
+            "arguments": [
+              {
+                "type": "DependentJob",
+                "value": "job3"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job2"
+              },
+              {
+                "type": "Run",
+                "value": "E"
+              },
+              {
+                "type": "PrerequisiteJob",
+                "value": "job1"
+              }
+            ]
+          },
+          "proof_ids": [
+            "p_955c3b502ab8437f545f7efd"
+          ],
+          "depth": 0,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        }
+      ],
+      "proofs": [
+        {
+          "id": "p_0eb219a4c00697e679f51009",
+          "kind": "observation",
+          "source_id": "ci-two-prerequisites:O-needs-job1",
+          "conclusion_id": "f_60c5c0bca614176bb1724868",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_1dc644c7c67ddc3e09403d26",
+          "kind": "rule",
+          "rule_id": "r_070342d827e78cae2b023929",
+          "conclusion_id": "f_0b66f3bfe7960b79aa4737a0",
+          "dependencies": [
+            "f_408e9e9c0140287ab3ad8b52"
+          ],
+          "bindings": {
+            "dependent": {
+              "type": "DependentJob",
+              "value": "job3"
+            },
+            "prerequisite": {
+              "type": "PrerequisiteJob",
+              "value": "job1"
+            },
+            "run": {
+              "type": "Run",
+              "value": "E"
+            }
+          },
+          "depth": 1,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "p_1e9c98e0c8aa522eec77c60c",
+          "kind": "rule",
+          "rule_id": "r_ca4b4a104279ae8d4ccac8c4",
+          "conclusion_id": "f_567f302a67bdc58c58703962",
+          "dependencies": [
+            "f_408e9e9c0140287ab3ad8b52"
+          ],
+          "bindings": {
+            "dependent": {
+              "type": "DependentJob",
+              "value": "job3"
+            },
+            "prerequisite": {
+              "type": "PrerequisiteJob",
+              "value": "job1"
+            },
+            "run": {
+              "type": "Run",
+              "value": "E"
+            }
+          },
+          "depth": 1,
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ]
+        },
+        {
+          "id": "p_3d53d1ec225dec524d96db4f",
+          "kind": "concept",
+          "source_id": "c_802ddc107d42633f6fc2:7",
+          "conclusion_id": "f_24420669c02f873d727dfe32",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_40ae89a951d15efb1fe0a268",
+          "kind": "observation",
+          "source_id": "ci-two-prerequisites:O-succeeded-job1-E",
+          "conclusion_id": "f_2cf487a7bc4a0fbe9819ce26",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_4a1967d208fc3211698614ad",
+          "kind": "concept",
+          "source_id": "c_802ddc107d42633f6fc2:4",
+          "conclusion_id": "f_9ffe03f367707808cfbe9c6a",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_510ef1f4e39ee0a7d3d105a8",
+          "kind": "observation",
+          "source_id": "ci-two-prerequisites:O-needs-job2",
+          "conclusion_id": "f_ae2c2b29873eceb0b5012755",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_639793c1afaa4c12ca8c332b",
+          "kind": "concept",
+          "source_id": "c_8c28efc19f83d1063274:5",
+          "conclusion_id": "f_524ffc8e146dc6b10dc1d1e1",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_7beb53d2b363fe013af7a1dd",
+          "kind": "concept",
+          "source_id": "c_802ddc107d42633f6fc2:6",
+          "conclusion_id": "f_2786d3f4549da91bbaa39f62",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_93a817aaad49427ab089a214",
+          "kind": "concept",
+          "source_id": "c_802ddc107d42633f6fc2:5",
+          "conclusion_id": "f_98466586fbe28d90c6940087",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_955c3b502ab8437f545f7efd",
+          "kind": "concept",
+          "source_id": "c_8c28efc19f83d1063274:6",
+          "conclusion_id": "f_fcabb32ee64bb8070f0aadaa",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_b693fe1336a1b1716a26d605",
+          "kind": "concept",
+          "source_id": "c_5d3a945fa61f11f288d0:5",
+          "conclusion_id": "f_89fb4e5a7733243b03002049",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ],
+          "depth": 0
+        },
+        {
+          "id": "p_dafe07b310cae71a78b59812",
+          "kind": "concept",
+          "source_id": "c_bdda15f30edb077a24b1:6",
+          "conclusion_id": "f_408e9e9c0140287ab3ad8b52",
+          "dependencies": [],
+          "evidence_ids": [
+            "ci-two-prerequisites:E-context"
+          ],
+          "depth": 0
+        }
+      ],
+      "blocked": [],
+      "search": {
+        "steps": 48,
+        "stop_reasons": [],
+        "exhausted": true,
+        "unvisited": 0
+      }
+    }
+  ],
+  "target_checks": [
+    {
+      "target_id": "ci-positive:T-dependency-job1",
+      "case_id": "ci-positive",
+      "matched_fact_ids": [
+        "f_f266c2c6a6c87ecbe4408f8e"
+      ],
+      "rival_fact_ids": [],
+      "value": "reconstructed"
+    },
+    {
+      "target_id": "ci-other-run:T-dependency-job1",
+      "case_id": "ci-other-run",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    },
+    {
+      "target_id": "ci-other-job:T-dependency-test",
+      "case_id": "ci-other-job",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    },
+    {
+      "target_id": "ci-missing:T-dependency-test",
+      "case_id": "ci-missing",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    },
+    {
+      "target_id": "ci-two-prerequisites:T-dependency-job1",
+      "case_id": "ci-two-prerequisites",
+      "matched_fact_ids": [
+        "f_0b66f3bfe7960b79aa4737a0"
+      ],
+      "rival_fact_ids": [],
+      "value": "reconstructed"
+    },
+    {
+      "target_id": "ci-two-prerequisites:T-dependency-job2",
+      "case_id": "ci-two-prerequisites",
+      "matched_fact_ids": [],
+      "rival_fact_ids": [],
+      "value": "unknown"
+    }
+  ],
+  "excluded_facts": [
+    {
+      "id": "c_bdda15f30edb077a24b1:0",
+      "reason": "not-positive-certain-evidence",
+      "value": "unknown"
+    },
+    {
+      "id": "c_bdda15f30edb077a24b1:2",
+      "reason": "not-positive-certain-evidence",
+      "value": "unknown"
+    },
+    {
+      "id": "c_bdda15f30edb077a24b1:4",
+      "reason": "not-positive-certain-evidence",
+      "value": "unknown"
+    },
+    {
+      "id": "c_bdda15f30edb077a24b1:7",
+      "reason": "not-positive-certain-evidence",
+      "value": "unknown"
+    }
+  ],
+  "errors": [],
+  "search": {
+    "variants_visited": 2,
+    "variants_counted": 2,
+    "unvisited": 0,
+    "stop_reason": null,
+    "input_truncated": false
+  }
+}

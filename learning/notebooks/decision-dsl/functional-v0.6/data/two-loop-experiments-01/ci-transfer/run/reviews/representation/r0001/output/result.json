@@ -1,0 +1,115 @@
+{
+  "stage": "evaluation",
+  "status": "complete",
+  "summary": "Current representation preserves the named dependency/run scope and unknown G result; all representation checks pass within the supplied diagnostic scope, with implementation-independence limits disclosed.",
+  "payload": {
+    "gate": {
+      "phase": "representation",
+      "reviewer": "case-specific-transfer-evaluator-with-implementation-authorship",
+      "checks": {
+        "source_fidelity": {
+          "status": "pass",
+          "rationale": "The four atomic observations reproduce the authored contexts without moving lint success from F into G. Source quote, explanatory summary and scenario assertions retain distinct evidence classes. Neither dependent-job execution nor success of all prerequisites is extracted.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+              "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+              "locator": "contexts[0].words; contexts[1].words; quote; summary; evidence_class"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b1773d098227ed5dd5ba8676526e4b1a560dba4e17e30eecef32d5dccc8fea26",
+              "locator": "observations[0:4]; evidence_records; claim_records; interpretation_contract"
+            }
+          ]
+        },
+        "semantic_coverage": {
+          "status": "pass",
+          "rationale": "The representation covers named dependent job, prerequisite job, run identity, supplied success and diagnostic query scope. Every-prerequisite policy, conditional overrides, absent execution evidence and unspecified G result remain grounded prose claims/gaps. This is adequate for the declared per-prerequisite diagnostic scope, not an executable model of whole-workflow eligibility.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+              "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+              "locator": "summary; contexts"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/scenario/r0001/000-scenario.json",
+              "sha256": "714e6c695c1b14ea19004f6ae86c971823dd430ef164911ee2cdd24472ce7a58",
+              "locator": "scope; evidence_class"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b1773d098227ed5dd5ba8676526e4b1a560dba4e17e30eecef32d5dccc8fea26",
+              "locator": "targets; claim_records; coverage; gaps; interpretation_contract"
+            }
+          ]
+        },
+        "concept_meaning": {
+          "status": "pass",
+          "rationale": "Current bodies and evidence-bearing evaluations have faithful literal conjunction meanings. c_bdda15f30edb077a24b1 joins needs and succeeded on prerequisite and run and is freshly true in F, unknown at the G query. c_5d3a945fa61f11f288d0 deliberately exposes two run parameters; its G/F true value is not same-run dependency satisfaction. Higher-level bodies retain their prior dependency and expansion costs. No outcome or case identity appears in any reviewed body.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "55c6b915f4502b675848f9bc06aa80be5e7d1b97507978e13aab9eea664dbd65",
+              "locator": "prior_concepts[c_bdda15f30edb077a24b1].body/evaluations; candidates[*].body/evaluations/dependencies/expanded_size; aliases"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/reviews/representation/r0001/upstream/concept/candidate-registry.json",
+              "sha256": "60f764a0c81fdb486abaf40248f57398f7c002f4eb60b97b1de31e703b83d370",
+              "locator": "all five current executable definitions"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/reviews/representation/r0001/upstream/concept/synthesis-input.json",
+              "sha256": "7f066d860b6094b21268699412529df4fd2ce3c240ed330e2e7788beb14000c2",
+              "locator": "observations; prior_concepts; absence of targets"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+              "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+              "locator": "contexts[0].words; contexts[1].words"
+            }
+          ]
+        },
+        "uncertainty": {
+          "status": "pass",
+          "rationale": "Missing lint result for G remains unknown, not failure or success. Exact current prior and generated same-run evaluations carry current evidence IDs and explicit missing-observation dispositions. Null event/utterance dates produce no temporal claims. Truth applies to supplied authored assertions, not independently observed workflow execution.",
+          "evidence": [
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/inputs/source/r0001/000-source.json",
+              "sha256": "fc37fa01c50ef6e684b9115b991abace0b55bba4c44fbe61b629f93e3ec16321",
+              "locator": "contexts[1].words; evidence_class"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/reviews/representation/r0001/upstream/observation/semantic-store.json",
+              "sha256": "b1773d098227ed5dd5ba8676526e4b1a560dba4e17e30eecef32d5dccc8fea26",
+              "locator": "gaps; observations[*].truth_scope/event_time/utterance_time; targets[*].observed_outcome"
+            },
+            {
+              "path": "/home/norman/work/paper-copilot/decision-dsl/learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/ci-transfer/run/reviews/representation/r0001/upstream/concept/synthesis.json",
+              "sha256": "55c6b915f4502b675848f9bc06aa80be5e7d1b97507978e13aab9eea664dbd65",
+              "locator": "prior_concepts[c_bdda15f30edb077a24b1].evaluations; candidates[c_bdda15f30edb077a24b1].evaluations; qualifications/missing"
+            }
+          ]
+        }
+      }
+    },
+    "review": "review.json",
+    "case_ids": [
+      "ci-transfer-positive",
+      "ci-transfer-unknown"
+    ],
+    "current_scope": "Authored within-policy named per-prerequisite diagnostic controls; no observed execution or universal transfer claim.",
+    "limitations": [
+      "Lint result in G is absent, not observed failure.",
+      "No dependent-job start, actual workflow execution log or observed gate outcome supplied.",
+      "Conditional overrides and all-prerequisite policy are retained in grounded prose but are not executable operators in this vocabulary.",
+      "Unknown-context override status is unspecified; the diagnostic conjunction is not a full workflow eligibility verdict.",
+      "Rule/program applicability and explanation review are downstream and not performed in this phase.",
+      "Independent prediction, observed workflow outcomes and cross-domain empirical transfer are unavailable.",
+      "No external revalidation of the supplied source quotation was performed."
+    ],
+    "independence": "Independent of this transfer experiment case extraction and pure constructor execution, with implementation-authorship and same-system limitations; not external or implementation-independent validation.",
+    "theory_candidates": []
+  },
+  "feedback": []
+}

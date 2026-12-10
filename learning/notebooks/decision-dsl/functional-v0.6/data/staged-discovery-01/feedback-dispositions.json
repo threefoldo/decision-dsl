@@ -1,0 +1,86 @@
+[
+  {
+    "id": "OBS-VOCAB-01",
+    "routed_record": "feedback/0001.json",
+    "to_stage": "manager",
+    "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+  },
+  {
+    "id": "OBS-SCOPE-01",
+    "routed_record": "feedback/0002.json",
+    "to_stage": "manager",
+    "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+  },
+  {
+    "id": "C-F1",
+    "routed_record": "feedback/0003.json",
+    "to_stage": "manager",
+    "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+  },
+  {
+    "id": "C-F2",
+    "routed_record": "feedback/0004.json",
+    "to_stage": "manager",
+    "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+  },
+  {
+    "id": "C-F3",
+    "routed_record": "feedback/0005.json",
+    "to_stage": "rule",
+    "disposition": "applied in both rule passes: answering never treated as satisfaction or commitment"
+  },
+  {
+    "id": "R-F1",
+    "routed_record": "feedback/0006.json",
+    "to_stage": "evaluation",
+    "disposition": "evaluated in both evaluation passes; seed scope and duplicate paths retained explicitly; no candidate admitted"
+  },
+  {
+    "id": "R-F2",
+    "routed_record": "feedback/0007.json",
+    "to_stage": "manager",
+    "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+  },
+  {
+    "id": "R-F3",
+    "routed_record": "feedback/0008.json",
+    "to_stage": "manager",
+    "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+  },
+  {
+    "id": "R-F4",
+    "routed_record": "feedback/0009.json",
+    "to_stage": "evaluation",
+    "disposition": "evaluated in both evaluation passes; seed scope and duplicate paths retained explicitly; no candidate admitted"
+  },
+  {
+    "id": "R-F5",
+    "routed_record": "feedback/0010.json",
+    "to_stage": "manager",
+    "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+  },
+  {
+    "id": "E-OBS-RANGE-01",
+    "routed_record": "feedback/0011.json",
+    "to_stage": "observation",
+    "disposition": "resolved in observation r0002; skill 1.1; independent evaluation r0002 confirms source fidelity"
+  },
+  {
+    "id": "E-MGR-SEED-SCOPE-01",
+    "routed_record": "feedback/0012.json",
+    "to_stage": "manager",
+    "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+  },
+  {
+    "id": "E-MGR-HISTORICAL-01",
+    "routed_record": "feedback/0013.json",
+    "to_stage": "manager",
+    "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+  },
+  {
+    "id": "E-MGR-PREDICTION-01",
+    "routed_record": "feedback/0014.json",
+    "to_stage": "manager",
+    "disposition": "deferred to a separately pinned run: vocabulary, runtime, seed, source-scope or prediction boundary; no same-run expansion"
+  }
+]

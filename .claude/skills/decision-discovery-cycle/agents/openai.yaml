@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decision Discovery Cycle"
+  short_description: "Run two discovery loops with reviewed theory reuse"
+  default_prompt: "Use $decision-discovery-cycle to run the bounded representation and explanation loops with frozen handoffs and routed feedback."

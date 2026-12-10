@@ -1,13 +1,21 @@
 # Decision DSL design
 
-**Current proposal:** [A first design for reasoning by search](design/search-v2.4/PROPOSAL.md),
+**Current concept/rule discovery:** [functional-v0.6](design/functional-v0.6/DESIGN.md), October 3, 2026.
+The implemented workflow separates observation/concept adequacy from rule/program plausibility.
+Use its [stage operations](design/functional-v0.6/STAGES.md) and
+[manager skill](.claude/skills/decision-discovery-cycle/SKILL.md) for new discovery runs.
+Candidate definitions come from declared executable synthesis/search, with frozen inputs,
+independent phase reviews, and scoped theory accumulation. This does not amend historical
+library contracts or migrate existing DSL programs.
+
+**Earlier search proposal:** [A first design for reasoning by search](design/search-v2.4/PROPOSAL.md),
 design draft 0.2 under [Foundation v2.4](FOUNDATION-v2.4.md), September 26, 2026.
 It specifies the goal, problem space, permitted hypotheses and acceptable explanations.
 The [first-step dataset contract](design/search-v2.4/DATASET-CONTRACT.md) requires executable
 programs on real narrative, dialogue, behavioral and survey cases in the initial milestone.
 It includes the existing batch 01 sources and the five recommended sources from the local review.
 The [sample review](design/search-v2.4/NOTEBOOK-REVIEW.md) records its basis in the three search
-notebooks and earlier designs. Implementation and grammar work are deferred.
+notebooks and earlier designs. That draft deferred implementation and grammar work.
 
 ## Retained v2.2 design
 
