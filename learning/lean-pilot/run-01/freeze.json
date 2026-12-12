@@ -1,0 +1,49 @@
+{
+  "library_sha256": "4e35f269f03b9f15ade76d1c3ec43aecd204e03198ae337788edf340ae5da5c9",
+  "protocol_sha256": "0d23792db7cdd42d188d6e87291bdc6dbd80de9cd6707efdcffcf05a96c19a88",
+  "sleep": {
+    "active": [
+      "priority"
+    ],
+    "development_search_tokens": 2730,
+    "gates": [
+      {
+        "body_tokens_after": 5,
+        "body_tokens_before": 12,
+        "definition_tokens": 37,
+        "disposition": "insufficient compression or distinct tasks",
+        "distinct_rating_pairs": 1,
+        "kernel_audit": "'learned_tally' does not depend on any axioms",
+        "net_lexical_tokens_saved": -30,
+        "participants": 1,
+        "policy": "tally",
+        "uses": 1
+      },
+      {
+        "body_tokens_after": 5,
+        "body_tokens_before": 12,
+        "definition_tokens": 37,
+        "disposition": "active",
+        "distinct_rating_pairs": 13,
+        "kernel_audit": "'learned_priority' does not depend on any axioms",
+        "median_tokens": [
+          130.0,
+          0.0
+        ],
+        "net_lexical_tokens_saved": 103,
+        "paired_trials": 10,
+        "participants": 10,
+        "policy": "priority",
+        "tokens": [
+          1430,
+          130
+        ],
+        "uses": 20
+      }
+    ],
+    "promotion_replay_tokens": 1560,
+    "representation_review_tokens": 10352,
+    "seconds_including_development": 50.4947,
+    "total_tokens": 14642
+  }
+}

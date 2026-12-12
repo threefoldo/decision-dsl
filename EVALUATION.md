@@ -1,10 +1,12 @@
 # Evaluating discovery and reconstruction
 
-## Current discovery gates
+## Current Lean checks
 
-For new concept/rule discovery, use the [functional-v0.6 design](design/functional-v0.6/DESIGN.md)
-and [evaluation-stage skill](.claude/skills/decision-evaluation-stage/SKILL.md).
-Review the two phases separately with original evidence and frozen artifacts:
+Review translated fields against the source separately from the rule calculations. Run `/usr/bin/python3 pages/test_pages.py` after building the pages to compare Lean outputs with the original library calculations and test whether changing the observed choice affects forward predictions. See the [current workflow](library/catalog.v1.md).
+
+## Historical functional-v0.6 discovery gates
+
+The [functional-v0.6 design](design/functional-v0.6/DESIGN.md) used the following gates.
 
 | Phase | Required checks | Permitted revisions |
 |---|---|---|
@@ -22,8 +24,7 @@ must be freshly evaluated against current evidence and reviewed within its curre
 Scoped admission additionally needs evidenced meaning, applicability, counterexamples,
 usefulness, and reuse. Report worker cost and dependency reuse separately from discovery quality.
 The implemented harness checks do not establish autonomous cross-domain discovery performance.
-The [two-loop protocol](.claude/skills/decision-discovery-cycle/references/two-loops.md)
-defines the executable gates and feedback format.
+The [historical process](library/processes/two-loop-discovery.v1.md) describes the executable gates and feedback format.
 
 ## Historical fixed-library reconstruction
 

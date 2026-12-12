@@ -1,0 +1,9 @@
+# Supervised study plan • 12 December 2026
+
+**Question.** Can reusable rules recover plausible reasons from partial accounts while leaving unsupported interpretations open?
+
+1. Read 100 distinct decision episodes. Select varied choices from the local HappyDB archive and a second corpus, favoring short passages with identifiable personal actions. Include sparse examples, ambiguous motives, explicit reasons and possible confounds. Record source keys, checksums and the selection method. This is a purposive retrospective exercise.
+2. For each decision record the actor's action, a contrasting option and its status, evidence available at decision time, candidate motives, an assumption linking the situation to a motive, and a discriminating question. Keep later outcomes separate. Use a local frozen language model for a second reading of the sources with no access to Lean results. Review disagreements against the actual passage.
+3. Run a shared Lean chain. Generate hypotheses from general rules, run them forward, compare with the observed choice and order explanations by independent support. Check whether removing a cue or making the rival equally capable changes the conclusion. Preserve competing explanations and gaps. Keep conjecture, independent context and explicitly attributed reasons distinct.
+4. Attack circularity. Reproduce the five-item failure on v1.3. Require zero credited explanations when only the item names, the choice, an unsupported supposition or a forced action are available. Test tied, missing and contrary evidence. Examine recurrent gaps and add reusable rules where supported by multiple episodes. Rerun the checks.
+5. Deliver a readable case ledger, the runnable study, checks and results. Report shortcomings, disagreement, and what still requires supervision. No automatic acceptance based on textual plausibility or on choice agreement alone. No population estimate or model training.

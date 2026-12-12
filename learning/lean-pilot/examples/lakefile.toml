@@ -1,0 +1,10 @@
+name = "decision_examples"
+defaultTargets = ["DecisionExamples"]
+
+[[lean_lib]]
+name = "DecisionExamples"
+roots = ["ChoiceByRequirement", "Donation16208", "Appointment", "Donation19183"]
+
+[[require]]
+name = "decision_principles"
+path = "../../../lib/decision-principles"

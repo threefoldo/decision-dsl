@@ -1,0 +1,29 @@
+# 01. Choices and reasons in three other datasets
+
+These are targeted readings of source passages. Codex read the original records, identified the speaker's choice and stated reasons, then checked each account back against the passage. The scope of an entry is the indicated decision, so a later outcome or another person's act can be recorded separately. Source IDs and short excerpts locate the evidence. The study used existing local copies under the decision-corpus directory. [Executable reconstructions](Cases.lean)
+
+## Everyday choices in HappyDB
+
+| Decision and source span | What the person chose and said about it | What the passage leaves open |
+|---|---|---|
+| H29865-route, middle of moment 29865, from the decision to get coffee through the order | After a bad day, the writer decided to treat themself to coffee. At the shop they went inside rather than use the drive-through “to see what donuts looked fresh.” They then ordered to go. A coworker volunteered to pay only afterward. | The desire to inspect explains the route if the display was easier to see inside. The route and the decision to take the order away are distinct. The writer supplied no reason for takeaway. |
+| H32367-request, request and subsequent conversation in moment 32367 | With a baby on the way and little restful time, the writer asked their husband to snuggle instead of watching TV or playing Xbox, specifically to spend quality time together. They talked, and he later said he relaxed. | The speaker's goal and requested alternatives are explicit. Treating conversation as better for that goal is an ordinal reading of the request. The husband's later reaction is a consequence. |
+| H33484-help, entire moment 33484 | The narrator reports that their daughter asked them for homework help instead of asking the narrator's ex-wife. The daughter makes the decision. | Nothing identifies a difference in availability, expertise or trust. All those explanations would require additional evidence. |
+
+HappyDB records self-reported happy moments. The three IDs were selected for explicit alternatives, including one with no stated comparative reason. Local file `personal-happydb-v1/original_hm.csv`, SHA-256 `d2bf9b04838191bceeb2112e89ba5b65d9a587fc59d13e8d28944424d925730d`. [Pinned corpus](https://github.com/megagonlabs/HappyDB/blob/b9e529e1e639db96871b6fa3250bf8664ba1ff85/happydb/data/original_hm.csv)
+
+## Equipment choices in Amazon Reviews 2023
+
+| Decision and source span | What the person chose and said about it | What the passage leaves open |
+|---|---|---|
+| A1-buy, stand review, opening sentences | The reviewer bought a phone stand because lengthy emails sometimes required typing on a portable keyboard. The stand kept the phone upright and their hands free. The reviewer later described it working with their phone and slim case. | The purpose is explicit. Comparing the setup to the buyer's previous setup requires an assumption about what support was already available. The review does not rule out another brand or a homemade support. |
+| A1-carry, same review, closing sentences | The reviewer used a repurposed pouch for transport and explicitly linked the stand's weight in their purse to their decision to carry it only sometimes. | Which outings justified the weight is unknown. A model can prefer selective carrying when the stand has no benefit on some outings. It cannot infer the itinerary. |
+| A2-replace, charger review, opening through fit assessment | The same reviewer bought a charger to replace a thin, credit-card-sized battery. The replacement had more power, was twice as thick with a similar footprint, and still fitted their small purse or travel backpack. The reviewer explicitly described the trade-off and qualified their approval as current. | Prioritizing capacity **after** checking fit reconstructs the choice. The buyer did not report a numerical exchange rate or a strict order of deliberation. Ranking thinness first favors the old unit. |
+
+Both records are marked verified purchase. They describe two products and one reviewer. This is a convenience sample from the existing mobile-work-kit snapshot. The study uses the two source reviews once each. In `consumer-reasons/amazon-mobile-work-kit-1/`, `source.review-1.json` is ASIN B00N1VDCGO at timestamp 1501275082616, SHA-256 `1e27ad1f1d809ddcea4e8fc9210ed78f8cb48c32f8ed95fd7dc85d3373774d20`. `source.review-2.json` is ASIN B082X53VDL at timestamp 1644725313028, SHA-256 `7a6a1636994df135c14960db8c9e51a8cb85093eea9b60ebd6a2b78dcbc2a8f9`. [McAuley Lab release](https://amazon-reviews-2023.github.io/)
+
+## Editorial decisions in ConvoKit
+
+In discussion 100000001, voter 400000002 recommended keeping a biography and cited the Ottawa activist's radio and television appearances. Voter 400000004 recommended deletion and expressly judged the subject insufficiently notable internationally. A threshold on the geographic scope of recognition explains how these judgments can produce opposite recommendations. The first voter did not explicitly state that local coverage always suffices. The second voter's judgment is their own assessment. Neither comment establishes the person's objective prominence. These are two individuals' positions in a discussion.
+
+This first discussion supplied the example. The separate masked test used the next ten discussion IDs. Each selected voter has an individual assessment and source locator in the [coded reasons](AfD.lean), with the separate [recorded choices](afd-results.tsv). Vote metadata is derived from what the editor wrote. The source label measures an editor's recommendation at that moment. Later outcomes and other editors' choices answer different questions. [ConvoKit data dictionary](https://convokit.cornell.edu/documentation/wiki-articles-for-deletion-corpus.html)

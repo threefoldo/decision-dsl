@@ -1,0 +1,28 @@
+{
+  "development": {
+    "give": 9,
+    "keep": 12
+  },
+  "baseline": "keep",
+  "check_by_prediction": {
+    "give": {
+      "give": 35,
+      "keep": 49
+    },
+    "tie": {
+      "give": 9,
+      "keep": 7
+    },
+    "keep": {
+      "give": 9,
+      "keep": 7
+    }
+  },
+  "check": {
+    "baseline correct": 63,
+    "trait correct": 42,
+    "baseline correct on decisive trait rows": 56,
+    "trait wrong": 58,
+    "trait abstained": 16
+  }
+}

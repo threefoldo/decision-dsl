@@ -15,11 +15,11 @@ sources:
 work:
   catalog: library/catalog.v1.md
   processes:
-    two-loop-discovery:
-      dir: .claude/skills/decision-discovery-cycle
-      index: process-two-loop-discovery
+    lean-cases:
+      dir: pages
+      index: process-lean-cases
       problem: discover-rules
-      runs: learning/notebooks/decision-dsl/functional-v0.6/data
+      runs: lib/decision-principles/studies
 
 # Existing artifact instances on disk from adopted DecisionDSL work.
 instances:
@@ -47,7 +47,7 @@ pages:
     folder: pages/own/site
     index: index.html
     script: build-pages
-    version: "1"
+    version: "2"
     watch:
       - pages/build_pages.py
       - pages/style.css
@@ -68,3 +68,26 @@ pages:
       - learning/notebooks/decision-dsl/functional-v0.6/data/constructor-kind-fix-01/results.json
       - learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/results.json
       - learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/results.json
+      - pages/research.py
+      - pages/problems.psv
+      - pages/CaseTrace.lean
+      - pages/case_runs.py
+      - .claude/skills/decision-translate/SKILL.md
+      - pages/studies.yaml
+      - design/knowledge-library-plan.md
+      - lib/decision-principles/lakefile.toml
+      - lib/decision-principles/*.md
+      - lib/decision-principles/DecisionPrinciples/**/*.lean
+      - lib/decision-principles/studies/**/*.lean
+      - lib/decision-principles/studies/**/*.md
+      - lib/decision-principles/studies/**/*.json
+      - lib/decision-principles/studies/**/*.jsonl
+      - lib/decision-principles/studies/**/*.jsonl.gz
+      - lib/decision-principles/studies/**/*.psv
+      - lib/decision-principles/studies/**/*.tsv
+      - lib/decision-principles/studies/**/*.rb
+      - lib/decision-principles/studies/**/*.py
+      - learning/lean-pilot/RESULTS.md
+      - learning/lean-pilot/Ratings.lean
+      - learning/lean-pilot/run-01/Library.lean
+      - learning/lean-pilot/run-01/results.json

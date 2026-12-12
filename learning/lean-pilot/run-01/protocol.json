@@ -1,0 +1,57 @@
+{
+  "code": {
+    "Ratings.lean": "e7c65c3cd44eb1034c67cc211c4a67edd4be03aaae7d605116e3a55b37dcb74c",
+    "cases.py": "40cc2371c591415e85d4ad1bb4730a7afe5667d9bb9219b9bd642778a3b066c9",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "pilot.py": "26dcb9eabf8702a53af71a32b84df0324db1ff53e9f54b240471f6a40283bb41",
+    "search.py": "50b8c9e8a40a17bed2858ff3349d51de2bdc97f744b7b1f5524f1720fb227775",
+    "wake.py": "ca9a944d25e56935d39c59e047ba8f4d3509f630672e528219065dd0b94afe01"
+  },
+  "digest": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1",
+  "model": "llama3:latest",
+  "seconds_per_search": 40,
+  "source": "7a370a94084acd6f73f20d6559214683cfadcab8a1f69e369df285ba75ccef01",
+  "split": {
+    "development": [
+      0,
+      34,
+      44,
+      71,
+      56,
+      18,
+      25,
+      69,
+      58,
+      14
+    ],
+    "promotion": [
+      45,
+      35,
+      23,
+      43,
+      50
+    ],
+    "protected": [
+      63,
+      54,
+      16,
+      8,
+      61,
+      31,
+      9,
+      21,
+      6,
+      12,
+      22,
+      5,
+      68,
+      1,
+      41
+    ]
+  },
+  "tokens_per_search": 2048,
+  "trials": [
+    1,
+    2
+  ]
+}

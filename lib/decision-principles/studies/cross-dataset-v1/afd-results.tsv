@@ -1,0 +1,20 @@
+id	discussion	prediction	recorded	disposition
+400000017	100000002	delete	delete	match
+400000018	100000002	open	delete	open
+400000023	100000003	keep	keep	match
+400000024	100000003	open	keep	open
+400000033	100000004	open	delete	open
+400000034	100000004	open	delete	open
+400000039	100000005	open	delete	open
+400000040	100000005	open	redirect	open
+400000046	100000006	open	redirect	open
+400000047	100000006	open	redirect	open
+400000051	100000007	open	delete	open
+400000052	100000007	open	delete	open
+400000056	100000008	delete	delete speedy	mismatch
+400000057	100000008	open	delete	open
+400000074	100000009	delete	delete	match
+400000075	100000009	delete	delete	match
+400000085	100000010	delete	delete speedy	mismatch
+400000086	100000011	delete	delete	match
+400000087	100000011	delete	delete	match

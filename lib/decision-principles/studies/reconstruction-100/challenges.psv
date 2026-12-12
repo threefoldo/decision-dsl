@@ -1,0 +1,65 @@
+75932|Ask for unsweetened tea|lowerExposure,sensory
+77044|Buy a discounted seat on another date|lowerCost,acquire
+77544|Rent a car for the week|selfProvide,acquire
+78466|Work remotely on a lighter schedule|meetStandard,lowerExposure
+80511|Buy one and leave the rest|acquire,assistance
+81478|Arrange a later shift with the employer|organize,meetStandard
+71789|Accept a competing buyer's bid|earn
+75438|Take a part-time job|earn,participate
+75607|Plan a free afternoon off as a treat|rest,indulge
+78096|Enter a different qualifying course|train
+78633|Rent a beach house for family gatherings|contact,acquire
+78836|Join the holiday gathering by video|contact,participate
+79664|Arrange a payment plan for the upgrade|acquire
+79667|Pay off an outstanding bill|finish
+81256|Walk in the rain instead|sensory,movement
+83209|Watch sunrise from a nearby hill|timedAccess
+83820|View the collection at an exhibition|sensory,explore
+84970|Arrange a car loan|acquire
+71027|Lend him the requested game|tailoredOffer,preserveOption
+71221|Borrow a working laptop|acquire
+71423|Buy a recording by the same singer|tailoredOffer
+71437|Arrange a professional inspection|delegate,assistance
+71475|Donate funds for supplies|assistance
+71577|Hire a gardener for the family|delegate,assistance
+72333|Arrange coaching for his swing|shareSkill,delegate
+73305|Bring a concert poster for signing|timedAccess
+73580|Borrow a compatible console|acquire
+73802|Contact a rescue group|assistance,delegate
+74380|Provide food for the lunch remotely|assistance
+71597|Lease a car|acquire,selfProvide
+71651|Transfer away from the toxic team|withdrawal,earn
+71958|Catch up by phone|contact
+72081|Practice only the technique causing difficulty|train
+72966|Try separate practice rounds|tryChallenge
+73277|Borrow a relative's console for the brother|lowerCost,assistance
+73432|Have the existing phone refurbished|restore
+73555|Seek funding for the training|organize
+74143|Order the same computer on installments|acquire
+74323|Schedule a long video call|contact
+71118|Repair the existing car|restore
+71617|Spend the day in a nearby park|sensory,explore
+71635|Watch a live video of the performance|timedAccess
+71647|Celebrate with a special dinner|indulge,sensory
+71757|Help her order clothes online|assistance
+72077|Give a giraffe-themed mug|tailoredOffer
+72558|Borrow suitable professional clothes|acquire,meetStandard
+72699|Try a similar style of shoe|sensory
+72820|Buy a rail pass serving both cities|acquire
+72988|Invite parents to visit instead|contact
+400000675|Redirect without transferring material|screenScope
+400000679|Merge only independently verified material within scope|screenClaims,combineRecords,screenScope
+400000696|Cover only as part of a broader topic|screenScope,combineRecords
+400000703|Retain a mention in a broader overview recognizing the attention|recognizeReach,combineRecords
+400000709|Redirect to a qualifying broader topic|screenScope
+400000732|Recognize earnings on a list of professionals|recognizeReach,combineRecords
+400000746|Recognize this champion only on a winners list|recognizeReach,combineRecords
+400000800|Trim the entry to exclude fan detail|screenScope
+400000813|Keep only relevant verified material in a broader entry|screenClaims,combineRecords,screenScope
+400000845|Describe the club's influence in a national history|recognizeReach,combineRecords
+400000856|Apply the same source test to signed and unsigned artists|equalTreatment,screenClaims
+400000870|Request independent verification before deciding|screenClaims
+400000912|Move to draft for independent sourcing|screenClaims
+400000927|Redirect readers to the better page|screenScope
+400000933|Keep a cited biography in a broader collection|recognizeReach,combineRecords
+400000986|Move to draft pending confirmation|screenClaims

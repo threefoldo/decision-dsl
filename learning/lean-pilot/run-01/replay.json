@@ -1,0 +1,7 @@
+{
+  "generator_replays": 30,
+  "lean_proofs_replayed": 120,
+  "deterministic_diagnostic_attempts": 60,
+  "deterministic_diagnostic_closures": 60,
+  "invalid_proofs_rejected": 1
+}

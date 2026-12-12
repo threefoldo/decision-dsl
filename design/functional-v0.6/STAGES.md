@@ -1,15 +1,17 @@
 # Repeatable DecisionDSL discovery stages
 
+> Historical workflow. Paths and commands below refer to Git revision `0d5be88`. See the [current Lean workflow](../../library/catalog.v1.md).
+
 The approved workflow implements two closed loops with observation, executable concept building, rule construction, and independent evaluation. Evaluation reviews representation before rules, then reviews explanations after program search. Each stage changes one class of artifact while its inputs remain fixed. Feedback creates a new upstream revision and invalidates dependent results. The stages keep successful abstractions and disagreements available for discovery alongside failures.
 
 | Stage | Agent definition | Reusable skill | Reuse |
 |---|---|---|---|
-| Observation | [decision-observation](../../.claude/agents/decision-observation.md) | [decision-observation-stage](../../.claude/skills/decision-observation-stage/SKILL.md) | Evidence-matrix provenance and source coverage |
-| Concept building | [decision-concept](../../.claude/agents/decision-concept.md) | [decision-concept-stage](../../.claude/skills/decision-concept-stage/SKILL.md) | Optional review of natural-language meanings; executable synthesis is a new workflow |
-| Rule construction | [decision-rule](../../.claude/agents/decision-rule.md) | [decision-rule-stage](../../.claude/skills/decision-rule-stage/SKILL.md) | Existing library checklist, scoped to frozen candidate overlays |
-| Evaluation | [decision-evaluation](../../.claude/agents/decision-evaluation.md) | [decision-evaluation-stage](../../.claude/skills/decision-evaluation-stage/SKILL.md) | Existing source-to-trace review, with independent evaluation boundaries |
+| Observation | `decision-observation` | `decision-observation-stage` | Evidence-matrix provenance and source coverage |
+| Concept building | `decision-concept` | `decision-concept-stage` | Optional review of natural-language meanings; executable synthesis is a new workflow |
+| Rule construction | `decision-rule` | `decision-rule-stage` | Existing library checklist, scoped to frozen candidate overlays |
+| Evaluation | `decision-evaluation` | `decision-evaluation-stage` | Existing source-to-trace review, with independent evaluation boundaries |
 
-For new work, use the two-loop controller described below: observation → concept → representation review → rule/program search → explanation review. The [cycle-manager skill](../../.claude/skills/decision-discovery-cycle/SKILL.md) dispatches the stage contracts. The agent definitions use this project's existing `.claude/agents/` format; Codex can dispatch the same contracts through its available agent tools and discover the installed skills. Markdown contracts do not themselves start processes or create a background scheduler. Stages run sequentially with versioned file handoffs, not by concurrently editing one shared library.
+The earlier controller ran observation, concept construction, representation review, rule search and explanation review in sequence. The `cycle-manager skill` dispatches the stage contracts. The agent definitions use this project's existing `.claude/agents/` format; Codex can dispatch the same contracts through its available agent tools and discover the installed skills. Markdown contracts do not themselves start processes or create a background scheduler. Stages run sequentially with versioned file handoffs, not by concurrently editing one shared library.
 
 ## Two-loop execution
 
@@ -23,7 +25,7 @@ python3 .claude/skills/decision-discovery-cycle/scripts/cycle.py complete /path/
 python3 .claude/skills/decision-discovery-cycle/scripts/cycle.py status /path/to/new-run
 ```
 
-Worker argv lists, iteration/dispatch/time bounds, gate evidence and optional scoped theory records are specified in the [two-loop protocol](../../.claude/skills/decision-discovery-cycle/references/two-loops.md). `run` needs configured workers; `next`/`complete` also support agent-tool dispatch. A semantic gate cannot be satisfied by a bare `complete` stage status. Representation reviews have proposal evidence only; final explanation review preserves protected-check boundaries.
+Worker argv lists, iteration/dispatch/time bounds, gate evidence and optional scoped theory records are specified in the `two-loop protocol`. `run` needs configured workers; `next`/`complete` also support agent-tool dispatch. A semantic gate cannot be satisfied by a bare `complete` stage status. Representation reviews have proposal evidence only; final explanation review preserves protected-check boundaries.
 
 Repeat `next` → worker → `complete` until terminal. With configured argv workers, `run RUN` drives the same transitions automatically. `run RUN --retry` retries a pending worker failure or invalid output within budget. Worker results carry feedback; `complete` routes it without separate feedback commands.
 
@@ -33,9 +35,9 @@ For changed external inputs, splits, bounds, or instruction contracts, create a 
 
 ## Constructors, theory reuse, and verification
 
-The [typed concept helper](../../.claude/skills/decision-concept-stage/scripts/synthesis.py) enumerates connected Boolean bodies, keeps aliases outside composition budget, preserves unknown evidence, and checks prior-concept dependency hashes. The [typed rule/search helper](../../.claude/skills/decision-rule-stage/scripts/search.py) instantiates declared predicate slots and retains positive proof DAGs and rival scoped conclusions. Targets are checked only after inference. Both are reusable JSON adapters with explicit unsupported-operation reports; they do not change legacy Racket semantics.
+The `typed concept helper` enumerates connected Boolean bodies, keeps aliases outside composition budget, preserves unknown evidence, and checks prior-concept dependency hashes. The `typed rule/search helper` instantiates declared predicate slots and retains positive proof DAGs and rival scoped conclusions. Targets are checked only after inference. Both are reusable JSON adapters with explicit unsupported-operation reports; they do not change legacy Racket semantics.
 
-[Constructor workers](../../.claude/skills/decision-discovery-cycle/scripts/constructors.py) connect both helpers to frozen stage requests. Configure concept/rule argv as `["python3", "/absolute/path/to/constructors.py", "{request}"]`. Extraction and independent representation/explanation judgments use configured agent workers with fresh review contexts. Label self-review explicitly; it cannot establish independent admission. Module hashes, gate evidence and snapshots are pinned. A receipt validates identity, not the semantic truth of a reviewer judgment.
+`Constructor workers` connect both helpers to frozen stage requests. Configure concept/rule argv as `["python3", "/absolute/path/to/constructors.py", "{request}"]`. Extraction and independent representation/explanation judgments use configured agent workers with fresh review contexts. Label self-review explicitly; it cannot establish independent admission. Module hashes, gate evidence and snapshots are pinned. A receipt validates identity, not the semantic truth of a reviewer judgment.
 
 Pin a prior run's `theory.json` as `concepts` and/or `seeds` to reuse tested-scoped definitions. Constructors preserve IDs and previous scopes, re-evaluate concepts against current evidence, and use prior rules as hypotheses requiring current review. Previous admission does not bypass either gate. Final qualifying review registers workspace theory only; shared-library release remains separate.
 
@@ -53,7 +55,7 @@ python3 .claude/skills/decision-rule-stage/scripts/test_search.py
 
 ## Legacy four-stage runner
 
-The [handoff protocol](../../.claude/skills/decision-discovery-cycle/references/protocol.md) specifies input visibility, result envelopes, feedback, splits, and bounded completion. The [handoff tool](../../.claude/skills/decision-discovery-cycle/scripts/stages.py) initializes a run, starts numbered attempts, finishes verified results, reports stale dependencies, and routes feedback. It records source and contract hashes, preserves previous attempts, and refuses out-of-order or incomplete handoffs. It does not execute the agents or judge semantics.
+The `handoff protocol` specifies input visibility, result envelopes, feedback, splits, and bounded completion. The `handoff tool` initializes a run, starts numbered attempts, finishes verified results, reports stale dependencies, and routes feedback. It records source and contract hashes, preserves previous attempts, and refuses out-of-order or incomplete handoffs. It does not execute the agents or judge semantics.
 
 For an explicitly selected legacy replay, supply a configuration declaring actual source paths, observation vocabulary, primitives, rule operators, runtime modules, proposal/validation/test IDs, and search budgets. Use the protocol's example structure. Keep final checks in evaluation-only inputs. Each stage receives a `request.json` with snapshot paths and writes `output/result.json` plus its own artifacts.
 

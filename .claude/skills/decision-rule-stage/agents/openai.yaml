@@ -1,4 +1,0 @@
-interface:
-  display_name: "Decision Rule Stage"
-  short_description: "Search rules and proofs over reviewed representations"
-  default_prompt: "Use $decision-rule-stage to construct rules and search programs while holding the reviewed representation fixed."

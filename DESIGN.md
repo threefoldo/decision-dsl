@@ -1,12 +1,10 @@
 # Decision DSL design
 
-**Current concept/rule discovery:** [functional-v0.6](design/functional-v0.6/DESIGN.md), October 3, 2026.
-The implemented workflow separates observation/concept adequacy from rule/program plausibility.
-Use its [stage operations](design/functional-v0.6/STAGES.md) and
-[manager skill](.claude/skills/decision-discovery-cycle/SKILL.md) for new discovery runs.
-Candidate definitions come from declared executable synthesis/search, with frozen inputs,
-independent phase reviews, and scoped theory accumulation. This does not amend historical
-library contracts or migrate existing DSL programs.
+The [current workflow](library/catalog.v1.md) translates evidence into structured factors and runs shared Lean rules. The [knowledge library plan](design/knowledge-library-plan.md) covers development and tests.
+
+## Earlier designs
+
+The [functional-v0.6 design](design/functional-v0.6/DESIGN.md) and [stage records](design/functional-v0.6/STAGES.md) document the retired two-loop controller.
 
 **Earlier search proposal:** [A first design for reasoning by search](design/search-v2.4/PROPOSAL.md),
 design draft 0.2 under [Foundation v2.4](FOUNDATION-v2.4.md), September 26, 2026.

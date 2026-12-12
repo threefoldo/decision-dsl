@@ -1,0 +1,358 @@
+# All locations are relative to lib/decision-principles unless noted.
+gaps:
+  group: How we explain a choice
+  name: Where does the explanation break?
+  tag: "1.6 · Missing reasons"
+  finding: Six apparent successes came from two decisions. Both vanished when a rival gained one plausible benefit.
+  question: When two actions achieve the same goal, what else would have to matter for one to win?
+  input: Use the same 100 accounts as the previous reviews. Keep the proposed third options in 65 cases. Each documented purpose or earlier clue can suggest an objective. Tests run separately for each objective.
+  steps:
+    - Keep every option that can meet the objective. Stop if only one is feasible, or information about the comparison is missing.
+    - For each tie, Lean tries one additional benefit and motive at a time. Phi-4 also sees the option names in opposite orders, without the answer or account. Reviewers check stable suggestions for meaning.
+    - Reverse the preference and compare both predictions to the recorded action. Flag combinations with two distinct unique matches among 67 discovery cases. Every third row belongs to a separate 33-case replay.
+    - Give a rival one opportunity that had made the chosen option stand out. Rerun Lean and ask whether it can still tell the options apart.
+  example: In 83209 the writer wanted to see the sunrise. Going later misses it. Both a beach and a hill could work. Only the beach initially had a sensory benefit in the data. Giving the hill that benefit too removes four apparent explanations.
+  code: [DecisionPrinciples/Gaps.lean, discover]
+  read: The function receives options, evidence and proposed differences. There is no answer argument. It returns the options left for each objective and the tests to run. The separate check function sees the answer afterward.
+  file: studies/gaps-100/Run.lean
+  more: [studies/gaps-100/Checks.lean, studies/gaps-100/Modalities.lean, studies/gaps-100/study.rb]
+  result: A library path favored the recorded action in 43 of the 71 cases with a tie. In 24 of those 43 another path favored a rival. Of 262 combinations, 18 recurred. Twelve lacked an applicable replay, and all six replay matches became ties under review.
+  limit: The data had been inspected before splitting. The apparent matches shared assumptions. No candidate qualified for acceptance. The separate physical presence test distinguished three of seven comparisons, all three in discovery.
+  record: studies/gaps-100/README.md
+  run: |
+    lake env lean studies/gaps-100/Checks.lean
+    lake env lean studies/gaps-100/Modalities.lean
+    ruby studies/gaps-100/study.rb
+motives:
+  group: How we explain a choice
+  name: Why would the goal matter?
+  tag: "1.5 · Deeper motives"
+  finding: Of 55 linked explanations, 43 relied on one clue twice. Only 12 drew on a second detail.
+  question: Can we explain the purpose, the deeper motive and a reason to do something else?
+  input: Reuse the 100 accounts. For each, code one possible deeper clue, one competing concern and what each option offers. Of 100 competing concerns, 92 were proposed as tests.
+  steps:
+    - Work forward from every action to its possible benefits and motives. Separately consider what the situation suggests. Exclude guesses and later events from evidence.
+    - Look for a path joining the two. Mark whether the immediate goal and motive use the same clue. Keep missing links and contradictions visible.
+    - Compare motive alone, motive first and the competing concern first. An unknown advantage can go either way. Repeat through each supported immediate goal.
+    - A frozen Phi-4 critiques the proposed motive using the original account without seeing the Lean result. The critique is a question for review.
+  example: In 78836 the narrator drove six hours each way for Easter. Family contact might matter more than avoiding travel. If video offered equivalent contact, both orders would pick video. Its availability was never reported.
+  code: [DecisionPrinciples/Motives.lean, comparePriorities]
+  read: The first list filters only on motive. The next two lists change which consideration comes first. The optional through argument requires the same path to include a particular immediate objective.
+  file: studies/motives-100/Examples.lean
+  more: [studies/motives-100/Run.lean, studies/motives-100/Checks.lean, studies/motives-100/study.rb]
+  result: Among 55 linked cases, requiring an intermediate objective narrowed 17 comparisons and raised unique selections from two to six. Under the broader motive plus pressure, 14 choices survived both orders, 11 only motive first and 30 neither. Phi-4 marked 95 motives unclear.
+  limit: A failure can reflect a poor comparison or missing opportunity. The checks verified all 729 three-option tables of two yes, no or unknown criteria against exhaustive completion. That verifies the calculation alone.
+  record: studies/motives-100/README.md
+  run: |
+    lake env lean studies/motives-100/Checks.lean
+    ruby studies/motives-100/study.rb
+reconstruction:
+  group: How we explain a choice
+  name: Does a plausible reason explain this choice?
+  tag: "1.4 · Evidence review"
+  finding: A third option removed the unique answer in 59 of 65 initially supported comparisons.
+  question: Can a proposed reason distinguish the action without simply restating what the person did?
+  input: Review 80 HappyDB accounts and 20 individual Wikipedia recommendations. The choice was visible during coding. The reviewer supplied the first alternative in 87 accounts. Only 13 named it.
+  steps:
+    - Separate reported purposes, earlier circumstances and later outcomes. Give both options possible ways to reach a goal. Phi-4 gives a second reading of the source.
+    - Generate goals before checking the answer. Run each forward. A reason needs support beyond the chosen label and must narrow the feasible options.
+    - Remove the evidence, equalize opportunities, reverse the menu and change the observed label. For each supported pair, add a plausible third option.
+  example: In 75932, trying to get healthier can favor water over a usual sugary soda, assuming sugar mattered. Unsweetened tea could offer the same advantage. The health goal then leaves two drinks.
+  code: [DecisionPrinciples/Evidence.lean, credit]
+  read: A missing comparison or a tie blocks credit. A reported reason and an observation have different grades. The code trusts the reviewer to check whether the words actually support the goal.
+  file: studies/reconstruction-100/Checks.lean
+  more: [studies/reconstruction-100/Run.lean, studies/reconstruction-100/study.rb]
+  result: The first comparison yielded 32 attributed purposes or arguments, 33 contextual inferences and 35 unresolved cases. Ten of the 65 supported pairs had multiple leading ends. After adding the rival, six retained a unique prediction for at least one original reason.
+  limit: This is a review of contrasts. It cannot estimate how often real motives are recovered. The two AI readings disagreed on the initial evidence grade in 65 cases.
+  record: studies/reconstruction-100/README.md
+  run: |
+    ruby studies/reconstruction-100/study.rb
+features:
+  group: How we explain a choice
+  name: Can the model tell what the options offer?
+  tag: "1.6 · Additional check"
+  finding: Six of 19 differences suggested by the model agreed with the reviewer’s 15 directional judgments.
+  question: Can a frozen model identify an advantage without knowing which option won?
+  input: Screen 47 short HappyDB reports with named contrasts and select 20 outside the original 100. The reviewer codes the clear differences. The model receives only two option descriptions.
+  steps:
+    - Ask Phi-4 about 13 possible distinctions in both menu orders. Match each answer to the option name and retain agreement with a definite yes and no.
+    - Pass any stable feature to Lean. Keep unknowns possible. Test preferring and avoiding the feature.
+    - Compare the feature and its direction with the earlier review. Only an exact match counts. These pairs do not provide a source-backed objective to the search.
+  example: In 54030 a walker explicitly wanted exercise. In 54824 another walker mentioned pleasant weather. Riding may take less effort in both accounts. That difference alone cannot say why they walked.
+  code: [DecisionPrinciples/Gaps.lean, contrast]
+  read: The same feature is tried in both directions. The code leaves an unknown value open. The model proposes the feature and Ruby compares it with the review.
+  file: studies/gaps-100/Checks.lean
+  more: [studies/gaps-100/search.rb, studies/gaps-100/study.rb]
+  result: The model returned 19 stable differences. Six agreed with the reviewer. In the separate original 100, only 11 of 42 stable suggestions were judged plausible on inspection.
+  limit: Order agreement did not prevent reversals. The review was AI-assisted. These data check option descriptions, not a person’s private intentions.
+  record: studies/gaps-100/ADDITIONAL.md
+  run: |
+    ruby studies/gaps-100/study.rb
+coffee:
+  group: Building the reasoning library
+  name: Why go inside for coffee?
+  tag: "1.1 · Mood repair"
+  finding: A treat can explain stopping. Checking freshness can explain the route only under an extra assumption.
+  question: What part of a decision can be explained by a bad day?
+  input: HappyDB 29865 describes a hard workday and more bad news, a decision to get a treat, and going inside to inspect doughnuts. A coworker offered to pay after the order.
+  steps:
+    - Treat low mood as a clue to wanting relief. Other possible ways to feel better include a film, food, browsing or conversation.
+    - Model coffee at either counter. Looking at the display might create anticipation. Staff conversation might be possible either way.
+    - Change just one premise. Let the driver inspect the selection from the window too. Keep the unexpected social interaction in the later experience.
+  example: The customer thanked the coworker and blushed. That interaction might bring surprise or pleasure. Its timing rules it out as evidence of the earlier choice to walk in.
+  code: [DecisionPrinciples/MoodRepair.lean, typicalBenefits]
+  read: Each activity supplies possible experiences. The model still needs evidence about what mattered to this person. An offer from a coworker is a separate event from possible conversation with staff.
+  file: studies/cross-dataset-v1/CoffeeMood.lean
+  more: [studies/motives-100/Examples.lean]
+  result: Anticipation distinguishes the indoor route only with an indoor browsing advantage. Both routes stay open on social contact alone. Rest at home is a third, hypothetical way of seeking relief.
+  limit: The speaker reports a treat and a freshness check. The deeper emotional interpretation is a hypothesis.
+  record: RECONSTRUCTION.md
+means:
+  group: Building the reasoning library
+  name: What makes this particular action useful?
+  tag: "1.2 · Means and ends"
+  finding: Food can explain getting dinner. Responding to a partner’s known preference can explain changing restaurants.
+  question: Can a single general rule explain a dinner, a hockey invitation and a film outing?
+  input: Three personal accounts from HappyDB. Record 46881 describes a scratch on the car before dinner. In 70494 a spare seat enabled an invitation. In 69657 rain preceded a film outing.
+  steps:
+    - List feasible plans and what they could offer. Record required resources and the identity of each companion separately.
+    - Try each goal on every feasible plan. Retain ties. Compare a general wish for company with wanting to reconnect with one person.
+    - Remove the spare ticket, hold the film constant at home, or offer a different outing. Check the new survivors.
+  example: An extra hockey seat makes an invitation possible. It cannot explain which friend was invited. The lapse in contact and the stated wish to reconnect help explain the choice of guest.
+  code: [DecisionPrinciples/MeansEnd.lean, pursue]
+  read: Filter by resources first. Each goal is then applied to the remaining plans in order. The program returns their action names, including ties.
+  file: studies/everyday-motives/Examples.lean
+  result: The favorite dinner could express care. A reunion can distinguish the guest. A change of scene distinguishes going out from staying home but leaves the film title open.
+  limit: The invitation is observed. Whether the guest accepted and exactly what the person anticipated remain unknown.
+  record: studies/everyday-motives/README.md
+inverse:
+  group: Building the reasoning library
+  name: Can we work backward from an action?
+  tag: "1.3 · Reconstruction"
+  finding: A perfect match can come from an empty explanation.
+  question: If a goal selects the recorded action, does that make it a good explanation?
+  input: Revisit the dinner, guest and film accounts and test menus in which feasibility or item names alone can determine the outcome.
+  steps:
+    - Generate goals from available opportunities without consulting the chosen label. Run each goal forward using the same menu.
+    - Compare the predicted set with the observation. Mark a unique selection, smaller set, open choice, conflict or invalid menu.
+    - Check whether the goal adds anything after feasibility. In the later evidence test, give each of five items its own hypothetical preference and try every possible answer.
+  example: Suppose the film title is the only feature that differs. “They wanted the title they chose” can select any recorded answer. There is no independent evidence of that preference.
+  code: [DecisionPrinciples/Reconstruction.lean, reconstruct]
+  read: The first calculation finds feasible plans. The second applies a proposed goal. The answer enters only when checking fit. Evidence travels alongside the prediction.
+  file: studies/everyday-motives/ReconstructionChecks.lean
+  more: [studies/everyday-motives/Examples.lean, studies/reconstruction-100/Checks.lean]
+  result: The five-item control gave one unique raw match for every possible answer. The later evidence check gave zero of these matches credit. A forced choice also supplies no evidence of preference.
+  limit: The five items are a synthetic control. The result explains why version 1.4 added evidence checks.
+  record: studies/EXAMPLES.md
+  run: |
+    lake env lean studies/reconstruction-100/Checks.lean
+requirements:
+  group: Building the reasoning library
+  name: Why defer a donation?
+  tag: Prerequisites
+  finding: A zero payment now can preserve a plan to give later.
+  question: When can a missing prerequisite explain waiting?
+  input: In donation dialogue 16208, the speaker wanted to review the charity site and donate with a daughter. In 19183 the speaker wanted to examine how funds were used first.
+  steps:
+    - Represent immediate payment and deferral separately. Treat the intended channel or completed review as a requirement.
+    - In 16208 compare all 201 cent amounts from zero to two dollars. Every positive amount acts through the task.
+    - Allow the requirement to be met now, then mark it unknown. Test the same rule on an authored appointment deadline.
+  example: Zero avoids an immediate task payment. It preserves the stated occasion for a gift. Nothing in the calculation guarantees a later donation.
+  code: [DecisionPrinciples/ChoiceRules.lean, choosePreserving]
+  read: The rule checks which options preserve the prerequisite. It returns a single answer only when the evidence separates it from every rival.
+  file: studies/requirements/Examples.lean
+  more: [DecisionPrinciples/Requirement.lean]
+  result: Under those requirements Lean selects zero in 16208 and leaves commitment open in 19183. Completing the review removes the reason to wait. The appointment example transfers the logic to a different kind of requirement.
+  limit: The speakers named plans. Treating each plan as binding was a modeling choice.
+  record: README.md
+masked:
+  group: Building the reasoning library
+  name: Can a reason reveal an editor’s vote?
+  tag: "1.0 · Masked recommendations"
+  finding: Six exact matches, two procedure mismatches and eleven open recommendations.
+  question: How much can we infer from what an editor wrote after hiding the vote label?
+  input: Nineteen individual recommendations from ten Wikipedia article discussions. The editor’s rationale is available, the recorded vote and discussion outcome are hidden during coding.
+  steps:
+    - The Ruby adapter removes clauses containing explicit recommendations. An AI reviewer assigns a reason category from the remaining words.
+    - Lean maps each reason to support, opposition or unknown. It runs the same binary choice rule for all 19 records.
+    - Reveal the labels for scoring. Then ask whether wanting removal determines which removal procedure to use.
+  example: Vote 400000056 mentions a missing claim of importance. It can support removal without choosing ordinary or speedy deletion. A specific G1 policy cue in 400000085 can narrow the procedure.
+  code: [DecisionPrinciples/ChoiceRules.lean, chooseOnCondition]
+  read: The evidence can be true, false or missing. Missing evidence supplies no direction. The two implementation labels in this test are keep and delete.
+  file: studies/cross-dataset-v1/AfD.lean
+  more: [studies/cross-dataset-v1/Cases.lean, studies/cross-dataset-v1/afd.rb]
+  result: Eight determinate guesses gave six exact matches. Both mismatches predicted ordinary deletion for a speedy deletion. Always choosing delete would match 12 of all 19.
+  limit: This is reconstruction from expressed reasons. It is separate from the 20 later Wikipedia cases with visible recommendations.
+  record: studies/cross-dataset-v1/README.md
+  run: |
+    ruby studies/cross-dataset-v1/afd.rb mask "$AFD_ZIP"
+    ruby studies/cross-dataset-v1/afd.rb score "$AFD_ZIP" | diff - studies/cross-dataset-v1/afd-results.tsv
+  needs: AFD_ZIP must point to the pinned ConvoKit archive. Ruby and unzip are needed for scoring.
+partial:
+  group: Building the reasoning library
+  name: How much of a choice can the facts explain?
+  tag: "1.0 · Across settings"
+  finding: A reason may settle whether to buy a product and leave open when to carry it.
+  question: Can we keep all reasonable alternatives when a person gives only part of a reason?
+  input: Use personal reports from HappyDB, two Amazon product reviews and Wikipedia rationales. The source notes distinguish recorded actions from comparisons supplied by the reviewer.
+  steps:
+    - For each option, mark whether it satisfies, contradicts or has unknown status on a proposed condition. Keep unknowns.
+    - Check family time, a charger replacement, a stand used for typing, and decisions about removing articles. Compare which part of each choice is determined.
+    - Reverse the preference for capacity versus thinness or change whether a stand is needed on an outing. Leave the choice of parent for homework help unresolved.
+  example: A larger charger could still fit in the bag. With fit required, capacity favors replacing the old one. Prioritizing slimness instead favors the old charger.
+  code: [DecisionPrinciples/PartialChoice.lean, compatibleOptions]
+  read: An option survives unless a condition explicitly rules it out. The theorem in the same file checks that claim for every menu.
+  file: studies/cross-dataset-v1/Cases.lean
+  result: The profile of benefits changed the charger choice. The stand could help at home and add unnecessary weight elsewhere. Both parents remained possible in the homework case.
+  limit: The accounts were read retrospectively. A reviewer supplied some assumptions, including when each feature would be useful.
+  record: studies/cross-dataset-v1/01-evidence.md
+casino:
+  group: Testing general rules on decisions
+  name: How do negotiators divide three supplies?
+  tag: CaSiNo · First offers
+  finding: Of 116 eligible proposals, 68 fell inside the two predicted offers. None established who should get the extra unit.
+  question: Can conflicting priorities, a near-even split and repayment explain a first formal proposal?
+  input: Develop hypotheses on dialogues 0–149. Check 150–1029. There are three units each of food, water and firewood and 64 complete allocations. A first offer can later be rejected.
+  steps:
+    - Use both private rankings as a hypothesis about shared understanding. Assign each high versus low issue to the party with high priority.
+    - If both rank the remaining issue in the middle, retain both closest splits. Favor the earlier giver only with a linked repayment reason before the offer.
+    - Score the most specific applicable set against the first formal proposal. Separately read the reasons in the first 12 eligible check dialogues.
+  example: In dialogue 3, the speaker attributed the extra water to receiving all the food. The rule returns three food, one water and zero wood for that speaker. Removing the giver leaves both water splits.
+  code: [DecisionPrinciples/Allocation.lean, returnConcession]
+  read: The earlier giver is an optional input. If the identity is missing, the rule cannot choose who gets the extra unit.
+  file: studies/casino/Example.lean
+  more: [studies/casino/Predict.lean, studies/casino/evaluate.py]
+  result: Of 880 check dialogues, 869 had proposals. The final sets included 217, excluded 114 and abstained on 538. Two common development offers covered only 13 of the same 116 eligible comparisons. No qualifying repayment cue appeared in the check.
+  limit: The offer may fit for another reason. In dialogue 223 the person said one water was sufficient. A perfect-looking split does not establish repayment.
+  record: studies/casino/README.md
+  run: |
+    python3 studies/casino/evaluate.py "$CASINO_JSON" check /tmp/ddsl-casino-new
+    python3 studies/casino/report.py
+  needs: CASINO_JSON is the upstream CaSiNo JSON file. Use a new output directory. The report script reads the saved study results.
+traits:
+  group: Testing general rules on decisions
+  name: Does agreeableness settle who gives more?
+  tag: Big Five · Exploratory
+  finding: The trait rule matched 42 of 100 decisive proposals. Always keeping the larger share matched 56.
+  question: If the only remaining issue is who gets two units, can a trait score predict the direction?
+  input: Use measured agreeableness in the 116 eligible CaSiNo check proposals. The comparison action is whether the proposer gives the larger share to the other party.
+  steps:
+    - Set an exploratory cutoff of four. A higher score favors giving, a lower score favors keeping, and a midpoint score gives no prediction.
+    - Compare with always keeping, the more frequent action in the 21 eligible development examples.
+    - Use exactly the same 100 non-midpoint cases for the comparison. Check the two opposite choices at the same score.
+  example: Proposers in 163 and 274 both scored six. One gave the larger share, the other kept it.
+  code: [DecisionPrinciples/ChoiceRules.lean, strictChoice]
+  read: The comparison picks the first or second option only for a strict difference. A tie returns none. The study file supplies the proposed link to the trait.
+  file: studies/foundations/TraitBridge.lean
+  more: [studies/foundations/trait_study.py]
+  result: Sixteen scores tied. Of the decisive 100, the hypothesis got 42 right and 58 wrong. This particular rule did worse than the simple baseline.
+  limit: The cutoff was exploratory. It was not adopted as a general behavioral principle. A measured trait alone cannot identify an individual motive.
+  record: studies/foundations/trait-results.json
+  run: |
+    python3 studies/foundations/trait_study.py "$CASINO_JSON"
+  needs: The data replay requires CASINO_JSON pointing to the upstream CaSiNo file.
+risk:
+  group: Testing general rules on decisions
+  name: What if the odds are missing?
+  tag: Psych-101 · Risk
+  finding: Two ways to handle missing odds made 147 more choices scorable. They disagreed even on the same input.
+  question: How can a person compare gambles if only some probabilities are printed?
+  input: Peterson first responses in four blocks. The development sample had 356 decisions. Of 97 cases without a valid distribution, 84 omitted odds and 13 had inconsistent printed probabilities.
+  steps:
+    - Keep known probabilities fixed. Compare sharing leftover probability equally with assigning it to the worst available outcome. Reject inconsistent totals.
+    - Compare those rules with expected points, loss aversion, a cumulative prospect calculation and optimistic and pessimistic criteria.
+    - Freeze the rules before testing 716 trials from 179 different check participants. Count ties and missing predictions in the denominator.
+  example: Participant 103 chose C. P has an expected value of 15.6. C pays 4 or 31 with unknown odds. Equal odds give 17.5 and favor C. The cautious calculation gives 4 and favors P.
+  code: [DecisionPrinciples/Foundations/Choice.lean, residualExpectation]
+  read: The function totals the known mass and identifies the missing part. The policy says where the rest goes. Invalid inputs return none.
+  file: studies/foundations/Example.lean
+  more: [studies/foundations/Predict.lean, studies/foundations/study.py]
+  result: Equal mass matched 81 of the 147 newly scorable choices and worst case matched 70. Across all trials, cumulative prospect matched 298 of 716. Always choosing the more frequent development side matched 369.
+  limit: Thirty-seven trials stayed unscorable for the two missing-odds policies. Matching a choice does not identify the person’s beliefs.
+  record: studies/foundations/README.md
+  run: &psych |
+    python3 studies/foundations/study.py check /tmp/ddsl-psych-new
+  needs: &psychNeeds The full check requires the local Psych-101 snapshot and a fresh output directory. This command runs all three Psych-101 tasks together.
+time:
+  group: Testing general rules on decisions
+  name: Why take less money sooner?
+  tag: Psych-101 · Time
+  finding: The best of the tested discount rules matched 931 of 2,028 choices. The simple side baseline matched 1,306.
+  question: How much does waiting change the appeal of a payment?
+  input: The Ruggeri check used explicit timing language from 183 participants. The adapter excluded 169 responses with unparsed wording.
+  steps:
+    - Compare the two amounts at face value, then reduce future value using three policies. Use annual retention 0.9, hyperbolic rate 1/9 and a present-bias factor of 0.8.
+    - Compare scores without the answer. Record a tie rather than guessing.
+    - Score 2,028 trials and compare with always choosing the more frequent side in development.
+  example: In 100/1, 500 now competes with 550 in a year. With 90% annual retention the later value becomes 495. The observed choice was the immediate payment.
+  code: [DecisionPrinciples/Foundations/Choice.lean, presentBias]
+  read: An immediate payment keeps its full value. A future payment receives both the delay discount and an extra reduction.
+  file: studies/foundations/Quantitative.lean
+  more: [studies/foundations/Predict.lean, studies/foundations/study.py]
+  result: Present bias matched 931, face value 917, exponential discount 796 and hyperbolic discount 773. All trailed the side baseline.
+  limit: Offer ordering may help a position-only rule. This comparison concerns fixed parameters, not every possible version of discounting.
+  record: studies/foundations/README.md
+  run: *psych
+  needs: *psychNeeds
+explore:
+  group: Testing general rules on decisions
+  name: Why try the less familiar option?
+  tag: Psych-101 · Exploration
+  finding: A bonus for learning added two matches over choosing the higher average reward.
+  question: When several turns remain, could learning about an uncertain option be worth a small sacrifice now?
+  input: Wilson first free choices in up to twelve games, after four forced observations. The check included 204 trials from 17 participants.
+  steps:
+    - Compare the average reward and the latest reward on each side.
+    - For a long horizon, try adding four times the inverse observation count. This gives the less sampled side a bigger bonus.
+    - Compare the resulting directions with the actual first free choices and the development side baseline.
+  example: In 7/6 the left option gave 52 once. The other gave 50, 42 and 68, averaging about 53.3. The bonus lifts the first to 56 and the other to about 54.7. The person chose the first.
+  code: [DecisionPrinciples/Foundations/Inference.lean, directedExploration]
+  read: The function adds the product of uncertainty and the bonus to expected value. The study defines how it measures uncertainty and when to use a bonus.
+  file: studies/foundations/Quantitative.lean
+  more: [studies/foundations/Predict.lean, studies/foundations/study.py]
+  result: The bonus matched 173 of 204, the sample mean 171 and most recent reward 165. The side baseline matched 105.
+  limit: Seventeen people contributed repeated trials. A two-choice improvement is weak evidence about what any person was thinking.
+  record: studies/foundations/README.md
+  run: *psych
+  needs: *psychNeeds
+catalog:
+  group: Tools and foundations
+  name: What does a behavioral theory actually say?
+  tag: Theory catalog
+  finding: The index covers 83 frameworks. We can inspect published links for 76.
+  question: Can a reader tell which relationships come from a published framework?
+  input: The ABC inventory supplies 83 numbered frameworks. For 76 of them the local records contain structured diagrams of concepts and relationships.
+  steps:
+    - Preserve the identifiers, original directions and labels. A named concept by itself does not become an executable rule.
+    - Give Lean the theory, the concepts present and the target. Ask it for direct links.
+    - Check counts, a known positive link and a missing link. The theorem checks that every returned link belongs to the theory.
+  example: In the COM-B example, Opportunity leads to Behaviour in the recorded graph. Querying Intention instead returns no direct link for this example.
+  code: [DecisionPrinciples/Foundations/TheoryGraph.lean, directReasons]
+  read: The function filters recorded relationships by their endpoints. It cannot create a link or assign a strength to it.
+  file: studies/foundations/Checks.lean
+  result: The checks find 83 numbered records, 76 graphs and 2,348 relationship entries including repeats. Other checks in the file exercise general decision rules on small inputs.
+  limit: An inventory tests what was recorded. It supplies no estimate of how people will act.
+  record: FOUNDATIONS.md
+pilot:
+  group: Tools and foundations
+  name: Can reusing a proof reduce search work?
+  tag: Lean pilot · Run 01
+  finding: Search calls fell from 31 to one. All three procedures found the same explanations.
+  question: Can a frozen language model and a library of reusable Lean proofs reduce the work of checking a decision?
+  input: Hilbig product ratings from Psych-101. Each trial has two products and four ordered expert opinions. Keep participants separate across development, promotion and the 30 protected trials.
+  steps:
+    - Tally counts positive opinions. Priority follows the most reliable expert who distinguishes the products. Both are proposed strategies.
+    - Compare the original generator, fixed Lean with frozen Llama 3 and Lean with a reusable helper. Keep the recorded answer out of proof search.
+    - Abstract the repeated priority proof from 20 development trials. Check it on ten promotion trials. Freeze it, then score the same 30 protected cases in all three conditions.
+  example: In 63/1 the tally supported T while priority supported Q. The person chose T. The rating comparison can be proved either way under different assumptions.
+  code: [../../learning/lean-pilot/run-01/Library.lean, learned_priority]
+  read: The theorem accepts two rating rows and a proof of which score is higher. It turns that comparison into a conclusion under the priority hypothesis.
+  file: studies/foundations/Quantitative.lean
+  more: [../../learning/lean-pilot/Ratings.lean]
+  result: Each procedure had at least one match on 28 of 30 trials. Rival strategies supported both products on 13. Four passed all review and match checks. Including development and review, the expanded procedure cost 36,888 tokens versus 26,146 for fixed Lean.
+  limit: A faster proof does not establish a better explanation. The frozen reviewer omitted some judgments. The pilot measured reuse within one task.
+  record: ../../learning/lean-pilot/RESULTS.md
+  run: |
+    cd ../../learning/lean-pilot
+    python3 checks/replay.py run-01
+  needs: The offline audit requires the pinned local Psych-101 corpus, Python 3.11 or later and the pilot toolchain. The first command below checks the later Lean example.

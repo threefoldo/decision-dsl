@@ -1,0 +1,14 @@
+{
+  "../../lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+  "../../DecisionPrinciples/Evidence.lean": "36e72df2ed016d3c01990ba11810f71cf04a9035a7f50e228ed218c98a6eaf40",
+  "../../DecisionPrinciples/Motives.lean": "fa636d12b84b5d5bbbc68431cac5ae3281a40689405cdcb2ab7a62fa5e4f21e6",
+  "../../DecisionPrinciples/ChoiceRules.lean": "f87a033726cab6b326d99ee7baac5470d21aada6d6e670c7faa442df067d0c4b",
+  "../../DecisionPrinciples/Foundations/Choice.lean": "67b16c403b5ac4c81c243058426896258e457bc61c44e90053666c94e91bd62a",
+  "../reconstruction-100/cases.psv": "ad4d72fb0a7881a68a409939b3ef10f149fa11eae98b44180843518d47d95abb",
+  "../reconstruction-100/challenges.psv": "e523ababd80a8668a2c1456d2880d72d0f9446514081cdc7cc39d8e9466ba7ec",
+  "../motives-100/traces.jsonl": "f1228d17816c5ce910d7eb42a382a76bac28919f19081e307e97dd287a532e5d",
+  "mechanisms.psv": "abfc3296419c59bff1659fd0d20e85c995453945ffb7eb721fc6b789edfbd90d",
+  "propose.rb": "1b17c3130972d1fcf5a037edeffa3355b8fc220cd845703d4d0341450b68c165",
+  "menus.rb": "aac725607c102d9679dea3d7673413a9d7dc9919306b9faad82a65d805af6615",
+  "PLAN.md": "1180f7f8b85e90b923f50224facdbc73c931ac58ccb80143656fc460bf2ece91"
+}

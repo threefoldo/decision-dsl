@@ -16,6 +16,8 @@ import shutil
 import tempfile
 import yaml
 
+import research
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "pages" / "own" / "site"
 CSS_SRC = ROOT / "pages" / "style.css"
@@ -24,8 +26,11 @@ CONSOLE_BASE = f"/projects/{PROJECT_NAME}"
 
 NAV = [
     {"path": "index.html", "title": "Overview"},
-    {"path": "workflow.html", "title": "Workflow & Problems"},
     {"path": "experiments.html", "title": "Experiments & Runs"},
+    {"path": "guide.html", "title": "Read a run"},
+    {"path": "cases.html", "title": "Case index"},
+    {"path": "plan.html", "title": "Knowledge library plan"},
+    {"path": "workflow.html", "title": "Workflow & Problems"},
     {"path": "library.html", "title": "Skills & Runtimes"},
     {"path": "corpus.html", "title": "Corpora & Literature"},
     {"path": "structure.html", "title": "Workspace & History"},
@@ -282,6 +287,12 @@ def two_loop_svg() -> str:
 
 
 def page_shell(title: str, active_path: str, body: str, built_at: str, last_event_id: str) -> str:
+    active = ("experiments.html" if active_path.startswith(("run-", "trials-")) else
+              "cases.html" if active_path.startswith("case-") else active_path)
+    navigation = "".join(
+        '<a href="{}"{}>{}</a>'.format(e(item["path"]),
+            ' aria-current="page"' if active == item["path"] else "", e(item["title"]))
+        for item in NAV[:5])
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -292,7 +303,10 @@ def page_shell(title: str, active_path: str, body: str, built_at: str, last_even
 </head>
 <body>
   <div class="wrap">
-    {body}
+    <nav class="mast" aria-label="Project"><a class="brand" href="index.html">DecisionDSL</a>
+      <div>{navigation}</div></nav>
+    <main>{body}</main>
+    <div class="archive">{research.bar([(n["path"], n["title"]) for n in NAV[5:]])}</div>
     <footer>
       <span>DecisionDSL · Ratchet 5.4 project pages (built from workspace records, last log event <code>{e(last_event_id)}</code>)</span>
       <span>Built {e(built_at)} · <a href="{CONSOLE_BASE}/log" target="_top">Console Log</a> · <a href="{CONSOLE_BASE}/sources" target="_top">Sources</a> · <a href="/notebooks" target="_top">Notebooks</a></span>
@@ -383,26 +397,20 @@ def build() -> None:
             f'</tr>'
         )
 
-    overview_body = f"""
+    workspace_body = f"""
     <div class="hero">
       <div class="card-head">
-        <h1>DecisionDSL</h1>
-        <div class="checks-row">
-          <span class="pill proc">Ratchet {e(cfg.get("ratchet", "5.4"))}</span>
-          <span class="pill acc">functional-v0.6 Two-Loop</span>
-          <span class="pill art">Foundation v2.4</span>
-          <span class="pill ok">82/82 Tests Passing</span>
-        </div>
+        <h2>Earlier project records</h2>
       </div>
-      <p>{e(map_summary)}</p>
+      <p>These records describe the functional-v0.6 workflow and Ratchet adoption. <a href="experiments.html">Open the current Lean experiments</a>.</p>
       <div class="hero-meta">
         <span>Owner: <strong>{e(cfg.get("owner", "Norman"))}</strong></span>
-        <span>Primary Process: <code>process-two-loop-discovery</code></span>
+        <span>Earlier process: <code>process-two-loop-discovery</code></span>
         <span>Workspace: <code>/home/norman/work/decision-dsl</code></span>
       </div>
       <div class="jump-bar">
         <a href="workflow.html">Problems &amp; Process</a>
-        <a href="experiments.html">Experiments ({len(structured_exps) + len(other_exps)})</a>
+        <a href="experiments.html">Experiments</a>
         <a href="library.html">Skills &amp; Runtimes</a>
         <a href="corpus.html">Corpora &amp; Literature</a>
         <a href="structure.html">Workspace &amp; History</a>
@@ -418,16 +426,10 @@ def build() -> None:
       <div class="kpi prc"><span class="k">Problems</span><span class="v">{len(problems)}</span><span class="s">Defined in releases/r1/map.md</span></div>
       <div class="kpi skl"><span class="k">Domain Skills</span><span class="v">{len(domain_skills)}</span><span class="s">{len(domain_scripts)} scripts · {len(domain_models)} process model</span></div>
       <div class="kpi art"><span class="k">Artifact Types</span><span class="v">{len(domain_types)}</span><span class="s">Domain types (+{len(all_types) - len(domain_types)} general)</span></div>
-      <div class="kpi ok"><span class="k">Automated Checks</span><span class="v">82</span><span class="s">{len(domain_checks)} test suites verified passing</span></div>
+      <div class="kpi"><span class="k">Registered test suites</span><span class="v">{len(domain_checks)}</span><span class="s">Lean cases and pages</span></div>
       <div class="kpi"><span class="k">v0.6 Experiments</span><span class="v">{len(structured_exps) + len(other_exps)}</span><span class="s">{len(v06_notebooks)} v0.6 notebooks ({total_notebooks} total)</span></div>
       <div class="kpi"><span class="k">Racket &amp; Corpus</span><span class="v">{total_racket}</span><span class="s">.rkt modules · {total_survey} survey + {total_controls} controls</span></div>
     </div>
-
-    <section>
-      <h2>Two-Loop Discovery Architecture</h2>
-      {two_loop_svg()}
-      <p class="note">Representation adequacy (Loop 1) and explanatory plausibility (Loop 2) are enforced by separate independent gates. Proposal-grounded defects route to the earliest defective stage; protected-check findings remain dispositions.</p>
-    </section>
 
     <section>
       <h2>Latest Functional-v0.6 Discovery Runs</h2>
@@ -483,11 +485,11 @@ def build() -> None:
     workflow_body = f"""
     <div class="hero">
       <h1>Workflow, Problems &amp; Artifact Graph</h1>
-      <p>DecisionDSL's Ratchet 5.4 Problem Map (<code>releases/r1/map.md</code>), Two-Loop Process Model (<code>library/processes/two-loop-discovery.v1.md</code>), and Release r1 Artifact Types (<code>releases/types.v1.yaml</code>).</p>
+      <p><a href="guide.html">Read the current Lean workflow</a>. Earlier project documents include the Ratchet 5.4 Problem Map (<code>releases/r1/map.md</code>), Two-Loop Process Model (<code>library/processes/two-loop-discovery.v1.md</code>), and Release r1 Artifact Types (<code>releases/types.v1.yaml</code>).</p>
     </div>
 
     <section>
-      <h2>Two-Loop Process Model &amp; Gates</h2>
+      <h2>Historical two-loop process and gates</h2>
       {two_loop_svg()}
       <div class="card-grid">
         <div class="card">
@@ -577,11 +579,13 @@ def build() -> None:
         exp_cards.append(
             f'<div class="card" id="{e(exp["dir"])}">'
             f'<div class="card-head"><h3><code>{e(exp["dir"])}</code></h3>{status_pill(str(t_status))}</div>'
+            f'{research.historical(exp["dir"], d)}'
             f'<p>{e(t_reason or d.get("scope", ""))}</p>'
             f'<div class="hero-meta">{"".join(facts)}</div>'
             f'{"".join(gate_blocks)}'
             f'{limits_html}'
             f'<p class="note">Source: <code>{e(exp["path"])}</code></p>'
+            f'{research.details("Inspect the saved run record", research.code(json.dumps(d, indent=2, ensure_ascii=False)))}'
             f'</div>'
         )
 
@@ -598,8 +602,8 @@ def build() -> None:
 
     experiments_body = f"""
     <div class="hero">
-      <h1>Discovery Experiments &amp; Runs</h1>
-      <p>Live inventory of functional-v0.6 two-loop discovery runs (<code>learning/notebooks/decision-dsl/functional-v0.6/data/</code>) and their recorded gate verdicts, metrics, and notebooks.</p>
+      <h2 id="legacy">Earlier Racket experiments</h2>
+      <p>These functional-v0.6 records predate the Lean studies. The Racket workflow checked whether a dialogue was represented faithfully before testing possible explanations. Entries below preserve the original run identifiers (<code>learning/notebooks/decision-dsl/functional-v0.6/data/</code>) and their recorded gate verdicts, metrics, and notebooks.</p>
     </div>
 
     <section>
@@ -633,7 +637,7 @@ def build() -> None:
     for sk in domain_skills:
         p = ROOT / str(sk.get("file", ""))
         fm = parse_skill_frontmatter(p)
-        desc = fm.get("description") or "DecisionDSL stage/cycle skill"
+        desc = fm.get("description") or "DecisionDSL input translation"
         skill_rows.append(
             f'<tr>'
             f'<td class="mono">{e(sk.get("id"))}</td>'
@@ -651,7 +655,7 @@ def build() -> None:
         script_rows.append(
             f'<tr>'
             f'<td class="mono">{e(sc.get("id"))}</td>'
-            f'<td><span class="pill {"art" if sc.get("kind") == "check" else "acc"}">{e(sc.get("kind"))}</span></td>'
+            f'<td><span class="pill {"art" if sc.get("kind") == "check" else "acc"}">{e("check" if sc.get("kind") == "check" else "script")}</span></td>'
             f'<td class="num">{e(sc.get("version"))}</td>'
             f'<td class="num">{sz}</td>'
             f'<td>{e(sc.get("latest_test") or sc.get("status", ""))}</td>'
@@ -668,21 +672,22 @@ def build() -> None:
             rkt = count_files(str(d.relative_to(ROOT)), ".rkt")
             py = count_files(str(d.relative_to(ROOT)), ".py")
             md = count_files(str(d.relative_to(ROOT)), ".md")
-            role = "Active v0.6 Racket search backend" if d.name == "functional-v0.6" else (
-                "Active DSL v0.2 unified grammar runtime" if d.name == "decision-v0.2" else (
-                "Operational conceptual spaces runtime" if d.name == "concepts-v0.2" else "Historical snapshot"))
+            role = "Historical v0.6 Racket search backend" if d.name == "functional-v0.6" else (
+                "Historical DSL v0.2 unified grammar runtime" if d.name == "decision-v0.2" else (
+                "Historical conceptual spaces runtime" if d.name == "concepts-v0.2" else "Historical snapshot"))
             runtime_rows.append(
                 f'<tr><td class="mono">{e(d.name)}</td><td class="num">{rkt}</td><td class="num">{py}</td><td class="num">{md}</td><td>{e(role)}</td></tr>'
             )
 
     library_body = f"""
     <div class="hero">
-      <h1>Skill Library, Scripts &amp; DSL Runtimes</h1>
-      <p>Registered in <code>library/index.v1.yaml</code> alongside Ratchet's general management library. Under Ratchet 5.4, LLM skills (<code>SKILL.md</code>) remain distinct from deterministic scripts (<code>.py</code>, <code>.rkt</code>).</p>
+      <h1>Lean library, skills and runtimes</h1>
+      <p>The current decision rules live in <code>lib/decision-principles/</code>. Use <code>import DecisionPrinciples.V1</code> to access the version 1 API. <a href="guide.html">Read a Lean example</a> or <a href="experiments.html">open the studies</a>.</p>
+      <p>The project skill translates source material into structured inputs. Lean runs the rules and scores the recorded choice. Saved cases replay without a model call.</p>
     </div>
 
     <section>
-      <h2>DecisionDSL Agent Skills ({len(domain_skills)})</h2>
+      <h2>Translation skills ({len(domain_skills)})</h2>
       <div class="scroll">
         <table>
           <thead><tr><th>Skill ID</th><th>Version</th><th>Status</th><th>Description</th><th>File</th></tr></thead>
@@ -735,6 +740,8 @@ def build() -> None:
     </div>
 
     <section>
+      <h2>Data in the Lean studies</h2>
+      <p><a href="cases.html">HappyDB and Wikipedia</a> supply the 100 retrospective decisions. <a href="run-masked.html">A separate vote study</a> used masked rationales. Psych-101 provides <a href="run-risk.html">gambling</a>, <a href="run-time.html">timing</a>, <a href="run-explore.html">exploration</a> and <a href="run-pilot.html">rating</a> trials. <a href="run-casino.html">CaSiNo</a> records proposals and priorities. Each experiment includes the location of the saved record.</p>
       <h2>Source Corpora (<code>corpus/</code>)</h2>
       <div class="card-grid">
         <div class="card">
@@ -776,9 +783,9 @@ def build() -> None:
         ("releases/", "Ratchet Artifact Graph types (types.v1.yaml), problem map (r1/map.md), requirements", "Ratchet"),
         ("nbs/", "Active Ratchet Console notebooks workspace directory (/notebooks)", "Ratchet"),
         ("runs/", "Active Ratchet execution runs and long-run logs", "Ratchet"),
-        (".claude/", "Active DecisionDSL stage/cycle skills (82 tests) and agent definitions", "Active DSL"),
-        ("design/", "Versioned design records (governed by functional-v0.6/DESIGN.md & STAGES.md)", "Active DSL"),
-        ("lib/", "Executable Racket DSL runtimes (functional-v0.6, decision-v0.2, concepts-v0.2, search-v0.4)", "Active DSL"),
+        (".claude/", "Input translation skill and a pinned offline pilot dependency", "Active DSL"),
+        ("design/", "Knowledge library plan and historical workflow designs", "Active DSL"),
+        ("lib/", "Lean decision-principles library and earlier executable Racket DSL runtimes", "Active DSL"),
         ("corpus/", "Source datasets (decision-v0.2, psych-101, R01)", "Data"),
         ("data_processing/", "Data preparation and historical notebook builder scripts", "Data"),
         ("learning/", "Historical research notebooks and local-literature-v1 reference library", "Research"),
@@ -856,6 +863,9 @@ def build() -> None:
     </section>
     """
 
+    overview_body = research.overview()
+    experiments_body = research.study_index() + experiments_body
+    structure_body += workspace_body
     pages = {
         "index.html": page_shell("Overview", "index.html", overview_body, built_at, last_event_id),
         "workflow.html": page_shell("Workflow & Problems", "workflow.html", workflow_body, built_at, last_event_id),
@@ -864,6 +874,9 @@ def build() -> None:
         "corpus.html": page_shell("Corpora & Literature", "corpus.html", corpus_body, built_at, last_event_id),
         "structure.html": page_shell("Workspace & History", "structure.html", structure_body, built_at, last_event_id),
     }
+
+    for name, (title, body) in research.generate().items():
+        pages[name] = page_shell(title, name, body, built_at, last_event_id)
 
     OUT_DIR.parent.mkdir(parents=True, exist_ok=True)
     stage = Path(tempfile.mkdtemp(prefix=".site-stage-", dir=OUT_DIR.parent))

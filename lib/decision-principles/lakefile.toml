@@ -1,0 +1,7 @@
+name = "decision_principles"
+version = "1.6.0"
+defaultTargets = ["DecisionPrinciples"]
+
+[[lean_lib]]
+name = "DecisionPrinciples"
+roots = ["DecisionPrinciples", "DecisionPrinciples.Foundations", "DecisionPrinciples.V1"]

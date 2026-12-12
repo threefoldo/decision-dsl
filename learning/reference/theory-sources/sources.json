@@ -1,0 +1,176 @@
+[
+  {
+    "key": "prospect",
+    "citation": "D. Kahneman & A. Tversky (1979), Prospect Theory: An Analysis of Decision under Risk, Econometrica",
+    "identifier": "10.2307/1914185",
+    "url": "https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Behavioral_Decision_Theory/Kahneman_Tversky_1979_Prospect_theory.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/prospect.pdf",
+    "sha256": "a067b12208421a545448d08ec93064af19f7e5702dfa2ed41791bf1093c13ab5",
+    "access": "PDF parsed"
+  },
+  {
+    "key": "cumulative",
+    "citation": "A. Tversky & D. Kahneman (1992), Advances in Prospect Theory, Journal of Risk and Uncertainty",
+    "identifier": "10.1007/BF00122574",
+    "url": "https://psych.fullerton.edu/mbirnbaum/teaching/psych466/articles/Tversky_Kahneman_JRU_92.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/cumulative.pdf",
+    "sha256": "a93f2518aa25abe3454a219731b1caad0d780fa8a269c1030d3dfcb2e3a6b93a",
+    "access": "PDF parsed"
+  },
+  {
+    "key": "ambiguity",
+    "citation": "I. Gilboa & D. Schmeidler (1989), Maxmin expected utility with non-unique prior, Journal of Mathematical Economics",
+    "identifier": "10.1016/0304-4068(89)90018-9",
+    "url": "https://itzhakgilboa.weebly.com/uploads/8/3/6/3/8363317/gilboa_schmeidler_mmeu.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/ambiguity.pdf",
+    "sha256": "1340f8f12734c46991b1476864cd28c3547cf97364aecf423fcf27f48bf4b525",
+    "access": "PDF parsed"
+  },
+  {
+    "key": "time",
+    "citation": "S. Frederick, G. Loewenstein & T. O’Donoghue (2002), Time Discounting and Time Preference: A Critical Review, JEL",
+    "identifier": "10.1257/002205102320161311",
+    "url": "https://www.christosaioannou.com/Frederick%2C%20Loewenstein%20and%20O%27Donoghue%20%282002%29.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/time.pdf",
+    "sha256": "b6f69e48aabe5255067b9315c9a4c71e05142221ce4f3c52b854204794de7681",
+    "access": "PDF parsed"
+  },
+  {
+    "key": "fairness",
+    "citation": "E. Fehr & K. Schmidt (1999), A Theory of Fairness, Competition, and Cooperation, QJE",
+    "identifier": "10.1162/003355399556151",
+    "url": "https://web.stanford.edu/~niederle/Fehr.Schmidt.1999.QJE.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/fairness.pdf",
+    "sha256": "89e11b33279177944c0e322a0dce997ec271c14e809fe3fbe02a1daecd87f091",
+    "access": "PDF parsed"
+  },
+  {
+    "key": "similarity",
+    "citation": "A. Tversky (1977), Features of Similarity, Psychological Review",
+    "identifier": "10.1037/0033-295X.84.4.327",
+    "url": "https://worthylab.org/wp-content/uploads/2021/08/tversky1977_featuresofsimilarity_psychreview.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/similarity.pdf",
+    "sha256": "634bcee06d9a1c2c69eb24966317d31dbb0ecfdb1740ea4d4f09926d8aaddcfe",
+    "access": "PDF parsed"
+  },
+  {
+    "key": "heuristics",
+    "citation": "A. Tversky & D. Kahneman (1974), Judgment under Uncertainty: Heuristics and Biases, Science",
+    "identifier": "10.1126/science.185.4157.1124",
+    "url": "https://pdodds.w3.uvm.edu/files/papers/others/1974/tversky1974a.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/heuristics.pdf",
+    "sha256": "ad430f249120020892dc9fee7e756f1f7ac3170b90f5274890ebdfc80280a35d",
+    "access": "PDF opened; extracted text unusable (scanned pages)"
+  },
+  {
+    "key": "traits",
+    "citation": "C. Soto & O. John (2017), The Next Big Five Inventory (BFI-2), JPSP",
+    "identifier": "10.1037/pspp0000096",
+    "url": "https://escholarship.org/content/qt16x6n05t/qt16x6n05t.pdf",
+    "accessed": "2026-12-11",
+    "access": "HTTP Error 403: Forbidden"
+  },
+  {
+    "key": "criteria",
+    "citation": "R. Bradley (2014), Decision Theory: A Formal Philosophical Introduction, Handbook of Formal Philosophy manuscript",
+    "identifier": "LSE author manuscript",
+    "url": "https://personal.lse.ac.uk/bradleyr/pdf/Handbook%20-%20Decision%20theory%20%28revised%29.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/criteria.pdf",
+    "sha256": "46d144914d9fd23b12c2a775b10a5cdaa93b3616667db7e5c0b0815dfee0afe2",
+    "access": "PDF parsed"
+  },
+  {
+    "key": "traits",
+    "citation": "C. Soto & O. John (2017), The Next Big Five Inventory (BFI-2), JPSP",
+    "identifier": "10.1037/pspp0000096",
+    "url": "https://cp.jiaoyangzhixin.com/pdfLiterature/The%20Next%20Big%20Five%20Inventory%20%28BFI-2%29.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/traits.pdf",
+    "sha256": "da0b13aac055cdb7b38b8cc92bdf0baa3c1d992cf4105b93ce776b2d055ff462",
+    "access": "PDF parsed"
+  },
+  {
+    "key": "fast",
+    "citation": "G. Gigerenzer & D. Goldstein (1996), Reasoning the fast and frugal way, Psychological Review",
+    "identifier": "10.1037/0033-295X.103.4.650",
+    "url": "https://psy2.ucsd.edu/~mckenzie/GigerenzerGoldsteinPsychReview1996.pdf",
+    "accessed": "2026-12-11",
+    "access": "<urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+    "key": "learning",
+    "citation": "R. Sutton & A. Barto (2018), Reinforcement Learning, second edition, MIT Press",
+    "identifier": "ISBN 9780262039246",
+    "url": "https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/learning.pdf",
+    "sha256": "db8fcf0fbb245d8c6779c02a2004e484c45b0f1c371ad04455a14ab0924c5166",
+    "access": "PDF parsed"
+  },
+  {
+    "key": "intention",
+    "citation": "I. Ajzen, Constructing a Theory of Planned Behavior Questionnaire, author guide",
+    "identifier": "UMass author guide",
+    "url": "https://people.umass.edu/aizen/pdf/tpb.measurement.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/intention.pdf",
+    "sha256": "9e663d6e52ea823413150cf4c8dbfb323e41df4f2c6e79103d2c59344c3c0951",
+    "access": "PDF parsed"
+  },
+  {
+    "key": "needs",
+    "citation": "R. Ryan & E. Deci (2000), Self-Determination Theory, American Psychologist",
+    "identifier": "10.1037/0003-066X.55.1.68",
+    "url": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/needs.pdf",
+    "sha256": "e14779081a999b49dfdde8fe7078fcef65a282d4e6374a037269083d063a1ec3",
+    "access": "PDF parsed"
+  },
+  {
+    "key": "consensus",
+    "citation": "M. DeGroot (1974), Reaching a Consensus, JASA",
+    "identifier": "10.1080/01621459.1974.10480137",
+    "url": "https://www.cse.cuhk.edu.hk/~cslui/CMSC5734/DeGroot-Reaching_a_consensus.pdf",
+    "accessed": "2026-12-11",
+    "access": "HTTP Error 404: Not Found"
+  },
+  {
+    "key": "riskdata",
+    "citation": "J. Peterson et al. (2021), Using large-scale experiments and machine learning to discover theories of human decision-making, Science",
+    "identifier": "10.1126/science.abe2629",
+    "url": "https://cocosci.princeton.edu/papers/peterson2021-science.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/riskdata.pdf",
+    "sha256": "f211f41c5ad0313c6c201a1a9248c1a860cbb801beb95728c7b9f8e4e5f1bec4",
+    "access": "PDF parsed"
+  },
+  {
+    "key": "consensus",
+    "citation": "M. DeGroot (1974), Reaching a Consensus, JASA",
+    "identifier": "10.1080/01621459.1974.10480137",
+    "url": "https://www.cse.cuhk.edu.hk/~cslui/CMSC5734/DeGroot-Reaching_a_concensus.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/consensus.pdf",
+    "sha256": "f215c659afdb9dde7c37f7d7f0323ba3af7ea5017cdce61f38654e045826386e",
+    "access": "PDF parsed"
+  },
+  {
+    "key": "graphs",
+    "citation": "J. Hale et al. (2020), An ontology-based modelling system (OBMS) for representing behaviour change theories applied to 76 theories, Wellcome Open Research",
+    "identifier": "10.12688/wellcomeopenres.16121.1",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10107299/1/c811a498-9383-4dac-93df-402b56fe6af1_16121_-_joanna_hale.pdf",
+    "accessed": "2026-12-11",
+    "path": "cache/graphs.pdf",
+    "sha256": "ed588174415505bdcef815ad1935f3b467943d53b5c77a6866016588b525d8a1",
+    "access": "PDF parsed"
+  }
+]

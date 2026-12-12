@@ -1,0 +1,30 @@
+{
+  "dispositions": {
+    "No usable clue": 34,
+    "Both links have a clue": 55,
+    "Favors a rival": 2,
+    "Unverified intermediate objective": 8,
+    "Missing route": 1
+  },
+  "supported_by_basis": {
+    "shared": 43,
+    "additional": 12
+  },
+  "broad_fit": {
+    "open": 24,
+    "partial": 29,
+    "unique": 2
+  },
+  "surviving_priorities": {
+    "both": 14,
+    "neither": 30,
+    "motive first only": 11
+  },
+  "narrowing_with_objective": 17,
+  "unique_with_objective": 6,
+  "model": {
+    "unclear": 95,
+    "cue": 4,
+    "against": 1
+  }
+}

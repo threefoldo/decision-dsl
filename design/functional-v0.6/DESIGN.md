@@ -4,7 +4,11 @@ Updated 2026-10-03 following Norman's two-loop clarification. This is the govern
 
 ## Objective
 
-Discover executable concepts and reasoning rules efficiently and reliably across domains, with minimal human intervention. Success means useful, source-faithful abstractions and plausible reasoning programs that accumulate and make subsequent discovery easier. Producing a program tailored to one known answer is insufficient evidence of discovery.
+The deliverable is a [Lean library of decision principles](../../lib/decision-principles/README.md) extracted from observed decisions and their reasons. The aim is to cover most principles people use across domains, so a new decision can be explained by composing existing entries. Discovery works backward from recurring reasoning in data to candidate principles. Explanation runs those principles forward on the circumstances of a case and compares the derived choice with the observation.
+
+A solid chain identifies the source of each material premise, distinguishes a reported reason from an assumed one, and shows how each intermediate conclusion follows. Lean checks the formal steps. An independent reading of the case assesses the premise bindings and the plausibility of applying the rule. Several chains may explain a choice. If every available chain needs an unsupported assumption, record the gap.
+
+Assess coverage on fresh decisions from varied domains. Report cases with at least one reviewed chain over all cases attempted, with separate counts for stated and hypothesized reasons, rival explanations, and unresolved cases. Track which principles recur across cases and which still have evidence from only one setting.
 
 The shared machinery consists of typed synthesis, execution, provenance, independent checks, feedback routing, dependency-aware reuse, and theory maintenance. Domain sources, observational vocabulary, scenario facts, and prior theories are explicit versioned inputs. No claim of universal domain coverage follows from a working harness.
 

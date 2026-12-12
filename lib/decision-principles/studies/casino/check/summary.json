@@ -1,0 +1,33 @@
+{
+  "dialogues": 880,
+  "dispositions": {
+    "scored": 869,
+    "no formal proposal": 11
+  },
+  "stages": {
+    "priority": {
+      "applicable": 331,
+      "contains_actual": 218,
+      "candidate_counts": {
+        "16": 215,
+        "4": 116
+      }
+    },
+    "priority_and_balance": {
+      "applicable": 116,
+      "contains_actual": 68,
+      "candidate_counts": {
+        "2": 116
+      }
+    },
+    "with_reciprocity": {
+      "applicable": 0,
+      "contains_actual": 0,
+      "candidate_counts": {}
+    }
+  },
+  "abstained_on_scored": 538,
+  "any_chain_contains_actual": 217,
+  "unique_correct": 0,
+  "unique_incorrect": 0
+}

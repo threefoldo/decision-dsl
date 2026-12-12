@@ -1,0 +1,43 @@
+id|code|assessment|rationale
+75932|novelty|unknown|The usual drink is identified but either substitute could be novel.
+80498|cash|reversed|Spending points instead of dollars preserves cash, the reverse of the proposed difference.
+80511|personalEffort|unsupported|Taking stock versus leaving some for others does not contrast doing work with delegation.
+80675|personalEffort|unsupported|Walking involves exertion. It does not replace paid work on the same task in the sense of the proposed rule.
+72972|firsthand|unsupported|Going to work need not be a live experience sought in place of a recording or substitute.
+72972|presence|unknown|Place of work and actual contact are not specified in the option names.
+74094|firsthand|unknown|Buying admission alone does not establish in-person attendance.
+74094|presence|unknown|Tickets can be for remote conferences. The passage does not establish that gathering in person was expected.
+75438|privacy|unsupported|Opening an account instead of declining enrollment gives no demonstrated privacy advantage.
+75607|ownership|unknown|A treat need not be a durable asset. A day off offers no evidence about ownership.
+76803|privacy|reversed|Keeping videos private preserves privacy. Launching a channel has no clear advantage on that dimension.
+77153|presence|plausible|A physical school carnival normally allows being with other attendees. Staying home misses that gathering.
+78633|cash|unknown|Current charges on the timeshare and the costs of selling are unknown.
+71027|personalEffort|unsupported|Giving or lending an existing game is not a contrast between personal work and delegation.
+71235|privacy|plausible|An anonymous donation withholds identity while a credited donation reveals it.
+71235|visibility|plausible|Attribution makes the donor identifiable. This is the reverse of privacy in this menu.
+73589|firsthand|unsupported|Prayer at home can be just as firsthand as prayer at another venue.
+73781|cash|unknown|Ingredients may also cost money. There is no comparison of outlays.
+74220|cash|unsupported|Contributing to a recording is not known to avoid a payment compared with declining.
+74380|presence|plausible|Both in-person roles permit contact at the event while sending food remotely does not.
+71958|firsthand|unsupported|The coding treats a phone conversation as equivalent to being there in person.
+71958|presence|unsupported|A phone conversation is not physical presence.
+72263|personalEffort|plausible|Doing the diagnosis and repair oneself contrasts with hiring a mechanic.
+72464|completion|plausible|Submission closes the current preparation stage whereas further revision keeps it open.
+72464|visibility|reversed|Submission exposes the application to review, while continued private revision need not.
+73550|completion|plausible|Finishing resolves the pending task. Another deferral leaves it pending.
+73555|cash|reversed|Paying immediately requires spending. Postponement avoids spending now.
+74323|presence|unsupported|A video visit allows interaction without physical presence.
+71603|firsthand|plausible|Attending the performance allows the live experience absent from listening to a recording at home.
+71603|presence|plausible|A physical concert affords shared presence with audience members. Home listening does not share the venue.
+71757|presence|unsupported|Having the mother shop alone does not put the narrator physically with her.
+72077|personalEffort|unsupported|Buying the themed shirt and giving a mug are not examples of doing work rather than delegating it.
+72568|firsthand|plausible|Attending the festival affords a firsthand experience that skipping it does not.
+72568|presence|plausible|The event can put the person physically with attendees. The later meetings cannot establish intent.
+400000672|ownership|unsupported|Keeping an article gives an editor no personal ownership of it.
+400000675|ownership|unsupported|Keeping separate pages or a redirect does not confer ownership.
+400000732|completion|unknown|No evidence that keeping a page completes a task that listing the subject leaves unfinished.
+400000759|ownership|unsupported|Retention of an entry cannot be treated as personal ownership.
+400000777|ownership|unsupported|Preserving an article is different from acquiring control over an asset.
+400000813|visibility|unknown|Deletion does not establish public recognition of a personal contribution.
+400000866|ownership|unsupported|The editor gains no asset by voting to retain an article.
+400000986|consolidation|unsupported|Moving a single entry to draft does not combine overlapping records.

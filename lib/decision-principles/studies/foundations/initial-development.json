@@ -1,0 +1,74 @@
+{
+  "people": {
+    "risk": 89,
+    "time": 92,
+    "explore": 6
+  },
+  "trials": {
+    "risk": 356,
+    "time": 1015,
+    "explore": 72
+  },
+  "excluded": {
+    "unparsed time wording": 85
+  },
+  "rules": {
+    "explore/directed": {
+      "correct": 52,
+      "wrong": 20
+    },
+    "explore/mostRecent": {
+      "correct": 49,
+      "wrong": 21,
+      "tie": 2
+    },
+    "explore/sampleMean": {
+      "correct": 51,
+      "wrong": 21
+    },
+    "risk/cumulative": {
+      "correct": 137,
+      "missing": 97,
+      "wrong": 119,
+      "tie": 3
+    },
+    "risk/expected": {
+      "correct": 154,
+      "missing": 97,
+      "wrong": 102,
+      "tie": 3
+    },
+    "risk/loss2": {
+      "correct": 149,
+      "missing": 97,
+      "wrong": 108,
+      "tie": 2
+    },
+    "risk/maximax": {
+      "wrong": 153,
+      "correct": 203
+    },
+    "risk/maximin": {
+      "correct": 195,
+      "wrong": 155,
+      "tie": 6
+    },
+    "time/exponential": {
+      "correct": 399,
+      "wrong": 616
+    },
+    "time/hyperbolic": {
+      "correct": 387,
+      "wrong": 609,
+      "tie": 19
+    },
+    "time/presentBias": {
+      "correct": 462,
+      "wrong": 553
+    },
+    "time/undiscounted": {
+      "wrong": 536,
+      "correct": 479
+    }
+  }
+}

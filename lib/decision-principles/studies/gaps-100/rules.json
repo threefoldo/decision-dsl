@@ -1,0 +1,2435 @@
+{
+  "all": {
+    "access / access → pursueInterest": {
+      "discovery": {
+        "80511": "uninformative",
+        "73580": "uninformative",
+        "71635": "uninformative",
+        "72820": "uninformative"
+      },
+      "replay": {
+        "83209": "uninformative",
+        "73305": "uninformative",
+        "73277": "uninformative"
+      }
+    },
+    "access / care → helpOthers": {
+      "discovery": {
+        "80511": "contradicts"
+      },
+      "replay": {
+        "73277": "uninformative"
+      }
+    },
+    "access / care → sustainBond": {
+      "discovery": {
+        "80511": "contradicts"
+      },
+      "replay": {
+        "73277": "uninformative"
+      }
+    },
+    "access / connection → sustainBond": {
+      "discovery": {
+        "73580": "separates"
+      },
+      "replay": {
+      }
+    },
+    "access / discovery → buildCompetence": {
+      "discovery": {
+        "71635": "uninformative",
+        "72820": "separates"
+      },
+      "replay": {
+        "83209": "uninformative",
+        "73305": "uninformative"
+      }
+    },
+    "access / discovery → pursueInterest": {
+      "discovery": {
+        "71635": "uninformative",
+        "72820": "separates"
+      },
+      "replay": {
+        "83209": "uninformative",
+        "73305": "uninformative"
+      }
+    },
+    "access / duty → applyStandards": {
+      "discovery": {
+        "80511": "contradicts"
+      },
+      "replay": {
+        "73277": "uninformative"
+      }
+    },
+    "access / duty → honorCommitment": {
+      "discovery": {
+        "80511": "contradicts"
+      },
+      "replay": {
+        "73277": "uninformative"
+      }
+    },
+    "access / economy → financialResilience": {
+      "discovery": {
+      },
+      "replay": {
+        "73277": "narrows"
+      }
+    },
+    "access / economy → gainIndependence": {
+      "discovery": {
+      },
+      "replay": {
+        "73277": "narrows"
+      }
+    },
+    "access / function → avoidHarm": {
+      "discovery": {
+        "80511": "uninformative",
+        "73580": "uninformative",
+        "72820": "uninformative"
+      },
+      "replay": {
+        "73277": "narrows"
+      }
+    },
+    "access / function → gainIndependence": {
+      "discovery": {
+        "80511": "uninformative",
+        "73580": "uninformative",
+        "72820": "uninformative"
+      },
+      "replay": {
+        "73277": "narrows"
+      }
+    },
+    "access / pleasure → pursueInterest": {
+      "discovery": {
+        "80511": "separates",
+        "73580": "separates",
+        "71635": "separates",
+        "72820": "separates"
+      },
+      "replay": {
+        "83209": "separates"
+      }
+    },
+    "access / pleasure → regulateMood": {
+      "discovery": {
+        "80511": "separates",
+        "73580": "separates",
+        "71635": "separates",
+        "72820": "separates"
+      },
+      "replay": {
+        "83209": "separates"
+      }
+    },
+    "access / progress → honorCommitment": {
+      "discovery": {
+        "80511": "uninformative",
+        "73580": "uninformative",
+        "72820": "uninformative"
+      },
+      "replay": {
+        "73277": "narrows"
+      }
+    },
+    "access / progress → pursueInterest": {
+      "discovery": {
+        "80511": "uninformative",
+        "73580": "uninformative",
+        "72820": "uninformative"
+      },
+      "replay": {
+        "73277": "narrows"
+      }
+    },
+    "access / relief → avoidHarm": {
+      "discovery": {
+        "80511": "separates",
+        "71635": "separates"
+      },
+      "replay": {
+        "83209": "separates"
+      }
+    },
+    "access / relief → regulateMood": {
+      "discovery": {
+        "80511": "separates",
+        "71635": "separates"
+      },
+      "replay": {
+        "83209": "separates"
+      }
+    },
+    "autonomy / access → pursueInterest": {
+      "discovery": {
+        "77544": "contradicts",
+        "71597": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "autonomy / autonomy → gainIndependence": {
+      "discovery": {
+        "77544": "uninformative",
+        "71597": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "autonomy / function → avoidHarm": {
+      "discovery": {
+        "77544": "uninformative",
+        "71597": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "autonomy / function → gainIndependence": {
+      "discovery": {
+        "77544": "uninformative",
+        "71597": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "autonomy / mastery → buildCompetence": {
+      "discovery": {
+        "77544": "uninformative",
+        "71597": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "autonomy / mastery → pursueInterest": {
+      "discovery": {
+        "77544": "uninformative",
+        "71597": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "autonomy / progress → honorCommitment": {
+      "discovery": {
+        "77544": "contradicts",
+        "71597": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "autonomy / progress → pursueInterest": {
+      "discovery": {
+        "77544": "contradicts",
+        "71597": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "autonomy / relief → avoidHarm": {
+      "discovery": {
+        "77544": "separates"
+      },
+      "replay": {
+      }
+    },
+    "autonomy / relief → regulateMood": {
+      "discovery": {
+        "77544": "separates"
+      },
+      "replay": {
+      }
+    },
+    "care / autonomy → gainIndependence": {
+      "discovery": {
+      },
+      "replay": {
+        "71027": "contradicts"
+      }
+    },
+    "care / care → helpOthers": {
+      "discovery": {
+        "71437": "uninformative",
+        "71475": "uninformative",
+        "73802": "uninformative",
+        "72077": "uninformative"
+      },
+      "replay": {
+        "71027": "uninformative",
+        "71423": "uninformative",
+        "71577": "uninformative",
+        "71757": "uninformative"
+      }
+    },
+    "care / care → sustainBond": {
+      "discovery": {
+        "71437": "uninformative",
+        "71475": "uninformative",
+        "73802": "uninformative",
+        "72077": "uninformative"
+      },
+      "replay": {
+        "71027": "uninformative",
+        "71423": "uninformative",
+        "71577": "uninformative",
+        "71757": "uninformative"
+      }
+    },
+    "care / connection → sustainBond": {
+      "discovery": {
+        "71437": "separates",
+        "72077": "narrows"
+      },
+      "replay": {
+        "71027": "uninformative",
+        "71423": "narrows",
+        "71757": "separates"
+      }
+    },
+    "care / duty → applyStandards": {
+      "discovery": {
+        "71437": "uninformative",
+        "71475": "uninformative",
+        "73802": "uninformative",
+        "72077": "contradicts"
+      },
+      "replay": {
+        "71423": "contradicts",
+        "71577": "uninformative",
+        "71757": "uninformative"
+      }
+    },
+    "care / duty → honorCommitment": {
+      "discovery": {
+        "71437": "uninformative",
+        "71475": "uninformative",
+        "73802": "uninformative",
+        "72077": "contradicts"
+      },
+      "replay": {
+        "71423": "contradicts",
+        "71577": "uninformative",
+        "71757": "uninformative"
+      }
+    },
+    "care / function → avoidHarm": {
+      "discovery": {
+        "71437": "contradicts",
+        "73802": "contradicts"
+      },
+      "replay": {
+        "71577": "contradicts"
+      }
+    },
+    "care / mastery → buildCompetence": {
+      "discovery": {
+      },
+      "replay": {
+        "71577": "separates"
+      }
+    },
+    "care / mastery → pursueInterest": {
+      "discovery": {
+      },
+      "replay": {
+        "71577": "separates"
+      }
+    },
+    "care / pleasure → pursueInterest": {
+      "discovery": {
+      },
+      "replay": {
+        "71577": "separates"
+      }
+    },
+    "care / pleasure → regulateMood": {
+      "discovery": {
+      },
+      "replay": {
+        "71577": "separates"
+      }
+    },
+    "care / recognition → earnRespect": {
+      "discovery": {
+      },
+      "replay": {
+        "71577": "separates"
+      }
+    },
+    "care / relief → avoidHarm": {
+      "discovery": {
+        "71437": "contradicts",
+        "73802": "contradicts"
+      },
+      "replay": {
+        "71577": "contradicts"
+      }
+    },
+    "care / relief → regulateMood": {
+      "discovery": {
+        "71437": "contradicts",
+        "73802": "contradicts"
+      },
+      "replay": {
+        "71577": "contradicts"
+      }
+    },
+    "care / security → avoidHarm": {
+      "discovery": {
+      },
+      "replay": {
+        "71027": "contradicts"
+      }
+    },
+    "care / security → financialResilience": {
+      "discovery": {
+      },
+      "replay": {
+        "71027": "contradicts"
+      }
+    },
+    "care / tailoring → helpOthers": {
+      "discovery": {
+        "72077": "narrows"
+      },
+      "replay": {
+        "71027": "uninformative",
+        "71423": "narrows"
+      }
+    },
+    "care / tailoring → sustainBond": {
+      "discovery": {
+        "72077": "narrows"
+      },
+      "replay": {
+        "71027": "uninformative",
+        "71423": "narrows"
+      }
+    },
+    "connection / access → pursueInterest": {
+      "discovery": {
+        "78633": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "connection / autonomy → gainIndependence": {
+      "discovery": {
+        "78633": "separates"
+      },
+      "replay": {
+      }
+    },
+    "connection / care → helpOthers": {
+      "discovery": {
+        "78633": "uninformative",
+        "78836": "uninformative",
+        "74380": "uninformative",
+        "71958": "uninformative",
+        "74323": "uninformative",
+        "72988": "uninformative"
+      },
+      "replay": {
+        "72276": "uninformative"
+      }
+    },
+    "connection / care → sustainBond": {
+      "discovery": {
+        "78633": "uninformative",
+        "78836": "uninformative",
+        "74380": "uninformative",
+        "71958": "uninformative",
+        "74323": "uninformative",
+        "72988": "uninformative"
+      },
+      "replay": {
+        "72276": "uninformative"
+      }
+    },
+    "connection / connection → sustainBond": {
+      "discovery": {
+        "78633": "uninformative",
+        "78836": "uninformative",
+        "74380": "uninformative",
+        "71958": "uninformative",
+        "74323": "uninformative",
+        "72988": "uninformative"
+      },
+      "replay": {
+        "72276": "uninformative"
+      }
+    },
+    "connection / duty → applyStandards": {
+      "discovery": {
+        "78836": "uninformative",
+        "74380": "separates"
+      },
+      "replay": {
+      }
+    },
+    "connection / duty → honorCommitment": {
+      "discovery": {
+        "78836": "uninformative",
+        "74380": "separates"
+      },
+      "replay": {
+      }
+    },
+    "connection / function → avoidHarm": {
+      "discovery": {
+        "78633": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "connection / function → gainIndependence": {
+      "discovery": {
+        "78633": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "connection / pleasure → pursueInterest": {
+      "discovery": {
+      },
+      "replay": {
+        "72276": "uninformative"
+      }
+    },
+    "connection / pleasure → regulateMood": {
+      "discovery": {
+      },
+      "replay": {
+        "72276": "uninformative"
+      }
+    },
+    "connection / presence": {
+      "discovery": {
+        "74380": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "connection / progress → honorCommitment": {
+      "discovery": {
+        "78633": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "connection / progress → pursueInterest": {
+      "discovery": {
+        "78633": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "connection / recognition → earnRespect": {
+      "discovery": {
+        "78836": "uninformative",
+        "74380": "separates"
+      },
+      "replay": {
+      }
+    },
+    "connection / relief → avoidHarm": {
+      "discovery": {
+      },
+      "replay": {
+        "72276": "contradicts"
+      }
+    },
+    "connection / relief → regulateMood": {
+      "discovery": {
+      },
+      "replay": {
+        "72276": "contradicts"
+      }
+    },
+    "connection / security → avoidHarm": {
+      "discovery": {
+        "78633": "separates"
+      },
+      "replay": {
+      }
+    },
+    "connection / security → financialResilience": {
+      "discovery": {
+        "78633": "separates"
+      },
+      "replay": {
+      }
+    },
+    "duty / care → helpOthers": {
+      "discovery": {
+        "78836": "uninformative",
+        "74380": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "duty / care → sustainBond": {
+      "discovery": {
+        "78836": "uninformative",
+        "74380": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "duty / connection → sustainBond": {
+      "discovery": {
+        "78836": "uninformative",
+        "74380": "separates"
+      },
+      "replay": {
+      }
+    },
+    "duty / duty → applyStandards": {
+      "discovery": {
+        "81478": "uninformative",
+        "78836": "uninformative",
+        "74380": "uninformative"
+      },
+      "replay": {
+        "400000933": "uninformative"
+      }
+    },
+    "duty / duty → honorCommitment": {
+      "discovery": {
+        "81478": "uninformative",
+        "78836": "uninformative",
+        "74380": "uninformative"
+      },
+      "replay": {
+        "400000933": "uninformative"
+      }
+    },
+    "duty / presence": {
+      "discovery": {
+        "74380": "separates"
+      },
+      "replay": {
+      }
+    },
+    "duty / preservation → protectReaders": {
+      "discovery": {
+      },
+      "replay": {
+        "400000933": "separates"
+      }
+    },
+    "duty / preservation → reduceWaste": {
+      "discovery": {
+      },
+      "replay": {
+        "400000933": "separates"
+      }
+    },
+    "duty / progress → buildCompetence": {
+      "discovery": {
+        "81478": "separates"
+      },
+      "replay": {
+      }
+    },
+    "duty / progress → honorCommitment": {
+      "discovery": {
+        "81478": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "duty / progress → pursueInterest": {
+      "discovery": {
+        "81478": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "duty / recognition → earnRespect": {
+      "discovery": {
+        "81478": "contradicts",
+        "78836": "uninformative",
+        "74380": "separates"
+      },
+      "replay": {
+        "400000933": "separates"
+      }
+    },
+    "duty / relevance → applyStandards": {
+      "discovery": {
+      },
+      "replay": {
+        "400000933": "separates"
+      }
+    },
+    "duty / relevance → protectReaders": {
+      "discovery": {
+      },
+      "replay": {
+        "400000933": "separates"
+      }
+    },
+    "duty / reliability → applyStandards": {
+      "discovery": {
+      },
+      "replay": {
+        "400000933": "contradicts"
+      }
+    },
+    "duty / reliability → protectReaders": {
+      "discovery": {
+      },
+      "replay": {
+        "400000933": "contradicts"
+      }
+    },
+    "duty / relief → avoidHarm": {
+      "discovery": {
+        "81478": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "duty / relief → regulateMood": {
+      "discovery": {
+        "81478": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "economy / access → pursueInterest": {
+      "discovery": {
+        "77044": "uninformative"
+      },
+      "replay": {
+        "73277": "uninformative"
+      }
+    },
+    "economy / care → helpOthers": {
+      "discovery": {
+      },
+      "replay": {
+        "73277": "uninformative"
+      }
+    },
+    "economy / care → sustainBond": {
+      "discovery": {
+      },
+      "replay": {
+        "73277": "uninformative"
+      }
+    },
+    "economy / duty → applyStandards": {
+      "discovery": {
+      },
+      "replay": {
+        "73277": "uninformative"
+      }
+    },
+    "economy / duty → honorCommitment": {
+      "discovery": {
+      },
+      "replay": {
+        "73277": "uninformative"
+      }
+    },
+    "economy / economy → financialResilience": {
+      "discovery": {
+        "77044": "uninformative"
+      },
+      "replay": {
+        "73277": "uninformative"
+      }
+    },
+    "economy / economy → gainIndependence": {
+      "discovery": {
+        "77044": "uninformative"
+      },
+      "replay": {
+        "73277": "uninformative"
+      }
+    },
+    "economy / function → avoidHarm": {
+      "discovery": {
+        "77044": "uninformative"
+      },
+      "replay": {
+        "73277": "separates"
+      }
+    },
+    "economy / function → gainIndependence": {
+      "discovery": {
+        "77044": "uninformative"
+      },
+      "replay": {
+        "73277": "separates"
+      }
+    },
+    "economy / progress → honorCommitment": {
+      "discovery": {
+        "77044": "uninformative"
+      },
+      "replay": {
+        "73277": "separates"
+      }
+    },
+    "economy / progress → pursueInterest": {
+      "discovery": {
+        "77044": "uninformative"
+      },
+      "replay": {
+        "73277": "separates"
+      }
+    },
+    "function / access → pursueInterest": {
+      "discovery": {
+        "77544": "contradicts",
+        "71221": "contradicts",
+        "72558": "uninformative"
+      },
+      "replay": {
+        "71118": "separates"
+      }
+    },
+    "function / autonomy → gainIndependence": {
+      "discovery": {
+        "77544": "narrows"
+      },
+      "replay": {
+        "72263": "separates"
+      }
+    },
+    "function / duty → applyStandards": {
+      "discovery": {
+        "72558": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "function / duty → honorCommitment": {
+      "discovery": {
+        "72558": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "function / function → avoidHarm": {
+      "discovery": {
+        "77544": "uninformative",
+        "71221": "uninformative",
+        "72558": "uninformative"
+      },
+      "replay": {
+        "72263": "uninformative",
+        "71118": "uninformative"
+      }
+    },
+    "function / function → gainIndependence": {
+      "discovery": {
+        "77544": "narrows",
+        "71221": "uninformative",
+        "72558": "uninformative"
+      },
+      "replay": {
+        "72263": "separates",
+        "71118": "uninformative"
+      }
+    },
+    "function / mastery → buildCompetence": {
+      "discovery": {
+        "77544": "narrows"
+      },
+      "replay": {
+        "72263": "separates"
+      }
+    },
+    "function / mastery → pursueInterest": {
+      "discovery": {
+        "77544": "narrows"
+      },
+      "replay": {
+        "72263": "separates"
+      }
+    },
+    "function / personalEffort": {
+      "discovery": {
+      },
+      "replay": {
+        "72263": "separates"
+      }
+    },
+    "function / progress → honorCommitment": {
+      "discovery": {
+        "77544": "contradicts",
+        "71221": "contradicts",
+        "72558": "uninformative"
+      },
+      "replay": {
+        "71118": "separates"
+      }
+    },
+    "function / progress → pursueInterest": {
+      "discovery": {
+        "77544": "contradicts",
+        "71221": "contradicts",
+        "72558": "uninformative"
+      },
+      "replay": {
+        "71118": "separates"
+      }
+    },
+    "function / recognition → earnRespect": {
+      "discovery": {
+        "72558": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "function / relief → avoidHarm": {
+      "discovery": {
+        "77544": "narrows",
+        "71221": "separates"
+      },
+      "replay": {
+        "72263": "uninformative",
+        "71118": "uninformative"
+      }
+    },
+    "function / relief → regulateMood": {
+      "discovery": {
+        "77544": "narrows",
+        "71221": "separates"
+      },
+      "replay": {
+        "72263": "uninformative",
+        "71118": "uninformative"
+      }
+    },
+    "health / duty → applyStandards": {
+      "discovery": {
+      },
+      "replay": {
+        "78466": "contradicts"
+      }
+    },
+    "health / duty → honorCommitment": {
+      "discovery": {
+      },
+      "replay": {
+        "78466": "contradicts"
+      }
+    },
+    "health / health → avoidHarm": {
+      "discovery": {
+      },
+      "replay": {
+        "75932": "uninformative",
+        "78466": "uninformative"
+      }
+    },
+    "health / pleasure → pursueInterest": {
+      "discovery": {
+      },
+      "replay": {
+        "75932": "contradicts"
+      }
+    },
+    "health / pleasure → regulateMood": {
+      "discovery": {
+      },
+      "replay": {
+        "75932": "contradicts"
+      }
+    },
+    "health / recognition → earnRespect": {
+      "discovery": {
+      },
+      "replay": {
+        "78466": "contradicts"
+      }
+    },
+    "health / relief → avoidHarm": {
+      "discovery": {
+      },
+      "replay": {
+        "75932": "contradicts",
+        "78466": "separates"
+      }
+    },
+    "health / relief → regulateMood": {
+      "discovery": {
+      },
+      "replay": {
+        "75932": "contradicts",
+        "78466": "separates"
+      }
+    },
+    "health / security → avoidHarm": {
+      "discovery": {
+      },
+      "replay": {
+        "75932": "uninformative",
+        "78466": "contradicts"
+      }
+    },
+    "improvement / care → helpOthers": {
+      "discovery": {
+      },
+      "replay": {
+        "72333": "uninformative"
+      }
+    },
+    "improvement / care → sustainBond": {
+      "discovery": {
+      },
+      "replay": {
+        "72333": "uninformative"
+      }
+    },
+    "improvement / function → avoidHarm": {
+      "discovery": {
+      },
+      "replay": {
+        "72333": "contradicts"
+      }
+    },
+    "improvement / improvement → buildCompetence": {
+      "discovery": {
+      },
+      "replay": {
+        "72333": "uninformative"
+      }
+    },
+    "improvement / improvement → helpOthers": {
+      "discovery": {
+      },
+      "replay": {
+        "72333": "uninformative"
+      }
+    },
+    "improvement / relief → avoidHarm": {
+      "discovery": {
+      },
+      "replay": {
+        "72333": "contradicts"
+      }
+    },
+    "improvement / relief → regulateMood": {
+      "discovery": {
+      },
+      "replay": {
+        "72333": "contradicts"
+      }
+    },
+    "income / autonomy → gainIndependence": {
+      "discovery": {
+        "71789": "uninformative",
+        "75438": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "income / connection → sustainBond": {
+      "discovery": {
+        "75438": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "income / duty → applyStandards": {
+      "discovery": {
+        "71789": "separates",
+        "75438": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "income / duty → honorCommitment": {
+      "discovery": {
+        "71789": "separates",
+        "75438": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "income / income → financialResilience": {
+      "discovery": {
+        "71789": "uninformative",
+        "75438": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "income / income → gainIndependence": {
+      "discovery": {
+        "71789": "uninformative",
+        "75438": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "income / progress → buildCompetence": {
+      "discovery": {
+        "71789": "separates"
+      },
+      "replay": {
+      }
+    },
+    "income / progress → honorCommitment": {
+      "discovery": {
+        "71789": "separates"
+      },
+      "replay": {
+      }
+    },
+    "income / recognition → earnRespect": {
+      "discovery": {
+        "75438": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "income / relief → avoidHarm": {
+      "discovery": {
+        "71789": "separates"
+      },
+      "replay": {
+      }
+    },
+    "income / relief → regulateMood": {
+      "discovery": {
+        "71789": "separates"
+      },
+      "replay": {
+      }
+    },
+    "mastery / duty → applyStandards": {
+      "discovery": {
+        "72081": "separates",
+        "72966": "separates"
+      },
+      "replay": {
+      }
+    },
+    "mastery / duty → honorCommitment": {
+      "discovery": {
+        "72081": "separates",
+        "72966": "separates"
+      },
+      "replay": {
+      }
+    },
+    "mastery / mastery → buildCompetence": {
+      "discovery": {
+        "72081": "uninformative",
+        "72966": "uninformative"
+      },
+      "replay": {
+        "75960": "uninformative"
+      }
+    },
+    "mastery / mastery → pursueInterest": {
+      "discovery": {
+        "72081": "uninformative",
+        "72966": "uninformative"
+      },
+      "replay": {
+        "75960": "uninformative"
+      }
+    },
+    "mastery / pleasure → pursueInterest": {
+      "discovery": {
+        "72081": "separates",
+        "72966": "uninformative"
+      },
+      "replay": {
+        "75960": "separates"
+      }
+    },
+    "mastery / pleasure → regulateMood": {
+      "discovery": {
+        "72081": "separates",
+        "72966": "uninformative"
+      },
+      "replay": {
+        "75960": "separates"
+      }
+    },
+    "mastery / progress → buildCompetence": {
+      "discovery": {
+        "72081": "uninformative",
+        "72966": "separates"
+      },
+      "replay": {
+        "75960": "contradicts"
+      }
+    },
+    "mastery / progress → honorCommitment": {
+      "discovery": {
+        "72081": "uninformative",
+        "72966": "separates"
+      },
+      "replay": {
+        "75960": "contradicts"
+      }
+    },
+    "mastery / recognition → earnRespect": {
+      "discovery": {
+      },
+      "replay": {
+        "75960": "separates"
+      }
+    },
+    "mastery / relief → avoidHarm": {
+      "discovery": {
+        "72081": "separates",
+        "72966": "separates"
+      },
+      "replay": {
+      }
+    },
+    "mastery / relief → regulateMood": {
+      "discovery": {
+        "72081": "separates",
+        "72966": "separates"
+      },
+      "replay": {
+      }
+    },
+    "parity / access → pursueInterest": {
+      "discovery": {
+        "400000856": "separates"
+      },
+      "replay": {
+      }
+    },
+    "parity / duty → applyStandards": {
+      "discovery": {
+        "400000856": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "parity / duty → honorCommitment": {
+      "discovery": {
+        "400000856": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "parity / parity → applyStandards": {
+      "discovery": {
+        "400000856": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "parity / preservation → protectReaders": {
+      "discovery": {
+        "400000856": "separates"
+      },
+      "replay": {
+      }
+    },
+    "parity / preservation → reduceWaste": {
+      "discovery": {
+        "400000856": "separates"
+      },
+      "replay": {
+      }
+    },
+    "parity / reliability → applyStandards": {
+      "discovery": {
+        "400000856": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "parity / reliability → protectReaders": {
+      "discovery": {
+        "400000856": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "pleasure / access → pursueInterest": {
+      "discovery": {
+        "83820": "separates",
+        "71603": "separates"
+      },
+      "replay": {
+      }
+    },
+    "pleasure / discovery → buildCompetence": {
+      "discovery": {
+        "83820": "contradicts",
+        "71603": "separates"
+      },
+      "replay": {
+        "71617": "uninformative"
+      }
+    },
+    "pleasure / discovery → pursueInterest": {
+      "discovery": {
+        "83820": "contradicts",
+        "71603": "separates"
+      },
+      "replay": {
+        "71617": "uninformative"
+      }
+    },
+    "pleasure / firsthand": {
+      "discovery": {
+        "71603": "separates"
+      },
+      "replay": {
+      }
+    },
+    "pleasure / function → avoidHarm": {
+      "discovery": {
+        "83820": "separates"
+      },
+      "replay": {
+      }
+    },
+    "pleasure / function → gainIndependence": {
+      "discovery": {
+        "83820": "separates"
+      },
+      "replay": {
+      }
+    },
+    "pleasure / health → avoidHarm": {
+      "discovery": {
+        "81256": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "pleasure / pleasure → pursueInterest": {
+      "discovery": {
+        "81256": "uninformative",
+        "83820": "uninformative",
+        "71603": "uninformative"
+      },
+      "replay": {
+        "71617": "uninformative"
+      }
+    },
+    "pleasure / pleasure → regulateMood": {
+      "discovery": {
+        "81256": "uninformative",
+        "83820": "uninformative",
+        "71603": "uninformative"
+      },
+      "replay": {
+        "71617": "uninformative"
+      }
+    },
+    "pleasure / presence": {
+      "discovery": {
+        "71603": "separates"
+      },
+      "replay": {
+      }
+    },
+    "pleasure / progress → honorCommitment": {
+      "discovery": {
+        "83820": "separates"
+      },
+      "replay": {
+      }
+    },
+    "pleasure / progress → pursueInterest": {
+      "discovery": {
+        "83820": "separates"
+      },
+      "replay": {
+      }
+    },
+    "pleasure / relief → avoidHarm": {
+      "discovery": {
+        "81256": "uninformative",
+        "83820": "uninformative",
+        "71603": "uninformative"
+      },
+      "replay": {
+        "71617": "uninformative"
+      }
+    },
+    "pleasure / relief → regulateMood": {
+      "discovery": {
+        "81256": "uninformative",
+        "83820": "uninformative",
+        "71603": "uninformative"
+      },
+      "replay": {
+        "71617": "uninformative"
+      }
+    },
+    "progress / access → pursueInterest": {
+      "discovery": {
+        "79664": "contradicts",
+        "84970": "contradicts",
+        "74143": "uninformative"
+      },
+      "replay": {
+        "73555": "separates"
+      }
+    },
+    "progress / autonomy → gainIndependence": {
+      "discovery": {
+        "79664": "separates",
+        "84970": "separates"
+      },
+      "replay": {
+      }
+    },
+    "progress / completion": {
+      "discovery": {
+        "72464": "separates"
+      },
+      "replay": {
+      }
+    },
+    "progress / duty → applyStandards": {
+      "discovery": {
+        "72081": "separates",
+        "72464": "separates"
+      },
+      "replay": {
+      }
+    },
+    "progress / duty → honorCommitment": {
+      "discovery": {
+        "72081": "separates",
+        "72464": "separates"
+      },
+      "replay": {
+      }
+    },
+    "progress / function → avoidHarm": {
+      "discovery": {
+        "79664": "contradicts",
+        "84970": "contradicts",
+        "74143": "uninformative"
+      },
+      "replay": {
+        "73555": "separates"
+      }
+    },
+    "progress / function → gainIndependence": {
+      "discovery": {
+        "79664": "contradicts",
+        "84970": "contradicts",
+        "74143": "uninformative"
+      },
+      "replay": {
+        "73555": "separates"
+      }
+    },
+    "progress / mastery → buildCompetence": {
+      "discovery": {
+        "72081": "uninformative"
+      },
+      "replay": {
+        "78096": "uninformative",
+        "73555": "separates"
+      }
+    },
+    "progress / mastery → pursueInterest": {
+      "discovery": {
+        "72081": "uninformative"
+      },
+      "replay": {
+        "78096": "uninformative",
+        "73555": "separates"
+      }
+    },
+    "progress / pleasure → pursueInterest": {
+      "discovery": {
+        "72081": "separates"
+      },
+      "replay": {
+      }
+    },
+    "progress / pleasure → regulateMood": {
+      "discovery": {
+        "72081": "separates"
+      },
+      "replay": {
+      }
+    },
+    "progress / progress → buildCompetence": {
+      "discovery": {
+        "72081": "uninformative",
+        "72464": "separates"
+      },
+      "replay": {
+        "78096": "uninformative",
+        "73555": "separates"
+      }
+    },
+    "progress / progress → honorCommitment": {
+      "discovery": {
+        "79664": "uninformative",
+        "84970": "uninformative",
+        "72081": "uninformative",
+        "72464": "uninformative",
+        "74143": "uninformative"
+      },
+      "replay": {
+        "78096": "uninformative",
+        "73555": "uninformative"
+      }
+    },
+    "progress / progress → pursueInterest": {
+      "discovery": {
+        "79664": "uninformative",
+        "84970": "uninformative",
+        "72464": "contradicts",
+        "74143": "uninformative"
+      },
+      "replay": {
+        "73555": "uninformative"
+      }
+    },
+    "progress / relief → avoidHarm": {
+      "discovery": {
+        "72081": "separates",
+        "72464": "uninformative"
+      },
+      "replay": {
+        "73555": "contradicts"
+      }
+    },
+    "progress / relief → regulateMood": {
+      "discovery": {
+        "72081": "separates",
+        "72464": "uninformative"
+      },
+      "replay": {
+        "73555": "contradicts"
+      }
+    },
+    "progress / security → avoidHarm": {
+      "discovery": {
+        "79664": "separates",
+        "84970": "separates"
+      },
+      "replay": {
+      }
+    },
+    "progress / security → financialResilience": {
+      "discovery": {
+        "79664": "separates",
+        "84970": "separates"
+      },
+      "replay": {
+      }
+    },
+    "recognition / access → pursueInterest": {
+      "discovery": {
+        "72558": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "recognition / duty → applyStandards": {
+      "discovery": {
+        "72558": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "recognition / duty → honorCommitment": {
+      "discovery": {
+        "72558": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "recognition / function → avoidHarm": {
+      "discovery": {
+        "72558": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "recognition / function → gainIndependence": {
+      "discovery": {
+        "72558": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "recognition / progress → honorCommitment": {
+      "discovery": {
+        "72558": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "recognition / progress → pursueInterest": {
+      "discovery": {
+        "72558": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "recognition / recognition → earnRespect": {
+      "discovery": {
+        "72558": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "relevance / access → pursueInterest": {
+      "discovery": {
+        "400000703": "separates"
+      },
+      "replay": {
+        "400000732": "separates",
+        "400000845": "separates"
+      }
+    },
+    "relevance / connection → sustainBond": {
+      "discovery": {
+        "400000709": "separates"
+      },
+      "replay": {
+      }
+    },
+    "relevance / duty → applyStandards": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000746": "separates",
+        "400000800": "separates",
+        "400000813": "uninformative"
+      },
+      "replay": {
+        "400000933": "separates"
+      }
+    },
+    "relevance / duty → honorCommitment": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000746": "separates",
+        "400000800": "separates",
+        "400000813": "uninformative"
+      },
+      "replay": {
+        "400000933": "separates"
+      }
+    },
+    "relevance / parity → applyStandards": {
+      "discovery": {
+        "400000746": "separates",
+        "400000800": "separates"
+      },
+      "replay": {
+      }
+    },
+    "relevance / preservation → protectReaders": {
+      "discovery": {
+        "400000679": "contradicts",
+        "400000703": "uninformative",
+        "400000746": "uninformative",
+        "400000813": "contradicts"
+      },
+      "replay": {
+        "400000696": "contradicts",
+        "400000732": "uninformative",
+        "400000845": "uninformative",
+        "400000933": "uninformative"
+      }
+    },
+    "relevance / preservation → reduceWaste": {
+      "discovery": {
+        "400000679": "contradicts",
+        "400000703": "uninformative",
+        "400000746": "uninformative",
+        "400000813": "contradicts"
+      },
+      "replay": {
+        "400000696": "contradicts",
+        "400000732": "uninformative",
+        "400000845": "uninformative",
+        "400000933": "uninformative"
+      }
+    },
+    "relevance / recognition → earnRespect": {
+      "discovery": {
+      },
+      "replay": {
+        "400000933": "separates"
+      }
+    },
+    "relevance / relevance → applyStandards": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000703": "uninformative",
+        "400000709": "uninformative",
+        "400000746": "uninformative",
+        "400000800": "uninformative",
+        "400000813": "uninformative"
+      },
+      "replay": {
+        "400000696": "uninformative",
+        "400000732": "uninformative",
+        "400000845": "uninformative",
+        "400000933": "uninformative"
+      }
+    },
+    "relevance / relevance → protectReaders": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000703": "uninformative",
+        "400000709": "uninformative",
+        "400000746": "uninformative",
+        "400000800": "uninformative",
+        "400000813": "uninformative"
+      },
+      "replay": {
+        "400000696": "uninformative",
+        "400000732": "uninformative",
+        "400000845": "uninformative",
+        "400000933": "uninformative"
+      }
+    },
+    "relevance / reliability → applyStandards": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000813": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "relevance / reliability → protectReaders": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000813": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "relevance / simplicity → reduceWaste": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000703": "contradicts",
+        "400000709": "uninformative",
+        "400000746": "contradicts",
+        "400000800": "uninformative",
+        "400000813": "uninformative"
+      },
+      "replay": {
+        "400000696": "uninformative",
+        "400000732": "contradicts",
+        "400000845": "contradicts",
+        "400000933": "contradicts"
+      }
+    },
+    "reliability / access → pursueInterest": {
+      "discovery": {
+        "400000866": "separates"
+      },
+      "replay": {
+        "400000777": "separates"
+      }
+    },
+    "reliability / connection → sustainBond": {
+      "discovery": {
+      },
+      "replay": {
+        "400000870": "separates"
+      }
+    },
+    "reliability / duty → applyStandards": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000813": "uninformative",
+        "400000866": "uninformative",
+        "400000912": "uninformative",
+        "400000986": "uninformative"
+      },
+      "replay": {
+        "400000777": "uninformative",
+        "400000870": "uninformative"
+      }
+    },
+    "reliability / duty → honorCommitment": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000813": "uninformative",
+        "400000866": "uninformative",
+        "400000912": "uninformative",
+        "400000986": "uninformative"
+      },
+      "replay": {
+        "400000777": "uninformative",
+        "400000870": "uninformative"
+      }
+    },
+    "reliability / preservation → protectReaders": {
+      "discovery": {
+        "400000679": "contradicts",
+        "400000813": "contradicts",
+        "400000866": "separates"
+      },
+      "replay": {
+        "400000777": "separates"
+      }
+    },
+    "reliability / preservation → reduceWaste": {
+      "discovery": {
+        "400000679": "contradicts",
+        "400000813": "contradicts",
+        "400000866": "separates"
+      },
+      "replay": {
+        "400000777": "separates"
+      }
+    },
+    "reliability / relevance → applyStandards": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000813": "uninformative",
+        "400000986": "separates"
+      },
+      "replay": {
+      }
+    },
+    "reliability / relevance → protectReaders": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000813": "uninformative",
+        "400000986": "separates"
+      },
+      "replay": {
+      }
+    },
+    "reliability / reliability → applyStandards": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000813": "uninformative",
+        "400000866": "uninformative",
+        "400000912": "uninformative",
+        "400000986": "uninformative"
+      },
+      "replay": {
+        "400000777": "uninformative",
+        "400000870": "uninformative"
+      }
+    },
+    "reliability / reliability → protectReaders": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000813": "uninformative",
+        "400000866": "uninformative",
+        "400000912": "uninformative",
+        "400000986": "uninformative"
+      },
+      "replay": {
+        "400000777": "uninformative",
+        "400000870": "uninformative"
+      }
+    },
+    "reliability / simplicity → reduceWaste": {
+      "discovery": {
+        "400000679": "uninformative",
+        "400000813": "uninformative",
+        "400000986": "separates"
+      },
+      "replay": {
+        "400000870": "separates"
+      }
+    },
+    "relief / autonomy → gainIndependence": {
+      "discovery": {
+      },
+      "replay": {
+        "71651": "contradicts",
+        "72263": "separates"
+      }
+    },
+    "relief / completion": {
+      "discovery": {
+        "73550": "separates"
+      },
+      "replay": {
+      }
+    },
+    "relief / duty → applyStandards": {
+      "discovery": {
+        "81478": "uninformative",
+        "73550": "separates"
+      },
+      "replay": {
+      }
+    },
+    "relief / duty → honorCommitment": {
+      "discovery": {
+        "81478": "uninformative",
+        "73550": "separates"
+      },
+      "replay": {
+      }
+    },
+    "relief / function → avoidHarm": {
+      "discovery": {
+      },
+      "replay": {
+        "72263": "uninformative"
+      }
+    },
+    "relief / function → gainIndependence": {
+      "discovery": {
+      },
+      "replay": {
+        "72263": "separates"
+      }
+    },
+    "relief / income → financialResilience": {
+      "discovery": {
+      },
+      "replay": {
+        "71651": "contradicts"
+      }
+    },
+    "relief / income → gainIndependence": {
+      "discovery": {
+      },
+      "replay": {
+        "71651": "contradicts"
+      }
+    },
+    "relief / mastery → buildCompetence": {
+      "discovery": {
+      },
+      "replay": {
+        "72263": "separates"
+      }
+    },
+    "relief / mastery → pursueInterest": {
+      "discovery": {
+      },
+      "replay": {
+        "72263": "separates"
+      }
+    },
+    "relief / personalEffort": {
+      "discovery": {
+      },
+      "replay": {
+        "72263": "separates"
+      }
+    },
+    "relief / progress → buildCompetence": {
+      "discovery": {
+        "81478": "separates",
+        "73550": "separates"
+      },
+      "replay": {
+      }
+    },
+    "relief / progress → honorCommitment": {
+      "discovery": {
+        "81478": "uninformative",
+        "73550": "separates"
+      },
+      "replay": {
+      }
+    },
+    "relief / progress → pursueInterest": {
+      "discovery": {
+        "81478": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "relief / recognition → earnRespect": {
+      "discovery": {
+        "75443": "separates",
+        "81478": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "relief / relief → avoidHarm": {
+      "discovery": {
+        "75443": "uninformative",
+        "81478": "uninformative",
+        "73550": "uninformative"
+      },
+      "replay": {
+        "71651": "uninformative",
+        "72263": "uninformative"
+      }
+    },
+    "relief / relief → regulateMood": {
+      "discovery": {
+        "75443": "uninformative",
+        "81478": "uninformative",
+        "73550": "uninformative"
+      },
+      "replay": {
+        "71651": "uninformative",
+        "72263": "uninformative"
+      }
+    },
+    "relief / security → avoidHarm": {
+      "discovery": {
+        "75443": "contradicts"
+      },
+      "replay": {
+        "71651": "uninformative"
+      }
+    },
+    "relief / simplicity → reduceWaste": {
+      "discovery": {
+        "73550": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "reward / access → pursueInterest": {
+      "discovery": {
+        "71647": "separates"
+      },
+      "replay": {
+      }
+    },
+    "reward / function → avoidHarm": {
+      "discovery": {
+        "71647": "separates"
+      },
+      "replay": {
+      }
+    },
+    "reward / function → gainIndependence": {
+      "discovery": {
+        "71647": "separates"
+      },
+      "replay": {
+      }
+    },
+    "reward / health → avoidHarm": {
+      "discovery": {
+        "75607": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "reward / pleasure → pursueInterest": {
+      "discovery": {
+        "75607": "uninformative",
+        "71647": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "reward / pleasure → regulateMood": {
+      "discovery": {
+        "75607": "uninformative",
+        "71647": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "reward / progress → honorCommitment": {
+      "discovery": {
+        "71647": "separates"
+      },
+      "replay": {
+      }
+    },
+    "reward / progress → pursueInterest": {
+      "discovery": {
+        "71647": "separates"
+      },
+      "replay": {
+      }
+    },
+    "reward / relief → avoidHarm": {
+      "discovery": {
+        "75607": "contradicts",
+        "71647": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "reward / relief → regulateMood": {
+      "discovery": {
+        "75607": "contradicts",
+        "71647": "contradicts"
+      },
+      "replay": {
+      }
+    },
+    "reward / reward → pursueInterest": {
+      "discovery": {
+        "75607": "uninformative",
+        "71647": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "reward / reward → regulateMood": {
+      "discovery": {
+        "75607": "uninformative",
+        "71647": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "simplicity / preservation → protectReaders": {
+      "discovery": {
+        "400000675": "separates"
+      },
+      "replay": {
+      }
+    },
+    "simplicity / preservation → reduceWaste": {
+      "discovery": {
+        "400000675": "separates"
+      },
+      "replay": {
+      }
+    },
+    "simplicity / relevance → applyStandards": {
+      "discovery": {
+        "400000675": "contradicts",
+        "400000927": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "simplicity / relevance → protectReaders": {
+      "discovery": {
+        "400000675": "contradicts",
+        "400000927": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "simplicity / simplicity → reduceWaste": {
+      "discovery": {
+        "400000675": "uninformative",
+        "400000927": "uninformative"
+      },
+      "replay": {
+      }
+    },
+    "tailoring / autonomy → gainIndependence": {
+      "discovery": {
+      },
+      "replay": {
+        "71027": "contradicts"
+      }
+    },
+    "tailoring / care → helpOthers": {
+      "discovery": {
+        "72077": "uninformative"
+      },
+      "replay": {
+        "71027": "uninformative",
+        "71423": "uninformative"
+      }
+    },
+    "tailoring / care → sustainBond": {
+      "discovery": {
+        "72077": "uninformative"
+      },
+      "replay": {
+        "71027": "uninformative",
+        "71423": "uninformative"
+      }
+    },
+    "tailoring / connection → sustainBond": {
+      "discovery": {
+        "72077": "uninformative"
+      },
+      "replay": {
+        "71027": "uninformative",
+        "71423": "uninformative"
+      }
+    },
+    "tailoring / security → avoidHarm": {
+      "discovery": {
+      },
+      "replay": {
+        "71027": "contradicts"
+      }
+    },
+    "tailoring / security → financialResilience": {
+      "discovery": {
+      },
+      "replay": {
+        "71027": "contradicts"
+      }
+    },
+    "tailoring / tailoring → helpOthers": {
+      "discovery": {
+        "72077": "uninformative"
+      },
+      "replay": {
+        "71027": "uninformative",
+        "71423": "uninformative"
+      }
+    },
+    "tailoring / tailoring → sustainBond": {
+      "discovery": {
+        "72077": "uninformative"
+      },
+      "replay": {
+        "71027": "uninformative",
+        "71423": "uninformative"
+      }
+    }
+  },
+  "flagged": [
+    "access / pleasure → pursueInterest",
+    "access / pleasure → regulateMood",
+    "access / relief → avoidHarm",
+    "access / relief → regulateMood",
+    "mastery / duty → applyStandards",
+    "mastery / duty → honorCommitment",
+    "mastery / relief → avoidHarm",
+    "mastery / relief → regulateMood",
+    "pleasure / access → pursueInterest",
+    "progress / autonomy → gainIndependence",
+    "progress / duty → applyStandards",
+    "progress / duty → honorCommitment",
+    "progress / security → avoidHarm",
+    "progress / security → financialResilience",
+    "relevance / duty → applyStandards",
+    "relevance / duty → honorCommitment",
+    "relevance / parity → applyStandards",
+    "relief / progress → buildCompetence"
+  ],
+  "stress": [
+    {
+      "key": "access / pleasure → regulateMood",
+      "id": "83209",
+      "after": "uninformative",
+      "remaining": [
+        "Go to beach early",
+        "Watch sunrise from a nearby hill"
+      ]
+    },
+    {
+      "key": "access / pleasure → pursueInterest",
+      "id": "83209",
+      "after": "uninformative",
+      "remaining": [
+        "Go to beach early",
+        "Watch sunrise from a nearby hill"
+      ]
+    },
+    {
+      "key": "access / relief → regulateMood",
+      "id": "83209",
+      "after": "uninformative",
+      "remaining": [
+        "Go to beach early",
+        "Watch sunrise from a nearby hill"
+      ]
+    },
+    {
+      "key": "access / relief → avoidHarm",
+      "id": "83209",
+      "after": "uninformative",
+      "remaining": [
+        "Go to beach early",
+        "Watch sunrise from a nearby hill"
+      ]
+    },
+    {
+      "key": "relevance / duty → honorCommitment",
+      "id": "400000933",
+      "after": "uninformative",
+      "remaining": [
+        "Keep",
+        "Keep a cited biography in a broader collection"
+      ]
+    },
+    {
+      "key": "relevance / duty → applyStandards",
+      "id": "400000933",
+      "after": "uninformative",
+      "remaining": [
+        "Keep",
+        "Keep a cited biography in a broader collection"
+      ]
+    }
+  ],
+  "contact": [
+    {
+      "id": "78633",
+      "split": "discovery",
+      "test": {
+        "avoid": [
+          "Keep beach timeshare",
+          "Rent a beach house for family gatherings"
+        ],
+        "challenges": [
+
+        ],
+        "check": "uninformative",
+        "criterion": {
+          "proposed": {
+            "name": "sharedPlace"
+          }
+        },
+        "favor": [
+          "Keep beach timeshare",
+          "Rent a beach house for family gatherings"
+        ],
+        "reverseCheck": "uninformative"
+      }
+    },
+    {
+      "id": "78836",
+      "split": "discovery",
+      "test": {
+        "avoid": [
+          "Join the holiday gathering by video"
+        ],
+        "challenges": [
+
+        ],
+        "check": "separates",
+        "criterion": {
+          "proposed": {
+            "name": "sharedPlace"
+          }
+        },
+        "favor": [
+          "Drive home for Easter"
+        ],
+        "reverseCheck": "contradicts"
+      }
+    },
+    {
+      "id": "74380",
+      "split": "discovery",
+      "test": {
+        "avoid": [
+          "Volunteer at school lunch",
+          "Attend without helping"
+        ],
+        "challenges": [
+
+        ],
+        "check": "uninformative",
+        "criterion": {
+          "proposed": {
+            "name": "sharedPlace"
+          }
+        },
+        "favor": [
+          "Volunteer at school lunch",
+          "Attend without helping"
+        ],
+        "reverseCheck": "uninformative"
+      }
+    },
+    {
+      "id": "71958",
+      "split": "discovery",
+      "test": {
+        "avoid": [
+          "Catch up by phone"
+        ],
+        "challenges": [
+
+        ],
+        "check": "separates",
+        "criterion": {
+          "proposed": {
+            "name": "sharedPlace"
+          }
+        },
+        "favor": [
+          "Meet longtime friend"
+        ],
+        "reverseCheck": "contradicts"
+      }
+    },
+    {
+      "id": "74323",
+      "split": "discovery",
+      "test": {
+        "avoid": [
+          "Schedule a long video call"
+        ],
+        "challenges": [
+
+        ],
+        "check": "separates",
+        "criterion": {
+          "proposed": {
+            "name": "sharedPlace"
+          }
+        },
+        "favor": [
+          "Visit father"
+        ],
+        "reverseCheck": "contradicts"
+      }
+    },
+    {
+      "id": "72276",
+      "split": "replay",
+      "test": {
+        "avoid": [
+          "Attend birthday show together",
+          "Celebrate over dinner"
+        ],
+        "challenges": [
+
+        ],
+        "check": "uninformative",
+        "criterion": {
+          "proposed": {
+            "name": "sharedPlace"
+          }
+        },
+        "favor": [
+          "Attend birthday show together",
+          "Celebrate over dinner"
+        ],
+        "reverseCheck": "uninformative"
+      }
+    },
+    {
+      "id": "72988",
+      "split": "discovery",
+      "test": {
+        "avoid": [
+          "Return home",
+          "Invite parents to visit instead"
+        ],
+        "challenges": [
+
+        ],
+        "check": "uninformative",
+        "criterion": {
+          "proposed": {
+            "name": "sharedPlace"
+          }
+        },
+        "favor": [
+          "Return home",
+          "Invite parents to visit instead"
+        ],
+        "reverseCheck": "uninformative"
+      }
+    }
+  ]
+}

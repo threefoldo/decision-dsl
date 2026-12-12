@@ -1,0 +1,31 @@
+{
+  "decisions": {
+    "noObjective": 24,
+    "tied": 71,
+    "incomplete": 2,
+    "unique": 3
+  },
+  "library_separates": 43,
+  "library_contradicts": 37,
+  "both": 24,
+  "contact": {
+    "uninformative": 4,
+    "separates": 3
+  },
+  "model_reviews": {
+    "unknown": 9,
+    "reversed": 4,
+    "unsupported": 18,
+    "plausible": 11
+  },
+  "rule_count": 262,
+  "flagged": 18,
+  "matched_replay": 6,
+  "distinct_replay": 2,
+  "matched_after_change": 0,
+  "extra": {
+    "expected": 15,
+    "proposed": 19,
+    "agreed": 6
+  }
+}

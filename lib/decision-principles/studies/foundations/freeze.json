@@ -1,0 +1,7 @@
+{
+  "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+  "DecisionPrinciples/Foundations/Choice.lean": "67b16c403b5ac4c81c243058426896258e457bc61c44e90053666c94e91bd62a",
+  "DecisionPrinciples/Foundations/Inference.lean": "949e6c80ed32321c5e7416231168d50f90da7157ba004fba117cf2a4f84badf1",
+  "studies/foundations/Predict.lean": "b292ea6375ae8bd13b6d3aac4146a8a64b1697a11dec2fa0b8e2701bef815f9c",
+  "studies/foundations/study.py": "6780b1d3d5cff51a5f9f6f0c58976d9c3616a8cf25a986a1eefd0705c894eb46"
+}

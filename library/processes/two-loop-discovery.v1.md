@@ -1,5 +1,7 @@
 # Process Model: Two-Loop Discovery (`process-two-loop-discovery`, v1)
 
+> Historical workflow. Paths and commands below refer to Git revision `0d5be88`. See the [current Lean workflow](../../library/catalog.v1.md).
+
 Governing design: `design/functional-v0.6/DESIGN.md` and `design/functional-v0.6/STAGES.md`.
 
 ## Purpose

@@ -1,39 +1,19 @@
-# DecisionDSL Skills and Processes Catalog (v1)
+# DecisionDSL case workflow
 
-## 1. Overview
+The decision-translate skill converts a supplied case into data. Additional project skills can be created as needed. Within a case run, the model’s role is limited to translation. Replays start with saved inputs. Lean computes all candidate goals, motive paths, priority comparisons and checks against the recorded choice.
 
-DecisionDSL runs under Ratchet 5.4 with one primary domain Process Model (`two-loop-discovery`) built from five reusable stage/cycle skills, deterministic synthesis/search scripts, and five automated behavioral test suites.
+| Step | Implementation | Output |
+|---|---|---|
+| Translate a new source when needed | [decision-translate](../.claude/skills/decision-translate/SKILL.md) | Typed factors and evidence references |
+| Load or validate input | [case_runs.py](../pages/case_runs.py) | Factors and a separately supplied observed key |
+| Execute shared rules | [CaseTrace.lean](../pages/CaseTrace.lean) | JSON predictions, paths, ties and conflicts |
+| Publish the case pages | [build_pages.py](../pages/build_pages.py) and [research.py](../pages/research.py) | Problem, inputs, rules, results and replay |
+| Verify | [test_pages.py](../pages/test_pages.py) | Translation checks, comparison with saved runs, changed-answer controls and page tests |
 
-## 2. Artifact Types
+## Why some historical files remain
 
-See `releases/types.v1.yaml` and `releases/r1/artifacts.md`:
-`source-case`, `observation-store`, `concept-synthesis`, `representation-review`, `rule-search`, `explanation-review`, `theory-library`, `discovery-run`, `dsl-program`.
+- The [ratings pilot](../learning/lean-pilot/checks/replay.py) verifies the hashes of the original pilot and Wake scripts. It imports the [deterministic search baseline](../.claude/skills/decision-rule-stage/scripts/search.py) at its original path. Its [tests](../.claude/skills/decision-rule-stage/scripts/test_search.py) still exercise that baseline. There is no runnable agent skill in that directory.
+- The [gap study](../lib/decision-principles/studies/gaps-100/pins.rb) verifies the exact option encoder in its input manifest. Its offline replay reads saved responses. None of these scripts is a dependency of the case driver.
+- The two independent model readers are preserved in the [1.6.0 release](../releases/decision-principles/decision-principles-1.6.0.tar.gz). The original seven-step and two-loop workflows, including the old workers and checks, are recoverable from Git revision `0d5be88`. Historical notebooks keep their frozen input snapshots.
 
-## 3. Processes
-
-### two-loop-discovery
-
-Defined in `library/processes/two-loop-discovery.v1.md` (index id: `process-two-loop-discovery`, problem: `discover-rules`).
-
-1. **Initialize run** — `cycle-controller` (`cycle.py init`): freeze source snapshots, bounds, and optional prior theory.
-2. **Observation stage** — `decision-observation-stage`: read `source-case`, write `observation-store`.
-3. **Concept stage** — `decision-concept-stage` using `typed-constructors` + `concept-synthesis`: read `observation-store`, write `concept-synthesis`.
-4. **Representation review** — `decision-evaluation-stage` (phase `representation`): read `source-case`, `observation-store`, `concept-synthesis`; write `representation-review`. Gate to Step 5 or route upstream.
-5. **Rule stage** — `decision-rule-stage` using `typed-constructors` + `rule-search`: read fixed representation + rule templates; write `rule-search`.
-6. **Explanation review** — `decision-evaluation-stage` (phase `explanation`): read representation + `rule-search`; write `explanation-review`, update `theory-library`, finalize `discovery-run`.
-
-## 4. Skills and Scripts
-
-| ID | Form | File | Reads | Writes |
-|---|---|---|---|---|
-| `decision-observation-stage` | skill | `.claude/skills/decision-observation-stage/SKILL.md` | `source-case` | `observation-store` |
-| `decision-concept-stage` | skill | `.claude/skills/decision-concept-stage/SKILL.md` | `observation-store`, `theory-library` | `concept-synthesis` |
-| `decision-rule-stage` | skill | `.claude/skills/decision-rule-stage/SKILL.md` | `observation-store`, `concept-synthesis`, `theory-library` | `rule-search` |
-| `decision-evaluation-stage` | skill | `.claude/skills/decision-evaluation-stage/SKILL.md` | `source-case`, `observation-store`, `concept-synthesis`, `rule-search` | `representation-review`, `explanation-review` |
-| `decision-discovery-cycle` | skill | `.claude/skills/decision-discovery-cycle/SKILL.md` | run state, gate reviews | cycle transitions, `discovery-run` |
-| `cycle-controller` | script | `.claude/skills/decision-discovery-cycle/scripts/cycle.py` | run config, stage outputs | frozen requests, routing state |
-| `typed-constructors` | script | `.claude/skills/decision-discovery-cycle/scripts/constructors.py` | frozen stage request | concept/rule constructor outputs |
-| `concept-synthesis` | script | `.claude/skills/decision-concept-stage/scripts/synthesis.py` | `observation-store`, primitives | `concept-synthesis` |
-| `rule-search` | script | `.claude/skills/decision-rule-stage/scripts/search.py` | reviewed facts, rule templates | `rule-search` |
-| `racket-functional-v06` | script | `lib/representation/functional-v0.6/search.rkt` | DSL facts & library | forward proof chains |
-| `build-pages` | script | `pages/build_pages.py` | workspace records & experiment JSONs | `pages/own/site/` Console pages |
+Ratchet management commands are shared Console infrastructure. They have no role in decision inference.

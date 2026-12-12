@@ -277,3 +277,110 @@ footer {
   justify-content: space-between;
   gap: 8px;
 }
+
+/* Research reader. The same navigation works in the Console and offline. */
+:root {
+  --accent: #1b5292;
+  --proc: #07675f;
+  --bg: #f4f6f7;
+  --fg: #162c3c;
+  --muted: #516373;
+  --display: 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #10171e; --fg: #e3edf3; --muted: #aabac7; --accent: #94c6ff; --proc: #88d9ca; }
+}
+html { scroll-padding-top: 20px; }
+body { font-size: 16px; line-height: 1.6; }
+.wrap { max-width: 1120px; gap: 24px; padding: 0 26px 40px; }
+main { display: flex; flex-direction: column; gap: 28px; }
+main, header, section, div, details, footer, nav, aside { min-width: 0; }
+h1, h2, h3, p, a, li, code, summary, td { overflow-wrap: anywhere; }
+h1, h2 { letter-spacing: -.035em; }
+h2 { font-size: 23px; padding-bottom: 10px; margin: 0; border-bottom: 1px solid var(--line); }
+h3 { font-size: 19px; letter-spacing: -.025em; }
+a { text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--proc); outline-offset: 4px; }
+.mast, .mast div, .actions { display: flex; align-items: center; flex-wrap: wrap; }
+.mast { gap: 8px 26px; padding: 18px 0 14px; border-bottom: 1px solid var(--line); justify-content: space-between; }
+.mast div { gap: 5px 18px; }
+.mast a { color: var(--muted); font-size: 14px; font-weight: 550; }
+.mast a[aria-current] { color: var(--proc); text-decoration: underline; text-underline-offset: 7px; text-decoration-thickness: 2px; }
+.mast .brand { font-size: 21px; font-weight: 750; letter-spacing: -.05em; color: var(--fg); }
+.brand::before { content: ""; display: inline-block; margin-right: 11px; width: 13px; height: 13px; border: 3px solid var(--proc); border-radius: 3px; transform: rotate(45deg); }
+.lead { display: grid; gap: 14px; align-content: start; padding: 18px 0 2px; }
+.lead h1 { font-family: Georgia, 'Liberation Serif', serif; font-size: clamp(34px, 4.5vw, 51px); max-width: 26ch; font-weight: 500; line-height: 1.1; }
+.lead > p { color: var(--muted); font-size: 18px; max-width: 73ch; }
+.case-brief h1 { max-width: 35ch; font-size: clamp(30px, 4vw, 44px); }
+.case-brief .jump-bar { padding-top: 0; }
+#personal td:nth-child(2), #wiki td:nth-child(2) { min-width: 28ch; }
+.eyebrow { color: var(--proc); font-size: 12px; font-weight: 700; letter-spacing: .105em; text-transform: uppercase; }
+.actions { gap: 12px 20px; font-size: 15px; font-weight: 600; padding-top: 4px; }
+.button { background: var(--proc); color: var(--surface); padding: 10px 16px; border-radius: 7px; }
+.jump-bar { font-size: 14px; gap: 9px 18px; padding-top: 10px; }
+.kpi-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.kpi, .card, .study-card { border-radius: 10px; padding: 18px; }
+.kpi.warn { border-top: 3px solid var(--wait); }
+.kpi .v { font-size: 32px; margin: 4px 0; font-weight: 650; }
+.kpi .k { font-weight: 650; }
+.kpi .s { font-size: 14px; }
+.card-grid { grid-template-columns: repeat(auto-fit,minmax(min(300px,100%),1fr)); }
+.card > a { margin-top: auto; font-size: 14px; font-weight: 600; }
+.feature { display: grid; grid-template-columns: 1.1fr 1fr; gap: 26px; align-items: center; background: var(--surface); padding: 24px; border: 1px solid var(--line); border-radius: 12px; }
+.feature > div { display: grid; gap: 12px; }
+.feature h3 { font-size: 24px; }
+.feature a { font-weight: 600; }
+.steps, .flowlist { list-style: none; counter-reset: stages; display: grid; gap: 16px; margin: 0; padding: 0; max-width: 85ch; }
+.steps li, .flowlist li { padding-left: 44px; position: relative; }
+.steps li::before, .flowlist li::before { counter-increment: stages; content: counter(stages); position: absolute; left: 0; top: 0; width: 29px; height: 29px; display: grid; place-items: center; border-radius: 50%; background: var(--proc-bg); color: var(--proc); font-size: 14px; font-weight: 700; }
+.flowlist li:not(:last-child)::after { content: ""; position: absolute; left: 14px; top: 32px; bottom: -13px; width: 1px; background: var(--strong); }
+.flowlist strong { display: block; color: var(--fg); }
+.flowlist { font-size: 15px; color: var(--muted); }
+.study-card { display: flex; flex-direction: column; gap: 10px; color: var(--fg); border: 1px solid var(--line); background: var(--surface); }
+.study-card p { font-size: 15px; color: var(--muted); }
+.study-card:hover { border-color: var(--proc); text-decoration: none; }
+.study-card:hover .tail { text-decoration: underline; }
+.tail { color: var(--accent); font-weight: 600; font-size: 14px; margin-top: auto; padding-top: 4px; }
+section > p, aside p { max-width: 86ch; }
+.question { font-size: 19px; font-weight: 600; }
+aside { border-left: 3px solid var(--proc); background: var(--proc-bg); padding: 16px 20px; border-radius: 0 8px 8px 0; }
+aside strong { color: var(--proc); }
+aside.limit { border-color: var(--wait); background: var(--wait-bg); }
+aside.limit strong { color: var(--wait); }
+.point { padding-left: 14px; border-left: 3px solid var(--line); }
+.subpoint { margin-left: 18px; color: var(--muted); font-size: 15px; }
+pre { margin: 0; padding: 18px; background: #112837; color: #e2f4ed; font: 14px/1.65 var(--mono); border-radius: 8px; white-space: pre-wrap; overflow-wrap: anywhere; overflow: auto; tab-size: 2; }
+pre code { font: inherit; background: transparent; padding: 0; border-radius: 0; }
+details pre { max-height: 58vh; }
+summary { color: var(--accent); }
+details[open] > summary { color: var(--proc); margin-bottom: 4px; }
+td, th { min-width: 72px; }
+td { font-size: 14px; }
+tr:hover td { background: var(--accent-bg); }
+footer { margin-top: 0; }
+@media (max-width: 810px) {
+  .feature { grid-template-columns: 1fr; }
+  .kpi-grid { grid-template-columns: 1fr 1fr; }
+  .mast { gap: 12px; }
+  .mast div { gap: 10px 16px; }
+}
+@media (max-width: 540px) {
+  .wrap { padding: 0 14px 32px; gap: 16px; }
+  main { gap: 22px; }
+  .lead { padding-top: 10px; gap: 10px; }
+  .lead > p { font-size: 16px; }
+  .kpi, .card, .feature, .study-card { padding: 14px; }
+  .kpi-grid { gap: 8px; }
+  .kpi .k { font-size: 10.5px; }
+  .kpi .s { font-size: 13px; }
+  .steps li { padding-left: 36px; }
+  pre { font-size: 12.5px; padding: 12px; }
+  th, td { padding: 8px; }
+  .pill { white-space: normal; overflow-wrap: anywhere; }
+}
+#inputs td:first-child, #inputs th:first-child { min-width: 4ch; }
+#inputs td, #inputs th { overflow-wrap: normal; }
+#inputs td:nth-child(2) { min-width: 11ch; }
+#inputs td:last-child { min-width: 12ch; }
+#runs td, #motives td, #gaps td, #reconstruction td { overflow-wrap: normal; }
+#runs td:first-child { min-width: 15ch; }

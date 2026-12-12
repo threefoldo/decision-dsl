@@ -1,0 +1,12 @@
+{
+  "source_sha256": "4f2c4560a0070906ed018c3f0766e35f8f8f31b36274ebf35b608621915744ab",
+  "files": {
+    "DecisionPrinciples.lean": "9928be2de31d455e023b29c34ff14ae196a8d0fd40f0a6fbe7132ffbcae665d9",
+    "DecisionPrinciples/Allocation.lean": "02321dcf8c1439035dd62313aecd2d27e6ec6f402e5224bd5d6045849b658e43",
+    "DecisionPrinciples/Requirement.lean": "a335397bc85942a2bdee5086ac8cfb26abfac48a8df6253e0b7f6e70e85a49c5",
+    "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+    "studies/casino/Predict.lean": "14dfb933bfcd07ab894ad0e52ca72f17bfc77204d25b4ae89b27e181fb387f0b",
+    "studies/casino/evaluate.py": "7d94399e0bbcb9e2e7dab67feea71a8e5a7b30736fb47a6d57d5ddfc5341ee80",
+    "studies/casino/protocol.md": "d679ce0d8912b13ab6b194993675de78a94b8d38d03452d8933365f23df6eaa3"
+  }
+}
