@@ -1,0 +1,3579 @@
+{
+  "checklist": {
+    "llama3": {
+      "action": {
+        "blocked": 1,
+        "conditional": 5,
+        "conflict": 3,
+        "generic": 46,
+        "supported": 2
+      },
+      "against_inventory": {
+        "counts": {
+          "access_disagreements": 57,
+          "both_actions_credited_and_same_record": 2,
+          "category_disagreements": 47,
+          "choice_disagreements": 6,
+          "cost_disagreements": 10,
+          "exact_shared_vocabulary": 0,
+          "goal_disagreements": 11,
+          "matching_record_including_unknown": 51,
+          "paired": 57,
+          "plan_or_revision_disagreements": 36,
+          "result_disagreements": 29,
+          "same_action_status": 41,
+          "same_derived_atoms": 3,
+          "same_recorded_action": 51,
+          "shared_atoms": 64,
+          "union_atoms": 373
+        },
+        "different": [
+          "H100011.1",
+          "H100696.1",
+          "H104308.1",
+          "H107716.1",
+          "H108246.1",
+          "H108246.2",
+          "H111194.1",
+          "H115686.1",
+          "H119599.1",
+          "H124014.1",
+          "H30008.1",
+          "H35621.1",
+          "H36719.1",
+          "H36719.2",
+          "H36719.3",
+          "H43326.1",
+          "H46100.1",
+          "H47199.2",
+          "H55153.1",
+          "H57769.1",
+          "H57769.2",
+          "H59033.1",
+          "H66796.1",
+          "H68322.1",
+          "H69977.1",
+          "H71681.1",
+          "H72284.1",
+          "H74875.1",
+          "H74875.2",
+          "H75468.1",
+          "H76455.1",
+          "H76525.2",
+          "H78071.1",
+          "H81569.1",
+          "H82493.1",
+          "H83774.1",
+          "H88020.1",
+          "H88564.1",
+          "H98628.1",
+          "S9vlv0a.2",
+          "Sa2ixoz.1",
+          "Sa2ixoz.2",
+          "Sacff8s.2",
+          "Sagwodf.1",
+          "Sahj8na.2",
+          "Sahj8na.3",
+          "Sahj8na.4",
+          "Saoa16l.1",
+          "Sapo1k5.1",
+          "Sarfkja.2",
+          "Say84ri.1",
+          "Saynz17.3",
+          "Sb4niej.1",
+          "Sb50dv3.1",
+          "Sb857s5.1",
+          "Sb857s5.2",
+          "Sb857s5.3"
+        ]
+      },
+      "candidate_replays": 58,
+      "episodes": {
+        "candidates": 58,
+        "complete": 5,
+        "complete_no_bridges": 4,
+        "credited_events": 9,
+        "episodes": 57,
+        "every_nonmenu_fact_used": 0,
+        "missing_events": 0,
+        "observed_events": 113,
+        "scored": 57,
+        "source_nonmenu": 309,
+        "unexpected_events": 0,
+        "unused_nonmenu": 288,
+        "with_context": 44,
+        "with_tension": 4
+      },
+      "failures": {
+        "H104308.2": "multiple_action",
+        "H31623.1": "multiple_action",
+        "H43326.2": "fields",
+        "H44129.1": "multiple_plan",
+        "H44129.2": "fields",
+        "H44836.1": "fields",
+        "H47199.1": "fields",
+        "H47297.1": "multiple_action",
+        "H74920.1": "multiple_action",
+        "H76525.1": "multiple_action",
+        "H79309.1": "Lean: H79309.1: inconsistent or undeclared reference in blocked(writer, A)",
+        "H89290.1": "fields",
+        "H90562.1": "multiple_action",
+        "H90562.2": "fields",
+        "H92916.1": "fields",
+        "S9vlv0a.1": "multiple_action",
+        "Sa2ixoz.3": "multiple_action",
+        "Sa3ov58.1": "invalid_revision",
+        "Sa52hld.1": "multiple_action",
+        "Sa52hld.2": "multiple_action",
+        "Saafm0t.1": "multiple_action",
+        "Saafm0t.2": "multiple_action",
+        "Sacff8s.1": "multiple_action",
+        "Sacff8s.3": "multiple_action",
+        "Sagwodf.2": "multiple_action",
+        "Sahj8na.1": "multiple_action",
+        "Sall26k.1": "multiple_action",
+        "Sall26k.2": "multiple_action",
+        "Sall26k.3": "multiple_action",
+        "Samx6un.1": "fields",
+        "Samx6un.2": "multiple_action",
+        "Sarfkja.1": "multiple_action",
+        "Sat7ugx.1": "multiple_action",
+        "Say84ri.2": "fields",
+        "Say84ri.3": "fields",
+        "Saynz17.1": "multiple_action",
+        "Saynz17.2": "fields",
+        "Sb4niej.2": "multiple_action",
+        "Sb4niej.3": "fields",
+        "Sb9zglc.1": "multiple_action",
+        "Sb9zglc.2": "multiple_action"
+      },
+      "valid": 57
+    },
+    "models": {
+      "counts": {
+        "access_disagreements": 52,
+        "both_actions_credited_and_same_record": 3,
+        "category_disagreements": 48,
+        "choice_disagreements": 13,
+        "cost_disagreements": 18,
+        "exact_shared_vocabulary": 0,
+        "goal_disagreements": 17,
+        "matching_record_including_unknown": 43,
+        "paired": 56,
+        "plan_or_revision_disagreements": 35,
+        "result_disagreements": 9,
+        "same_action_status": 31,
+        "same_derived_atoms": 4,
+        "same_recorded_action": 43,
+        "shared_atoms": 136,
+        "union_atoms": 418
+      },
+      "different": [
+        "H100011.1",
+        "H100696.1",
+        "H104308.1",
+        "H107716.1",
+        "H108246.1",
+        "H108246.2",
+        "H111194.1",
+        "H115686.1",
+        "H119599.1",
+        "H124014.1",
+        "H30008.1",
+        "H35621.1",
+        "H36719.1",
+        "H36719.2",
+        "H36719.3",
+        "H43326.1",
+        "H46100.1",
+        "H47199.2",
+        "H55153.1",
+        "H57769.1",
+        "H57769.2",
+        "H59033.1",
+        "H66796.1",
+        "H68322.1",
+        "H69977.1",
+        "H71681.1",
+        "H72284.1",
+        "H74875.1",
+        "H74875.2",
+        "H75468.1",
+        "H76455.1",
+        "H78071.1",
+        "H81569.1",
+        "H82493.1",
+        "H83774.1",
+        "H88020.1",
+        "H88564.1",
+        "H98628.1",
+        "S9vlv0a.2",
+        "Sa2ixoz.1",
+        "Sa2ixoz.2",
+        "Sacff8s.2",
+        "Sagwodf.1",
+        "Sahj8na.2",
+        "Sahj8na.3",
+        "Sahj8na.4",
+        "Saoa16l.1",
+        "Sapo1k5.1",
+        "Sarfkja.2",
+        "Say84ri.1",
+        "Saynz17.3",
+        "Sb4niej.1",
+        "Sb50dv3.1",
+        "Sb857s5.1",
+        "Sb857s5.2",
+        "Sb857s5.3"
+      ]
+    },
+    "phi4": {
+      "action": {
+        "conditional": 19,
+        "conflict": 17,
+        "generic": 57,
+        "supported": 4
+      },
+      "against_inventory": {
+        "counts": {
+          "access_disagreements": 71,
+          "both_actions_credited_and_same_record": 6,
+          "category_disagreements": 75,
+          "choice_disagreements": 18,
+          "cost_disagreements": 43,
+          "exact_shared_vocabulary": 0,
+          "goal_disagreements": 23,
+          "matching_record_including_unknown": 79,
+          "paired": 97,
+          "plan_or_revision_disagreements": 10,
+          "result_disagreements": 51,
+          "same_action_status": 59,
+          "same_derived_atoms": 5,
+          "same_recorded_action": 79,
+          "shared_atoms": 123,
+          "union_atoms": 538
+        },
+        "different": [
+          "H100011.1",
+          "H100696.1",
+          "H104308.1",
+          "H104308.2",
+          "H107716.1",
+          "H108246.1",
+          "H108246.2",
+          "H111194.1",
+          "H115686.1",
+          "H119599.1",
+          "H124014.1",
+          "H30008.1",
+          "H31623.1",
+          "H35621.1",
+          "H36719.1",
+          "H36719.2",
+          "H36719.3",
+          "H43326.1",
+          "H43326.2",
+          "H44129.1",
+          "H44129.2",
+          "H44836.1",
+          "H46100.1",
+          "H47199.1",
+          "H47199.2",
+          "H47297.1",
+          "H55153.1",
+          "H57769.1",
+          "H57769.2",
+          "H59033.1",
+          "H66796.1",
+          "H68322.1",
+          "H69977.1",
+          "H71681.1",
+          "H72284.1",
+          "H74875.1",
+          "H74875.2",
+          "H74920.1",
+          "H75468.1",
+          "H76455.1",
+          "H76525.1",
+          "H78071.1",
+          "H79309.1",
+          "H81569.1",
+          "H82493.1",
+          "H83774.1",
+          "H88020.1",
+          "H88564.1",
+          "H89290.1",
+          "H90562.1",
+          "H90562.2",
+          "H92916.1",
+          "H98628.1",
+          "S9vlv0a.1",
+          "S9vlv0a.2",
+          "Sa2ixoz.1",
+          "Sa2ixoz.2",
+          "Sa2ixoz.3",
+          "Sa3ov58.1",
+          "Sa52hld.1",
+          "Sa52hld.2",
+          "Saafm0t.1",
+          "Saafm0t.2",
+          "Sacff8s.1",
+          "Sacff8s.2",
+          "Sacff8s.3",
+          "Sagwodf.1",
+          "Sagwodf.2",
+          "Sahj8na.1",
+          "Sahj8na.2",
+          "Sahj8na.3",
+          "Sahj8na.4",
+          "Sall26k.1",
+          "Sall26k.2",
+          "Sall26k.3",
+          "Samx6un.1",
+          "Samx6un.2",
+          "Saoa16l.1",
+          "Sapo1k5.1",
+          "Sarfkja.1",
+          "Sarfkja.2",
+          "Sat7ugx.1",
+          "Say84ri.1",
+          "Say84ri.2",
+          "Say84ri.3",
+          "Saynz17.1",
+          "Saynz17.2",
+          "Saynz17.3",
+          "Sb4niej.1",
+          "Sb4niej.2",
+          "Sb4niej.3",
+          "Sb50dv3.1",
+          "Sb857s5.1",
+          "Sb857s5.2",
+          "Sb857s5.3",
+          "Sb9zglc.1",
+          "Sb9zglc.2"
+        ]
+      },
+      "candidate_replays": 97,
+      "episodes": {
+        "candidates": 97,
+        "complete": 21,
+        "complete_no_bridges": 18,
+        "credited_events": 30,
+        "episodes": 97,
+        "every_nonmenu_fact_used": 2,
+        "missing_events": 0,
+        "observed_events": 139,
+        "scored": 97,
+        "source_nonmenu": 444,
+        "unexpected_events": 0,
+        "unused_nonmenu": 359,
+        "with_context": 72,
+        "with_tension": 21
+      },
+      "failures": {
+        "H76525.2": "invalid_revision"
+      },
+      "valid": 97
+    },
+    "reference_replays": 98
+  },
+  "curated_inputs": {
+    "action": {
+      "conditional": 8,
+      "generic": 1,
+      "supported": 11
+    },
+    "action_link": {
+      "rule/conditional": 8,
+      "rule/supported": 1,
+      "unopposed/generic": 1,
+      "unopposed/supported": 10
+    },
+    "connected_knowledge": {
+      "kb/affect/instance_of/felt_good/positive_feeling": 3,
+      "kb/affect/instance_of/no_regrets/positive_feeling": 1,
+      "kb/calendar/instance_of/Easter/major_family_holiday": 1,
+      "kb/communication/promotes/direct_contact_channel/social_connection": 1,
+      "kb/culture/norm_of/major_family_holiday/gather_with_family_in_person": 1,
+      "kb/effort/imposes_cost/long_travel/travel_burden": 3,
+      "kb/effort/imposes_cost/physical_exertion/physical_cost": 3,
+      "kb/finance/imposes_cost/high_expense/monetary_cost": 3,
+      "kb/health/promotes/healthy_habit/health_wellbeing": 3,
+      "kb/instrumental/promotes/task_execution/task_completion": 4,
+      "kb/prosocial/promotes/altruistic_support/help_others": 3,
+      "kb/psychology/imposes_cost/social_emotional_friction/emotional_cost": 3,
+      "kb/risk/imposes_cost/collateral_harm_risk/harm_risk": 1,
+      "kb/safety/promotes/safe_action/safety": 1,
+      "kb/social/norm_of/social_obligation/honor_social_obligation": 2,
+      "kb/time/imposes_cost/time_opportunity_cost/time_cost": 2
+    },
+    "connected_rules": {
+      "u_blocked_substitute": 1,
+      "u_category_norm": 3,
+      "u_category_promotes": 12,
+      "u_competing_forces": 8,
+      "u_connect_action_precedence": 3,
+      "u_connect_avoid_precedence": 5,
+      "u_connect_initial_plan": 3,
+      "u_connect_outcome": 4,
+      "u_connect_reversal": 1,
+      "u_connect_substitute": 1,
+      "u_cost_deters": 15,
+      "u_expectation_motivates": 3,
+      "u_goal_promotes": 12,
+      "u_norm_expects": 3,
+      "u_property_cost": 15,
+      "u_unmet_prereq": 2
+    },
+    "context": {},
+    "controls": {
+      "candidate_replays": 20,
+      "erased_including_rival": 40,
+      "erased_replays": 40,
+      "phase_order_noise": 20,
+      "rival": 20,
+      "supplied_replays": 8
+    },
+    "counts": {
+      "candidates": 20,
+      "complete": 19,
+      "complete_no_bridges": 11,
+      "credited_events": 27,
+      "episodes": 20,
+      "every_nonmenu_fact_used": 15,
+      "missing_events": 0,
+      "observed_events": 28,
+      "scored": 20,
+      "source_nonmenu": 86,
+      "unexpected_events": 0,
+      "unused_nonmenu": 5,
+      "with_context": 0,
+      "with_tension": 9
+    },
+    "event": {
+      "actual_action/conditional": 8,
+      "actual_action/generic": 1,
+      "actual_action/supported": 11,
+      "changed_mind/conditional": 1,
+      "initial_plan/supported": 3,
+      "later_feeling/supported": 4
+    },
+    "forward": {
+      "matches": 11,
+      "silent": 1,
+      "tension": 8
+    },
+    "graphs_sha256": "ffe4f51de56437bf0b97043301ab48a489e16f64d61b588735e0eabb6a6d64e5",
+    "hypotheses": {
+      "has_goal": 1,
+      "instance_of": 1,
+      "outweighs": 8,
+      "salience_shift": 1
+    },
+    "rules": {
+      "u_blocked_substitute": 1,
+      "u_category_harms": 3,
+      "u_category_norm": 3,
+      "u_category_promotes": 13,
+      "u_competing_forces": 9,
+      "u_connect_action_precedence": 3,
+      "u_connect_avoid_precedence": 5,
+      "u_connect_initial_plan": 3,
+      "u_connect_outcome": 4,
+      "u_connect_reversal": 1,
+      "u_connect_substitute": 1,
+      "u_cost_deters": 15,
+      "u_expectation_motivates": 3,
+      "u_goal_harms": 3,
+      "u_goal_promotes": 13,
+      "u_norm_expects": 3,
+      "u_property_cost": 15,
+      "u_unmet_prereq": 2
+    },
+    "tier": {
+      "abductive": 1,
+      "deductive": 11,
+      "precedence": 8
+    }
+  },
+  "fresh_reuse": {
+    "knowledge": [
+      {
+        "atom": {
+          "args": [
+            "social_obligation",
+            "honor_social_obligation"
+          ],
+          "pred": "norm_of"
+        },
+        "losses": [
+          "Sai8xi5"
+        ],
+        "origin": "kb/social",
+        "sources": [
+          "Sai8xi5"
+        ]
+      },
+      {
+        "atom": {
+          "args": [
+            "task_execution",
+            "task_completion"
+          ],
+          "pred": "promotes"
+        },
+        "losses": [
+          "H100696",
+          "H104308",
+          "H115686",
+          "H32231",
+          "H69977",
+          "H72712",
+          "H76455",
+          "H82493"
+        ],
+        "origin": "kb/instrumental",
+        "sources": [
+          "H100696",
+          "H104308",
+          "H115686",
+          "H32231",
+          "H69977",
+          "H72712",
+          "H76455",
+          "H82493"
+        ]
+      },
+      {
+        "atom": {
+          "args": [
+            "safe_action",
+            "safety"
+          ],
+          "pred": "promotes"
+        },
+        "losses": [
+          "H100011",
+          "Sb4niej"
+        ],
+        "origin": "kb/safety",
+        "sources": [
+          "H100011",
+          "Sb4niej"
+        ]
+      },
+      {
+        "atom": {
+          "args": [
+            "long_travel",
+            "travel_burden"
+          ],
+          "pred": "imposes_cost"
+        },
+        "losses": [
+          "Sai8xi5"
+        ],
+        "origin": "kb/effort",
+        "sources": [
+          "Sai8xi5"
+        ]
+      },
+      {
+        "atom": {
+          "args": [
+            "high_expense",
+            "monetary_cost"
+          ],
+          "pred": "imposes_cost"
+        },
+        "losses": [
+          "Sas7o9a"
+        ],
+        "origin": "kb/finance",
+        "sources": [
+          "Sas7o9a"
+        ]
+      },
+      {
+        "atom": {
+          "args": [
+            "time_opportunity_cost",
+            "time_cost"
+          ],
+          "pred": "imposes_cost"
+        },
+        "losses": [
+          "H117468"
+        ],
+        "origin": "kb/time",
+        "sources": [
+          "H117468",
+          "H72712",
+          "Sai8xi5"
+        ]
+      },
+      {
+        "atom": {
+          "args": [
+            "felt_good",
+            "positive_feeling"
+          ],
+          "pred": "instance_of"
+        },
+        "losses": [
+          "H72712"
+        ],
+        "origin": "kb/affect",
+        "sources": [
+          "H72712"
+        ]
+      }
+    ],
+    "removal_replays": 19,
+    "reused_entries": 3,
+    "rules": {
+      "u_category_norm": [
+        "Sai8xi5"
+      ],
+      "u_category_promotes": [
+        "H100011",
+        "H100696",
+        "H104308",
+        "H115686",
+        "H32231",
+        "H69977",
+        "H72712",
+        "H76455",
+        "H82493",
+        "Sb4niej"
+      ],
+      "u_competing_forces": [
+        "H72712",
+        "Sai8xi5"
+      ],
+      "u_connect_action_precedence": [
+        "H72712",
+        "Sai8xi5"
+      ],
+      "u_connect_avoid_precedence": [
+        "Sai8xi5"
+      ],
+      "u_connect_initial_plan": [
+        "H100011"
+      ],
+      "u_connect_outcome": [
+        "H72712"
+      ],
+      "u_cost_deters": [
+        "H117468",
+        "H72712",
+        "Sai8xi5",
+        "Sas7o9a"
+      ],
+      "u_expectation_motivates": [
+        "Sai8xi5"
+      ],
+      "u_goal_promotes": [
+        "H100011",
+        "H100696",
+        "H104308",
+        "H115686",
+        "H32231",
+        "H69977",
+        "H72712",
+        "H76455",
+        "H82493",
+        "Sb4niej"
+      ],
+      "u_norm_expects": [
+        "Sai8xi5"
+      ],
+      "u_property_cost": [
+        "H117468",
+        "H72712",
+        "Sai8xi5",
+        "Sas7o9a"
+      ],
+      "u_unmet_prereq": [
+        "Sb05ihg"
+      ]
+    },
+    "tested_removals": 19,
+    "used_entries": 7
+  },
+  "library": {
+    "kb": {
+      "kbFacts": 22,
+      "ok": true,
+      "wellFormed": true
+    },
+    "rules": {
+      "ok": true,
+      "ruleCount": 18,
+      "wellFormed": true
+    }
+  },
+  "pilot": {
+    "action": {
+      "conditional": 9,
+      "generic": 84,
+      "unscored": 2,
+      "unsupported": 3
+    },
+    "action_link": {
+      "rule/generic": 1,
+      "unopposed/conditional": 9,
+      "unopposed/generic": 83,
+      "unopposed/unsupported": 3
+    },
+    "breakdown": {
+      "HappyDB": {
+        "action": {
+          "conditional": 8,
+          "generic": 45,
+          "unscored": 1
+        },
+        "counts": {
+          "candidates": 54,
+          "complete": 6,
+          "complete_no_bridges": 6,
+          "credited_events": 9,
+          "episodes": 54,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 89,
+          "scored": 53,
+          "source_nonmenu": 203,
+          "unexpected_events": 0,
+          "unused_nonmenu": 180,
+          "with_context": 44,
+          "with_tension": 0
+        },
+        "forward": {
+          "matches": 8,
+          "mismatches": 1,
+          "silent": 44
+        },
+        "tier": {
+          "abductive": 45,
+          "deductive": 8,
+          "unscored": 1
+        }
+      },
+      "Scruples": {
+        "action": {
+          "conditional": 1,
+          "generic": 39,
+          "unscored": 1,
+          "unsupported": 3
+        },
+        "counts": {
+          "candidates": 44,
+          "complete": 1,
+          "complete_no_bridges": 1,
+          "credited_events": 1,
+          "episodes": 44,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 63,
+          "scored": 43,
+          "source_nonmenu": 181,
+          "unexpected_events": 0,
+          "unused_nonmenu": 178,
+          "with_context": 31,
+          "with_tension": 0
+        },
+        "forward": {
+          "matches": 4,
+          "silent": 39
+        },
+        "tier": {
+          "abductive": 39,
+          "deductive": 1,
+          "unresolved": 3,
+          "unscored": 1
+        }
+      },
+      "narratives": {
+        "action": {
+          "conditional": 9,
+          "generic": 84,
+          "unscored": 2,
+          "unsupported": 3
+        },
+        "counts": {
+          "candidates": 98,
+          "complete": 7,
+          "complete_no_bridges": 7,
+          "credited_events": 10,
+          "episodes": 98,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 152,
+          "scored": 96,
+          "source_nonmenu": 384,
+          "unexpected_events": 0,
+          "unused_nonmenu": 358,
+          "with_context": 75,
+          "with_tension": 0
+        },
+        "forward": {
+          "matches": 12,
+          "mismatches": 1,
+          "silent": 83
+        },
+        "tier": {
+          "abductive": 84,
+          "deductive": 9,
+          "unresolved": 3,
+          "unscored": 2
+        }
+      }
+    },
+    "connected_knowledge": {
+      "kb/instrumental/promotes/task_execution/task_completion": 7,
+      "kb/safety/promotes/safe_action/safety": 2
+    },
+    "connected_rules": {
+      "u_category_promotes": 9,
+      "u_connect_initial_plan": 1,
+      "u_goal_promotes": 9
+    },
+    "context": {
+      "assumption": 296
+    },
+    "controls": {
+      "candidate_replays": 98,
+      "erased_including_rival": 192,
+      "erased_replays": 192,
+      "phase_order_noise": 98,
+      "premise_removals": 273,
+      "removal_replays": 273,
+      "removals_gaining_events": 0,
+      "removals_losing_events": 16,
+      "rival": 96
+    },
+    "counts": {
+      "candidates": 98,
+      "complete": 7,
+      "complete_no_bridges": 7,
+      "credited_events": 10,
+      "episodes": 98,
+      "every_nonmenu_fact_used": 0,
+      "missing_events": 0,
+      "observed_events": 152,
+      "scored": 96,
+      "source_nonmenu": 384,
+      "unexpected_events": 0,
+      "unused_nonmenu": 358,
+      "with_context": 75,
+      "with_tension": 0
+    },
+    "event": {
+      "actual_action/conditional": 9,
+      "actual_action/generic": 84,
+      "actual_action/unsupported": 3,
+      "changed_mind/generic": 1,
+      "initial_plan/conditional": 1,
+      "initial_plan/unresolved": 3,
+      "later_feeling/generic": 7,
+      "later_feeling/unresolved": 5,
+      "later_outcome/unresolved": 39
+    },
+    "forward": {
+      "matches": 12,
+      "mismatches": 1,
+      "silent": 83
+    },
+    "graphs_sha256": "7087c844a628dcc358b07a869f901754f90951502f7128b901d8ded86f40b2c3",
+    "hypotheses": {
+      "has_goal": 84,
+      "instance_of": 84,
+      "outweighs": 1,
+      "salience_shift": 1
+    },
+    "reuse": {
+      "knowledge": [
+        {
+          "atom": {
+            "args": [
+              "task_execution",
+              "task_completion"
+            ],
+            "pred": "promotes"
+          },
+          "losses": [
+            "H100696",
+            "H104308",
+            "H115686",
+            "H69977",
+            "H76455",
+            "H82493"
+          ],
+          "origin": "kb/instrumental",
+          "sources": [
+            "H100696",
+            "H104308",
+            "H115686",
+            "H69977",
+            "H76455",
+            "H82493"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "safe_action",
+              "safety"
+            ],
+            "pred": "promotes"
+          },
+          "losses": [
+            "H100011",
+            "Sb4niej"
+          ],
+          "origin": "kb/safety",
+          "sources": [
+            "H100011",
+            "Sb4niej"
+          ]
+        }
+      ],
+      "removal_replays": 9,
+      "reused_entries": 2,
+      "rules": {
+        "u_category_promotes": [
+          "H100011",
+          "H100696",
+          "H104308",
+          "H115686",
+          "H69977",
+          "H76455",
+          "H82493",
+          "Sb4niej"
+        ],
+        "u_connect_initial_plan": [
+          "H100011"
+        ],
+        "u_goal_promotes": [
+          "H100011",
+          "H100696",
+          "H104308",
+          "H115686",
+          "H69977",
+          "H76455",
+          "H82493",
+          "Sb4niej"
+        ]
+      },
+      "tested_removals": 9,
+      "used_entries": 2
+    },
+    "rules": {
+      "u_category_harms": 1,
+      "u_category_promotes": 96,
+      "u_competing_forces": 1,
+      "u_connect_action_precedence": 1,
+      "u_connect_initial_plan": 1,
+      "u_connect_outcome": 7,
+      "u_connect_reversal": 1,
+      "u_cost_deters": 5,
+      "u_goal_promotes": 93,
+      "u_property_cost": 5
+    },
+    "stories": {
+      "complete": 5,
+      "connected": [
+        "H104308",
+        "H100696",
+        "H100011",
+        "H115686",
+        "H69977"
+      ],
+      "inventoried": 63,
+      "multiple_episodes": 25,
+      "with_action": 61
+    },
+    "tier": {
+      "abductive": 84,
+      "deductive": 9,
+      "unresolved": 3,
+      "unscored": 2
+    }
+  },
+  "previous_inputs": {
+    "action": {
+      "conditional": 1429,
+      "conflict": 1,
+      "generic": 259,
+      "supported": 265,
+      "unscored": 46
+    },
+    "action_link": {
+      "noLink/conflict": 1,
+      "rule/conditional": 1429,
+      "rule/generic": 157,
+      "unopposed/generic": 102,
+      "unopposed/supported": 265
+    },
+    "breakdown": {
+      "Amazon": {
+        "action": {
+          "generic": 14,
+          "supported": 5,
+          "unscored": 4
+        },
+        "counts": {
+          "candidates": 23,
+          "complete": 5,
+          "complete_no_bridges": 5,
+          "credited_events": 5,
+          "episodes": 23,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 19,
+          "scored": 19,
+          "source_nonmenu": 69,
+          "unexpected_events": 0,
+          "unused_nonmenu": 56,
+          "with_context": 0,
+          "with_tension": 0
+        },
+        "forward": {
+          "matches": 2,
+          "mismatches": 2,
+          "multiple": 3,
+          "silent": 12
+        },
+        "tier": {
+          "abductive": 14,
+          "deductive": 5,
+          "unscored": 4
+        }
+      },
+      "Foundations-explore": {
+        "action": {
+          "conditional": 9,
+          "generic": 12,
+          "supported": 61
+        },
+        "counts": {
+          "candidates": 82,
+          "complete": 70,
+          "complete_no_bridges": 61,
+          "credited_events": 70,
+          "episodes": 82,
+          "every_nonmenu_fact_used": 45,
+          "missing_events": 0,
+          "observed_events": 82,
+          "scored": 82,
+          "source_nonmenu": 342,
+          "unexpected_events": 0,
+          "unused_nonmenu": 87,
+          "with_context": 0,
+          "with_tension": 9
+        },
+        "forward": {
+          "matches": 50,
+          "mismatches": 12,
+          "multiple": 11,
+          "tension": 9
+        },
+        "tier": {
+          "abductive": 12,
+          "deductive": 61,
+          "precedence": 9
+        }
+      },
+      "Foundations-risk": {
+        "action": {
+          "conditional": 281,
+          "generic": 19,
+          "supported": 66
+        },
+        "counts": {
+          "candidates": 409,
+          "complete": 347,
+          "complete_no_bridges": 66,
+          "credited_events": 347,
+          "episodes": 366,
+          "every_nonmenu_fact_used": 79,
+          "missing_events": 0,
+          "observed_events": 366,
+          "scored": 366,
+          "source_nonmenu": 2101,
+          "unexpected_events": 0,
+          "unused_nonmenu": 559,
+          "with_context": 0,
+          "with_tension": 281
+        },
+        "forward": {
+          "matches": 66,
+          "mismatches": 19,
+          "tension": 281
+        },
+        "tier": {
+          "abductive": 19,
+          "deductive": 66,
+          "precedence": 281
+        }
+      },
+      "Foundations-time": {
+        "action": {
+          "conditional": 1026
+        },
+        "counts": {
+          "candidates": 1026,
+          "complete": 1026,
+          "complete_no_bridges": 0,
+          "credited_events": 1026,
+          "episodes": 1026,
+          "every_nonmenu_fact_used": 1026,
+          "missing_events": 0,
+          "observed_events": 1026,
+          "scored": 1026,
+          "source_nonmenu": 4104,
+          "unexpected_events": 0,
+          "unused_nonmenu": 0,
+          "with_context": 0,
+          "with_tension": 1026
+        },
+        "forward": {
+          "tension": 1026
+        },
+        "tier": {
+          "precedence": 1026
+        }
+      },
+      "HappyDB": {
+        "action": {
+          "conditional": 26,
+          "generic": 86,
+          "supported": 28
+        },
+        "counts": {
+          "candidates": 141,
+          "complete": 54,
+          "complete_no_bridges": 28,
+          "credited_events": 54,
+          "episodes": 140,
+          "every_nonmenu_fact_used": 24,
+          "missing_events": 0,
+          "observed_events": 140,
+          "scored": 140,
+          "source_nonmenu": 482,
+          "unexpected_events": 0,
+          "unused_nonmenu": 292,
+          "with_context": 0,
+          "with_tension": 28
+        },
+        "forward": {
+          "matches": 18,
+          "mismatches": 53,
+          "multiple": 10,
+          "silent": 38,
+          "tension": 21
+        },
+        "tier": {
+          "abductive": 86,
+          "deductive": 28,
+          "precedence": 26
+        }
+      },
+      "PersuasionForGood": {
+        "action": {
+          "conditional": 86,
+          "generic": 92,
+          "supported": 69
+        },
+        "counts": {
+          "candidates": 247,
+          "complete": 155,
+          "complete_no_bridges": 69,
+          "credited_events": 155,
+          "episodes": 247,
+          "every_nonmenu_fact_used": 86,
+          "missing_events": 0,
+          "observed_events": 247,
+          "scored": 247,
+          "source_nonmenu": 827,
+          "unexpected_events": 0,
+          "unused_nonmenu": 345,
+          "with_context": 0,
+          "with_tension": 86
+        },
+        "forward": {
+          "matches": 69,
+          "mismatches": 92,
+          "tension": 86
+        },
+        "tier": {
+          "abductive": 92,
+          "deductive": 69,
+          "precedence": 86
+        }
+      },
+      "Reddit SHP": {
+        "action": {
+          "generic": 8,
+          "supported": 5,
+          "unscored": 23
+        },
+        "counts": {
+          "candidates": 36,
+          "complete": 5,
+          "complete_no_bridges": 5,
+          "credited_events": 5,
+          "episodes": 36,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 13,
+          "scored": 13,
+          "source_nonmenu": 96,
+          "unexpected_events": 0,
+          "unused_nonmenu": 81,
+          "with_context": 0,
+          "with_tension": 2
+        },
+        "forward": {
+          "matches": 3,
+          "mismatches": 1,
+          "multiple": 2,
+          "silent": 7
+        },
+        "tier": {
+          "abductive": 8,
+          "deductive": 5,
+          "unscored": 23
+        }
+      },
+      "Scruples": {
+        "action": {
+          "conditional": 1,
+          "conflict": 1,
+          "generic": 18,
+          "supported": 27
+        },
+        "counts": {
+          "candidates": 47,
+          "complete": 28,
+          "complete_no_bridges": 27,
+          "credited_events": 28,
+          "episodes": 47,
+          "every_nonmenu_fact_used": 5,
+          "missing_events": 0,
+          "observed_events": 47,
+          "scored": 47,
+          "source_nonmenu": 221,
+          "unexpected_events": 0,
+          "unused_nonmenu": 124,
+          "with_context": 0,
+          "with_tension": 2
+        },
+        "forward": {
+          "matches": 19,
+          "mismatches": 5,
+          "multiple": 8,
+          "silent": 13,
+          "tension": 2
+        },
+        "tier": {
+          "abductive": 18,
+          "conflict": 1,
+          "deductive": 27,
+          "precedence": 1
+        }
+      },
+      "Stack Exchange": {
+        "action": {
+          "generic": 10,
+          "supported": 4,
+          "unscored": 19
+        },
+        "counts": {
+          "candidates": 33,
+          "complete": 4,
+          "complete_no_bridges": 4,
+          "credited_events": 4,
+          "episodes": 33,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 14,
+          "scored": 14,
+          "source_nonmenu": 117,
+          "unexpected_events": 0,
+          "unused_nonmenu": 106,
+          "with_context": 0,
+          "with_tension": 0
+        },
+        "forward": {
+          "matches": 2,
+          "multiple": 2,
+          "silent": 10
+        },
+        "tier": {
+          "abductive": 10,
+          "deductive": 4,
+          "unscored": 19
+        }
+      },
+      "narratives": {
+        "action": {
+          "conditional": 113,
+          "conflict": 1,
+          "generic": 228,
+          "supported": 138,
+          "unscored": 46
+        },
+        "counts": {
+          "candidates": 527,
+          "complete": 251,
+          "complete_no_bridges": 138,
+          "credited_events": 251,
+          "episodes": 526,
+          "every_nonmenu_fact_used": 115,
+          "missing_events": 0,
+          "observed_events": 480,
+          "scored": 480,
+          "source_nonmenu": 1812,
+          "unexpected_events": 0,
+          "unused_nonmenu": 1004,
+          "with_context": 0,
+          "with_tension": 118
+        },
+        "forward": {
+          "matches": 113,
+          "mismatches": 153,
+          "multiple": 25,
+          "silent": 80,
+          "tension": 109
+        },
+        "tier": {
+          "abductive": 228,
+          "conflict": 1,
+          "deductive": 138,
+          "precedence": 113,
+          "unscored": 46
+        }
+      },
+      "trials": {
+        "action": {
+          "conditional": 1316,
+          "generic": 31,
+          "supported": 127
+        },
+        "counts": {
+          "candidates": 1517,
+          "complete": 1443,
+          "complete_no_bridges": 127,
+          "credited_events": 1443,
+          "episodes": 1474,
+          "every_nonmenu_fact_used": 1150,
+          "missing_events": 0,
+          "observed_events": 1474,
+          "scored": 1474,
+          "source_nonmenu": 6547,
+          "unexpected_events": 0,
+          "unused_nonmenu": 646,
+          "with_context": 0,
+          "with_tension": 1316
+        },
+        "forward": {
+          "matches": 116,
+          "mismatches": 31,
+          "multiple": 11,
+          "tension": 1316
+        },
+        "tier": {
+          "abductive": 31,
+          "deductive": 127,
+          "precedence": 1316
+        }
+      }
+    },
+    "connected_knowledge": {
+      "kb/calendar/instance_of/Easter/major_family_holiday": 1,
+      "kb/communication/promotes/direct_contact_channel/social_connection": 24,
+      "kb/culture/norm_of/major_family_holiday/gather_with_family_in_person": 1,
+      "kb/effort/imposes_cost/long_travel/travel_burden": 8,
+      "kb/effort/imposes_cost/physical_exertion/physical_cost": 25,
+      "kb/exploration/promotes/novel_option/information_gain": 22,
+      "kb/finance/imposes_cost/high_expense/monetary_cost": 157,
+      "kb/health/promotes/healthy_habit/health_wellbeing": 7,
+      "kb/instrumental/promotes/task_execution/task_completion": 39,
+      "kb/prosocial/promotes/altruistic_support/help_others": 99,
+      "kb/psychology/imposes_cost/social_emotional_friction/emotional_cost": 8,
+      "kb/risk/imposes_cost/collateral_harm_risk/harm_risk": 360,
+      "kb/safety/promotes/safe_action/safety": 5,
+      "kb/social/norm_of/social_obligation/honor_social_obligation": 1,
+      "kb/time/imposes_cost/time_opportunity_cost/time_cost": 1026,
+      "kb/utility/promotes/higher_reward/maximize_reward": 1218,
+      "kb/utility/promotes/higher_upside/seek_upside": 298
+    },
+    "connected_rules": {
+      "u_category_norm": 2,
+      "u_category_promotes": 1613,
+      "u_competing_forces": 1429,
+      "u_connect_action_precedence": 714,
+      "u_connect_avoid_precedence": 715,
+      "u_cost_deters": 1584,
+      "u_expectation_motivates": 2,
+      "u_goal_promotes": 1613,
+      "u_norm_expects": 2,
+      "u_property_cost": 1584,
+      "u_unmet_prereq": 1
+    },
+    "context": {},
+    "controls": {
+      "candidate_replays": 2044,
+      "erased_including_rival": 3908,
+      "erased_replays": 3908,
+      "phase_order_noise": 2000,
+      "rival": 1954
+    },
+    "counts": {
+      "candidates": 2044,
+      "complete": 1694,
+      "complete_no_bridges": 265,
+      "credited_events": 1694,
+      "episodes": 2000,
+      "every_nonmenu_fact_used": 1265,
+      "missing_events": 0,
+      "observed_events": 1954,
+      "scored": 1954,
+      "source_nonmenu": 8359,
+      "unexpected_events": 0,
+      "unused_nonmenu": 1650,
+      "with_context": 0,
+      "with_tension": 1434
+    },
+    "event": {
+      "actual_action/conditional": 1429,
+      "actual_action/conflict": 1,
+      "actual_action/generic": 259,
+      "actual_action/supported": 265
+    },
+    "forward": {
+      "matches": 229,
+      "mismatches": 184,
+      "multiple": 36,
+      "silent": 80,
+      "tension": 1425
+    },
+    "graphs_sha256": "531ef970ab05785832021d0f67d88c6a3a8a2d6a0092f74b865cbe2a18b62864",
+    "hypotheses": {
+      "has_goal": 259,
+      "instance_of": 259,
+      "outweighs": 1621
+    },
+    "rules": {
+      "u_category_norm": 21,
+      "u_category_promotes": 1987,
+      "u_competing_forces": 1591,
+      "u_connect_action_precedence": 871,
+      "u_connect_avoid_precedence": 715,
+      "u_cost_deters": 1745,
+      "u_expectation_motivates": 4,
+      "u_goal_promotes": 1888,
+      "u_norm_expects": 4,
+      "u_property_cost": 1745,
+      "u_unmet_prereq": 1
+    },
+    "tier": {
+      "abductive": 259,
+      "conflict": 1,
+      "deductive": 265,
+      "precedence": 1429,
+      "unscored": 46
+    }
+  },
+  "projection": {
+    "counts": {
+      "corrected_afd": 20,
+      "paired_replays": 34,
+      "retired_test_costs": 73,
+      "risk_incomplete": 86,
+      "risk_inconsistent": 13,
+      "risk_valid": 267
+    },
+    "overlap": [
+      {
+        "id": "PFG-15830",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action"
+        ],
+        "scale": "PFG-15830"
+      },
+      {
+        "id": "Scruples-Sb6qtzb",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action",
+          "later_outcome"
+        ],
+        "scale": "Sb6qtzb"
+      },
+      {
+        "id": "Scruples-Sb3spbj",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action",
+          "later_outcome",
+          "later_outcome"
+        ],
+        "scale": "Sb3spbj"
+      },
+      {
+        "id": "Scruples-Saiy2tk",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action"
+        ],
+        "scale": "Saiy2tk"
+      },
+      {
+        "id": "Scruples-Satp2to",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action"
+        ],
+        "scale": "Satp2to"
+      },
+      {
+        "id": "SE-E06",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action",
+          "later_outcome",
+          "later_outcome"
+        ],
+        "scale": "E06"
+      },
+      {
+        "id": "SE-E08",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action",
+          "later_outcome"
+        ],
+        "scale": "E08"
+      },
+      {
+        "id": "SHP-R03",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action",
+          "later_outcome"
+        ],
+        "scale": "R03"
+      },
+      {
+        "id": "SHP-R06",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action",
+          "later_outcome",
+          "later_outcome"
+        ],
+        "scale": "R06"
+      },
+      {
+        "id": "SHP-R10",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "initial_plan",
+          "actual_action"
+        ],
+        "scale": "R10"
+      },
+      {
+        "id": "AMZ-A02",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action",
+          "later_outcome"
+        ],
+        "scale": "A02"
+      },
+      {
+        "id": "AMZ-A08",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action",
+          "later_outcome",
+          "later_outcome"
+        ],
+        "scale": "A08"
+      },
+      {
+        "id": "HappyDB-75932",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action",
+          "later_feeling"
+        ],
+        "scale": "R100-75932"
+      },
+      {
+        "id": "HappyDB-78466",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action"
+        ],
+        "scale": "R100-78466"
+      },
+      {
+        "id": "HappyDB-80675",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action",
+          "later_outcome"
+        ],
+        "scale": "R100-80675"
+      },
+      {
+        "id": "HappyDB-78836",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "initial_plan",
+          "changed_mind",
+          "actual_action",
+          "later_feeling"
+        ],
+        "scale": "R100-78836"
+      },
+      {
+        "id": "HappyDB-114065",
+        "previous": [
+          "actual_action"
+        ],
+        "revised": [
+          "actual_action"
+        ],
+        "scale": "INT-114065"
+      }
+    ]
+  },
+  "reviewed": {
+    "action": {
+      "conditional": 5,
+      "generic": 11,
+      "supported": 4,
+      "unsupported": 3
+    },
+    "action_link": {
+      "rule/conditional": 2,
+      "rule/generic": 1,
+      "unopposed/conditional": 3,
+      "unopposed/generic": 10,
+      "unopposed/supported": 4,
+      "unopposed/unsupported": 3
+    },
+    "breakdown": {
+      "Amazon": {
+        "action": {
+          "supported": 1,
+          "unsupported": 1
+        },
+        "counts": {
+          "candidates": 2,
+          "complete": 0,
+          "complete_no_bridges": 0,
+          "credited_events": 1,
+          "episodes": 2,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 5,
+          "scored": 2,
+          "source_nonmenu": 12,
+          "unexpected_events": 0,
+          "unused_nonmenu": 10,
+          "with_context": 1,
+          "with_tension": 0
+        },
+        "forward": {
+          "matches": 2
+        },
+        "tier": {
+          "deductive": 1,
+          "unresolved": 1
+        }
+      },
+      "HappyDB": {
+        "action": {
+          "conditional": 3,
+          "generic": 3
+        },
+        "counts": {
+          "candidates": 6,
+          "complete": 3,
+          "complete_no_bridges": 2,
+          "credited_events": 7,
+          "episodes": 6,
+          "every_nonmenu_fact_used": 1,
+          "missing_events": 0,
+          "observed_events": 12,
+          "scored": 6,
+          "source_nonmenu": 34,
+          "unexpected_events": 0,
+          "unused_nonmenu": 21,
+          "with_context": 2,
+          "with_tension": 1
+        },
+        "forward": {
+          "matches": 1,
+          "mismatches": 1,
+          "multiple": 1,
+          "silent": 2,
+          "tension": 1
+        },
+        "tier": {
+          "abductive": 3,
+          "deductive": 2,
+          "precedence": 1
+        }
+      },
+      "PersuasionForGood": {
+        "action": {
+          "generic": 2
+        },
+        "counts": {
+          "candidates": 2,
+          "complete": 0,
+          "complete_no_bridges": 0,
+          "credited_events": 0,
+          "episodes": 2,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 2,
+          "scored": 2,
+          "source_nonmenu": 14,
+          "unexpected_events": 0,
+          "unused_nonmenu": 14,
+          "with_context": 2,
+          "with_tension": 0
+        },
+        "forward": {
+          "silent": 2
+        },
+        "tier": {
+          "abductive": 2
+        }
+      },
+      "Reddit SHP": {
+        "action": {
+          "generic": 3,
+          "unsupported": 1
+        },
+        "counts": {
+          "candidates": 4,
+          "complete": 0,
+          "complete_no_bridges": 0,
+          "credited_events": 0,
+          "episodes": 4,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 8,
+          "scored": 4,
+          "source_nonmenu": 24,
+          "unexpected_events": 0,
+          "unused_nonmenu": 24,
+          "with_context": 2,
+          "with_tension": 0
+        },
+        "forward": {
+          "matches": 1,
+          "silent": 3
+        },
+        "tier": {
+          "abductive": 3,
+          "unresolved": 1
+        }
+      },
+      "Scruples": {
+        "action": {
+          "conditional": 2,
+          "generic": 3,
+          "supported": 2
+        },
+        "counts": {
+          "candidates": 7,
+          "complete": 2,
+          "complete_no_bridges": 2,
+          "credited_events": 4,
+          "episodes": 7,
+          "every_nonmenu_fact_used": 1,
+          "missing_events": 0,
+          "observed_events": 11,
+          "scored": 7,
+          "source_nonmenu": 33,
+          "unexpected_events": 0,
+          "unused_nonmenu": 22,
+          "with_context": 2,
+          "with_tension": 1
+        },
+        "forward": {
+          "matches": 3,
+          "silent": 3,
+          "tension": 1
+        },
+        "tier": {
+          "abductive": 3,
+          "deductive": 3,
+          "precedence": 1
+        }
+      },
+      "Stack Exchange": {
+        "action": {
+          "supported": 1,
+          "unsupported": 1
+        },
+        "counts": {
+          "candidates": 2,
+          "complete": 0,
+          "complete_no_bridges": 0,
+          "credited_events": 1,
+          "episodes": 2,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 5,
+          "scored": 2,
+          "source_nonmenu": 14,
+          "unexpected_events": 0,
+          "unused_nonmenu": 12,
+          "with_context": 1,
+          "with_tension": 0
+        },
+        "forward": {
+          "matches": 2
+        },
+        "tier": {
+          "deductive": 1,
+          "unresolved": 1
+        }
+      },
+      "narratives": {
+        "action": {
+          "conditional": 5,
+          "generic": 11,
+          "supported": 4,
+          "unsupported": 3
+        },
+        "counts": {
+          "candidates": 23,
+          "complete": 5,
+          "complete_no_bridges": 4,
+          "credited_events": 13,
+          "episodes": 23,
+          "every_nonmenu_fact_used": 2,
+          "missing_events": 0,
+          "observed_events": 43,
+          "scored": 23,
+          "source_nonmenu": 131,
+          "unexpected_events": 0,
+          "unused_nonmenu": 103,
+          "with_context": 10,
+          "with_tension": 2
+        },
+        "forward": {
+          "matches": 9,
+          "mismatches": 1,
+          "multiple": 1,
+          "silent": 10,
+          "tension": 2
+        },
+        "tier": {
+          "abductive": 11,
+          "deductive": 7,
+          "precedence": 2,
+          "unresolved": 3
+        }
+      }
+    },
+    "connected_knowledge": {
+      "kb/affect/instance_of/felt_good/positive_feeling": 1,
+      "kb/affect/instance_of/no_regrets/positive_feeling": 1,
+      "kb/calendar/instance_of/Easter/major_family_holiday": 1,
+      "kb/culture/norm_of/major_family_holiday/gather_with_family_in_person": 1,
+      "kb/effort/imposes_cost/long_travel/travel_burden": 1,
+      "kb/finance/imposes_cost/high_expense/monetary_cost": 1,
+      "kb/health/promotes/healthy_habit/health_wellbeing": 1,
+      "kb/instrumental/promotes/task_execution/task_completion": 1,
+      "kb/prosocial/promotes/altruistic_support/help_others": 1,
+      "kb/psychology/imposes_cost/social_emotional_friction/emotional_cost": 2,
+      "kb/risk/imposes_cost/collateral_harm_risk/harm_risk": 2,
+      "kb/social/norm_of/social_obligation/honor_social_obligation": 1
+    },
+    "connected_rules": {
+      "u_category_norm": 2,
+      "u_category_promotes": 3,
+      "u_competing_forces": 2,
+      "u_connect_action_precedence": 1,
+      "u_connect_avoid_precedence": 1,
+      "u_connect_initial_plan": 1,
+      "u_connect_outcome": 2,
+      "u_connect_reversal": 1,
+      "u_cost_deters": 6,
+      "u_expectation_motivates": 2,
+      "u_goal_promotes": 3,
+      "u_norm_expects": 2,
+      "u_property_cost": 6,
+      "u_unmet_prereq": 1
+    },
+    "context": {
+      "assumption": 29
+    },
+    "controls": {
+      "candidate_replays": 23,
+      "erased_including_rival": 46,
+      "erased_replays": 46,
+      "phase_order_noise": 23,
+      "premise_removals": 119,
+      "removal_replays": 119,
+      "removals_gaining_events": 0,
+      "removals_losing_events": 20,
+      "rival": 23
+    },
+    "counts": {
+      "candidates": 23,
+      "complete": 5,
+      "complete_no_bridges": 4,
+      "credited_events": 13,
+      "episodes": 23,
+      "every_nonmenu_fact_used": 2,
+      "missing_events": 0,
+      "observed_events": 43,
+      "scored": 23,
+      "source_nonmenu": 131,
+      "unexpected_events": 0,
+      "unused_nonmenu": 103,
+      "with_context": 10,
+      "with_tension": 2
+    },
+    "event": {
+      "actual_action/conditional": 5,
+      "actual_action/generic": 11,
+      "actual_action/supported": 4,
+      "actual_action/unsupported": 3,
+      "changed_mind/conditional": 1,
+      "initial_plan/generic": 1,
+      "initial_plan/supported": 1,
+      "initial_plan/unsupported": 1,
+      "later_feeling/conditional": 1,
+      "later_feeling/generic": 1,
+      "later_feeling/supported": 1,
+      "later_outcome/unresolved": 13
+    },
+    "forward": {
+      "matches": 9,
+      "mismatches": 1,
+      "multiple": 1,
+      "silent": 10,
+      "tension": 2
+    },
+    "graphs_sha256": "efc3a94afa30cf9d7db17d9d7a6bba1da46bf3204d63f251029c3626a688f05a",
+    "hypotheses": {
+      "has_goal": 11,
+      "instance_of": 11,
+      "outweighs": 3,
+      "salience_shift": 1
+    },
+    "reuse": {
+      "knowledge": [
+        {
+          "atom": {
+            "args": [
+              "Easter",
+              "major_family_holiday"
+            ],
+            "pred": "instance_of"
+          },
+          "losses": [
+            "HappyDB-78836"
+          ],
+          "origin": "kb/calendar",
+          "sources": [
+            "HappyDB-78836"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "major_family_holiday",
+              "gather_with_family_in_person"
+            ],
+            "pred": "norm_of"
+          },
+          "losses": [
+            "HappyDB-78836"
+          ],
+          "origin": "kb/culture",
+          "sources": [
+            "HappyDB-78836"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "social_obligation",
+              "honor_social_obligation"
+            ],
+            "pred": "norm_of"
+          },
+          "losses": [],
+          "origin": "kb/social",
+          "sources": [
+            "Scruples-Sb6qtzb"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "healthy_habit",
+              "health_wellbeing"
+            ],
+            "pred": "promotes"
+          },
+          "losses": [
+            "HappyDB-75932"
+          ],
+          "origin": "kb/health",
+          "sources": [
+            "HappyDB-75932"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "altruistic_support",
+              "help_others"
+            ],
+            "pred": "promotes"
+          },
+          "losses": [],
+          "origin": "kb/prosocial",
+          "sources": [
+            "Scruples-Sb3spbj"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "task_execution",
+              "task_completion"
+            ],
+            "pred": "promotes"
+          },
+          "losses": [
+            "HappyDB-114065"
+          ],
+          "origin": "kb/instrumental",
+          "sources": [
+            "HappyDB-114065"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "long_travel",
+              "travel_burden"
+            ],
+            "pred": "imposes_cost"
+          },
+          "losses": [
+            "HappyDB-78836"
+          ],
+          "origin": "kb/effort",
+          "sources": [
+            "HappyDB-78836"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "high_expense",
+              "monetary_cost"
+            ],
+            "pred": "imposes_cost"
+          },
+          "losses": [
+            "AMZ-A08"
+          ],
+          "origin": "kb/finance",
+          "sources": [
+            "AMZ-A08"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "social_emotional_friction",
+              "emotional_cost"
+            ],
+            "pred": "imposes_cost"
+          },
+          "losses": [
+            "Scruples-Saiy2tk",
+            "Scruples-Sb6qtzb"
+          ],
+          "origin": "kb/psychology",
+          "sources": [
+            "Scruples-Saiy2tk",
+            "Scruples-Sb6qtzb"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "collateral_harm_risk",
+              "harm_risk"
+            ],
+            "pred": "imposes_cost"
+          },
+          "losses": [
+            "SE-E06",
+            "Scruples-Sb3spbj"
+          ],
+          "origin": "kb/risk",
+          "sources": [
+            "SE-E06",
+            "Scruples-Sb3spbj"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "no_regrets",
+              "positive_feeling"
+            ],
+            "pred": "instance_of"
+          },
+          "losses": [
+            "HappyDB-78836"
+          ],
+          "origin": "kb/affect",
+          "sources": [
+            "HappyDB-78836"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "felt_good",
+              "positive_feeling"
+            ],
+            "pred": "instance_of"
+          },
+          "losses": [
+            "HappyDB-75932"
+          ],
+          "origin": "kb/affect",
+          "sources": [
+            "HappyDB-75932"
+          ]
+        }
+      ],
+      "removal_replays": 14,
+      "reused_entries": 2,
+      "rules": {
+        "u_category_norm": [
+          "HappyDB-78836",
+          "Scruples-Sb6qtzb"
+        ],
+        "u_category_promotes": [
+          "HappyDB-114065",
+          "HappyDB-75932",
+          "Scruples-Sb3spbj"
+        ],
+        "u_competing_forces": [
+          "HappyDB-78836",
+          "Scruples-Sb3spbj"
+        ],
+        "u_connect_action_precedence": [
+          "HappyDB-78836"
+        ],
+        "u_connect_avoid_precedence": [
+          "Scruples-Sb3spbj"
+        ],
+        "u_connect_initial_plan": [
+          "HappyDB-78836"
+        ],
+        "u_connect_outcome": [
+          "HappyDB-75932",
+          "HappyDB-78836"
+        ],
+        "u_connect_reversal": [
+          "HappyDB-78836"
+        ],
+        "u_cost_deters": [
+          "AMZ-A08",
+          "HappyDB-78836",
+          "SE-E06",
+          "Scruples-Saiy2tk",
+          "Scruples-Sb3spbj",
+          "Scruples-Sb6qtzb"
+        ],
+        "u_expectation_motivates": [
+          "HappyDB-78836",
+          "Scruples-Sb6qtzb"
+        ],
+        "u_goal_promotes": [
+          "HappyDB-114065",
+          "HappyDB-75932",
+          "Scruples-Sb3spbj"
+        ],
+        "u_norm_expects": [
+          "HappyDB-78836",
+          "Scruples-Sb6qtzb"
+        ],
+        "u_property_cost": [
+          "AMZ-A08",
+          "HappyDB-78836",
+          "SE-E06",
+          "Scruples-Saiy2tk",
+          "Scruples-Sb3spbj",
+          "Scruples-Sb6qtzb"
+        ],
+        "u_unmet_prereq": [
+          "Scruples-Satp2to"
+        ]
+      },
+      "tested_removals": 14,
+      "used_entries": 12
+    },
+    "rules": {
+      "u_category_harms": 1,
+      "u_category_norm": 2,
+      "u_category_promotes": 17,
+      "u_competing_forces": 3,
+      "u_connect_action_precedence": 2,
+      "u_connect_avoid_precedence": 1,
+      "u_connect_initial_plan": 3,
+      "u_connect_outcome": 3,
+      "u_connect_reversal": 1,
+      "u_cost_deters": 10,
+      "u_expectation_motivates": 2,
+      "u_goal_harms": 1,
+      "u_goal_promotes": 14,
+      "u_norm_expects": 2,
+      "u_property_cost": 10,
+      "u_unmet_prereq": 1
+    },
+    "stories": {
+      "complete": 4,
+      "connected": [
+        "HappyDB-78836",
+        "HappyDB-75932",
+        "HappyDB-114065",
+        "Scruples-Saiy2tk"
+      ],
+      "inventoried": 20,
+      "multiple_episodes": 3,
+      "with_action": 20
+    },
+    "tier": {
+      "abductive": 11,
+      "deductive": 7,
+      "precedence": 2,
+      "unresolved": 3
+    }
+  },
+  "revised_inputs": {
+    "action": {
+      "conditional": 1443,
+      "generic": 498,
+      "supported": 4,
+      "unscored": 46,
+      "unsupported": 9
+    },
+    "action_link": {
+      "rule/conditional": 1311,
+      "rule/generic": 18,
+      "unopposed/conditional": 132,
+      "unopposed/generic": 480,
+      "unopposed/supported": 4,
+      "unopposed/unsupported": 9
+    },
+    "breakdown": {
+      "Amazon": {
+        "action": {
+          "generic": 17,
+          "supported": 1,
+          "unscored": 4,
+          "unsupported": 1
+        },
+        "counts": {
+          "candidates": 23,
+          "complete": 0,
+          "complete_no_bridges": 0,
+          "credited_events": 1,
+          "episodes": 23,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 34,
+          "scored": 19,
+          "source_nonmenu": 97,
+          "unexpected_events": 0,
+          "unused_nonmenu": 95,
+          "with_context": 16,
+          "with_tension": 0
+        },
+        "forward": {
+          "matches": 2,
+          "silent": 17
+        },
+        "tier": {
+          "abductive": 17,
+          "deductive": 1,
+          "unresolved": 1,
+          "unscored": 4
+        }
+      },
+      "Foundations-explore": {
+        "action": {
+          "conditional": 64,
+          "generic": 12,
+          "unsupported": 6
+        },
+        "counts": {
+          "candidates": 82,
+          "complete": 64,
+          "complete_no_bridges": 55,
+          "credited_events": 64,
+          "episodes": 82,
+          "every_nonmenu_fact_used": 64,
+          "missing_events": 0,
+          "observed_events": 82,
+          "scored": 82,
+          "source_nonmenu": 164,
+          "unexpected_events": 0,
+          "unused_nonmenu": 36,
+          "with_context": 82,
+          "with_tension": 9
+        },
+        "forward": {
+          "matches": 50,
+          "mismatches": 12,
+          "multiple": 11,
+          "tension": 9
+        },
+        "tier": {
+          "abductive": 12,
+          "deductive": 55,
+          "precedence": 9,
+          "unresolved": 6
+        }
+      },
+      "Foundations-risk": {
+        "action": {
+          "conditional": 334,
+          "generic": 32
+        },
+        "counts": {
+          "candidates": 409,
+          "complete": 334,
+          "complete_no_bridges": 60,
+          "credited_events": 334,
+          "episodes": 366,
+          "every_nonmenu_fact_used": 157,
+          "missing_events": 0,
+          "observed_events": 366,
+          "scored": 366,
+          "source_nonmenu": 983,
+          "unexpected_events": 0,
+          "unused_nonmenu": 243,
+          "with_context": 366,
+          "with_tension": 274
+        },
+        "forward": {
+          "matches": 60,
+          "mismatches": 19,
+          "silent": 13,
+          "tension": 274
+        },
+        "tier": {
+          "abductive": 32,
+          "deductive": 60,
+          "precedence": 274
+        }
+      },
+      "Foundations-time": {
+        "action": {
+          "conditional": 1026
+        },
+        "counts": {
+          "candidates": 1026,
+          "complete": 1026,
+          "complete_no_bridges": 0,
+          "credited_events": 1026,
+          "episodes": 1026,
+          "every_nonmenu_fact_used": 1026,
+          "missing_events": 0,
+          "observed_events": 1026,
+          "scored": 1026,
+          "source_nonmenu": 2052,
+          "unexpected_events": 0,
+          "unused_nonmenu": 0,
+          "with_context": 1026,
+          "with_tension": 1026
+        },
+        "forward": {
+          "tension": 1026
+        },
+        "tier": {
+          "precedence": 1026
+        }
+      },
+      "HappyDB": {
+        "action": {
+          "conditional": 10,
+          "generic": 110
+        },
+        "counts": {
+          "candidates": 120,
+          "complete": 7,
+          "complete_no_bridges": 6,
+          "credited_events": 14,
+          "episodes": 120,
+          "every_nonmenu_fact_used": 3,
+          "missing_events": 0,
+          "observed_events": 192,
+          "scored": 120,
+          "source_nonmenu": 319,
+          "unexpected_events": 0,
+          "unused_nonmenu": 292,
+          "with_context": 111,
+          "with_tension": 1
+        },
+        "forward": {
+          "matches": 4,
+          "mismatches": 1,
+          "multiple": 5,
+          "silent": 109,
+          "tension": 1
+        },
+        "tier": {
+          "abductive": 110,
+          "deductive": 9,
+          "precedence": 1
+        }
+      },
+      "PersuasionForGood": {
+        "action": {
+          "conditional": 3,
+          "generic": 244
+        },
+        "counts": {
+          "candidates": 247,
+          "complete": 3,
+          "complete_no_bridges": 3,
+          "credited_events": 3,
+          "episodes": 247,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 247,
+          "scored": 247,
+          "source_nonmenu": 1268,
+          "unexpected_events": 0,
+          "unused_nonmenu": 1262,
+          "with_context": 247,
+          "with_tension": 0
+        },
+        "forward": {
+          "matches": 3,
+          "silent": 244
+        },
+        "tier": {
+          "abductive": 244,
+          "deductive": 3
+        }
+      },
+      "Reddit SHP": {
+        "action": {
+          "generic": 12,
+          "unscored": 23,
+          "unsupported": 1
+        },
+        "counts": {
+          "candidates": 36,
+          "complete": 0,
+          "complete_no_bridges": 0,
+          "credited_events": 0,
+          "episodes": 36,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 28,
+          "scored": 13,
+          "source_nonmenu": 97,
+          "unexpected_events": 0,
+          "unused_nonmenu": 97,
+          "with_context": 31,
+          "with_tension": 0
+        },
+        "forward": {
+          "matches": 1,
+          "silent": 12
+        },
+        "tier": {
+          "abductive": 12,
+          "unresolved": 1,
+          "unscored": 23
+        }
+      },
+      "Scruples": {
+        "action": {
+          "conditional": 6,
+          "generic": 39,
+          "supported": 2
+        },
+        "counts": {
+          "candidates": 47,
+          "complete": 2,
+          "complete_no_bridges": 2,
+          "credited_events": 8,
+          "episodes": 47,
+          "every_nonmenu_fact_used": 1,
+          "missing_events": 0,
+          "observed_events": 90,
+          "scored": 47,
+          "source_nonmenu": 230,
+          "unexpected_events": 0,
+          "unused_nonmenu": 210,
+          "with_context": 33,
+          "with_tension": 1
+        },
+        "forward": {
+          "matches": 6,
+          "mismatches": 4,
+          "multiple": 1,
+          "silent": 35,
+          "tension": 1
+        },
+        "tier": {
+          "abductive": 39,
+          "deductive": 7,
+          "precedence": 1
+        }
+      },
+      "Stack Exchange": {
+        "action": {
+          "generic": 12,
+          "supported": 1,
+          "unscored": 19,
+          "unsupported": 1
+        },
+        "counts": {
+          "candidates": 33,
+          "complete": 0,
+          "complete_no_bridges": 0,
+          "credited_events": 1,
+          "episodes": 33,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 29,
+          "scored": 14,
+          "source_nonmenu": 103,
+          "unexpected_events": 0,
+          "unused_nonmenu": 101,
+          "with_context": 30,
+          "with_tension": 0
+        },
+        "forward": {
+          "matches": 2,
+          "silent": 12
+        },
+        "tier": {
+          "abductive": 12,
+          "deductive": 1,
+          "unresolved": 1,
+          "unscored": 19
+        }
+      },
+      "Wikipedia AfD": {
+        "action": {
+          "generic": 20
+        },
+        "counts": {
+          "candidates": 20,
+          "complete": 0,
+          "complete_no_bridges": 0,
+          "credited_events": 0,
+          "episodes": 20,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 40,
+          "scored": 20,
+          "source_nonmenu": 64,
+          "unexpected_events": 0,
+          "unused_nonmenu": 64,
+          "with_context": 20,
+          "with_tension": 0
+        },
+        "forward": {
+          "silent": 20
+        },
+        "tier": {
+          "abductive": 20
+        }
+      },
+      "narratives": {
+        "action": {
+          "conditional": 19,
+          "generic": 454,
+          "supported": 4,
+          "unscored": 46,
+          "unsupported": 3
+        },
+        "counts": {
+          "candidates": 526,
+          "complete": 12,
+          "complete_no_bridges": 11,
+          "credited_events": 27,
+          "episodes": 526,
+          "every_nonmenu_fact_used": 4,
+          "missing_events": 0,
+          "observed_events": 660,
+          "scored": 480,
+          "source_nonmenu": 2178,
+          "unexpected_events": 0,
+          "unused_nonmenu": 2121,
+          "with_context": 488,
+          "with_tension": 2
+        },
+        "forward": {
+          "matches": 18,
+          "mismatches": 5,
+          "multiple": 6,
+          "silent": 449,
+          "tension": 2
+        },
+        "tier": {
+          "abductive": 454,
+          "deductive": 21,
+          "precedence": 2,
+          "unresolved": 3,
+          "unscored": 46
+        }
+      },
+      "trials": {
+        "action": {
+          "conditional": 1424,
+          "generic": 44,
+          "unsupported": 6
+        },
+        "counts": {
+          "candidates": 1517,
+          "complete": 1424,
+          "complete_no_bridges": 115,
+          "credited_events": 1424,
+          "episodes": 1474,
+          "every_nonmenu_fact_used": 1247,
+          "missing_events": 0,
+          "observed_events": 1474,
+          "scored": 1474,
+          "source_nonmenu": 3199,
+          "unexpected_events": 0,
+          "unused_nonmenu": 279,
+          "with_context": 1474,
+          "with_tension": 1309
+        },
+        "forward": {
+          "matches": 110,
+          "mismatches": 31,
+          "multiple": 11,
+          "silent": 13,
+          "tension": 1309
+        },
+        "tier": {
+          "abductive": 44,
+          "deductive": 115,
+          "precedence": 1309,
+          "unresolved": 6
+        }
+      }
+    },
+    "connected_knowledge": {
+      "kb/affect/instance_of/felt_good/positive_feeling": 1,
+      "kb/affect/instance_of/no_regrets/positive_feeling": 1,
+      "kb/calendar/instance_of/Easter/major_family_holiday": 1,
+      "kb/communication/promotes/direct_contact_channel/social_connection": 6,
+      "kb/culture/norm_of/major_family_holiday/gather_with_family_in_person": 1,
+      "kb/effort/imposes_cost/long_travel/travel_burden": 1,
+      "kb/exploration/promotes/novel_option/information_gain": 14,
+      "kb/finance/imposes_cost/high_expense/monetary_cost": 1,
+      "kb/health/promotes/healthy_habit/health_wellbeing": 1,
+      "kb/instrumental/promotes/task_execution/task_completion": 4,
+      "kb/prosocial/promotes/altruistic_support/help_others": 7,
+      "kb/psychology/imposes_cost/social_emotional_friction/emotional_cost": 2,
+      "kb/risk/imposes_cost/collateral_harm_risk/harm_risk": 349,
+      "kb/social/norm_of/social_obligation/honor_social_obligation": 1,
+      "kb/time/imposes_cost/time_opportunity_cost/time_cost": 1026,
+      "kb/utility/promotes/higher_reward/maximize_reward": 1211,
+      "kb/utility/promotes/higher_upside/seek_upside": 285
+    },
+    "connected_rules": {
+      "u_category_norm": 2,
+      "u_category_promotes": 1441,
+      "u_competing_forces": 1311,
+      "u_connect_action_precedence": 629,
+      "u_connect_avoid_precedence": 682,
+      "u_connect_initial_plan": 1,
+      "u_connect_outcome": 2,
+      "u_connect_reversal": 1,
+      "u_cost_deters": 1379,
+      "u_expectation_motivates": 2,
+      "u_goal_promotes": 1441,
+      "u_norm_expects": 2,
+      "u_property_cost": 1379,
+      "u_unmet_prereq": 1
+    },
+    "context": {
+      "assumption": 2229,
+      "setting": 3275
+    },
+    "controls": {
+      "candidate_replays": 2043,
+      "erased_including_rival": 3908,
+      "erased_replays": 3908,
+      "phase_order_noise": 2000,
+      "rival": 1954
+    },
+    "counts": {
+      "candidates": 2043,
+      "complete": 1436,
+      "complete_no_bridges": 126,
+      "credited_events": 1451,
+      "episodes": 2000,
+      "every_nonmenu_fact_used": 1251,
+      "missing_events": 0,
+      "observed_events": 2134,
+      "scored": 1954,
+      "source_nonmenu": 5377,
+      "unexpected_events": 0,
+      "unused_nonmenu": 2400,
+      "with_context": 1962,
+      "with_tension": 1311
+    },
+    "event": {
+      "actual_action/conditional": 1443,
+      "actual_action/generic": 498,
+      "actual_action/supported": 4,
+      "actual_action/unsupported": 9,
+      "changed_mind/conditional": 1,
+      "initial_plan/supported": 1,
+      "initial_plan/unsupported": 1,
+      "later_feeling/conditional": 1,
+      "later_feeling/supported": 1,
+      "later_outcome/unresolved": 175
+    },
+    "forward": {
+      "matches": 128,
+      "mismatches": 36,
+      "multiple": 17,
+      "silent": 462,
+      "tension": 1311
+    },
+    "graphs_sha256": "5f271a45184415f0f26580d4ff0241cf1c68d29fb67021b8d4cbe2982b15daf6",
+    "hypotheses": {
+      "has_goal": 498,
+      "instance_of": 498,
+      "outweighs": 1363,
+      "salience_shift": 1
+    },
+    "rules": {
+      "u_category_harms": 1,
+      "u_category_norm": 2,
+      "u_category_promotes": 1966,
+      "u_competing_forces": 1329,
+      "u_connect_action_precedence": 647,
+      "u_connect_avoid_precedence": 682,
+      "u_connect_initial_plan": 2,
+      "u_connect_outcome": 2,
+      "u_connect_reversal": 1,
+      "u_cost_deters": 1400,
+      "u_expectation_motivates": 2,
+      "u_goal_harms": 1,
+      "u_goal_promotes": 1945,
+      "u_norm_expects": 2,
+      "u_property_cost": 1400,
+      "u_unmet_prereq": 1
+    },
+    "tier": {
+      "abductive": 498,
+      "deductive": 136,
+      "precedence": 1311,
+      "unresolved": 9,
+      "unscored": 46
+    }
+  },
+  "stress": {
+    "action": {
+      "conditional": 4,
+      "generic": 31,
+      "supported": 3,
+      "unsupported": 3
+    },
+    "action_link": {
+      "rule/conditional": 3,
+      "rule/generic": 4,
+      "unopposed/conditional": 1,
+      "unopposed/generic": 27,
+      "unopposed/supported": 3,
+      "unopposed/unsupported": 3
+    },
+    "breakdown": {
+      "HappyDB": {
+        "action": {
+          "conditional": 2,
+          "generic": 13,
+          "supported": 1,
+          "unsupported": 2
+        },
+        "counts": {
+          "candidates": 18,
+          "complete": 2,
+          "complete_no_bridges": 2,
+          "credited_events": 4,
+          "episodes": 18,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 46,
+          "scored": 18,
+          "source_nonmenu": 89,
+          "unexpected_events": 0,
+          "unused_nonmenu": 79,
+          "with_context": 13,
+          "with_tension": 1
+        },
+        "forward": {
+          "matches": 4,
+          "mismatches": 4,
+          "silent": 9,
+          "tension": 1
+        },
+        "tier": {
+          "abductive": 13,
+          "deductive": 2,
+          "precedence": 1,
+          "unresolved": 2
+        }
+      },
+      "Scruples": {
+        "action": {
+          "conditional": 2,
+          "generic": 18,
+          "supported": 2,
+          "unsupported": 1
+        },
+        "counts": {
+          "candidates": 24,
+          "complete": 2,
+          "complete_no_bridges": 1,
+          "credited_events": 4,
+          "episodes": 23,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 40,
+          "scored": 23,
+          "source_nonmenu": 102,
+          "unexpected_events": 0,
+          "unused_nonmenu": 93,
+          "with_context": 13,
+          "with_tension": 2
+        },
+        "forward": {
+          "matches": 3,
+          "silent": 18,
+          "tension": 2
+        },
+        "tier": {
+          "abductive": 18,
+          "deductive": 2,
+          "precedence": 2,
+          "unresolved": 1
+        }
+      },
+      "narratives": {
+        "action": {
+          "conditional": 4,
+          "generic": 31,
+          "supported": 3,
+          "unsupported": 3
+        },
+        "counts": {
+          "candidates": 42,
+          "complete": 4,
+          "complete_no_bridges": 3,
+          "credited_events": 8,
+          "episodes": 41,
+          "every_nonmenu_fact_used": 0,
+          "missing_events": 0,
+          "observed_events": 86,
+          "scored": 41,
+          "source_nonmenu": 191,
+          "unexpected_events": 0,
+          "unused_nonmenu": 172,
+          "with_context": 26,
+          "with_tension": 3
+        },
+        "forward": {
+          "matches": 7,
+          "mismatches": 4,
+          "silent": 27,
+          "tension": 3
+        },
+        "tier": {
+          "abductive": 31,
+          "deductive": 4,
+          "precedence": 3,
+          "unresolved": 3
+        }
+      }
+    },
+    "connected_knowledge": {
+      "kb/affect/instance_of/felt_good/positive_feeling": 1,
+      "kb/effort/imposes_cost/long_travel/travel_burden": 1,
+      "kb/finance/imposes_cost/high_expense/monetary_cost": 1,
+      "kb/instrumental/promotes/task_execution/task_completion": 2,
+      "kb/social/norm_of/social_obligation/honor_social_obligation": 2,
+      "kb/time/imposes_cost/time_opportunity_cost/time_cost": 3
+    },
+    "connected_rules": {
+      "u_category_norm": 2,
+      "u_category_promotes": 2,
+      "u_competing_forces": 3,
+      "u_connect_action_precedence": 2,
+      "u_connect_avoid_precedence": 1,
+      "u_connect_outcome": 1,
+      "u_cost_deters": 5,
+      "u_expectation_motivates": 2,
+      "u_goal_promotes": 2,
+      "u_norm_expects": 2,
+      "u_property_cost": 5,
+      "u_unmet_prereq": 1
+    },
+    "context": {
+      "assumption": 101
+    },
+    "controls": {
+      "candidate_replays": 42,
+      "erased_including_rival": 82,
+      "erased_replays": 82,
+      "phase_order_noise": 41,
+      "premise_removals": 137,
+      "removal_replays": 141,
+      "removals_gaining_events": 0,
+      "removals_losing_events": 13,
+      "rival": 41
+    },
+    "counts": {
+      "candidates": 42,
+      "complete": 4,
+      "complete_no_bridges": 3,
+      "credited_events": 8,
+      "episodes": 41,
+      "every_nonmenu_fact_used": 0,
+      "missing_events": 0,
+      "observed_events": 86,
+      "scored": 41,
+      "source_nonmenu": 191,
+      "unexpected_events": 0,
+      "unused_nonmenu": 172,
+      "with_context": 26,
+      "with_tension": 3
+    },
+    "event": {
+      "actual_action/conditional": 4,
+      "actual_action/generic": 31,
+      "actual_action/supported": 3,
+      "actual_action/unsupported": 3,
+      "changed_mind/generic": 2,
+      "initial_plan/unresolved": 1,
+      "initial_plan/unsupported": 1,
+      "later_feeling/conditional": 1,
+      "later_feeling/generic": 7,
+      "later_feeling/unresolved": 2,
+      "later_outcome/unresolved": 31
+    },
+    "forward": {
+      "matches": 7,
+      "mismatches": 4,
+      "silent": 27,
+      "tension": 3
+    },
+    "graphs_sha256": "c0857bbdf97cf314a0754120bae5400db5293c585dd5bd6c4130dfc5e0a13288",
+    "hypotheses": {
+      "has_goal": 31,
+      "instance_of": 31,
+      "outweighs": 8,
+      "salience_shift": 2
+    },
+    "reuse": {
+      "knowledge": [
+        {
+          "atom": {
+            "args": [
+              "social_obligation",
+              "honor_social_obligation"
+            ],
+            "pred": "norm_of"
+          },
+          "losses": [
+            "Sai8xi5"
+          ],
+          "origin": "kb/social",
+          "sources": [
+            "Sai8xi5"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "task_execution",
+              "task_completion"
+            ],
+            "pred": "promotes"
+          },
+          "losses": [
+            "H32231",
+            "H72712"
+          ],
+          "origin": "kb/instrumental",
+          "sources": [
+            "H32231",
+            "H72712"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "long_travel",
+              "travel_burden"
+            ],
+            "pred": "imposes_cost"
+          },
+          "losses": [
+            "Sai8xi5"
+          ],
+          "origin": "kb/effort",
+          "sources": [
+            "Sai8xi5"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "high_expense",
+              "monetary_cost"
+            ],
+            "pred": "imposes_cost"
+          },
+          "losses": [
+            "Sas7o9a"
+          ],
+          "origin": "kb/finance",
+          "sources": [
+            "Sas7o9a"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "time_opportunity_cost",
+              "time_cost"
+            ],
+            "pred": "imposes_cost"
+          },
+          "losses": [
+            "H117468"
+          ],
+          "origin": "kb/time",
+          "sources": [
+            "H117468",
+            "H72712",
+            "Sai8xi5"
+          ]
+        },
+        {
+          "atom": {
+            "args": [
+              "felt_good",
+              "positive_feeling"
+            ],
+            "pred": "instance_of"
+          },
+          "losses": [
+            "H72712"
+          ],
+          "origin": "kb/affect",
+          "sources": [
+            "H72712"
+          ]
+        }
+      ],
+      "removal_replays": 10,
+      "reused_entries": 2,
+      "rules": {
+        "u_category_norm": [
+          "Sai8xi5"
+        ],
+        "u_category_promotes": [
+          "H32231",
+          "H72712"
+        ],
+        "u_competing_forces": [
+          "H72712",
+          "Sai8xi5"
+        ],
+        "u_connect_action_precedence": [
+          "H72712",
+          "Sai8xi5"
+        ],
+        "u_connect_avoid_precedence": [
+          "Sai8xi5"
+        ],
+        "u_connect_outcome": [
+          "H72712"
+        ],
+        "u_cost_deters": [
+          "H117468",
+          "H72712",
+          "Sai8xi5",
+          "Sas7o9a"
+        ],
+        "u_expectation_motivates": [
+          "Sai8xi5"
+        ],
+        "u_goal_promotes": [
+          "H32231",
+          "H72712"
+        ],
+        "u_norm_expects": [
+          "Sai8xi5"
+        ],
+        "u_property_cost": [
+          "H117468",
+          "H72712",
+          "Sai8xi5",
+          "Sas7o9a"
+        ],
+        "u_unmet_prereq": [
+          "Sb05ihg"
+        ]
+      },
+      "tested_removals": 10,
+      "used_entries": 6
+    },
+    "rules": {
+      "u_category_norm": 5,
+      "u_category_promotes": 35,
+      "u_competing_forces": 7,
+      "u_connect_action_precedence": 6,
+      "u_connect_avoid_precedence": 1,
+      "u_connect_initial_plan": 1,
+      "u_connect_outcome": 8,
+      "u_connect_reversal": 2,
+      "u_cost_deters": 10,
+      "u_expectation_motivates": 3,
+      "u_goal_promotes": 33,
+      "u_norm_expects": 3,
+      "u_property_cost": 10,
+      "u_unmet_prereq": 2
+    },
+    "stories": {
+      "complete": 0,
+      "connected": [],
+      "inventoried": 20,
+      "multiple_episodes": 15,
+      "with_action": 20
+    },
+    "tier": {
+      "abductive": 31,
+      "deductive": 4,
+      "precedence": 3,
+      "unresolved": 3
+    }
+  },
+  "translations": {
+    "llama3": {
+      "action": {
+        "blocked": 2,
+        "generic": 26,
+        "unscored": 7
+      },
+      "against_inventory": {
+        "counts": {
+          "access_disagreements": 5,
+          "both_actions_credited_and_same_record": 0,
+          "category_disagreements": 31,
+          "choice_disagreements": 11,
+          "cost_disagreements": 1,
+          "exact_shared_vocabulary": 0,
+          "goal_disagreements": 4,
+          "matching_record_including_unknown": 24,
+          "paired": 35,
+          "plan_or_revision_disagreements": 22,
+          "result_disagreements": 23,
+          "same_action_status": 19,
+          "same_derived_atoms": 0,
+          "same_recorded_action": 24,
+          "shared_atoms": 39,
+          "union_atoms": 172
+        },
+        "different": [
+          "H100011.1",
+          "H100696.1",
+          "H108246.1",
+          "H119599.1",
+          "H124014.1",
+          "H36719.2",
+          "H43326.2",
+          "H44836.1",
+          "H46100.1",
+          "H47199.1",
+          "H47297.1",
+          "H55153.1",
+          "H57769.2",
+          "H59033.1",
+          "H68322.1",
+          "H74875.2",
+          "H78071.1",
+          "H81569.1",
+          "H82493.1",
+          "H83774.1",
+          "S9vlv0a.1",
+          "Sa2ixoz.1",
+          "Sa3ov58.1",
+          "Sa52hld.1",
+          "Sa52hld.2",
+          "Saafm0t.1",
+          "Saafm0t.2",
+          "Sacff8s.1",
+          "Sacff8s.3",
+          "Sahj8na.4",
+          "Sall26k.3",
+          "Saoa16l.1",
+          "Sb4niej.1",
+          "Sb857s5.2",
+          "Sb9zglc.2"
+        ]
+      },
+      "candidate_replays": 35,
+      "episodes": {
+        "candidates": 35,
+        "complete": 0,
+        "complete_no_bridges": 0,
+        "credited_events": 0,
+        "episodes": 35,
+        "every_nonmenu_fact_used": 0,
+        "missing_events": 0,
+        "observed_events": 79,
+        "scored": 28,
+        "source_nonmenu": 126,
+        "unexpected_events": 0,
+        "unused_nonmenu": 126,
+        "with_context": 28,
+        "with_tension": 0
+      },
+      "failures": {
+        "H104308.1": "enum",
+        "H104308.2": "vocabulary",
+        "H107716.1": "enum",
+        "H108246.2": "vocabulary",
+        "H111194.1": "enum",
+        "H115686.1": "vocabulary",
+        "H30008.1": "vocabulary",
+        "H31623.1": "vocabulary",
+        "H35621.1": "vocabulary",
+        "H36719.1": "enum",
+        "H36719.3": "enum",
+        "H43326.1": "enum",
+        "H44129.1": "enum",
+        "H44129.2": "vocabulary",
+        "H47199.2": "vocabulary",
+        "H57769.1": "vocabulary",
+        "H66796.1": "enum",
+        "H69977.1": "enum",
+        "H71681.1": "enum",
+        "H72284.1": "vocabulary",
+        "H74875.1": "enum",
+        "H74920.1": "vocabulary",
+        "H75468.1": "enum",
+        "H76455.1": "enum",
+        "H76525.1": "invalid_revision",
+        "H76525.2": "vocabulary",
+        "H79309.1": "vocabulary",
+        "H88020.1": "enum",
+        "H88564.1": "vocabulary",
+        "H89290.1": "enum",
+        "H90562.1": "enum",
+        "H90562.2": "enum",
+        "H92916.1": "vocabulary",
+        "H98628.1": "enum",
+        "S9vlv0a.2": "vocabulary",
+        "Sa2ixoz.2": "vocabulary",
+        "Sa2ixoz.3": "vocabulary",
+        "Sacff8s.2": "vocabulary",
+        "Sagwodf.1": "vocabulary",
+        "Sagwodf.2": "enum",
+        "Sahj8na.1": "vocabulary",
+        "Sahj8na.2": "vocabulary",
+        "Sahj8na.3": "vocabulary",
+        "Sall26k.1": "vocabulary",
+        "Sall26k.2": "vocabulary",
+        "Samx6un.1": "vocabulary",
+        "Samx6un.2": "vocabulary",
+        "Sapo1k5.1": "vocabulary",
+        "Sarfkja.1": "vocabulary",
+        "Sarfkja.2": "vocabulary",
+        "Sat7ugx.1": "vocabulary",
+        "Say84ri.1": "enum",
+        "Say84ri.2": "vocabulary",
+        "Say84ri.3": "vocabulary",
+        "Saynz17.1": "vocabulary",
+        "Saynz17.2": "enum",
+        "Saynz17.3": "enum",
+        "Sb4niej.2": "vocabulary",
+        "Sb4niej.3": "vocabulary",
+        "Sb50dv3.1": "vocabulary",
+        "Sb857s5.1": "vocabulary",
+        "Sb857s5.3": "enum",
+        "Sb9zglc.1": "vocabulary"
+      },
+      "valid": 35
+    },
+    "models": {
+      "counts": {
+        "access_disagreements": 6,
+        "both_actions_credited_and_same_record": 0,
+        "category_disagreements": 26,
+        "choice_disagreements": 9,
+        "cost_disagreements": 11,
+        "exact_shared_vocabulary": 1,
+        "goal_disagreements": 5,
+        "matching_record_including_unknown": 22,
+        "paired": 31,
+        "plan_or_revision_disagreements": 19,
+        "result_disagreements": 17,
+        "same_action_status": 19,
+        "same_derived_atoms": 1,
+        "same_recorded_action": 21,
+        "shared_atoms": 37,
+        "union_atoms": 170
+      },
+      "different": [
+        "H100011.1",
+        "H100696.1",
+        "H108246.1",
+        "H119599.1",
+        "H124014.1",
+        "H36719.2",
+        "H43326.2",
+        "H44836.1",
+        "H46100.1",
+        "H47199.1",
+        "H47297.1",
+        "H55153.1",
+        "H57769.2",
+        "H68322.1",
+        "H74875.2",
+        "H78071.1",
+        "H81569.1",
+        "H82493.1",
+        "H83774.1",
+        "S9vlv0a.1",
+        "Sa3ov58.1",
+        "Sa52hld.1",
+        "Saafm0t.1",
+        "Saafm0t.2",
+        "Sacff8s.1",
+        "Sahj8na.4",
+        "Sall26k.3",
+        "Sb4niej.1",
+        "Sb857s5.2",
+        "Sb9zglc.2"
+      ]
+    },
+    "phi4": {
+      "action": {
+        "blocked": 3,
+        "conditional": 10,
+        "generic": 58,
+        "supported": 1,
+        "unscored": 12
+      },
+      "against_inventory": {
+        "counts": {
+          "access_disagreements": 15,
+          "both_actions_credited_and_same_record": 4,
+          "category_disagreements": 55,
+          "choice_disagreements": 22,
+          "cost_disagreements": 24,
+          "exact_shared_vocabulary": 2,
+          "goal_disagreements": 12,
+          "matching_record_including_unknown": 62,
+          "paired": 84,
+          "plan_or_revision_disagreements": 6,
+          "result_disagreements": 43,
+          "same_action_status": 59,
+          "same_derived_atoms": 6,
+          "same_recorded_action": 61,
+          "shared_atoms": 103,
+          "union_atoms": 339
+        },
+        "different": [
+          "H100011.1",
+          "H100696.1",
+          "H104308.1",
+          "H107716.1",
+          "H108246.1",
+          "H108246.2",
+          "H111194.1",
+          "H115686.1",
+          "H124014.1",
+          "H31623.1",
+          "H35621.1",
+          "H36719.1",
+          "H36719.2",
+          "H36719.3",
+          "H43326.1",
+          "H43326.2",
+          "H44836.1",
+          "H46100.1",
+          "H47199.1",
+          "H47199.2",
+          "H47297.1",
+          "H55153.1",
+          "H57769.1",
+          "H57769.2",
+          "H66796.1",
+          "H69977.1",
+          "H71681.1",
+          "H72284.1",
+          "H74875.1",
+          "H74875.2",
+          "H74920.1",
+          "H75468.1",
+          "H76525.1",
+          "H76525.2",
+          "H78071.1",
+          "H79309.1",
+          "H81569.1",
+          "H82493.1",
+          "H83774.1",
+          "H88020.1",
+          "H88564.1",
+          "H89290.1",
+          "H90562.1",
+          "H90562.2",
+          "H92916.1",
+          "H98628.1",
+          "S9vlv0a.1",
+          "S9vlv0a.2",
+          "Sa2ixoz.2",
+          "Sa2ixoz.3",
+          "Sa3ov58.1",
+          "Sa52hld.1",
+          "Sa52hld.2",
+          "Saafm0t.1",
+          "Saafm0t.2",
+          "Sacff8s.1",
+          "Sacff8s.2",
+          "Sagwodf.1",
+          "Sagwodf.2",
+          "Sahj8na.2",
+          "Sahj8na.3",
+          "Sahj8na.4",
+          "Sall26k.1",
+          "Sall26k.3",
+          "Samx6un.1",
+          "Samx6un.2",
+          "Sapo1k5.1",
+          "Sarfkja.1",
+          "Sarfkja.2",
+          "Sat7ugx.1",
+          "Say84ri.2",
+          "Say84ri.3",
+          "Saynz17.1",
+          "Saynz17.2",
+          "Saynz17.3",
+          "Sb4niej.1",
+          "Sb4niej.2",
+          "Sb4niej.3",
+          "Sb50dv3.1",
+          "Sb857s5.2",
+          "Sb9zglc.1",
+          "Sb9zglc.2"
+        ]
+      },
+      "candidate_replays": 84,
+      "episodes": {
+        "candidates": 84,
+        "complete": 6,
+        "complete_no_bridges": 5,
+        "credited_events": 15,
+        "episodes": 84,
+        "every_nonmenu_fact_used": 3,
+        "missing_events": 0,
+        "observed_events": 122,
+        "scored": 72,
+        "source_nonmenu": 257,
+        "unexpected_events": 0,
+        "unused_nonmenu": 221,
+        "with_context": 62,
+        "with_tension": 2
+      },
+      "failures": {
+        "H104308.2": "enum",
+        "H30008.1": "vocabulary",
+        "H44129.1": "vocabulary",
+        "H44129.2": "vocabulary",
+        "H59033.1": "vocabulary",
+        "H76455.1": "vocabulary",
+        "Sa2ixoz.1": "enum",
+        "Sacff8s.3": "vocabulary",
+        "Sahj8na.1": "enum",
+        "Sall26k.2": "enum",
+        "Saoa16l.1": "enum",
+        "Say84ri.1": "vocabulary",
+        "Sb857s5.1": "enum",
+        "Sb857s5.3": "enum"
+      },
+      "valid": 84
+    },
+    "reference_replays": 98
+  }
+}

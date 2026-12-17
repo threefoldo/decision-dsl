@@ -1,0 +1,407 @@
+case|problem|dataset|keys|default|state|observed|grade|chat|chatGrade|changedSettings
+PFG-497|pages/own/site/case-pfg-497.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|requirePersonalCheck
+PFG-2244|pages/own/site/case-pfg-2244.html#problem|PersuasionForGood|G,K|K|single|G|contrary|G|contrary|assumeAffordable
+PFG-15413|pages/own/site/case-pfg-15413.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-13782|pages/own/site/case-pfg-13782.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-2543|pages/own/site/case-pfg-2543.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-3854|pages/own/site/case-pfg-3854.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-1540|pages/own/site/case-pfg-1540.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-8676|pages/own/site/case-pfg-8676.html#problem|PersuasionForGood|G,K|G|single|K|contrary|K|contrary|-
+PFG-14917|pages/own/site/case-pfg-14917.html#problem|PersuasionForGood|G,K|G|single|K|contrary|K|contrary|-
+PFG-17785|pages/own/site/case-pfg-17785.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-17080|pages/own/site/case-pfg-17080.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-19922|pages/own/site/case-pfg-19922.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-20043|pages/own/site/case-pfg-20043.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-7949|pages/own/site/case-pfg-7949.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-2481|pages/own/site/case-pfg-2481.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-12379|pages/own/site/case-pfg-12379.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-14311|pages/own/site/case-pfg-14311.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-8220|pages/own/site/case-pfg-8220.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-7782|pages/own/site/case-pfg-7782.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-10950|pages/own/site/case-pfg-10950.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-7681|pages/own/site/case-pfg-7681.html#problem|PersuasionForGood|G,K|G|single|K|contrary|K|contrary|-
+PFG-18784|pages/own/site/case-pfg-18784.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-12996|pages/own/site/case-pfg-12996.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|K|open|-
+PFG-20711|pages/own/site/case-pfg-20711.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-9871|pages/own/site/case-pfg-9871.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-1959|pages/own/site/case-pfg-1959.html#problem|PersuasionForGood|G,K|K|single|K|single|-|-|-
+PFG-10225|pages/own/site/case-pfg-10225.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|K|open|-
+PFG-17466|pages/own/site/case-pfg-17466.html#problem|PersuasionForGood|G,K|K|single|G|contrary|G|contrary|assumeAffordable
+PFG-2813|pages/own/site/case-pfg-2813.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-10725|pages/own/site/case-pfg-10725.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-16166|pages/own/site/case-pfg-16166.html#problem|PersuasionForGood|G,K|K|single|K|single|-|-|-
+PFG-908|pages/own/site/case-pfg-908.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-6647|pages/own/site/case-pfg-6647.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-6109|pages/own/site/case-pfg-6109.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-14107|pages/own/site/case-pfg-14107.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-1154|pages/own/site/case-pfg-1154.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-15746|pages/own/site/case-pfg-15746.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-3936|pages/own/site/case-pfg-3936.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|K|open|-
+PFG-11238|pages/own/site/case-pfg-11238.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-5705|pages/own/site/case-pfg-5705.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-19716|pages/own/site/case-pfg-19716.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-8199|pages/own/site/case-pfg-8199.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-9124|pages/own/site/case-pfg-9124.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-11279|pages/own/site/case-pfg-11279.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-183|pages/own/site/case-pfg-183.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|requirePersonalCheck
+PFG-13884|pages/own/site/case-pfg-13884.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-12078|pages/own/site/case-pfg-12078.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|K|open|-
+PFG-5927|pages/own/site/case-pfg-5927.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-3529|pages/own/site/case-pfg-3529.html#problem|PersuasionForGood|G,K|K|single|K|single|K|single|-
+PFG-15932|pages/own/site/case-pfg-15932.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-4466|pages/own/site/case-pfg-4466.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-18662|pages/own/site/case-pfg-18662.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-14433|pages/own/site/case-pfg-14433.html#problem|PersuasionForGood|G,K|G,K|conflict|G|open|G|open|assumeAffordable
+PFG-12036|pages/own/site/case-pfg-12036.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-10991|pages/own/site/case-pfg-10991.html#problem|PersuasionForGood|G,K|G|single|K|contrary|K|contrary|-
+PFG-17953|pages/own/site/case-pfg-17953.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-14250|pages/own/site/case-pfg-14250.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-951|pages/own/site/case-pfg-951.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-20123|pages/own/site/case-pfg-20123.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-11525|pages/own/site/case-pfg-11525.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-19310|pages/own/site/case-pfg-19310.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-16830|pages/own/site/case-pfg-16830.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|useStricterSource,requirePersonalCheck
+PFG-14830|pages/own/site/case-pfg-14830.html#problem|PersuasionForGood|G,K|G,K|conflict|G|open|-|-|assumeAffordable
+PFG-12542|pages/own/site/case-pfg-12542.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-14789|pages/own/site/case-pfg-14789.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|requirePersonalCheck
+PFG-18955|pages/own/site/case-pfg-18955.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-7164|pages/own/site/case-pfg-7164.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-19099|pages/own/site/case-pfg-19099.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-3914|pages/own/site/case-pfg-3914.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-14596|pages/own/site/case-pfg-14596.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-6464|pages/own/site/case-pfg-6464.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-12420|pages/own/site/case-pfg-12420.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-10055|pages/own/site/case-pfg-10055.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-2833|pages/own/site/case-pfg-2833.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-15020|pages/own/site/case-pfg-15020.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|K|open|-
+PFG-6831|pages/own/site/case-pfg-6831.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-12126|pages/own/site/case-pfg-12126.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-11953|pages/own/site/case-pfg-11953.html#problem|PersuasionForGood|G,K|G|single|K|contrary|K|contrary|-
+PFG-7292|pages/own/site/case-pfg-7292.html#problem|PersuasionForGood|G,K|K|single|K|single|G|contrary|-
+PFG-15624|pages/own/site/case-pfg-15624.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-19119|pages/own/site/case-pfg-19119.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-14474|pages/own/site/case-pfg-14474.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-17738|pages/own/site/case-pfg-17738.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-14189|pages/own/site/case-pfg-14189.html#problem|PersuasionForGood|G,K|G|single|K|contrary|-|-|-
+PFG-8054|pages/own/site/case-pfg-8054.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|requirePersonalCheck
+PFG-2669|pages/own/site/case-pfg-2669.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-17302|pages/own/site/case-pfg-17302.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|preferMethod
+PFG-1480|pages/own/site/case-pfg-1480.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-8074|pages/own/site/case-pfg-8074.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|useStricterSource,requirePersonalCheck
+PFG-17403|pages/own/site/case-pfg-17403.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-6197|pages/own/site/case-pfg-6197.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-7209|pages/own/site/case-pfg-7209.html#problem|PersuasionForGood|G,K|K|single|K|single|-|-|-
+PFG-3386|pages/own/site/case-pfg-3386.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-12274|pages/own/site/case-pfg-12274.html#problem|PersuasionForGood|G,K|G|single|K|contrary|K|contrary|-
+PFG-18538|pages/own/site/case-pfg-18538.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-3241|pages/own/site/case-pfg-3241.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-2412|pages/own/site/case-pfg-2412.html#problem|PersuasionForGood|G,K|G|single|K|contrary|K|contrary|-
+PFG-17613|pages/own/site/case-pfg-17613.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|requirePersonalCheck
+PFG-19078|pages/own/site/case-pfg-19078.html#problem|PersuasionForGood|G,K|K|single|K|single|G|contrary|-
+PFG-3283|pages/own/site/case-pfg-3283.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-8302|pages/own/site/case-pfg-8302.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-3631|pages/own/site/case-pfg-3631.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-5077|pages/own/site/case-pfg-5077.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-17242|pages/own/site/case-pfg-17242.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-11728|pages/own/site/case-pfg-11728.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-7021|pages/own/site/case-pfg-7021.html#problem|PersuasionForGood|G,K|K|single|K|single|G|contrary|considerPlans
+PFG-18352|pages/own/site/case-pfg-18352.html#problem|PersuasionForGood|G,K|G|single|K|contrary|G|single|-
+PFG-12014|pages/own/site/case-pfg-12014.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-7843|pages/own/site/case-pfg-7843.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-13578|pages/own/site/case-pfg-13578.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-6281|pages/own/site/case-pfg-6281.html#problem|PersuasionForGood|G,K|G|single|K|contrary|-|-|-
+PFG-8655|pages/own/site/case-pfg-8655.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-1032|pages/own/site/case-pfg-1032.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-744|pages/own/site/case-pfg-744.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|useStricterSource
+PFG-19036|pages/own/site/case-pfg-19036.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-18744|pages/own/site/case-pfg-18744.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-1605|pages/own/site/case-pfg-1605.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-5137|pages/own/site/case-pfg-5137.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-6939|pages/own/site/case-pfg-6939.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-11688|pages/own/site/case-pfg-11688.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-13538|pages/own/site/case-pfg-13538.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|requirePersonalCheck
+PFG-5460|pages/own/site/case-pfg-5460.html#problem|PersuasionForGood|G,K|K|single|K|single|-|-|-
+PFG-7539|pages/own/site/case-pfg-7539.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-17342|pages/own/site/case-pfg-17342.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-8800|pages/own/site/case-pfg-8800.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-13618|pages/own/site/case-pfg-13618.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|requirePersonalCheck
+PFG-11566|pages/own/site/case-pfg-11566.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|preferMethod
+PFG-9387|pages/own/site/case-pfg-9387.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-7640|pages/own/site/case-pfg-7640.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-6007|pages/own/site/case-pfg-6007.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-1667|pages/own/site/case-pfg-1667.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-11485|pages/own/site/case-pfg-11485.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-4365|pages/own/site/case-pfg-4365.html#problem|PersuasionForGood|G,K|G,K|conflict|K|open|G|open|assumeAffordable
+PFG-2588|pages/own/site/case-pfg-2588.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-11831|pages/own/site/case-pfg-11831.html#problem|PersuasionForGood|G,K|G|single|K|contrary|G|single|-
+PFG-599|pages/own/site/case-pfg-599.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-5278|pages/own/site/case-pfg-5278.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-4874|pages/own/site/case-pfg-4874.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-11647|pages/own/site/case-pfg-11647.html#problem|PersuasionForGood|G,K|K|single|K|single|-|-|considerPlans,prioritizePlans
+PFG-18372|pages/own/site/case-pfg-18372.html#problem|PersuasionForGood|G,K|G|single|K|contrary|K|contrary|-
+PFG-2649|pages/own/site/case-pfg-2649.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-14270|pages/own/site/case-pfg-14270.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-16271|pages/own/site/case-pfg-16271.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-5865|pages/own/site/case-pfg-5865.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-10930|pages/own/site/case-pfg-10930.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-18311|pages/own/site/case-pfg-18311.html#problem|PersuasionForGood|G,K|K|single|K|single|K|single|considerPlans,prioritizePlans
+PFG-9002|pages/own/site/case-pfg-9002.html#problem|PersuasionForGood|G,K|G|single|K|contrary|G|single|-
+PFG-2392|pages/own/site/case-pfg-2392.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-12189|pages/own/site/case-pfg-12189.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-13985|pages/own/site/case-pfg-13985.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-19410|pages/own/site/case-pfg-19410.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-17676|pages/own/site/case-pfg-17676.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-5197|pages/own/site/case-pfg-5197.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-10369|pages/own/site/case-pfg-10369.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-11095|pages/own/site/case-pfg-11095.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-11075|pages/own/site/case-pfg-11075.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-1500|pages/own/site/case-pfg-1500.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-3771|pages/own/site/case-pfg-3771.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-2184|pages/own/site/case-pfg-2184.html#problem|PersuasionForGood|G,K|K|single|K|single|-|-|-
+PFG-1215|pages/own/site/case-pfg-1215.html#problem|PersuasionForGood|G,K|K|single|K|single|-|-|considerPlans,prioritizePlans
+PFG-11851|pages/own/site/case-pfg-11851.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-12315|pages/own/site/case-pfg-12315.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-143|pages/own/site/case-pfg-143.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-17038|pages/own/site/case-pfg-17038.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-2793|pages/own/site/case-pfg-2793.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-475|pages/own/site/case-pfg-475.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-9447|pages/own/site/case-pfg-9447.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|requirePersonalCheck
+PFG-16228|pages/own/site/case-pfg-16228.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-8364|pages/own/site/case-pfg-8364.html#problem|PersuasionForGood|G,K|G|single|K|contrary|-|-|-
+PFG-15952|pages/own/site/case-pfg-15952.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-14616|pages/own/site/case-pfg-14616.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|K|open|-
+PFG-163|pages/own/site/case-pfg-163.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-14702|pages/own/site/case-pfg-14702.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-11465|pages/own/site/case-pfg-11465.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-10433|pages/own/site/case-pfg-10433.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-16118|pages/own/site/case-pfg-16118.html#problem|PersuasionForGood|G,K|K|single|K|single|K|single|-
+PFG-15145|pages/own/site/case-pfg-15145.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|requirePersonalCheck
+PFG-8424|pages/own/site/case-pfg-8424.html#problem|PersuasionForGood|G,K|G|single|K|contrary|K|contrary|-
+PFG-15601|pages/own/site/case-pfg-15601.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-8736|pages/own/site/case-pfg-8736.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-14290|pages/own/site/case-pfg-14290.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-2501|pages/own/site/case-pfg-2501.html#problem|PersuasionForGood|G,K|K|single|K|single|G|contrary|assumeAffordable
+PFG-16850|pages/own/site/case-pfg-16850.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-18872|pages/own/site/case-pfg-18872.html#problem|PersuasionForGood|G,K|K|single|G|contrary|-|-|assumeAffordable
+PFG-6383|pages/own/site/case-pfg-6383.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-5420|pages/own/site/case-pfg-5420.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-6444|pages/own/site/case-pfg-6444.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-3731|pages/own/site/case-pfg-3731.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-5805|pages/own/site/case-pfg-5805.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-7271|pages/own/site/case-pfg-7271.html#problem|PersuasionForGood|G,K|G|single|K|contrary|-|-|-
+PFG-18724|pages/own/site/case-pfg-18724.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-2854|pages/own/site/case-pfg-2854.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-20812|pages/own/site/case-pfg-20812.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-14958|pages/own/site/case-pfg-14958.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-19267|pages/own/site/case-pfg-19267.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-4567|pages/own/site/case-pfg-4567.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-6979|pages/own/site/case-pfg-6979.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-7660|pages/own/site/case-pfg-7660.html#problem|PersuasionForGood|G,K|K|single|K|single|-|-|-
+PFG-2753|pages/own/site/case-pfg-2753.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-21|pages/own/site/case-pfg-21.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|useStricterSource
+PFG-11319|pages/own/site/case-pfg-11319.html#problem|PersuasionForGood|G,K|G|single|K|contrary|K|contrary|-
+PFG-4487|pages/own/site/case-pfg-4487.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-18103|pages/own/site/case-pfg-18103.html#problem|PersuasionForGood|G,K|G|single|K|contrary|K|contrary|-
+PFG-15645|pages/own/site/case-pfg-15645.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-6171|pages/own/site/case-pfg-6171.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-13842|pages/own/site/case-pfg-13842.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-18036|pages/own/site/case-pfg-18036.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-4041|pages/own/site/case-pfg-4041.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-12788|pages/own/site/case-pfg-12788.html#problem|PersuasionForGood|G,K|G,K|conflict|G|open|G|open|assumeAffordable
+PFG-4894|pages/own/site/case-pfg-4894.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-3201|pages/own/site/case-pfg-3201.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-2711|pages/own/site/case-pfg-2711.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-16546|pages/own/site/case-pfg-16546.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-9934|pages/own/site/case-pfg-9934.html#problem|PersuasionForGood|G,K|G,K|conflict|G|open|G|open|assumeAffordable
+PFG-2995|pages/own/site/case-pfg-2995.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|-|-|-
+PFG-18143|pages/own/site/case-pfg-18143.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-12057|pages/own/site/case-pfg-12057.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-3016|pages/own/site/case-pfg-3016.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-13477|pages/own/site/case-pfg-13477.html#problem|PersuasionForGood|G,K|G|single|K|contrary|-|-|-
+PFG-15665|pages/own/site/case-pfg-15665.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-4834|pages/own/site/case-pfg-4834.html#problem|PersuasionForGood|G,K|G,K|conflict|G|open|G|open|assumeAffordable
+PFG-992|pages/own/site/case-pfg-992.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-13721|pages/own/site/case-pfg-13721.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-868|pages/own/site/case-pfg-868.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-3303|pages/own/site/case-pfg-3303.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-3874|pages/own/site/case-pfg-3874.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-13122|pages/own/site/case-pfg-13122.html#problem|PersuasionForGood|G,K|G|single|G|single|-|-|-
+PFG-1834|pages/own/site/case-pfg-1834.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-16444|pages/own/site/case-pfg-16444.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-16668|pages/own/site/case-pfg-16668.html#problem|PersuasionForGood|G,K|G|single|K|contrary|G|single|-
+PFG-5624|pages/own/site/case-pfg-5624.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|-|-|-
+PFG-6323|pages/own/site/case-pfg-6323.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-2284|pages/own/site/case-pfg-2284.html#problem|PersuasionForGood|G,K|G|single|K|contrary|-|-|-
+PFG-4162|pages/own/site/case-pfg-4162.html#problem|PersuasionForGood|G,K|G|single|K|contrary|-|-|-
+PFG-9955|pages/own/site/case-pfg-9955.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+PFG-16810|pages/own/site/case-pfg-16810.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-11136|pages/own/site/case-pfg-11136.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-15226|pages/own/site/case-pfg-15226.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-16321|pages/own/site/case-pfg-16321.html#problem|PersuasionForGood|G,K|G,K|noReason|G|open|G|open|-
+PFG-8404|pages/own/site/case-pfg-8404.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-6527|pages/own/site/case-pfg-6527.html#problem|PersuasionForGood|G,K|G|single|K|contrary|-|-|-
+PFG-15830|pages/own/site/case-pfg-15830.html#problem|PersuasionForGood|G,K|K|single|K|single|K|single|considerPlans,prioritizePlans
+PFG-5665|pages/own/site/case-pfg-5665.html#problem|PersuasionForGood|G,K|G|single|G|single|G|single|-
+PFG-7082|pages/own/site/case-pfg-7082.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-9912|pages/own/site/case-pfg-9912.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|K|open|-
+PFG-8344|pages/own/site/case-pfg-8344.html#problem|PersuasionForGood|G,K|K|single|K|single|G|contrary|-
+PFG-5725|pages/own/site/case-pfg-5725.html#problem|PersuasionForGood|G,K|G,K|noReason|K|open|G|open|-
+H86452|pages/own/site/case-transfer-H86452.html#problem|HappyDB|A,B|A|single|A|single|-|-|-
+H43810|pages/own/site/case-transfer-H43810.html#problem|HappyDB|A,B|A,B|noReason|B|open|-|-|-
+H55685|pages/own/site/case-transfer-H55685.html#problem|HappyDB|A,B|A|single|A|single|-|-|-
+H81255|pages/own/site/case-transfer-H81255.html#problem|HappyDB|A,B|B|single|B|single|-|-|considerEvents
+H105366|pages/own/site/case-transfer-H105366.html#problem|HappyDB|A,B|A,B|noReason|B|open|-|-|-
+H28766|pages/own/site/case-transfer-H28766.html#problem|HappyDB|A,B|A|single|A|single|-|-|-
+H77872|pages/own/site/case-transfer-H77872.html#problem|HappyDB|A,B|B|single|B|single|-|-|-
+H48795|pages/own/site/case-transfer-H48795.html#problem|HappyDB|A,B|A|single|A|single|-|-|allowRelationships
+H120051|pages/own/site/case-transfer-H120051.html#problem|HappyDB|A,B|A,B|noReason|B|open|-|-|-
+H53609|pages/own/site/case-transfer-H53609.html#problem|HappyDB|A,B|A,B|noReason|A|open|-|-|-
+H60330|pages/own/site/case-transfer-H60330.html#problem|HappyDB|A,B|A|single|A|single|-|-|-
+H39502|pages/own/site/case-transfer-H39502.html#problem|HappyDB|A,B|B|single|B|single|-|-|allowRelationships
+H36587|pages/own/site/case-transfer-H36587.html#problem|HappyDB|A,B|B|single|B|single|-|-|-
+H116464|pages/own/site/case-transfer-H116464.html#problem|HappyDB|A,B|A,B|noReason|A|open|-|-|-
+H82998|pages/own/site/case-transfer-H82998.html#problem|HappyDB|A,B|A|single|A|single|-|-|-
+H124475|pages/own/site/case-transfer-H124475.html#problem|HappyDB|A,B|A,B|noReason|A|open|-|-|-
+H98566|pages/own/site/case-transfer-H98566.html#problem|HappyDB|A,B|A,B|noReason|A|open|-|-|-
+Sajxtba|pages/own/site/case-transfer-Sajxtba.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+S9yc2lm|pages/own/site/case-transfer-S9yc2lm.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+Sb6qtzb|pages/own/site/case-transfer-Sb6qtzb.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+Sacrq4l|pages/own/site/case-transfer-Sacrq4l.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Sb0piss|pages/own/site/case-transfer-Sb0piss.html#problem|Scruples|A,B|B|single|B|single|-|-|considerEvents
+S9y3cyy|pages/own/site/case-transfer-S9y3cyy.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+Sb7j03v|pages/own/site/case-transfer-Sb7j03v.html#problem|Scruples|A,B|B|single|B|single|-|-|considerAttributes
+Saj1la2|pages/own/site/case-transfer-Saj1la2.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Sb26p7t|pages/own/site/case-transfer-Sb26p7t.html#problem|Scruples|A,B|A|single|A|single|-|-|considerEvents
+Sb3spbj|pages/own/site/case-transfer-Sb3spbj.html#problem|Scruples|A,B|A|single|A|single|-|-|considerEvents
+Saiy2tk|pages/own/site/case-transfer-Saiy2tk.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Satp2to|pages/own/site/case-transfer-Satp2to.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Sb3pcb4|pages/own/site/case-transfer-Sb3pcb4.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+Say47wf|pages/own/site/case-transfer-Say47wf.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+Sb8x3fb|pages/own/site/case-transfer-Sb8x3fb.html#problem|Scruples|A,B|B|single|B|single|-|-|considerEvents
+Saugp22|pages/own/site/case-transfer-Saugp22.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Sarz8ak|pages/own/site/case-transfer-Sarz8ak.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+Saweiox|pages/own/site/case-transfer-Saweiox.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+S9v8uty|pages/own/site/case-transfer-S9v8uty.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+Samkcf2|pages/own/site/case-transfer-Samkcf2.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Sayovx0|pages/own/site/case-transfer-Sayovx0.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Sb7brd3|pages/own/site/case-transfer-Sb7brd3.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+Salw4s1|pages/own/site/case-transfer-Salw4s1.html#problem|Scruples|A,B|A|single|A|single|-|-|considerEvents
+Sapynai|pages/own/site/case-transfer-Sapynai.html#problem|Scruples|A,B|A|single|A|single|-|-|considerEvents
+S9ws2fa|pages/own/site/case-transfer-S9ws2fa.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Sapco5a|pages/own/site/case-transfer-Sapco5a.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Saesvfr|pages/own/site/case-transfer-Saesvfr.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+Sa1m73h|pages/own/site/case-transfer-Sa1m73h.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+Sb3yrs9|pages/own/site/case-transfer-Sb3yrs9.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+H68896|pages/own/site/case-transfer-H68896.html#problem|HappyDB|A,B|A,B|noReason|A|open|-|-|-
+H46524|pages/own/site/case-transfer-H46524.html#problem|HappyDB|A,B|B|single|B|single|-|-|-
+Sb4ut3x|pages/own/site/case-transfer-Sb4ut3x.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Sazeh7m|pages/own/site/case-transfer-Sazeh7m.html#problem|Scruples|A,B|B|single|B|single|-|-|considerAttributes
+Saf2jq7|pages/own/site/case-transfer-Saf2jq7.html#problem|Scruples|A,B|A|single|A|single|-|-|considerEvents
+Saj51lf|pages/own/site/case-transfer-Saj51lf.html#problem|Scruples|A,B|A,B|noReason|A|open|-|-|-
+Sa6dves|pages/own/site/case-transfer-Sa6dves.html#problem|Scruples|A,B|A|single|A|single|-|-|considerAttributes
+Sahqd6z|pages/own/site/case-transfer-Sahqd6z.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Sac5m0m|pages/own/site/case-transfer-Sac5m0m.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+Sacwgj0|pages/own/site/case-transfer-Sacwgj0.html#problem|Scruples|A,B|B|single|B|single|-|-|considerEvents
+Sahq2ns|pages/own/site/case-transfer-Sahq2ns.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Sb985mb|pages/own/site/case-priority-Sb985mb.html#problem|Scruples|A,B|B|single|B|single|-|-|considerEvents
+Sabmdwi|pages/own/site/case-priority-Sabmdwi.html#problem|Scruples|A,B|A|single|A|single|-|-|considerEvents
+Saw5k19|pages/own/site/case-priority-Saw5k19.html#problem|Scruples|A,B|A|single|A|single|-|-|considerEvents
+Sb5bnpn|pages/own/site/case-priority-Sb5bnpn.html#problem|Scruples|A,B|B|single|B|single|-|-|considerEvents
+Sa7kj8e|pages/own/site/case-priority-Sa7kj8e.html#problem|Scruples|A,B|A,B|conflict|B|open|-|-|-
+Sagdkvu|pages/own/site/case-priority-Sagdkvu.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+Sb2gpgu|pages/own/site/case-priority-Sb2gpgu.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Saqfvoc|pages/own/site/case-priority-Saqfvoc.html#problem|Scruples|A,B|B|single|B|single|-|-|-
+Sb95acf|pages/own/site/case-priority-Sb95acf.html#problem|Scruples|A,B|A|single|A|single|-|-|-
+H106151|pages/own/site/case-priority-H106151.html#problem|HappyDB|A,B|A,B|conflict|B|open|-|-|-
+E01|pages/own/site/case-narrative-E01.html#problem|Stack Exchange|A,B|A,B|noReason|-|unscored|-|-|-
+E02|pages/own/site/case-narrative-E02.html#problem|Stack Exchange|A,B|A|single|A|single|-|-|considerEvents
+E03|pages/own/site/case-narrative-E03.html#problem|Stack Exchange|A,B|B|single|B|single|-|-|-
+E05|pages/own/site/case-narrative-E05.html#problem|Stack Exchange|A,B|A|single|-|unscored|-|-|-
+E06|pages/own/site/case-narrative-E06.html#problem|Stack Exchange|A,B|A,B|noReason|B|open|-|-|-
+E08|pages/own/site/case-narrative-E08.html#problem|Stack Exchange|A,B|A|single|A|single|-|-|considerAttributes
+E09|pages/own/site/case-narrative-E09.html#problem|Stack Exchange|A,B|A|single|A|single|-|-|-
+E10|pages/own/site/case-narrative-E10.html#problem|Stack Exchange|A,B|B|single|-|unscored|-|-|-
+E11|pages/own/site/case-narrative-E11.html#problem|Stack Exchange|A,B|B|single|B|single|-|-|-
+E14|pages/own/site/case-narrative-E14.html#problem|Stack Exchange|A,B|A,B|noReason|-|unscored|-|-|-
+E15|pages/own/site/case-narrative-E15.html#problem|Stack Exchange|A,B|A,B|noReason|-|unscored|-|-|-
+E16|pages/own/site/case-narrative-E16.html#problem|Stack Exchange|A,B|A,B|conflict|B|open|-|-|allowRelationships
+E23|pages/own/site/case-narrative-E23.html#problem|Stack Exchange|A,B|A,B|noReason|-|unscored|-|-|-
+E24|pages/own/site/case-narrative-E24.html#problem|Stack Exchange|A,B|B|single|B|single|-|-|-
+R01|pages/own/site/case-narrative-R01.html#problem|Reddit SHP|A,B|B|single|-|unscored|-|-|-
+R03|pages/own/site/case-narrative-R03.html#problem|Reddit SHP|A,B|B|single|B|single|-|-|considerAttributes
+R04|pages/own/site/case-narrative-R04.html#problem|Reddit SHP|A,B|B|single|B|single|-|-|-
+R05|pages/own/site/case-narrative-R05.html#problem|Reddit SHP|A,B|B|single|B|single|-|-|considerAttributes
+R06|pages/own/site/case-narrative-R06.html#problem|Reddit SHP|A,B|B|single|B|single|-|-|-
+R08|pages/own/site/case-narrative-R08.html#problem|Reddit SHP|A,B|A|single|A|single|-|-|-
+R09|pages/own/site/case-narrative-R09.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R10|pages/own/site/case-narrative-R10.html#problem|Reddit SHP|A,B|A|single|A|single|-|-|-
+R11|pages/own/site/case-narrative-R11.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R13|pages/own/site/case-narrative-R13.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R15|pages/own/site/case-narrative-R15.html#problem|Reddit SHP|A,B|B|single|B|single|-|-|-
+R17|pages/own/site/case-narrative-R17.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R19|pages/own/site/case-narrative-R19.html#problem|Reddit SHP|A,B|A|single|-|unscored|-|-|-
+R20|pages/own/site/case-narrative-R20.html#problem|Reddit SHP|A,B|B|single|-|unscored|-|-|-
+A02|pages/own/site/case-narrative-A02.html#problem|Amazon|A,B|A|single|A|single|-|-|considerAttributes
+A03|pages/own/site/case-narrative-A03.html#problem|Amazon|A,B|B|single|B|single|-|-|considerAttributes
+A05|pages/own/site/case-narrative-A05.html#problem|Amazon|A,B|A,B|noReason|A|open|-|-|-
+A06|pages/own/site/case-narrative-A06.html#problem|Amazon|A,B|A|single|A|single|-|-|considerAttributes
+A07|pages/own/site/case-narrative-A07.html#problem|Amazon|A,B|A|single|A|single|-|-|-
+A08|pages/own/site/case-narrative-A08.html#problem|Amazon|A,B|B|single|B|single|-|-|-
+A10|pages/own/site/case-narrative-A10.html#problem|Amazon|A,B|B|single|B|single|-|-|considerAttributes
+A12|pages/own/site/case-narrative-A12.html#problem|Amazon|A,B|B|single|B|single|-|-|-
+A13|pages/own/site/case-narrative-A13.html#problem|Amazon|A,B|A|single|A|single|-|-|-
+A14|pages/own/site/case-narrative-A14.html#problem|Amazon|A,B|A|single|A|single|-|-|-
+A15|pages/own/site/case-narrative-A15.html#problem|Amazon|A,B|A,B|conflict|-|unscored|-|-|-
+A16|pages/own/site/case-narrative-A16.html#problem|Amazon|A,B|A|single|-|unscored|-|-|-
+A19|pages/own/site/case-narrative-A19.html#problem|Amazon|A,B|A,B|conflict|-|unscored|-|-|-
+A20|pages/own/site/case-narrative-A20.html#problem|Amazon|A,B|A,B|noReason|B|open|-|-|-
+A25|pages/own/site/case-narrative-A25.html#problem|Amazon|A,B|A,B|conflict|-|unscored|-|-|-
+E36|pages/own/site/case-review-E36.html#problem|Stack Exchange|A,B|A,B|noReason|-|unscored|-|-|-
+E38|pages/own/site/case-review-E38.html#problem|Stack Exchange|A,B|A,B|noReason|-|unscored|-|-|-
+E39|pages/own/site/case-review-E39.html#problem|Stack Exchange|A,B|B|single|B|single|-|-|-
+E40|pages/own/site/case-review-E40.html#problem|Stack Exchange|A,B|B|single|B|single|-|-|considerEvents
+E42|pages/own/site/case-review-E42.html#problem|Stack Exchange|A,B|A,B|noReason|-|unscored|-|-|-
+E44|pages/own/site/case-review-E44.html#problem|Stack Exchange|A,B|A,B|noReason|-|unscored|-|-|-
+E45|pages/own/site/case-review-E45.html#problem|Stack Exchange|A,B|A,B|noReason|-|unscored|-|-|-
+E47|pages/own/site/case-review-E47.html#problem|Stack Exchange|A,B|A|single|A|single|-|-|-
+E50|pages/own/site/case-review-E50.html#problem|Stack Exchange|A,B|B|single|-|unscored|-|-|-
+E60|pages/own/site/case-review-E60.html#problem|Stack Exchange|A,B|A|single|-|unscored|-|-|-
+E63|pages/own/site/case-review-E63.html#problem|Stack Exchange|A,B|A|single|A|single|-|-|considerEvents
+E64|pages/own/site/case-review-E64.html#problem|Stack Exchange|A,B|A,B|noReason|-|unscored|-|-|-
+E68|pages/own/site/case-review-E68.html#problem|Stack Exchange|A,B|A,B|noReason|-|unscored|-|-|-
+E71|pages/own/site/case-review-E71.html#problem|Stack Exchange|A,B|B|single|B|single|-|-|-
+E72|pages/own/site/case-review-E72.html#problem|Stack Exchange|A,B|A,B|noReason|-|unscored|-|-|-
+E75|pages/own/site/case-review-E75.html#problem|Stack Exchange|A,B|A,B|noReason|B|open|-|-|-
+E76|pages/own/site/case-review-E76.html#problem|Stack Exchange|A,B|A,B|noReason|-|unscored|-|-|-
+E78|pages/own/site/case-review-E78.html#problem|Stack Exchange|A,B|A,B|conflict|-|unscored|-|-|-
+E79|pages/own/site/case-review-E79.html#problem|Stack Exchange|A,B|A,B|conflict|-|unscored|-|-|-
+R31|pages/own/site/case-review-R31.html#problem|Reddit SHP|A,B|A|single|-|unscored|-|-|-
+R36|pages/own/site/case-review-R36.html#problem|Reddit SHP|A,B|B|single|-|unscored|-|-|-
+R39|pages/own/site/case-review-R39.html#problem|Reddit SHP|A,B|B|single|-|unscored|-|-|-
+R40|pages/own/site/case-review-R40.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R43|pages/own/site/case-review-R43.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R49|pages/own/site/case-review-R49.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R51|pages/own/site/case-review-R51.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R54|pages/own/site/case-review-R54.html#problem|Reddit SHP|A,B|A|single|A|single|-|-|considerEvents
+R55|pages/own/site/case-review-R55.html#problem|Reddit SHP|A,B|B|single|B|single|-|-|considerEvents
+R56|pages/own/site/case-review-R56.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R57|pages/own/site/case-review-R57.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R58|pages/own/site/case-review-R58.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R59|pages/own/site/case-review-R59.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R60|pages/own/site/case-review-R60.html#problem|Reddit SHP|A,B|A|single|-|unscored|-|-|-
+R61|pages/own/site/case-review-R61.html#problem|Reddit SHP|A,B|A,B|noReason|B|open|-|-|-
+R65|pages/own/site/case-review-R65.html#problem|Reddit SHP|A,B|A|single|-|unscored|-|-|-
+R66|pages/own/site/case-review-R66.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R67|pages/own/site/case-review-R67.html#problem|Reddit SHP|A,B|A|single|-|unscored|-|-|-
+R68|pages/own/site/case-review-R68.html#problem|Reddit SHP|A,B|A,B|noReason|-|unscored|-|-|-
+R72|pages/own/site/case-review-R72.html#problem|Reddit SHP|A,B|A|single|A|single|-|-|-
+R78|pages/own/site/case-review-R78.html#problem|Reddit SHP|A,B|B|single|B|single|-|-|-
+R79|pages/own/site/case-review-R79.html#problem|Reddit SHP|A,B|A|single|A|single|-|-|-
+A31|pages/own/site/case-review-A31.html#problem|Amazon|A,B|B|single|B|single|-|-|-
+A39|pages/own/site/case-review-A39.html#problem|Amazon|A,B|A|single|A|single|-|-|considerEvents
+A41|pages/own/site/case-review-A41.html#problem|Amazon|A,B|A|single|A|single|-|-|-
+A42|pages/own/site/case-review-A42.html#problem|Amazon|A,B|A|single|A|single|-|-|-
+A43|pages/own/site/case-review-A43.html#problem|Amazon|A,B|A,B|noReason|A|open|-|-|-
+A45|pages/own/site/case-review-A45.html#problem|Amazon|A,B|B|single|B|single|-|-|-
+A46|pages/own/site/case-review-A46.html#problem|Amazon|A,B|A,B|noReason|A|open|-|-|-
+A50|pages/own/site/case-review-A50.html#problem|Amazon|A,B|B|single|B|single|-|-|considerAttributes

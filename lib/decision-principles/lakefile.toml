@@ -4,4 +4,8 @@ defaultTargets = ["DecisionPrinciples"]
 
 [[lean_lib]]
 name = "DecisionPrinciples"
-roots = ["DecisionPrinciples", "DecisionPrinciples.Foundations", "DecisionPrinciples.V1"]
+roots = ["DecisionPrinciples", "DecisionPrinciples.Foundations", "DecisionPrinciples.V1", "DecisionPrinciples.V2"]
+
+[[lean_exe]]
+name = "narrative-graph-v2"
+root = "DecisionPrinciples.V2.Runner"

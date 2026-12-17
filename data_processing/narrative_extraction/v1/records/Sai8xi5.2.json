@@ -1,0 +1,17 @@
+{
+  "schema": "narrative-source/1",
+  "episode": "Sai8xi5.2",
+  "source": "Sai8xi5",
+  "sourceSha256": "7c32f817af6964fbfedb4bbfde820ad0ef3db39a0f8a8741faa05a999600d894",
+  "actor": "friend",
+  "reporter": "writer",
+  "window": "Finding another theater date",
+  "menu": [
+    {"key": "A", "meaning": "Abandon the trip", "origin": "proposed"},
+    {"key": "B", "meaning": "Suggest a Wednesday trip", "origin": "reported"}
+  ],
+  "claims": [
+    {"time": "before", "field": "circumstance", "subject": "friend", "values": ["no_weekend_tickets"], "span": [539, 559], "sha256": "3f820f2f69a7d10071731d2a2b0e48e81d41416c8eef8d22543b4083af09d925"},
+    {"time": "decision", "field": "choice", "subject": "friend", "values": ["B"], "span": [564, 602], "sha256": "49ed1f8e62148be285b03f3519b18602d602b1184f77f9f5f7191c3b2b764612"}
+  ]
+}

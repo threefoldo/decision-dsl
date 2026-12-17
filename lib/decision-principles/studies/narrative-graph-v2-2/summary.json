@@ -1,0 +1,666 @@
+{
+  "exampleAudit": {
+    "additionalAllEventsWithShift": [
+      "HappyDB-78836"
+    ],
+    "distinctActionsWithEvidence": 6,
+    "distinctAllEvents": 4,
+    "exactPolicyReplays": 6
+  },
+  "exampleInputs": "e874ebb988e11d3a6be3ff0de80c2490c2e544c440a2b9e9ab6961766217ed97",
+  "exampleReports": "d178e20afe2a5e4ceee5c213ad9e8068f9d936a4c07b80d65e712169ab294367",
+  "examples": {
+    "ballot": {
+      "assessments": [
+        "matchRecord"
+      ],
+      "solutions": 1
+    },
+    "dating": {
+      "assessments": [
+        "matchRecord",
+        "openResult"
+      ],
+      "solutions": 0
+    },
+    "easter": {
+      "assessments": [
+        "openResult"
+      ],
+      "solutions": 1
+    },
+    "friend": {
+      "assessments": [
+        "openResult"
+      ],
+      "solutions": 0
+    },
+    "house": {
+      "assessments": [
+        "matchRecord"
+      ],
+      "solutions": 1
+    },
+    "phone": {
+      "assessments": [
+        "openResult"
+      ],
+      "solutions": 0
+    },
+    "pickup": {
+      "assessments": [
+        "openResult"
+      ],
+      "solutions": 0
+    },
+    "ride": {
+      "assessments": [
+        "openResult"
+      ],
+      "solutions": 0
+    },
+    "ride-try": {
+      "assessments": [
+        "matchRecord"
+      ],
+      "solutions": 1
+    },
+    "routine": {
+      "assessments": [
+        "matchRecord",
+        "contrary"
+      ],
+      "solutions": 0
+    },
+    "theater": {
+      "assessments": [
+        "openResult",
+        "openResult"
+      ],
+      "solutions": 1
+    }
+  },
+  "fixed": {
+    "changesFromUnopposed": [
+      {
+        "id": "Sb6jzhv.3",
+        "new": {
+          "first": [],
+          "kept": [
+            "A"
+          ],
+          "state": "required"
+        },
+        "oldUnopposed": []
+      },
+      {
+        "id": "HappyDB-110046",
+        "new": {
+          "first": [],
+          "kept": [
+            "A"
+          ],
+          "state": "required"
+        },
+        "oldUnopposed": []
+      }
+    ],
+    "compared": 162,
+    "erasures": 320,
+    "fittedAudit": {
+      "additionalAllEventsWithShift": [
+        "HappyDB-78836"
+      ],
+      "distinctActionsWithEvidence": 24,
+      "distinctAllEvents": 14,
+      "exactPolicyReplays": 36
+    },
+    "forecasts": "81b79103b258d6afda43c0a44e8ba009d2dd7e6efb79faefe2ac474279bc2ca9",
+    "groups": {
+      "pilot": {
+        "all": 98,
+        "fitted": 12,
+        "fitted_orders": 12,
+        "fitted_with_priority": 0,
+        "rival_contrary": 12,
+        "rival_matchRecord": 1,
+        "rival_openResult": 83,
+        "scored": 96,
+        "state_noReason": 83,
+        "state_single": 13,
+        "strict_openResult": 96,
+        "strict_unscored": 2,
+        "unranked_contrary": 1,
+        "unranked_matchRecord": 12,
+        "unranked_openResult": 83,
+        "unranked_unscored": 2
+      },
+      "source-review": {
+        "all": 23,
+        "fitted": 12,
+        "fitted_orders": 12,
+        "fitted_with_priority": 2,
+        "rival_contrary": 10,
+        "rival_matchRecord": 1,
+        "rival_openResult": 12,
+        "scored": 23,
+        "state_conflict": 2,
+        "state_noReason": 9,
+        "state_required": 1,
+        "state_single": 10,
+        "state_tie": 1,
+        "strict_matchRecord": 1,
+        "strict_openResult": 22,
+        "unranked_contrary": 1,
+        "unranked_matchRecord": 10,
+        "unranked_openResult": 12
+      },
+      "stress": {
+        "all": 41,
+        "fitted": 11,
+        "fitted_orders": 12,
+        "fitted_with_priority": 3,
+        "rival_contrary": 8,
+        "rival_matchRecord": 4,
+        "rival_openResult": 29,
+        "scored": 41,
+        "state_conflict": 3,
+        "state_noReason": 26,
+        "state_required": 1,
+        "state_single": 11,
+        "strict_openResult": 41,
+        "unranked_contrary": 4,
+        "unranked_matchRecord": 8,
+        "unranked_openResult": 29
+      }
+    },
+    "inputs": "1a88232ab388242599b44b80ada53394fbebe15e6709a1b2321729d8bf83392c",
+    "searches": "64a416a3a717f52e715e2267ad1ffac475174b50d9201cb1c9f61d8d9cefb463",
+    "unchangedWithDefault": 162
+  },
+  "pairedChanges": {
+    "ballot": {
+      "addScheduleDefault": {
+        "first": [
+          [
+            "vote_by_mail"
+          ]
+        ],
+        "grades": [
+          "matchRecord"
+        ],
+        "orders": 1
+      },
+      "oldCoding": {
+        "first": [
+          [
+            "task_completion"
+          ]
+        ],
+        "grades": [
+          "matchRecord"
+        ],
+        "orders": 1
+      },
+      "reviewedSource": {
+        "first": [
+          []
+        ],
+        "grades": [
+          "openResult"
+        ],
+        "orders": 0
+      },
+      "withScenario": {
+        "first": [
+          [
+            "vote_by_mail"
+          ]
+        ],
+        "grades": [
+          "matchRecord"
+        ],
+        "orders": 1
+      }
+    },
+    "house": {
+      "addScheduleDefault": {
+        "first": [
+          [
+            "relocate"
+          ]
+        ],
+        "grades": [
+          "matchRecord"
+        ],
+        "orders": 1
+      },
+      "oldCoding": {
+        "first": [
+          [
+            "task_completion"
+          ]
+        ],
+        "grades": [
+          "matchRecord"
+        ],
+        "orders": 1
+      },
+      "reviewedSource": {
+        "first": [
+          []
+        ],
+        "grades": [
+          "openResult"
+        ],
+        "orders": 0
+      },
+      "withScenario": {
+        "first": [
+          [
+            "relocate"
+          ]
+        ],
+        "grades": [
+          "matchRecord"
+        ],
+        "orders": 1
+      }
+    },
+    "ride": {
+      "addScheduleDefault": {
+        "first": [
+          []
+        ],
+        "grades": [
+          "openResult"
+        ],
+        "orders": 0
+      },
+      "oldCoding": {
+        "first": [
+          [
+            "task_completion"
+          ]
+        ],
+        "grades": [
+          "matchRecord"
+        ],
+        "orders": 1
+      },
+      "reviewedSource": {
+        "first": [
+          []
+        ],
+        "grades": [
+          "openResult"
+        ],
+        "orders": 0
+      },
+      "withScenario": {
+        "first": [
+          []
+        ],
+        "grades": [
+          "openResult"
+        ],
+        "orders": 0
+      }
+    },
+    "theater": {
+      "addScheduleDefault": {
+        "first": [
+          [
+            "travel_burden",
+            "return_favor"
+          ],
+          [
+            "return_favor",
+            "time_cost",
+            "travel_burden"
+          ]
+        ],
+        "grades": [
+          "openResult",
+          "openResult"
+        ],
+        "orders": 1
+      },
+      "oldCoding": {
+        "first": [
+          [
+            "travel_burden",
+            "honor_social_obligation"
+          ],
+          [
+            "honor_social_obligation",
+            "time_cost",
+            "travel_burden"
+          ]
+        ],
+        "grades": [
+          "openResult",
+          "openResult"
+        ],
+        "orders": 1
+      },
+      "reviewedSource": {
+        "first": [
+          [
+            "travel_burden"
+          ],
+          [
+            "travel_burden"
+          ]
+        ],
+        "grades": [
+          "contrary",
+          "matchRecord"
+        ],
+        "orders": 0
+      },
+      "withScenario": {
+        "first": [
+          [
+            "travel_burden",
+            "return_favor"
+          ],
+          [
+            "return_favor",
+            "travel_burden"
+          ]
+        ],
+        "grades": [
+          "openResult",
+          "openResult"
+        ],
+        "orders": 0
+      }
+    }
+  },
+  "probes": {
+    "controls": {
+      "house": {
+        "first": [
+          "relocate"
+        ],
+        "kept": [
+          "A"
+        ],
+        "state": "single"
+      },
+      "noChance": {
+        "first": [],
+        "kept": [
+          "A",
+          "B"
+        ],
+        "state": "noReason"
+      },
+      "noSetting": {
+        "first": [],
+        "kept": [
+          "A",
+          "B"
+        ],
+        "state": "noReason"
+      },
+      "tryForRide": {
+        "first": [
+          "travel_by_car"
+        ],
+        "kept": [
+          "B"
+        ],
+        "state": "single"
+      },
+      "unknownAlternative": {
+        "first": [],
+        "kept": [
+          "A",
+          "B"
+        ],
+        "state": "noReason"
+      },
+      "unknownRival": {
+        "first": [],
+        "kept": [
+          "A",
+          "B"
+        ],
+        "state": "noReason"
+      },
+      "wednesday": {
+        "first": [
+          "time_cost"
+        ],
+        "kept": [
+          "B"
+        ],
+        "state": "single"
+      },
+      "weekend": {
+        "first": [
+          "return_favor"
+        ],
+        "kept": [
+          "B"
+        ],
+        "state": "single"
+      },
+      "withoutDefault": {
+        "first": [
+          "return_favor"
+        ],
+        "kept": [
+          "A"
+        ],
+        "state": "single"
+      },
+      "withoutEarlyWork": {
+        "first": [
+          "return_favor"
+        ],
+        "kept": [
+          "A"
+        ],
+        "state": "single"
+      },
+      "withoutFavor": {
+        "first": [
+          "travel_burden"
+        ],
+        "kept": [
+          "A"
+        ],
+        "state": "single"
+      },
+      "withoutLateFinish": {
+        "first": [
+          "return_favor"
+        ],
+        "kept": [
+          "A"
+        ],
+        "state": "single"
+      },
+      "withoutLongTravel": {
+        "first": [
+          "return_favor"
+        ],
+        "kept": [
+          "A"
+        ],
+        "state": "single"
+      },
+      "withoutRequirement": {
+        "first": [],
+        "kept": [
+          "A",
+          "B"
+        ],
+        "state": "noReason"
+      }
+    },
+    "directLabelControlsUnchanged": 2,
+    "localWednesday": 2,
+    "order": {
+      "actor": "writer_and_mother",
+      "order": [
+        [
+          "return_favor",
+          "travel_burden"
+        ],
+        [
+          "time_cost",
+          "return_favor"
+        ]
+      ],
+      "scope": "theater"
+    },
+    "search": {
+      "cyclic": 1,
+      "exampleCycle": [
+        [
+          "return_favor",
+          "travel_burden"
+        ],
+        [
+          "travel_burden",
+          "return_favor"
+        ]
+      ],
+      "orders": [
+        [
+          [
+            "return_favor",
+            "travel_burden"
+          ],
+          [
+            "time_cost",
+            "return_favor"
+          ]
+        ]
+      ],
+      "tried": 3
+    }
+  },
+  "repeated": {
+    "failures": {
+      "noReason-openResult": 19,
+      "single-contrary": 1
+    },
+    "firstToNext": [
+      {
+        "episode": "H104308.2",
+        "grade": "matchRecord",
+        "order": [],
+        "result": {
+          "first": [
+            "task_completion"
+          ],
+          "kept": [
+            "A"
+          ],
+          "state": "single"
+        }
+      },
+      {
+        "episode": "Sb4niej.3",
+        "grade": "openResult",
+        "order": [],
+        "result": {
+          "first": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "state": "noReason"
+        }
+      },
+      {
+        "episode": "Sai8xi5.3",
+        "grade": "openResult",
+        "order": [
+          [
+            "honor_social_obligation",
+            "travel_burden"
+          ]
+        ],
+        "result": {
+          "first": [
+            "honor_social_obligation",
+            "time_cost"
+          ],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "state": "conflict"
+        }
+      },
+      {
+        "episode": "H117468.2",
+        "grade": "contrary",
+        "order": [],
+        "result": {
+          "first": [
+            "time_cost"
+          ],
+          "kept": [
+            "A"
+          ],
+          "state": "single"
+        }
+      },
+      {
+        "episode": "H72712.2",
+        "grade": "openResult",
+        "order": [
+          [
+            "task_completion",
+            "time_cost"
+          ]
+        ],
+        "result": {
+          "first": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "state": "noReason"
+        }
+      },
+      {
+        "episode": "H104242.2",
+        "grade": "openResult",
+        "order": [],
+        "result": {
+          "first": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "state": "noReason"
+        }
+      }
+    ],
+    "firstUnfitted": 16,
+    "groups": 22,
+    "inputHash": "4fa31cf3b4b5aac401a0c186433ab19e8892d38b4e0a00c79bcabfaaf6b6524f",
+    "jointHash": "5335f43f0161e47f6e49cc1c857c0fe97a77bba2c58755c22f76027303878ceb",
+    "jointMatches": [
+      [
+        "H104308.1",
+        "H104308.2"
+      ],
+      [
+        "Sai8xi5.1",
+        "Sai8xi5.3"
+      ]
+    ],
+    "windows": 45
+  },
+  "scenarios": "23a07d0bdc10bac0daee75fc9c79806215493bfd2eeb109b5684a5e5bdcdd8f4",
+  "sourceReview": "3bdcb7620944e20b1a3cbbbe14c8f1cb3eb99d5ec03ec316636cda2b59369dd0"
+}

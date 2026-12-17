@@ -1,4 +1,34 @@
 # All locations are relative to lib/decision-principles unless noted.
+narrativegraph:
+  group: How we explain a choice
+  name: Can one account explain the whole story?
+  tag: NarrativeGraph v2.1 · 92 new source groups
+  finding: Sixteen of 137 actions had a reason grounded in earlier evidence. Five of 81 accounts with decisions had a link for every reported event. Each of the five still had unused details.
+  question: Given the reported action, which assumptions let the same rules connect the plan, decision, revision and later experience?
+  input: The primary sample includes 72 HappyDB and Scruples records. Nine were outside the modeled scope and two reported plans without actions. A separate stress sample added 20 records. The 139 episodes include 137 actions. Both samples use the same 18 Lean rules and 22 knowledge entries.
+  steps:
+    - Prepare and review source observations separately. Check the actor, window, alternatives and reported events. Return extraction errors to source review.
+    - Build NarrativeGraph from the fixed observations. Keep analyst comparisons separate.
+    - Run the earlier facts without the choice. Inspect the reasons for each option. Repeat after changing the answer and removing later events.
+    - Add the choice and other reported events to the story. Lean tests possible priorities and changes of attention. Keep opposing reasons and open events visible.
+    - Replay each candidate and compare its derivation and coverage. Test which connections disappear when a premise or a knowledge entry is removed.
+    - Audit the trace against every recorded event. Report translation discrepancies separately. A matching decision cannot validate a source reading.
+  example: A son wanted a parent to be safe, announced a plan to buy tires and made the purchase. Classifying new tires as a safety measure is an assumption. With that assumption, the safety goal connects both the plan and the purchase. Removing the stated goal leaves both events open.
+  code: [DecisionPrinciples/V2/Coverage.lean, classifyEvent]
+  read: Lean requires an earlier source premise for evidence credit. It separates a direct rule link from an unopposed reason and identifies cases requiring assumptions. The replay theorem checks that every returned candidate can reproduce its own derivation through the public evaluator.
+  file: studies/narrative-graph-v2-1/Check.lean
+  more: [DecisionPrinciples/V2/Rules.lean, DecisionPrinciples/V2/Input.lean, DecisionPrinciples/V2/NarrativeGraph.lean, studies/narrative-graph-v2-1/knowledge.psv, studies/narrative-graph-v2-1/PLAN.md]
+  result: Three action links needed no extra assumption and thirteen were conditional. Generic conjectures accounted for another 115 actions and earned no evidence credit. The remaining six had no substantive earlier premise. In the corrected 2,000-row comparison, 23 of 480 narrative actions had support and 1,424 of 1,474 structured trial actions had conditional support.
+  limit: The samples were selected for development. Episode coverage cannot establish a causal connection between decisions. The checklist translators agreed on the same known choice in 43 of 56 jointly usable readings and on all comparable facts in none.
+  record: studies/narrative-graph-v2-1/README.md
+  run: |
+    lake build narrative-graph-v2
+    lake env lean studies/narrative-graph-v2/Verify.lean
+    python3 studies/narrative-graph-v2-1/test_scale.py
+    python3 studies/narrative-graph-v2-1/replay.py
+    python3 studies/narrative-graph-v2-1/show.py H100011.1
+  needs: Python 3.10 or later and the pinned Lean toolchain. The saved readings replay offline. Checking original source spans also requires the local corpus.
+
 gaps:
   group: How we explain a choice
   name: Where does the explanation break?

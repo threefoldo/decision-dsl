@@ -18,3 +18,5 @@ Use the field names from `python3 pages/case_runs.py 78836 --factors` at the pro
 - Copy verifiable source locators into `evidenceRef`, `signalRef` and `pressureRef`. Keep a supplied test assumption distinct from source evidence. Use an empty string for an unused reference.
 
 The caller supplies the observation separately to `python3 pages/case_runs.py --observed KEY` with the JSON object on standard input.
+
+For a narrative, use [narrative-extract](../narrative-extract/SKILL.md) to prepare a source record. NarrativeGraph accepts reviewed records in a separate build step. Reuse coded inputs whenever available.

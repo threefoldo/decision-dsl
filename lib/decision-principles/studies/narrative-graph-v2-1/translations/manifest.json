@@ -1,0 +1,16 @@
+{
+  "models": {
+    "phi4": "ac896e5b8b34a1f4efa7b14d7520725140d5512484457fab45d2a4ea14c69dba",
+    "llama3": "365c0bd3c000a25d28ddbf732fe1c6add414de7275464c4e4d1c3b5fcb5d8ad1"
+  },
+  "settings": {
+    "temperature": 0,
+    "seed": 17,
+    "num_ctx": 4096,
+    "num_predict": 260
+  },
+  "prompt": "95b5470f525adf38c2738198d6807b8fe953607b0ac0b1fb6cb90a31a1b8eaf9",
+  "ollama": "0.3.6",
+  "schema": "story-graph-translate/2.2",
+  "inventory": "cd5edd4da0bab5b1a8db0a48fcd3d7fbd51783af0a1f736c897fe9e81e99b6bb"
+}

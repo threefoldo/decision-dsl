@@ -1,0 +1,21 @@
+{
+  "schema": "narrative-source/1",
+  "episode": "Sai8xi5.1",
+  "source": "Sai8xi5",
+  "sourceSha256": "7c32f817af6964fbfedb4bbfde820ad0ef3db39a0f8a8741faa05a999600d894",
+  "actor": "writer_and_mother",
+  "reporter": "writer",
+  "window": "Weekend theater invitation",
+  "menu": [
+    {"key": "A", "meaning": "Decline the weekend invitation", "origin": "proposed"},
+    {"key": "B", "meaning": "Agree to go on the weekend", "origin": "reported"}
+  ],
+  "claims": [
+    {"time": "before", "field": "circumstance", "subject": "writer_and_mother", "values": ["earlier_help"], "span": [208, 303], "sha256": "ab19b8886578b55155b7952fbe021a3ce958d52a9c9a43b3c9a254194ec8684b"},
+    {"time": "before", "field": "goal", "subject": "writer_and_mother", "values": ["return_favor"], "span": [305, 353], "sha256": "00e50a450bb88a8faefdf5cf0e13c56283abe1a488e72728880ffccc6bb9bf79"},
+    {"time": "before", "field": "circumstance", "subject": "writer_and_mother", "values": ["birthday"], "span": [357, 373], "sha256": "7957aad16a163d871c57cad5752cdd743615fa16467b8f68c339b8052db013a6"},
+    {"time": "before", "field": "option_feature", "subject": "B", "values": ["long_travel"], "span": [415, 456], "sha256": "a854ea434696a0bf563c89d8cb4d527882531e75c124c8c6a3710b50744bf644"},
+    {"time": "decision", "field": "choice", "subject": "writer_and_mother", "values": ["B"], "span": [461, 491], "sha256": "30f91eeea504cc3672a1fcfd5a82ac5a403f073600c528f3fd979a7477bdd784"},
+    {"time": "after", "field": "outcome", "subject": "writer_and_mother", "values": ["tickets_unavailable"], "span": [539, 559], "sha256": "3f820f2f69a7d10071731d2a2b0e48e81d41416c8eef8d22543b4083af09d925"}
+  ]
+}

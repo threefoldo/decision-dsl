@@ -1,0 +1,99 @@
+episode|source|context
+H111194.1|s:frequent_outings s:grandparent_wants_proximity|-
+H76525.1|s:work_commitment|-
+H76525.2|s:prior_cancellation s:replacement_expected A:task_execution|-
+H89290.1|s:usual_enjoyment s:playoff_game|-
+H74875.1|-|-
+H74875.2|s:house_purchased s:inspection_worry|-
+H104308.1|s:child_expected s:search_difficult g:task_completion B:task_execution|-
+H104308.2|s:vehicle_needed_before_birth s:search_difficult g:task_completion A:task_execution|-
+H83774.1|s:recipient_car_failed B:altruistic_support|-
+H90562.1|s:pet_loss s:pregnancy_news s:missing_pet|-
+H90562.2|s:previous_wait s:desired_companionship|-
+H44129.1|s:school_change_expected|-
+H44129.2|s:children_returned s:departure_expected|-
+H36719.1|s:religious_connection_timing_uncertain|-
+H36719.2|s:no_margin_space|-
+H36719.3|s:annotated_book s:replacement_acquired s:display_for_visitors|-
+H68322.1|s:former_close_friend s:lost_contact A:direct_contact_channel|-
+H82493.1|s:wedding s:recipient_could_not_afford_dress g:task_completion A:task_execution A:altruistic_support|-
+H100696.1|s:sale_required_to_relocate g:task_completion A:task_execution|-
+H59033.1|s:role_announced s:excited s:fourth_audition B:direct_contact_channel|-
+H100011.1|s:tire_store_job g:safety A:altruistic_support|A:safe_action
+H88020.1|s:hunting_success A:direct_contact_channel|-
+H78071.1|s:enjoys_meals s:prefers_fathers_cooking A:direct_contact_channel|-
+H47199.1|s:homework A:direct_contact_channel|-
+H47199.2|s:child_requested_help B:altruistic_support|-
+H43326.1|s:recipient_low_mood_knowledge_unknown|-
+H43326.2|s:gift_mailed s:friends_talking B:direct_contact_channel|-
+H119599.1|s:above_expectations s:quick_corrections A:direct_contact_channel|-
+H92916.1|s:imminent_departure A:direct_contact_channel|-
+H31623.1|s:health_improving B:direct_contact_channel|-
+H108246.1|s:ordering_meal|-
+H108246.2|s:waiting_customer s:awkward_encounter t:fries_attributed_to_wait|-
+H44836.1|s:prior_discussion s:focus_on_absent_people|-
+H98628.1|s:learning_plant_care s:no_previous_blooms|-
+H66796.1|s:family_dog|A:unsafe_action
+H71681.1|s:outstanding_bill s:risk_of_shutoff B:task_execution|-
+H55153.1|s:protective_packing|-
+H74920.1|s:previous_like_only|-
+H88564.1|s:needed_repair A:task_execution B:task_execution|-
+H35621.1|s:older_car|-
+H72284.1|s:medicine_needed_for_sleep s:appointment_delay s:low_supply s:emergency_risk g:health_wellbeing|-
+H115686.1|s:mail_vote g:task_completion A:task_execution|-
+H75468.1|s:streaming_purpose|-
+H107716.1|s:viewing_purpose s:favorite_actor|-
+H76455.1|s:cleaning_purpose g:task_completion B:task_execution|-
+H79309.1|s:cousins_second_wedding|-
+H124014.1|s:lunch_break s:nearby_concert|-
+H57769.1|s:parent_with_child|-
+H57769.2|s:received_item B:direct_contact_channel|-
+H47297.1|s:free_ice_cream|-
+H69977.1|s:audition_purpose g:task_completion|B:task_execution
+H81569.1|s:with_spouse A:physical_exertion|-
+H30008.1|-|-
+H46100.1|-|-
+Sb857s5.1|s:partners_drinking A:direct_contact_channel|-
+Sb857s5.2|s:weight_change_requested s:earlier_drinking_requests B:direct_contact_channel|-
+Sb857s5.3|s:years_of_requests A:direct_contact_channel B:direct_contact_channel t:conditional_offer|-
+Samx6un.1|s:missing_remote B:direct_contact_channel|-
+Samx6un.2|s:daily_requests s:fed_up B:direct_contact_channel|A:social_emotional_friction
+Sb9zglc.1|s:late_party A:direct_contact_channel|-
+Sb9zglc.2|s:pickup_at_two s:early_departure A:altruistic_support t:transport_suggestion|A:time_opportunity_cost
+Sb50dv3.1|s:upcoming_wedding s:guest_limit|-
+Sa3ov58.1|s:third_date s:likes_personality s:no_attraction B:direct_contact_channel t:readiness_statement|-
+Sb4niej.1|s:loose_stones g:safety A:safe_action A:direct_contact_channel|-
+Sb4niej.2|s:reported_prohibition B:direct_contact_channel|-
+Sb4niej.3|s:apology_requested s:disputed_prohibition t:denied_saying_it|-
+Say84ri.1|s:online_textbook t:conditional_refund_offer|-
+Say84ri.2|s:conditional_refund_offer s:reported_edition_error s:two_month_interval A:direct_contact_channel|-
+Say84ri.3|s:conditional_refund_offer s:edition_unverified s:two_month_interval|-
+Sahj8na.1|s:dispute s:loud_music B:direct_contact_channel|-
+Sahj8na.2|s:dispute_ended A:direct_contact_channel|-
+Sahj8na.3|s:dispute_resumed B:direct_contact_channel|-
+Sahj8na.4|s:intervention_challenged A:direct_contact_channel|B:direct_contact_channel
+Sall26k.1|s:party_joke A:direct_contact_channel|-
+Sall26k.2|s:opinion_requested A:direct_contact_channel B:direct_contact_channel t:discomfort|-
+Sall26k.3|s:partner_discomfort B:direct_contact_channel|-
+Sa52hld.1|s:money_sought A:direct_contact_channel t:refusal_permitted|-
+Sa52hld.2|s:forty_requested s:permitted_to_decline A:altruistic_support t:discomfort t:no_future_requests|-
+Sapo1k5.1|s:relaxation_purpose s:recreation_purpose A:direct_contact_channel|-
+S9vlv0a.1|s:friends_birthday|-
+S9vlv0a.2|s:birthday_party|-
+Saafm0t.1|s:marriage A:direct_contact_channel|-
+Saafm0t.2|s:earlier_relationship s:regain_trust s:permission B:feasible|-
+Saynz17.1|s:arrived_first B:altruistic_support|-
+Saynz17.2|s:other_student_arrived_first s:insisted_on_help B:altruistic_support|-
+Saynz17.3|s:door_held_by_student A:direct_contact_channel|-
+Sa2ixoz.1|s:daily_delivery s:dislikes_wine A:direct_contact_channel|-
+Sa2ixoz.2|s:request_for_alternative s:delivery_policy A:direct_contact_channel|-
+Sa2ixoz.3|s:dislikes_wine s:no_substitution s:continued_deliveries|-
+Sacff8s.1|s:repeated_conduct B:direct_contact_channel|-
+Sacff8s.2|s:repeated_objections|-
+Sacff8s.3|s:conduct_continued s:reached_limit|A:social_emotional_friction
+Sat7ugx.1|s:year_of_work s:unexpected_bonus t:felt_deserving|-
+Saoa16l.1|s:concert_wish s:recipient_cannot_afford s:opposes_spending B:altruistic_support|B:social_emotional_friction
+Sarfkja.1|s:editing_interest s:earned_money|-
+Sarfkja.2|s:paid_software A:direct_contact_channel|-
+Sagwodf.1|s:popular_activity s:shared_account|-
+Sagwodf.2|s:shared_account s:disliked_stories s:images_on_phone|-

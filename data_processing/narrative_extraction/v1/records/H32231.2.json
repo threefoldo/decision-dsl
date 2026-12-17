@@ -1,0 +1,19 @@
+{
+  "schema": "narrative-source/1",
+  "episode": "H32231.2",
+  "source": "H32231",
+  "sourceSha256": "040ba0b820269fd5d3cc86a15d042e426857fad78ab2f9171b622055d5b56a39",
+  "actor": "friend",
+  "reporter": "writer",
+  "window": "Giving a ride",
+  "menu": [
+    {"key": "A", "meaning": "Pick up the writer", "origin": "reported"},
+    {"key": "B", "meaning": "Continue without stopping", "origin": "proposed"}
+  ],
+  "claims": [
+    {"time": "before", "field": "circumstance", "subject": "friend", "values": ["traveler_seeking_ride"], "span": [71, 103], "sha256": "5ee8849c7278dba718eab1b583b9ec70694043e35666a18a94525795359a0847"},
+    {"time": "decision", "field": "choice", "subject": "friend", "values": ["A"], "span": [104, 141], "sha256": "a842728e20f37235edd28b80a47613147f5f39348f486562f615eb7658a1b18c"},
+    {"time": "after", "field": "outcome", "subject": "friend", "values": ["on_time"], "span": [145, 170], "sha256": "513f7265d149262873c96e36974356eb604d86c3c33e0b4b67888a7d939fcc6b"},
+    {"time": "after", "field": "feeling", "subject": "friend", "values": ["felt_good"], "span": [172, 185], "sha256": "b6ccb9f7c4ea02bfd3102925b0b41eccaa3b016260392136dd34dc2a5e6bb205"}
+  ]
+}

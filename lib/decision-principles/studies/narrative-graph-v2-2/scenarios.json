@@ -1,0 +1,54 @@
+{
+  "H100696.1": {
+    "recordSha256": "835a83a4e523cf5030d01c61a1d2700f2fb0d31dae32eb9fe310d806ca8589b2",
+    "premises": [
+      ["assumption", "comparison/before-sale", "unmet", "writer", "house_sold"],
+      ["assumption", "comparison/completed-sale", "establishes", "A", "house_sold"],
+      ["assumption", "comparison/retain-property", "leaves_unmet", "B", "house_sold"]
+    ],
+    "variants": {}
+  },
+  "H115686.1": {
+    "recordSha256": "5eb2b08f24b29d29b42047a2619c60466fb5ce0213f0feb90c3747975700708b",
+    "premises": [
+      ["assumption", "comparison/registration-required-in-this-process", "goal_requires", "writer", "vote_by_mail", "registered"],
+      ["assumption", "comparison/no-prior-registration", "unmet", "writer", "registered"],
+      ["assumption", "comparison/registration-completed", "establishes", "A", "registered"],
+      ["assumption", "comparison/remain-unregistered", "leaves_unmet", "B", "registered"]
+    ],
+    "variants": {}
+  },
+  "H32231.1": {
+    "recordSha256": "27f9fc3346b216e3078f6470aaacafd5c55993c3f24697597db2216d8b648026",
+    "premises": [
+      ["assumption", "comparison/trip-requires-transport", "goal_requires", "writer", "travel_by_car", "ride_available"],
+      ["assumption", "comparison/no-car-nearby", "unmet", "writer", "ride_available"],
+      ["assumption", "comparison/abandon-search", "leaves_unmet", "A", "ride_available"]
+    ],
+    "variants": {
+      "ride-try": [
+        ["assumption", "comparison/search-offers-a-chance", "may_establish", "B", "ride_available"],
+        ["setting", "proposal/try-when-only-prospect", "pursue_chance", "writer", "travel_by_car"]
+      ]
+    }
+  },
+  "Sai8xi5.3": {
+    "recordSha256": "0825a0ffd02123cd6fb367ffeef9eb77f4d118b9f70d62cbe5eee73a2218dc4e",
+    "premises": [
+      ["assumption", "comparison/finish-known-before", "has_property", "A", "late_finish"],
+      ["assumption", "comparison/outstanding-favor", "unmet", "writer_and_mother", "return_favor"],
+      ["assumption", "comparison/attendance-counts", "establishes", "A", "return_favor"],
+      ["assumption", "comparison/declining-this-invitation", "leaves_unmet", "B", "return_favor"]
+    ],
+    "variants": {}
+  },
+  "Sai8xi5.1": {
+    "recordSha256": "3736bbdf658062c190d0c2bc5d067c315821ec9fb34463c1d3fac34b552d1a6a",
+    "premises": [
+      ["assumption", "comparison/outstanding-favor", "unmet", "writer_and_mother", "return_favor"],
+      ["assumption", "comparison/attendance-counts", "establishes", "B", "return_favor"],
+      ["assumption", "comparison/declining-this-invitation", "leaves_unmet", "A", "return_favor"]
+    ],
+    "variants": {}
+  }
+}

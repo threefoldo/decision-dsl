@@ -1,0 +1,24 @@
+episode|story|scale|actor|options|first|second|proposed|events|source|context|reference
+HappyDB-78836|HappyDB-78836|R100-78836|writer|AB|Drive home for Easter|Stay away|-|P:B R:B:A D:A F:no_regrets|o:Easter f:A:gather_with_family_in_person A:long_travel|-|pages/problems.psv#78836
+HappyDB-75932|HappyDB-75932|R100-75932|writer|AB|Order water|Order soda|-|D:A F:felt_good|s:usual_soda s:meal_with_friend g:health_wellbeing|A:healthy_habit B:unhealthy_choice|pages/problems.psv#75932
+HappyDB-114065|HappyDB-114065|INT-114065|writer|AB|Work at home for delivery|Go to the office|B|D:A|s:delivery_due s:prior_home_work_preference s:avoided_commute g:task_completion A:task_execution|B:task_execution|interaction/new.psv#114065
+HappyDB-110046|HappyDB-110046|-|writer|AB|Video chat|Meet in person|-|D:A F:felt_good|s:missed_partner s:two_hours_away B:blocked A:direct_contact_channel B:direct_contact_channel|-|interaction/new.psv#110046
+PFG-15830|PFG-15830|PFG-15830|recipient|GK|Donate now|Retain payment|K|D:K|s:past_giving_to_trusted_groups s:unfamiliar_organization s:wants_to_learn_more G:altruistic_support t:requires_research t:no_time_for_research t:later_gift_possible|-|pages/pfg_turns.psv#15830/15845-15851
+Scruples-Sad7s15|Scruples-Sad7s15|-|writer|AB|Rest at home|Go to the party|-|P:A D:A|s:stressful_trip s:rest_needed s:invitation|-|follow-through/initial.psv#Sad7s15
+Scruples-Sad7s15.2|Scruples-Sad7s15|-|writer|AB|Accept the renewed offer|Rest at home|-|D:B|s:rest_needed s:renewed_invitation s:hosts_effort|-|follow-through/outcomes.psv#Sad7s15
+HappyDB-78466|HappyDB-78466|R100-78466|writer|AB|Call in sick|Work while ill|-|D:A|s:illness s:working_would_take_effort|-|pages/problems.psv#78466
+HappyDB-80675|HappyDB-80675|R100-80675|writer|AB|Walk to class|Take the Metro|-|D:A O:clearer_thinking|s:two_miles s:class_after_work A:physical_exertion B:feasible|-|pages/problems.psv#80675
+PFG-971|PFG-971|-|recipient|GK|Donate|Keep the payment|K|D:K|s:limited_funds s:prior_bills s:future_giving_possible G:altruistic_support t:birthday_expenses|-|persuasion-971/Donation971.lean#971-980
+Scruples-Satp2to|Scruples-Satp2to|Satp2to|writer|AB|Date immediately|Wait for finalization|-|D:B|r:A:divorce_finalized u:divorce_finalized|-|standards-transfer/cases.psv#Satp2to
+Scruples-Satp2to.2|Scruples-Satp2to|-|writer|AB|Begin dating|Continue to wait|B|D:A|s:paperwork_received r:A:divorce_finalized|-|standards-transfer/cases.psv#Satp2to/after
+Scruples-Sb6qtzb|Scruples-Sb6qtzb|Sb6qtzb|writer|AB|Object to the costume|Accept the costume|-|D:A O:relationship_ended|s:earlier_agreement s:family_dinner B:social_emotional_friction|o:agreement i:agreement:social_obligation f:A:honor_social_obligation|standards-transfer/cases.psv#Sb6qtzb
+Scruples-Sb3spbj|Scruples-Sb3spbj|Sb3spbj|writer|AB|Decline to attend|Attend with sibling|-|D:A O:sibling_upset O:substitute_suggested|s:strained_relations s:requested_support g:help_others B:altruistic_support B:collateral_harm_risk|-|standards-transfer/cases.psv#Sb3spbj
+Scruples-Saiy2tk|Scruples-Saiy2tk|Saiy2tk|writer|AB|Keep initiating contact|Stop initiating contact|-|D:B|s:rare_replies s:unequal_effort A:social_emotional_friction A:direct_contact_channel|-|standards-transfer/cases.psv#Saiy2tk
+SE-E06|SE-E06|E06|driver|AB|Move left for a pass on the right|Slow and pull right for a pass on the left|-|D:B O:cyclist_passed O:complaint|s:narrow_descent s:visibility_improved s:collision_concern A:collateral_harm_risk|-|narrative-pilot/cases.psv#E06
+SE-E08|SE-E08|E08|team|AB|Skim review and return to work|Use the time for reflection|-|D:A O:improvements_lapsed|s:delivery_pressure s:scheduled_review s:desire_to_resume_work A:feasible B:feasible|B:time_opportunity_cost|narrative-pilot/cases.psv#E08
+SHP-R06|SHP-R06|R06|owner|AB|Return to earlier dealer|Arrange a visit at the closer dealer|-|D:B O:inspection O:reimbursement_correspondence|s:warning s:noise s:nearer_dealer s:earlier_service|-|narrative-pilot/cases.psv#R06
+SHP-R10|SHP-R10|R10|worker|AB|Decline standby and keep plans|Be on call|-|P:A D:A|s:earlier_file_sent s:day_off s:unpaid s:plans_away_from_home B:altruistic_support t:no_calls_away|B:time_opportunity_cost|narrative-pilot/cases.psv#R10
+SHP-R10.2|SHP-R10|-|worker|AB|Send tutorial|Do not respond again|B|D:A|s:further_messages s:prior_decline A:altruistic_support|-|narrative-pilot/cases.psv#R10/after
+AMZ-A02|AMZ-A02|A02|reviewer|AB|Attempt repair|Buy replacement|-|D:A O:partial_improvement|s:fault s:warranty_expired s:expense_objection A:task_execution|B:high_expense|narrative-pilot/cases.psv#A02
+AMZ-A08|AMZ-A08|A08|listener|AB|Keep premium|Cancel premium|-|D:B O:reconsideration O:collection_hard_to_find|s:trial s:little_improvement A:high_expense|-|narrative-pilot/cases.psv#A08
+SHP-R03|SHP-R03|R03|pedestrian|AB|Accept a hug|Decline a hug|-|D:B O:other_person_left|s:traffic_incident s:hug_offered s:witnesses_called_for_help|-|narrative-pilot/cases.psv#R03

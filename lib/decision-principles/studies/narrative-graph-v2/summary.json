@@ -1,0 +1,925 @@
+{
+  "version": "DecisionDSL v2 (DecisionPrinciples.V2.StoryGraph)",
+  "universal_rule_count": 18,
+  "world_kb_fact_count": 18,
+  "total_cases": 20,
+  "total_lean_evaluations": 120,
+  "compression": {
+    "cases_per_universal_rule": 1.11,
+    "cases_per_kb_fact": 1.11,
+    "kb_facts_used": 18,
+    "kb_facts_reused_2plus_cases": 11,
+    "mean_cases_per_used_kb_fact": 2.11,
+    "single_use_kb_facts": [
+      "harms(unsafe_action, safety)",
+      "imposes_cost(collateral_harm_risk, harm_risk)",
+      "instance_of(Easter, major_family_holiday)",
+      "instance_of(no_regrets, positive_feeling)",
+      "norm_of(major_family_holiday, gather_with_family_in_person)",
+      "promotes(direct_contact_channel, social_connection)",
+      "promotes(safe_action, safety)"
+    ],
+    "mean_max_derivation_depth": 3.05,
+    "kb_reuse_detail": {
+      "harms(unhealthy_choice, health_wellbeing)": [
+        "HappyDB-75932",
+        "HappyDB-78466"
+      ],
+      "harms(unsafe_action, safety)": [
+        "SE-E06"
+      ],
+      "imposes_cost(collateral_harm_risk, harm_risk)": [
+        "Scruples-Sb3spbj"
+      ],
+      "imposes_cost(high_expense, monetary_cost)": [
+        "PFG-971",
+        "AMZ-A02",
+        "AMZ-A08"
+      ],
+      "imposes_cost(long_travel, travel_burden)": [
+        "HappyDB-78836",
+        "HappyDB-114065",
+        "SHP-R06"
+      ],
+      "imposes_cost(physical_exertion, physical_cost)": [
+        "Scruples-Sad7s15",
+        "HappyDB-78466",
+        "HappyDB-80675"
+      ],
+      "imposes_cost(social_emotional_friction, emotional_cost)": [
+        "HappyDB-75932",
+        "Scruples-Sb6qtzb",
+        "Scruples-Saiy2tk"
+      ],
+      "imposes_cost(time_opportunity_cost, time_cost)": [
+        "SE-E08",
+        "SHP-R10"
+      ],
+      "instance_of(Easter, major_family_holiday)": [
+        "HappyDB-78836"
+      ],
+      "instance_of(felt_good, positive_feeling)": [
+        "HappyDB-75932",
+        "HappyDB-110046",
+        "HappyDB-80675"
+      ],
+      "instance_of(no_regrets, positive_feeling)": [
+        "HappyDB-78836"
+      ],
+      "norm_of(major_family_holiday, gather_with_family_in_person)": [
+        "HappyDB-78836"
+      ],
+      "norm_of(social_obligation, honor_social_obligation)": [
+        "Scruples-Sad7s15",
+        "Scruples-Sb6qtzb"
+      ],
+      "promotes(altruistic_support, help_others)": [
+        "PFG-15830",
+        "PFG-971",
+        "Scruples-Sb3spbj"
+      ],
+      "promotes(direct_contact_channel, social_connection)": [
+        "HappyDB-110046"
+      ],
+      "promotes(healthy_habit, health_wellbeing)": [
+        "HappyDB-75932",
+        "HappyDB-78466",
+        "HappyDB-80675"
+      ],
+      "promotes(safe_action, safety)": [
+        "SE-E06"
+      ],
+      "promotes(task_execution, task_completion)": [
+        "HappyDB-114065",
+        "SE-E08",
+        "SHP-R06",
+        "AMZ-A02"
+      ]
+    }
+  },
+  "control_failures": {
+    "silent_hypothesis": 0,
+    "post_outcome_isolation": 0,
+    "decision_blindness": 0,
+    "adversarial_kb_non_interference": 0,
+    "story_dot_order_invariance": 0
+  },
+  "by_batch": {
+    "batch1": {
+      "cases": 8,
+      "zero_hyp_closed": 3,
+      "tension": 5,
+      "null_open": 0,
+      "bridged_closed": 8
+    },
+    "batch2": {
+      "cases": 12,
+      "zero_hyp_closed": 8,
+      "tension": 4,
+      "null_open": 1,
+      "bridged_closed": 11
+    }
+  },
+  "by_dataset": {
+    "HappyDB": {
+      "cases": 6,
+      "zero_hyp_closed": 3,
+      "tension": 3,
+      "null_open": 0,
+      "bridged_closed": 6
+    },
+    "PersuasionForGood": {
+      "cases": 2,
+      "zero_hyp_closed": 0,
+      "tension": 2,
+      "null_open": 0,
+      "bridged_closed": 2
+    },
+    "Scruples": {
+      "cases": 5,
+      "zero_hyp_closed": 3,
+      "tension": 2,
+      "null_open": 0,
+      "bridged_closed": 5
+    },
+    "Stack Exchange": {
+      "cases": 2,
+      "zero_hyp_closed": 1,
+      "tension": 1,
+      "null_open": 0,
+      "bridged_closed": 2
+    },
+    "Reddit SHP": {
+      "cases": 3,
+      "zero_hyp_closed": 2,
+      "tension": 0,
+      "null_open": 1,
+      "bridged_closed": 2
+    },
+    "Amazon": {
+      "cases": 2,
+      "zero_hyp_closed": 2,
+      "tension": 1,
+      "null_open": 0,
+      "bridged_closed": 2
+    }
+  },
+  "rule_reuse_bridged": {
+    "u_category_norm": [
+      "HappyDB-78836",
+      "Scruples-Sad7s15",
+      "Scruples-Sb6qtzb"
+    ],
+    "u_category_promotes": [
+      "HappyDB-75932",
+      "HappyDB-114065",
+      "HappyDB-110046",
+      "PFG-15830",
+      "HappyDB-78466",
+      "HappyDB-80675",
+      "PFG-971",
+      "Scruples-Sb3spbj",
+      "SE-E06",
+      "SE-E08",
+      "SHP-R06",
+      "AMZ-A02"
+    ],
+    "u_category_harms": [
+      "HappyDB-75932",
+      "HappyDB-78466",
+      "SE-E06"
+    ],
+    "u_property_cost": [
+      "HappyDB-78836",
+      "HappyDB-75932",
+      "HappyDB-114065",
+      "Scruples-Sad7s15",
+      "HappyDB-78466",
+      "HappyDB-80675",
+      "PFG-971",
+      "Scruples-Sb6qtzb",
+      "Scruples-Sb3spbj",
+      "Scruples-Saiy2tk",
+      "SE-E08",
+      "SHP-R06",
+      "SHP-R10",
+      "AMZ-A02",
+      "AMZ-A08"
+    ],
+    "u_norm_expects": [
+      "HappyDB-78836",
+      "Scruples-Sad7s15",
+      "Scruples-Sb6qtzb"
+    ],
+    "u_expectation_motivates": [
+      "HappyDB-78836",
+      "Scruples-Sad7s15",
+      "Scruples-Sb6qtzb"
+    ],
+    "u_goal_promotes": [
+      "HappyDB-75932",
+      "HappyDB-114065",
+      "HappyDB-110046",
+      "PFG-15830",
+      "HappyDB-78466",
+      "HappyDB-80675",
+      "PFG-971",
+      "Scruples-Sb3spbj",
+      "SE-E06",
+      "SE-E08",
+      "SHP-R06",
+      "AMZ-A02"
+    ],
+    "u_goal_harms": [
+      "HappyDB-75932",
+      "HappyDB-78466",
+      "SE-E06"
+    ],
+    "u_cost_deters": [
+      "HappyDB-78836",
+      "HappyDB-75932",
+      "HappyDB-114065",
+      "Scruples-Sad7s15",
+      "HappyDB-78466",
+      "HappyDB-80675",
+      "PFG-971",
+      "Scruples-Sb6qtzb",
+      "Scruples-Sb3spbj",
+      "Scruples-Saiy2tk",
+      "SE-E08",
+      "SHP-R06",
+      "SHP-R10",
+      "AMZ-A02",
+      "AMZ-A08"
+    ],
+    "u_unmet_prereq": [
+      "PFG-15830",
+      "Scruples-Satp2to"
+    ],
+    "u_competing_forces": [
+      "HappyDB-78836",
+      "HappyDB-75932",
+      "PFG-15830",
+      "Scruples-Sad7s15",
+      "HappyDB-80675",
+      "PFG-971",
+      "Scruples-Sb3spbj",
+      "SE-E08",
+      "AMZ-A02"
+    ],
+    "u_blocked_substitute": [
+      "HappyDB-110046"
+    ],
+    "u_connect_initial_plan": [
+      "HappyDB-78836",
+      "HappyDB-75932",
+      "Scruples-Sad7s15"
+    ],
+    "u_connect_substitute": [
+      "HappyDB-110046"
+    ],
+    "u_connect_action_precedence": [
+      "HappyDB-78836",
+      "HappyDB-75932",
+      "HappyDB-80675"
+    ],
+    "u_connect_avoid_precedence": [
+      "PFG-15830",
+      "Scruples-Sad7s15",
+      "PFG-971",
+      "Scruples-Sb3spbj",
+      "SE-E08"
+    ],
+    "u_connect_reversal": [
+      "HappyDB-78836"
+    ],
+    "u_connect_outcome": [
+      "HappyDB-78836",
+      "HappyDB-75932",
+      "HappyDB-110046",
+      "HappyDB-80675"
+    ]
+  },
+  "rules_reused_2plus_cases": 15,
+  "cases": [
+    {
+      "id": "HappyDB-78836",
+      "dataset": "HappyDB",
+      "domain": "Family Holiday",
+      "batch": "batch1",
+      "visible": 11,
+      "materialized_0hyp": 9,
+      "connected_0hyp": [
+        "initial_plan",
+        "later_feeling"
+      ],
+      "open_0hyp": [
+        "changed_mind",
+        "actual_action"
+      ],
+      "unopposed": false,
+      "has_tension": true,
+      "has_substitute": false,
+      "bridges": 2,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_norm",
+        "u_property_cost",
+        "u_norm_expects",
+        "u_expectation_motivates",
+        "u_cost_deters",
+        "u_competing_forces",
+        "u_connect_initial_plan",
+        "u_connect_outcome"
+      ],
+      "rules_fired_bridged": [
+        "u_category_norm",
+        "u_property_cost",
+        "u_norm_expects",
+        "u_expectation_motivates",
+        "u_cost_deters",
+        "u_competing_forces",
+        "u_connect_initial_plan",
+        "u_connect_action_precedence",
+        "u_connect_reversal",
+        "u_connect_outcome"
+      ]
+    },
+    {
+      "id": "HappyDB-75932",
+      "dataset": "HappyDB",
+      "domain": "Health & Habit",
+      "batch": "batch1",
+      "visible": 11,
+      "materialized_0hyp": 11,
+      "connected_0hyp": [
+        "initial_plan",
+        "later_feeling"
+      ],
+      "open_0hyp": [
+        "actual_action"
+      ],
+      "unopposed": false,
+      "has_tension": true,
+      "has_substitute": false,
+      "bridges": 1,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_promotes",
+        "u_category_harms",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_goal_harms",
+        "u_cost_deters",
+        "u_competing_forces",
+        "u_connect_initial_plan",
+        "u_connect_outcome"
+      ],
+      "rules_fired_bridged": [
+        "u_category_promotes",
+        "u_category_harms",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_goal_harms",
+        "u_cost_deters",
+        "u_competing_forces",
+        "u_connect_initial_plan",
+        "u_connect_action_precedence",
+        "u_connect_outcome"
+      ]
+    },
+    {
+      "id": "HappyDB-114065",
+      "dataset": "HappyDB",
+      "domain": "Work & Logistics",
+      "batch": "batch1",
+      "visible": 8,
+      "materialized_0hyp": 5,
+      "connected_0hyp": [
+        "actual_action"
+      ],
+      "open_0hyp": [],
+      "unopposed": true,
+      "has_tension": false,
+      "has_substitute": false,
+      "bridges": 0,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters"
+      ],
+      "rules_fired_bridged": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters"
+      ]
+    },
+    {
+      "id": "HappyDB-110046",
+      "dataset": "HappyDB",
+      "domain": "Relationship",
+      "batch": "batch1",
+      "visible": 10,
+      "materialized_0hyp": 7,
+      "connected_0hyp": [
+        "actual_action",
+        "later_feeling"
+      ],
+      "open_0hyp": [],
+      "unopposed": true,
+      "has_tension": false,
+      "has_substitute": true,
+      "bridges": 0,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_promotes",
+        "u_goal_promotes",
+        "u_blocked_substitute",
+        "u_connect_substitute",
+        "u_connect_outcome"
+      ],
+      "rules_fired_bridged": [
+        "u_category_promotes",
+        "u_goal_promotes",
+        "u_blocked_substitute",
+        "u_connect_substitute",
+        "u_connect_outcome"
+      ]
+    },
+    {
+      "id": "PFG-15830",
+      "dataset": "PersuasionForGood",
+      "domain": "Charitable Giving",
+      "batch": "batch1",
+      "visible": 9,
+      "materialized_0hyp": 5,
+      "connected_0hyp": [],
+      "open_0hyp": [
+        "actual_action"
+      ],
+      "unopposed": false,
+      "has_tension": true,
+      "has_substitute": false,
+      "bridges": 1,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_promotes",
+        "u_goal_promotes",
+        "u_unmet_prereq",
+        "u_competing_forces"
+      ],
+      "rules_fired_bridged": [
+        "u_category_promotes",
+        "u_goal_promotes",
+        "u_unmet_prereq",
+        "u_competing_forces",
+        "u_connect_avoid_precedence"
+      ]
+    },
+    {
+      "id": "Scruples-Sad7s15",
+      "dataset": "Scruples",
+      "domain": "Family & Rest",
+      "batch": "batch1",
+      "visible": 10,
+      "materialized_0hyp": 8,
+      "connected_0hyp": [
+        "initial_plan"
+      ],
+      "open_0hyp": [
+        "actual_action"
+      ],
+      "unopposed": false,
+      "has_tension": true,
+      "has_substitute": false,
+      "bridges": 1,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_norm",
+        "u_property_cost",
+        "u_norm_expects",
+        "u_expectation_motivates",
+        "u_cost_deters",
+        "u_competing_forces",
+        "u_connect_initial_plan"
+      ],
+      "rules_fired_bridged": [
+        "u_category_norm",
+        "u_property_cost",
+        "u_norm_expects",
+        "u_expectation_motivates",
+        "u_cost_deters",
+        "u_competing_forces",
+        "u_connect_initial_plan",
+        "u_connect_avoid_precedence"
+      ]
+    },
+    {
+      "id": "HappyDB-78466",
+      "dataset": "HappyDB",
+      "domain": "Health & Work",
+      "batch": "batch1",
+      "visible": 9,
+      "materialized_0hyp": 7,
+      "connected_0hyp": [
+        "actual_action"
+      ],
+      "open_0hyp": [],
+      "unopposed": true,
+      "has_tension": false,
+      "has_substitute": false,
+      "bridges": 0,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_promotes",
+        "u_category_harms",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_goal_harms",
+        "u_cost_deters"
+      ],
+      "rules_fired_bridged": [
+        "u_category_promotes",
+        "u_category_harms",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_goal_harms",
+        "u_cost_deters"
+      ]
+    },
+    {
+      "id": "HappyDB-80675",
+      "dataset": "HappyDB",
+      "domain": "Commute & Wellness",
+      "batch": "batch1",
+      "visible": 9,
+      "materialized_0hyp": 7,
+      "connected_0hyp": [
+        "later_feeling"
+      ],
+      "open_0hyp": [
+        "actual_action"
+      ],
+      "unopposed": false,
+      "has_tension": true,
+      "has_substitute": false,
+      "bridges": 1,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters",
+        "u_competing_forces",
+        "u_connect_outcome"
+      ],
+      "rules_fired_bridged": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters",
+        "u_competing_forces",
+        "u_connect_action_precedence",
+        "u_connect_outcome"
+      ]
+    },
+    {
+      "id": "PFG-971",
+      "dataset": "PersuasionForGood",
+      "domain": "Charitable Giving",
+      "batch": "batch2",
+      "visible": 8,
+      "materialized_0hyp": 6,
+      "connected_0hyp": [],
+      "open_0hyp": [
+        "actual_action"
+      ],
+      "unopposed": false,
+      "has_tension": true,
+      "has_substitute": false,
+      "bridges": 1,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters",
+        "u_competing_forces"
+      ],
+      "rules_fired_bridged": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters",
+        "u_competing_forces",
+        "u_connect_avoid_precedence"
+      ]
+    },
+    {
+      "id": "Scruples-Satp2to",
+      "dataset": "Scruples",
+      "domain": "Relationships",
+      "batch": "batch2",
+      "visible": 7,
+      "materialized_0hyp": 2,
+      "connected_0hyp": [
+        "actual_action"
+      ],
+      "open_0hyp": [],
+      "unopposed": true,
+      "has_tension": false,
+      "has_substitute": false,
+      "bridges": 0,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_unmet_prereq"
+      ],
+      "rules_fired_bridged": [
+        "u_unmet_prereq"
+      ]
+    },
+    {
+      "id": "Scruples-Sb6qtzb",
+      "dataset": "Scruples",
+      "domain": "Social Agreements",
+      "batch": "batch2",
+      "visible": 9,
+      "materialized_0hyp": 6,
+      "connected_0hyp": [
+        "actual_action"
+      ],
+      "open_0hyp": [],
+      "unopposed": true,
+      "has_tension": false,
+      "has_substitute": false,
+      "bridges": 0,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_norm",
+        "u_property_cost",
+        "u_norm_expects",
+        "u_expectation_motivates",
+        "u_cost_deters"
+      ],
+      "rules_fired_bridged": [
+        "u_category_norm",
+        "u_property_cost",
+        "u_norm_expects",
+        "u_expectation_motivates",
+        "u_cost_deters"
+      ]
+    },
+    {
+      "id": "Scruples-Sb3spbj",
+      "dataset": "Scruples",
+      "domain": "Family Support",
+      "batch": "batch2",
+      "visible": 8,
+      "materialized_0hyp": 6,
+      "connected_0hyp": [],
+      "open_0hyp": [
+        "actual_action"
+      ],
+      "unopposed": false,
+      "has_tension": true,
+      "has_substitute": false,
+      "bridges": 1,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters",
+        "u_competing_forces"
+      ],
+      "rules_fired_bridged": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters",
+        "u_competing_forces",
+        "u_connect_avoid_precedence"
+      ]
+    },
+    {
+      "id": "Scruples-Saiy2tk",
+      "dataset": "Scruples",
+      "domain": "Friendship",
+      "batch": "batch2",
+      "visible": 6,
+      "materialized_0hyp": 3,
+      "connected_0hyp": [
+        "actual_action"
+      ],
+      "open_0hyp": [],
+      "unopposed": true,
+      "has_tension": false,
+      "has_substitute": false,
+      "bridges": 0,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_property_cost",
+        "u_cost_deters"
+      ],
+      "rules_fired_bridged": [
+        "u_property_cost",
+        "u_cost_deters"
+      ]
+    },
+    {
+      "id": "SE-E06",
+      "dataset": "Stack Exchange",
+      "domain": "Traffic Safety",
+      "batch": "batch2",
+      "visible": 8,
+      "materialized_0hyp": 4,
+      "connected_0hyp": [
+        "actual_action"
+      ],
+      "open_0hyp": [],
+      "unopposed": true,
+      "has_tension": false,
+      "has_substitute": false,
+      "bridges": 0,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_promotes",
+        "u_category_harms",
+        "u_goal_promotes",
+        "u_goal_harms"
+      ],
+      "rules_fired_bridged": [
+        "u_category_promotes",
+        "u_category_harms",
+        "u_goal_promotes",
+        "u_goal_harms"
+      ]
+    },
+    {
+      "id": "SE-E08",
+      "dataset": "Stack Exchange",
+      "domain": "Software Engineering",
+      "batch": "batch2",
+      "visible": 8,
+      "materialized_0hyp": 6,
+      "connected_0hyp": [],
+      "open_0hyp": [
+        "actual_action"
+      ],
+      "unopposed": false,
+      "has_tension": true,
+      "has_substitute": false,
+      "bridges": 1,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters",
+        "u_competing_forces"
+      ],
+      "rules_fired_bridged": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters",
+        "u_competing_forces",
+        "u_connect_avoid_precedence"
+      ]
+    },
+    {
+      "id": "SHP-R06",
+      "dataset": "Reddit SHP",
+      "domain": "Auto Repair",
+      "batch": "batch2",
+      "visible": 8,
+      "materialized_0hyp": 5,
+      "connected_0hyp": [
+        "actual_action"
+      ],
+      "open_0hyp": [],
+      "unopposed": true,
+      "has_tension": false,
+      "has_substitute": false,
+      "bridges": 0,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters"
+      ],
+      "rules_fired_bridged": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters"
+      ]
+    },
+    {
+      "id": "SHP-R10",
+      "dataset": "Reddit SHP",
+      "domain": "Work Boundaries",
+      "batch": "batch2",
+      "visible": 6,
+      "materialized_0hyp": 3,
+      "connected_0hyp": [
+        "actual_action"
+      ],
+      "open_0hyp": [],
+      "unopposed": true,
+      "has_tension": false,
+      "has_substitute": false,
+      "bridges": 0,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_property_cost",
+        "u_cost_deters"
+      ],
+      "rules_fired_bridged": [
+        "u_property_cost",
+        "u_cost_deters"
+      ]
+    },
+    {
+      "id": "AMZ-A02",
+      "dataset": "Amazon",
+      "domain": "Consumer Repair",
+      "batch": "batch2",
+      "visible": 9,
+      "materialized_0hyp": 8,
+      "connected_0hyp": [
+        "actual_action"
+      ],
+      "open_0hyp": [],
+      "unopposed": true,
+      "has_tension": true,
+      "has_substitute": false,
+      "bridges": 0,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters",
+        "u_competing_forces"
+      ],
+      "rules_fired_bridged": [
+        "u_category_promotes",
+        "u_property_cost",
+        "u_goal_promotes",
+        "u_cost_deters",
+        "u_competing_forces"
+      ]
+    },
+    {
+      "id": "AMZ-A08",
+      "dataset": "Amazon",
+      "domain": "Subscriptions",
+      "batch": "batch2",
+      "visible": 6,
+      "materialized_0hyp": 3,
+      "connected_0hyp": [
+        "actual_action"
+      ],
+      "open_0hyp": [],
+      "unopposed": true,
+      "has_tension": false,
+      "has_substitute": false,
+      "bridges": 0,
+      "open_bridged": [],
+      "rules_fired_0hyp": [
+        "u_property_cost",
+        "u_cost_deters"
+      ],
+      "rules_fired_bridged": [
+        "u_property_cost",
+        "u_cost_deters"
+      ]
+    },
+    {
+      "id": "SHP-R03",
+      "dataset": "Reddit SHP",
+      "domain": "Null Control (No Reason)",
+      "batch": "batch2",
+      "visible": 5,
+      "materialized_0hyp": 0,
+      "connected_0hyp": [],
+      "open_0hyp": [
+        "actual_action"
+      ],
+      "unopposed": false,
+      "has_tension": false,
+      "has_substitute": false,
+      "bridges": 0,
+      "open_bridged": [
+        "actual_action"
+      ],
+      "rules_fired_0hyp": [],
+      "rules_fired_bridged": []
+    }
+  ]
+}

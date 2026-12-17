@@ -8,3 +8,7 @@ import DecisionPrinciples.Reconstruction
 import DecisionPrinciples.Evidence
 import DecisionPrinciples.Motives
 import DecisionPrinciples.Gaps
+import DecisionPrinciples.Sufficiency
+import DecisionPrinciples.Abduction
+import DecisionPrinciples.Standards
+import DecisionPrinciples.Priority

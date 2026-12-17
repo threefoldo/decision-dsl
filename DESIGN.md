@@ -1,20 +1,26 @@
 # Decision DSL design
 
-## DecisionDSL v2 — Universal StoryGraph (`DecisionPrinciples.V2`, experimental)
+## DecisionDSL v2 — Universal NarrativeGraph (`DecisionPrinciples.V2`, experimental)
 
 The goal is to **turn decision-making into programming**. Start with the whole story, including the choices people made. Reconstruct how the facts fit together. For each decision and behavior, seek one logically coherent explanation that accounts for the surrounding events and makes its assumptions explicit. Several interpretations may work. The person's actual motive can remain unknown.
 
-An LLM can often give a convincing account of a single story. The reasoning behind that account is hard to inspect, verify and reuse at scale. StoryGraph makes the reasoning explicit so that we can run the same program on new cases, change one premise and see which conclusions still follow.
+An LLM can often give a convincing account of a single story. The reasoning behind that account is hard to inspect, verify and reuse at scale. NarrativeGraph makes the reasoning explicit so that we can run the same program on new cases, change one premise and see which conclusions still follow.
+
+[Raw extraction](data_processing/narrative_extraction/README.md) ends at a reviewed, versioned source record. [NarrativeGraph](design/narrative-graph-v2/DESIGN.md#extraction-ends-before-graph-construction) checks that record before building. Later reasoning cannot correct a mistranslation. Return errors to the source, issue a new version and replay it with the same rules.
 
 The lasting products are **universal reasoning rules verified in Lean** and **reusable world and domain knowledge**. Each new story supplies the facts on which they operate.
 
-1. [Universal rules](lib/decision-principles/DecisionPrinciples/V2/StoryGraph.lean) express general inferences, such as how a cost gives someone a reason to avoid an action.
-2. [World and domain knowledge](lib/decision-principles/studies/story-graph-v2/world_kb.json) supplies reusable premises, such as the burden of long travel or the expectations associated with a family holiday.
-3. [Story facts](.claude/skills/story-graph-translate/SKILL.md) record what happened before, at and after the decision. The choice is an event to explain. It cannot establish its own motive.
+1. [Universal rules](lib/decision-principles/DecisionPrinciples/V2/Rules.lean) express general inferences, such as how a cost gives someone a reason to avoid an action.
+2. [World and domain knowledge](lib/decision-principles/studies/narrative-graph-v2/world_kb.json) supplies reusable premises, such as the burden of long travel or the expectations associated with a family holiday.
+3. [Reviewed observations](data_processing/narrative_extraction/v1/records/H100696.1.json) record what happened before, at and after the decision. The choice is an event to explain. It cannot establish its own motive.
 
-In the [Easter visit](design/story-graph-v2/DESIGN.md#the-easter-visit), the same rules help explain both the plan to stay away and the eventual drive home. The trace shows exactly which assumptions connect the change of mind to the trip.
+In the [Easter visit](design/narrative-graph-v2/DESIGN.md#the-easter-visit), the same rules help explain both the plan to stay away and the eventual drive home. The trace shows exactly which assumptions connect the change of mind to the trip.
 
-[Read the v2 design](design/story-graph-v2/DESIGN.md) · [Inspect the 20-case experiment](lib/decision-principles/studies/story-graph-v2/README.md)
+The [v2.1 study](lib/decision-principles/studies/narrative-graph-v2-1/README.md) checks support for each recorded event against a separate inventory. It reports unused facts and distinguishes an unopposed reason from an explicit rule linking a reason to an event. A general conjecture about personal fulfillment earns no evidence credit.
+
+The [v2.2 executable programs](lib/decision-principles/studies/narrative-graph-v2-2/README.md) test whether the stated premises actually change a decision. Fit a possible order of reasons across several choices, save it, then rerun it without the choices. The [design](design/narrative-graph-v2/DESIGN.md#5-executable-decision-programs) separates what Lean verifies from [source and knowledge maintenance](design/narrative-graph-v2/CODING-AGENTS.md).
+
+[Read the v2 design](design/narrative-graph-v2/DESIGN.md) · [Inspect the new cases](lib/decision-principles/studies/narrative-graph-v2-1/CASES.md) · [See the original 20 cases](lib/decision-principles/studies/narrative-graph-v2/README.md)
 
 ## DecisionDSL v1 (`DecisionPrinciples.V1` 1.7.0) and Context + Process proposal
 
@@ -29,7 +35,7 @@ Represent a decision as **context plus a reusable process**. Each domain defines
 The [functional-v0.6 design](design/functional-v0.6/DESIGN.md) and [stage records](design/functional-v0.6/STAGES.md) document the retired two-loop controller.
 
 **Earlier search proposal:** [A first design for reasoning by search](design/search-v2.4/PROPOSAL.md),
-design draft 0.2 under [Foundation v2.4](FOUNDATION-v2.4.md), September 26, 2026.
+design draft 0.2 under [Foundation v2.4](docs/foundation/FOUNDATION-v2.4.md), September 26, 2026.
 It specifies the goal, problem space, permitted hypotheses and acceptable explanations.
 The [first-step dataset contract](design/search-v2.4/DATASET-CONTRACT.md) requires executable
 programs on real narrative, dialogue, behavioral and survey cases in the initial milestone.
@@ -42,7 +48,7 @@ notebooks and earlier designs. That draft deferred implementation and grammar wo
 The account below is historical context for the current proposal. Its experiment priorities,
 including mandatory held-out prediction, are not the acceptance contract of the v2.4 draft.
 
-**Historical guidance under [Foundation v2.2](FOUNDATION-v2.2.md), September 25, 2026.**
+**Historical guidance under [Foundation v2.2](docs/foundation/FOUNDATION-v2.2.md), September 25, 2026.**
 The implementation remains [DSL v0.2](lib/representation/decision-v0.2/GRAMMAR.md).
 This design introduces no new syntax and claims no completed reconstruction experiment.
 
@@ -103,7 +109,7 @@ case-specific bindings and any selection among finite library-authorized paramet
 Concepts need meanings and associated operations. Retain dimensions, integral domains, property
 regions, conceptual relations and partial descriptions when they help explain the process.
 Correlation does not establish psychological integrality, and similarity does not establish a
-preference. The [concept proposal](CONCEPT-MODEL.md) and its
+preference. The [concept proposal](docs/history/CONCEPT-MODEL.md) and its
 [operational revision](design/concepts-v0.2/PROPOSAL.md) remain prior design resources.
 
 Attention and control flow matter. Considering cost first, rejecting unaffordable alternatives,

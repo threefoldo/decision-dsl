@@ -38,6 +38,24 @@ entries:
   # General life-cycle Process Model
   - {id: life-cycle, version: "4.12", kind: process-model, file: skills/life-cycle.md, status: in use}
 
+  # Source extraction and independent review
+  - {id: narrative-extract, version: "1.0", kind: skill, file: .claude/skills/narrative-extract/SKILL.md, status: in use, latest_test: "data_processing/narrative_extraction/test_review.py"}
+  - {id: review-narrative-source, version: "1", kind: check, file: data_processing/narrative_extraction/review.py, status: in use, latest_test: "data_processing/narrative_extraction/test_review.py"}
+
+  # DecisionDSL v2 (Universal NarrativeGraph)
+  - {id: narrative-graph-assemble, version: "2.2", kind: skill, file: lib/decision-principles/studies/narrative-graph-v2-2/assemble.py, status: in use, latest_test: "lib/decision-principles/studies/narrative-graph-v2-2/test_assemble.py"}
+  - {id: narrative-graph-program, version: "2.2", kind: skill, file: lib/decision-principles/studies/narrative-graph-v2-2/Run.lean, status: in use, latest_test: "lib/decision-principles/studies/narrative-graph-v2-2/Check.lean"}
+  - {id: check-narrative-programs, version: "2.2", kind: check, file: lib/decision-principles/studies/narrative-graph-v2-2/replay.py, status: in use, latest_test: "lib/decision-principles/studies/narrative-graph-v2-2/test_program.py"}
+  - {id: check-narrative-knowledge, version: "2.2", kind: check, file: lib/decision-principles/studies/narrative-graph-v2-2/knowledge.py, status: in use}
+  - {id: narrative-graph-run, version: "2.1", kind: skill, file: lib/decision-principles/studies/narrative-graph-v2/Run.lean, status: in use}
+  - {id: narrative-graph-eval, version: "2.1", kind: skill, file: lib/decision-principles/studies/narrative-graph-v2/evaluate.py, status: in use}
+  - {id: verify-narrative-graph-v2, version: "2.1", kind: check, file: lib/decision-principles/studies/narrative-graph-v2/Verify.lean, status: in use}
+  - {id: check-narrative-graph-v2, version: "2.1", kind: check, file: lib/decision-principles/studies/narrative-graph-v2/test_v2.py, status: in use, latest_test: "lib/decision-principles/studies/narrative-graph-v2-1/summary.json"}
+  - {id: narrative-graph-replay, version: "2.1", kind: skill, file: lib/decision-principles/studies/narrative-graph-v2-1/replay.py, status: in use}
+  - {id: narrative-graph-show, version: "2.1", kind: skill, file: lib/decision-principles/studies/narrative-graph-v2-1/show.py, status: in use}
+  - {id: verify-narrative-graph-events, version: "2.1", kind: check, file: lib/decision-principles/studies/narrative-graph-v2-1/Check.lean, status: in use}
+  - {id: check-narrative-graph-scale, version: "2.1", kind: check, file: lib/decision-principles/studies/narrative-graph-v2-1/test_scale.py, status: in use, latest_test: "lib/decision-principles/studies/narrative-graph-v2-1/summary.json"}
+
   # DecisionDSL translation and deterministic execution
   - {id: decision-translate, version: "1.0", kind: skill, file: .claude/skills/decision-translate/SKILL.md, status: in use}
   - {id: case-input, version: "1", kind: skill, file: pages/case_runs.py, status: in use}

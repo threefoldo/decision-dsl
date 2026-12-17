@@ -2,11 +2,17 @@
 
 DecisionDSL extracts decision principles from data and expresses them in a reusable Lean library. Its goal is broad coverage of human choices across domains. For each choice, an explanation is an executable chain from evidence about the situation and the person's reasons, through one or more library rules, to the observed choice. A chain can be sound under its stated assumptions while the person's actual reasoning remains unknown.
 
-The Lean decision library is at version **1.6.0**. Use `import DecisionPrinciples.V1` for the full public API. [Library guide](lib/decision-principles/README.md) · [Version 1 source archive](releases/decision-principles/decision-principles-1.6.0.tar.gz) · [Cross-dataset explanations](lib/decision-principles/studies/cross-dataset-v1/README.md) · [100-decision review](lib/decision-principles/studies/reconstruction-100/README.md) · [Deeper motives and competing priorities](lib/decision-principles/studies/motives-100/README.md) · [Gap discovery](lib/decision-principles/studies/gaps-100/README.md)
+The Lean decision library is at version **1.6.0**. Use `import DecisionPrinciples.V1` for the full public API. [v2 Design Spec](design/narrative-graph-v2/DESIGN.md) · [Library guide](lib/decision-principles/README.md) · [Version 1 source archive](releases/decision-principles/decision-principles-1.6.0.tar.gz) · [Cross-dataset explanations](lib/decision-principles/studies/cross-dataset-v1/README.md) · [100-decision review](lib/decision-principles/studies/reconstruction-100/README.md) · [Deeper motives and competing priorities](lib/decision-principles/studies/motives-100/README.md) · [Gap discovery](lib/decision-principles/studies/gaps-100/README.md)
 
 This workspace is organized as a **Ratchet 5.4** project (`name: decision-dsl`, `owner: Norman`) with project-specific Console pages built from workspace records and experiments.
 
 ## Follow an experiment
+
+**NarrativeGraph** starts from a reviewed source record. [Extraction](data_processing/narrative_extraction/README.md) checks the actor, timing, option origins and source passages before [graph assembly](lib/decision-principles/studies/narrative-graph-v2-2/assemble.py). If a claim is wrong or missing, correct it in a new source version. A successful explanation cannot validate the extraction.
+
+Run `python3 lib/decision-principles/studies/narrative-graph-v2-2/examples.py theater` to see one order of reasons explain accepting a weekend invitation and declining Wednesday. [Save and replay the program](lib/decision-principles/studies/narrative-graph-v2-2/README.md) · [Check a translation or knowledge change](design/narrative-graph-v2/CODING-AGENTS.md)
+
+The [NarrativeGraph study](lib/decision-principles/studies/narrative-graph-v2-1/README.md) includes 139 episode pages. After building the offline reader, open `pages/own/site/run-narrativegraph.html` to inspect two possible reasons for declining a trip, a purchase with a stated safety goal and a purchase with no supporting detail.
 
 Start with [one decision from source to result](https://ratchet.reasonrig.com/projects/decision-dsl/p/guide.html), then open the [experiment guides](https://ratchet.reasonrig.com/projects/decision-dsl/p/experiments.html) or [100-case index](https://ratchet.reasonrig.com/projects/decision-dsl/p/cases.html). The [knowledge library plan](design/knowledge-library-plan.md) lays out the next steps and how to decide whether a rule is ready for reuse.
 

@@ -384,3 +384,55 @@ footer { margin-top: 0; }
 #inputs td:last-child { min-width: 12ch; }
 #runs td, #motives td, #gaps td, #reconstruction td { overflow-wrap: normal; }
 #runs td:first-child { min-width: 15ch; }
+
+/* The source statement stays visible before any coded inputs or Lean output. */
+.problem-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--proc);
+  padding: 18px 22px;
+  border-radius: 8px;
+  display: grid;
+  gap: 14px;
+}
+.problem-panel h2 { color: var(--proc); font-size: 21px; border: none; padding: 0; }
+.problem-statement { margin: 0; display: grid; gap: 10px 22px; }
+.problem-statement dt { font-size: 15px; font-weight: 650; }
+.problem-statement dd { margin: 0; max-width: 76ch; }
+.problem-panel .problem-statement { grid-template-columns: 175px 1fr; }
+.problem-panel .note { font-size: 13px; color: var(--muted); }
+.problem-return, .option-key { font-size: 15px; }
+.problem-return { font-weight: 600; }
+.option-key { background: var(--proc-bg); padding: 10px 14px; border-radius: 6px; }
+#inputs:not(:target) .problem-return, #runs:not(:target) .problem-return,
+#replay:not(:target) .problem-return { display: none; }
+td details { margin-top: 6px; padding: 0; border: 0; background: transparent; }
+td .problem-statement { gap: 3px; }
+td .problem-statement dd { margin-bottom: 6px; }
+@media (max-width: 700px) {
+  .problem-panel { gap: 10px; padding: 14px; }
+  .problem-panel .problem-statement { grid-template-columns: 1fr; gap: 3px; }
+  .problem-statement dd + dt { margin-top: 7px; }
+}
+
+/* Keep the key and the full comparison together on narrow screens. */
+@media (max-width: 640px) {
+  table:has(td[data-label]) thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  tr:has(td[data-label]) { display: block; padding: 6px 0; border-top: 1px solid var(--line); }
+  td[data-label] {
+    display: grid;
+    grid-template-columns: 44% 1fr;
+    gap: 12px;
+    padding: 3px 10px;
+    border: 0;
+    overflow-wrap: anywhere;
+  }
+  td[data-label]::before { content: attr(data-label); font-weight: 600; color: var(--muted); }
+  td[data-label]:first-child { color: var(--proc); font-weight: 650; }
+}

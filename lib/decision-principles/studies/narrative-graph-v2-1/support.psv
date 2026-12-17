@@ -1,0 +1,29 @@
+episode|fact|start|end|sha256|basis|scope
+H104308.1|g:task_completion|143|206|09ab3f0f726434c74bc2f82d762ee7a1f021de98c910dc3eb2739cff81c8a76c|purpose|The reported purpose is to obtain a family vehicle before the birth.
+H104308.1|B:task_execution|208|238|85094526077c6321645bb292f546deecf70fbed15871e9e5d510a0944dbf8993|means|The writer lists selling household items as a step toward that aim.
+H104308.2|g:task_completion|143|206|09ab3f0f726434c74bc2f82d762ee7a1f021de98c910dc3eb2739cff81c8a76c|purpose|The same goal applies to the second reported step.
+H104308.2|A:task_execution|240|283|a7053d617cf7499368dce80ed4f5bfed238c4a872288842731353f1c2b70149c|means|Seeking a cheaper car is another reported step.
+H82493.1|g:task_completion|30|75|3754f2d395f20e8f9ba97c0eab14b57603f31bfee5ce5aefe5e91004d516b84c|purpose|The writer attributes the purpose of finding wedding clothes to the shopping trip.
+H82493.1|A:task_execution|7|55|d5ceee3672af29b086683e3eb6ff2b4a16937642cbb1b0831213cbd31802a07f|means|Shopping is a step toward finding clothing. Success is unknown.
+H100696.1|g:task_completion|17|48|76f60135e1502ba6c103490278a358490d8868356885924689d5a5deb38b5471|purpose|The stated end is relocation.
+H100696.1|A:task_execution|57|92|2fd537a0a86faaeabe2acdde3887c784f55ea249070b72be3240f28b4efdcd84|means|The writer describes a sale as necessary to move.
+H100011.1|g:safety|49|72|1f44ddd714773fa6df6ed67d602760dc6d73030c1c6dac793f29f7b3a69a38a5|purpose|The son stated concern for the parent’s safety before the purchase.
+H115686.1|g:task_completion|36|95|ca05376e6cc53f9b63faaedeb08c566c56738538a4fa9223cf4721f6037cce19|purpose|The writer intended to vote by mail.
+H115686.1|A:task_execution|2|49|91d97bb11f40d15facc9a5d5fac488409059848139a2db7792300ba5f86ba353|means|Registration is a step toward voting. Voting itself is unreported.
+H76455.1|g:task_completion|56|79|e98884acac2e2113c367b2a2237e067cf3c04c1197a7906afacc04f96cde3136|purpose|The writer described an intention to start cleaning.
+H76455.1|B:task_execution|15|55|427c55b1b2ae88de7363a368e6457969f4d41890a4d163c55284ea849e3f37cf|means|Ordering supplies is treated as a step toward cleaning. The writer reports the order retrospectively.
+H69977.1|g:task_completion|35|66|53159c39249be3a9fce16d5ce458db09489545fadfae779fc33e10589d93afc9|purpose|Auditioning was the stated purpose of the trip. The local classification of the trip is conditional.
+Sb4niej.1|g:safety|164|185|f321c5b9b96e5a070cce5dcb4f5fff80e95aea99476932b1a2ba9c90a0e83f1e|purpose|The writer intended to prevent an injury to the child.
+Sb4niej.1|A:safe_action|144|185|c68d29644d19110a1acc0eb5780ad25dc9a30d016feef7b951a0f010e83a18b2|means|A warning is a safety measure under that purpose. The result is unknown.
+Sai8xi5.1|B:long_travel|415|456|a854ea434696a0bf563c89d8cb4d527882531e75c124c8c6a3710b50744bf644|circumstance|Travel over a hundred miles is coded as long for this trip.
+Sai8xi5.3|A:long_travel|684|705|686b88ac8ddeca51663dfc7165f4057870ef57b3a1be8502a454231e4481795a|circumstance|The reported return drive takes several hours.
+Sai8xi5.3|A:time_opportunity_cost|633|743|9f45e16917701d278427b46025ff5ca18851a4e7ee4475e86c77337e02cd3b0d|circumstance|The reported schedule limits time before work. Disclosure of the objection is separate.
+Sas7o9a.1|A:high_expense|264|299|95c90cf5a71bc6f59fd805b4a1c380a3a221b5987a3e18fdc3feac74c0cf544d|circumstance|The writer explicitly describes the price as high.
+H117468.1|B:time_opportunity_cost|50|103|ab361fd2606bbc5f6afc76e8a5d3c9aed5e60226a7e1eb469e7b1225960df570|circumstance|Time is an explicit reason for the habitual omission.
+H32231.1|g:task_completion|0|34|c43b75153d139a89518407a0334378df89c660c679111bd5285ec4e3a91fcafb|purpose|The stated plan requires a ride.
+H32231.1|B:task_execution|40|103|830c7d41474c0f1df381958251cdc02ec94da93ea508573fb82883f42c05d69f|means|Searching for a car is a step toward the stated trip.
+H72712.1|g:task_completion|105|135|0a107cb78ba58fae874810d3ee8d6bdad4ca280d6be129b153b657d3fc6150e3|purpose|Completion is the stated end of the work. This is a broad task description.
+H72712.1|B:task_execution|62|135|db49bc7a5a6f1864d49768a0b5aa12582554a50e0c29b6658158840054800762|means|Time spent working on that assignment is a step toward finishing it.
+H72712.1|B:time_opportunity_cost|62|103|1812e91ebd8022c361b459435a1a8e3c381f1dab4672d824578e8354e2d77df8|circumstance|The account reports an extended time commitment.
+Sb05ihg.1|r:A:comparison_complete|341|383|d4a13a2d696d59ef385baea1a7ccaed6ba3b70c12270fb3f919d67f689712817|condition|The writer describes an initial condition on choosing one person.
+Sb05ihg.1|u:comparison_complete|518|553|6358b8bc3f34ee47aaf6071e3a0cc3b25bc350e571af0a8fe39f26cc98829ed8|condition|The writer reports that the comparison is ongoing.

@@ -1,0 +1,54 @@
+{
+  "schema": "narrative-release/1",
+  "version": "development-1",
+  "records": {
+    "H100696.1": {
+      "status": "reviewed",
+      "recordSha256": "835a83a4e523cf5030d01c61a1d2700f2fb0d31dae32eb9fe310d806ca8589b2",
+      "events": [["choice", "writer", "A", 0, 15]],
+      "basis": "The writer states the move and its sale prerequisite. Menu effects remain outside the record."
+    },
+    "H115686.1": {
+      "status": "reviewed",
+      "recordSha256": "5eb2b08f24b29d29b42047a2619c60466fb5ce0213f0feb90c3747975700708b",
+      "events": [["choice", "writer", "A", 0, 35]],
+      "basis": "Voting by mail is the stated aim. The text supplies no rule about registration."
+    },
+    "H32231.1": {
+      "status": "reviewed",
+      "recordSha256": "27f9fc3346b216e3078f6470aaacafd5c55993c3f24697597db2216d8b648026",
+      "events": [["choice", "writer", "B", 73, 103]],
+      "basis": "The writer describes the trip, the missing car and the search. The pickup belongs to the next window."
+    },
+    "H32231.2": {
+      "status": "reviewed",
+      "recordSha256": "afb27f14d1771c28a7032a1ccd5465f9c7eeb37518a46286c72334b9bd770ca0",
+      "events": [["choice", "friend", "A", 104, 141], ["outcome", "friend", "on_time", 145, 170], ["feeling", "friend", "felt_good", 172, 185]],
+      "basis": "The writer reports a friend's action, arrival time and shared feeling. The friend's goal is unknown."
+    },
+    "H30008.1": {
+      "status": "reviewed",
+      "recordSha256": "50108e697f4cffdd1dad0e58410db146e67cf6601307c3176a88d88b991a29b1",
+      "events": [["choice", "writer", "B", 0, 18]],
+      "basis": "Only the purchase is reported. No evidence of access, goal, cost or earlier plan."
+    },
+    "Sai8xi5.1": {
+      "status": "reviewed",
+      "recordSha256": "3736bbdf658062c190d0c2bc5d067c315821ec9fb34463c1d3fac34b552d1a6a",
+      "events": [["choice", "writer_and_mother", "B", 461, 491], ["outcome", "writer_and_mother", "tickets_unavailable", 539, 559]],
+      "basis": "The writer reports a shared wish to reciprocate. The long drive is coded from the distance. Tickets failed later."
+    },
+    "Sai8xi5.2": {
+      "status": "reviewed",
+      "recordSha256": "33b846f74abf3286db62c58249e90ea227fa1bcd83b414c54bf867b94520b0f5",
+      "events": [["choice", "friend", "B", 564, 602]],
+      "basis": "The friend proposed a different date after the ticket problem. A separate actor has no inherited goal."
+    },
+    "Sai8xi5.3": {
+      "status": "reviewed",
+      "recordSha256": "0825a0ffd02123cd6fb367ffeef9eb77f4d118b9f70d62cbe5eee73a2218dc4e",
+      "events": [["choice", "writer_and_mother", "B", 606, 625]],
+      "basis": "The drive and work schedule are coded as circumstances of the invitation. The objection and late finish are reported with the refusal. Earlier knowledge of the finish is separate."
+    }
+  }
+}

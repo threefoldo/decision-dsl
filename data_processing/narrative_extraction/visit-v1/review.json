@@ -1,0 +1,17 @@
+{
+  "schema": "narrative-release/1",
+  "version": "visit-1",
+  "records": {
+    "HappyDB-78836": {
+      "status": "reviewed",
+      "recordSha256": "55a41cc12b96a22a572368524d4057dc86679b809e509cdd1f2c64338b5601d9",
+      "events": [
+        ["plan", "writer", "B", 61, 92],
+        ["revision", "writer", "B", "A", 61, 155],
+        ["choice", "writer", "A", 0, 59],
+        ["feeling", "writer", "no_regrets", 160, 175]
+      ],
+      "basis": "The writer reports the trip first, then the earlier plan, the six-hour drive each way, the reversal and no regrets. The reversal span includes the original plan. Seeing family is part of the reported visit. No obligation or priority is stated."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "narrative-source/1",
+  "episode": "H30008.1",
+  "source": "H30008",
+  "sourceSha256": "0e014bb8d1d287b9abd6cdd52c2aa7a744de4c39bd69f8e3a842b3aa03605792",
+  "actor": "writer",
+  "reporter": "writer",
+  "window": "Phone purchase",
+  "menu": [
+    {"key": "A", "meaning": "Defer the purchase", "origin": "proposed"},
+    {"key": "B", "meaning": "Buy a new phone", "origin": "reported"}
+  ],
+  "claims": [
+    {"time": "decision", "field": "choice", "subject": "writer", "values": ["B"], "span": [0, 18], "sha256": "c85466fe41933112dba9e6f1cdc10ff4d70e9d447693ed79f31e575d8ac7a751"}
+  ]
+}

@@ -1,0 +1,23 @@
+root|turn|speaker|paraphrase|codingNote
+15830|15830|P|The fundraiser asks how the other person is doing.|
+15830|15831|R|The recipient says they are well and returns the question.|
+15830|15832|P|The fundraiser has been reading upsetting news about children and asks whether the recipient is a parent.|
+15830|15833|R|The recipient has two young children and asks about the fundraiser’s family.|
+15830|15834|P|The fundraiser describes packing school lunches and thinking about the advantages their children have.|
+15830|15835|R|Many children go without lunch.|
+15830|15836|P|The fundraiser brings up childhood hunger at home and abroad.|
+15830|15837|R|The recipient expresses concern about children facing hunger and a lack of clean water.|The recipient recognizes a need. A personal intention to donate is still unknown.
+15830|15838|P|The fundraiser expresses gratitude for their own children’s circumstances.|
+15830|15839|R|The recipient asks where the fundraiser lives.|
+15830|15840|P|The fundraiser answers and asks the children’s ages.|
+15830|15841|R|The recipient describes their two children.|
+15830|15842|P|The fundraiser jokes about their own children’s ages.|
+15830|15843|R|The recipient recounts a child’s reaction to a Halloween decoration.|
+15830|15844|P|The fundraiser returns to education, food and clean water and mentions organizations that help.|
+15830|15845|R|The recipient already gives small amounts to organizations they trust.|The recipient describes past gifts elsewhere. Neither run codes a budget limit or a commitment to this charity.
+15830|15846|P|The fundraiser asks about giving some or all of the task payment to Save the Children.|The offer supplies the action of giving. The study assumes that declining is possible.
+15830|15847|R|The recipient is unfamiliar with the organization.|
+15830|15848|P|The fundraiser describes the organization and its activities.|
+15830|15849|R|The recipient thinks the organization sounds well intentioned and wants to learn more.|The later study codes a wish to investigate as a requirement. The recipient states that condition explicitly only in the final reply.
+15830|15850|P|The fundraiser suggests a website and says a donation could help immediately.|The fundraiser makes the claim about impact. The recipient’s expectation remains unknown.
+15830|15851|R|The recipient declines today, requires a thorough review of each organization and lacks time to do it now. They may consider donating later.|Only the requirement and the lack of time enter the second reconstruction window. The refusal is kept for comparison.

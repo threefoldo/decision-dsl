@@ -1,0 +1,27 @@
+[
+  {"atom": {"pred": "instance_of", "args": ["Easter", "major_family_holiday"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/calendar", "depth": 0},
+  {"atom": {"pred": "norm_of", "args": ["major_family_holiday", "gather_with_family_in_person"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/culture", "depth": 0},
+  {"atom": {"pred": "norm_of", "args": ["social_obligation", "honor_social_obligation"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/social", "depth": 0},
+
+  {"atom": {"pred": "promotes", "args": ["healthy_habit", "health_wellbeing"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/health", "depth": 0},
+  {"atom": {"pred": "harms", "args": ["unhealthy_choice", "health_wellbeing"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/health", "depth": 0},
+  {"atom": {"pred": "promotes", "args": ["direct_contact_channel", "social_connection"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/communication", "depth": 0},
+  {"atom": {"pred": "promotes", "args": ["altruistic_support", "help_others"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/prosocial", "depth": 0},
+  {"atom": {"pred": "promotes", "args": ["task_execution", "task_completion"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/instrumental", "depth": 0},
+  {"atom": {"pred": "promotes", "args": ["safe_action", "safety"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/safety", "depth": 0},
+  {"atom": {"pred": "harms", "args": ["unsafe_action", "safety"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/safety", "depth": 0},
+  {"atom": {"pred": "promotes", "args": ["higher_reward", "maximize_reward"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/utility", "depth": 0},
+  {"atom": {"pred": "promotes", "args": ["higher_upside", "seek_upside"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/utility", "depth": 0},
+  {"atom": {"pred": "promotes", "args": ["novel_option", "information_gain"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/exploration", "depth": 0},
+  {"atom": {"pred": "promotes", "args": ["valued_activity", "personal_fulfillment"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/motivation", "depth": 0},
+
+  {"atom": {"pred": "imposes_cost", "args": ["long_travel", "travel_burden"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/effort", "depth": 0},
+  {"atom": {"pred": "imposes_cost", "args": ["physical_exertion", "physical_cost"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/effort", "depth": 0},
+  {"atom": {"pred": "imposes_cost", "args": ["high_expense", "monetary_cost"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/finance", "depth": 0},
+  {"atom": {"pred": "imposes_cost", "args": ["time_opportunity_cost", "time_cost"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/time", "depth": 0},
+  {"atom": {"pred": "imposes_cost", "args": ["social_emotional_friction", "emotional_cost"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/psychology", "depth": 0},
+  {"atom": {"pred": "imposes_cost", "args": ["collateral_harm_risk", "harm_risk"]}, "kind": "worldKnowledge", "phase": "before", "source": "kb/risk", "depth": 0},
+
+  {"atom": {"pred": "instance_of", "args": ["no_regrets", "positive_feeling"]}, "kind": "worldKnowledge", "phase": "after", "source": "kb/affect", "depth": 0},
+  {"atom": {"pred": "instance_of", "args": ["felt_good", "positive_feeling"]}, "kind": "worldKnowledge", "phase": "after", "source": "kb/affect", "depth": 0}
+]

@@ -1,0 +1,22 @@
+{
+  "schema": "narrative-source/1",
+  "episode": "Sai8xi5.3",
+  "source": "Sai8xi5",
+  "sourceSha256": "7c32f817af6964fbfedb4bbfde820ad0ef3db39a0f8a8741faa05a999600d894",
+  "actor": "writer_and_mother",
+  "reporter": "writer",
+  "window": "Midweek theater invitation",
+  "menu": [
+    {"key": "A", "meaning": "Join on Wednesday", "origin": "reported"},
+    {"key": "B", "meaning": "Decline Wednesday", "origin": "reported"}
+  ],
+  "claims": [
+    {"time": "before", "field": "goal", "subject": "writer_and_mother", "values": ["return_favor"], "span": [305, 353], "sha256": "00e50a450bb88a8faefdf5cf0e13c56283abe1a488e72728880ffccc6bb9bf79"},
+    {"time": "before", "field": "circumstance", "subject": "writer_and_mother", "values": ["early_work"], "span": [714, 743], "sha256": "967399b9720b9df4c55aebde18cfd132f2ae3bf6da1e9d0fbc383c50dbab5e10"},
+    {"time": "before", "field": "circumstance", "subject": "writer_and_mother", "values": ["heavy_workload"], "span": [745, 842], "sha256": "213b1f30ecb02171c088779be3a297969ed93f5448402016c60dd7038c75e398"},
+    {"time": "before", "field": "option_feature", "subject": "A", "values": ["long_travel"], "span": [684, 705], "sha256": "686b88ac8ddeca51663dfc7165f4057870ef57b3a1be8502a454231e4481795a"},
+    {"time": "decision", "field": "disclosure", "subject": "writer_and_mother", "values": ["schedule_conflict"], "span": [633, 743], "sha256": "9f45e16917701d278427b46025ff5ca18851a4e7ee4475e86c77337e02cd3b0d"},
+    {"time": "decision", "field": "disclosure", "subject": "writer_and_mother", "values": ["late_finish"], "span": [629, 665], "sha256": "c8337666df403420997db4ccbf45b06c718d0556dc97ec0bfd5c0e758eb8165d"},
+    {"time": "decision", "field": "choice", "subject": "writer_and_mother", "values": ["B"], "span": [606, 625], "sha256": "c7f21d7228a73054d651b0b6b428bd6ba55dcc482aa670278da06384bb77d956"}
+  ]
+}

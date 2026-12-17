@@ -1,0 +1,21 @@
+{
+  "schema": "narrative-source/1",
+  "episode": "HappyDB-78836",
+  "source": "H78836",
+  "sourceSha256": "33a4ef8496dca865474d63b8849adfbed191e78508c6bc8be4c5f1cb80b709a1",
+  "actor": "writer",
+  "reporter": "writer",
+  "window": "Family visit",
+  "menu": [
+    {"key": "A", "meaning": "Drive home for Easter", "origin": "reported"},
+    {"key": "B", "meaning": "Stay away", "origin": "reported"}
+  ],
+  "claims": [
+    {"time": "before", "field": "occasion", "subject": "writer", "values": ["Easter"], "span": [15, 21], "sha256": "56277ffc3af7627981a55d28e7d10afa90a0abbb23a3b66d503fba5e8bc86126"},
+    {"time": "before", "field": "option_feature", "subject": "A", "values": ["long_travel"], "span": [100, 128], "sha256": "da2afd38614bd77c3404d0e6cca30e34878ac732fd2e86f7aedfdea6935dbc55"},
+    {"time": "before", "field": "plan", "subject": "writer", "values": ["B"], "span": [61, 92], "sha256": "bb7b610ebe613a7376326eaf69c62f5b6602312b5e2467e1c4231c79f8d3be00"},
+    {"time": "decision", "field": "revision", "subject": "writer", "values": ["B", "A"], "span": [61, 155], "sha256": "a2cb8a077c049f7d60d4b9c8d588ad7f87df31f924328278ff56fe5fd5c221c7"},
+    {"time": "decision", "field": "choice", "subject": "writer", "values": ["A"], "span": [0, 59], "sha256": "04ef463c2f2d7b206980bf2b51107cb3d08318a87e649a237f5f888d416b2b06"},
+    {"time": "after", "field": "feeling", "subject": "writer", "values": ["no_regrets"], "span": [160, 175], "sha256": "2d237380078467821a7bf91e3e020de87bda9a53786c4b574ce92ab8ea649fc0"}
+  ]
+}

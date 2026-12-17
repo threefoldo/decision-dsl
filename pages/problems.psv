@@ -1,101 +1,101 @@
-id|problem
-73083|Why eat chocolates in place of dinner?
-75443|Why sing outside when angry with a parent?
-75932|Why switch from soda to water when eating out?
-77044|What explains getting an opera ticket at a steep discount?
-77544|Why get the car fixed when rides were available?
-78466|Why miss work on a sick day?
-80498|Why use points for part of a flight?
-80511|Why take every last chocolate egg?
-80675|Why walk two miles to class when the Metro was an option?
-80825|Why arrange care with a midwife?
-81478|Why change the timing of a new commute?
-82537|Why order glasses over contact lenses?
-71789|Why accept an offer so soon after listing a car?
-72972|Why go to work after planning to take the day off?
-74094|Why spend so much on a wellness conference?
-75438|Why sign up for online tasks?
-75607|Why make an exception to a habit of spending very little?
-75960|Why try composing a tune after four months of lessons?
-76803|What led the writer to start a video channel?
-77153|Why attend the school carnival?
-78096|Why sign up to become a Zumba instructor?
-78633|Why keep a beachfront timeshare?
-78836|Why drive six hours each way for Easter after deciding to stay away?
-79337|Why go for a walk in heavy rain?
-79449|Why put household tasks on a list?
-79664|Why start saving for a gaming mouse now?
-79667|Why set aside a $400 windfall?
-81256|Why go jogging in the rain?
-81847|Why try knitting a stuffed animal for the first time?
-83209|Why get up so early, and why go to the beach?
-83820|Why order a submarine model after finding a collection online?
-84970|Why commit money to a future car purchase?
-71027|Why give this particular game to a coworker?
-71221|Why send the laptop away for repairs?
-71235|Why give children toys anonymously?
-71423|Why give concert tickets to the writer’s mother?
-71437|Why help a friend pick out a replacement car?
-71475|Why donate notebooks and a pen?
-71577|Why help with the backyard work?
-71695|Why give blood for the first time?
-71835|Why help with work at the mother’s house?
-72333|Why coach a child on his baseball swing?
-72874|Why give a child a hug and kiss at drop-off?
-73068|Why choose a messenger bag as a present?
-73305|Why bring an album to a concert?
-73580|Why buy an older game console?
-73589|Why pray at a newly built place of worship?
-73677|Why send a child to swimming lessons outside school?
-73781|Why bake cookies for a partner?
-73802|Why take in a kitten found near the balcony?
-74220|Why help record an album with a well-known musician?
-74380|Why volunteer at a school luncheon?
-71597|Why buy a used car after five months of taxis?
-71651|Why leave a job for good?
-71958|Why reconnect with a friend after years apart?
-72081|Why keep trying to make the perfect pie crust?
-72263|Why keep working on a tractor leak for two years?
-72464|Why submit the application after four months of work?
-72966|Why keep playing a game for months?
-73277|Why search for a scarce console in a retail store?
-73432|Why buy a newer phone after months of waiting?
-73550|Why finally tackle a task after putting it off for a week?
-73555|Why pay for a long-sought training course?
-74143|Why buy a computer after months of saving?
-74323|Why visit a parent after a year apart?
-71118|Why replace the car after a pay raise?
-71145|Why take the dog back to the park after a long break?
-71603|Why finally go to a favorite band’s concert?
-71617|Why spend a fine day at the beach?
-71635|Why go to a local jazz club?
-71647|Why buy a game console after a period of hard work?
-71757|Why take a parent shopping for clothes?
-71983|Why go out for ice cream after a long break?
-72077|Why choose a giraffe shirt for an aunt?
-72276|Why celebrate a birthday by going to a show together?
-72558|Why buy shoes and clothes for a new job?
-72568|Why attend a book festival?
-72699|Why buy shoes the writer had wanted since childhood?
-72820|Why book a flight to Seattle for a two-city trip?
-72988|Why travel home after more than a year?
-400000672|Why recommend deletion by referring to another editor’s argument?
-400000675|Why fold material into the Andre Agassi article?
-400000679|Why recommend deleting an article with several alleged flaws?
-400000696|What would change this editor’s recommendation to delete?
-400000703|Why cite search results in support of keeping an article?
-400000709|Why agree with two other editors about deletion?
-400000732|Why treat a professional card player as worth covering?
-400000746|Why keep an article about a less famous champion?
-400000759|Why rely on policy references to recommend deletion?
-400000777|Why keep an article after removing personal commentary?
-400000800|Why would a fan recommend deleting an article about Lost?
-400000813|Why did some search results fail to persuade this editor?
-400000845|Why keep an article about a club?
-400000856|Why object to deleting an article about independent music?
-400000866|Why keep an article about a film before a formal announcement?
-400000870|Why mention the article creator’s editing history?
-400000912|Why question an article based on the subject’s own publications?
-400000927|Why delete an article whose contents were already available elsewhere?
-400000933|Why keep a biography on the strength of its citations?
-400000986|Why delete an article about a possible future book?
+id|problem|situation|decision|after|discussion
+73083|Why eat chocolates in place of dinner?|A friend had given the writer homemade chocolates from Ooty. They mentioned dinner as the alternative.|They ate the chocolates in place of dinner.|They enjoyed the chocolates.|
+75443|Why sing outside when angry with a parent?|The writer was angry with their mother. In that situation they usually hid and cried.|This time they went outside and sang an angry song over and over.|They kept singing until they felt better.|
+75932|Why switch from soda to water when eating out?|The writer was eating out with a friend one morning. They usually ordered soda and were trying to get healthy again.|They asked for water instead of their usual soda.|They felt good about the change.|
+77044|What explains getting an opera ticket at a steep discount?|Tickets to Madame Butterfly at the Kennedy Center usually cost nearly $200, according to the writer. The account gives no other prices for that performance.|The writer obtained tickets for $35.||
+77544|Why get the car fixed when rides were available?|While their car needed repairs, the writer relied on Uber to get around.|They had the car fixed.|They could travel again without relying on Uber.|
+78466|Why miss work on a sick day?|The writer was ill on a workday. Going in would have meant forcing themselves to work while sick.|They called in sick.||
+80498|Why use points for part of a flight?|The traveler could cover part of a plane ticket with either points or dollars.|They used points for part of the fare.|They were happy to have used their points.|
+80511|Why take every last chocolate egg?|The shopper found the last few Cadbury Creme Eggs in the store. A family the shopper described as rude was looking for them too.|The shopper took all the remaining eggs, leaving none for the family.||
+80675|Why walk two miles to class when the Metro was an option?|The writer was going from work to a Chinese class about two miles away. Taking the Metro was an option.|They walked to class.|They found that the fresh air helped clear their mind.|
+80825|Why arrange care with a midwife?|The writer was arranging care for a pregnancy and mentioned both a midwife and an obstetrician. They gave no details about provider availability.|They arranged care with a midwife.||
+81478|Why change the timing of a new commute?|The writer was figuring out a new commute. Running late for work left them feeling frazzled.|They adjusted the timing of their trip.|They arrived on time that day.|
+82537|Why order glasses over contact lenses?|The writer was choosing between glasses and contact lenses. They described their reaction to the purchase but gave no earlier preference.|They ordered a new pair of glasses.|They loved the new glasses.|
+71789|Why accept an offer so soon after listing a car?|The writer listed an old car on Craigslist. Almost immediately, someone made an offer the writer considered very good.|They decided to sell the car.||
+72972|Why go to work after planning to take the day off?|The writer had planned to call off work for a day the previous week.|They changed their mind and went in.|Only then did they learn that a coworker they disliked was absent. They also got to leave early.|
+74094|Why spend so much on a wellness conference?|The writer was considering a wellness conference and described the tickets as expensive.|They decided to buy tickets.|They enjoyed being around people who shared their interests.|
+75438|Why sign up for online tasks?|The writer wanted to earn extra income. The account mentions no other ways of doing so.|They decided to open an Amazon Mechanical Turk account.||
+75607|Why make an exception to a habit of spending very little?|The writer earned little money and usually avoided buying things for themselves.|They made an exception and decided to buy themselves something nice.|They were happy about the purchase.|
+75960|Why try composing a tune after four months of lessons?|After four months of guitar lessons the writer felt they had mastered the instrument.|They decided to compose a tune.|They liked the result, received positive feedback and felt proud.|
+76803|What led the writer to start a video channel?|The writer described starting a project a few weeks earlier. They gave no details about an audience or intended content.|They decided to start their own YouTube channel.|They remembered it as a happy occasion.|
+77153|Why attend the school carnival?|The writer’s school was holding a carnival. The writer gave no advance reason for going.|They decided to attend.|They won a couple of challenging games and felt successful when they received a prize.|
+78096|Why sign up to become a Zumba instructor?|The writer had an opportunity to train as a Zumba instructor. They gave no details about previous teaching plans.|They signed up for the training.|They were happy about enrolling.|
+78633|Why keep a beachfront timeshare?|The writer owned a beachfront timeshare on the Florida coast and had considered selling it.|They decided to keep it.|They looked forward to spending more time with family at the beach.|
+78836|Why drive six hours each way for Easter after deciding to stay away?|Visiting family for Easter meant driving six hours there and six hours back. The length of the trip had led the writer to plan to stay away.|They changed their mind, drove home and spent Easter with their family. They did not say what changed their mind.|They reported having no regrets.|
+79337|Why go for a walk in heavy rain?|A soaking rain fell over the weekend. The writer had rain gear and an umbrella.|They put on the gear, took the umbrella and went for a walk.|They described the walk as peaceful.|
+79449|Why put household tasks on a list?|The writer had several things to do around the house. They gave no details about how they usually kept track of chores.|They made a to-do list.|A few weeks later they finished everything on it.|
+79664|Why start saving for a gaming mouse now?|The writer had long wanted to upgrade to a gaming mouse. They now felt the purchase was within reach.|They decided to start saving for the mouse.||
+79667|Why set aside a $400 windfall?|The writer won $400 on a ticket. They mentioned emergencies as a possible future use for the money.|They decided to set the winnings aside for emergencies.||
+81256|Why go jogging in the rain?|It was raining outside, and the writer liked rainy weather.|They decided to take a short jog to enjoy the sights and smells outside.||
+81847|Why try knitting a stuffed animal for the first time?|The writer had never knitted a stuffed animal before. They gave no reason for picking this project.|They decided to knit one.|They were pleased with how it turned out.|
+83209|Why get up so early, and why go to the beach?|The writer wanted to see the sunrise. The account mentions no other viewing spot.|They got up very early and went to the beach.|They judged it one of the best sunrises they had seen.|
+83820|Why order a submarine model after finding a collection online?|The writer came across a collection of models of their favorite submarines on eBay.|They decided to order one of the models.||
+84970|Why commit money to a future car purchase?|The writer wanted a new car. They gave no budget or deadline for buying it.|They committed to saving for the car.||
+71027|Why give this particular game to a coworker?|A coworker had long wanted a particular console game. The writer owned a copy.|They gave the game to the coworker as a present.|They felt happy about giving it.|
+71221|Why send the laptop away for repairs?|The writer’s laptop was malfunctioning. The account gives no details about the fault or how usable the laptop still was.|They sent it in for repair.|It came back working perfectly.|
+71235|Why give children toys anonymously?|Some children were going to visit their fathers in prison. The writer mentioned no personal connection to them.|The writer donated two teddy bears to the children anonymously.||
+71423|Why give concert tickets to the writer’s mother?|The writer’s mother had a favorite singer. The tickets were for that singer’s concert.|The writer gave their mother the concert tickets.|They saw how happy the gift made her.|
+71437|Why help a friend pick out a replacement car?|A friend had driven a car in poor condition for years and was choosing a replacement.|The writer helped her pick out a car.|The friend bought a Toyota Prius.|
+71475|Why donate notebooks and a pen?|The writer described the recipients as people with little money. The account gave no details about the supplies they needed.|The writer donated notebooks and a pen.||
+71577|Why help with the backyard work?|The writer wanted the backyard to look nice for the family.|They helped plant flowers and clean up the yard.||
+71695|Why give blood for the first time?|The writer had never given blood before. They mentioned how they felt afterward but gave no reason for starting that day.|They donated blood.|They felt good afterward.|
+71835|Why help with work at the mother’s house?|There was work to do at the writer’s mother’s house.|They helped their mother with the work.|Seeing her happy made them happy too.|
+72333|Why coach a child on his baseball swing?|The writer’s son was learning to swing a baseball bat.|The parent helped him improve his swing.|The boy was pleased with his improvement.|
+72874|Why give a child a hug and kiss at drop-off?|A parent was dropping their son off at daycare in the morning.|The parent gave him a big hug and a kiss.||
+73068|Why choose a messenger bag as a present?|The writer was giving their husband a present. They described his reaction but gave no details about his preferences beforehand.|They gave him a messenger bag.|He liked the gift.|
+73305|Why bring an album to a concert?|The writer had waited a long time for a concert and had front-row seats.|They brought an album hoping to get it signed.||
+73580|Why buy an older game console?|The writer wanted to play older games, including Final Fantasy IX.|They bought a first-generation PlayStation on eBay.||
+73589|Why pray at a newly built place of worship?|A place of worship had recently been built. The writer gave no details about their usual place of prayer.|They offered prayers at the new venue.||
+73677|Why send a child to swimming lessons outside school?|A parent was arranging a class for their son outside school for the first time.|They sent him to a 15-day swimming course.|He completed the course and did well. The parent felt proud.|
+73781|Why bake cookies for a partner?|The writer recalled doing something for their girlfriend the previous week. They mentioned no particular occasion or request.|They baked her a fresh batch of cookies.|They were happy about making them.|
+73802|Why take in a kitten found near the balcony?|The writer spotted a kitten alone near the balcony on a Sunday.|They gave the kitten shelter and a cup of milk.|They felt happy about helping the kitten.|
+74220|Why help record an album with a well-known musician?|A recording session involved a well-known trumpet player. The writer had a band of their own.|They helped record the album and arranged for their band to play with the trumpeter.||
+74380|Why volunteer at a school luncheon?|A high school was holding a lunch to thank its teachers. The writer had a child at the school.|The parent volunteered at the luncheon.|Teachers and administrators came over to praise their child, which delighted the parent.|
+71597|Why buy a used car after five months of taxis?|The writer had spent five months taking taxis everywhere.|They bought a used car.||
+71651|Why leave a job for good?|The writer described their job as extremely unpleasant and the workplace as toxic.|They left the job permanently.|Two months later they recalled being happy to have left.|
+71958|Why reconnect with a friend after years apart?|A close friend had known the writer since junior high. They had gone several years without seeing each other.|They met up again.|They enjoyed catching up.|
+72081|Why keep trying to make the perfect pie crust?|The writer described roughly 50 attempts to make a pie crust that met their standard.|They kept trying.|They finally made a crust they considered perfect and were surprised by their delight.|
+72263|Why keep working on a tractor leak for two years?|A tractor problem had troubled the writer for two years. The account gives no information about outside repair options.|They tracked a leak to a transmission seal and fixed it.||
+72464|Why submit the application after four months of work?|The writer had spent four months working on an application. They mentioned no deadline or other reason for the timing.|They submitted the application.||
+72966|Why keep playing a game for months?|The writer had been working through a video game for several months.|They kept playing.|They eventually beat the game.|
+73277|Why search for a scarce console in a retail store?|The writer wanted a Nintendo Classic Mini for their brother. The console was hard to find and resale prices were much higher.|They tracked one down and bought it at a retail store.|They avoided the resale markup.|
+73432|Why buy a newer phone after months of waiting?|The writer had wanted a newer phone for months. They credited their earnings with making the purchase possible.|They bought the newer phone.|They described it as a more capable tool for work.|
+73550|Why finally tackle a task after putting it off for a week?|The writer found a task annoying and had delayed it for a week.|They finally finished the task.||
+73555|Why pay for a long-sought training course?|The writer had been looking for a particular training course for a long time and could finally pay for it.|They paid for the training.|They completed it and saw that as a major achievement.|
+74143|Why buy a computer after months of saving?|The writer had spent months putting money aside for a computer.|They bought the new computer.||
+74323|Why visit a parent after a year apart?|The writer had gone a year without seeing their father. They gave no reason for the gap.|They visited him.||
+71118|Why replace the car after a pay raise?|The writer considered their car to be in very poor condition. They received a raise they had hoped for.|They bought a replacement car and cited the raise as the reason.||
+71145|Why take the dog back to the park after a long break?|It had been a long time since the writer and their dog had gone to the park.|They went back to the park together.|The dog was excited to see other dogs and immediately ran to play with them.|
+71603|Why finally go to a favorite band’s concert?|The writer had liked a band for years. Scheduling conflicts had kept them from seeing it perform live.|They attended one of the band’s concerts.||
+71617|Why spend a fine day at the beach?|The weather was very nice that day. The writer gave this as the reason for an outing.|They drove to the beach for the day.||
+71635|Why go to a local jazz club?|A friend was playing in a band at a local jazz club.|The writer went to the club to see their friend perform.||
+71647|Why buy a game console after a period of hard work?|The writer had been working especially hard and felt they deserved a reward.|They bought a PlayStation 4.||
+71757|Why take a parent shopping for clothes?|The writer’s mother had lost weight. The writer cited this as the reason for the trip.|They took their mother shopping for new clothes.||
+71983|Why go out for ice cream after a long break?|The writer had gone a long time without eating ice cream.|They went out to get some.|They linked their enjoyment to how long it had been.|
+72077|Why choose a giraffe shirt for an aunt?|The writer’s aunt had been watching a stream about a baby giraffe. The account leaves open when the writer learned about her interest.|They bought their aunt a shirt with a giraffe on it.|She was delighted to receive it after the stream ended.|
+72276|Why celebrate a birthday by going to a show together?|It was the writer’s boyfriend’s birthday. The account gives no details about his preferences or who planned the outing.|The couple went to a show together in New York City.||
+72558|Why buy shoes and clothes for a new job?|The writer had just gotten a new job. They mentioned no dress code or other details about the work.|They bought new shoes and clothes because of the job.||
+72568|Why attend a book festival?|The writer was interested in entering a particular field. They did not say whether they expected to meet people working in it.|They went to a Festival of Books.|They were excited to make contacts in that field.|
+72699|Why buy shoes the writer had wanted since childhood?|The writer had wanted a particular pair of shoes since childhood.|They bought the shoes, citing that longstanding wish.||
+72820|Why book a flight to Seattle for a two-city trip?|The traveler wanted to visit both Seattle and Portland that summer.|They bought a plane ticket to Seattle as part of that plan.||
+72988|Why travel home after more than a year?|The writer had gone more than a year without seeing their parents.|They went home to see them.||
+400000672|Why recommend deletion by referring to another editor’s argument?|Wikipedia editors were discussing whether to delete “Gorilla Paintball”. The editor agreed with the person who proposed deletion and mentioned a separate discussion about Kaneva. The comment gives no details of the original argument.|The editor recommended deleting the article.|Delete|100000101
+400000675|Why fold material into the Andre Agassi article?|Wikipedia editors were discussing whether to delete “Agassi's last two years”. The editor saw little reason to maintain a separate article about part of Andre Agassi’s career and questioned the value of a redirect.|The editor recommended trimming the material and merging it into the Andre Agassi article.|Delete|100000102
+400000679|Why recommend deleting an article with several alleged flaws?|Wikipedia editors were discussing whether to delete “Church of the Ascension (Clearwater, Florida)”. The editor questioned whether the subject merited an article and cited missing sources, original research and possible self-promotion.|The editor recommended deletion.|No consensus|100000104
+400000696|What would change this editor’s recommendation to delete?|Wikipedia editors were discussing whether to delete “Jockey Club Brown Sea Island”. The editor saw no adequate case for the subject’s significance and left room for someone to supply one.|The editor recommended deletion unless someone could show why the subject warranted an article.|Delete|100000107
+400000703|Why cite search results in support of keeping an article?|Wikipedia editors were discussing whether to delete “Carlos Petroni”. The editor pointed to roughly 14,000 Google results for the name Carlos Petroni. They gave no assessment of those results.|The editor recommended keeping the article.|Keep|100000109
+400000709|Why agree with two other editors about deletion?|Wikipedia editors were discussing whether to delete “Joseph Ayranikudy”. The editor agreed with the proposer and another contributor. They said the article had failed to establish the subject’s significance.|The editor recommended deletion.|Delete|100000111
+400000732|Why treat a professional card player as worth covering?|Wikipedia editors were discussing whether to delete “Tommi Hovi”. The editor argued that professional collectible card players who earn hundreds of thousands of dollars from playing warrant coverage.|The editor recommended keeping the article.|Keep|100000114
+400000746|Why keep an article about a less famous champion?|Wikipedia editors were discussing whether to delete “Brian Selden”. The editor saw the player as less prominent than some peers but pointed to a world championship and compared the player with other champions.|The editor recommended keeping the article.|Keep|100000116
+400000759|Why rely on policy references to recommend deletion?|Wikipedia editors were discussing whether to delete “Marc Bourdages”. The editor referred to the proposer’s citations of Wikipedia rules on verification, biographies and the scope of the encyclopedia. The comment added no case-specific details.|The editor recommended deletion.|Delete|100000118
+400000777|Why keep an article after removing personal commentary?|Wikipedia editors were discussing whether to delete “Ladies Bible Study”. The editor mentioned the removal of personal references and sections expressing opinions.|The editor supported keeping the article once those passages were removed.|Delete|100000120
+400000800|Why would a fan recommend deleting an article about Lost?|Wikipedia editors were discussing whether to delete “Lost Character Dossiers”. The editor liked the show Lost but regarded the material as excessive fan detail. They recalled that similar content had been removed from a page about the characters.|The editor recommended deletion.|Speedy deletion|100000124
+400000813|Why did some search results fail to persuade this editor?|Wikipedia editors were discussing whether to delete “Billy Bunkie The Science Junkie”. The topic was a series of blogs and YouTube videos. The editor found some material on Google and judged it insufficient to verify the claims or establish significance.|The editor recommended deletion.|Delete|100000127
+400000845|Why keep an article about a club?|Wikipedia editors were discussing whether to delete “Queer Alliance”. The editor described the club as the first of its kind in the country and said other groups, including universities, had copied its program nationwide.|The editor recommended keeping the article.|Delete|100000132
+400000856|Why object to deleting an article about independent music?|Wikipedia editors were discussing whether to delete “Karoliina Salminen”. The editor disputed the idea that lacking a record deal or sharing music independently justified deletion.|The editor recommended keeping the article.|Delete|100000136
+400000866|Why keep an article about a film before a formal announcement?|Wikipedia editors were discussing whether to delete “Saw IV”. The editor thought director James Wan had come close to announcing a fourth Saw film. In their view that addressed concerns about speculation.|The editor recommended keeping the article.|Delete|100000138
+400000870|Why mention the article creator’s editing history?|Wikipedia editors were discussing whether to delete “Greg Hawkins”. The editor agreed with the deletion proposal and added that the IP address that created the article had made no other contributions.|The editor recommended deletion.|Delete|100000140
+400000912|Why question an article based on the subject’s own publications?|Wikipedia editors were discussing whether to delete “Mathew Enoch Mount”. According to the editor, the only evidence of the subject’s significance came from the subject’s own website and a few self-published books.|The editor recommended deletion.|Delete|100000147
+400000927|Why delete an article whose contents were already available elsewhere?|Wikipedia editors were discussing whether to delete “Kull (Inheritance)”. The editor said the Urgal article covered all the same information more clearly. They also criticized the writing in the article under review.|The editor recommended deletion.|Delete|100000149
+400000933|Why keep a biography on the strength of its citations?|Wikipedia editors were discussing whether to delete “Dick Hardt”. The editor thought the citations appeared to meet Wikipedia’s biography criteria and offered another reference from Wired News.|The editor recommended keeping the article.|Keep|100000150
+400000986|Why delete an article about a possible future book?|Wikipedia editors were discussing whether to delete “Cringe”. The editor described the page as a rumor about a book that might be written in 2010 and said it offered almost no information.|The editor recommended deletion.|Speedy deletion|100000155

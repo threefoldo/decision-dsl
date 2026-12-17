@@ -1,9 +1,11 @@
 """Check the output of build_pages.py against the saved study records."""
 import gzip
 import json
+import re
 import unittest
 import yaml
 from collections import Counter, defaultdict
+from html import unescape
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
 
@@ -46,6 +48,15 @@ class PublishedPages(unittest.TestCase):
             self.assertTrue(path.is_file(), path)
         self.assertEqual({p for p in local.values() if p.name == "SKILL.md"},
                          set((root / ".claude/skills").glob("*/SKILL.md")))
+        for entry in index["entries"]:
+            path = local.get(entry["id"])
+            if path and path.name == "SKILL.md":
+                contents = path.read_text()
+                spec = yaml.safe_load(contents.split("---", 2)[1])
+                self.assertEqual(spec["name"], entry["id"])
+                self.assertEqual(spec["metadata"]["version"], entry["version"])
+                for ref in re.findall(r"\]\(([^):]+)\)", contents):
+                    self.assertTrue((path.parent / ref).is_file(), ref)
         for proc in config["work"]["processes"].values():
             self.assertIn(proc["index"], local)
             self.assertTrue((root / proc["dir"]).is_dir())
@@ -91,13 +102,45 @@ class PublishedPages(unittest.TestCase):
         rows = research.pdata("reconstruction-100", "cases.psv")[1:]
         names = {f"case-{row[0]}.html" for row in rows}
         self.assertEqual(len(names), 100)
-        self.assertEqual(names, {p for p in self.pages if p.startswith("case-")})
+        every_case = names.copy()
+        episodes = {f"case-narrativegraph-{row[0]}.html" for folder in ("narrative-graph-v2-1","narrative-graph-v2-1/stress")
+                    for row in research.pdata(folder,"stories.psv")[1:]}
+        self.assertEqual(len(episodes), 139)
+        self.assertTrue(episodes.isdisjoint(every_case))
+        every_case.update(episodes)
+        self.assertEqual(every_case, {p for p in self.pages if p.startswith("case-")})
+        self.assertEqual(every_case, {p for p in self.pages["cases.html"].links if p.startswith("case-")})
         for name in names:
             self.assertIn(name, self.pages["cases.html"].links)
             for key in ("reconstruction", "motives", "gaps"):
                 self.assertIn(key, self.pages[name].ids)
                 self.assertIn(f"run-{key}.html#lean", self.pages[name].links)
                 self.assertIn(f"run-{key}.html#replay", self.pages[name].links)
+
+    def test_narrativegraph_evidence_and_replay(self):
+        indexed = research.json_rows("narrative-graph-v2-1","ledger.jsonl")
+        for folder in ("narrative-graph-v2-1","narrative-graph-v2-1/stress"):
+            for key,actor,window,situation,a,b,proposed,decision,after,events in research.pdata(folder,"stories.psv")[1:]:
+                name = f"case-narrativegraph-{key}.html"
+                html = (SITE/name).read_text()
+                record = indexed[key]
+                self.assertIn("run-narrativegraph.html#result",self.pages[name].links)
+                self.assertIn("#problem",self.pages[name].links)
+                for text in (situation,decision,"A = "+a,"B = "+b,"show.py "+key):
+                    self.assertIn(research.e(text),html,key)
+                if after != "-":
+                    self.assertIn(research.e(after),html,key)
+                first = html.split('id="program">',1)[1].split("<pre><code>",1)[1].split("</code></pre>",1)[0]
+                p = json.loads(unescape(first))
+                self.assertEqual(p["id"],key)
+                self.assertTrue(all(n["phase"] == "before" for n in p["dots"]+p["context"]))
+                self.assertFalse(p["bridges"] or p["inventory"] or p["targets"])
+                self.assertEqual(html.count("<h3>Interpretation "), record["candidates"])
+                for event in record["events"]:
+                    for rule in event["rules"]:
+                        self.assertIn(rule,html,key)
+        self.assertIn("case-narrativegraph-Sai8xi5.1.html",self.pages["case-narrativegraph-Sai8xi5.3.html"].links)
+        self.assertIn("case-narrativegraph-H100011.1.html",self.pages["run-narrativegraph.html"].links)
 
     def test_case_outputs(self):
         cases = list(case_runs.cases())

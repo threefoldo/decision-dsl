@@ -1,0 +1,42 @@
+episode|source|context
+Sai8xi5.1|s:earlier_help s:desire_to_reciprocate s:birthday B:long_travel|o:reciprocity i:reciprocity:social_obligation f:B:honor_social_obligation
+Sai8xi5.2|s:no_weekend_tickets|-
+Sai8xi5.3|s:desire_to_reciprocate s:early_work s:heavy_workload A:long_travel A:time_opportunity_cost t:schedule_conflict|o:reciprocity i:reciprocity:social_obligation f:A:honor_social_obligation
+Sb53lbz.1|s:requested_lamp s:acceptable_price B:altruistic_support|-
+Sb53lbz.2|s:lamp_already_agreed s:game_costs_twice_as_much|-
+Sas7o9a.1|s:earnings_difference A:high_expense|-
+Sas7o9a.2|s:children_older s:income_need A:direct_contact_channel|-
+Sas7o9a.3|s:long_care_period s:request_to_work t:children_still_need_care t:unfair_request|-
+Sanh1tz.1|s:resale_intention|-
+Sanh1tz.2|s:installment_terms|-
+H59560.1|s:longstanding_taste B:high_expense|-
+H90694.1|s:price_worry s:promotion s:preferred_design B:feasible|-
+H90694.2|s:invitations_arrived|-
+H91841.1|s:concert_purpose B:long_travel B:social_emotional_friction|-
+H117468.1|s:usual_fatigue B:time_opportunity_cost|-
+H117468.2|s:earlier_omissions B:time_opportunity_cost|-
+H35481.1|s:planned_break|B:physical_exertion
+H32231.1|s:planned_car_trip s:no_car_nearby g:task_completion B:task_execution|-
+H32231.2|s:traveler_seeking_ride A:altruistic_support|-
+H68503.1|s:emergency_role s:crash_report s:fatality_expected A:altruistic_support|o:service i:service:social_obligation f:A:honor_social_obligation
+Sb930fl.1|s:identity_questioned s:offended s:clarification_aim B:direct_contact_channel|-
+Sb930fl.2|s:earlier_exchange B:direct_contact_channel|-
+H88309.1|s:reservation_unavailable s:neighboring_owner A:altruistic_support|-
+H88309.2|s:table_obtained B:feasible|-
+H86229.1|s:dog_missing A:task_execution|-
+H86229.2|s:failed_search s:alarm_armed A:task_execution|-
+Sb6jzhv.1|s:vacation s:no_expected_overlap|-
+Sb6jzhv.2|o:Easter s:coverage_reply s:store_open|-
+Sb6jzhv.3|s:travel_overlap B:blocked t:unavailable|-
+Sb6jzhv.4|o:Easter s:staff_unavailable s:store_open|-
+Sb6jzhv.5|s:outside_agreement s:coverage_request|-
+Sb6shz2.1|s:reported_platform_rule s:repeat_detection_aim A:task_execution|-
+H72712.1|g:task_completion s:source_found B:task_execution B:time_opportunity_cost|-
+H72712.2|s:task_completed|-
+H104242.1|s:trying_to_conceive s:nervous|r:B:missed_period u:missed_period
+H104242.2|s:missed_period|-
+Sb05ihg.1|s:exploration_aim r:A:comparison_complete u:comparison_complete B:direct_contact_channel|-
+Sb05ihg.2|s:multiple_conversations t:misleading_others A:direct_contact_channel|-
+Sa1w6d9.1|s:recording_proposal|-
+Sa1w6d9.2|s:partial_work s:short_deadline s:school_demands|A:time_opportunity_cost
+Sa1w6d9.3|s:delay_proposed t:blamed_writer|-

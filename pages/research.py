@@ -42,9 +42,16 @@ def details(title, content):
     return f'<details><summary>{e(title)}</summary><div class="pad">{content}</div></details>'
 
 
-def table(head, rows):
+def table(head, rows, *, stack=False):
     cells = "".join(f"<th scope=col>{e(k)}</th>" for k in head)
-    body = "".join("<tr>" + "".join(f"<td>{v}</td>" for v in row) + "</tr>" for row in rows)
+    def cell(i, value):
+        label = f' data-label="{e(head[i])}"' if stack else ""
+        # On phones the label and value occupy separate grid columns. Keep
+        # inline links, separators and line breaks together in the value column.
+        if stack and "<" in str(value):
+            value = f"<div>{value}</div>"
+        return f"<td{label}>{value}</td>"
+    body = "".join("<tr>" + "".join(cell(i,v) for i,v in enumerate(row)) + "</tr>" for row in rows)
     return f'<div class="scroll"><table><thead><tr>{cells}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
@@ -168,7 +175,7 @@ def runner(key, g, record):
     body += section("Reproduce this run", '<p>Start at the repository root with Lean and Lake available. '
         'The first Lean command checks the example or driver. A successful check may print nothing.</p>'
         + (f'<p>{e(g["needs"])}</p>' if "needs" in g else "")
-        + code(command) + '<p class="note">Ruby study commands compare generated files with saved results. They reuse recorded model replies. The study record includes source and setup notes.</p>'
+        + code(command) + ('<p class="note">The Python replay runs Lean and compares all traces with the saved results. No model calls are needed.</p>' if key == "narrativegraph" else '<p class="note">Ruby study commands compare generated files with saved results. They reuse recorded model replies. The study record includes source and setup notes.</p>')
         + file_view(g["record"]), "replay")
     return body + bar([("guide.html", "Reading a run"), ("experiments.html", "All experiments"), ("plan.html", "What comes next")])
 
@@ -221,6 +228,15 @@ def kept(items):
 def rule_source(*names):
     return details("Lean definitions · " + " · ".join(name for _, name in names),
                    "".join(lean_excerpt(f"DecisionPrinciples/{module}.lean", name) for module, name in names))
+
+
+def problem_statement(situation, decision, after, discussion):
+    rows = [("Situation", situation),
+            ("Editor’s recommendation" if discussion else "Recorded decision", decision)]
+    if after:
+        rows.append(("Discussion outcome" if discussion else "What happened afterward", after))
+    return '<dl class="problem-statement">' + "".join(
+        f'<dt>{label}</dt><dd>{e(value)}</dd>' for label, value in rows) + '</dl>'
 
 
 def case_inputs(case, source):
@@ -332,7 +348,7 @@ def casebook():
     index, pages = [], {}
     for i, (case, out) in enumerate(zip(cases, outputs, strict=True)):
         ident = out["source"]
-        problem, = questions[ident]
+        problem, situation, decision, after, discussion = questions[ident]
         if not problem.endswith("?"):
             raise ValueError(f"Missing problem for {ident}")
         f = case["request"]["factors"]
@@ -350,6 +366,7 @@ def casebook():
                       + f'<br>{e(case["labels"]["A"])}',e(fmt(pair["leaders"])),e(grade),e(state)))
         body = f"""<header class="lead case-brief" id="case">
           <div class="eyebrow">{sample} / {ident} · The problem</div><h1>{e(problem)}</h1>
+          <div class="problem-panel"><h2>Problem statement</h2>{problem_statement(situation, decision, after, discussion)}</div>
           {bar([("cases.html","All cases"),("#inputs","Situation factors"),("#runs","Lean runs"),("#replay","Replay"),("guide.html","Read the results")])}
         </header>"""
         body += case_inputs(case, references)
@@ -374,7 +391,7 @@ def casebook():
         pages[f"case-{ident}.html"] = (f"{ident} · {problem}", body + bar(nearby))
     body = intro("Decision records", "Follow one of 100 decisions",
         "Open a problem to inspect the coded inputs, shared Lean rules, intermediate choices and results.",
-        bar([("case-78836.html","Easter drive"),("case-83209.html","Sunrise"),("case-75443.html","Singing"),("#wiki","Wikipedia")]))
+        bar([("#narrativegraph","139 NarrativeGraph episodes"),("case-78836.html","Easter drive"),("case-83209.html","Sunrise"),("case-75443.html","Singing"),("#wiki","Wikipedia")]))
     head = ["ID","Problem and recorded action","Run 1 · goals","Basis","Run 3 · state"]
     for title,sample,anchor in [("Personal decisions · HappyDB",index[:80],"personal"),("Editorial recommendations · Wikipedia",index[80:],"wiki")]:
         body += section(title,table(head,sample),anchor)
@@ -576,6 +593,8 @@ def generate():
     pages["plan.html"] = ("Knowledge library plan",roadmap())
     pages["guide.html"] = ("Read a run",guide())
     attached = records(pages)
+    from narrativegraph import record as narrativegraph_record
+    attached["narrativegraph"] = narrativegraph_record(pages)
     for name, guide_data in GUIDES.items():
         pages[f"run-{name}.html"] = (guide_data["name"],runner(name,guide_data,attached[name]))
     return pages

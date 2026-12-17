@@ -1,0 +1,537 @@
+{
+  "version": "DecisionDSL v2 (DecisionPrinciples.V2.StoryGraph)",
+  "lean_verified": {
+    "rules": {
+      "ok": true,
+      "ruleCount": 18,
+      "wellFormed": true
+    },
+    "kb": {
+      "kbFacts": 22,
+      "ok": true,
+      "wellFormed": true
+    }
+  },
+  "total_cases": 2000,
+  "total_lean_evaluations": 10000,
+  "elapsed_seconds": 2.911,
+  "evaluations_per_second": 3435.8,
+  "universal_rule_count": 18,
+  "world_kb_fact_count": 22,
+  "interpretation": {
+    "scored": 1954,
+    "logically_connected": 1954,
+    "coverage_pct": 100.0,
+    "tier0_deductive": 265,
+    "tier1_precedence": 1430,
+    "tier2_abductive": 259,
+    "blocked": 0,
+    "unscored": 46,
+    "failed_to_connect": 0,
+    "mean_assumptions_per_scored_case": 1.08,
+    "by_domain": {
+      "Amazon": {
+        "deductive": 5,
+        "logically_connected": 19,
+        "abductive": 14,
+        "unscored": 4
+      },
+      "Exploration / Bandits": {
+        "deductive": 61,
+        "logically_connected": 82,
+        "precedence": 9,
+        "abductive": 12
+      },
+      "HappyDB": {
+        "deductive": 28,
+        "logically_connected": 140,
+        "abductive": 86,
+        "precedence": 26
+      },
+      "PersuasionForGood": {
+        "abductive": 92,
+        "logically_connected": 247,
+        "precedence": 86,
+        "deductive": 69
+      },
+      "Reddit SHP": {
+        "unscored": 23,
+        "abductive": 8,
+        "logically_connected": 13,
+        "deductive": 5
+      },
+      "Risk Lotteries": {
+        "precedence": 281,
+        "logically_connected": 366,
+        "abductive": 19,
+        "deductive": 66
+      },
+      "Scruples": {
+        "deductive": 27,
+        "logically_connected": 47,
+        "abductive": 18,
+        "precedence": 2
+      },
+      "Stack Exchange": {
+        "unscored": 19,
+        "abductive": 10,
+        "logically_connected": 14,
+        "deductive": 4
+      },
+      "Time Discounting": {
+        "precedence": 1026,
+        "logically_connected": 1026
+      }
+    },
+    "rule_usage_counts": {
+      "u_category_norm": 17,
+      "u_category_promotes": 1950,
+      "u_category_harms": 0,
+      "u_property_cost": 1742,
+      "u_norm_expects": 2,
+      "u_expectation_motivates": 2,
+      "u_goal_promotes": 1873,
+      "u_goal_harms": 0,
+      "u_cost_deters": 1742,
+      "u_unmet_prereq": 1,
+      "u_competing_forces": 1589,
+      "u_blocked_substitute": 0,
+      "u_connect_initial_plan": 0,
+      "u_connect_substitute": 0,
+      "u_connect_action_precedence": 872,
+      "u_connect_avoid_precedence": 715,
+      "u_connect_reversal": 0,
+      "u_connect_outcome": 0
+    },
+    "samples": [
+      {
+        "id": "PFG-497",
+        "domain": "PersuasionForGood",
+        "tier": "abductive",
+        "label": "abductive:unstated_valued_motive",
+        "assumptions": 3,
+        "steps": 8,
+        "rules": [
+          "u_category_promotes",
+          "u_property_cost",
+          "u_goal_promotes",
+          "u_cost_deters",
+          "u_competing_forces",
+          "u_connect_action_precedence"
+        ]
+      },
+      {
+        "id": "H86452",
+        "domain": "HappyDB",
+        "tier": "deductive",
+        "label": "deductive_zero_hypotheses",
+        "assumptions": 0,
+        "steps": 4,
+        "rules": [
+          "u_category_norm",
+          "u_category_promotes",
+          "u_goal_promotes"
+        ]
+      },
+      {
+        "id": "Sajxtba",
+        "domain": "Scruples",
+        "tier": "deductive",
+        "label": "deductive_zero_hypotheses",
+        "assumptions": 0,
+        "steps": 6,
+        "rules": [
+          "u_category_promotes",
+          "u_property_cost",
+          "u_goal_promotes",
+          "u_cost_deters"
+        ]
+      },
+      {
+        "id": "E02",
+        "domain": "Stack Exchange",
+        "tier": "abductive",
+        "label": "abductive:unstated_valued_motive",
+        "assumptions": 2,
+        "steps": 2,
+        "rules": [
+          "u_category_promotes",
+          "u_goal_promotes"
+        ]
+      },
+      {
+        "id": "R03",
+        "domain": "Reddit SHP",
+        "tier": "abductive",
+        "label": "abductive:unstated_valued_motive",
+        "assumptions": 2,
+        "steps": 5,
+        "rules": [
+          "u_category_norm",
+          "u_category_promotes",
+          "u_goal_promotes"
+        ]
+      },
+      {
+        "id": "A02",
+        "domain": "Amazon",
+        "tier": "deductive",
+        "label": "deductive_zero_hypotheses",
+        "assumptions": 0,
+        "steps": 4,
+        "rules": [
+          "u_category_promotes",
+          "u_goal_promotes"
+        ]
+      },
+      {
+        "id": "FND-dev-risk-0-1",
+        "domain": "Risk Lotteries",
+        "tier": "precedence",
+        "label": "precedence:harm_risk>seek_upside",
+        "assumptions": 1,
+        "steps": 9,
+        "rules": [
+          "u_category_promotes",
+          "u_property_cost",
+          "u_goal_promotes",
+          "u_cost_deters",
+          "u_competing_forces",
+          "u_connect_avoid_precedence"
+        ]
+      },
+      {
+        "id": "FND-dev-time-0-1",
+        "domain": "Time Discounting",
+        "tier": "precedence",
+        "label": "precedence:time_cost>maximize_reward",
+        "assumptions": 1,
+        "steps": 7,
+        "rules": [
+          "u_category_promotes",
+          "u_property_cost",
+          "u_goal_promotes",
+          "u_cost_deters",
+          "u_competing_forces",
+          "u_connect_avoid_precedence"
+        ]
+      },
+      {
+        "id": "FND-dev-explore-0-1",
+        "domain": "Exploration / Bandits",
+        "tier": "deductive",
+        "label": "deductive_zero_hypotheses",
+        "assumptions": 0,
+        "steps": 5,
+        "rules": [
+          "u_category_promotes",
+          "u_property_cost",
+          "u_goal_promotes",
+          "u_cost_deters"
+        ]
+      }
+    ]
+  },
+  "compression": {
+    "cases_per_universal_rule": 111.11,
+    "cases_per_kb_fact": 90.91,
+    "rules_fired_0hyp": 9,
+    "kb_facts_used_0hyp": 17,
+    "mean_cases_per_used_kb_fact": 241.8,
+    "mean_max_derivation_depth": 2.69,
+    "rule_usage_counts": {
+      "u_category_norm": 21,
+      "u_category_promotes": 1954,
+      "u_category_harms": 0,
+      "u_property_cost": 1745,
+      "u_norm_expects": 4,
+      "u_expectation_motivates": 4,
+      "u_goal_promotes": 1668,
+      "u_goal_harms": 0,
+      "u_cost_deters": 1745,
+      "u_unmet_prereq": 1,
+      "u_competing_forces": 1434,
+      "u_blocked_substitute": 0,
+      "u_connect_initial_plan": 0,
+      "u_connect_substitute": 0,
+      "u_connect_action_precedence": 0,
+      "u_connect_avoid_precedence": 0,
+      "u_connect_reversal": 0,
+      "u_connect_outcome": 0
+    },
+    "kb_usage_counts": {
+      "harms(unhealthy_choice, health_wellbeing)": 0,
+      "harms(unsafe_action, safety)": 0,
+      "imposes_cost(collateral_harm_risk, harm_risk)": 377,
+      "imposes_cost(high_expense, monetary_cost)": 253,
+      "imposes_cost(long_travel, travel_burden)": 9,
+      "imposes_cost(physical_exertion, physical_cost)": 71,
+      "imposes_cost(social_emotional_friction, emotional_cost)": 9,
+      "imposes_cost(time_opportunity_cost, time_cost)": 1026,
+      "instance_of(Easter, major_family_holiday)": 1,
+      "instance_of(felt_good, positive_feeling)": 0,
+      "instance_of(no_regrets, positive_feeling)": 0,
+      "norm_of(major_family_holiday, gather_with_family_in_person)": 1,
+      "norm_of(social_obligation, honor_social_obligation)": 20,
+      "promotes(altruistic_support, help_others)": 280,
+      "promotes(direct_contact_channel, social_connection)": 90,
+      "promotes(healthy_habit, health_wellbeing)": 40,
+      "promotes(higher_reward, maximize_reward)": 1385,
+      "promotes(higher_upside, seek_upside)": 366,
+      "promotes(novel_option, information_gain)": 59,
+      "promotes(safe_action, safety)": 13,
+      "promotes(task_execution, task_completion)": 110,
+      "promotes(valued_activity, personal_fulfillment)": 0
+    }
+  },
+  "control_failures": {
+    "silent_hypothesis": 0,
+    "decision_blindness_drop": 0,
+    "decision_blindness_flip": 0,
+    "adversarial_kb_non_interference": 0
+  },
+  "overall": {
+    "total": 2000,
+    "scored": 1954,
+    "unscored": 46,
+    "unopposed_match": 229,
+    "unopposed_conflict": 184,
+    "unopposed_precision_pct": 55.45,
+    "tension_open": 1425,
+    "tension_bridgeable": 1425,
+    "silent_open": 116
+  },
+  "by_domain": {
+    "Amazon": {
+      "total": 23,
+      "scored": 19,
+      "unopposed_match": 2,
+      "unopposed_conflict": 2,
+      "precision_pct": 50.0,
+      "tension_open": 0,
+      "tension_bridgeable": 0,
+      "silent_open": 15,
+      "unscored": 4
+    },
+    "Exploration / Bandits": {
+      "total": 82,
+      "scored": 82,
+      "unopposed_match": 50,
+      "unopposed_conflict": 12,
+      "precision_pct": 80.65,
+      "tension_open": 9,
+      "tension_bridgeable": 9,
+      "silent_open": 11,
+      "unscored": 0
+    },
+    "HappyDB": {
+      "total": 140,
+      "scored": 140,
+      "unopposed_match": 18,
+      "unopposed_conflict": 53,
+      "precision_pct": 25.35,
+      "tension_open": 21,
+      "tension_bridgeable": 21,
+      "silent_open": 48,
+      "unscored": 0
+    },
+    "PersuasionForGood": {
+      "total": 247,
+      "scored": 247,
+      "unopposed_match": 69,
+      "unopposed_conflict": 92,
+      "precision_pct": 42.86,
+      "tension_open": 86,
+      "tension_bridgeable": 86,
+      "silent_open": 0,
+      "unscored": 0
+    },
+    "Reddit SHP": {
+      "total": 36,
+      "scored": 13,
+      "unopposed_match": 3,
+      "unopposed_conflict": 1,
+      "precision_pct": 75.0,
+      "tension_open": 0,
+      "tension_bridgeable": 0,
+      "silent_open": 9,
+      "unscored": 23
+    },
+    "Risk Lotteries": {
+      "total": 366,
+      "scored": 366,
+      "unopposed_match": 66,
+      "unopposed_conflict": 19,
+      "precision_pct": 77.65,
+      "tension_open": 281,
+      "tension_bridgeable": 281,
+      "silent_open": 0,
+      "unscored": 0
+    },
+    "Scruples": {
+      "total": 47,
+      "scored": 47,
+      "unopposed_match": 19,
+      "unopposed_conflict": 5,
+      "precision_pct": 79.17,
+      "tension_open": 2,
+      "tension_bridgeable": 2,
+      "silent_open": 21,
+      "unscored": 0
+    },
+    "Stack Exchange": {
+      "total": 33,
+      "scored": 14,
+      "unopposed_match": 2,
+      "unopposed_conflict": 0,
+      "precision_pct": 100.0,
+      "tension_open": 0,
+      "tension_bridgeable": 0,
+      "silent_open": 12,
+      "unscored": 19
+    },
+    "Time Discounting": {
+      "total": 1026,
+      "scored": 1026,
+      "unopposed_match": 0,
+      "unopposed_conflict": 0,
+      "precision_pct": null,
+      "tension_open": 1026,
+      "tension_bridgeable": 1026,
+      "silent_open": 0,
+      "unscored": 0
+    }
+  },
+  "sample_matches": [
+    {
+      "id": "PFG-3854",
+      "domain": "PersuasionForGood",
+      "pred": "K",
+      "obs": "K",
+      "steps": 4
+    },
+    {
+      "id": "H86452",
+      "domain": "HappyDB",
+      "pred": "A",
+      "obs": "A",
+      "steps": 4
+    },
+    {
+      "id": "Sajxtba",
+      "domain": "Scruples",
+      "pred": "A",
+      "obs": "A",
+      "steps": 6
+    },
+    {
+      "id": "E06",
+      "domain": "Stack Exchange",
+      "pred": "B",
+      "obs": "B",
+      "steps": 4
+    },
+    {
+      "id": "R05",
+      "domain": "Reddit SHP",
+      "pred": "B",
+      "obs": "B",
+      "steps": 3
+    }
+  ],
+  "sample_tensions": [
+    {
+      "id": "PFG-13782",
+      "domain": "PersuasionForGood",
+      "obs": "G",
+      "bridgeable": true,
+      "steps": 6
+    },
+    {
+      "id": "Sb5bnpn",
+      "domain": "Scruples",
+      "obs": "B",
+      "bridgeable": true,
+      "steps": 20
+    },
+    {
+      "id": "H106151",
+      "domain": "HappyDB",
+      "obs": "B",
+      "bridgeable": true,
+      "steps": 6
+    },
+    {
+      "id": "FND-dev-risk-0-1",
+      "domain": "Risk Lotteries",
+      "obs": "R",
+      "bridgeable": true,
+      "steps": 8
+    },
+    {
+      "id": "FND-dev-time-0-1",
+      "domain": "Time Discounting",
+      "obs": "L",
+      "bridgeable": true,
+      "steps": 6
+    }
+  ],
+  "sample_conflicts": [
+    {
+      "id": "PFG-497",
+      "domain": "PersuasionForGood",
+      "pred": "K",
+      "obs": "G",
+      "title": "pages/own/site/case-pfg-497.html#problem"
+    },
+    {
+      "id": "PFG-2244",
+      "domain": "PersuasionForGood",
+      "pred": "K",
+      "obs": "G",
+      "title": "pages/own/site/case-pfg-2244.html#problem"
+    },
+    {
+      "id": "PFG-15413",
+      "domain": "PersuasionForGood",
+      "pred": "K",
+      "obs": "G",
+      "title": "pages/own/site/case-pfg-15413.html#problem"
+    },
+    {
+      "id": "PFG-2543",
+      "domain": "PersuasionForGood",
+      "pred": "K",
+      "obs": "G",
+      "title": "pages/own/site/case-pfg-2543.html#problem"
+    },
+    {
+      "id": "PFG-17785",
+      "domain": "PersuasionForGood",
+      "pred": "K",
+      "obs": "G",
+      "title": "pages/own/site/case-pfg-17785.html#problem"
+    },
+    {
+      "id": "PFG-17080",
+      "domain": "PersuasionForGood",
+      "pred": "K",
+      "obs": "G",
+      "title": "pages/own/site/case-pfg-17080.html#problem"
+    },
+    {
+      "id": "PFG-20043",
+      "domain": "PersuasionForGood",
+      "pred": "K",
+      "obs": "G",
+      "title": "pages/own/site/case-pfg-20043.html#problem"
+    },
+    {
+      "id": "PFG-12379",
+      "domain": "PersuasionForGood",
+      "pred": "K",
+      "obs": "G",
+      "title": "pages/own/site/case-pfg-12379.html#problem"
+    }
+  ]
+}

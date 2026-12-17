@@ -1,0 +1,23 @@
+source|predicate|subject|object|phase|basis|scope|limit
+kb/calendar|instance_of|Easter|major_family_holiday|before|calendar default|Households that mark Easter with family|The date alone cannot establish a household's practice.
+kb/culture|norm_of|major_family_holiday|gather_with_family_in_person|before|cultural default|Local traditions of gathering with family|Distance, different traditions or estrangement can defeat the expectation.
+kb/social|norm_of|social_obligation|honor_social_obligation|before|normative default|Situations with an identified obligation|An invitation or request alone cannot create an obligation.
+kb/health|promotes|healthy_habit|health_wellbeing|before|means and end|An activity classified as health-promoting in this setting|Classifying a particular action requires a separate premise.
+kb/health|harms|unhealthy_choice|health_wellbeing|before|means and end|An activity classified as detrimental in this setting|An unfamiliar activity is insufficient evidence of harm.
+kb/communication|promotes|direct_contact_channel|social_connection|before|means and end|Ways to reach a person|Two ways to contact a person may tie.
+kb/prosocial|promotes|altruistic_support|help_others|before|means and end|An action that provides support|The actor's desire to help requires separate evidence.
+kb/instrumental|promotes|task_execution|task_completion|before|means and end|Carrying out a step of an identified task|A step can fail. Bind the step to the same task and window.
+kb/safety|promotes|safe_action|safety|before|means and end|An option assessed as protective for a stated risk|A realized good outcome does not establish earlier expected safety.
+kb/safety|harms|unsafe_action|safety|before|means and end|An option identified as exposing someone to risk|Lack of information is insufficient to assign danger.
+kb/utility|promotes|higher_reward|maximize_reward|before|task policy|Comparable rewards under an explicit metric|Requires a valid comparison. The metric does not establish the chooser's utility.
+kb/utility|promotes|higher_upside|seek_upside|before|task policy|The higher attainable best outcome|A best payoff cannot establish its probability or desirability.
+kb/exploration|promotes|novel_option|information_gain|before|task policy|An opportunity to learn about a less familiar option|Fewer samples are a modeling proxy for novelty.
+kb/motivation|promotes|valued_activity|personal_fulfillment|before|generic conjecture|Fallback when no specific positive reason is available|Use only in a paired conjecture. It never earns evidence credit.
+kb/effort|imposes_cost|long_travel|travel_burden|before|cost default|A trip independently described as long|Phone calls and asynchronous replies carry no such implication.
+kb/effort|imposes_cost|physical_exertion|physical_cost|before|cost default|An explicitly effortful physical action|Analyst fit flags say nothing about physical effort.
+kb/finance|imposes_cost|high_expense|monetary_cost|before|cost default|A price represented as high in this setting|Neither donating nor a low balance alone establishes a high price.
+kb/time|imposes_cost|time_opportunity_cost|time_cost|before|cost default|Time spent in place of another use|For timed rewards this is an explicit task setting.
+kb/psychology|imposes_cost|social_emotional_friction|emotional_cost|before|cost default|Reported interpersonal or emotional difficulty|Refusal alone cannot establish discomfort.
+kb/risk|imposes_cost|collateral_harm_risk|harm_risk|before|cost default|An identified risk to another interest|Downside and uncertainty proxies in trials require explicit settings.
+kb/affect|instance_of|no_regrets|positive_feeling|after|retrospective coding|An express report of no regret|The report cannot validate a specific earlier motive.
+kb/affect|instance_of|felt_good|positive_feeling|after|retrospective coding|The actor reported a positive feeling|Someone else's reaction is a distinct event.

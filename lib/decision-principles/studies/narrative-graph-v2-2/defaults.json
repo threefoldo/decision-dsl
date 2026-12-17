@@ -1,0 +1,10 @@
+[
+  {
+    "id": "late_return_before_work",
+    "source": "narrative-graph-v2-2/README.md#schedule-default",
+    "circumstances": ["early_work"],
+    "properties": ["late_finish", "long_travel"],
+    "exceptions": ["protected_recovery_time"],
+    "property": "time_opportunity_cost"
+  }
+]

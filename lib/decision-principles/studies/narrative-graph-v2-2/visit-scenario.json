@@ -1,0 +1,9 @@
+{
+  "HappyDB-78836": {
+    "recordSha256": "55a41cc12b96a22a572368524d4057dc86679b809e509cdd1f2c64338b5601d9",
+    "premises": [
+      ["assumption", "comparison/visit-counts-as-family-gathering", "fulfills", "A", "gather_with_family_in_person"]
+    ],
+    "variants": {}
+  }
+}

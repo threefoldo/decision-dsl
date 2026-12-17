@@ -1,0 +1,18 @@
+{
+  "schema": "narrative-source/1",
+  "episode": "H32231.1",
+  "source": "H32231",
+  "sourceSha256": "040ba0b820269fd5d3cc86a15d042e426857fad78ab2f9171b622055d5b56a39",
+  "actor": "writer",
+  "reporter": "writer",
+  "window": "Looking for a ride",
+  "menu": [
+    {"key": "A", "meaning": "Abandon the search", "origin": "proposed"},
+    {"key": "B", "meaning": "Search by the roadside", "origin": "reported"}
+  ],
+  "claims": [
+    {"time": "before", "field": "goal", "subject": "writer", "values": ["travel_by_car"], "span": [0, 34], "sha256": "c43b75153d139a89518407a0334378df89c660c679111bd5285ec4e3a91fcafb"},
+    {"time": "before", "field": "circumstance", "subject": "writer", "values": ["no_car_nearby"], "span": [40, 70], "sha256": "61a11a31373208861c205c8b18f9d2eaa5b80b78aec506a5c568c73491b36a25"},
+    {"time": "decision", "field": "choice", "subject": "writer", "values": ["B"], "span": [73, 103], "sha256": "17296e31bdd63e31653a0f297e4e2fba648e77d20077795d75fa0b6f7ba3de0e"}
+  ]
+}

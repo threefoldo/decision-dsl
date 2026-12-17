@@ -1,0 +1,18 @@
+{
+  "schema": "narrative-source/1",
+  "episode": "H100696.1",
+  "source": "H100696",
+  "sourceSha256": "ba1990147d37ef38147de6e3f66ba13dc18ef13c0260419c19d53cc55f7f726e",
+  "actor": "writer",
+  "reporter": "writer",
+  "window": "Relocating",
+  "menu": [
+    {"key": "A", "meaning": "Sell the house", "origin": "reported"},
+    {"key": "B", "meaning": "Keep the house", "origin": "proposed"}
+  ],
+  "claims": [
+    {"time": "before", "field": "goal", "subject": "writer", "values": ["relocate"], "span": [17, 48], "sha256": "76f60135e1502ba6c103490278a358490d8868356885924689d5a5deb38b5471"},
+    {"time": "before", "field": "goal_condition", "subject": "writer", "values": ["relocate", "house_sold"], "span": [57, 92], "sha256": "2fd537a0a86faaeabe2acdde3887c784f55ea249070b72be3240f28b4efdcd84"},
+    {"time": "decision", "field": "choice", "subject": "writer", "values": ["A"], "span": [0, 15], "sha256": "0ee5dcfc19ceb30be95f74e011fba53ef6bf756f25ec63c3ce3e45f9dbd5be8d"}
+  ]
+}

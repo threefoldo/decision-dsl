@@ -1,0 +1,17 @@
+{
+  "schema": "narrative-source/1",
+  "episode": "H115686.1",
+  "source": "H115686",
+  "sourceSha256": "11625c1ec59d0b2978c654ab274081d3b5330f8e891db04404e2bd523a0df521",
+  "actor": "writer",
+  "reporter": "writer",
+  "window": "Voting by mail",
+  "menu": [
+    {"key": "A", "meaning": "Register for an absentee ballot", "origin": "reported"},
+    {"key": "B", "meaning": "Do not register for that ballot", "origin": "proposed"}
+  ],
+  "claims": [
+    {"time": "before", "field": "goal", "subject": "writer", "values": ["vote_by_mail"], "span": [36, 95], "sha256": "ca05376e6cc53f9b63faaedeb08c566c56738538a4fa9223cf4721f6037cce19"},
+    {"time": "decision", "field": "choice", "subject": "writer", "values": ["A"], "span": [0, 35], "sha256": "a714885a3f203eb1a46008af2691295b9761be41a64d07df24dba820692f5852"}
+  ]
+}
