@@ -1,0 +1,34 @@
+key|round|id|action|available|alone|focal|pause|promise|channel|social|outing|routes
+Sak03jb|1|A|Accept the group invitation|1|0|1|?|?|inPerson|1|1|participate
+Sak03jb|1|B|Accept the separate friend’s invitation|1|0|0|?|?|inPerson|1|1|participate
+Sak03jb|1|C|Decline both invitations|1|?|0|?|?|?|0|0|withdrawal
+Sak03jb|2|A|Keep the evening free of outings|1|?|0|?|?|?|0|0|withdrawal
+Sak03jb|2|B|Contact the separate friend and go out together|1|0|0|?|?|inPerson|1|1|participate
+Sb9f2kg|1|A|Decline the Monday invitation|1|?|0|?|?|?|0|?|withdrawal
+Sb9f2kg|1|B|Agree to meet the classmate on Monday|1|0|1|?|?|inPerson|1|?|contact
+Sb9f2kg|2|A|Agree to spend time with him before class|1|0|1|?|?|inPerson|1|?|contact
+Sb9f2kg|2|B|Decline the Tuesday invitation|1|?|0|?|?|?|0|?|withdrawal
+Sa0e9gu|1|A|Keep the original engagement|1|0|1|?|1|inPerson|1|1|meetStandard,contact
+Sa0e9gu|1|B|Go to the party instead|1|0|0|?|0|inPerson|1|1|participate
+Sa0e9gu|2|A|Accept the renewed party invitation|1|0|0|?|0|inPerson|1|1|participate
+Sa0e9gu|2|B|Meet the original friend and the extra guest|1|0|1|?|1|inPerson|1|1|meetStandard,contact
+Sa0ay83|1|A|Arrange to part after the date|1|?|0|1|?|?|0|0|rest
+Sa0ay83|1|B|Continue the date at home|1|0|1|?|?|inPerson|1|0|contact
+Sa0ay83|2|A|Welcome the partner home together|1|0|1|?|?|inPerson|1|0|contact
+Sa0ay83|2|B|Agree to separate trips home|1|?|0|1|?|?|0|0|rest
+Sad9bpa|1|A|Go out to meet the two friends|1|0|1|0|?|inPerson|1|1|participate
+Sad9bpa|1|B|Stay in and take a break|1|?|0|1|?|?|0|0|rest
+Sad9bpa|2|A|Invite the visitors to stay|1|0|1|?|?|inPerson|1|0|contact
+Sad9bpa|2|B|Ask the visitors to leave|?|?|0|1|?|?|0|0|rest
+Sa6pu2x|1|A|Decline the invitation|1|?|0|?|?|?|0|0|withdrawal
+Sa6pu2x|1|B|Join the couple at the restaurant|1|0|1|?|?|inPerson|1|1|participate
+Sa6pu2x|2|A|Join the group after reconsidering|1|0|1|?|?|inPerson|1|1|participate
+Sa6pu2x|2|B|Maintain the refusal|1|?|0|?|?|?|0|0|withdrawal
+Sa5f5qa|1|A|Meet the partner nearby|1|0|1|?|0|inPerson|1|?|contact
+Sa5f5qa|1|B|Keep the resolution to suspend visits|1|?|0|?|1|?|0|?|meetStandard
+Sa5f5qa|2|A|Keep the resolution even for a short visit|1|?|0|?|1|?|0|?|meetStandard
+Sa5f5qa|2|B|Agree to a ten-minute visit|1|0|1|?|0|inPerson|1|?|contact
+Sad7s15|1|A|Stay home to rest|1|?|0|1|?|?|0|0|rest
+Sad7s15|1|B|Go with the family to the party|1|0|1|0|?|inPerson|1|1|participate
+Sad7s15|2|A|Accept the renewed invitation|1|0|1|0|?|inPerson|1|1|participate
+Sad7s15|2|B|Stay home for the planned rest|1|?|0|1|?|?|0|0|rest

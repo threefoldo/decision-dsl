@@ -436,3 +436,70 @@ td .problem-statement dd { margin-bottom: 6px; }
   td[data-label]::before { content: attr(data-label); font-weight: 600; color: var(--muted); }
   td[data-label]:first-child { color: var(--proc); font-weight: 650; }
 }
+
+/* Preserve the original case of source identifiers, including long review hashes. */
+.source-id { overflow-wrap: anywhere; text-transform: none; letter-spacing: normal; }
+#verification aside { display: grid; gap: 8px; }
+#example .feature h3, .lead:has(a[href="#example"], a[href="#stopping"]) h1 { text-wrap: balance; }
+@media (min-width: 641px) and (max-width: 810px) {
+  #example ~ section :is(th, td), #tradeoffs :is(th, td), #stopping ~ section :is(th, td) { padding-inline: 6px; min-width: 0; }
+}
+@media (min-width: 641px) {
+  [id^="review-"] + .scroll td { overflow-wrap: normal; }
+  [id^="review-"] + .scroll td:nth-child(4) { min-width: 26ch; }
+  td[data-label="Access"], td[data-label="Goals"], td[data-label="Five principles"] { overflow-wrap: normal; }
+}
+
+/* Worked donation cases. Source text, study codes and Lean outputs are separate. */
+.pfg-brief h1 { max-width: 42ch; text-wrap: balance; }
+.pfg-brief .jump-bar { border: 0; gap: 6px 24px; margin-bottom: 10px; }
+.pfg-source { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(275px, 1fr); align-items: start; gap: 28px; }
+.pfg-source .problem-panel { position: sticky; top: 16px; gap: 14px; font-size: 15px; }
+.pfg-source .problem-statement { grid-template-columns: 1fr; gap: 3px; }
+.pfg-source .problem-statement dd + dt { margin-top: 10px; }
+.pfg-locator { font-variant-numeric: tabular-nums; }
+.pfg-chat, .pfg-gaps { margin: 0; }
+.pfg-chat { padding: 0; list-style: none; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.pfg-turn { display: grid; grid-template-columns: 103px 1fr; gap: 14px; padding: 13px 16px; font-size: 15px; }
+.pfg-turn + .pfg-turn { border-top: 1px solid var(--line); }
+.pfg-turn span { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.pfg-turn strong { display: block; font-size: 14px; }
+.pfg-turn.speaker-R strong { color: var(--proc); }
+.pfg-turn p { white-space: pre-wrap; }
+.pfg-turn:target { outline: 2px solid var(--proc); border-radius: 6px; background: var(--proc-bg); }
+#representation tr:has(:target) td { background: var(--proc-bg); }
+.pfg-cut { color: var(--wait); background: var(--wait-bg); padding: 9px 16px; font-size: 14px; font-weight: 600; }
+.pfg-brief ~ section { gap: 14px; }
+.pfg-brief ~ section h3 { margin-top: 12px; }
+.pfg-brief ~ section p { max-width: 82ch; }
+.pfg-brief ~ section > .scroll { border-radius: 7px; }
+.pfg-brief ~ section td { padding: 12px; }
+.pfg-brief ~ section td code, .pfg-equation code { display: inline-block; margin: 1px 0; }
+.pfg-gaps { padding-left: 18px; }
+.pfg-gaps li + li { margin-top: 5px; }
+@media (min-width: 641px) {
+  #representation th:first-child, #derivation th:first-child { width: 18%; }
+  #representation th:nth-child(2):nth-last-child(3) { width: 38%; }
+  #derivation th:nth-child(3):nth-last-child(2) { max-width: 38ch; }
+  .pfg-brief ~ section td { min-width: 12ch; }
+}
+@media (max-height: 690px), (max-width: 850px) {
+  .pfg-source .problem-panel { position: static; }
+}
+@media (max-width: 850px) {
+  .pfg-source { grid-template-columns: 1fr; gap: 16px; }
+  .pfg-source .problem-panel { order: -1; gap: 6px; padding: 11px 14px; }
+  .pfg-source .problem-panel .note { display: none; }
+  .pfg-source .problem-statement { display: block; }
+  .pfg-source .problem-statement dt, .pfg-source .problem-statement dd { display: inline; }
+  .pfg-source .problem-statement dt::after { content: " · "; }
+  .pfg-source .problem-statement dd + dt::before { content: "\A"; white-space: pre; }
+  .pfg-locator { font-size: 14px; }
+}
+@media (max-width: 640px) {
+  .pfg-turn { grid-template-columns: 1fr; gap: 4px; padding: 12px 14px; }
+  .pfg-turn strong { display: inline; margin-right: 5px; }
+  .pfg-brief .jump-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .pfg-brief ~ section td[data-label] { grid-template-columns: 35% minmax(0,1fr); padding: 5px 10px; }
+  .pfg-brief ~ section td[data-label]::before { font-size: 13px; }
+}

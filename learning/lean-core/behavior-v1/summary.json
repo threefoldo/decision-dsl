@@ -1,0 +1,335 @@
+{
+  "donations": {
+    "early": {
+      "byPrinciple": {
+        "avoidUncertainty": 16,
+        "help": 71,
+        "opportunityCost": 7,
+        "protectReserve": 8,
+        "verification": 2
+      },
+      "conditionalTrust": {
+        "K": [
+          "7660"
+        ]
+      },
+      "controls": {
+        "neither": {
+          "combined": {
+            "G": 8,
+            "GK": 5,
+            "K": 25,
+            "none": 173
+          },
+          "givingMenus": {
+            "additional": 9,
+            "baseline": 4,
+            "combined": 13
+          }
+        },
+        "noNeed": {
+          "combined": {
+            "G": 8,
+            "GK": 5,
+            "K": 27,
+            "none": 171
+          },
+          "givingMenus": {
+            "additional": 9,
+            "baseline": 4,
+            "combined": 13
+          }
+        },
+        "noRequirement": {
+          "combined": {
+            "G": 62,
+            "GK": 16,
+            "K": 14,
+            "none": 119
+          },
+          "givingMenus": {
+            "additional": 9,
+            "baseline": 71,
+            "combined": 78
+          }
+        },
+        "original": {
+          "combined": {
+            "G": 61,
+            "GK": 17,
+            "K": 15,
+            "none": 118
+          },
+          "givingMenus": {
+            "additional": 9,
+            "baseline": 71,
+            "combined": 78
+          }
+        }
+      },
+      "directionCounts": {
+        "0": 123,
+        "1": 76,
+        "2": 12
+      },
+      "directionalPaths": 104,
+      "gapCounts": {
+        "1": 11,
+        "2": 26,
+        "3": 67
+      },
+      "verification": {
+        "chain only": 2,
+        "neither": 208,
+        "standard only": 1
+      },
+      "zeroGaps": 0
+    },
+    "full": {
+      "byPrinciple": {
+        "avoidUncertainty": 21,
+        "help": 79,
+        "honorDuty": 4,
+        "opportunityCost": 27,
+        "protectReserve": 21,
+        "sharedAuthority": 1,
+        "verification": 11
+      },
+      "conditionalTrust": {
+        "GK": [
+          "1215",
+          "15830",
+          "18311"
+        ],
+        "K": [
+          "18036",
+          "4894",
+          "7660"
+        ]
+      },
+      "controls": {
+        "neither": {
+          "combined": {
+            "G": 22,
+            "GK": 7,
+            "K": 49,
+            "none": 133
+          },
+          "givingMenus": {
+            "additional": 10,
+            "baseline": 20,
+            "combined": 29
+          }
+        },
+        "noNeed": {
+          "combined": {
+            "G": 21,
+            "GK": 8,
+            "K": 57,
+            "none": 125
+          },
+          "givingMenus": {
+            "additional": 10,
+            "baseline": 20,
+            "combined": 29
+          }
+        },
+        "noRequirement": {
+          "combined": {
+            "G": 60,
+            "GK": 27,
+            "K": 29,
+            "none": 95
+          },
+          "givingMenus": {
+            "additional": 11,
+            "baseline": 80,
+            "combined": 87
+          }
+        },
+        "original": {
+          "combined": {
+            "G": 57,
+            "GK": 30,
+            "K": 35,
+            "none": 89
+          },
+          "givingMenus": {
+            "additional": 11,
+            "baseline": 80,
+            "combined": 87
+          }
+        }
+      },
+      "directionCounts": {
+        "0": 92,
+        "1": 93,
+        "2": 26
+      },
+      "directionalPaths": 164,
+      "gapCounts": {
+        "1": 33,
+        "2": 69,
+        "3": 62
+      },
+      "verification": {
+        "both": 5,
+        "chain only": 6,
+        "neither": 199,
+        "standard only": 1
+      },
+      "zeroGaps": 0
+    },
+    "n": 211
+  },
+  "narratives": {
+    "bothKeys": [
+      "H106151",
+      "Sa7kj8e",
+      "Sabmdwi",
+      "Sagdkvu",
+      "Salw4s1",
+      "Saw5k19",
+      "Sb2gpgu",
+      "Sb985mb"
+    ],
+    "controls": {
+      "base": {
+        "states": {
+          "conflict": 9,
+          "noReason": 22,
+          "single": 36
+        },
+        "transitions": {
+          "unchanged": 67
+        }
+      },
+      "empty": {
+        "states": {
+          "noReason": 67
+        },
+        "transitions": {
+          "conflict to noReason": 9,
+          "single to noReason": 36,
+          "unchanged": 22
+        }
+      },
+      "noCues": {
+        "states": {
+          "conflict": 2,
+          "noReason": 31,
+          "single": 34
+        },
+        "transitions": {
+          "conflict to single": 7,
+          "single to noReason": 9,
+          "unchanged": 51
+        }
+      },
+      "noGoals": {
+        "states": {
+          "conflict": 1,
+          "noReason": 51,
+          "single": 15
+        },
+        "transitions": {
+          "conflict to noReason": 4,
+          "conflict to single": 4,
+          "single to noReason": 25,
+          "unchanged": 34
+        }
+      },
+      "noOrder": {
+        "states": {
+          "conflict": 11,
+          "noReason": 22,
+          "single": 34
+        },
+        "transitions": {
+          "single to conflict": 2,
+          "unchanged": 65
+        }
+      },
+      "noStandards": {
+        "states": {
+          "conflict": 6,
+          "noReason": 28,
+          "single": 33
+        },
+        "transitions": {
+          "conflict to single": 3,
+          "single to noReason": 6,
+          "unchanged": 58
+        }
+      },
+      "noStated": {
+        "states": {
+          "conflict": 6,
+          "noReason": 32,
+          "single": 29
+        },
+        "transitions": {
+          "conflict to single": 3,
+          "reversal": 1,
+          "single to noReason": 10,
+          "unchanged": 53
+        }
+      }
+    },
+    "credit": {
+      "0 keys, noReason": 22,
+      "0 keys, single": 6,
+      "1 keys, conflict": 3,
+      "1 keys, single": 28,
+      "2 keys, conflict": 6,
+      "2 keys, single": 2
+    },
+    "goalStates": {
+      "conflict": 8,
+      "open": 28,
+      "single": 31
+    },
+    "menus": {
+      "assumed": {
+        "fits": {
+          "match": 15,
+          "open": 17,
+          "rival": 1
+        },
+        "n": 33,
+        "states": {
+          "conflict": 2,
+          "noReason": 15,
+          "single": 16
+        }
+      },
+      "explicit": {
+        "fits": {
+          "match": 16,
+          "open": 14,
+          "rival": 4
+        },
+        "n": 34,
+        "states": {
+          "conflict": 7,
+          "noReason": 7,
+          "single": 20
+        }
+      }
+    },
+    "n": 67,
+    "orderAndEffects": {
+      "n": 11,
+      "robust": {
+        "noOrder": {
+          "actorOnly": 0,
+          "report": 0
+        },
+        "original": {
+          "actorOnly": 0,
+          "report": 1
+        }
+      }
+    }
+  }
+}

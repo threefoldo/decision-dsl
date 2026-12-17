@@ -1,0 +1,241 @@
+{
+  "H": {
+    "all": {
+      "base": {
+        "open": 15,
+        "single": 4
+      },
+      "grade": {
+        "alignedOnly": 2,
+        "noAnchor": 16,
+        "rivalOnly": 1
+      },
+      "n": 19,
+      "newlyAligned": [
+        "H36587",
+        "H82998"
+      ],
+      "triggered": 3
+    },
+    "assumed": {
+      "base": {
+        "open": 14,
+        "single": 4
+      },
+      "grade": {
+        "alignedOnly": 2,
+        "noAnchor": 16
+      },
+      "n": 18,
+      "newlyAligned": [
+        "H36587",
+        "H82998"
+      ],
+      "triggered": 2
+    },
+    "explicit": {
+      "base": {
+        "open": 1
+      },
+      "grade": {
+        "rivalOnly": 1
+      },
+      "n": 1,
+      "newlyAligned": [],
+      "triggered": 1
+    },
+    "focused": {
+      "base": {
+        "open": 5
+      },
+      "grade": {
+        "alignedOnly": 2,
+        "noAnchor": 3
+      },
+      "n": 5,
+      "newlyAligned": [
+        "H36587",
+        "H82998"
+      ],
+      "triggered": 2
+    },
+    "hit": {
+      "base": {
+        "open": 5,
+        "single": 2
+      },
+      "grade": {
+        "noAnchor": 6,
+        "rivalOnly": 1
+      },
+      "n": 7,
+      "newlyAligned": [],
+      "triggered": 1
+    },
+    "miss": {
+      "base": {
+        "open": 4,
+        "single": 1
+      },
+      "grade": {
+        "noAnchor": 5
+      },
+      "n": 5,
+      "newlyAligned": [],
+      "triggered": 0
+    },
+    "reviewed": 45,
+    "revision": {
+      "base": {
+        "open": 1,
+        "single": 1
+      },
+      "grade": {
+        "noAnchor": 2
+      },
+      "n": 2,
+      "newlyAligned": [],
+      "triggered": 0
+    }
+  },
+  "S": {
+    "all": {
+      "base": {
+        "contrary": 3,
+        "open": 13,
+        "single": 22
+      },
+      "grade": {
+        "alignedOnly": 7,
+        "bothSides": 1,
+        "noAnchor": 27,
+        "rivalOnly": 3
+      },
+      "n": 38,
+      "newlyAligned": [
+        "Saesvfr",
+        "Sb4ut3x"
+      ],
+      "triggered": 16
+    },
+    "assumed": {
+      "base": {
+        "contrary": 1,
+        "open": 4,
+        "single": 7
+      },
+      "grade": {
+        "alignedOnly": 3,
+        "noAnchor": 9
+      },
+      "n": 12,
+      "newlyAligned": [
+        "Sb4ut3x"
+      ],
+      "triggered": 3
+    },
+    "explicit": {
+      "base": {
+        "contrary": 2,
+        "open": 9,
+        "single": 15
+      },
+      "grade": {
+        "alignedOnly": 4,
+        "bothSides": 1,
+        "noAnchor": 18,
+        "rivalOnly": 3
+      },
+      "n": 26,
+      "newlyAligned": [
+        "Saesvfr"
+      ],
+      "triggered": 13
+    },
+    "focused": {
+      "base": {
+        "contrary": 1,
+        "open": 3,
+        "single": 4
+      },
+      "grade": {
+        "alignedOnly": 1,
+        "noAnchor": 6,
+        "rivalOnly": 1
+      },
+      "n": 8,
+      "newlyAligned": [
+        "Saesvfr"
+      ],
+      "triggered": 4
+    },
+    "hit": {
+      "base": {
+        "contrary": 1,
+        "open": 4,
+        "single": 9
+      },
+      "grade": {
+        "alignedOnly": 4,
+        "bothSides": 1,
+        "noAnchor": 9
+      },
+      "n": 14,
+      "newlyAligned": [],
+      "triggered": 6
+    },
+    "miss": {
+      "base": {
+        "open": 1,
+        "single": 6
+      },
+      "grade": {
+        "alignedOnly": 1,
+        "noAnchor": 5,
+        "rivalOnly": 1
+      },
+      "n": 7,
+      "newlyAligned": [],
+      "triggered": 3
+    },
+    "reviewed": 54,
+    "revision": {
+      "base": {
+        "contrary": 1,
+        "open": 5,
+        "single": 3
+      },
+      "grade": {
+        "alignedOnly": 1,
+        "noAnchor": 7,
+        "rivalOnly": 1
+      },
+      "n": 9,
+      "newlyAligned": [
+        "Sb4ut3x"
+      ],
+      "triggered": 3
+    }
+  },
+  "all": {
+    "base": {
+      "contrary": 3,
+      "open": 28,
+      "single": 26
+    },
+    "grade": {
+      "alignedOnly": 9,
+      "bothSides": 1,
+      "noAnchor": 43,
+      "rivalOnly": 4
+    },
+    "n": 57,
+    "newlyAligned": [
+      "H36587",
+      "H82998",
+      "Saesvfr",
+      "Sb4ut3x"
+    ],
+    "triggered": 19
+  }
+}

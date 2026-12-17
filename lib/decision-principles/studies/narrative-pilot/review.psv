@@ -1,0 +1,91 @@
+key|status|lines|note
+E01|pending|1,11,12,14,17|The instructor asks whether an admission should change the penalty. Some zeros were communicated, but the response-dependent policy remains an open question.
+E02|reported|7,9,10,12,15,16|The writer and team assigned a different development environment instead of the usual one. Later staffing plans form separate decisions.
+E03|reported|2,3,4,6|The joint choice of game format precedes the disagreement over the score. Asking how to stop playing is a different question.
+E04|otherActor|4,6,9|The writer proposes hypothetical tuition policies for universities. No university decision by the writer is reported.
+E05|pending|7,9,10,11,12|The traveller distinguishes two itineraries but has not reported which was taken.
+E06|reported|2,3,4,10,11|The driver describes the two sides of the road in discussing the pass. An earlier signal was suggested only in hindsight.
+E07|forced|17,27,28|The writer decided to send a clarification. An appeal was explicitly unavailable and silence is an unstated alternative.
+E08|reported|6,29,30|The team repeatedly chose how much of its scheduled reflection period to use. The larger culture question has no resolution.
+E09|reported|3,4,5|The parent chose which wording to encourage during a game. The child's later use in other situations is a separate event.
+E10|pending|6,7,17,19,42,61,64,65|The organizer gave the applicant a deadline and the possibility of withdrawal. The post asks about the exchange and leaves participation unresolved.
+E11|reported|2,3,10,11,23,30,31|The writer contrasts repeatedly seeking book lists with starting the material. The later degree attempt is separate.
+E12|noPair|3,4,14,16,17,19|Earlier housing is background. A cautious prior conversation and concern about a future confrontation do not establish two options considered together.
+E13|otherActor|22,23,24,29,30,33|The competing responses are the child's. The writer asks how to help and does not describe choosing between two specific interventions at the same time.
+E14|pending|11,23,24,25,26,27,28|The writer contrasts a message with seeing the guest. Neither the method nor a change of invitation is settled.
+E15|pending|3,5,6,7|Two ways to approach a prospective coworker are mentioned. No contact is confirmed.
+E16|reported|2,3,4,5|The guest describes a specific exception to an explicit dietary practice. The later plan to ask hosts is a different comparison.
+E17|many|4,5,6|Ignoring, replying briefly and expressing dislike are live responses in the same recurring situation. A usual reply is not a single observed trial.
+E18|noPair|4,6,10,13,14|The writer asks how suspension works. No purchase or use decision between designs is given.
+E19|noPair|3,20,23,41,42,68|The writer reports training phases. The bar weight was unknown at purchase, and the successive rest intervals are not presented as rival choices on a single occasion.
+E20|otherActor|2,3,8,9,10,11,12|The question describes possible management practices in a generic startup. No specific decision by the author is documented.
+E21|noActor|1,2|Building and buying are named, but this is a general request for pros and cons with no identified personal decision.
+E22|noPair|3,11,13,15|The writer asks for the origin and validity of a statistical claim.
+E23|pending|2,4,5,7|The writer names a book and an app for a family project. Further suggestions are invited but no third concrete option or choice is reported.
+E24|reported|10,11|The writer explicitly stopped repeating an invitation after two attempts. The later question about feelings is distinct.
+E25|noPair|2,3,12,15|The writer checks two services while investigating missing information, without contrasting them as actions to choose between.
+E26|noActor|2,6,10|The author was absent from the incident and asks a hypothetical question. No personal decision is reported.
+E27|many|3,4,6,9,10,11|The exercise asks for a combination drawn from several languages in a hypothetical travel pattern.
+E28|forced|3,6|The planned trip was denied. The writer describes a single remaining way home.
+E29|noActor|1,4,5,6,7|A question about equivalence between strategies supplies no personal choice or stated decision point.
+E30|noActor|1,2,3|The question asks for a list of mountains meeting a criterion rather than describing a choice of ascent.
+R01|pending|1,5,6,7|The original poster names two possible purchases. Reporting the loss and the status assigned to the report are separate.
+R02|noPair|10,11,17,18,19|The author describes successive attempts to resolve a dispute. A suggestion to wait has no explicit alternative planting date or response.
+R03|reported|9,10,11|The pedestrian explicitly declined an offered hug. Later events do not supply an earlier attitude.
+R04|reported|6,7,12,15|The applicant distinguishes disclosure from withholding details at an interview. Questions about later correspondence do not establish a second decision.
+R05|reported|7,8,9,10,11,12|The seller offered a check before signing and reports the actual joint course after the buyer insisted. The later refund request is separate.
+R06|reported|5,10,11,12,14,18|A specific service location was chosen for the new appointment. Towing was suggested only retrospectively.
+R07|otherActor|2,4,5,6|An embedded conversation is between other people. The writer retained a record and asks about reporting, with no second concrete action specified.
+R08|reported|5,6,8,9,10,13|The owner explicitly chose not to seek the unpaid balance of the initial request. Later observations about finances are excluded.
+R09|pending|1,8,9,10|A request for a return call and the stated plan not to respond are explicit. A delay in replying does not document the final response.
+R10|reported|4,5,6,8|The worker's response to a standby request contrasts being on call with keeping prior plans. The later tutorial and stopped replies are separate.
+R11|pending|41,43,45,46,47|A family decision earlier in the account is attributed to others. The writer's own alternatives for handling the later dispute are explicit but unresolved.
+R12|noPair|9,10,14,20,22,23|The delivery practices concern another actor. The writer describes successive and potentially complementary attempts to recover a cost.
+R13|pending|6,11,12,14,16,17,18|The employee describes hesitation about waiving group coverage. Neither signing nor a final refusal is recorded.
+R14|many|7,10,12,21|The internal offer, keeping the current job and leaving for another employer are distinct. The final response is unknown.
+R15|reported|3,4|The writer postponed collection while considering other providers. No eventual collection outcome is given.
+R16|forced|6,9,11|The employee requested a call instead of texting, but the supervisor denied the call. A request is not evidence of access to both channels.
+R17|pending|6,18,19,26,27|An earlier aside gives an attitude without a documented response. The parent's own pending choice concerns feedback on a proposal, not authority over the final terms.
+R18|noPair|1,2,4,5|The update reports hiring an attorney and an outcome. No competing course for the writer is documented in this post.
+R19|pending|2,3,4,8,13|A landlord presented two timing options. A further request to stay with the new owner did not produce an offer.
+R20|pending|9,10,11,12,13,14|The writer states opposition to remaining at the workplace but does not report communicating a decision on the proposed shift change. The wider question lists multiple possibilities.
+R21|noPair|1,2,4,5|The writer describes different actions in different stages of driving. No pair is contrasted for the same stage.
+R22|noPair|1,2|The writer describes an incident and asks what options exist without naming any.
+R23|noPair|1,2|A budget and desired features are supplied but there is no pair of candidate vehicles.
+R24|otherActor|1,12,13,14,21|A forwarded message describes other people's actions and possible obligations. The writer does not face those alternatives.
+R25|forced|3,4,5,8,9|The account describes inability to commute and a temporary accommodation, followed by a return. It does not establish free choice between settings for the same period.
+R26|otherActor|1,2,4,6|The question is about actions by a residential facility. The writer was not the decision maker.
+R27|noPair|8,9,10,11|The author mentions a planned call and a desired outcome, without describing two alternative responses.
+R28|noActor|1,2,3|This is a question about a design feature rather than a particular driver's action.
+R29|noPair|2,4,5|The writer intends to include a workplace issue in a plan and asks for possible wording. No alternatives are specified.
+R30|many|5,6,7,13|The landlord proposes painting or paying for it. The tenant is also considering disputing the demand, so selecting just two would drop a live alternative.
+A01|otherActor|2,3,23,50,75,77|The reviewer compares novels and describes choices made by characters. No pair of personal actions is contrasted.
+A02|reported|3,9,10,21,24,26|The newest update explicitly contrasts a personal repair attempt with buying a replacement component. An earlier purchase of another printer is separate.
+A03|reported|19,20,21|The reviewer names the source of the initial purchase and explicitly contrasts it with the online channel. Later personal experiences have no bearing on that choice.
+A04|otherActor|2,8,17|The alternatives concern a manufacturer's product design. Other devices are evaluated without a reported choice to switch.
+A05|reported|3,4,7,12,15|The reviewer explicitly separates the purchase channel from the review site. The later payment constraint and service history are separate.
+A06|reported|2,28|The reviewer explicitly chooses the subject of the review. This is a writing decision rather than evidence of a prior product preference.
+A07|reported|4,5,6,7,9|The reviewer explicitly abandoned one installation method to use another. The later quality update is separate.
+A08|reported|5,6,7,9|The writer cancelled the premium service and identified the cost of keeping it. Taking an earlier trial did not explicitly contrast two options. A later thought of renewing is separate.
+A09|noPair|4,15,16,20|The writer plans to replace a chain. Returning the item is counterfactual under a different arrangement, with no actual return reported.
+A10|reported|5,8,10,11,12|Failure of the app forced a browser setup. Within that setup the writer explicitly contrasted two ways of accessing the interface.
+A11|forced|2,4,7,8|A different purchase appears only in hindsight. Returning the pens was ruled out by the next-day need. There is no reported choice between two replacement offers.
+A12|reported|4,5,9|The reviewer contrasted a seller feedback channel with the current review for the time being. The ability to complete seller feedback was uncertain.
+A13|reported|2,7,8,9|The rating itself is the reported choice. The two possible marks come from the writer's account. No rating is used as evidence of an earlier purchase.
+A14|reported|3,4,5|Before finding a specialty offer the reviewer describes wanting a general subscription but explicitly abstaining for years. No choice between current plans is implied.
+A15|pending|10,12|The reviewer describes a plan to revisit the magazine and reluctance to renew. Neither a renewal nor a completed period of deferral is reported.
+A16|pending|4,5,6,43|The reviewer names two possible packing approaches without reporting which was used. A larger tent is counterfactual. A later return does not answer the packing question.
+A17|otherActor|3,8,10,12|The producer chose the running order. The reviewer expresses preferences among recordings without a personal choice between two actions.
+A18|noPair|2,4,5,8,9,10|The speakers were bought at different times for different settings. The reviewer does not report comparing them as purchase alternatives.
+A19|pending|3,4,7,8,9,10|The writer explicitly raises a possible switch to touch monitoring during future workouts. The subsequent warranty question has three options.
+A20|reported|2,3,4,7|Store and online purchasing are explicitly contrasted. The product guarantee and later defect do not distinguish those channels.
+A21|noPair|3,5,6,7|A possible color adjustment is proposed. A second course and the outcome of the proposed change are absent.
+A22|noPair|2,3,6|The writer nominated a book and reports receiving it. Recommendation to others supplies no competing personal action.
+A23|noPair|2,3,4,5|Two possible places for play are discussed but the writer does not report a choice of setting.
+A24|noPair|2,3,4|A replacement follows breakage. The writer names no alternative repair or product under consideration.
+A25|pending|2,3|The writer contrasts two possible purchases conditional on price. Receiving a sample is not evidence of a purchase.
+A26|noPair|2,7,8,9|The replacement was bought for a relative. Product history and the relative's subsequent assessment do not establish consideration of keeping the worn case.
+A27|noPair|6,7,131,132,133,134,135|The reviewer watched both films. Advice to readers about another format does not establish it was under consideration when viewing. A future purchase is tentative.
+A28|noPair|7,8,11|The family switched products. Several earlier trials are mentioned without identifying a specific alternative still under consideration.
+A29|otherActor|2,3,4|The reviewer bought a gift. The sender determined how to ship it.
+A30|forced|2,3,4|The writer describes discarded paperwork as a barrier to returning or exchanging an item. Both actions are mentioned but there is no free choice reported between them.

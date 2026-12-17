@@ -1,0 +1,7568 @@
+[
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-3466/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-3466",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-3466",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-3466"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-3466",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "additional",
+      "cues": [],
+      "evidenceRef": "PFG-9548/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": "limitedFunds",
+      "signalRef": "PFG-9548/limitedFunds@9553",
+      "source": "PFG-9548",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": "limitedFunds",
+      "source": "PFG-9548",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": true,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "K"
+      ],
+      "original": [
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-9548"
+    },
+    "tests": {
+      "bothAssist": [
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "K"
+      ],
+      "motives": [
+        [
+          "financialResilience",
+          [
+            "K"
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          "K",
+          {
+            "goal": "security",
+            "motive": "financialResilience",
+            "route": "reserve"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-9548",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed"
+      ],
+      "evidenceRef": "PFG-14917/recipientNeed@14924",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-14917",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "recipientNeed"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-14917",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": true
+      },
+      "both": [
+        "G"
+      ],
+      "canSpare": [
+        "G"
+      ],
+      "deliveryOnly": [
+        "G"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G"
+      ],
+      "original": [
+        "G"
+      ],
+      "reserveOnly": [
+        "G"
+      ],
+      "source": "PFG-14917"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-14917",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-17785/sourceDoubt@17790,17796,17798",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-17785",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-17785",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-17785"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-17785",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-17080/sourceDoubt@17087,17089",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-17080",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-17080",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-17080"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-17080",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed"
+      ],
+      "evidenceRef": "PFG-19922/recipientNeed@19925",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-19922",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "recipientNeed"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-19922",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": true
+      },
+      "both": [
+        "G"
+      ],
+      "canSpare": [
+        "G"
+      ],
+      "deliveryOnly": [
+        "G"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G"
+      ],
+      "original": [
+        "G"
+      ],
+      "reserveOnly": [
+        "G"
+      ],
+      "source": "PFG-19922"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-19922",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-7619/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-7619",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-7619",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-7619"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-7619",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-20043/sourceDoubt@20046",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-20043",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-20043",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-20043"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-20043",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-18392/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-18392",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-18392",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-18392"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-18392",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-10493/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-10493",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-10493",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-10493"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-10493",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-7949/sourceDoubt@7954,7956",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-7949",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-7949",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-7949"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-7949",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-2481/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-2481",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-2481",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-2481"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-2481",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-1072/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-1072",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-1072",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-1072"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-1072",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-17425/sourceDoubt@17428,17432",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-17425",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-17425",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-17425"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-17425",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-12379/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-12379",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-12379",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-12379"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-12379",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-309/sourceDoubt@318",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-309",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-309",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-309"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-309",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-14311/sourceDoubt@14318",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-14311",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-14311",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-14311"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-14311",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed",
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-8220/recipientNeed@8227,8233;sourceDoubt@8229,8235",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-8220",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "recipientNeed",
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-8220",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": true
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G"
+      ],
+      "reserveOnly": [
+        "G"
+      ],
+      "source": "PFG-8220"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ],
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ],
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-8220",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-7782/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-7782",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-7782",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-7782"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-7782",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-1317/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-1317",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-1317",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-1317"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-1317",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-10950/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-10950",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-10950",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-10950"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-10950",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed"
+      ],
+      "evidenceRef": "PFG-7681/recipientNeed@7686",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-7681",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "recipientNeed"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-7681",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": true
+      },
+      "both": [
+        "G"
+      ],
+      "canSpare": [
+        "G"
+      ],
+      "deliveryOnly": [
+        "G"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G"
+      ],
+      "original": [
+        "G"
+      ],
+      "reserveOnly": [
+        "G"
+      ],
+      "source": "PFG-7681"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-7681",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed",
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-18784/recipientNeed@18787;sourceDoubt@18789",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-18784",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "recipientNeed",
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-18784",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": true
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G"
+      ],
+      "reserveOnly": [
+        "G"
+      ],
+      "source": "PFG-18784"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ],
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ],
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-18784",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-12996/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-12996",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-12996",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-12996"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-12996",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-13058/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-13058",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-13058",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-13058"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-13058",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed",
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-15041/recipientNeed@15052;sourceDoubt@15054",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-15041",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "recipientNeed",
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-15041",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": true
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G"
+      ],
+      "reserveOnly": [
+        "G"
+      ],
+      "source": "PFG-15041"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ],
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ],
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-15041",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-20711/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-20711",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-20711",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-20711"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-20711",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-1813/sourceDoubt@1820",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-1813",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-1813",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-1813"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-1813",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed"
+      ],
+      "evidenceRef": "PFG-8780/recipientNeed@8785",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-8780",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "recipientNeed"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-8780",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": true
+      },
+      "both": [
+        "G"
+      ],
+      "canSpare": [
+        "G"
+      ],
+      "deliveryOnly": [
+        "G"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G"
+      ],
+      "original": [
+        "G"
+      ],
+      "reserveOnly": [
+        "G"
+      ],
+      "source": "PFG-8780"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-8780",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-8920/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-8920",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-8920",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-8920"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-8920",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed"
+      ],
+      "evidenceRef": "PFG-1113/recipientNeed@1122,1126",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-1113",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "recipientNeed"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-1113",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": true
+      },
+      "both": [
+        "G"
+      ],
+      "canSpare": [
+        "G"
+      ],
+      "deliveryOnly": [
+        "G"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G"
+      ],
+      "original": [
+        "G"
+      ],
+      "reserveOnly": [
+        "G"
+      ],
+      "source": "PFG-1113"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-1113",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed"
+      ],
+      "evidenceRef": "PFG-9871/recipientNeed@9880",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-9871",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "recipientNeed"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-9871",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": true
+      },
+      "both": [
+        "G"
+      ],
+      "canSpare": [
+        "G"
+      ],
+      "deliveryOnly": [
+        "G"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G"
+      ],
+      "original": [
+        "G"
+      ],
+      "reserveOnly": [
+        "G"
+      ],
+      "source": "PFG-9871"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-9871",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "additional",
+      "cues": [],
+      "evidenceRef": "PFG-1959/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": "limitedFunds",
+      "signalRef": "PFG-1959/limitedFunds@1964",
+      "source": "PFG-1959",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": "limitedFunds",
+      "source": "PFG-1959",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": true,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "K"
+      ],
+      "original": [
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-1959"
+    },
+    "tests": {
+      "bothAssist": [
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "K"
+      ],
+      "motives": [
+        [
+          "financialResilience",
+          [
+            "K"
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          "K",
+          {
+            "goal": "security",
+            "motive": "financialResilience",
+            "route": "reserve"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-1959",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-10225/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-10225",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-10225",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-10225"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-10225",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "additional",
+      "cues": [],
+      "evidenceRef": "PFG-17466/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": "limitedFunds",
+      "signalRef": "PFG-17466/limitedFunds@17477",
+      "source": "PFG-17466",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": "limitedFunds",
+      "source": "PFG-17466",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": true,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "K"
+      ],
+      "original": [
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-17466"
+    },
+    "tests": {
+      "bothAssist": [
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "K"
+      ],
+      "motives": [
+        [
+          "financialResilience",
+          [
+            "K"
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          "K",
+          {
+            "goal": "security",
+            "motive": "financialResilience",
+            "route": "reserve"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-17466",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-12440/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-12440",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-12440",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-12440"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-12440",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-2264/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-2264",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-2264",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-2264"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-2264",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed"
+      ],
+      "evidenceRef": "PFG-4223/recipientNeed@4224,4230",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-4223",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "recipientNeed"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-4223",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": true
+      },
+      "both": [
+        "G"
+      ],
+      "canSpare": [
+        "G"
+      ],
+      "deliveryOnly": [
+        "G"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G"
+      ],
+      "original": [
+        "G"
+      ],
+      "reserveOnly": [
+        "G"
+      ],
+      "source": "PFG-4223"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-4223",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-10349/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-10349",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-10349",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-10349"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-10349",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-2813/sourceDoubt@2822",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-2813",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-2813",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-2813"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-2813",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-10725/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-10725",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-10725",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-10725"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-10725",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed",
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-16166/recipientNeed@16175;sourceDoubt@16177,16179,16181",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-16166",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "recipientNeed",
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-16166",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": true
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G"
+      ],
+      "reserveOnly": [
+        "G"
+      ],
+      "source": "PFG-16166"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ],
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ],
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-16166",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-908/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-908",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-908",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-908"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-908",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-6647/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-6647",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-6647",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-6647"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-6647",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-1337/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-1337",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-1337",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-1337"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-1337",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-15787/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-15787",
+      "stated": []
+    },
+    "input": {
+      "cues": [],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-15787",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-15787"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-15787",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed"
+      ],
+      "evidenceRef": "PFG-7102/recipientNeed@7105",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-7102",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "recipientNeed"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-7102",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": true
+      },
+      "both": [
+        "G"
+      ],
+      "canSpare": [
+        "G"
+      ],
+      "deliveryOnly": [
+        "G"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G"
+      ],
+      "original": [
+        "G"
+      ],
+      "reserveOnly": [
+        "G"
+      ],
+      "source": "PFG-7102"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-7102",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-6109/sourceDoubt@6120,6122",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-6109",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-6109",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-6109"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-6109",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-11054/sourceDoubt@11055,11057,11061,11063",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-11054",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "sourceDoubt"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-11054",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": null,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": false
+      },
+      "both": [
+        "G",
+        "K"
+      ],
+      "canSpare": [
+        "G",
+        "K"
+      ],
+      "deliveryOnly": [
+        "G",
+        "K"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G",
+        "K"
+      ],
+      "original": [
+        "G",
+        "K"
+      ],
+      "reserveOnly": [
+        "G",
+        "K"
+      ],
+      "source": "PFG-11054"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-11054",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed"
+      ],
+      "evidenceRef": "PFG-14107/recipientNeed@14120",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-14107",
+      "stated": []
+    },
+    "input": {
+      "cues": [
+        "recipientNeed"
+      ],
+      "plans": [
+        {
+          "cost": 1,
+          "key": "G",
+          "offers": true
+        },
+        {
+          "cost": 0,
+          "key": "K",
+          "offers": false
+        }
+      ],
+      "signal": null,
+      "source": "PFG-14107",
+      "spare": null,
+      "stated": []
+    },
+    "revised": {
+      "alwaysUncertain": [
+        "G",
+        "K"
+      ],
+      "assumptions": {
+        "budget": 2,
+        "effective": true,
+        "minimum": null,
+        "protectReserve": false,
+        "seekBenefit": true
+      },
+      "both": [
+        "G"
+      ],
+      "canSpare": [
+        "G"
+      ],
+      "deliveryOnly": [
+        "G"
+      ],
+      "equalBenefit": [
+        "G",
+        "K"
+      ],
+      "needAll": [
+        "G"
+      ],
+      "original": [
+        "G"
+      ],
+      "reserveOnly": [
+        "G"
+      ],
+      "source": "PFG-14107"
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-14107",
+      "state": "single"
+    }
+  }
+]

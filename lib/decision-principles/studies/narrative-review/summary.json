@@ -1,0 +1,2611 @@
+{
+  "primarySeconds": {
+    "A": 92,
+    "E": 384,
+    "R": 190
+  },
+  "readings": {
+    "candidate": false,
+    "diagnostics": {
+      "bodies": 131,
+      "calls": 524,
+      "maxInput": 3330,
+      "prefixTokens": {
+        "original": 265,
+        "repeat": 280
+      }
+    },
+    "runs": {
+      "1703": {
+        "changes": {
+          "all": {
+            "completion": {
+              "gain": [
+                "E79",
+                "R33",
+                "R42",
+                "R55",
+                "R71",
+                "A36",
+                "A52"
+              ],
+              "loss": [
+                "E34",
+                "E38",
+                "R40"
+              ]
+            },
+            "event": {
+              "gain": [
+                "E79",
+                "R33",
+                "R42",
+                "R71",
+                "A36",
+                "A52"
+              ],
+              "loss": [
+                "E34",
+                "E38",
+                "E40",
+                "E71",
+                "E75",
+                "R40",
+                "A50"
+              ]
+            },
+            "full": {
+              "gain": [
+                "E59",
+                "R33",
+                "R42",
+                "R71",
+                "A36",
+                "A52"
+              ],
+              "loss": [
+                "E34",
+                "E70"
+              ]
+            },
+            "pair": {
+              "gain": [
+                "E59",
+                "R33",
+                "R42",
+                "R71",
+                "A36",
+                "A52"
+              ],
+              "loss": [
+                "E34",
+                "E70"
+              ]
+            },
+            "purpose": {
+              "gain": [
+                "R42",
+                "R71",
+                "A36",
+                "A52"
+              ],
+              "loss": [
+                "E34",
+                "E68",
+                "E70",
+                "E71",
+                "R55"
+              ]
+            },
+            "valid": {
+              "gain": [
+                "E79",
+                "R42",
+                "R71",
+                "A36",
+                "A52"
+              ],
+              "loss": [
+                "E34",
+                "E36",
+                "E38",
+                "E71",
+                "A38"
+              ]
+            }
+          },
+          "controls": {
+            "completion": {
+              "gain": [],
+              "loss": []
+            },
+            "event": {
+              "gain": [],
+              "loss": []
+            },
+            "full": {
+              "gain": [
+                "C1"
+              ],
+              "loss": []
+            },
+            "pair": {
+              "gain": [
+                "C1"
+              ],
+              "loss": []
+            },
+            "purpose": {
+              "gain": [],
+              "loss": []
+            },
+            "valid": {
+              "gain": [],
+              "loss": []
+            }
+          }
+        },
+        "criteria": {
+          "improvedShared": false,
+          "noNewControlFailures": true,
+          "preservedExcluded": true,
+          "preservedFull": true,
+          "preservedSeparate": true,
+          "preservedValidity": true
+        },
+        "groups": {
+          "A": {
+            "original": {
+              "completion": 2,
+              "event": 4,
+              "flags": {
+                "extraCompletion": 8,
+                "extraPair": 8,
+                "extraPurpose": 3,
+                "missedCompletion": 1,
+                "wrongCompletionLine": 2
+              },
+              "full": 1,
+              "n": 23,
+              "pair": 1,
+              "purpose": 10,
+              "status": {
+                "incomplete": 7,
+                "order": 1,
+                "range": 2,
+                "valid": 13
+              },
+              "valid": 13
+            },
+            "repeat": {
+              "completion": 4,
+              "event": 5,
+              "flags": {
+                "extraCompletion": 7,
+                "extraPair": 7,
+                "extraPurpose": 2,
+                "missedCompletion": 2,
+                "missedPair": 1,
+                "sharedLine": 1,
+                "wrongCompletionLine": 1,
+                "wrongSharedLine": 1
+              },
+              "full": 3,
+              "n": 23,
+              "pair": 3,
+              "purpose": 12,
+              "status": {
+                "incomplete": 6,
+                "order": 1,
+                "range": 2,
+                "valid": 14
+              },
+              "valid": 14
+            }
+          },
+          "E": {
+            "original": {
+              "completion": 24,
+              "event": 28,
+              "flags": {
+                "extraCompletion": 7,
+                "extraPair": 12,
+                "extraPurpose": 4,
+                "missedCompletion": 1,
+                "missedPair": 1,
+                "missedPurpose": 5,
+                "sharedLine": 2,
+                "wrongCompletionLine": 4,
+                "wrongPurposeLine": 2
+              },
+              "full": 11,
+              "n": 50,
+              "pair": 13,
+              "purpose": 25,
+              "status": {
+                "incomplete": 11,
+                "order": 3,
+                "valid": 36
+              },
+              "valid": 36
+            },
+            "repeat": {
+              "completion": 23,
+              "event": 24,
+              "flags": {
+                "extraCompletion": 6,
+                "extraPair": 12,
+                "extraPurpose": 5,
+                "missedCompletion": 3,
+                "missedPair": 2,
+                "missedPurpose": 5,
+                "sharedLine": 2,
+                "wrongCompletionLine": 1,
+                "wrongPurposeLine": 2
+              },
+              "full": 10,
+              "n": 50,
+              "pair": 12,
+              "purpose": 21,
+              "status": {
+                "incomplete": 14,
+                "order": 3,
+                "valid": 33
+              },
+              "valid": 33
+            }
+          },
+          "R": {
+            "original": {
+              "completion": 26,
+              "event": 27,
+              "flags": {
+                "extraCompletion": 11,
+                "extraPair": 14,
+                "extraPurpose": 3,
+                "missedCompletion": 2,
+                "missedPair": 4,
+                "missedPurpose": 7,
+                "sharedLine": 1,
+                "wrongCompletionLine": 1,
+                "wrongPurposeLine": 2
+              },
+              "full": 9,
+              "n": 50,
+              "pair": 11,
+              "purpose": 28,
+              "status": {
+                "incomplete": 7,
+                "order": 3,
+                "valid": 40
+              },
+              "valid": 40
+            },
+            "repeat": {
+              "completion": 29,
+              "event": 29,
+              "flags": {
+                "extraCompletion": 11,
+                "extraPair": 13,
+                "extraPurpose": 4,
+                "missedCompletion": 2,
+                "missedPair": 5,
+                "missedPurpose": 6,
+                "sharedLine": 1,
+                "wrongPurposeLine": 3
+              },
+              "full": 12,
+              "n": 50,
+              "pair": 14,
+              "purpose": 29,
+              "status": {
+                "incomplete": 6,
+                "order": 2,
+                "valid": 42
+              },
+              "valid": 42
+            }
+          },
+          "all": {
+            "original": {
+              "completion": 52,
+              "event": 59,
+              "flags": {
+                "extraCompletion": 26,
+                "extraPair": 34,
+                "extraPurpose": 10,
+                "missedCompletion": 4,
+                "missedPair": 5,
+                "missedPurpose": 12,
+                "sharedLine": 3,
+                "wrongCompletionLine": 7,
+                "wrongPurposeLine": 4
+              },
+              "full": 21,
+              "n": 123,
+              "pair": 25,
+              "purpose": 63,
+              "status": {
+                "incomplete": 25,
+                "order": 7,
+                "range": 2,
+                "valid": 89
+              },
+              "valid": 89
+            },
+            "repeat": {
+              "completion": 56,
+              "event": 58,
+              "flags": {
+                "extraCompletion": 24,
+                "extraPair": 32,
+                "extraPurpose": 11,
+                "missedCompletion": 7,
+                "missedPair": 8,
+                "missedPurpose": 11,
+                "sharedLine": 4,
+                "wrongCompletionLine": 2,
+                "wrongPurposeLine": 5,
+                "wrongSharedLine": 1
+              },
+              "full": 25,
+              "n": 123,
+              "pair": 29,
+              "purpose": 62,
+              "status": {
+                "incomplete": 26,
+                "order": 6,
+                "range": 2,
+                "valid": 89
+              },
+              "valid": 89
+            }
+          },
+          "controls": {
+            "original": {
+              "completion": 7,
+              "event": 7,
+              "flags": {
+                "extraCompletion": 1,
+                "extraPair": 1,
+                "sharedLine": 2,
+                "wrongSharedLine": 1
+              },
+              "full": 6,
+              "n": 8,
+              "pair": 6,
+              "purpose": 8,
+              "status": {
+                "valid": 8
+              },
+              "valid": 8
+            },
+            "repeat": {
+              "completion": 7,
+              "event": 7,
+              "flags": {
+                "extraCompletion": 1,
+                "extraPair": 1,
+                "sharedLine": 3,
+                "wrongSharedLine": 1
+              },
+              "full": 7,
+              "n": 8,
+              "pair": 7,
+              "purpose": 8,
+              "status": {
+                "valid": 8
+              },
+              "valid": 8
+            }
+          },
+          "excluded": {
+            "original": {
+              "completion": 34,
+              "event": 34,
+              "flags": {
+                "extraCompletion": 20,
+                "extraPair": 34,
+                "extraPurpose": 8
+              },
+              "full": 20,
+              "n": 74,
+              "pair": 20,
+              "purpose": 46,
+              "status": {
+                "incomplete": 14,
+                "order": 5,
+                "range": 1,
+                "valid": 54
+              },
+              "valid": 54
+            },
+            "repeat": {
+              "completion": 38,
+              "event": 38,
+              "flags": {
+                "extraCompletion": 18,
+                "extraPair": 32,
+                "extraPurpose": 8,
+                "sharedLine": 1,
+                "wrongSharedLine": 1
+              },
+              "full": 24,
+              "n": 74,
+              "pair": 24,
+              "purpose": 48,
+              "status": {
+                "incomplete": 13,
+                "order": 4,
+                "range": 1,
+                "valid": 56
+              },
+              "valid": 56
+            }
+          },
+          "pairs": {
+            "original": {
+              "completion": 18,
+              "event": 25,
+              "flags": {
+                "extraCompletion": 6,
+                "extraPurpose": 2,
+                "missedCompletion": 4,
+                "missedPair": 5,
+                "missedPurpose": 12,
+                "sharedLine": 3,
+                "wrongCompletionLine": 7,
+                "wrongPurposeLine": 4
+              },
+              "full": 1,
+              "n": 49,
+              "pair": 5,
+              "purpose": 17,
+              "status": {
+                "incomplete": 11,
+                "order": 2,
+                "range": 1,
+                "valid": 35
+              },
+              "valid": 35
+            },
+            "repeat": {
+              "completion": 18,
+              "event": 20,
+              "flags": {
+                "extraCompletion": 6,
+                "extraPurpose": 3,
+                "missedCompletion": 7,
+                "missedPair": 8,
+                "missedPurpose": 11,
+                "sharedLine": 3,
+                "wrongCompletionLine": 2,
+                "wrongPurposeLine": 5
+              },
+              "full": 1,
+              "n": 49,
+              "pair": 5,
+              "purpose": 14,
+              "status": {
+                "incomplete": 13,
+                "order": 2,
+                "range": 1,
+                "valid": 33
+              },
+              "valid": 33
+            }
+          },
+          "pending": {
+            "original": {
+              "completion": 17,
+              "event": 17,
+              "flags": {
+                "extraCompletion": 6,
+                "extraPurpose": 2,
+                "missedPair": 3,
+                "missedPurpose": 8,
+                "sharedLine": 3,
+                "wrongPurposeLine": 3
+              },
+              "full": 1,
+              "n": 29,
+              "pair": 4,
+              "purpose": 10,
+              "status": {
+                "incomplete": 5,
+                "order": 1,
+                "valid": 23
+              },
+              "valid": 23
+            },
+            "repeat": {
+              "completion": 16,
+              "event": 16,
+              "flags": {
+                "extraCompletion": 6,
+                "extraPurpose": 2,
+                "missedPair": 5,
+                "missedPurpose": 7,
+                "sharedLine": 3,
+                "wrongPurposeLine": 4
+              },
+              "full": 1,
+              "n": 29,
+              "pair": 4,
+              "purpose": 9,
+              "status": {
+                "incomplete": 5,
+                "order": 2,
+                "valid": 22
+              },
+              "valid": 22
+            }
+          },
+          "reported": {
+            "original": {
+              "completion": 1,
+              "event": 8,
+              "flags": {
+                "missedCompletion": 4,
+                "missedPair": 2,
+                "missedPurpose": 4,
+                "wrongCompletionLine": 7,
+                "wrongPurposeLine": 1
+              },
+              "full": 0,
+              "n": 20,
+              "pair": 1,
+              "purpose": 7,
+              "status": {
+                "incomplete": 6,
+                "order": 1,
+                "range": 1,
+                "valid": 12
+              },
+              "valid": 12
+            },
+            "repeat": {
+              "completion": 2,
+              "event": 4,
+              "flags": {
+                "extraPurpose": 1,
+                "missedCompletion": 7,
+                "missedPair": 3,
+                "missedPurpose": 4,
+                "wrongCompletionLine": 2,
+                "wrongPurposeLine": 1
+              },
+              "full": 0,
+              "n": 20,
+              "pair": 1,
+              "purpose": 5,
+              "status": {
+                "incomplete": 8,
+                "range": 1,
+                "valid": 11
+              },
+              "valid": 11
+            }
+          },
+          "separate": {
+            "original": {
+              "completion": 9,
+              "event": 12,
+              "flags": {
+                "extraCompletion": 3,
+                "missedCompletion": 2,
+                "missedPair": 3,
+                "missedPurpose": 9,
+                "wrongCompletionLine": 3,
+                "wrongPurposeLine": 2
+              },
+              "full": 0,
+              "n": 24,
+              "pair": 2,
+              "purpose": 6,
+              "status": {
+                "incomplete": 6,
+                "order": 1,
+                "valid": 17
+              },
+              "valid": 17
+            },
+            "repeat": {
+              "completion": 10,
+              "event": 11,
+              "flags": {
+                "extraCompletion": 3,
+                "extraPurpose": 1,
+                "missedCompletion": 3,
+                "missedPair": 5,
+                "missedPurpose": 8,
+                "wrongCompletionLine": 1,
+                "wrongPurposeLine": 3
+              },
+              "full": 0,
+              "n": 24,
+              "pair": 2,
+              "purpose": 5,
+              "status": {
+                "incomplete": 5,
+                "order": 2,
+                "valid": 17
+              },
+              "valid": 17
+            }
+          },
+          "shared": {
+            "original": {
+              "completion": 9,
+              "event": 13,
+              "flags": {
+                "extraCompletion": 3,
+                "extraPurpose": 2,
+                "missedCompletion": 2,
+                "missedPair": 2,
+                "missedPurpose": 3,
+                "sharedLine": 3,
+                "wrongCompletionLine": 4,
+                "wrongPurposeLine": 2
+              },
+              "full": 1,
+              "n": 25,
+              "pair": 3,
+              "purpose": 11,
+              "status": {
+                "incomplete": 5,
+                "order": 1,
+                "range": 1,
+                "valid": 18
+              },
+              "valid": 18
+            },
+            "repeat": {
+              "completion": 8,
+              "event": 9,
+              "flags": {
+                "extraCompletion": 3,
+                "extraPurpose": 2,
+                "missedCompletion": 4,
+                "missedPair": 3,
+                "missedPurpose": 3,
+                "sharedLine": 3,
+                "wrongCompletionLine": 1,
+                "wrongPurposeLine": 2
+              },
+              "full": 1,
+              "n": 25,
+              "pair": 3,
+              "purpose": 9,
+              "status": {
+                "incomplete": 8,
+                "range": 1,
+                "valid": 16
+              },
+              "valid": 16
+            }
+          }
+        }
+      },
+      "1704": {
+        "changes": {
+          "all": {
+            "completion": {
+              "gain": [
+                "E64",
+                "E79",
+                "R42",
+                "R55",
+                "R71",
+                "R77",
+                "R79",
+                "A40"
+              ],
+              "loss": [
+                "E34",
+                "E43",
+                "E51",
+                "E53",
+                "E55",
+                "E58",
+                "R40",
+                "A53"
+              ]
+            },
+            "event": {
+              "gain": [
+                "E63",
+                "E64",
+                "E79",
+                "R42",
+                "R71",
+                "R77",
+                "R79",
+                "A40"
+              ],
+              "loss": [
+                "E34",
+                "E43",
+                "E51",
+                "E53",
+                "E55",
+                "E58",
+                "E71",
+                "E75",
+                "R40",
+                "A50",
+                "A53"
+              ]
+            },
+            "full": {
+              "gain": [
+                "E37",
+                "E70",
+                "R33",
+                "R42",
+                "R71",
+                "A40"
+              ],
+              "loss": [
+                "E34",
+                "E58"
+              ]
+            },
+            "pair": {
+              "gain": [
+                "E37",
+                "E70",
+                "R33",
+                "R42",
+                "R71",
+                "R79",
+                "A40"
+              ],
+              "loss": [
+                "E34",
+                "E58"
+              ]
+            },
+            "purpose": {
+              "gain": [
+                "E37",
+                "E70",
+                "R42",
+                "R71",
+                "A40"
+              ],
+              "loss": [
+                "E34",
+                "E40",
+                "E43",
+                "E53",
+                "E55",
+                "E58",
+                "E64",
+                "E68",
+                "E71",
+                "R55",
+                "R77",
+                "A53"
+              ]
+            },
+            "valid": {
+              "gain": [
+                "E63",
+                "E79",
+                "R42",
+                "R71",
+                "R79",
+                "A40"
+              ],
+              "loss": [
+                "E34",
+                "E36",
+                "E38",
+                "E43",
+                "E53",
+                "E55",
+                "E58",
+                "E71",
+                "A38",
+                "A53"
+              ]
+            }
+          },
+          "controls": {
+            "completion": {
+              "gain": [],
+              "loss": []
+            },
+            "event": {
+              "gain": [],
+              "loss": []
+            },
+            "full": {
+              "gain": [
+                "C1"
+              ],
+              "loss": []
+            },
+            "pair": {
+              "gain": [
+                "C1"
+              ],
+              "loss": []
+            },
+            "purpose": {
+              "gain": [],
+              "loss": []
+            },
+            "valid": {
+              "gain": [],
+              "loss": []
+            }
+          }
+        },
+        "criteria": {
+          "improvedShared": false,
+          "noNewControlFailures": true,
+          "preservedExcluded": true,
+          "preservedFull": true,
+          "preservedSeparate": true,
+          "preservedValidity": false
+        },
+        "groups": {
+          "A": {
+            "original": {
+              "completion": 4,
+              "event": 6,
+              "flags": {
+                "extraCompletion": 8,
+                "extraPair": 9,
+                "extraPurpose": 3,
+                "missedCompletion": 1,
+                "wrongCompletionLine": 2
+              },
+              "full": 2,
+              "n": 23,
+              "pair": 2,
+              "purpose": 12,
+              "status": {
+                "incomplete": 5,
+                "order": 1,
+                "range": 2,
+                "valid": 15
+              },
+              "valid": 15
+            },
+            "repeat": {
+              "completion": 4,
+              "event": 5,
+              "flags": {
+                "extraCompletion": 7,
+                "extraPair": 7,
+                "extraPurpose": 2,
+                "missedCompletion": 2,
+                "missedPair": 1,
+                "sharedLine": 1,
+                "wrongCompletionLine": 1,
+                "wrongSharedLine": 1
+              },
+              "full": 3,
+              "n": 23,
+              "pair": 3,
+              "purpose": 12,
+              "status": {
+                "incomplete": 6,
+                "order": 1,
+                "range": 2,
+                "valid": 14
+              },
+              "valid": 14
+            }
+          },
+          "E": {
+            "original": {
+              "completion": 27,
+              "event": 30,
+              "flags": {
+                "extraCompletion": 8,
+                "extraPair": 17,
+                "extraPurpose": 5,
+                "missedCompletion": 1,
+                "missedPair": 1,
+                "missedPurpose": 5,
+                "sharedLine": 3,
+                "wrongCompletionLine": 3,
+                "wrongPurposeLine": 1,
+                "wrongSharedLine": 1
+              },
+              "full": 10,
+              "n": 50,
+              "pair": 12,
+              "purpose": 28,
+              "status": {
+                "incomplete": 9,
+                "order": 2,
+                "valid": 39
+              },
+              "valid": 39
+            },
+            "repeat": {
+              "completion": 23,
+              "event": 25,
+              "flags": {
+                "extraCompletion": 6,
+                "extraPair": 12,
+                "extraPurpose": 4,
+                "missedCompletion": 2,
+                "missedPair": 2,
+                "missedPurpose": 5,
+                "sharedLine": 2,
+                "wrongCompletionLine": 2,
+                "wrongPurposeLine": 3
+              },
+              "full": 10,
+              "n": 50,
+              "pair": 12,
+              "purpose": 21,
+              "status": {
+                "incomplete": 14,
+                "order": 3,
+                "valid": 33
+              },
+              "valid": 33
+            }
+          },
+          "R": {
+            "original": {
+              "completion": 27,
+              "event": 28,
+              "flags": {
+                "extraCompletion": 10,
+                "extraPair": 15,
+                "extraPurpose": 3,
+                "missedCompletion": 2,
+                "missedPair": 4,
+                "missedPurpose": 7,
+                "sharedLine": 1,
+                "wrongCompletionLine": 1,
+                "wrongPurposeLine": 2
+              },
+              "full": 8,
+              "n": 50,
+              "pair": 10,
+              "purpose": 28,
+              "status": {
+                "incomplete": 7,
+                "order": 3,
+                "valid": 40
+              },
+              "valid": 40
+            },
+            "repeat": {
+              "completion": 31,
+              "event": 31,
+              "flags": {
+                "extraCompletion": 10,
+                "extraPair": 14,
+                "extraPurpose": 5,
+                "missedCompletion": 2,
+                "missedPair": 5,
+                "missedPurpose": 7,
+                "sharedLine": 1,
+                "wrongPurposeLine": 3
+              },
+              "full": 11,
+              "n": 50,
+              "pair": 14,
+              "purpose": 28,
+              "status": {
+                "incomplete": 5,
+                "order": 2,
+                "valid": 43
+              },
+              "valid": 43
+            }
+          },
+          "all": {
+            "original": {
+              "completion": 58,
+              "event": 64,
+              "flags": {
+                "extraCompletion": 26,
+                "extraPair": 41,
+                "extraPurpose": 11,
+                "missedCompletion": 4,
+                "missedPair": 5,
+                "missedPurpose": 12,
+                "sharedLine": 4,
+                "wrongCompletionLine": 6,
+                "wrongPurposeLine": 3,
+                "wrongSharedLine": 1
+              },
+              "full": 20,
+              "n": 123,
+              "pair": 24,
+              "purpose": 68,
+              "status": {
+                "incomplete": 21,
+                "order": 6,
+                "range": 2,
+                "valid": 94
+              },
+              "valid": 94
+            },
+            "repeat": {
+              "completion": 58,
+              "event": 61,
+              "flags": {
+                "extraCompletion": 23,
+                "extraPair": 33,
+                "extraPurpose": 11,
+                "missedCompletion": 6,
+                "missedPair": 8,
+                "missedPurpose": 12,
+                "sharedLine": 4,
+                "wrongCompletionLine": 3,
+                "wrongPurposeLine": 6,
+                "wrongSharedLine": 1
+              },
+              "full": 24,
+              "n": 123,
+              "pair": 29,
+              "purpose": 61,
+              "status": {
+                "incomplete": 25,
+                "order": 6,
+                "range": 2,
+                "valid": 90
+              },
+              "valid": 90
+            }
+          },
+          "controls": {
+            "original": {
+              "completion": 7,
+              "event": 7,
+              "flags": {
+                "extraCompletion": 1,
+                "extraPair": 1,
+                "sharedLine": 2,
+                "wrongSharedLine": 1
+              },
+              "full": 6,
+              "n": 8,
+              "pair": 6,
+              "purpose": 8,
+              "status": {
+                "valid": 8
+              },
+              "valid": 8
+            },
+            "repeat": {
+              "completion": 7,
+              "event": 7,
+              "flags": {
+                "extraCompletion": 1,
+                "extraPair": 1,
+                "sharedLine": 3,
+                "wrongSharedLine": 1
+              },
+              "full": 7,
+              "n": 8,
+              "pair": 7,
+              "purpose": 8,
+              "status": {
+                "valid": 8
+              },
+              "valid": 8
+            }
+          },
+          "excluded": {
+            "original": {
+              "completion": 42,
+              "event": 42,
+              "flags": {
+                "extraCompletion": 18,
+                "extraPair": 41,
+                "extraPurpose": 10,
+                "sharedLine": 1,
+                "wrongSharedLine": 1
+              },
+              "full": 19,
+              "n": 74,
+              "pair": 19,
+              "purpose": 50,
+              "status": {
+                "incomplete": 9,
+                "order": 4,
+                "range": 1,
+                "valid": 60
+              },
+              "valid": 60
+            },
+            "repeat": {
+              "completion": 39,
+              "event": 39,
+              "flags": {
+                "extraCompletion": 17,
+                "extraPair": 33,
+                "extraPurpose": 8,
+                "sharedLine": 1,
+                "wrongSharedLine": 1
+              },
+              "full": 23,
+              "n": 74,
+              "pair": 23,
+              "purpose": 48,
+              "status": {
+                "incomplete": 13,
+                "order": 4,
+                "range": 1,
+                "valid": 56
+              },
+              "valid": 56
+            }
+          },
+          "pairs": {
+            "original": {
+              "completion": 16,
+              "event": 22,
+              "flags": {
+                "extraCompletion": 8,
+                "extraPurpose": 1,
+                "missedCompletion": 4,
+                "missedPair": 5,
+                "missedPurpose": 12,
+                "sharedLine": 3,
+                "wrongCompletionLine": 6,
+                "wrongPurposeLine": 3
+              },
+              "full": 1,
+              "n": 49,
+              "pair": 5,
+              "purpose": 18,
+              "status": {
+                "incomplete": 12,
+                "order": 2,
+                "range": 1,
+                "valid": 34
+              },
+              "valid": 34
+            },
+            "repeat": {
+              "completion": 19,
+              "event": 22,
+              "flags": {
+                "extraCompletion": 6,
+                "extraPurpose": 3,
+                "missedCompletion": 6,
+                "missedPair": 8,
+                "missedPurpose": 12,
+                "sharedLine": 3,
+                "wrongCompletionLine": 3,
+                "wrongPurposeLine": 6
+              },
+              "full": 1,
+              "n": 49,
+              "pair": 6,
+              "purpose": 13,
+              "status": {
+                "incomplete": 12,
+                "order": 2,
+                "range": 1,
+                "valid": 34
+              },
+              "valid": 34
+            }
+          },
+          "pending": {
+            "original": {
+              "completion": 15,
+              "event": 15,
+              "flags": {
+                "extraCompletion": 8,
+                "extraPurpose": 1,
+                "missedPair": 3,
+                "missedPurpose": 8,
+                "sharedLine": 3,
+                "wrongPurposeLine": 3
+              },
+              "full": 1,
+              "n": 29,
+              "pair": 4,
+              "purpose": 11,
+              "status": {
+                "incomplete": 5,
+                "order": 1,
+                "valid": 23
+              },
+              "valid": 23
+            },
+            "repeat": {
+              "completion": 16,
+              "event": 16,
+              "flags": {
+                "extraCompletion": 6,
+                "extraPurpose": 2,
+                "missedPair": 5,
+                "missedPurpose": 7,
+                "sharedLine": 3,
+                "wrongPurposeLine": 4
+              },
+              "full": 1,
+              "n": 29,
+              "pair": 4,
+              "purpose": 9,
+              "status": {
+                "incomplete": 5,
+                "order": 2,
+                "valid": 22
+              },
+              "valid": 22
+            }
+          },
+          "reported": {
+            "original": {
+              "completion": 1,
+              "event": 7,
+              "flags": {
+                "missedCompletion": 4,
+                "missedPair": 2,
+                "missedPurpose": 4,
+                "wrongCompletionLine": 6
+              },
+              "full": 0,
+              "n": 20,
+              "pair": 1,
+              "purpose": 7,
+              "status": {
+                "incomplete": 7,
+                "order": 1,
+                "range": 1,
+                "valid": 11
+              },
+              "valid": 11
+            },
+            "repeat": {
+              "completion": 3,
+              "event": 6,
+              "flags": {
+                "extraPurpose": 1,
+                "missedCompletion": 6,
+                "missedPair": 3,
+                "missedPurpose": 5,
+                "wrongCompletionLine": 3,
+                "wrongPurposeLine": 2
+              },
+              "full": 0,
+              "n": 20,
+              "pair": 2,
+              "purpose": 4,
+              "status": {
+                "incomplete": 7,
+                "range": 1,
+                "valid": 12
+              },
+              "valid": 12
+            }
+          },
+          "separate": {
+            "original": {
+              "completion": 8,
+              "event": 10,
+              "flags": {
+                "extraCompletion": 4,
+                "missedCompletion": 2,
+                "missedPair": 3,
+                "missedPurpose": 9,
+                "wrongCompletionLine": 2,
+                "wrongPurposeLine": 1
+              },
+              "full": 0,
+              "n": 24,
+              "pair": 2,
+              "purpose": 6,
+              "status": {
+                "incomplete": 7,
+                "order": 1,
+                "valid": 16
+              },
+              "valid": 16
+            },
+            "repeat": {
+              "completion": 11,
+              "event": 12,
+              "flags": {
+                "extraCompletion": 3,
+                "extraPurpose": 1,
+                "missedCompletion": 3,
+                "missedPair": 5,
+                "missedPurpose": 9,
+                "wrongCompletionLine": 1,
+                "wrongPurposeLine": 3
+              },
+              "full": 0,
+              "n": 24,
+              "pair": 3,
+              "purpose": 5,
+              "status": {
+                "incomplete": 4,
+                "order": 2,
+                "valid": 18
+              },
+              "valid": 18
+            }
+          },
+          "shared": {
+            "original": {
+              "completion": 8,
+              "event": 12,
+              "flags": {
+                "extraCompletion": 4,
+                "extraPurpose": 1,
+                "missedCompletion": 2,
+                "missedPair": 2,
+                "missedPurpose": 3,
+                "sharedLine": 3,
+                "wrongCompletionLine": 4,
+                "wrongPurposeLine": 2
+              },
+              "full": 1,
+              "n": 25,
+              "pair": 3,
+              "purpose": 12,
+              "status": {
+                "incomplete": 5,
+                "order": 1,
+                "range": 1,
+                "valid": 18
+              },
+              "valid": 18
+            },
+            "repeat": {
+              "completion": 8,
+              "event": 10,
+              "flags": {
+                "extraCompletion": 3,
+                "extraPurpose": 2,
+                "missedCompletion": 3,
+                "missedPair": 3,
+                "missedPurpose": 3,
+                "sharedLine": 3,
+                "wrongCompletionLine": 2,
+                "wrongPurposeLine": 3
+              },
+              "full": 1,
+              "n": 25,
+              "pair": 3,
+              "purpose": 8,
+              "status": {
+                "incomplete": 8,
+                "range": 1,
+                "valid": 16
+              },
+              "valid": 16
+            }
+          }
+        }
+      }
+    },
+    "stability": {
+      "original": {
+        "bothValid": 88,
+        "n": 123,
+        "sameText": 101,
+        "sameValidReferences": 81
+      },
+      "repeat": {
+        "bothValid": 88,
+        "n": 123,
+        "sameText": 102,
+        "sameValidReferences": 80
+      }
+    },
+    "timing": {
+      "A": {
+        "calls": 92,
+        "seconds": 55.8676
+      },
+      "C": {
+        "calls": 32,
+        "seconds": 12.6817
+      },
+      "E": {
+        "calls": 200,
+        "seconds": 104.4172
+      },
+      "R": {
+        "calls": 200,
+        "seconds": 107.6219
+      }
+    }
+  },
+  "remaining": {
+    "reddit-shp": 589,
+    "stackexchange": 616
+  },
+  "study": {
+    "A": {
+      "comparisons": 8,
+      "completed": {
+        "goals": {
+          "contrary": 2,
+          "open": 6
+        },
+        "n": 8,
+        "position": {
+          "1": 3,
+          "2": 5
+        },
+        "standards": {
+          "bothSides": 2,
+          "noAnchor": 6
+        }
+      },
+      "confirmed": {
+        "goals": {
+          "contrary": 1,
+          "open": 3
+        },
+        "n": 4,
+        "position": {
+          "1": 1,
+          "2": 3
+        },
+        "standards": {
+          "noAnchor": 4
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [
+              "A41"
+            ],
+            "matches": 0,
+            "n": 1,
+            "second": 1
+          },
+          "standards": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          }
+        },
+        "withoutGoal": 2
+      },
+      "excluded": 15,
+      "goalStates": {
+        "open": 6,
+        "single": 2
+      },
+      "missingRoutes": 2,
+      "n": 23,
+      "pending": {
+        "goalSingle": [],
+        "n": 0,
+        "standardSingle": []
+      },
+      "status": {
+        "forced": 4,
+        "many": 2,
+        "noPair": 8,
+        "otherActor": 1,
+        "reported": 8
+      },
+      "unique": {
+        "goals": {
+          "first": 0,
+          "keys": [
+            "A39",
+            "A41"
+          ],
+          "matches": 0,
+          "n": 2,
+          "second": 2
+        },
+        "standards": {
+          "first": 0,
+          "keys": [],
+          "matches": 0,
+          "n": 0,
+          "second": 0
+        }
+      },
+      "unknown": {
+        "goals": {
+          "contrary": 1,
+          "open": 3
+        },
+        "n": 4,
+        "position": {
+          "1": 2,
+          "2": 2
+        },
+        "standards": {
+          "bothSides": 2,
+          "noAnchor": 2
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [
+              "A39"
+            ],
+            "matches": 0,
+            "n": 1,
+            "second": 1
+          },
+          "standards": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          }
+        },
+        "withoutGoal": 1
+      }
+    },
+    "E": {
+      "comparisons": 19,
+      "completed": {
+        "goals": {
+          "open": 6
+        },
+        "n": 6,
+        "position": {
+          "1": 2,
+          "2": 4
+        },
+        "standards": {
+          "noAnchor": 6
+        }
+      },
+      "confirmed": {
+        "goals": {
+          "open": 3
+        },
+        "n": 3,
+        "position": {
+          "1": 1,
+          "2": 2
+        },
+        "standards": {
+          "noAnchor": 3
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          },
+          "standards": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          }
+        },
+        "withoutGoal": 2
+      },
+      "excluded": 31,
+      "goalStates": {
+        "conflict": 1,
+        "open": 18
+      },
+      "missingRoutes": 7,
+      "n": 50,
+      "pending": {
+        "goalSingle": [],
+        "n": 13,
+        "standardSingle": [
+          "E60"
+        ]
+      },
+      "status": {
+        "forced": 1,
+        "many": 4,
+        "noActor": 8,
+        "noPair": 13,
+        "otherActor": 5,
+        "pending": 13,
+        "reported": 6
+      },
+      "unique": {
+        "goals": {
+          "first": 0,
+          "keys": [],
+          "matches": 0,
+          "n": 0,
+          "second": 0
+        },
+        "standards": {
+          "first": 0,
+          "keys": [],
+          "matches": 0,
+          "n": 0,
+          "second": 0
+        }
+      },
+      "unknown": {
+        "goals": {
+          "open": 3
+        },
+        "n": 3,
+        "position": {
+          "1": 1,
+          "2": 2
+        },
+        "standards": {
+          "noAnchor": 3
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          },
+          "standards": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          }
+        },
+        "withoutGoal": 0
+      }
+    },
+    "R": {
+      "comparisons": 22,
+      "completed": {
+        "goals": {
+          "open": 6
+        },
+        "n": 6,
+        "position": {
+          "1": 3,
+          "2": 3
+        },
+        "standards": {
+          "alignedOnly": 1,
+          "bothSides": 1,
+          "noAnchor": 4
+        }
+      },
+      "confirmed": {
+        "goals": {
+          "open": 4
+        },
+        "n": 4,
+        "position": {
+          "1": 2,
+          "2": 2
+        },
+        "standards": {
+          "bothSides": 1,
+          "noAnchor": 3
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          },
+          "standards": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          }
+        },
+        "withoutGoal": 4
+      },
+      "excluded": 28,
+      "goalStates": {
+        "open": 17,
+        "single": 5
+      },
+      "missingRoutes": 7,
+      "n": 50,
+      "pending": {
+        "goalSingle": [
+          "R31",
+          "R39",
+          "R60",
+          "R65",
+          "R67"
+        ],
+        "n": 16,
+        "standardSingle": []
+      },
+      "status": {
+        "forced": 4,
+        "many": 3,
+        "noActor": 2,
+        "noPair": 13,
+        "otherActor": 6,
+        "pending": 16,
+        "reported": 6
+      },
+      "unique": {
+        "goals": {
+          "first": 0,
+          "keys": [],
+          "matches": 0,
+          "n": 0,
+          "second": 0
+        },
+        "standards": {
+          "first": 1,
+          "keys": [
+            "R72"
+          ],
+          "matches": 1,
+          "n": 1,
+          "second": 0
+        }
+      },
+      "unknown": {
+        "goals": {
+          "open": 2
+        },
+        "n": 2,
+        "position": {
+          "1": 1,
+          "2": 1
+        },
+        "standards": {
+          "alignedOnly": 1,
+          "noAnchor": 1
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          },
+          "standards": {
+            "first": 1,
+            "keys": [
+              "R72"
+            ],
+            "matches": 1,
+            "n": 1,
+            "second": 0
+          }
+        },
+        "withoutGoal": 1
+      }
+    },
+    "added": {
+      "comparisons": 27,
+      "completed": {
+        "goals": {
+          "contrary": 1,
+          "open": 6
+        },
+        "n": 7,
+        "position": {
+          "1": 2,
+          "2": 5
+        },
+        "standards": {
+          "bothSides": 1,
+          "noAnchor": 6
+        }
+      },
+      "confirmed": {
+        "goals": {
+          "open": 4
+        },
+        "n": 4,
+        "position": {
+          "1": 1,
+          "2": 3
+        },
+        "standards": {
+          "noAnchor": 4
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          },
+          "standards": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          }
+        },
+        "withoutGoal": 2
+      },
+      "excluded": 47,
+      "goalStates": {
+        "open": 22,
+        "single": 5
+      },
+      "missingRoutes": 11,
+      "n": 74,
+      "pending": {
+        "goalSingle": [
+          "R31",
+          "R39",
+          "R65",
+          "R67"
+        ],
+        "n": 20,
+        "standardSingle": []
+      },
+      "status": {
+        "forced": 7,
+        "many": 6,
+        "noActor": 9,
+        "noPair": 21,
+        "otherActor": 4,
+        "pending": 20,
+        "reported": 7
+      },
+      "unique": {
+        "goals": {
+          "first": 0,
+          "keys": [
+            "A39"
+          ],
+          "matches": 0,
+          "n": 1,
+          "second": 1
+        },
+        "standards": {
+          "first": 0,
+          "keys": [],
+          "matches": 0,
+          "n": 0,
+          "second": 0
+        }
+      },
+      "unknown": {
+        "goals": {
+          "contrary": 1,
+          "open": 2
+        },
+        "n": 3,
+        "position": {
+          "1": 1,
+          "2": 2
+        },
+        "standards": {
+          "bothSides": 1,
+          "noAnchor": 2
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [
+              "A39"
+            ],
+            "matches": 0,
+            "n": 1,
+            "second": 1
+          },
+          "standards": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          }
+        },
+        "withoutGoal": 0
+      }
+    },
+    "all": {
+      "comparisons": 49,
+      "completed": {
+        "goals": {
+          "contrary": 2,
+          "open": 18
+        },
+        "n": 20,
+        "position": {
+          "1": 8,
+          "2": 12
+        },
+        "standards": {
+          "alignedOnly": 1,
+          "bothSides": 3,
+          "noAnchor": 16
+        }
+      },
+      "confirmed": {
+        "goals": {
+          "contrary": 1,
+          "open": 10
+        },
+        "n": 11,
+        "position": {
+          "1": 4,
+          "2": 7
+        },
+        "standards": {
+          "bothSides": 1,
+          "noAnchor": 10
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [
+              "A41"
+            ],
+            "matches": 0,
+            "n": 1,
+            "second": 1
+          },
+          "standards": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          }
+        },
+        "withoutGoal": 8
+      },
+      "excluded": 74,
+      "goalStates": {
+        "conflict": 1,
+        "open": 41,
+        "single": 7
+      },
+      "missingRoutes": 16,
+      "n": 123,
+      "pending": {
+        "goalSingle": [
+          "R31",
+          "R39",
+          "R60",
+          "R65",
+          "R67"
+        ],
+        "n": 29,
+        "standardSingle": [
+          "E60"
+        ]
+      },
+      "status": {
+        "forced": 9,
+        "many": 9,
+        "noActor": 10,
+        "noPair": 34,
+        "otherActor": 12,
+        "pending": 29,
+        "reported": 20
+      },
+      "unique": {
+        "goals": {
+          "first": 0,
+          "keys": [
+            "A39",
+            "A41"
+          ],
+          "matches": 0,
+          "n": 2,
+          "second": 2
+        },
+        "standards": {
+          "first": 1,
+          "keys": [
+            "R72"
+          ],
+          "matches": 1,
+          "n": 1,
+          "second": 0
+        }
+      },
+      "unknown": {
+        "goals": {
+          "contrary": 1,
+          "open": 8
+        },
+        "n": 9,
+        "position": {
+          "1": 4,
+          "2": 5
+        },
+        "standards": {
+          "alignedOnly": 1,
+          "bothSides": 2,
+          "noAnchor": 6
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [
+              "A39"
+            ],
+            "matches": 0,
+            "n": 1,
+            "second": 1
+          },
+          "standards": {
+            "first": 1,
+            "keys": [
+              "R72"
+            ],
+            "matches": 1,
+            "n": 1,
+            "second": 0
+          }
+        },
+        "withoutGoal": 2
+      }
+    },
+    "original": {
+      "comparisons": 22,
+      "completed": {
+        "goals": {
+          "contrary": 1,
+          "open": 12
+        },
+        "n": 13,
+        "position": {
+          "1": 6,
+          "2": 7
+        },
+        "standards": {
+          "alignedOnly": 1,
+          "bothSides": 2,
+          "noAnchor": 10
+        }
+      },
+      "confirmed": {
+        "goals": {
+          "contrary": 1,
+          "open": 6
+        },
+        "n": 7,
+        "position": {
+          "1": 3,
+          "2": 4
+        },
+        "standards": {
+          "bothSides": 1,
+          "noAnchor": 6
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [
+              "A41"
+            ],
+            "matches": 0,
+            "n": 1,
+            "second": 1
+          },
+          "standards": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          }
+        },
+        "withoutGoal": 6
+      },
+      "excluded": 27,
+      "goalStates": {
+        "conflict": 1,
+        "open": 19,
+        "single": 2
+      },
+      "missingRoutes": 5,
+      "n": 49,
+      "pending": {
+        "goalSingle": [
+          "R60"
+        ],
+        "n": 9,
+        "standardSingle": [
+          "E60"
+        ]
+      },
+      "status": {
+        "forced": 2,
+        "many": 3,
+        "noActor": 1,
+        "noPair": 13,
+        "otherActor": 8,
+        "pending": 9,
+        "reported": 13
+      },
+      "unique": {
+        "goals": {
+          "first": 0,
+          "keys": [
+            "A41"
+          ],
+          "matches": 0,
+          "n": 1,
+          "second": 1
+        },
+        "standards": {
+          "first": 1,
+          "keys": [
+            "R72"
+          ],
+          "matches": 1,
+          "n": 1,
+          "second": 0
+        }
+      },
+      "unknown": {
+        "goals": {
+          "open": 6
+        },
+        "n": 6,
+        "position": {
+          "1": 3,
+          "2": 3
+        },
+        "standards": {
+          "alignedOnly": 1,
+          "bothSides": 1,
+          "noAnchor": 4
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          },
+          "standards": {
+            "first": 1,
+            "keys": [
+              "R72"
+            ],
+            "matches": 1,
+            "n": 1,
+            "second": 0
+          }
+        },
+        "withoutGoal": 2
+      }
+    },
+    "withoutBoth": {
+      "comparisons": 46,
+      "completed": {
+        "goals": {
+          "contrary": 1,
+          "open": 16
+        },
+        "n": 17,
+        "position": {
+          "1": 7,
+          "2": 10
+        },
+        "standards": {
+          "alignedOnly": 1,
+          "bothSides": 3,
+          "noAnchor": 13
+        }
+      },
+      "confirmed": {
+        "goals": {
+          "open": 8
+        },
+        "n": 8,
+        "position": {
+          "1": 3,
+          "2": 5
+        },
+        "standards": {
+          "bothSides": 1,
+          "noAnchor": 7
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          },
+          "standards": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          }
+        },
+        "withoutGoal": 6
+      },
+      "excluded": 74,
+      "goalStates": {
+        "conflict": 1,
+        "open": 39,
+        "single": 6
+      },
+      "missingRoutes": 16,
+      "n": 120,
+      "pending": {
+        "goalSingle": [
+          "R31",
+          "R39",
+          "R60",
+          "R65",
+          "R67"
+        ],
+        "n": 29,
+        "standardSingle": [
+          "E60"
+        ]
+      },
+      "status": {
+        "forced": 9,
+        "many": 9,
+        "noActor": 10,
+        "noPair": 34,
+        "otherActor": 12,
+        "pending": 29,
+        "reported": 17
+      },
+      "unique": {
+        "goals": {
+          "first": 0,
+          "keys": [
+            "A39"
+          ],
+          "matches": 0,
+          "n": 1,
+          "second": 1
+        },
+        "standards": {
+          "first": 1,
+          "keys": [
+            "R72"
+          ],
+          "matches": 1,
+          "n": 1,
+          "second": 0
+        }
+      },
+      "unknown": {
+        "goals": {
+          "contrary": 1,
+          "open": 8
+        },
+        "n": 9,
+        "position": {
+          "1": 4,
+          "2": 5
+        },
+        "standards": {
+          "alignedOnly": 1,
+          "bothSides": 2,
+          "noAnchor": 6
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [
+              "A39"
+            ],
+            "matches": 0,
+            "n": 1,
+            "second": 1
+          },
+          "standards": {
+            "first": 1,
+            "keys": [
+              "R72"
+            ],
+            "matches": 1,
+            "n": 1,
+            "second": 0
+          }
+        },
+        "withoutGoal": 2
+      }
+    },
+    "withoutOmission": {
+      "comparisons": 48,
+      "completed": {
+        "goals": {
+          "contrary": 1,
+          "open": 18
+        },
+        "n": 19,
+        "position": {
+          "1": 8,
+          "2": 11
+        },
+        "standards": {
+          "alignedOnly": 1,
+          "bothSides": 3,
+          "noAnchor": 15
+        }
+      },
+      "confirmed": {
+        "goals": {
+          "open": 10
+        },
+        "n": 10,
+        "position": {
+          "1": 4,
+          "2": 6
+        },
+        "standards": {
+          "bothSides": 1,
+          "noAnchor": 9
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          },
+          "standards": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          }
+        },
+        "withoutGoal": 8
+      },
+      "excluded": 74,
+      "goalStates": {
+        "conflict": 1,
+        "open": 41,
+        "single": 6
+      },
+      "missingRoutes": 16,
+      "n": 122,
+      "pending": {
+        "goalSingle": [
+          "R31",
+          "R39",
+          "R60",
+          "R65",
+          "R67"
+        ],
+        "n": 29,
+        "standardSingle": [
+          "E60"
+        ]
+      },
+      "status": {
+        "forced": 9,
+        "many": 9,
+        "noActor": 10,
+        "noPair": 34,
+        "otherActor": 12,
+        "pending": 29,
+        "reported": 19
+      },
+      "unique": {
+        "goals": {
+          "first": 0,
+          "keys": [
+            "A39"
+          ],
+          "matches": 0,
+          "n": 1,
+          "second": 1
+        },
+        "standards": {
+          "first": 1,
+          "keys": [
+            "R72"
+          ],
+          "matches": 1,
+          "n": 1,
+          "second": 0
+        }
+      },
+      "unknown": {
+        "goals": {
+          "contrary": 1,
+          "open": 8
+        },
+        "n": 9,
+        "position": {
+          "1": 4,
+          "2": 5
+        },
+        "standards": {
+          "alignedOnly": 1,
+          "bothSides": 2,
+          "noAnchor": 6
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [
+              "A39"
+            ],
+            "matches": 0,
+            "n": 1,
+            "second": 1
+          },
+          "standards": {
+            "first": 1,
+            "keys": [
+              "R72"
+            ],
+            "matches": 1,
+            "n": 1,
+            "second": 0
+          }
+        },
+        "withoutGoal": 2
+      }
+    },
+    "withoutRatings": {
+      "comparisons": 47,
+      "completed": {
+        "goals": {
+          "contrary": 2,
+          "open": 16
+        },
+        "n": 18,
+        "position": {
+          "1": 7,
+          "2": 11
+        },
+        "standards": {
+          "alignedOnly": 1,
+          "bothSides": 3,
+          "noAnchor": 14
+        }
+      },
+      "confirmed": {
+        "goals": {
+          "contrary": 1,
+          "open": 8
+        },
+        "n": 9,
+        "position": {
+          "1": 3,
+          "2": 6
+        },
+        "standards": {
+          "bothSides": 1,
+          "noAnchor": 8
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [
+              "A41"
+            ],
+            "matches": 0,
+            "n": 1,
+            "second": 1
+          },
+          "standards": {
+            "first": 0,
+            "keys": [],
+            "matches": 0,
+            "n": 0,
+            "second": 0
+          }
+        },
+        "withoutGoal": 6
+      },
+      "excluded": 74,
+      "goalStates": {
+        "conflict": 1,
+        "open": 39,
+        "single": 7
+      },
+      "missingRoutes": 16,
+      "n": 121,
+      "pending": {
+        "goalSingle": [
+          "R31",
+          "R39",
+          "R60",
+          "R65",
+          "R67"
+        ],
+        "n": 29,
+        "standardSingle": [
+          "E60"
+        ]
+      },
+      "status": {
+        "forced": 9,
+        "many": 9,
+        "noActor": 10,
+        "noPair": 34,
+        "otherActor": 12,
+        "pending": 29,
+        "reported": 18
+      },
+      "unique": {
+        "goals": {
+          "first": 0,
+          "keys": [
+            "A39",
+            "A41"
+          ],
+          "matches": 0,
+          "n": 2,
+          "second": 2
+        },
+        "standards": {
+          "first": 1,
+          "keys": [
+            "R72"
+          ],
+          "matches": 1,
+          "n": 1,
+          "second": 0
+        }
+      },
+      "unknown": {
+        "goals": {
+          "contrary": 1,
+          "open": 8
+        },
+        "n": 9,
+        "position": {
+          "1": 4,
+          "2": 5
+        },
+        "standards": {
+          "alignedOnly": 1,
+          "bothSides": 2,
+          "noAnchor": 6
+        },
+        "unique": {
+          "goals": {
+            "first": 0,
+            "keys": [
+              "A39"
+            ],
+            "matches": 0,
+            "n": 1,
+            "second": 1
+          },
+          "standards": {
+            "first": 1,
+            "keys": [
+              "R72"
+            ],
+            "matches": 1,
+            "n": 1,
+            "second": 0
+          }
+        },
+        "withoutGoal": 2
+      }
+    }
+  }
+}

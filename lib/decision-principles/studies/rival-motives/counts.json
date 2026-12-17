@@ -1,0 +1,26 @@
+{
+  "contextOnly": {
+    "match": 4,
+    "open": 8,
+    "rival": 1
+  },
+  "grade": {
+    "match": 6,
+    "open": 7
+  },
+  "ifAvailable": {
+    "match": 8,
+    "open": 4,
+    "rival": 1
+  },
+  "n": 13,
+  "oneSided": 1,
+  "opposite": 5,
+  "sameChoice": 3,
+  "states": {
+    "accessUnknown": 5,
+    "conflict": 1,
+    "noContrast": 1,
+    "single": 6
+  }
+}

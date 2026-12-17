@@ -1,0 +1,9 @@
+# Same action, different reasons
+
+Revisit the previously inspected holiday offer, two-room choice, two party invitations, bus conversation and initial homecoming plan. Keep the direct question on arrival as a separate decision. Add three deliberately chosen Scruples development accounts about fatigue or a promise. Review all five unused HappyDB development hits for fatigue plus going out. Retain the two exclusions. This is a targeted study after inspection. Protect the reserve and reuse the original inventory and group assignments.
+
+Use the same hypotheses and rules across decisions. A plan can isolate the actor, avoid a specified person, permit a break, keep an earlier arrangement, maintain contact, avoid speaking across a bystander or answer a direct question candidly. Distinguish physical company from contact channel. Keep the focal person, communication partner and time window fixed inside each comparison. Unknown features stay unknown. Separate reported considerations from context, later evidence and third parties. Only explicit considerations and contextual clues for this actor at this decision can support a hypothesis. Never infer a motive from the chosen action.
+
+Run the prior goal and channel comparisons and the new rules. Show individual predictions even for unsupported hypotheses. Score evidence-supported distinctions separately from coincidental fits. Compare withholding stated explanations, removing every clue, changing the answer, changing option order and names, equalizing plans, and assuming access when unverified. Retain rival predictions.
+
+Use standard hypothetical pairs to test rival motives. First verify that four pure motives can select the same action. Find tests with opposite unique predictions. Separate one-sided tests where only one response could rule out a motive. Keep ties, missing data and alternative motives visible. No probe answers are observed. No evidence credit, accuracy estimate or model updates.

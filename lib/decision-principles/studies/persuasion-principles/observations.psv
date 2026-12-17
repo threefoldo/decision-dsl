@@ -1,0 +1,69 @@
+root|turn|speaker|signal|detail
+17466|17475|R|priorAct|The recipient recalled seeing the site and contributing before.
+17466|17477|R|conditionalPractice|They said they give when they have extra money, and money is tight.
+9124|9127|R|priorAct|They had contributed to this organization before.
+9124|9129|R|routine|They usually contribute a portion of winnings to children’s charities.
+6464|6465|R|priorAct|They had previously given to this organization.
+8364|8375|R|priorAct|They reported contributing to this organization the previous week.
+15205|15210|R|priorAct|They had given to this charity before.
+6504|6517|R|priorAct|They had previously given to this organization.
+8199|8208|R|otherAct|They described support for another children’s organization.
+8199|8210|R|enough|They said support for one organization was enough.
+15413|15428|R|peerAsked|They asked how much the other person planned to contribute.
+16830|16837|R|peerAsked|They asked whether the fundraiser contributed to this organization.
+16830|16838|P|peerActs|The fundraiser reported automatic contributions from each paycheck.
+18538|18547|R|peerAsked|They asked whether the fundraiser had given.
+18538|18548|P|peerActs|The fundraiser described previous contributions through this task.
+18538|18549|R|peerAsked|They asked how much the fundraiser had contributed.
+18538|18550|P|peerActs|The fundraiser reported a usual contribution of ten to thirty cents.
+3631|3638|R|peerAsked|They asked whether the fundraiser had previously given.
+744|753|R|peerAsked|They asked the fundraiser how much they give.
+744|754|P|peerActs|The fundraiser described usually giving the full amount unless saving for something urgent.
+21|28|R|peerAsked|They asked whether the fundraiser would support this fund.
+21|29|P|peerActs|The fundraiser said they had done so.
+3016|3029|R|peerAsked|They asked whether the other person was going to contribute.
+3016|3030|P|peerActs|The other person answered affirmatively and described feeling obliged to help.
+4426|4433|R|peerAsked|They asked if the fundraiser had contributed.
+4426|4434|P|peerActs|The fundraiser said they had contributed.
+10700|10705|R|peerAsked|They asked about the other person’s past participation.
+10700|10706|P|peerActs|The fundraiser said they had contributed.
+4794|4801|R|peerAsked|They asked about the fundraiser’s own plans.
+4794|4802|P|peerActs|The fundraiser confirmed plans to contribute.
+4794|4803|R|adviceAsked|They asked what the fundraiser thought they should contribute.
+4794|4804|P|advice|The fundraiser suggested fifteen cents.
+18872|18893|R|adviceAsked|They asked for a typical contribution.
+18872|18894|P|advice|The fundraiser proposed one dollar.
+2894|2903|R|adviceAsked|They asked what the fundraiser would ideally like them to contribute.
+2894|2904|P|advice|The fundraiser suggested a dollar.
+6730|6741|R|adviceAsked|They asked what amount the fundraiser considered sufficient.
+12014|12017|R|adviceAsked|They asked how much the fundraiser had in mind.
+3016|3031|R|adviceAsked|They asked how much the fundraiser had in mind.
+2350|2358|P|advice|The fundraiser proposed half the payment after a question about impact.
+14851|14867|P|peerActs|The fundraiser tentatively proposed giving fifty cents personally.
+5665|5677|P|peerActs|The fundraiser referred to a small personal contribution.
+12078|12081|R|sharedBurden|They objected to being singled out and said everyone should contribute.
+14830|14845|R|sharingQuery|They asked whether the fundraiser could match a contribution.
+4446|4447|R|sharingQuery|They asked whether both people had to agree on a common contribution.
+2649|2664|R|sharedBurden|They described sharing the load by having everyone contribute.
+2894|2905|R|lowCost|They described the suggested dollar as small.
+7292|7305|R|lowCost|They considered the modest expense affordable.
+6007|6020|R|affordable|They said they could probably spare twenty cents.
+15413|15421|P|reportedShare=86|The fundraiser reported 86 percent going to programs.
+15413|15422|R|preferredShare=90|They preferred more than 90 percent going directly to children.
+8344|8354|P|reportedShare=86|The fundraiser reported 86 percent going to programs.
+8344|8355|R|preferredShare=90|They preferred more than 90 percent going directly to children.
+14851|14866|R|favorableReport|They cited a high external rating and 13 percent overhead.
+599|610|R|favorableReport|They considered an 86 percent program share good.
+14830|14839|R|favorableReport|They considered the reported program percentage high.
+2894|2897|R|favorableReport|They perceived a good reputation.
+2894|2901|R|deliveryStandard|They wanted money to reach people directly and disliked promotional spending.
+7660|7673|R|checkRequired|They required information about the distribution of funds before contributing.
+7660|7675|R|unverified|They described continuing uncertainty about fraud after asking for details.
+1215|1226|R|unverified|They considered a cited source credible but still needed to investigate.
+15830|15851|R|unverified|They lacked time to perform the review they required.
+18036|18057|R|unverified|They lacked time for further research.
+18311|18326|R|unverified|They said they needed more research before adding another organization.
+4894|4901|R|unverified|They described the organization as lacking information.
+1540|1553|R|lowCost|They called the quoted cost of shelter for a day cheap.
+7292|7305|R|valuedBenefit|They hoped the money would help children directly.
+16850|16855|R|spareRequired|They said they only contribute when they have money to spare.

@@ -1,0 +1,341 @@
+{
+ "format": "ratchet-notebook/1",
+ "project": "decision-dsl",
+ "machine": "norman-msi49",
+ "dir_path": "",
+ "settings": {
+  "backend": "agy",
+  "mode": "ask",
+  "style": "learning",
+  "model": "",
+  "effort": "",
+  "dialog_tools": true,
+  "rlm": true,
+  "subagent_backend": "",
+  "subagent_model": ""
+ },
+ "title": "1216-story-graph-family-visit",
+ "updated_at": "2026-12-17T01:35:05.000Z",
+ "cells": [
+  {
+   "id": "c_c20e68fc",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "# StoryGraph Tutorial \u00b7 Connecting the Dots in the Family Visit Case\n\n**HappyDB 78836 \u00b7 Story-as-a-Graph Reasoning (`DecisionPrinciples.V1.StoryGraph`) \u00b7 16 December 2026**\n\n### Why a different approach?\n\nWhen a decision case is reduced directly to an A-vs-B option table, reasoning rules often make **superficial direct leaps**\u2014for example, jumping straight from `Easter` to `values_in_person = true` or `sustainBond`. That creates two problems:\n1. **Hard to understand:** All the common-sense reasoning steps in the middle disappear.\n2. **Inconsistent across agents:** Without shared intermediate concepts, different coding agents invent different direct shortcuts (`duty`, `onSite`, `sustainBond`, `holiday_in_person`) for the very same story.\n\nInstead, let's treat the case as a **complete story**:\n1. **Extract the visible dots (`storyFact`)** literally from the narrative\u2014no hidden leaps, no invented motives.\n2. **Apply small, reusable 1-hop reasoning rules** (world knowledge, common sense, behavioral norms) to **materialize the invisible dots** that the story never states explicitly:\n   ~~~text\n   [Visible]   occasion(Easter)\n      \u2502  kb_easter_holiday\n      \u25bc\n   [Invisible] is_major_family_holiday(Easter)\n      \u2502  cs_holiday_tradition\n      \u25bc\n   [Invisible] tradition_spend_with_family(Easter)\n      \u2502  cs_tradition_in_person\n      \u25bc\n   [Invisible] tradition_requires_presence(Easter)\n      \u2502  beh_tradition_creates_expectation\n      \u25bc\n   [Invisible] expected_behavior(writer, drive_home, Easter)\n      \u2502  beh_expectation_is_pro_reason\n      \u25bc\n   [Invisible] pro_reason(writer, drive_home, fulfill_family_tradition)  \u2190 the missing factor!\n   ~~~\n3. **Measure which story dots are connected vs. still open**\u2014so every genuine gap stays visible.\n4. **Compare candidate bridge hypotheses (`hypothesis`)**, update facts or rules one hop at a time, and check every guarantee in Lean 4.\n\n---\n\n### Problem statement \u00b7 HappyDB 78836\n\n- **Source ID:** `78836` ([pages/problems.psv](pages/problems.psv), line 24)\n- **Story:** *\"Visiting family for Easter meant driving six hours there and six hours back. The length of the trip had led the writer to plan to stay away. They changed their mind, drove home and spent Easter with their family. They did not say what changed their mind.\"*\n- **Later outcome:** *\"They reported having no regrets.\"*",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_29ee5235",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "## 1 \u00b7 Build & Load `DecisionPrinciples.V1.StoryGraph`\n\n`DecisionPrinciples.V1.StoryGraph` is a general, case-independent forward-chaining engine in Lean 4. It knows nothing about Easter, families, or HappyDB 78836\u2014it only provides:\n- `Atom` (`pred(arg1, arg2, ...)` with `\"?\"`-prefixed pattern variables inside rules),\n- `Node` (every dot carries `kind`: `storyFact`, `worldKnowledge`, `commonSense`, `derived`, or `hypothesis`, plus `phase`: `before`, `decision`, or `after`, `source`, and `depth`),\n- `Rule` (1-hop pattern-matched rule with `maxPhase` cutoff enforcement),\n- `derive` (deterministic fixed-point closure that materializes invisible dots and records every `Step`),\n- `traceCone` & `auditCoverage` (inspect proof paths and see which story events are connected vs. unexplained).",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_943b4774",
+   "runner": "shell",
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   },
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "Build completed successfully (63 jobs).\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "input": [
+    {
+     "mime": "text/plain",
+     "data": "cd lib/decision-principles && PATH=\"$HOME/.elan/bin:$PATH\" lake build DecisionPrinciples.V1.StoryGraph",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_ad84d04d",
+   "runner": "shell",
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   },
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "@derive : List Rule \u2192 List Node \u2192 optParam Nat 12 \u2192 Graph\nauditCoverage : Graph \u2192 List String \u2192 CoverageReport\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "input": [
+    {
+     "mime": "text/plain",
+     "data": "design/context-and-process/lean --book 1216-story-graph-family-visit <<'LIB'\nimport DecisionPrinciples.V1.StoryGraph\n\nopen DecisionDSL.StoryGraph\n\ndef tagOf {\u03b1} [Repr \u03b1] (x : \u03b1) : String :=\n  (reprStr x).splitOn \".\" |>.getLast!\n\ndef renderStep (s : Step) : String :=\n  let prems := String.intercalate \" \u2227 \" (s.premises.map Atom.render)\n  s!\"  [{tagOf s.layer} | {s.ruleId}]  {prems}  ==>  {s.conclusion.render}\"\n\ndef printReport (title : String) (g : Graph) (targets : List String) : IO Unit := do\n  let rep := auditCoverage g targets\n  IO.println s!\"=== {title} ===\"\n  IO.println s!\"  Dots: {rep.visibleCount} visible | {rep.invisibleCount} invisible | {rep.hypothesisCount} hypothesis | {rep.stepCount} derivation steps\"\n  IO.println s!\"  Connected story events:   {rep.connected}\"\n  IO.println s!\"  Unconnected (open gaps):  {rep.unconnected}\"\n\n#check @DecisionDSL.StoryGraph.derive\n#check @DecisionDSL.StoryGraph.auditCoverage\nLIB",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_76df8681",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "## 2 \u00b7 Extract the Visible Dots (Complete Story, Zero Hidden Leaps)\n\nFirst, extract **only what the story literally says** into atomic `storyFact` nodes. Notice how every part of the complete story is preserved\u2014not just two options\u2014and each dot is tagged with its temporal **phase**:\n\n| Phase | Visible Dot (`Atom`) | Source Span |\n|---|---|---|\n| `before` | `occasion(Easter)` | \"Visiting family for Easter\" |\n| `before` | `family_gathering(writer, family, Easter)` | \"Visiting family for Easter\" |\n| `before` | `travel_action(writer, drive_home, visit_family)` | \"driving six hours there and six hours back\" |\n| `before` | `trip_duration_hours(drive_home, 12h)` | \"six hours there and six hours back\" |\n| `before` | `avoid_alternative(writer, stay_away, drive_home)` | \"plan to stay away\" |\n| `before` | `initial_plan(writer, stay_away)` | \"led the writer to plan to stay away\" |\n| `decision` | `changed_mind(writer, stay_away, drive_home)` | \"They changed their mind\" |\n| `decision` | `actual_action(writer, drive_home)` | \"drove home and spent Easter with their family\" |\n| `after` | `later_feeling(writer, no_regrets)` | \"They reported having no regrets\" |\n\n**Check what happens with ZERO rules:** all 9 visible dots sit as disconnected islands, and all 4 key story events (`initial_plan`, `changed_mind`, `actual_action`, `later_feeling`) are unconnected.",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_1547ccb8",
+   "runner": "shell",
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   },
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "=== Baseline (visible story dots only, 0 rules) ===\n  Dots: 9 visible | 0 invisible | 0 hypothesis | 0 derivation steps\n  Connected story events:   []\n  Unconnected (open gaps):  [initial_plan, changed_mind, actual_action, later_feeling]\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "input": [
+    {
+     "mime": "text/plain",
+     "data": "design/context-and-process/lean --book 1216-story-graph-family-visit LIB <<'STORY'\ndef storyTargets : List String :=\n  [\"initial_plan\", \"changed_mind\", \"actual_action\", \"later_feeling\"]\n\n-- Pure extracted story facts (visible dots only \u2014 zero common-sense leaps, zero motives)\ndef familyVisitDots : List Node := [\n  { atom := \u27e8\"occasion\", [\"Easter\"]\u27e9,\n    kind := .storyFact, phase := .before, source := \"happydb#78836/s1\" },\n  { atom := \u27e8\"family_gathering\", [\"writer\", \"family\", \"Easter\"]\u27e9,\n    kind := .storyFact, phase := .before, source := \"happydb#78836/s1\" },\n  { atom := \u27e8\"travel_action\", [\"writer\", \"drive_home\", \"visit_family\"]\u27e9,\n    kind := .storyFact, phase := .before, source := \"happydb#78836/s1\" },\n  { atom := \u27e8\"trip_duration_hours\", [\"drive_home\", \"12h\"]\u27e9,\n    kind := .storyFact, phase := .before, source := \"happydb#78836/s1\" },\n  { atom := \u27e8\"avoid_alternative\", [\"writer\", \"stay_away\", \"drive_home\"]\u27e9,\n    kind := .storyFact, phase := .before, source := \"happydb#78836/s2\" },\n  { atom := \u27e8\"initial_plan\", [\"writer\", \"stay_away\"]\u27e9,\n    kind := .storyFact, phase := .before, source := \"happydb#78836/s2\" },\n  { atom := \u27e8\"changed_mind\", [\"writer\", \"stay_away\", \"drive_home\"]\u27e9,\n    kind := .storyFact, phase := .decision, source := \"happydb#78836/s3\" },\n  { atom := \u27e8\"actual_action\", [\"writer\", \"drive_home\"]\u27e9,\n    kind := .storyFact, phase := .decision, source := \"happydb#78836/s3\" },\n  { atom := \u27e8\"later_feeling\", [\"writer\", \"no_regrets\"]\u27e9,\n    kind := .storyFact, phase := .after, source := \"happydb#78836/s4\" }\n]\n\n-- Baseline with no reasoning rules\ndef emptyGraph := derive [] familyVisitDots\n#eval printReport \"Baseline (visible story dots only, 0 rules)\" emptyGraph storyTargets\nSTORY",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_f1757ad3",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "## 3 \u00b7 Materialize the Invisible Dots Using Shared 1-Hop Rules\n\nNow we define a **shared, case-independent rule library** made of small, inspectable **1-hop steps** (using pattern variables `?e`, `?p`, `?f`, `?a`, `?b`, `?r`). Notice two key design principles:\n\n1. **No giant leaps:** Instead of `Easter ==> drive_home`, each rule captures one transparent common-sense or behavioral step:\n   - **World Knowledge (`worldKnowledge`, `maxPhase = .before`):** `Easter` (or `Thanksgiving`, `Christmas`) is a major family holiday; a `12h` round trip is a long travel time.\n   - **Common Sense (`commonSense`, `maxPhase = .before`):** A major family holiday carries a tradition of spending the holiday with family \u2192 that tradition expects in-person presence; a long travel time creates a high travel burden.\n   - **Behavioral Reasoning (`derived`, `maxPhase = .before`):** Tradition + family gathering + travel option \u2192 `expected_behavior` \u2192 `pro_reason(..., fulfill_family_tradition)`; high travel burden \u2192 `con_reason(..., avoid_travel_burden)` and `favors(stay_away)`; opposing `pro_reason` and `con_reason` \u2192 `motivational_tension`.\n   - **Story Connections (phase-gated!):**\n     - `conn_initial_plan` (`maxPhase = .before`): connects `favors` to `initial_plan`.\n     - `conn_action_precedence` (`maxPhase = .decision`): connects `motivational_tension` + `outweighs` to `actual_action`.\n     - `conn_reversal_salience` (`maxPhase = .decision`): connects `initial_plan` + `changed_mind` + `salience_shift` to `changed_mind`.\n     - `conn_outcome_coherence` (`maxPhase = .after`): connects `actual_action` + `pro_reason` to `later_feeling(no_regrets)` as retrospective coherence (never a pre-choice cause!).\n\nRun `derive sharedRules familyVisitDots` with **zero hypotheses** and inspect every invisible dot Lean creates automatically!",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_104053dc",
+   "runner": "shell",
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   },
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "=== After shared 1-hop rules (0 hypotheses) ===\n  Dots: 9 visible | 12 invisible | 0 hypothesis | 12 derivation steps\n  Connected story events:   [initial_plan, later_feeling]\n  Unconnected (open gaps):  [changed_mind, actual_action]\n\nInvisible dots materialized (depth, kind, phase, atom):\n  d=1  [worldKnowledge | before]  is_major_family_holiday(Easter)   (via kb_easter_holiday)\n  d=1  [worldKnowledge | before]  long_travel_time(drive_home)   (via kb_12h_is_long_travel)\n  d=2  [commonSense | before]  tradition_spend_with_family(Easter)   (via cs_holiday_tradition)\n  d=3  [commonSense | before]  tradition_requires_presence(Easter)   (via cs_tradition_in_person)\n  d=2  [commonSense | before]  high_travel_burden(drive_home)   (via cs_long_travel_burden)\n  d=4  [derived | before]  expected_behavior(writer, drive_home, Easter)   (via beh_tradition_expectation)\n  d=5  [derived | before]  pro_reason(writer, drive_home, fulfill_family_tradition)   (via beh_expectation_motivates)\n  d=3  [derived | before]  con_reason(writer, drive_home, avoid_travel_burden)   (via beh_burden_deters)\n  d=3  [derived | before]  favors(writer, stay_away, avoid_travel_burden)   (via beh_burden_deters)\n  d=6  [derived | before]  motivational_tension(writer, drive_home, fulfill_family_tradition, avoid_travel_burden)   (via beh_competing_forces)\n  d=4  [derived | before]  explains(initial_plan, stay_away, avoid_travel_burden)   (via conn_initial_plan)\n  d=6  [derived | after]  coherent(later_feeling, no_regrets, fulfill_family_tradition)   (via conn_outcome_coherence)\n\nDerivation cone creating the missing motivational tension:\n  [worldKnowledge | kb_easter_holiday]  occasion(Easter)  ==>  is_major_family_holiday(Easter)\n  [commonSense | cs_holiday_tradition]  is_major_family_holiday(Easter)  ==>  tradition_spend_with_family(Easter)\n  [commonSense | cs_tradition_in_person]  tradition_spend_with_family(Easter)  ==>  tradition_requires_presence(Easter)\n  [worldKnowledge | kb_12h_is_long_travel]  trip_duration_hours(drive_home, 12h)  ==>  long_travel_time(drive_home)\n  [derived | beh_tradition_expectation]  tradition_requires_presence(Easter) \u2227 family_gathering(writer, family, Easter) \u2227 travel_action(writer, drive_home, visit_family)  ==>  expected_behavior(writer, drive_home, Easter)\n  [commonSense | cs_long_travel_burden]  long_travel_time(drive_home)  ==>  high_travel_burden(drive_home)\n  [derived | beh_expectation_motivates]  expected_behavior(writer, drive_home, Easter)  ==>  pro_reason(writer, drive_home, fulfill_family_tradition)\n  [derived | beh_burden_deters]  high_travel_burden(drive_home) \u2227 avoid_alternative(writer, stay_away, drive_home)  ==>  con_reason(writer, drive_home, avoid_travel_burden)\n  [derived | beh_competing_forces]  pro_reason(writer, drive_home, fulfill_family_tradition) \u2227 con_reason(writer, drive_home, avoid_travel_burden)  ==>  motivational_tension(writer, drive_home, fulfill_family_tradition, avoid_travel_burden)\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "input": [
+    {
+     "mime": "text/plain",
+     "data": "design/context-and-process/lean --book 1216-story-graph-family-visit STORY <<'RULES'\n-- Shared reusable 1-hop rule library (no case IDs, no \"writer\", no \"drive_home\")\ndef worldKnowledgeRules : List Rule := [\n  { id := \"kb_easter_holiday\", layer := .worldKnowledge, maxPhase := .before,\n    summary := \"Easter is a major family holiday.\",\n    premises := [\u27e8\"occasion\", [\"Easter\"]\u27e9],\n    conclusions := [\u27e8\"is_major_family_holiday\", [\"Easter\"]\u27e9] },\n  { id := \"kb_thanksgiving_holiday\", layer := .worldKnowledge, maxPhase := .before,\n    summary := \"Thanksgiving is a major family holiday.\",\n    premises := [\u27e8\"occasion\", [\"Thanksgiving\"]\u27e9],\n    conclusions := [\u27e8\"is_major_family_holiday\", [\"Thanksgiving\"]\u27e9] },\n  { id := \"kb_12h_is_long_travel\", layer := .worldKnowledge, maxPhase := .before,\n    summary := \"A 12-hour round trip is a long travel time.\",\n    premises := [\u27e8\"trip_duration_hours\", [\"?a\", \"12h\"]\u27e9],\n    conclusions := [\u27e8\"long_travel_time\", [\"?a\"]\u27e9] }\n]\n\ndef commonSenseRules : List Rule := [\n  { id := \"cs_holiday_tradition\", layer := .commonSense, maxPhase := .before,\n    summary := \"It is a cultural tradition to spend a major family holiday with family.\",\n    premises := [\u27e8\"is_major_family_holiday\", [\"?e\"]\u27e9],\n    conclusions := [\u27e8\"tradition_spend_with_family\", [\"?e\"]\u27e9] },\n  { id := \"cs_tradition_in_person\", layer := .commonSense, maxPhase := .before,\n    summary := \"Spending a holiday with family traditionally means being there in person.\",\n    premises := [\u27e8\"tradition_spend_with_family\", [\"?e\"]\u27e9],\n    conclusions := [\u27e8\"tradition_requires_presence\", [\"?e\"]\u27e9] },\n  { id := \"cs_long_travel_burden\", layer := .commonSense, maxPhase := .before,\n    summary := \"Long travel time imposes a high physical and time burden.\",\n    premises := [\u27e8\"long_travel_time\", [\"?a\"]\u27e9],\n    conclusions := [\u27e8\"high_travel_burden\", [\"?a\"]\u27e9] }\n]\n\ndef behavioralRules : List Rule := [\n  { id := \"beh_tradition_expectation\", layer := .derived, maxPhase := .before,\n    summary := \"A family holiday tradition makes attending in person expected behavior.\",\n    premises := [\n      \u27e8\"tradition_requires_presence\", [\"?e\"]\u27e9,\n      \u27e8\"family_gathering\", [\"?p\", \"?f\", \"?e\"]\u27e9,\n      \u27e8\"travel_action\", [\"?p\", \"?a\", \"visit_family\"]\u27e9\n    ],\n    conclusions := [\u27e8\"expected_behavior\", [\"?p\", \"?a\", \"?e\"]\u27e9] },\n  { id := \"beh_expectation_motivates\", layer := .derived, maxPhase := .before,\n    summary := \"Expected behavior creates a normative pro-reason to take that action.\",\n    premises := [\u27e8\"expected_behavior\", [\"?p\", \"?a\", \"?e\"]\u27e9],\n    conclusions := [\u27e8\"pro_reason\", [\"?p\", \"?a\", \"fulfill_family_tradition\"]\u27e9] },\n  { id := \"beh_burden_deters\", layer := .derived, maxPhase := .before,\n    summary := \"High travel burden creates a con-reason against traveling and favors avoiding it.\",\n    premises := [\n      \u27e8\"high_travel_burden\", [\"?a\"]\u27e9,\n      \u27e8\"avoid_alternative\", [\"?p\", \"?b\", \"?a\"]\u27e9\n    ],\n    conclusions := [\n      \u27e8\"con_reason\", [\"?p\", \"?a\", \"avoid_travel_burden\"]\u27e9,\n      \u27e8\"favors\", [\"?p\", \"?b\", \"avoid_travel_burden\"]\u27e9\n    ] },\n  { id := \"beh_competing_forces\", layer := .derived, maxPhase := .before,\n    summary := \"Opposing pro- and con-reasons for the same action create motivational tension.\",\n    premises := [\n      \u27e8\"pro_reason\", [\"?p\", \"?a\", \"?r_pro\"]\u27e9,\n      \u27e8\"con_reason\", [\"?p\", \"?a\", \"?r_con\"]\u27e9\n    ],\n    conclusions := [\u27e8\"motivational_tension\", [\"?p\", \"?a\", \"?r_pro\", \"?r_con\"]\u27e9] }\n]\n\ndef storyConnectionRules : List Rule := [\n  { id := \"conn_initial_plan\", layer := .derived, maxPhase := .before,\n    summary := \"A reason favoring the avoided alternative explains the initial plan.\",\n    premises := [\n      \u27e8\"favors\", [\"?p\", \"?b\", \"?r\"]\u27e9,\n      \u27e8\"initial_plan\", [\"?p\", \"?b\"]\u27e9\n    ],\n    conclusions := [\u27e8\"explains\", [\"initial_plan\", \"?b\", \"?r\"]\u27e9] },\n  { id := \"conn_action_precedence\", layer := .derived, maxPhase := .decision,\n    summary := \"When the pro-reason outweighs the con-reason in tension, it explains the action.\",\n    premises := [\n      \u27e8\"motivational_tension\", [\"?p\", \"?a\", \"?r_pro\", \"?r_con\"]\u27e9,\n      \u27e8\"actual_action\", [\"?p\", \"?a\"]\u27e9,\n      \u27e8\"outweighs\", [\"?p\", \"?r_pro\", \"?r_con\"]\u27e9\n    ],\n    conclusions := [\u27e8\"explains\", [\"actual_action\", \"?a\", \"?r_pro\"]\u27e9] },\n  { id := \"conn_reversal_salience\", layer := .derived, maxPhase := .decision,\n    summary := \"A shift in salience toward the pro-reason explains reversing an initial plan.\",\n    premises := [\n      \u27e8\"initial_plan\", [\"?p\", \"?b\"]\u27e9,\n      \u27e8\"changed_mind\", [\"?p\", \"?b\", \"?a\"]\u27e9,\n      \u27e8\"pro_reason\", [\"?p\", \"?a\", \"?r_pro\"]\u27e9,\n      \u27e8\"salience_shift\", [\"?p\", \"?r_pro\"]\u27e9\n    ],\n    conclusions := [\u27e8\"explains\", [\"changed_mind\", \"?a\", \"?r_pro\"]\u27e9] },\n  { id := \"conn_outcome_coherence\", layer := .derived, maxPhase := .after,\n    summary := \"Acting on a valued reason is retrospectively coherent with reporting no regrets.\",\n    premises := [\n      \u27e8\"actual_action\", [\"?p\", \"?a\"]\u27e9,\n      \u27e8\"pro_reason\", [\"?p\", \"?a\", \"?r\"]\u27e9,\n      \u27e8\"later_feeling\", [\"?p\", \"no_regrets\"]\u27e9\n    ],\n    conclusions := [\u27e8\"coherent\", [\"later_feeling\", \"no_regrets\", \"?r\"]\u27e9] }\n]\n\ndef sharedRules : List Rule :=\n  worldKnowledgeRules ++ commonSenseRules ++ behavioralRules ++ storyConnectionRules\n\n-- Run deterministic forward chaining with ZERO hypotheses\ndef baseGraph := derive sharedRules familyVisitDots\n\n#eval printReport \"After shared 1-hop rules (0 hypotheses)\" baseGraph storyTargets\n#eval IO.println \"\nInvisible dots materialized (depth, kind, phase, atom):\"\n#eval (invisibleDots baseGraph).forM fun n =>\n  IO.println s!\"  d={n.depth}  [{tagOf n.kind} | {tagOf n.phase}]  {n.atom.render}   (via {n.source})\"\n#eval IO.println \"\nDerivation cone creating the missing motivational tension:\"\n#eval (traceCone baseGraph \u27e8\"motivational_tension\", [\"writer\", \"drive_home\", \"fulfill_family_tradition\", \"avoid_travel_burden\"]\u27e9).forM fun s =>\n  IO.println (renderStep s)\nRULES",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_b063b4d4",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "### What the Graph Just Revealed Automatically\n\nWithout adding a single case-specific rule or hypothesis, Lean's forward-chaining closure materialized **12 invisible dots** across 6 derivation depths:\n\n1. **The Travel-Burden Branch** (`d=1 \u2192 d=4`) connected the visible dot `initial_plan(writer, stay_away)` via:\n   `trip_duration_hours(12h) \u2192 long_travel_time \u2192 high_travel_burden \u2192 favors(stay_away, avoid_travel_burden) \u2192 explains(initial_plan)`.\n2. **The Missing Factor Branch** (`d=1 \u2192 d=5`) recreated the unstated common-sense chain:\n   `occasion(Easter) \u2192 is_major_family_holiday \u2192 tradition_spend_with_family \u2192 tradition_requires_presence \u2192 expected_behavior(writer, drive_home, Easter) \u2192 pro_reason(fulfill_family_tradition)`.\n3. **The Tension & Retrospective Coherence (`d=6`)**: Both branches met at `motivational_tension(writer, drive_home, fulfill_family_tradition, avoid_travel_burden)`, and `later_feeling(no_regrets)` became retrospectively `coherent` with fulfilling the family tradition.\n4. **The Exact Remaining Open Gaps (`[\"changed_mind\", \"actual_action\"]`)**: Because the writer *never stated what changed their mind*, `derive` refuses to fake the final links. Instead, the graph tells you the **exact two missing bridges** needed to close the story:\n   - What made `fulfill_family_tradition` **outweigh** `avoid_travel_burden` (`actual_action`)?\n   - What caused the **reversal** after initially planning to stay away (`changed_mind`)?",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_cf91c913",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "## 4 \u00b7 Closing the Open Gaps & Comparing Competing Explanations\n\nNow we can test **explicit, tagged bridge hypotheses** (`kind := .hypothesis`) without touching the visible dots or the shared rules:\n- **Bridge A (`hypOutweighs`):** Add 1 hypothesis `outweighs(writer, fulfill_family_tradition, avoid_travel_burden)`. Watch `actual_action` connect (`3/4`), while `changed_mind` stays honestly open\u2014showing the difference between *why tradition favors driving* and *why the writer reversed an earlier plan*!\n- **Bridge B (`hypOutweighs + hypSalienceShift`):** Add a 2nd hypothesis `salience_shift(writer, fulfill_family_tradition)` (e.g., as Easter approached, the family expectation became more salient than the abstract drive). Now **all 4/4 story events** are connected, with both assumptions explicitly marked `.hypothesis`.\n- **Rival Explanation Comparison (`Tradition` vs. `Family Affection`):** Add a general common-sense branch for family affection (`family_gathering \u2192 family_bond \u2192 pro_reason(..., family_closeness)`). Both chains now coexist cleanly in the same graph! Then run a **counterfactual diagnostic**: change `occasion(Easter)` \u2192 `occasion(ordinary_weekend)`. The **Tradition** chain vanishes completely while **Affection** survives\u2014pinpointing the exact invisible dot (`is_major_family_holiday`) that separates the two theories!",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_84e279ef",
+   "runner": "shell",
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   },
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "=== Bridge A \u00b7 +1 hypothesis (tradition outweighs travel) ===\n  Dots: 9 visible | 13 invisible | 1 hypothesis | 13 derivation steps\n  Connected story events:   [initial_plan, actual_action, later_feeling]\n  Unconnected (open gaps):  [changed_mind]\n=== Bridge B \u00b7 +2 hypotheses (+ salience shift for reversal) ===\n  Dots: 9 visible | 14 invisible | 2 hypothesis | 14 derivation steps\n  Connected story events:   [initial_plan, changed_mind, actual_action, later_feeling]\n  Unconnected (open gaps):  []\n\nFull proof cone connecting `actual_action(writer, drive_home)`:\n  [worldKnowledge | kb_easter_holiday]  occasion(Easter)  ==>  is_major_family_holiday(Easter)\n  [commonSense | cs_holiday_tradition]  is_major_family_holiday(Easter)  ==>  tradition_spend_with_family(Easter)\n  [commonSense | cs_tradition_in_person]  tradition_spend_with_family(Easter)  ==>  tradition_requires_presence(Easter)\n  [worldKnowledge | kb_12h_is_long_travel]  trip_duration_hours(drive_home, 12h)  ==>  long_travel_time(drive_home)\n  [derived | beh_tradition_expectation]  tradition_requires_presence(Easter) \u2227 family_gathering(writer, family, Easter) \u2227 travel_action(writer, drive_home, visit_family)  ==>  expected_behavior(writer, drive_home, Easter)\n  [commonSense | cs_long_travel_burden]  long_travel_time(drive_home)  ==>  high_travel_burden(drive_home)\n  [derived | beh_expectation_motivates]  expected_behavior(writer, drive_home, Easter)  ==>  pro_reason(writer, drive_home, fulfill_family_tradition)\n  [derived | beh_burden_deters]  high_travel_burden(drive_home) \u2227 avoid_alternative(writer, stay_away, drive_home)  ==>  con_reason(writer, drive_home, avoid_travel_burden)\n  [derived | beh_competing_forces]  pro_reason(writer, drive_home, fulfill_family_tradition) \u2227 con_reason(writer, drive_home, avoid_travel_burden)  ==>  motivational_tension(writer, drive_home, fulfill_family_tradition, avoid_travel_burden)\n  [derived | conn_action_precedence]  motivational_tension(writer, drive_home, fulfill_family_tradition, avoid_travel_burden) \u2227 actual_action(writer, drive_home) \u2227 outweighs(writer, fulfill_family_tradition, avoid_travel_burden)  ==>  explains(actual_action, drive_home, fulfill_family_tradition)\n\n=== Rival Comparison \u00b7 Easter vs. Ordinary Weekend (same extendedRules) ===\n  Easter pro-reasons:           [pro_reason(writer, drive_home, fulfill_family_tradition), pro_reason(writer, drive_home, family_closeness)]\n  Ordinary weekend pro-reasons: [pro_reason(writer, drive_home, family_closeness)]\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "input": [
+    {
+     "mime": "text/plain",
+     "data": "design/context-and-process/lean --book 1216-story-graph-family-visit RULES <<'BRIDGES'\ndef hypOutweighs : Node :=\n  { atom := \u27e8\"outweighs\", [\"writer\", \"fulfill_family_tradition\", \"avoid_travel_burden\"]\u27e9,\n    kind := .hypothesis, phase := .before, source := \"bridge/tradition_precedence\" }\n\ndef hypSalience : Node :=\n  { atom := \u27e8\"salience_shift\", [\"writer\", \"fulfill_family_tradition\"]\u27e9,\n    kind := .hypothesis, phase := .before, source := \"bridge/holiday_salience_trigger\" }\n\ndef graphWithPrecedence := derive sharedRules (familyVisitDots ++ [hypOutweighs])\ndef graphFullTradition  := derive sharedRules (familyVisitDots ++ [hypOutweighs, hypSalience])\n\n#eval printReport \"Bridge A \u00b7 +1 hypothesis (tradition outweighs travel)\" graphWithPrecedence storyTargets\n#eval printReport \"Bridge B \u00b7 +2 hypotheses (+ salience shift for reversal)\" graphFullTradition storyTargets\n\n#eval IO.println \"\nFull proof cone connecting `actual_action(writer, drive_home)`:\"\n#eval (traceCone graphFullTradition \u27e8\"explains\", [\"actual_action\", \"drive_home\", \"fulfill_family_tradition\"]\u27e9).forM fun s =>\n  IO.println (renderStep s)\n\n-- Add a general rival common-sense branch (Family Affection) to the shared rule library\ndef affectionRules : List Rule := [\n  { id := \"cs_family_bond\", layer := .commonSense, maxPhase := .before,\n    summary := \"Visiting family implies an emotional family bond.\",\n    premises := [\u27e8\"family_gathering\", [\"?p\", \"?f\", \"?e\"]\u27e9],\n    conclusions := [\u27e8\"family_bond\", [\"?p\", \"?f\"]\u27e9] },\n  { id := \"beh_bond_motivates\", layer := .derived, maxPhase := .before,\n    summary := \"An emotional family bond creates a pro-reason for closeness.\",\n    premises := [\n      \u27e8\"family_bond\", [\"?p\", \"?f\"]\u27e9,\n      \u27e8\"travel_action\", [\"?p\", \"?a\", \"visit_family\"]\u27e9\n    ],\n    conclusions := [\u27e8\"pro_reason\", [\"?p\", \"?a\", \"family_closeness\"]\u27e9] }\n]\n\ndef extendedRules := sharedRules ++ affectionRules\n\ndef proReasonsIn (g : Graph) : List String :=\n  g.nodes.filterMap fun n =>\n    if n.atom.pred == \"pro_reason\" then some n.atom.render else none\n\n-- Counterfactual story: replace Easter with an ordinary weekend\ndef ordinaryWeekendDots : List Node :=\n  familyVisitDots.map fun n =>\n    if n.atom == \u27e8\"occasion\", [\"Easter\"]\u27e9 then\n      { n with atom := \u27e8\"occasion\", [\"ordinary_weekend\"]\u27e9 }\n    else if n.atom == \u27e8\"family_gathering\", [\"writer\", \"family\", \"Easter\"]\u27e9 then\n      { n with atom := \u27e8\"family_gathering\", [\"writer\", \"family\", \"ordinary_weekend\"]\u27e9 }\n    else n\n\ndef gEaster  := derive extendedRules familyVisitDots\ndef gWeekend := derive extendedRules ordinaryWeekendDots\n\n#eval IO.println \"\n=== Rival Comparison \u00b7 Easter vs. Ordinary Weekend (same extendedRules) ===\"\n#eval IO.println s!\"  Easter pro-reasons:           {proReasonsIn gEaster}\"\n#eval IO.println s!\"  Ordinary weekend pro-reasons: {proReasonsIn gWeekend}\"\nBRIDGES",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_c843ec2d",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "## 5 \u00b7 Improving the Graph: Update Story Data vs. Update Rules\n\nHow do you get a **better** story graph in practice? Keep hypothesis count low by replacing guesses with real evidence or reusable general rules:\n\n1. **Update Extracted Data (promote a hypothesis to a derived fact):** Suppose a fuller version of the account revealed one extra visible dot before the choice: `family_asked_to_come(writer, Easter)` (*\"Mom called on Friday to ask if I'd make it\"*). With one reusable behavioral rule (`beh_request_shifts_salience`), `salience_shift` is now **derived** from a visible story fact rather than guessed\u2014dropping the hypothesis count from **2 \u2192 1** while keeping all **4/4** story events connected!\n2. **Test Rule Transfer on a Completely Different Story:** Feed a brand-new story (`Maria`, `Thanksgiving`, `bus_home`, `12h`) into the **exact same `sharedRules`** with zero rule edits. Every single invisible dot (`is_major_family_holiday(Thanksgiving)` \u2192 `tradition_spend_with_family` \u2192 `expected_behavior(Maria, bus_home, Thanksgiving)` \u2192 `motivational_tension`) materializes automatically\u2014showing why 1-hop common-sense rules produce consistent, reusable explanations across cases and across agents.",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_fb58d697",
+   "runner": "shell",
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   },
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "=== After adding 1 visible dot (family_asked_to_come) + 1 reusable rule ===\n  Dots: 10 visible | 15 invisible | 1 hypothesis | 15 derivation steps\n  Connected story events:   [initial_plan, changed_mind, actual_action, later_feeling]\n  Unconnected (open gaps):  []\n  Provenance of `salience_shift` now:\n    salience_shift(writer, fulfill_family_tradition)  kind=derived  source=beh_request_shifts_salience  depth=5\n\n=== Transfer test \u00b7 Thanksgiving bus story (EXACT same sharedRules, 0 hypotheses) ===\n  Dots: 8 visible | 12 invisible | 0 hypothesis | 12 derivation steps\n  Connected story events:   [initial_plan, later_feeling]\n  Unconnected (open gaps):  [actual_action]\n  Materialized invisible dots for Maria's Thanksgiving:\n    d=1  [worldKnowledge]  is_major_family_holiday(Thanksgiving)\n    d=1  [worldKnowledge]  long_travel_time(bus_home)\n    d=2  [commonSense]  tradition_spend_with_family(Thanksgiving)\n    d=3  [commonSense]  tradition_requires_presence(Thanksgiving)\n    d=2  [commonSense]  high_travel_burden(bus_home)\n    d=4  [derived]  expected_behavior(Maria, bus_home, Thanksgiving)\n    d=5  [derived]  pro_reason(Maria, bus_home, fulfill_family_tradition)\n    d=3  [derived]  con_reason(Maria, bus_home, avoid_travel_burden)\n    d=3  [derived]  favors(Maria, stay_at_dorm, avoid_travel_burden)\n    d=6  [derived]  motivational_tension(Maria, bus_home, fulfill_family_tradition, avoid_travel_burden)\n    d=4  [derived]  explains(initial_plan, stay_at_dorm, avoid_travel_burden)\n    d=6  [derived]  coherent(later_feeling, no_regrets, fulfill_family_tradition)\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "input": [
+    {
+     "mime": "text/plain",
+     "data": "design/context-and-process/lean --book 1216-story-graph-family-visit BRIDGES <<'UPDATES'\n-- 1. Data + 1-hop rule update: a family reminder explains the salience shift (replaces hypSalience!)\ndef extraVisibleDot : Node :=\n  { atom := \u27e8\"family_asked_to_come\", [\"writer\", \"Easter\"]\u27e9,\n    kind := .storyFact, phase := .before, source := \"counterfactual/friday_call\" }\n\ndef reminderRule : Rule :=\n  { id := \"beh_request_shifts_salience\", layer := .derived, maxPhase := .before,\n    summary := \"Being explicitly asked by family raises the salience of the holiday expectation.\",\n    premises := [\n      \u27e8\"family_asked_to_come\", [\"?p\", \"?e\"]\u27e9,\n      \u27e8\"expected_behavior\", [\"?p\", \"?a\", \"?e\"]\u27e9\n    ],\n    conclusions := [\u27e8\"salience_shift\", [\"?p\", \"fulfill_family_tradition\"]\u27e9] }\n\ndef graphWithReminder :=\n  derive (sharedRules ++ [reminderRule]) (familyVisitDots ++ [extraVisibleDot, hypOutweighs])\n\n#eval printReport \"After adding 1 visible dot (family_asked_to_come) + 1 reusable rule\" graphWithReminder storyTargets\n#eval IO.println \"  Provenance of `salience_shift` now:\"\n#eval (graphWithReminder.nodes.filter fun n => n.atom.pred == \"salience_shift\").forM fun n =>\n  IO.println s!\"    {n.atom.render}  kind={tagOf n.kind}  source={n.source}  depth={n.depth}\"\n\n-- 2. Cross-story transfer: brand-new Thanksgiving bus story using the EXACT SAME `sharedRules`\ndef thanksgivingStory : List Node := [\n  { atom := \u27e8\"occasion\", [\"Thanksgiving\"]\u27e9, kind := .storyFact, phase := .before, source := \"new_case/s1\" },\n  { atom := \u27e8\"family_gathering\", [\"Maria\", \"parents\", \"Thanksgiving\"]\u27e9, kind := .storyFact, phase := .before, source := \"new_case/s1\" },\n  { atom := \u27e8\"travel_action\", [\"Maria\", \"bus_home\", \"visit_family\"]\u27e9, kind := .storyFact, phase := .before, source := \"new_case/s1\" },\n  { atom := \u27e8\"trip_duration_hours\", [\"bus_home\", \"12h\"]\u27e9, kind := .storyFact, phase := .before, source := \"new_case/s1\" },\n  { atom := \u27e8\"avoid_alternative\", [\"Maria\", \"stay_at_dorm\", \"bus_home\"]\u27e9, kind := .storyFact, phase := .before, source := \"new_case/s2\" },\n  { atom := \u27e8\"initial_plan\", [\"Maria\", \"stay_at_dorm\"]\u27e9, kind := .storyFact, phase := .before, source := \"new_case/s2\" },\n  { atom := \u27e8\"actual_action\", [\"Maria\", \"bus_home\"]\u27e9, kind := .storyFact, phase := .decision, source := \"new_case/s3\" },\n  { atom := \u27e8\"later_feeling\", [\"Maria\", \"no_regrets\"]\u27e9, kind := .storyFact, phase := .after, source := \"new_case/s4\" }\n]\n\ndef thanksgivingGraph := derive sharedRules thanksgivingStory\n\n#eval IO.println \"\"\n#eval printReport \"Transfer test \u00b7 Thanksgiving bus story (EXACT same sharedRules, 0 hypotheses)\" thanksgivingGraph [\"initial_plan\", \"actual_action\", \"later_feeling\"]\n#eval IO.println \"  Materialized invisible dots for Maria's Thanksgiving:\"\n#eval (invisibleDots thanksgivingGraph).forM fun n =>\n  IO.println s!\"    d={n.depth}  [{tagOf n.kind}]  {n.atom.render}\"\nUPDATES",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_1944b6f4",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "## 6 \u00b7 Machine-Checked Guarantees (Why Different Agents Agree)\n\nBefore trusting a story-graph derivation, verify four formal guarantees directly in Lean 4:\n1. **Post-outcome isolation (`after_excluded_from_before`):** Removing `later_feeling(writer, no_regrets)` leaves every pre-choice (`phase = .before`) invisible dot bit-for-bit identical\u2014later outcomes can be connected for retrospective coherence, never smuggled in as causes!\n2. **Decision-blind pre-choice reasoning (`decision_excluded_from_before`):** Removing `actual_action` and `changed_mind` leaves the entire pre-choice motivational graph (all `pro_reason`, `con_reason`, `expected_behavior`, `motivational_tension` dots) bit-for-bit identical!\n3. **Visible fact preservation (`derive_preserves_seed`) & No silent hypotheses (`no_silent_hypothesis`):** Forward chaining never alters extracted facts and never sneaks in unstated `.hypothesis` dots.\n4. **Determinism across agents:** Given the same extracted `storyFact` dots and the same shared 1-hop `Rule` library, every agent derives the exact same invisible dots and exact same open gaps.",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_dd398203",
+   "runner": "shell",
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   },
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "'DecisionDSL.StoryGraph.after_excluded_from_before' depends on axioms: [propext]\n'DecisionDSL.StoryGraph.decision_excluded_from_before' depends on axioms: [propext]\n'DecisionDSL.StoryGraph.derive_preserves_seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DecisionDSL.StoryGraph.no_silent_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]\nAll 4 StoryGraph guarantees and axiom audits passed.\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "input": [
+    {
+     "mime": "text/plain",
+     "data": "design/context-and-process/lean --book 1216-story-graph-family-visit UPDATES <<'LEAN'\n-- Helper: extract pre-choice (.before) atoms in a graph\ndef beforeAtoms (g : Graph) : List Atom :=\n  (g.nodes.filter (\u00b7.phase == .before)).map (\u00b7.atom)\n\n-- 1. Post-outcome isolation: removing `no_regrets` (.after) leaves all pre-choice dots identical\ndef dotsNoOutcome := familyVisitDots.filter (\u00b7.phase != .after)\n#guard beforeAtoms (derive sharedRules familyVisitDots) ==\n       beforeAtoms (derive sharedRules dotsNoOutcome)\n\n-- 2. Decision-blindness: removing `actual_action` & `changed_mind` (.decision) leaves pre-choice dots identical\ndef dotsPreChoiceOnly := familyVisitDots.filter (\u00b7.phase == .before)\n#guard beforeAtoms (derive sharedRules familyVisitDots) ==\n       beforeAtoms (derive sharedRules dotsPreChoiceOnly)\n\n-- 3. No silent hypotheses when none are supplied\n#guard (nodesByKind (derive sharedRules familyVisitDots) .hypothesis).isEmpty\n\n-- 4. All visible story dots preserved verbatim\n#guard familyVisitDots.all fun d => (derive sharedRules familyVisitDots).nodes.contains d\n\n-- 5. Axiom audit on StoryGraph formal theorems (zero sorry, zero custom axioms)\n#print axioms DecisionDSL.StoryGraph.after_excluded_from_before\n#print axioms DecisionDSL.StoryGraph.decision_excluded_from_before\n#print axioms DecisionDSL.StoryGraph.derive_preserves_seed\n#print axioms DecisionDSL.StoryGraph.no_silent_hypothesis\n\n#eval IO.println \"All 4 StoryGraph guarantees and axiom audits passed.\"\nLEAN",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_203ab4dd",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "### Summary \u00b7 StoryGraph vs. Direct Option-Choice Rules\n\n| Dimension | Direct Option-Choice Rules | StoryGraph (`DecisionPrinciples.V1.StoryGraph`) |\n|---|---|---|\n| **Input** | Pre-built `A / B / C` option table with boolean flags | Complete story extracted as atomic visible dots (`before`, `decision`, `after`) |\n| **Common sense** | Implicit shortcut (`easter_family \u2192 values_in_person`) | Explicit 1-hop rules materializing every invisible dot (`Easter \u2192 holiday \u2192 tradition \u2192 presence \u2192 expected behavior \u2192 pro_reason`) |\n| **Explanatory gaps** | Often hidden inside a policy switch or silent mismatch | Directly visible as unconnected story events (`changed_mind`, `actual_action`) and explicitly tagged `.hypothesis` dots |\n| **Later outcomes** | Excluded completely from the model | Kept in the story as `.after` dots; proved excluded from `.before` causes yet connected via retrospective `.after` coherence |\n| **Consistency across agents** | Low \u2014 agents invent different direct shortcuts | High \u2014 shared 1-hop common-sense rules deterministically generate the same intermediate nodes from the same atomic story facts |",
+     "meta": {}
+    }
+   ]
+  }
+ ]
+}

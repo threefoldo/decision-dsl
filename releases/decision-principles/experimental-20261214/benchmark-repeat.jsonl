@@ -1,0 +1,2 @@
+{"engine": "9874d2b2d6f13230de1b8394878a0abb61682b828fed63d5480668ae9d32d1f2", "repeat": 0, "verified": 145200, "calls": 60, "seconds": 143.647, "chunk": 2440, "pythonPeakMiB": 186.3, "childPeakMiB": 785.5, "cacheMiB": 488.5}
+{"engine": "9874d2b2d6f13230de1b8394878a0abb61682b828fed63d5480668ae9d32d1f2", "repeat": 1, "verified": 145200, "calls": 0, "seconds": 9.368, "chunk": 2440, "pythonPeakMiB": 186.3, "childPeakMiB": 785.5, "cacheMiB": 488.5}

@@ -1,0 +1,75 @@
+{
+  "renewed": {
+    "final": {
+      "many": 2,
+      "none": 3
+    },
+    "included": 5,
+    "initial": {
+      "many": 5
+    },
+    "lost": 3,
+    "lostSole": 0,
+    "separate": 0,
+    "total": 5
+  },
+  "social": {
+    "final": {
+      "many": 2,
+      "none": 4
+    },
+    "included": 6,
+    "initial": {
+      "many": 6
+    },
+    "lost": 4,
+    "lostSole": 0,
+    "separate": 0,
+    "total": 8
+  },
+  "timing": {
+    "answers": {
+      "L": 1306,
+      "R": 722
+    },
+    "development": {
+      "L": 659,
+      "R": 356
+    },
+    "final": {
+      "many": 2,
+      "none": 177,
+      "one": 4
+    },
+    "firstSplit": {
+      "1": 106,
+      "2": 23
+    },
+    "forecast": {
+      "R": 160
+    },
+    "immediatelyAfterSplit": {
+      "match": 27,
+      "wrong": 79
+    },
+    "included": 183,
+    "initial": {
+      "many": 129,
+      "one": 54
+    },
+    "lost": 180,
+    "lostSole": 156,
+    "nextTest": {
+      "baseline": 115,
+      "match": 45,
+      "wrong": 115
+    },
+    "position": "L",
+    "repeats": {
+      "changed": 57,
+      "people": 170
+    },
+    "separate": 129,
+    "total": 183
+  }
+}

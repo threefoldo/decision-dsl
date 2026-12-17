@@ -13,6 +13,12 @@ Given a situation and an observed choice, explain **why this actor might have ch
 - [ ] **Challenge the explanation.** Hold everything else fixed and remove, reverse or mark unknown the premise doing the most work. Record how the conclusion changes. Try a plausible rival explanation if the evidence admits one. If two rules explain the same choice, name an observation that would distinguish them. If the only justification for a decisive input is “they chose A,” remove that input and rerun.
 - [ ] **State exactly what follows.** Record the result as a unique choice, several compatible choices, an unresolved choice, or a contradiction with the record. Then state how well the *reason* is grounded. A unique Lean result can depend on an unverified motive. An actor can also state a genuine reason that explains only part of their decision. Retain mismatches and name the smallest missing fact that would matter.
 
+### Verify the library against the decision
+
+First show the source, then the exact program with only the information eligible at the decision time. Run the existing rules and freeze the predictions before scoring. Keep the action reported in conversation separate from any later record of the transaction. See the [binary verification workflow](studies/verification-v1/README.md).
+
+A unique mismatch calls for an investigation. Check the target, timing, speaker and alternative first. If the program lost a source fact, test a versioned input correction under the same rules. If an inference is at fault, hold the program fixed and test a rule change. Start domain assumptions in the relevant study. Check shared principles against fresh cases in multiple domains. If identical inputs have opposite records, look for a missing distinction or preserve the uncertainty.
+
 ### Infer from a known decision
 
 For unresolved comparisons, call `DecisionDSL.Reconstruction.Gaps.discover` before supplying the observed choice to `Gaps.check`. Keep contrary results. Check whether a rival could share the benefit that made an explanation look unique. If that change restores the tie, ask what evidence establishes the difference. [Case ledger and method](studies/gaps-100/README.md)
@@ -28,12 +34,13 @@ Use `DecisionDSL.Reconstruction.reconstruct` with the available resources, a men
 | Field | Record |
 |---|---|
 | Problem | Source ID and decision question |
-| Inputs | Situation factors, options, observed choice and source references |
+| Program | Situation factors, options and source references, without the answer |
 | Evidence | Stated goals, earlier cues, assumptions, unknowns and later outcomes kept separate |
 | Rules | Shared Lean declarations and the arguments supplied |
 | Trace | Intermediate goals, possible motives, priority orders and surviving options |
 | Challenge | One changed premise and its effect on the result |
-| Result | Fit to the observed choice, unresolved alternatives and replay command |
+| Comparison | Separate recorded choice, fit, unresolved alternatives and replay command |
+| Mismatch review | Disputed premise or rule, source location, proposed check and effect on other cases |
 
 ## Two applications
 

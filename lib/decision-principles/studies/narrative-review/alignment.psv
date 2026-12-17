@@ -1,0 +1,50 @@
+key|original|repeat|note
+E36|covered|invalid|Line 7 repeats the equipment question with both types. Line 5 concerns an earlier plan.
+E38|other|invalid|Lines 8 and 9 ask whether and how to signal understanding. The two specific phrases appear later.
+E39|invalid|invalid|A single reference to the title does not supply the two actions on line 6.
+E40|covered|covered|Line 2 already contains the ongoing argument and its interruption. Line 4 introduces the question about a child.
+E42|exact|exact|Line 4 names both workouts. Line 5 asks about possible downsides and records no completed workout.
+E44|other|other|Lines 17 and 18 are earlier actions with the pet. The later question about rebuilding trust is on lines 43 and 44.
+E45|exact|exact|Line 5 gives both responses and leaves the choice open. No purpose line is required.
+E47|exact|exact|The two references match. Line 4 also reports taking the break and the aim of unwinding. Both local readings leave these fields empty.
+E50|invalid|invalid|The local output includes a decision number without action lines. Line 8 is a question.
+E60|invalid|invalid|The two numbers point to the right routine and proposed change in reverse order. Neither output meets the ordered schema.
+E63|covered|covered|The later account on lines 39 and 40 restates both options. Line 41 offers further help after the disclosure.
+E64|other|other|Both sets of lines describe travel arrangements or events on the way. Line 20 gives the remedies.
+E68|covered|covered|Line 5 mentions earlier videos. Line 6 contains the two proposed formats.
+E71|other|invalid|Lines 14 and 15 ask about future addressees and phrasing. Line 10 has the actual encounter.
+E72|invalid|invalid|Both responses name a purpose without an action pair.
+E75|other|other|Lines 22 to 24 concern attempts to talk after a disagreement. The earlier joint choice was on line 7.
+E76|none|none|Neither reading returns the two application channels in the question.
+E78|part|part|The earlier statement and the question about repeating it leave out the alternative on line 22.
+E79|invalid|none|The earlier voluntary overtime came before the new request for extra work.
+R31|exact|exact|The two routes are on line 11. The question on line 13 does not establish a response or an explicit end.
+R36|part|part|The references include calling off and a different person's problem with travel. The worker's own commute is on line 3.
+R39|exact|exact|The proposed locations agree. Line 13 restates the provider's preference. It cannot establish a booking by the couple.
+R40|covered|covered|The title asks about both actions. Line 8 repeats them, while line 2 identifies the current car.
+R43|other|other|The references concern the partner's earlier position and agreement before the circumstances changed.
+R49|part|part|The driver asks about moving and asks generally what else could be done. The current location is specified in the title.
+R51|part|part|The references include the general question and second wording. The first wording appears on line 5.
+R54|none|none|Both local responses omit the demand for full compensation and the subsequent refusal.
+R55|other|other|The two references concern offering and accepting an earlier shift. The report to the authorities occurs later.
+R56|covered|covered|The two timings are together on line 7. Line 6 introduces the general question.
+R57|covered|covered|Line 4 asks about repairs. Line 5 repeats the two ways of disposing of the vehicle.
+R58|none|none|Both readings omit the question about sharing the result with the manager.
+R59|invalid|invalid|A completion without action lines points to a past omission. The current question concerns where to report.
+R60|other|none|Lines 17 and 18 concern receipt and correction of letters. They omit asking for more pay and accepting the offer.
+R61|none|none|Both omit the explicit contrast with proceeding without notice.
+R65|covered|covered|The title compares repair and sale. Line 10 further specifies a trade.
+R66|covered|covered|Lines 2 and 4 include the accepted job and counteroffer. The counteroffer is still under consideration.
+R67|invalid|invalid|The outputs have no pair and give a completion number for an open question.
+R68|none|none|No local pair was returned for the outstanding balance. The writer's offer to waive it is ambiguous.
+R72|invalid|invalid|The original instruction produces reversed references. The revision omits the actions and still supplies a purpose.
+R78|invalid|invalid|Both responses leave the action fields empty. Line 11 refers to a relative's refusal.
+R79|invalid|invalid|Both responses point to the refusal and purpose but omit the invitation and response fields.
+A31|invalid|invalid|The source has two lines. Both readings refer to nonexistent lines 3 and 4.
+A39|invalid|invalid|Both locate the cancellation but omit the comparison with continuing the subscription.
+A41|other|other|The earlier toy on lines 11 and 12 differed from the second replacement in line 21. The writer describes the pet's reaction on line 13.
+A42|covered|covered|Line 4 contains both styles. Line 5 narrows the model. Both readings locate the purchase on line 10.
+A43|invalid|invalid|The one action reference concerns changing the knob. The two marks for the actual item are on line 8.
+A45|invalid|invalid|The outputs lack action references. The two ratings and the reported mark are on line 4.
+A46|other|none|Lines 28 and 29 describe the delivered finish and what could have been changed before shipment. The material decision is on line 3.
+A50|other|other|The references describe performance and charging. The offer involving another type and its refusal appear on lines 28 and 30.

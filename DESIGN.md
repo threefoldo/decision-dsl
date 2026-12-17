@@ -30,6 +30,10 @@ The [v1 workflow](library/catalog.v1.md) translates evidence into structured fac
 
 Represent a decision as **context plus a reusable process**. Each domain defines the facts it needs and the routines it can call. For a forward prediction, keep the recorded choice outside both until the results are frozen.
 
+The [Lean representation notebook](nbs/1215-lean-representation.rnb.json) motivates [checking what a composition preserves](design/context-and-process/contract.md#what-a-composition-inherits). The six requirements of Decision Quality help check whether the evidence warrants using it. [Follow the Easter visit from source to review](design/context-and-process/decision-quality.md).
+
+[Read the proposal](design/context-and-process/README.md) · [Inspect the code and data review](design/context-and-process/review.md) · [Compare six Lean runs](design/context-and-process/rooms.html) · [Review the research](literature/context-and-process/README.md)
+
 ## Earlier designs
 
 The [functional-v0.6 design](design/functional-v0.6/DESIGN.md) and [stage records](design/functional-v0.6/STAGES.md) document the retired two-loop controller.
@@ -45,7 +49,7 @@ notebooks and earlier designs. That draft deferred implementation and grammar wo
 
 ## Retained v2.2 design
 
-The account below is historical context for the current proposal. Its experiment priorities,
+The account below is historical context for the v2.4 search proposal. Its experiment priorities,
 including mandatory held-out prediction, are not the acceptance contract of the v2.4 draft.
 
 **Historical guidance under [Foundation v2.2](docs/foundation/FOUNDATION-v2.2.md), September 25, 2026.**

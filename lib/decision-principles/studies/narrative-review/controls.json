@@ -1,0 +1,10 @@
+{
+  "C1": {"lines":["I wanted to save time.","I picked the bus instead of the train."],"expected":[2,2,2,1]},
+  "C2": {"lines":["I wanted to save time.","I considered the bus.","I also considered the train.","I picked the bus."],"expected":[2,3,4,1]},
+  "C3": {"lines":["I have an appointment tomorrow.","Should I take the bus or the train?","I have yet to decide."],"expected":[2,2,0,0]},
+  "C4": {"lines":["I picked the bus.","I arrived early."],"expected":[0,0,0,0]},
+  "C5": {"lines":["My neighbor had a choice between a bus and a train.","She took the bus.","I heard about it the next day."],"expected":[0,0,0,0]},
+  "C6": {"lines":["I was offered a ride.","I declined."],"expected":[1,2,2,0]},
+  "C7": {"lines":["I bought a bike in May.","I took a train in July."],"expected":[0,0,0,0]},
+  "C8": {"lines":["I can repair the stool myself.","My other option is to hire a carpenter.","I still have not decided."],"expected":[1,2,0,0]}
+}

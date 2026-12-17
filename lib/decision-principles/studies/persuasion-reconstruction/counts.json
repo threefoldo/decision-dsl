@@ -1,0 +1,90 @@
+{
+  "all": {
+    "n": 285,
+    "positions": 185,
+    "different": 36,
+    "old": {
+      "open": 204,
+      "contrary": 32,
+      "single": 49
+    },
+    "before": {
+      "rivalOnly": 40,
+      "noAnchor": 163,
+      "alignedOnly": 63,
+      "bothSides": 19
+    },
+    "full": {
+      "rivalOnly": 37,
+      "noAnchor": 123,
+      "alignedOnly": 85,
+      "bothSides": 40
+    },
+    "newAnchors": 40
+  },
+  "allOpen": {
+    "n": 204,
+    "positions": 130,
+    "different": 29,
+    "old": {
+      "open": 204
+    },
+    "before": {
+      "rivalOnly": 11,
+      "noAnchor": 163,
+      "bothSides": 13,
+      "alignedOnly": 17
+    },
+    "full": {
+      "rivalOnly": 21,
+      "noAnchor": 123,
+      "bothSides": 17,
+      "alignedOnly": 43
+    },
+    "newAnchors": 40
+  },
+  "reserve": {
+    "n": 37,
+    "positions": 24,
+    "different": 3,
+    "old": {
+      "open": 25,
+      "single": 7,
+      "contrary": 5
+    },
+    "before": {
+      "noAnchor": 20,
+      "rivalOnly": 7,
+      "alignedOnly": 8,
+      "bothSides": 2
+    },
+    "full": {
+      "alignedOnly": 10,
+      "noAnchor": 16,
+      "rivalOnly": 6,
+      "bothSides": 5
+    },
+    "newAnchors": 4
+  },
+  "reserveOpen": {
+    "n": 25,
+    "positions": 16,
+    "different": 0,
+    "old": {
+      "open": 25
+    },
+    "before": {
+      "noAnchor": 20,
+      "rivalOnly": 2,
+      "bothSides": 2,
+      "alignedOnly": 1
+    },
+    "full": {
+      "alignedOnly": 5,
+      "noAnchor": 16,
+      "rivalOnly": 2,
+      "bothSides": 2
+    },
+    "newAnchors": 4
+  }
+}

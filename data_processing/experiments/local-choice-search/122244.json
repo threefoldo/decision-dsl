@@ -1,0 +1,23 @@
+{
+  "source": "HDB-122244",
+  "evidenceRef": "personal-happydb-v1/original_hm.csv#122244/first-holiday",
+  "cues": ["socialOccasion"],
+  "stated": [],
+  "signal": null,
+  "basis": "assumed",
+  "signalRef": "",
+  "pressureRef": "",
+  "options": [
+    {"key": "1", "routes": ["contact"], "pressure": null},
+    {"key": "2", "routes": null, "pressure": null}
+  ],
+  "interaction": {
+    "activity": null,
+    "limitMinutes": null,
+    "limitKm": null,
+    "plans": [
+      {"key": "1", "channel": "inPerson", "available": true, "minutes": null, "effort": null, "distanceKm": null},
+      {"key": "2", "channel": null, "available": true, "minutes": null, "effort": null, "distanceKm": null}
+    ]
+  }
+}

@@ -1,0 +1,4252 @@
+[
+  {
+    "name": "1_strict_observed",
+    "mode": "strict",
+    "screens": [
+      {
+        "name": "screen.required_feature",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.required",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.avoid_feature",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.avoid",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.unmet_before_prerequisite",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "scope.before",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          },
+          {
+            "subject": "R",
+            "prop": "outstanding",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.actor_check_required",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.checkRequired",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          },
+          {
+            "subject": "R",
+            "prop": "signal.unverified",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      }
+    ],
+    "reasons": [
+      {
+        "name": "feature.goal",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.goal",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.regret",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.regret",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.taste",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.taste",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.need",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.need",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.fear",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.fear",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.dislike",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.dislike",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.harm",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.harm",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.dispute",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.dispute",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.urgent",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.urgent",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.expression",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.expression",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.manual",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.manual",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.offer",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.offer",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.novel",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.novel",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.available",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.available",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.more",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.more",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.prompt",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.prompt",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.fee",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.fee",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.exposure",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.exposure",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "stated.care",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "stated.care",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "supports_care"
+            }
+          }
+        ]
+      },
+      {
+        "name": "signal.valuedBenefit",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.valuedBenefit",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "signal.lowCost",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.lowCost",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.merit",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.merit",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureAtLeast": {
+              "field": "level",
+              "bound": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.defect",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.defect",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureAtMost": {
+              "field": "level",
+              "bound": 4
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.reputation",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.reputation",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureHighest": {
+              "field": "level"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.favor_circumstance",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "favor_circumstance",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "circumstance"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.avoid_circumstance",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "avoid_circumstance",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "circumstance"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.values_cause",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "values_cause",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "supports_care"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.org_concern",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "org_concern",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.conserve_funds",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "conserve_funds",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "preserves_reserve"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.review_before_committing",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "review_before_committing",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.continue_practice",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "continue_practice",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      }
+    ],
+    "policyPriorities": [],
+    "useActorPriorities": true
+  },
+  {
+    "name": "2_domain_equal",
+    "mode": "withDomain",
+    "screens": [
+      {
+        "name": "screen.required_feature",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.required",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.avoid_feature",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.avoid",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.unmet_before_prerequisite",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "scope.before",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          },
+          {
+            "subject": "R",
+            "prop": "outstanding",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.actor_check_required",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.checkRequired",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          },
+          {
+            "subject": "R",
+            "prop": "signal.unverified",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      }
+    ],
+    "reasons": [
+      {
+        "name": "feature.goal",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.goal",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.regret",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.regret",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.taste",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.taste",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.need",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.need",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.fear",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.fear",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.dislike",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.dislike",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.harm",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.harm",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.dispute",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.dispute",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.urgent",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.urgent",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.expression",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.expression",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.manual",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.manual",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.offer",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.offer",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.novel",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.novel",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.available",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.available",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.more",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.more",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.prompt",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.prompt",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.fee",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.fee",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.exposure",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.exposure",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "stated.care",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "stated.care",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "supports_care"
+            }
+          }
+        ]
+      },
+      {
+        "name": "signal.valuedBenefit",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.valuedBenefit",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "signal.lowCost",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.lowCost",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.merit",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.merit",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureAtLeast": {
+              "field": "level",
+              "bound": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.defect",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.defect",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureAtMost": {
+              "field": "level",
+              "bound": 4
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.reputation",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.reputation",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureHighest": {
+              "field": "level"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.favor_circumstance",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "favor_circumstance",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "circumstance"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.avoid_circumstance",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "avoid_circumstance",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "circumstance"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.values_cause",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "values_cause",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "supports_care"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.org_concern",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "org_concern",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.conserve_funds",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "conserve_funds",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "preserves_reserve"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.review_before_committing",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "review_before_committing",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.continue_practice",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "continue_practice",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      }
+    ],
+    "policyPriorities": [],
+    "useActorPriorities": true
+  },
+  {
+    "name": "3_priors_soft",
+    "mode": "withPriors",
+    "screens": [
+      {
+        "name": "screen.required_feature",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.required",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.avoid_feature",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.avoid",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.unmet_before_prerequisite",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "scope.before",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          },
+          {
+            "subject": "R",
+            "prop": "outstanding",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.actor_check_required",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.checkRequired",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          },
+          {
+            "subject": "R",
+            "prop": "signal.unverified",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      }
+    ],
+    "reasons": [
+      {
+        "name": "feature.goal",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.goal",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.regret",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.regret",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.taste",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.taste",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.need",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.need",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.fear",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.fear",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.dislike",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.dislike",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.harm",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.harm",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.dispute",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.dispute",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.urgent",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.urgent",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.expression",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.expression",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.manual",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.manual",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.offer",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.offer",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.novel",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.novel",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.available",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.available",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.more",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.more",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.prompt",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.prompt",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.fee",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.fee",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.exposure",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.exposure",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "stated.care",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "stated.care",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "supports_care"
+            }
+          }
+        ]
+      },
+      {
+        "name": "signal.valuedBenefit",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.valuedBenefit",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "signal.lowCost",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.lowCost",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.merit",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.merit",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureAtLeast": {
+              "field": "level",
+              "bound": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.defect",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.defect",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureAtMost": {
+              "field": "level",
+              "bound": 4
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.reputation",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.reputation",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureHighest": {
+              "field": "level"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.favor_circumstance",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "favor_circumstance",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "circumstance"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.avoid_circumstance",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "avoid_circumstance",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "circumstance"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.values_cause",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "values_cause",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "supports_care"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.org_concern",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "org_concern",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.conserve_funds",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "conserve_funds",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "preserves_reserve"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.review_before_committing",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "review_before_committing",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.continue_practice",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "continue_practice",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      }
+    ],
+    "policyPriorities": [],
+    "useActorPriorities": true
+  },
+  {
+    "name": "4_priors_ordered",
+    "mode": "withPriors",
+    "screens": [
+      {
+        "name": "screen.required_feature",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.required",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.avoid_feature",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.avoid",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.unmet_before_prerequisite",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "scope.before",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          },
+          {
+            "subject": "R",
+            "prop": "outstanding",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.actor_check_required",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.checkRequired",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          },
+          {
+            "subject": "R",
+            "prop": "signal.unverified",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      }
+    ],
+    "reasons": [
+      {
+        "name": "feature.goal",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.goal",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.regret",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.regret",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.taste",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.taste",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.need",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.need",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.fear",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.fear",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.dislike",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.dislike",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.harm",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.harm",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.dispute",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.dispute",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.urgent",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.urgent",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.expression",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.expression",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.manual",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.manual",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.offer",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.offer",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.novel",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.novel",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.available",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.available",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.more",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.more",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.prompt",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.prompt",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.fee",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.fee",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.exposure",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.exposure",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "stated.care",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "stated.care",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "supports_care"
+            }
+          }
+        ]
+      },
+      {
+        "name": "signal.valuedBenefit",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.valuedBenefit",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "signal.lowCost",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.lowCost",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.merit",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.merit",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureAtLeast": {
+              "field": "level",
+              "bound": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.defect",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.defect",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureAtMost": {
+              "field": "level",
+              "bound": 4
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.reputation",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.reputation",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureHighest": {
+              "field": "level"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.favor_circumstance",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "favor_circumstance",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "circumstance"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.avoid_circumstance",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "avoid_circumstance",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "circumstance"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.values_cause",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "values_cause",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "supports_care"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.org_concern",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "org_concern",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.conserve_funds",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "conserve_funds",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "preserves_reserve"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.review_before_committing",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "review_before_committing",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.continue_practice",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "continue_practice",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      }
+    ],
+    "policyPriorities": [
+      [
+        "prior.review_before_committing",
+        "domain.values_cause"
+      ],
+      [
+        "prior.review_before_committing",
+        "stated.care"
+      ],
+      [
+        "prior.conserve_funds",
+        "domain.values_cause"
+      ],
+      [
+        "domain.org_concern",
+        "domain.values_cause"
+      ],
+      [
+        "attribute.urgent",
+        "prior.continue_practice"
+      ],
+      [
+        "attribute.fee",
+        "prior.continue_practice"
+      ],
+      [
+        "domain.avoid_circumstance",
+        "prior.continue_practice"
+      ],
+      [
+        "domain.favor_circumstance",
+        "prior.continue_practice"
+      ],
+      [
+        "domain.avoid_circumstance",
+        "feature.goal"
+      ],
+      [
+        "domain.avoid_circumstance",
+        "feature.need"
+      ],
+      [
+        "domain.favor_circumstance",
+        "feature.goal"
+      ],
+      [
+        "feature.harm",
+        "prior.continue_practice"
+      ],
+      [
+        "feature.goal",
+        "prior.continue_practice"
+      ],
+      [
+        "feature.need",
+        "prior.continue_practice"
+      ],
+      [
+        "attribute.fee",
+        "feature.goal"
+      ],
+      [
+        "attribute.urgent",
+        "feature.goal"
+      ]
+    ],
+    "useActorPriorities": true
+  },
+  {
+    "name": "5_priors_plus_third_party",
+    "mode": "withPriors",
+    "screens": [
+      {
+        "name": "screen.required_feature",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.required",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.avoid_feature",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.avoid",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.unmet_before_prerequisite",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "scope.before",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          },
+          {
+            "subject": "R",
+            "prop": "outstanding",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "screen.actor_check_required",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.checkRequired",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          },
+          {
+            "subject": "R",
+            "prop": "signal.unverified",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      }
+    ],
+    "reasons": [
+      {
+        "name": "feature.goal",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.goal",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.regret",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.regret",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.taste",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.taste",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.need",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.need",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.fear",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.fear",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.dislike",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.dislike",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.harm",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.harm",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "feature.dispute",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "basis.dispute",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.urgent",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.urgent",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.expression",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.expression",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.manual",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.manual",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.offer",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.offer",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.novel",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.novel",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.available",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.available",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.more",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.more",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.prompt",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.prompt",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.fee",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.fee",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "attribute.exposure",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "attribute.exposure",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "attribute"
+            }
+          }
+        ]
+      },
+      {
+        "name": "stated.care",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "stated.care",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "supports_care"
+            }
+          }
+        ]
+      },
+      {
+        "name": "signal.valuedBenefit",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.valuedBenefit",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "signal.lowCost",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "signal.lowCost",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.merit",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.merit",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureAtLeast": {
+              "field": "level",
+              "bound": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.defect",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.defect",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureAtMost": {
+              "field": "level",
+              "bound": 4
+            }
+          }
+        ]
+      },
+      {
+        "name": "rating.reputation",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "rating.reputation",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "measureHighest": {
+              "field": "level"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.favor_circumstance",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "favor_circumstance",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "circumstance"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.avoid_circumstance",
+        "premises": [
+          {
+            "subject": "Env",
+            "prop": "avoid_circumstance",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "circumstance"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.values_cause",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "values_cause",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "supports_care"
+            }
+          }
+        ]
+      },
+      {
+        "name": "domain.org_concern",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "org_concern",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.conserve_funds",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "conserve_funds",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "preserves_reserve"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.review_before_committing",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "review_before_committing",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "prior.continue_practice",
+        "premises": [
+          {
+            "subject": "R",
+            "prop": "continue_practice",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "actor",
+            "allowPrior": true
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "thirdParty.policy",
+        "premises": [
+          {
+            "subject": "ThirdParty",
+            "prop": "basis.policy",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "thirdParty",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "thirdParty.request",
+        "premises": [
+          {
+            "subject": "ThirdParty",
+            "prop": "basis.request",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "thirdParty",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "thirdParty.advice",
+        "premises": [
+          {
+            "subject": "ThirdParty",
+            "prop": "basis.advice",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "thirdParty",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "feature"
+            }
+          }
+        ]
+      },
+      {
+        "name": "thirdParty.advice",
+        "premises": [
+          {
+            "subject": "ThirdParty",
+            "prop": "signal.advice",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "thirdParty",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagTrue": {
+              "field": "participates"
+            }
+          }
+        ]
+      },
+      {
+        "name": "thirdParty.adviceAgainst",
+        "premises": [
+          {
+            "subject": "ThirdParty",
+            "prop": "signal.adviceAgainst",
+            "expected": {
+              "kind": "bool",
+              "value": true
+            },
+            "speaker": "thirdParty",
+            "allowPrior": false
+          }
+        ],
+        "tests": [
+          {
+            "flagFalse": {
+              "field": "participates"
+            }
+          }
+        ]
+      }
+    ],
+    "policyPriorities": [
+      [
+        "prior.review_before_committing",
+        "domain.values_cause"
+      ],
+      [
+        "prior.review_before_committing",
+        "stated.care"
+      ],
+      [
+        "prior.conserve_funds",
+        "domain.values_cause"
+      ],
+      [
+        "domain.org_concern",
+        "domain.values_cause"
+      ],
+      [
+        "attribute.urgent",
+        "prior.continue_practice"
+      ],
+      [
+        "attribute.fee",
+        "prior.continue_practice"
+      ],
+      [
+        "domain.avoid_circumstance",
+        "prior.continue_practice"
+      ],
+      [
+        "domain.favor_circumstance",
+        "prior.continue_practice"
+      ],
+      [
+        "domain.avoid_circumstance",
+        "feature.goal"
+      ],
+      [
+        "domain.avoid_circumstance",
+        "feature.need"
+      ],
+      [
+        "domain.favor_circumstance",
+        "feature.goal"
+      ],
+      [
+        "feature.harm",
+        "prior.continue_practice"
+      ],
+      [
+        "feature.goal",
+        "prior.continue_practice"
+      ],
+      [
+        "feature.need",
+        "prior.continue_practice"
+      ],
+      [
+        "attribute.fee",
+        "feature.goal"
+      ],
+      [
+        "attribute.urgent",
+        "feature.goal"
+      ]
+    ],
+    "useActorPriorities": true
+  }
+]

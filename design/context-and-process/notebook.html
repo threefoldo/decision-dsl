@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="source" content="nbs/1215-decision-dsl-design.rnb.json">
+<meta name="source-sha256" content="47cb77a97bf83cfeda27e370ccb17cda4fbf2eafc4d18a8776370552541bb8f6">
+<title>DecisionDSL · Why drive twelve hours for Easter?</title>
+<style>
+:root{--ink:#172f38;--secondary:#46606a;--edge:#cfdedb;--page:#f8faf7;--pine:#096656;--wash:#e3f2ec;--iris:#594999;--lilac:#f3f1fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.62 system-ui,sans-serif}
+header,main,footer{width:min(1100px,92%);margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header{padding:1.1rem 0;border-bottom:1px solid var(--edge)}
+header b{font-size:1.2rem;letter-spacing:-.05em}
+header span,footer,aside{font-size:.9rem;color:var(--secondary)}
+header a,aside a{font-weight:580}
+a{text-underline-offset:.2em;text-decoration-thickness:1px;color:var(--pine)}
+a:focus-visible{outline:3px solid #d78529;outline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+main{display:grid;grid-template-columns:194px minmax(0,1fr);gap:clamp(30px,6vw,80px);align-items:start}
+aside{position:sticky;top:1rem;margin:2.8rem 0 1.5rem;max-height:calc(100vh - 2rem);overflow:auto}
+aside p{margin-top:1.65rem;font-size:.835rem}
+aside b,figcaption,output>span{font-size:.74rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700}
+nav{display:grid;margin-top:.7rem;gap:2px}
+nav a{padding:4px 10px;border-left:2px solid var(--edge);color:var(--secondary);text-decoration:none}
+nav a:hover,nav a[aria-current]{color:var(--pine);border-color:var(--pine);background:var(--wash)}
+article{min-width:0;overflow-wrap:anywhere}
+section{scroll-margin:1.5rem}
+section p{margin:.7rem 0 1rem}
+h1,h2{font:normal clamp(2.15rem,4vw,3.1rem)/1.15 Georgia,"Liberation Serif",serif;letter-spacing:-.035em;margin:2.5rem 0 1rem;text-wrap:balance}
+h2{font-size:clamp(1.8rem,3.2vw,2.4rem);border-top:2px solid var(--pine);margin:3.3rem 0 1.3rem;padding-top:1.65rem}
+h3{font-size:1.24rem;line-height:1.3;margin:2.2rem 0 .55rem;letter-spacing:-.02em}
+h1+p{font-size:1.16rem;line-height:1.55}
+h1+p strong{display:block;font-size:.9rem;color:var(--pine);font-weight:600;margin-bottom:1.15rem}
+h1+p br{display:none}
+#easter tbody tr:first-child td:first-child{color:var(--pine);background:var(--wash)}
+#easter tbody tr+tr td:first-child{color:var(--iris);background:var(--lilac)}
+blockquote{margin:1.6rem 0;padding:.25rem 1.25rem;background:var(--lilac);border-left:3px solid var(--iris)}
+blockquote strong{color:var(--iris)}
+li{margin:.32rem 0}li::marker{color:var(--pine);font-weight:700}
+code,pre{font-family:ui-monospace,Consolas,"Liberation Mono",monospace}
+code{color:#4e4281;font-size:.91em}
+pre{font-size:13px;line-height:1.55;overflow:auto;background:#f2f5f4;padding:16px 18px;tab-size:4}
+pre code{font-size:inherit;color:inherit}
+figure{background:white;border:1px solid var(--edge);border-radius:9px;margin:1.4rem 0 1.65rem;overflow:hidden;min-width:0}
+figcaption,output>span{display:block;padding:10px 18px;color:var(--iris);background:var(--lilac)}
+output{display:block;border-top:1px solid var(--edge)}
+output>span{color:var(--pine);background:var(--wash)}
+figure pre{margin:0;background:white}
+figure output pre{white-space:pre-wrap}
+.k,.kn,.kd,.ow,.nb,.kc{color:var(--iris);font-weight:600}
+.s,.s1,.s2,.sa,.si{color:#12604c}
+.mi,.mf,.o,.bp{color:#8a4213}
+.grid{max-width:100%;overflow:auto;border:1px solid var(--edge);border-radius:6px;margin:1.15rem 0}
+table{border-collapse:collapse;background:white;width:100%;font-size:.91rem;line-height:1.48;font-variant-numeric:tabular-nums}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid #dce6e3}
+th{background:#f0f5f2;color:var(--secondary);font-size:.86rem;font-weight:650}
+tr:last-child td{border:none}
+td:first-child{font-weight:550}
+#giving td:first-child{width:16%}
+figure .grid{border:0;margin:0;border-radius:0}
+figure table{font-size:.87rem}
+figure td,figure th{padding:.48rem .8rem;overflow-wrap:normal}
+figure td:first-child{color:var(--pine)}
+footer{border-top:1px solid var(--edge);padding:1.3rem 0;margin:2.4rem auto}
+
+:focus-visible{outline:3px solid #bb5c10;outline-offset:3px}
+header b{color:var(--pine)}header a{font-size:.92rem}
+#start h1{max-width:24ch}
+#start>p:nth-child(3){font-size:1.2rem}
+#start>p:nth-child(5){color:var(--pine)}
+#start blockquote{margin-bottom:1.2rem}
+#layers td:first-child,#c_b990ebd7 td:first-child{width:18%;color:var(--iris)}
+#layers td:nth-child(2),#c_b990ebd7 td:nth-child(2){width:38%}
+#easter td:first-child{width:23%}#quality td:first-child{width:25%}
+#quality td:nth-child(2){width:35%}#library td:first-child{width:28%}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;border-radius:6px}
+.shell{color:#5b696e}
+figure pre{border-radius:0}
+nav a[href="#compare"]{font-weight:650;color:var(--iris)}
+table code{font-size:.92em}
+#compare{margin:2.3rem 0 1.8rem;background:#fff;border:1px solid var(--edge);border-top:4px solid var(--pine);border-radius:9px;padding:clamp(.85rem,2.4vw,1.75rem)}
+#compare h3{margin-top:.3rem;font-size:1.4rem;letter-spacing:-.035em}
+#compare small{font-weight:700;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--pine)}
+#compare .controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.5rem 0 1rem}
+#compare label{font-size:.87rem;line-height:1.32;font-weight:650}
+select,button{font:inherit;color:inherit;background:white;border:1px solid #829a95;border-radius:5px;padding:.54rem;cursor:pointer}
+select{width:100%;margin:.4rem 0 0;display:block;font-size:.91rem;color:var(--pine);background:#f5fbf7}
+#answer{color:var(--iris);background:#faf8ff}
+#compare .legend{display:flex;align-items:center;justify-content:space-between;gap:.55rem;flex-wrap:wrap;font-size:.86rem}
+#compare .legend b{color:var(--pine)}
+#compare .grid{margin-bottom:.8rem}
+#compare :is(td,th){vertical-align:middle;font-size:.88rem;padding:.55rem .8rem}
+#compare tbody th{color:var(--ink);font-weight:570;background:inherit;border-bottom:1px solid #dce6e3}
+#compare tbody tr:last-child th{border:0}
+#compare tbody tr:nth-child(2),#compare tbody tr:nth-child(3){background:#eef9f4}
+#compare tbody td{font-variant-numeric:tabular-nums;font-family:ui-monospace,monospace}
+#compare tbody td:last-child{color:var(--iris)}
+#compare tbody td[data-score="contrary"]{color:#953b25}
+#compare p:last-child{color:var(--secondary);font-size:.88rem;margin-bottom:.2rem}
+button{background:transparent;font-weight:570;font-size:.8rem;padding:.28rem .7rem;color:var(--pine)}
+button:hover{background:var(--wash)}
+#compare [hidden]{display:none}
+@media(max-width:930px){
+main{grid-template-columns:minmax(0,1fr);gap:0}article{display:contents}#start{grid-row:1}
+aside{position:static;max-height:none;margin:.5rem 0 .1rem;border-block:1px solid var(--edge);padding:.9rem 0;overflow:visible}
+aside p{margin:.65rem 0 .15rem}nav{display:flex;gap:3px 14px;flex-wrap:wrap}nav a{border:0;padding:3px 0;text-decoration:underline}
+h1{margin-top:1.5rem}header{gap:6px 18px}header span{order:3;width:100%}header a{font-size:.9rem}
+}
+@media(max-width:600px){
+body{font-size:15px}pre{padding:12px 11px;font-size:12px}
+#start>p:nth-child(3){font-size:1.05rem}
+th,td{font-size:13px;padding:8px}td,th{hyphens:auto}
+ul,ol{padding-left:1.5rem}#start h1+p strong{font-size:13px;text-wrap:balance}
+html.hydrated section:not(#compare) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+html.hydrated section:not(#compare) :is(table,tbody,tr,td){display:block}
+html.hydrated section:not(#compare) td{width:100%!important}
+html.hydrated section:not(#compare) td:first-child{color:var(--pine);background:#edf6f0;font-weight:700}
+html.hydrated section:not(#compare) td+td:before{display:block;content:attr(data-label);color:var(--secondary);font-weight:640}
+#compare .controls{grid-template-columns:1fr;gap:.65rem}
+#compare label{display:grid;grid-template-columns:39% 61%;align-items:center}
+#compare select{margin:0;font-size:1rem}
+#compare .grid{overflow:visible;border:0;margin-top:.8rem}
+#compare table,#compare tbody{display:block}#compare thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#compare tbody tr{display:grid;grid-template-columns:28% 36% 36%;border-block-start:1px solid var(--edge);padding:.4rem 0}
+#compare tbody th{grid-column:1/-1;border:0;padding:.12rem .32rem;font-weight:640}
+#compare tbody td{padding:.2rem .25rem;font-size:.79rem;border:0}
+#compare td:before{display:block;content:attr(data-label);font:600 .7rem/1.4 system-ui,sans-serif;color:var(--secondary)}
+}
+@media print{
+header,aside,footer,button{display:none}body{background:white;font-size:11pt}main{display:block;width:100%}
+pre,figure pre{white-space:pre-wrap;overflow-wrap:anywhere}
+figure,table,blockquote{break-inside:avoid}h2,h3,figcaption{break-after:avoid}a{color:inherit}
+}</style>
+</head>
+<body>
+<header><b>DecisionDSL</b><span>Design notebook · 16 December 2026</span>
+<a href="https://ratchet.reasonrig.com/notebooks/project/decision-dsl?file=1215-decision-dsl-design.rnb.json">Open in Ratchet ↗</a></header>
+<main>
+<aside><b>In this lesson</b>
+<nav aria-label="Sections">
+<a href="#start">The question</a>
+<a href="#easter">1 · Context and process</a>
+<a href="#layers">2 · Four layers</a>
+<a href="#forecast">3 · Predict and score</a>
+<a href="#proof">4 · What Lean proves</a>
+<a href="#compare">Try the comparison</a>
+<a href="#giving">5 · A donation request</a>
+<a href="#quality">6 · Decision Quality</a>
+<a href="#library">Growing the library</a>
+<a href="#rooms">7 · Choosing a room</a>
+<a href="#tickets">Valuing a loss</a>
+<a href="#question">Your turn</a>
+<a href="#review">Source review</a>
+</nav>
+<p>This page includes every cell and its saved output. Open Ratchet to edit and rerun them.</p>
+<p><a href="DesignLesson.lean">Lean program</a><br><a href="../../nbs/1215-decision-dsl-design.rnb.json">Notebook file</a></p>
+</aside><article>
+<!-- begin visit -->
+<section id="start" data-cell="c_0907f231">
+<h1>DecisionDSL · Why drive twelve hours for Easter?</h1>
+<p><strong>DecisionDSL in Lean · 16 December 2026</strong></p>
+<p>Someone drove six hours each way to see family. Did they want <strong>contact</strong>, <strong>to be there in person</strong>, or <strong>to join an activity</strong>?</p>
+<p>Imagine a video call. It allows contact. It lets you join a conversation. It cannot put you in the same room. That difference gives us a way to test three explanations of one trip.</p>
+<p><strong>The design in one sentence.</strong> Describe what the person faced as data, apply reusable rules in Lean, then compare what survived with what they did.</p>
+<blockquote>
+<p><strong>What can we reuse?</strong> Follow one option from the source through the Lean rules to the final comparison. Then try a different setting and predict which step changes first.</p>
+</blockquote>
+</section>
+<section id="easter" data-cell="c_3a8f6f0f">
+<h2>1 · Separate the story from the test</h2>
+<p><strong>Problem statement · <a href="https://ratchet.reasonrig.com/projects/decision-dsl/p/case-78836.html">HappyDB 78836</a>.</strong> The writer initially planned to stay away. They gave no reason for changing their mind.</p>
+<div class="grid"><table>
+<thead>
+<tr>
+  <th>When</th>
+  <th>What the account tells us</th>
+  <th>Where it goes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Before choosing</td>
+  <td>A six-hour drive each way discouraged the trip.</td>
+  <td>Evidence for the situation</td>
+</tr>
+<tr>
+  <td>Choice and action</td>
+  <td>The writer went home for Easter.</td>
+  <td>Record for comparison</td>
+</tr>
+<tr>
+  <td>Afterward</td>
+  <td>The writer reported no regrets.</td>
+  <td>Later outcome</td>
+</tr>
+</tbody>
+</table></div>
+<p>The account is retrospective. The coder knew the answer. We can keep it out of the calculation and test conditional explanations.</p>
+<p>A decision model has <strong>two parts</strong>.</p>
+<ol>
+<li><strong>Context.</strong> What could this person do? What did they know, value or experience by then? Keep the source, assumptions and gaps visible. Here we know the travel time. We do not know whether a video call was possible.</li>
+<li><strong>Process.</strong> How might they use that information? Choose an existing routine and its settings. One hypothesis is to seek contact first, then prefer meeting in person.</li>
+</ol>
+<p>The <strong>trace</strong> records the steps and surviving options. We supply the routines to try. Lean computes which steps apply and what follows.</p>
+<pre><code class="language-text">context + process  →  trace with surviving options
+                      ↓
+recorded choice    →  comparison
+</code></pre>
+<p>Change the activity and you change the context. Give avoiding travel priority over contact and you change the process. Change the recorded choice and only the comparison should change.</p>
+</section>
+<section id="c_bb5250ca" data-cell="c_bb5250ca">
+<h3>How to read the cells</h3>
+<p>Read the saved results or use <strong>Restart &amp; Run All</strong>. Ratchet calls these Shell cells. Everything between the opening and closing lines is editable Lean 4. The launcher loads <code>DecisionPrinciples.V1.LayeredContext</code>, which imports <code>DecisionPrinciples.V1</code>. Python assembles the source. Lean computes the results and checks the proofs.</p>
+<ul>
+<li><code>def</code> names a value or operation. <code>#eval</code> runs an expression, even if the Shell editor colors it like a comment. A <code>theorem</code> needs a proof.</li>
+<li><code>VISIT</code> names the first block. A command like <code>lean VISIT</code> reuses its saved definitions. Save edits before rerunning dependent cells.</li>
+<li>Replay uses this checkout, Lean 4.36, Lake and Python 3.10+ for loading cells. The examples need no live model. To ask about a result, add <strong>+ LLM</strong>, inspect <strong>AI Context</strong>, then run your question separately in Codex Ask mode.</li>
+</ul>
+</section>
+<section id="c_b82dc06f" data-cell="c_b82dc06f">
+<h3>Write the context in Lean</h3>
+<p><strong>A</strong> means drive home. <strong>B</strong> means stay away. <strong>C</strong> means join by video. Only A and B come from the account. We added C to challenge the explanations.</p>
+<p>The program below is the complete interaction input. <code>some</code> supplies a value. <code>none</code> leaves a plan property unknown. <code>effort</code> refers to work beyond travel. With <code>limitMinutes := none</code> the model imposes no travel cap. There is no field for the chosen plan.</p>
+<p><strong>Assumptions in the study.</strong> A and B are feasible. B involves no contact. The activity requires attendance (<code>onSite</code>). The writer never named a specific activity or ruled out a phone call.</p>
+<p>The output shows the key, availability and minutes. Two six-hour drives give 720 minutes.</p>
+</section>
+<figure data-cell="c_4ba979b1"><figcaption>Cell 5 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean &lt;&lt;&#x27;VISIT&#x27;</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">visit</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Situation</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">{</span>
+<span class="w">  </span><span class="n">activity</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="bp">.</span><span class="n">onSite</span>
+<span class="w">  </span><span class="n">limitMinutes</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">none</span>
+<span class="w">  </span><span class="n">plans</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">[</span>
+<span class="w">    </span><span class="o">{</span><span class="w"> </span><span class="n">key</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="s2">&quot;A&quot;</span><span class="o">,</span><span class="w"> </span><span class="n">channel</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="bp">.</span><span class="n">inPerson</span><span class="o">,</span><span class="w"> </span><span class="n">minutes</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="mi">720</span><span class="o">,</span>
+<span class="w">      </span><span class="n">available</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="n">true</span><span class="o">,</span><span class="w"> </span><span class="n">effort</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">none</span><span class="w"> </span><span class="o">},</span>
+<span class="w">    </span><span class="o">{</span><span class="w"> </span><span class="n">key</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="s2">&quot;B&quot;</span><span class="o">,</span><span class="w"> </span><span class="n">channel</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="bp">.</span><span class="n">apart</span><span class="o">,</span><span class="w"> </span><span class="n">minutes</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="mi">0</span><span class="o">,</span>
+<span class="w">      </span><span class="n">available</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="n">true</span><span class="o">,</span><span class="w"> </span><span class="n">effort</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="n">false</span><span class="w"> </span><span class="o">},</span>
+<span class="w">    </span><span class="o">{</span><span class="w"> </span><span class="n">key</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="s2">&quot;C&quot;</span><span class="o">,</span><span class="w"> </span><span class="n">channel</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="bp">.</span><span class="n">liveRemote</span><span class="o">,</span><span class="w"> </span><span class="n">minutes</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="mi">0</span><span class="o">,</span>
+<span class="w">      </span><span class="n">available</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">none</span><span class="o">,</span><span class="w"> </span><span class="n">effort</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="n">false</span><span class="w"> </span><span class="o">}</span>
+<span class="w">  </span><span class="o">]</span><span class="w"> </span><span class="o">}</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="n">visit</span><span class="bp">.</span><span class="n">plans</span><span class="bp">.</span><span class="n">map</span><span class="w"> </span><span class="k">fun</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="bp">=&gt;</span><span class="w"> </span><span class="o">(</span><span class="n">p</span><span class="bp">.</span><span class="n">key</span><span class="o">,</span><span class="w"> </span><span class="n">p</span><span class="bp">.</span><span class="n">available</span><span class="o">,</span><span class="w"> </span><span class="n">p</span><span class="bp">.</span><span class="n">minutes</span><span class="o">)</span>
+<span class="shell">VISIT</span></code></pre>
+<output><span>Saved result</span><pre>[(&quot;A&quot;, some true, some 720), (&quot;B&quot;, some true, some 0), (&quot;C&quot;, none, some 0)]
+</pre></output></figure>
+<section id="layers" data-cell="c_e3b81689">
+<h2>2 · Where each layer does its work</h2>
+<p>Both parts have the same four levels of reuse. <strong>Core</strong> operations should change rarely. <strong>Shared patterns</strong> combine them. A <strong>domain</strong> supplies a vocabulary and routines. An <strong>episode</strong> supplies data and calls those routines. A different family should need only a new episode.</p>
+<div class="grid"><table>
+<thead>
+<tr>
+  <th>Layer</th>
+  <th>What the context supplies</th>
+  <th>What the process does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Core</td>
+  <td>A value can be known or unknown. An option can have a feature.</td>
+  <td><code>eliminateByAspect</code> applies one preference.</td>
+</tr>
+<tr>
+  <td>Shared pattern</td>
+  <td>A list of feasible alternatives and their features</td>
+  <td><code>prioritizeAspects</code> applies preferences in order to the survivors.</td>
+</tr>
+<tr>
+  <td>Domain</td>
+  <td><code>Plan</code>, <code>Channel</code> and <code>Activity</code> describe ways to meet.</td>
+  <td><code>offers</code> derives features. <code>choose</code> binds a named priority to the shared pattern.</td>
+</tr>
+<tr>
+  <td>Episode</td>
+  <td>This family, these plans, 720 minutes and uncertain video access</td>
+  <td><code>compareOptions visit</code> calls the existing routines with this data.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Follow C.</strong> Was a call available? We have no answer. Lean tries both possibilities and removes unavailable plans. Each consistent way of filling the gaps is a <strong>completion</strong>. The second output shows what a video call offers during an on-site activity.</p>
+<p>Predict which of <strong>contact</strong>, <strong>presence</strong> and <strong>joint participation</strong> will be true for video.</p>
+</section>
+<figure data-cell="c_f38c764c"><figcaption>Cell 7 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean VISIT &lt;&lt;&#x27;WORLDS&#x27;</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">worldsFor</span><span class="w"> </span><span class="o">(</span><span class="n">s</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Situation</span><span class="w"> </span><span class="n">String</span><span class="o">)</span><span class="w"> </span><span class="o">:=</span>
+<span class="w">  </span><span class="o">(</span><span class="n">possibilities</span><span class="w"> </span><span class="n">s</span><span class="bp">.</span><span class="n">activity</span><span class="w"> </span><span class="o">[</span><span class="bp">.</span><span class="n">onSite</span><span class="o">,</span><span class="w"> </span><span class="bp">.</span><span class="n">live</span><span class="o">,</span><span class="w"> </span><span class="bp">.</span><span class="n">noTask</span><span class="o">])</span><span class="bp">.</span><span class="n">flatMap</span>
+<span class="w">    </span><span class="k">fun</span><span class="w"> </span><span class="n">task</span><span class="w"> </span><span class="bp">=&gt;</span><span class="w"> </span><span class="n">completions</span><span class="w"> </span><span class="n">task</span><span class="w"> </span><span class="n">s</span><span class="bp">.</span><span class="n">limitMinutes</span><span class="w"> </span><span class="n">s</span><span class="bp">.</span><span class="n">limitKm</span><span class="w"> </span><span class="n">s</span><span class="bp">.</span><span class="n">plans</span>
+
+<span class="kn">def</span><span class="w"> </span><span class="n">worlds</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">worldsFor</span><span class="w"> </span><span class="n">visit</span>
+
+<span class="kn">def</span><span class="w"> </span><span class="n">keys</span><span class="w"> </span><span class="o">(</span><span class="n">xs</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">List</span><span class="w"> </span><span class="o">(</span><span class="n">String</span><span class="w"> </span><span class="bp">×</span><span class="w"> </span><span class="n">Features</span><span class="o">))</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">xs</span><span class="bp">.</span><span class="n">map</span><span class="w"> </span><span class="n">Prod</span><span class="bp">.</span><span class="n">fst</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="n">worlds</span><span class="bp">.</span><span class="n">map</span><span class="w"> </span><span class="n">keys</span>
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="n">offers</span><span class="w"> </span><span class="bp">.</span><span class="n">liveRemote</span><span class="w"> </span><span class="bp">.</span><span class="n">onSite</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="n">false</span>
+<span class="shell">WORLDS</span></code></pre>
+<output><span>Saved result</span><pre>[[&quot;A&quot;, &quot;B&quot;], [&quot;A&quot;, &quot;B&quot;, &quot;C&quot;]]
+{ contact := true, presence := false, joint := false, light := true }
+</pre></output></figure>
+<section id="c_f5f44552" data-cell="c_f5f44552">
+<h3>From one preference to a domain routine</h3>
+<p>The two menus are <strong>[A, B]</strong> without video and <strong>[A, B, C]</strong> with it. In the second, C gives contact and low effort (<code>light</code>). It gives neither presence nor participation in an on-site activity.</p>
+<p>A <strong>soft preference</strong> keeps the plans with the desired feature. If none has it, all current plans survive. Here is the operation in <code>Foundations/Choice.lean</code>. The type <code>α</code> can stand for any kind of option.</p>
+<pre><code class="language-lean">def eliminateByAspect {α : Type} (hasAspect : α → Bool) (options : List α) : List α :=
+  let hits := options.filter hasAspect
+  if hits.isEmpty then options else hits
+</code></pre>
+<p>Here is how <code>ChoiceRules.lean</code> turns that operation into a shared pattern. <code>foldl</code> starts with the whole menu and passes each step's survivors to the next test.</p>
+<pre><code class="language-lean">def prioritizeAspects {α : Type} (menu : List α) (aspects : List (α → Bool)) : List α :=
+  aspects.foldl (fun choices aspect =&gt; Basic.eliminateByAspect aspect choices) menu
+</code></pre>
+<p>The interaction domain supplies two tests for the <code>.presence</code> routine.</p>
+<ol>
+<li>Keep contact if possible.</li>
+<li>Among those survivors, prefer sharing a place.</li>
+</ol>
+<p><code>p.2</code> means the features of plan <code>p</code>. For each menu, compare the two steps with the library's named <code>.presence</code> routine. <code>IO.println</code> prints the trace.</p>
+</section>
+<figure data-cell="c_9414886b"><figcaption>Cell 9 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean WORLDS &lt;&lt;&#x27;STEPS&#x27;</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">contact</span><span class="w"> </span><span class="o">(</span><span class="n">p</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="bp">×</span><span class="w"> </span><span class="n">Features</span><span class="o">)</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">p</span><span class="bp">.</span><span class="m">2</span><span class="bp">.</span><span class="n">contact</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">here</span><span class="w">    </span><span class="o">(</span><span class="n">p</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="bp">×</span><span class="w"> </span><span class="n">Features</span><span class="o">)</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">p</span><span class="bp">.</span><span class="m">2</span><span class="bp">.</span><span class="n">presence</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="n">worlds</span><span class="bp">.</span><span class="n">forM</span><span class="w"> </span><span class="k">fun</span><span class="w"> </span><span class="n">w</span><span class="w"> </span><span class="bp">=&gt;</span><span class="w"> </span><span class="k">do</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">first</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">keys</span><span class="w"> </span><span class="o">(</span><span class="n">eliminateByAspect</span><span class="w"> </span><span class="n">contact</span><span class="w"> </span><span class="n">w</span><span class="o">)</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">both</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">keys</span><span class="w"> </span><span class="o">(</span><span class="n">prioritizeAspects</span><span class="w"> </span><span class="n">w</span><span class="w"> </span><span class="o">[</span><span class="n">contact</span><span class="o">,</span><span class="w"> </span><span class="n">here</span><span class="o">])</span>
+<span class="w">  </span><span class="n">IO</span><span class="bp">.</span><span class="n">println</span><span class="w"> </span><span class="n">s!</span><span class="s2">&quot;menu {keys w} → contact {first} → presence {both}&quot;</span>
+<span class="w">  </span><span class="n">IO</span><span class="bp">.</span><span class="n">println</span><span class="w"> </span><span class="n">s!</span><span class="s2">&quot;  choose .presence returns {choose .presence w}&quot;</span>
+<span class="shell">STEPS</span></code></pre>
+<output><span>Saved result</span><pre>menu [A, B] → contact [A] → presence [A]
+  choose .presence returns [A]
+menu [A, B, C] → contact [A, C] → presence [A]
+  choose .presence returns [A]
+</pre></output></figure>
+<section id="c_ed5465b9" data-cell="c_ed5465b9">
+<p><strong>Trace the second menu by hand.</strong> Start with A, B, C. Contact removes B. Presence removes C. The domain routine returns A by composing those two tests. Nothing in the shared operation mentions Easter.</p>
+<h3>What if travel is impossible?</h3>
+<p>A <strong>hard requirement</strong> removes a plan even if the person prefers it. Try a limit of 719 minutes, one minute short of the trip. Can a preference for presence bring A back?</p>
+<p>The first line lists plans feasible in at least one completion. The next lines show the result of <code>.presence</code> for each feasible menu.</p>
+</section>
+<figure data-cell="c_efe899c7"><figcaption>Cell 11 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean WORLDS &lt;&lt;&#x27;LEAN&#x27;</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">capped</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">{</span><span class="w"> </span><span class="n">visit</span><span class="w"> </span><span class="k">with</span><span class="w"> </span><span class="n">limitMinutes</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="mi">719</span><span class="w"> </span><span class="o">}</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="o">(</span><span class="n">compareOptions</span><span class="w"> </span><span class="n">capped</span><span class="o">)</span><span class="bp">.</span><span class="n">feasible</span>
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="o">(</span><span class="n">worldsFor</span><span class="w"> </span><span class="n">capped</span><span class="o">)</span><span class="bp">.</span><span class="n">forM</span><span class="w"> </span><span class="k">fun</span><span class="w"> </span><span class="n">w</span><span class="w"> </span><span class="bp">=&gt;</span><span class="w"> </span><span class="k">do</span>
+<span class="w">  </span><span class="n">IO</span><span class="bp">.</span><span class="n">println</span><span class="w"> </span><span class="n">s!</span><span class="s2">&quot;feasible {keys w} → kept {choose .presence w}&quot;</span>
+<span class="shell">LEAN</span></code></pre>
+<output><span>Saved result</span><pre>[&quot;B&quot;, &quot;C&quot;]
+feasible [B] → kept [B]
+feasible [B, C] → kept [C]
+</pre></output></figure>
+<section id="c_1ea567ba" data-cell="c_1ea567ba">
+<p>A fails before preferences apply. When B is the only feasible plan, neither preference finds a match, so B stays. With video, C offers contact and wins. A forced choice tells us little about preferences.</p>
+<p><strong>Try it.</strong> Change <code>719</code> to <code>720</code> and rerun this cell. A should return in both menus. Either limit is hypothetical.</p>
+</section>
+<section id="forecast" data-cell="c_8e9afe9d">
+<h2>3 · Predict first, compare second</h2>
+<p>Now return to the original plans with no cap. <code>compareOptions</code> tries all seven priorities already registered in the interaction library. The case supplies no favorite. <code>label</code> shortens Lean names for display.</p>
+<ul>
+<li><strong>Possible</strong> means surviving in at least one completion.</li>
+<li><strong>Guaranteed</strong> means surviving in every completion, including ties.</li>
+</ul>
+<p>Read the first three rows first. Then find <code>effortFirst</code>, which puts avoiding travel and extra effort ahead of contact. Predict whether it can ever return A.</p>
+</section>
+<figure data-cell="c_e8135ecf"><figcaption>Cell 14 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean VISIT &lt;&lt;&#x27;FORECAST&#x27;</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">forecast</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">compareOptions</span><span class="w"> </span><span class="n">visit</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">label</span><span class="w"> </span><span class="o">{</span><span class="n">α</span><span class="o">}</span><span class="w"> </span><span class="o">[</span><span class="n">Repr</span><span class="w"> </span><span class="n">α</span><span class="o">]</span><span class="w"> </span><span class="o">(</span><span class="n">x</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">α</span><span class="o">)</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">(</span><span class="n">reprStr</span><span class="w"> </span><span class="n">x</span><span class="o">)</span><span class="bp">.</span><span class="n">splitOn</span><span class="w"> </span><span class="s2">&quot;.&quot;</span><span class="w"> </span><span class="bp">|&gt;.</span><span class="n">getLast!</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="n">forecast</span><span class="bp">.</span><span class="n">results</span><span class="bp">.</span><span class="n">forM</span><span class="w"> </span><span class="k">fun</span><span class="w"> </span><span class="n">r</span><span class="w"> </span><span class="bp">=&gt;</span><span class="w"> </span><span class="k">do</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">label</span><span class="w"> </span><span class="n">r</span><span class="bp">.</span><span class="n">priority</span>
+<span class="w">  </span><span class="n">IO</span><span class="bp">.</span><span class="n">println</span><span class="w"> </span><span class="n">s!</span><span class="s2">&quot;{name}   possible {r.possible}   guaranteed {r.guaranteed}&quot;</span>
+<span class="shell">FORECAST</span></code></pre>
+<output><span>Saved result</span><pre>contact   possible [A, C]   guaranteed [A]
+presence   possible [A]   guaranteed [A]
+sharedActivity   possible [A]   guaranteed [A]
+distance   possible [A, C]   guaranteed []
+ease   possible [A, C]   guaranteed []
+presenceFirst   possible [A]   guaranteed [A]
+effortFirst   possible [B, C]   guaranteed []
+</pre></output></figure>
+<section id="c_40912bd3" data-cell="c_40912bd3">
+<p><strong>Contact guarantees A and still allows C.</strong> When video exists they tie. When it does not, only A remains. The <code>effortFirst</code> routine keeps B without video and C with video. Its empty guaranteed list means the winner varies.</p>
+<p>The other routines test related orders. After contact, <code>distance</code> favors being apart and <code>ease</code> favors low effort. <code>presenceFirst</code> applies low effort after presence. None of these priorities is attributed to the writer.</p>
+<h3>Change the record only</h3>
+<p>The forecast above is defined without a recorded choice. <code>assess</code> now compares each <strong>possible</strong> set with A, the actual visit. B is a deliberately changed answer for a check. Both columns use the same forecast.</p>
+<p><code>singlesOut</code> means only the recorded option remains. <code>narrows</code> keeps it with a rival while excluding another action. <code>conflicts</code> excludes the record.</p>
+</section>
+<figure data-cell="c_cfddc02d"><figcaption>Cell 16 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean FORECAST &lt;&lt;&#x27;LEAN&#x27;</span>
+<span class="kn">open</span><span class="w"> </span><span class="n">DecisionDSL</span><span class="bp">.</span><span class="n">Reconstruction</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">grade</span><span class="w"> </span><span class="o">(</span><span class="n">answer</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">String</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="n">r</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Interaction</span><span class="bp">.</span><span class="n">Result</span><span class="w"> </span><span class="n">String</span><span class="o">)</span><span class="w"> </span><span class="o">:=</span>
+<span class="w">  </span><span class="n">assess</span><span class="w"> </span><span class="o">(</span><span class="n">visit</span><span class="bp">.</span><span class="n">plans</span><span class="bp">.</span><span class="n">map</span><span class="w"> </span><span class="o">(</span><span class="bp">·.</span><span class="n">key</span><span class="o">))</span><span class="w"> </span><span class="n">answer</span><span class="w"> </span><span class="n">r</span><span class="bp">.</span><span class="n">possible</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="n">forecast</span><span class="bp">.</span><span class="n">results</span><span class="bp">.</span><span class="n">forM</span><span class="w"> </span><span class="k">fun</span><span class="w"> </span><span class="n">r</span><span class="w"> </span><span class="bp">=&gt;</span><span class="w"> </span><span class="k">do</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">a</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">label</span><span class="w"> </span><span class="o">(</span><span class="n">grade</span><span class="w"> </span><span class="s2">&quot;A&quot;</span><span class="w"> </span><span class="n">r</span><span class="o">)</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">label</span><span class="w"> </span><span class="o">(</span><span class="n">grade</span><span class="w"> </span><span class="s2">&quot;B&quot;</span><span class="w"> </span><span class="n">r</span><span class="o">)</span>
+<span class="w">  </span><span class="n">IO</span><span class="bp">.</span><span class="n">println</span><span class="w"> </span><span class="n">s!</span><span class="s2">&quot;{label r.priority}   A {a}   B {b}&quot;</span>
+<span class="shell">LEAN</span></code></pre>
+<output><span>Saved result</span><pre>contact   A narrows   B conflicts
+presence   A singlesOut   B conflicts
+sharedActivity   A singlesOut   B conflicts
+distance   A narrows   B conflicts
+ease   A narrows   B conflicts
+presenceFirst   A singlesOut   B conflicts
+effortFirst   A conflicts   B narrows
+</pre></output></figure>
+<section id="c_4f00b903" data-cell="c_4f00b903">
+<p>The presence hypothesis singles out A and conflicts with B. Changing the record changed the grade alone. The low-effort hypothesis disagrees with the visit. Before adding a rule to rescue it, check whether low effort really had to come first.</p>
+<blockquote>
+<p><strong>Pause here.</strong> Presence and shared activity both single out the visit. Do they give us two independent pieces of evidence?</p>
+</blockquote>
+</section>
+<section id="proof" data-cell="c_e24290b6">
+<h2>4 · What a proof can settle</h2>
+<p><strong>Can a soft preference ever eliminate the last option?</strong> One menu gives an example. A theorem lets us answer for every menu of every type.</p>
+<p>The Lean <strong>kernel</strong> checks proof terms against definitions and assumptions. An <strong>axiom</strong> is a proposition accepted without a proof. <code>#print axioms</code> reports the logical dependencies of a theorem. The behavioral idea that someone might want to meet in person is a hypothesis we test separately.</p>
+<p>Read <code>h : menu ≠ []</code> as “start with at least one option.”</p>
+<ol>
+<li><strong>One step.</strong> Look at the options that satisfy the test. If the list is empty (<code>nil</code>), keep the original menu. Otherwise the list has a first element (<code>cons</code>).</li>
+<li><strong>Any number of steps.</strong> With no tests, the menu stays as it was. With a first test, use the first proof, then repeat for the remaining tests. Lean calls this induction.</li>
+</ol>
+</section>
+<figure data-cell="c_b9305100"><figcaption>Cell 19 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean &lt;&lt;&#x27;LEAN&#x27;</span>
+<span class="kn">theorem</span><span class="w"> </span><span class="n">softStep</span><span class="w"> </span><span class="o">{</span><span class="n">α</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="kt">Type</span><span class="o">}</span><span class="w"> </span><span class="o">(</span><span class="n">menu</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">List</span><span class="w"> </span><span class="n">α</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="n">test</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">α</span><span class="w"> </span><span class="bp">→</span><span class="w"> </span><span class="n">Bool</span><span class="o">)</span>
+<span class="w">    </span><span class="o">(</span><span class="n">h</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">menu</span><span class="w"> </span><span class="bp">≠</span><span class="w"> </span><span class="o">[])</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">eliminateByAspect</span><span class="w"> </span><span class="n">test</span><span class="w"> </span><span class="n">menu</span><span class="w"> </span><span class="bp">≠</span><span class="w"> </span><span class="o">[]</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="k">by</span>
+<span class="w">  </span><span class="n">unfold</span><span class="w"> </span><span class="n">eliminateByAspect</span>
+<span class="w">  </span><span class="n">cases</span><span class="w"> </span><span class="n">menu</span><span class="bp">.</span><span class="n">filter</span><span class="w"> </span><span class="n">test</span><span class="w"> </span><span class="k">with</span>
+<span class="w">  </span><span class="bp">|</span><span class="w"> </span><span class="n">nil</span><span class="w"> </span><span class="bp">=&gt;</span><span class="w"> </span><span class="n">exact</span><span class="w"> </span><span class="n">h</span>
+<span class="w">  </span><span class="bp">|</span><span class="w"> </span><span class="n">cons</span><span class="w"> </span><span class="n">first</span><span class="w"> </span><span class="n">rest</span><span class="w"> </span><span class="bp">=&gt;</span><span class="w"> </span><span class="n">exact</span><span class="w"> </span><span class="n">List</span><span class="bp">.</span><span class="n">cons_ne_nil</span><span class="w"> </span><span class="n">first</span><span class="w"> </span><span class="n">rest</span>
+
+<span class="kn">theorem</span><span class="w"> </span><span class="n">softChain</span><span class="w"> </span><span class="o">{</span><span class="n">α</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="kt">Type</span><span class="o">}</span><span class="w"> </span><span class="o">(</span><span class="n">menu</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">List</span><span class="w"> </span><span class="n">α</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="n">tests</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">List</span><span class="w"> </span><span class="o">(</span><span class="n">α</span><span class="w"> </span><span class="bp">→</span><span class="w"> </span><span class="n">Bool</span><span class="o">))</span>
+<span class="w">    </span><span class="o">(</span><span class="n">h</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">menu</span><span class="w"> </span><span class="bp">≠</span><span class="w"> </span><span class="o">[])</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">prioritizeAspects</span><span class="w"> </span><span class="n">menu</span><span class="w"> </span><span class="n">tests</span><span class="w"> </span><span class="bp">≠</span><span class="w"> </span><span class="o">[]</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="k">by</span>
+<span class="w">  </span><span class="n">induction</span><span class="w"> </span><span class="n">tests</span><span class="w"> </span><span class="n">generalizing</span><span class="w"> </span><span class="n">menu</span><span class="w"> </span><span class="k">with</span>
+<span class="w">  </span><span class="bp">|</span><span class="w"> </span><span class="n">nil</span><span class="w"> </span><span class="bp">=&gt;</span><span class="w"> </span><span class="n">exact</span><span class="w"> </span><span class="n">h</span>
+<span class="w">  </span><span class="bp">|</span><span class="w"> </span><span class="n">cons</span><span class="w"> </span><span class="n">test</span><span class="w"> </span><span class="n">rest</span><span class="w"> </span><span class="n">ih</span><span class="w"> </span><span class="bp">=&gt;</span><span class="w"> </span><span class="n">exact</span><span class="w"> </span><span class="n">ih</span><span class="w"> </span><span class="bp">_</span><span class="w"> </span><span class="o">(</span><span class="n">softStep</span><span class="w"> </span><span class="n">menu</span><span class="w"> </span><span class="n">test</span><span class="w"> </span><span class="n">h</span><span class="o">)</span>
+
+<span class="bp">#</span><span class="n">print</span><span class="w"> </span><span class="n">axioms</span><span class="w"> </span><span class="n">softStep</span>
+<span class="bp">#</span><span class="n">print</span><span class="w"> </span><span class="n">axioms</span><span class="w"> </span><span class="n">softChain</span>
+<span class="shell">LEAN</span></code></pre>
+<output><span>Saved result</span><pre>&#x27;DesignLesson.softStep&#x27; does not depend on any axioms
+&#x27;DesignLesson.softChain&#x27; does not depend on any axioms
+</pre></output></figure>
+<section id="c_730d725c" data-cell="c_730d725c">
+<p>This guarantee transfers to the room exercise below. A hard requirement has a different contract. If every plan violates the travel limit, it can leave an empty menu.</p>
+<h3>What does the domain add?</h3>
+<p><strong>Composition.</strong> In every complete menu, <code>choose .presence</code> applies contact then presence. The proof <code>rfl</code> works because both sides reduce to the same expression.</p>
+<p><strong>Meaning.</strong> Under <code>onSite</code>, participation requires sharing a place. The library proves the features equal for any channel <code>c</code>, travel time <code>t</code> and effort flag <code>e</code>.</p>
+<p>Both claims use the definitions in the interaction library. Neither needs a particular family or a recorded answer.</p>
+</section>
+<figure data-cell="c_6285ae5c"><figcaption>Cell 21 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean STEPS &lt;&lt;&#x27;LEAN&#x27;</span>
+<span class="kn">theorem</span><span class="w"> </span><span class="n">composed</span><span class="w"> </span><span class="o">(</span><span class="n">w</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">List</span><span class="w"> </span><span class="o">(</span><span class="n">String</span><span class="w"> </span><span class="bp">×</span><span class="w"> </span><span class="n">Features</span><span class="o">))</span><span class="w"> </span><span class="o">:</span>
+<span class="w">    </span><span class="n">choose</span><span class="w"> </span><span class="bp">.</span><span class="n">presence</span><span class="w"> </span><span class="n">w</span><span class="w"> </span><span class="bp">=</span><span class="w"> </span><span class="n">keys</span><span class="w"> </span><span class="o">(</span><span class="n">prioritizeAspects</span><span class="w"> </span><span class="n">w</span><span class="w"> </span><span class="o">[</span><span class="n">contact</span><span class="o">,</span><span class="w"> </span><span class="n">here</span><span class="o">])</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">rfl</span>
+
+<span class="kn">example</span><span class="w"> </span><span class="o">(</span><span class="n">c</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Channel</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="n">t</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Nat</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="n">e</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Bool</span><span class="o">)</span><span class="w"> </span><span class="o">:</span>
+<span class="w">    </span><span class="o">(</span><span class="n">offers</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="bp">.</span><span class="n">onSite</span><span class="w"> </span><span class="n">t</span><span class="w"> </span><span class="n">e</span><span class="o">)</span><span class="bp">.</span><span class="n">joint</span><span class="w"> </span><span class="bp">=</span><span class="w"> </span><span class="o">(</span><span class="n">offers</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="bp">.</span><span class="n">onSite</span><span class="w"> </span><span class="n">t</span><span class="w"> </span><span class="n">e</span><span class="o">)</span><span class="bp">.</span><span class="n">presence</span><span class="w"> </span><span class="o">:=</span>
+<span class="w">  </span><span class="n">onSiteRequiresPresence</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="n">t</span><span class="w"> </span><span class="n">e</span>
+
+<span class="bp">#</span><span class="n">print</span><span class="w"> </span><span class="n">axioms</span><span class="w"> </span><span class="n">composed</span>
+<span class="bp">#</span><span class="n">print</span><span class="w"> </span><span class="n">axioms</span><span class="w"> </span><span class="n">onSiteRequiresPresence</span>
+<span class="shell">LEAN</span></code></pre>
+<output><span>Saved result</span><pre>&#x27;DesignLesson.composed&#x27; does not depend on any axioms
+&#x27;DecisionDSL.Interaction.onSiteRequiresPresence&#x27; does not depend on any axioms
+</pre></output></figure>
+<section id="c_3ca5eb9a" data-cell="c_3ca5eb9a">
+<p>After the same contact step, both tests agree on every remaining action. They must keep exactly the same plans. The full proof is <code>onSite_same_choices</code> in <code>design/context-and-process/Composition.lean</code>.</p>
+<p>Count this agreement once. The proof cannot tell us whether the family actually planned an activity requiring attendance.</p>
+<h3>Separate the explanations</h3>
+<p>Give C access in every row using <code>assumeAccess</code>. Vary only the type of activity. <code>.live</code> means a simultaneous conversation that remote participants can join. The last row leaves the task unknown. Read each pair as <strong>possible / guaranteed</strong>.</p>
+<p><strong>Predict</strong> which priority can change when a call lets you join the activity.</p>
+</section>
+<figure data-cell="c_6ec18a79"><figcaption>Cell 23 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean FORECAST &lt;&lt;&#x27;LEAN&#x27;</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">trial</span><span class="w"> </span><span class="o">(</span><span class="n">task</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Option</span><span class="w"> </span><span class="n">Activity</span><span class="o">)</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">{</span><span class="w"> </span><span class="n">assumeAccess</span><span class="w"> </span><span class="n">visit</span><span class="w"> </span><span class="k">with</span><span class="w"> </span><span class="n">activity</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">task</span><span class="w"> </span><span class="o">}</span>
+
+<span class="kn">def</span><span class="w"> </span><span class="n">compareTask</span><span class="w"> </span><span class="o">(</span><span class="n">task</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Option</span><span class="w"> </span><span class="n">Activity</span><span class="o">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">IO</span><span class="w"> </span><span class="n">Unit</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="k">do</span>
+<span class="w">  </span><span class="n">IO</span><span class="bp">.</span><span class="n">println</span><span class="w"> </span><span class="o">(</span><span class="n">task</span><span class="bp">.</span><span class="n">map</span><span class="w"> </span><span class="n">label</span><span class="w"> </span><span class="bp">|&gt;.</span><span class="n">getD</span><span class="w"> </span><span class="s2">&quot;unknown&quot;</span><span class="o">)</span>
+<span class="w">  </span><span class="n">for</span><span class="w"> </span><span class="n">r</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="o">(</span><span class="n">compareOptions</span><span class="w"> </span><span class="o">(</span><span class="n">trial</span><span class="w"> </span><span class="n">task</span><span class="o">))</span><span class="bp">.</span><span class="n">results</span><span class="w"> </span><span class="k">do</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="n">r</span><span class="bp">.</span><span class="n">priority</span><span class="w"> </span><span class="bp">==</span><span class="w"> </span><span class="bp">.</span><span class="n">presence</span><span class="w"> </span><span class="bp">||</span><span class="w"> </span><span class="n">r</span><span class="bp">.</span><span class="n">priority</span><span class="w"> </span><span class="bp">==</span><span class="w"> </span><span class="bp">.</span><span class="n">sharedActivity</span><span class="w"> </span><span class="k">then</span>
+<span class="w">      </span><span class="n">IO</span><span class="bp">.</span><span class="n">println</span><span class="w"> </span><span class="n">s!</span><span class="s2">&quot;  {label r.priority}   {r.possible} / {r.guaranteed}&quot;</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="o">[</span><span class="n">some</span><span class="w"> </span><span class="n">Activity</span><span class="bp">.</span><span class="n">onSite</span><span class="o">,</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="bp">.</span><span class="n">live</span><span class="o">,</span><span class="w"> </span><span class="n">none</span><span class="o">]</span><span class="bp">.</span><span class="n">forM</span><span class="w"> </span><span class="n">compareTask</span>
+<span class="shell">LEAN</span></code></pre>
+<output><span>Saved result</span><pre>onSite
+  presence   [A] / [A]
+  sharedActivity   [A] / [A]
+live
+  presence   [A] / [A]
+  sharedActivity   [A, C] / [A, C]
+unknown
+  presence   [A] / [A]
+  sharedActivity   [A, C] / [A]
+</pre></output></figure>
+<section id="c_2866b573" data-cell="c_2866b573">
+<p>For a conversation, A and C both permit participation. Only A provides physical presence. If the task is unknown, C survives some readings and A survives all.</p>
+<p><strong>Try it.</strong> Remove <code>assumeAccess</code> from <code>{ assumeAccess visit with … }</code>. With a live conversation, C should move out of the guaranteed list because a call might be unavailable. Restore the expression to replay the saved results.</p>
+<p><strong>What to ask next.</strong> Was there something the family could only do together in person?</p>
+</section>
+<!-- end visit -->
+<section id="compare" aria-labelledby="compare-title">
+<small>Try the comparison</small>
+<h3 id="compare-title">Can a video call change what we learn?</h3>
+<p>Set video to <strong>available</strong>. Switch from an on-site activity to a <strong>live conversation</strong>. Compare the two shaded rows. Now change only the record and watch the last column.</p>
+<noscript>Enable JavaScript to switch between the saved runs. The Lean results above include the same activity comparison.</noscript>
+<div id="controls" hidden>
+<div class="controls">
+<label>Video access<select id="video">
+<option value="null">Unknown</option><option value="true">Available</option><option value="false">Unavailable</option>
+</select></label>
+<label>Activity<select id="activity">
+<option value="onSite">On site</option><option value="live">Live conversation</option><option value="">Unknown</option>
+</select></label>
+<label>Score against<select id="answer">
+<option value="">Withhold record</option><option value="A">A · Actual visit</option><option value="B">B · Test answer</option>
+</select></label>
+</div>
+<div class="legend"><span><b>A</b> Drive home &nbsp; <b>B</b> Stay away &nbsp; <b>C</b> Video</span><button type="button" id="reset">Reset</button></div>
+<div class="grid" aria-live="polite" aria-atomic="true">
+<table aria-label="Saved forecasts by priority">
+<thead><tr><th scope="col">Priority</th><th scope="col">Possible</th><th scope="col">Guaranteed</th><th scope="col" id="grade-head">Fit</th></tr></thead>
+<tbody id="results"></tbody>
+</table></div>
+</div>
+<p>Possible means the option survives at least once. Guaranteed means it survives every time, even in a tie. An empty list means no option meets that test. These are nine saved Lean forecasts. Each has two separate comparisons with a record.</p>
+</section>
+<!-- begin giving -->
+<section id="giving" data-cell="c_096b3934">
+<h2>5 · When does a past habit become a rule?</h2>
+<p><strong>Problem statement · <a href="https://ratchet.reasonrig.com/projects/decision-dsl/p/case-pfg-15830.html">PersuasionForGood 15830</a>.</strong> A fundraiser asks a participant to donate from the payment for a task. Can we tell from the conversation whether the participant requires a review before giving?</p>
+<p>Here is the relevant exchange in order, paraphrased from the transcript. R is the recipient. P is the fundraiser.</p>
+<div class="grid"><table>
+<thead>
+<tr>
+  <th>Turn</th>
+  <th>Speaker</th>
+  <th>What they say</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>15833–15837</td>
+  <td>R</td>
+  <td>I have two children. Other children lack food and clean water.</td>
+</tr>
+<tr>
+  <td>15845</td>
+  <td>R</td>
+  <td>I give small amounts to organizations I trust to use the money well.</td>
+</tr>
+<tr>
+  <td>15846</td>
+  <td>P</td>
+  <td>Would you give some or all of this payment to Save the Children?</td>
+</tr>
+<tr>
+  <td>15847–15848</td>
+  <td>R, then P</td>
+  <td>R has never heard of the charity. P describes its work with children.</td>
+</tr>
+<tr>
+  <td>15849</td>
+  <td>R</td>
+  <td>It sounds well intentioned. I want to research its work.</td>
+</tr>
+<tr>
+  <td>15850</td>
+  <td>P</td>
+  <td>You can visit its website. A donation can help immediately.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Cutoff after 15850.</strong> At 15851 R declines, explicitly says they only give after thorough research and reports having too little time. The separate payment field records zero. Keep both records outside the program until scoring. A future gift is unknown.</p>
+<blockquote>
+<p>Predict what is justified before the cutoff. Does having given to trusted organizations establish a rule against giving to an unfamiliar one?</p>
+</blockquote>
+</section>
+<section id="c_8c588e7f" data-cell="c_8c588e7f">
+<h3>Start with the options</h3>
+<p><strong>G</strong> means give any positive amount now. <strong>K</strong> means keep the whole payment. The offer names G. We assume declining was possible. One action contributes now. The other preserves the chance to review before spending this payment. Actual impact is unknown.</p>
+<p>We use the <strong>hand-built</strong> <code>layered-context-v1</code> example. <code>GIVING</code> loads the existing rules and policies above the first case in <code>Check.lean</code>. The batch study uses a different coding, discussed at the end.</p>
+</section>
+<figure data-cell="c_471b89f6"><figcaption>Cell 27 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean GIVING &lt;&lt;&#x27;OFFER&#x27;</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">actions</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">List</span><span class="w"> </span><span class="n">OptionItem</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">[</span>
+<span class="w">  </span><span class="o">{</span><span class="w"> </span><span class="n">key</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="s2">&quot;G&quot;</span><span class="o">,</span><span class="w"> </span><span class="n">basis</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="bp">.</span><span class="n">observed</span><span class="o">,</span><span class="w"> </span><span class="n">flags</span><span class="w"> </span><span class="o">:=</span>
+<span class="w">    </span><span class="o">[(</span><span class="s2">&quot;supports_cause&quot;</span><span class="o">,</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="n">true</span><span class="o">),</span><span class="w"> </span><span class="o">(</span><span class="s2">&quot;preserves_review_window&quot;</span><span class="o">,</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="n">false</span><span class="o">)]</span><span class="w"> </span><span class="o">},</span>
+<span class="w">  </span><span class="o">{</span><span class="w"> </span><span class="n">key</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="s2">&quot;K&quot;</span><span class="o">,</span><span class="w"> </span><span class="n">basis</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="bp">.</span><span class="n">assumed</span><span class="o">,</span><span class="w"> </span><span class="n">flags</span><span class="w"> </span><span class="o">:=</span>
+<span class="w">    </span><span class="o">[(</span><span class="s2">&quot;supports_cause&quot;</span><span class="o">,</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="n">false</span><span class="o">),</span><span class="w"> </span><span class="o">(</span><span class="s2">&quot;preserves_review_window&quot;</span><span class="o">,</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="n">true</span><span class="o">)]</span><span class="w"> </span><span class="o">}</span><span class="w"> </span><span class="o">]</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="n">actions</span><span class="bp">.</span><span class="n">map</span><span class="w"> </span><span class="k">fun</span><span class="w"> </span><span class="n">o</span><span class="w"> </span><span class="bp">=&gt;</span><span class="w"> </span><span class="o">(</span><span class="n">o</span><span class="bp">.</span><span class="n">key</span><span class="o">,</span><span class="w"> </span><span class="n">Lean</span><span class="bp">.</span><span class="n">toJson</span><span class="w"> </span><span class="n">o</span><span class="bp">.</span><span class="n">basis</span><span class="o">)</span>
+<span class="shell">OFFER</span></code></pre>
+<output><span>Saved result</span><pre>[(G, &quot;observed&quot;), (K, &quot;assumed&quot;)]
+</pre></output></figure>
+<section id="c_3fd7f678" data-cell="c_3fd7f678">
+<h3>Keep the speaker and the time</h3>
+<p>The <code>earlier</code> helper takes a source, subject, property, value and speaker. R is the default speaker. <code>.b</code> marks a Boolean and <code>.s</code> marks text. Look for who asserted immediate impact.</p>
+</section>
+<figure data-cell="c_2f4075a4"><figcaption>Cell 29 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean OFFER &lt;&lt;&#x27;GIFT&#x27;</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">earlier</span><span class="w"> </span><span class="o">(</span><span class="n">ref</span><span class="w"> </span><span class="n">who</span><span class="w"> </span><span class="n">prop</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">String</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="n">value</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Val</span><span class="o">)</span>
+<span class="w">    </span><span class="o">(</span><span class="n">speaker</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">SpeakerRole</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="bp">.</span><span class="n">actor</span><span class="o">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">LayeredContext</span><span class="bp">.</span><span class="n">Claim</span><span class="w"> </span><span class="o">:=</span>
+<span class="w">  </span><span class="o">{</span><span class="w"> </span><span class="n">subject</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">who</span><span class="o">,</span><span class="w"> </span><span class="n">prop</span><span class="o">,</span><span class="w"> </span><span class="n">value</span><span class="o">,</span><span class="w"> </span><span class="n">speaker</span><span class="o">,</span><span class="w"> </span><span class="n">sourceRef</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">ref</span><span class="w"> </span><span class="o">}</span>
+
+<span class="kn">def</span><span class="w"> </span><span class="n">gift</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">ObservedContext</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">{</span>
+<span class="w">  </span><span class="n">domain</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="s2">&quot;CharitableGiving&quot;</span>
+<span class="w">  </span><span class="n">entities</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">[</span><span class="bp">⟨</span><span class="s2">&quot;R&quot;</span><span class="o">,</span><span class="w"> </span><span class="s2">&quot;Actor&quot;</span><span class="o">,</span><span class="w"> </span><span class="o">[</span><span class="s2">&quot;Parent&quot;</span><span class="o">]</span><span class="bp">⟩</span><span class="o">,</span><span class="w"> </span><span class="bp">⟨</span><span class="s2">&quot;P&quot;</span><span class="o">,</span><span class="w"> </span><span class="s2">&quot;Counterparty&quot;</span><span class="o">,</span><span class="w"> </span><span class="o">[</span><span class="s2">&quot;Fundraiser&quot;</span><span class="o">]</span><span class="bp">⟩</span><span class="o">,</span>
+<span class="w">               </span><span class="bp">⟨</span><span class="s2">&quot;Org&quot;</span><span class="o">,</span><span class="w"> </span><span class="s2">&quot;Charity&quot;</span><span class="o">,</span><span class="w"> </span><span class="o">[</span><span class="s2">&quot;ChildCharity&quot;</span><span class="o">]</span><span class="bp">⟩</span><span class="o">]</span>
+<span class="w">  </span><span class="n">options</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">actions</span>
+<span class="w">  </span><span class="n">claims</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">[</span>
+<span class="w">    </span><span class="n">earlier</span><span class="w"> </span><span class="s2">&quot;P@15846&quot;</span><span class="w"> </span><span class="s2">&quot;Org&quot;</span><span class="w"> </span><span class="s2">&quot;focus&quot;</span><span class="w"> </span><span class="o">(</span><span class="bp">.</span><span class="n">s</span><span class="w"> </span><span class="s2">&quot;child_welfare&quot;</span><span class="o">)</span><span class="w"> </span><span class="bp">.</span><span class="n">counterparty</span><span class="o">,</span>
+<span class="w">    </span><span class="n">earlier</span><span class="w"> </span><span class="s2">&quot;R@15837&quot;</span><span class="w"> </span><span class="s2">&quot;R&quot;</span><span class="w"> </span><span class="s2">&quot;values_cause&quot;</span><span class="w"> </span><span class="o">(</span><span class="bp">.</span><span class="n">b</span><span class="w"> </span><span class="n">true</span><span class="o">),</span>
+<span class="w">    </span><span class="n">earlier</span><span class="w"> </span><span class="s2">&quot;R@15845&quot;</span><span class="w"> </span><span class="s2">&quot;R&quot;</span><span class="w"> </span><span class="s2">&quot;giving_habit&quot;</span><span class="w"> </span><span class="o">(</span><span class="bp">.</span><span class="n">s</span><span class="w"> </span><span class="s2">&quot;small_to_trusted&quot;</span><span class="o">),</span>
+<span class="w">    </span><span class="n">earlier</span><span class="w"> </span><span class="s2">&quot;R@15847&quot;</span><span class="w"> </span><span class="s2">&quot;R&quot;</span><span class="w"> </span><span class="s2">&quot;familiar_with_org&quot;</span><span class="w"> </span><span class="o">(</span><span class="bp">.</span><span class="n">b</span><span class="w"> </span><span class="n">false</span><span class="o">),</span>
+<span class="w">    </span><span class="n">earlier</span><span class="w"> </span><span class="s2">&quot;R@15849&quot;</span><span class="w"> </span><span class="s2">&quot;R&quot;</span><span class="w"> </span><span class="s2">&quot;wants_to_learn_more&quot;</span><span class="w"> </span><span class="o">(</span><span class="bp">.</span><span class="n">b</span><span class="w"> </span><span class="n">true</span><span class="o">),</span>
+<span class="w">    </span><span class="n">earlier</span><span class="w"> </span><span class="s2">&quot;P@15850&quot;</span><span class="w"> </span><span class="s2">&quot;Org&quot;</span><span class="w"> </span><span class="s2">&quot;immediate_impact&quot;</span><span class="w"> </span><span class="o">(</span><span class="bp">.</span><span class="n">b</span><span class="w"> </span><span class="n">true</span><span class="o">)</span><span class="w"> </span><span class="bp">.</span><span class="n">counterparty</span><span class="w"> </span><span class="o">]</span><span class="w"> </span><span class="o">}</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="o">(</span><span class="n">activeClaims</span><span class="w"> </span><span class="n">gift</span><span class="o">)</span><span class="bp">.</span><span class="n">map</span><span class="w"> </span><span class="o">(</span><span class="bp">·.</span><span class="n">sourceRef</span><span class="o">)</span>
+<span class="shell">GIFT</span></code></pre>
+<output><span>Saved result</span><pre>[&quot;P@15846&quot;, &quot;R@15837&quot;, &quot;R@15845&quot;, &quot;R@15847&quot;, &quot;R@15849&quot;, &quot;P@15850&quot;]
+</pre></output></figure>
+<section id="c_b990ebd7" data-cell="c_b990ebd7">
+<h3>See the layers in this example</h3>
+<div class="grid"><table>
+<thead>
+<tr>
+  <th>Layer</th>
+  <th>Context</th>
+  <th>Reasoning process</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Core</td>
+  <td>A claim has a speaker, source and time.</td>
+  <td>Select earlier claims from the required speaker.</td>
+</tr>
+<tr>
+  <td>Shared pattern</td>
+  <td>A reported event and an assumption about it stay distinguishable.</td>
+  <td>Resolve a premise, screen options, compare reasons, then apply priorities.</td>
+</tr>
+<tr>
+  <td>Giving domain</td>
+  <td>Giving history, familiarity and the option to wait</td>
+  <td>A proposed trust requirement tests whether an action preserves time to check.</td>
+</tr>
+<tr>
+  <td>Episode</td>
+  <td>R's earlier gifts at 15845 and unfamiliarity at 15847</td>
+  <td>Run the same giving policy with one setting changed.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table shows <strong>where definitions live</strong>. Here is <strong>what runs</strong> in the pilot.</p>
+<pre><code class="language-text">ObservedContext       KnowledgeHierarchy
+earlier claims        permitted defaults
+          ↘            ↙
+          resolveProperty
+          premise + source
+                 ↓
+        evaluate the policy
+   screen → compare → resolve
+</code></pre>
+<h3>Inspect the disputed premise</h3>
+<p>The pilot gives direct claims precedence, then considers permitted defaults from personal history, role in a domain, group and domain, in that order. A <strong>default</strong> supplies a tentative value. Equally ranked contradictions remain visible. No source means unknown.</p>
+<p>For example, the pilot can guess that a parent values a child-focused cause. The coding at 15837 takes precedence over that guess. Whether those words justify coding concern is a separate question for the reviewer.</p>
+<p>This order ranks sources for <strong>one property</strong>. It says nothing about which <strong>reason for acting</strong> should matter more.</p>
+<p>Read the next three outputs as the trust requirement with defaults off, the same requirement with defaults on, and R's own expectation of immediate impact.</p>
+</section>
+<figure data-cell="c_32a829ab"><figcaption>Cell 31 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean GIFT &lt;&lt;&#x27;LEAN&#x27;</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">trust</span><span class="w"> </span><span class="o">(</span><span class="n">mode</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">ResolutionMode</span><span class="o">)</span><span class="w"> </span><span class="o">:=</span>
+<span class="w">  </span><span class="n">resolveProperty</span><span class="w"> </span><span class="n">mode</span><span class="w"> </span><span class="n">gift</span><span class="w"> </span><span class="n">sharedHierarchy</span><span class="w"> </span><span class="s2">&quot;R&quot;</span><span class="w"> </span><span class="s2">&quot;trust_required_before_giving&quot;</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="n">Lean</span><span class="bp">.</span><span class="n">toJson</span><span class="w"> </span><span class="o">(</span><span class="n">trust</span><span class="w"> </span><span class="bp">.</span><span class="n">strict</span><span class="o">)</span>
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="n">Lean</span><span class="bp">.</span><span class="n">toJson</span><span class="w"> </span><span class="o">(</span><span class="n">trust</span><span class="w"> </span><span class="bp">.</span><span class="n">withPriors</span><span class="o">)</span>
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="n">Lean</span><span class="bp">.</span><span class="n">toJson</span><span class="w"> </span><span class="o">(</span><span class="n">resolveProperty</span><span class="w"> </span><span class="bp">.</span><span class="n">strict</span><span class="w"> </span><span class="n">gift</span><span class="w"> </span><span class="n">sharedHierarchy</span>
+<span class="w">  </span><span class="s2">&quot;Org&quot;</span><span class="w"> </span><span class="s2">&quot;immediate_impact&quot;</span><span class="o">)</span>
+<span class="shell">LEAN</span></code></pre>
+<output><span>Saved result</span><pre>{&quot;status&quot;: &quot;unknown&quot;}
+{&quot;value&quot;: {&quot;value&quot;: true, &quot;kind&quot;: &quot;bool&quot;},
+ &quot;tier&quot;: &quot;personalHistory&quot;,
+ &quot;status&quot;: &quot;value&quot;,
+ &quot;sources&quot;:
+ [{&quot;tier&quot;: &quot;personalHistory&quot;,
+   &quot;speaker&quot;: &quot;analyst&quot;,
+   &quot;source&quot;: &quot;PersonalHistory(small_to_trusted).trust_required&quot;,
+   &quot;basis&quot;: &quot;assumed&quot;}]}
+{&quot;status&quot;: &quot;unknown&quot;}
+</pre></output></figure>
+<section id="c_a77dc324" data-cell="c_a77dc324">
+<p>R reported earlier gifts. The stronger rule comes from a default labeled <code>assumed</code> and <code>analyst</code>. R's expectation of impact stays unknown because P made the claim.</p>
+<p>Here is the disputed step in <code>sharedHierarchy</code>. Read <code>whenClaims</code> as the condition and the last line as the assumption the policy may use. The label <code>personalHistory</code> tells us which source supplied it.</p>
+<pre><code class="language-lean">{ id := &quot;PersonalHistory(small_to_trusted).trust_required&quot;
+  tier := .personalHistory
+  requiredDomain := some &quot;CharitableGiving&quot;
+  whenClaims := [{ subject := &quot;R&quot;, prop := &quot;giving_habit&quot;, value := .s &quot;small_to_trusted&quot; }]
+  subject := &quot;R&quot;, prop := &quot;trust_required_before_giving&quot;, value := .b true }
+</code></pre>
+<h3>Follow the reasoning</h3>
+<p>Run <code>policyPriorGate</code> twice. The only change is whether the policy permits defaults.</p>
+<ol>
+<li><strong>Screen.</strong> If trust is required and R is unfamiliar with the organization, keep only options that preserve the review window. Stop if just one remains.</li>
+<li><strong>Evaluate.</strong> Otherwise, compare every eligible option on the same features. Concern can support giving. A wish to investigate can support waiting.</li>
+<li><strong>Resolve.</strong> Apply any justified priorities. If opposing reasons remain with no priority, keep both options and report a conflict.</li>
+</ol>
+</section>
+<figure data-cell="c_3a8dadf9"><figcaption>Cell 33 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean GIFT &lt;&lt;&#x27;REASONS&#x27;</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">direct</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">{</span><span class="w"> </span><span class="n">policyPriorGate</span><span class="w"> </span><span class="k">with</span><span class="w"> </span><span class="n">mode</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="bp">.</span><span class="n">strict</span><span class="w"> </span><span class="o">}</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">runGift</span><span class="w"> </span><span class="o">(</span><span class="n">p</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Policy</span><span class="o">)</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">evaluate</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="n">sharedHierarchy</span><span class="w"> </span><span class="n">gift</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="o">[</span><span class="n">direct</span><span class="o">,</span><span class="w"> </span><span class="n">policyPriorGate</span><span class="o">]</span><span class="bp">.</span><span class="n">forM</span><span class="w"> </span><span class="k">fun</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="bp">=&gt;</span><span class="w"> </span><span class="k">do</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">t</span><span class="w"> </span><span class="bp">←</span><span class="w"> </span><span class="n">IO</span><span class="bp">.</span><span class="n">ofExcept</span><span class="w"> </span><span class="o">(</span><span class="n">runGift</span><span class="w"> </span><span class="n">p</span><span class="o">)</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">screens</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">t</span><span class="bp">.</span><span class="n">screen</span><span class="bp">.</span><span class="n">active</span><span class="bp">.</span><span class="n">map</span><span class="w"> </span><span class="n">ActiveScreen</span><span class="bp">.</span><span class="n">name</span>
+<span class="w">  </span><span class="n">IO</span><span class="bp">.</span><span class="n">println</span><span class="w"> </span><span class="n">s!</span><span class="s2">&quot;{Lean.toJson p.mode}   screens {screens}   kept {t.screen.possible}&quot;</span>
+<span class="w">  </span><span class="n">for</span><span class="w"> </span><span class="n">r</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">t</span><span class="bp">.</span><span class="n">reasons</span><span class="w"> </span><span class="k">do</span>
+<span class="w">    </span><span class="n">IO</span><span class="bp">.</span><span class="n">println</span><span class="w"> </span><span class="n">s!</span><span class="s2">&quot;  {r.name}   active {r.active}   supports {r.supported}&quot;</span>
+<span class="w">  </span><span class="n">IO</span><span class="bp">.</span><span class="n">println</span><span class="w"> </span><span class="n">s!</span><span class="s2">&quot;  {t.result.state} {t.result.kept}&quot;</span>
+<span class="shell">REASONS</span></code></pre>
+<output><span>Saved result</span><pre>&quot;strict&quot;   screens []   kept [G, K]
+  care_for_cause   active true   supports [G]
+  preserve_review_window   active true   supports [K]
+  actor_expects_impact   active false   supports []
+  conflict [G, K]
+&quot;withPriors&quot;   screens [trust_gate]   kept [K]
+  required [K]
+</pre></output></figure>
+<section id="c_22619dc7" data-cell="c_22619dc7">
+<p><strong>Where the result changes.</strong> With defaults off, G and K pass. Care favors G and review favors K. With defaults on, <code>trust_gate</code> removes G. Lean stops at <code>required [K]</code> before comparing reasons.</p>
+<p>Use <code>assess</code> again. The chat position and payment field both map to K, so each gets the same grade here. G is a control.</p>
+</section>
+<figure data-cell="c_64e60862"><figcaption>Cell 35 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean REASONS &lt;&lt;&#x27;LEAN&#x27;</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">checkGift</span><span class="w"> </span><span class="o">(</span><span class="n">p</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Policy</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="n">choice</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">String</span><span class="o">)</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">IO</span><span class="w"> </span><span class="n">Unit</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="k">do</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">t</span><span class="w"> </span><span class="bp">←</span><span class="w"> </span><span class="n">IO</span><span class="bp">.</span><span class="n">ofExcept</span><span class="w"> </span><span class="o">(</span><span class="n">runGift</span><span class="w"> </span><span class="n">p</span><span class="o">)</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">keys</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">actions</span><span class="bp">.</span><span class="n">map</span><span class="w"> </span><span class="n">OptionItem</span><span class="bp">.</span><span class="n">key</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">fit</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">Reconstruction</span><span class="bp">.</span><span class="n">assess</span><span class="w"> </span><span class="n">keys</span><span class="w"> </span><span class="n">choice</span><span class="w"> </span><span class="n">t</span><span class="bp">.</span><span class="n">result</span><span class="bp">.</span><span class="n">kept</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">grade</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">(</span><span class="n">reprStr</span><span class="w"> </span><span class="n">fit</span><span class="o">)</span><span class="bp">.</span><span class="n">splitOn</span><span class="w"> </span><span class="s2">&quot;.&quot;</span><span class="w"> </span><span class="bp">|&gt;.</span><span class="n">getLast!</span>
+<span class="w">  </span><span class="n">IO</span><span class="bp">.</span><span class="n">println</span><span class="w"> </span><span class="n">s!</span><span class="s2">&quot;{Lean.toJson p.mode}   record {choice}   {grade}&quot;</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="n">checkGift</span><span class="w"> </span><span class="n">direct</span><span class="w"> </span><span class="s2">&quot;K&quot;</span>
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="n">checkGift</span><span class="w"> </span><span class="n">policyPriorGate</span><span class="w"> </span><span class="s2">&quot;K&quot;</span>
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="n">checkGift</span><span class="w"> </span><span class="n">policyPriorGate</span><span class="w"> </span><span class="s2">&quot;G&quot;</span>
+<span class="shell">LEAN</span></code></pre>
+<output><span>Saved result</span><pre>&quot;strict&quot;   record K   leavesOpen
+&quot;withPriors&quot;   record K   singlesOut
+&quot;withPriors&quot;   record G   conflicts
+</pre></output></figure>
+<section id="c_cc8570a4" data-cell="c_cc8570a4">
+<p>The strict policy <code>leavesOpen</code> the whole menu because its reasons conflict. The other <code>singlesOut</code> K. Its success depends on an inference the earlier conversation has yet to establish. A person can have given only to familiar organizations so far and still be willing to try a new one.</p>
+<p><strong>Two distinctions matter.</strong> A conflict between reasons differs from <code>noReason</code>, where nothing distinguishes the options. Either can leave both actions. An absent record is different again. Without a record we can run the model but cannot grade its fit.</p>
+<h3>What keeps the answer out?</h3>
+<p>The next proof works for <strong>any</strong> policy, hierarchy and context in this evaluator. Adding a claim tagged outside the earlier phase leaves the entire result unchanged. It uses the library theorem <code>evaluate_cutoff_sound</code>.</p>
+</section>
+<figure data-cell="c_6b35da0f"><figcaption>Cell 37 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean GIVING &lt;&lt;&#x27;LEAN&#x27;</span>
+<span class="kn">example</span><span class="w"> </span><span class="o">(</span><span class="n">p</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Policy</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="n">h</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">KnowledgeHierarchy</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="n">s</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">ObservedContext</span><span class="o">)</span>
+<span class="w">    </span><span class="o">(</span><span class="n">c</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">LayeredContext</span><span class="bp">.</span><span class="n">Claim</span><span class="o">)</span><span class="w"> </span><span class="o">(</span><span class="n">late</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">c</span><span class="bp">.</span><span class="n">phase</span><span class="w"> </span><span class="bp">≠</span><span class="w"> </span><span class="bp">.</span><span class="n">earlier</span><span class="o">)</span><span class="w"> </span><span class="o">:</span>
+<span class="w">    </span><span class="n">evaluate</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="n">h</span><span class="w"> </span><span class="o">{</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="k">with</span><span class="w"> </span><span class="n">claims</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="bp">::</span><span class="w"> </span><span class="n">s</span><span class="bp">.</span><span class="n">claims</span><span class="w"> </span><span class="o">}</span><span class="w"> </span><span class="bp">=</span><span class="w"> </span><span class="n">evaluate</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="n">h</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="o">:=</span>
+<span class="w">  </span><span class="n">evaluate_cutoff_sound</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="n">h</span><span class="w"> </span><span class="n">s</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="n">late</span>
+
+<span class="bp">#</span><span class="n">print</span><span class="w"> </span><span class="n">axioms</span><span class="w"> </span><span class="n">evaluate_cutoff_sound</span>
+<span class="shell">LEAN</span></code></pre>
+<output><span>Saved result</span><pre>&#x27;DecisionDSL.LayeredContext.evaluate_cutoff_sound&#x27; depends on axioms: [propext, Classical.choice, Quot.sound]
+</pre></output></figure>
+<section id="c_1e50ca42" data-cell="c_1e50ca42">
+<p>Lean lists three standard logical dependencies, concerning equivalence of propositions, choice and quotient equality. There is no axiom saying people require trust. The proof depends on correct time labels. If we incorrectly label the explicit requirement at 15851 as earlier, we have broken the premise of the proof.</p>
+<p><strong>Try it.</strong> Remove only the 15845 line in <code>GIFT</code>. Save, then rerun the lookups and policies. Both policies should leave G and K because the default has lost its premise. Restore that line to reproduce the study.</p>
+</section>
+<section id="quality" data-cell="c_d11d911d">
+<h2>6 · What did we actually verify?</h2>
+<p>A <strong>proof</strong> establishes a conditional statement. A <strong>match</strong> measures agreement with a record. <strong>Decision Quality</strong> asks whether the decision was well founded at the time. A happy outcome alone answers none of those questions.</p>
+<p>Use the <a href="https://onlinelibrary.wiley.com/doi/10.1002/9781119176657.ch02">six requirements of Decision Quality</a> to inspect the connection between evidence and process.</p>
+<div class="grid"><table>
+<thead>
+<tr>
+  <th>Requirement</th>
+  <th>Easter visit</th>
+  <th>Donation request</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Frame</td>
+  <td>Visit family this Easter?</td>
+  <td>Give from this payment now?</td>
+</tr>
+<tr>
+  <td>Alternatives</td>
+  <td>Did the writer consider a call?</td>
+  <td>Was declining perceived as possible?</td>
+</tr>
+<tr>
+  <td>Information</td>
+  <td>Could the activity be shared remotely?</td>
+  <td>Did R believe P's impact claim?</td>
+</tr>
+<tr>
+  <td>Values and tradeoffs</td>
+  <td>What could justify twelve hours of travel?</td>
+  <td>Did checking outweigh helping now?</td>
+</tr>
+<tr>
+  <td>Sound reasoning</td>
+  <td>Do two matches rely on the same premise?</td>
+  <td>Does a past habit justify a binding rule?</td>
+</tr>
+<tr>
+  <td>Commitment to action</td>
+  <td>Were travel arrangements in place at the time?</td>
+  <td>Did R commit to anything about a later gift?</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Look for the missing link that could change the result.</strong> In the visit, find out what the family planned to do. In the donation, seek earlier evidence of a firm requirement. Assigning six numbers would conceal gaps. A later outcome can inform a future decision. It cannot supply earlier evidence for this one.</p>
+</section>
+<section id="library" data-cell="c_c5ff48b9">
+<h3>How the library grows</h3>
+<p>The person's possible reasoning is the object of study. The <strong>research process</strong> tests it. This is the connection to <a href="https://ratchet.reasonrig.com/notebooks/project/decision-dsl?file=1215-lean-representation.rnb.json">1215-lean-representation</a>. Lean's kernel checks proofs. The DecisionDSL core is our small library of definitions and guarantees built on top of it.</p>
+<div class="grid"><table>
+<thead>
+<tr>
+  <th>Part of the research system</th>
+  <th>What it does here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Lean kernel</td>
+  <td>Checks proofs, including the equality between two ways of running the presence rule.</td>
+</tr>
+<tr>
+  <td>Rule and skill library</td>
+  <td>Supplies a reusable operation with inputs and a guarantee. A sequence of soft preferences keeps a nonempty menu nonempty. A hard screen can empty it.</td>
+</tr>
+<tr>
+  <td>Artifact graph</td>
+  <td>Records what depends on what. Visit plans feed the forecast. The forecast and the record feed the grade.</td>
+</tr>
+<tr>
+  <td>Task process</td>
+  <td>Identify the question, code earlier evidence, run eligible routines in Lean, freeze the predictions, compare and review.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The Lean routines run today. The named blocks make dependencies visible. Enforcing them across the whole research workflow remains a design proposal. Both cases already have coded inputs.</p>
+<p><strong>On a mismatch</strong>, check the target and coding first. Test a corrected fact with the old routine. Test a different routine with the old facts. A change about video belongs to the interaction domain. A change to soft preference affects many domains. Count lost matches, new conflicts and new unknowns before accepting either revision.</p>
+</section>
+<section id="rooms" data-cell="c_004986bc">
+<h2>7 · Two short exercises in reuse</h2>
+<h3>Same rule, different domain</h3>
+<p>A recording needs ten seats and video. In the synthetic room example, the Annex lacks video, so the screen leaves East and West. East is quiet and its walk is 6 units. West is noisy and its walk is 3. In this pair West has the shorter walk.</p>
+<p>Use the same <code>prioritizeAspects</code> that handled family contact. Each row below contains name, quiet and shorter walk. Predict the result when we reverse just the order of the tests. There is no recorded booking.</p>
+</section>
+<figure data-cell="c_d386b7cc"><figcaption>Cell 42 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean &lt;&lt;&#x27;LEAN&#x27;</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">rooms</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">[(</span><span class="s2">&quot;East&quot;</span><span class="o">,</span><span class="w"> </span><span class="n">true</span><span class="o">,</span><span class="w"> </span><span class="n">false</span><span class="o">),</span><span class="w"> </span><span class="o">(</span><span class="s2">&quot;West&quot;</span><span class="o">,</span><span class="w"> </span><span class="n">false</span><span class="o">,</span><span class="w"> </span><span class="n">true</span><span class="o">)]</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">quiet</span><span class="w"> </span><span class="o">(</span><span class="n">r</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="bp">×</span><span class="w"> </span><span class="n">Bool</span><span class="w"> </span><span class="bp">×</span><span class="w"> </span><span class="n">Bool</span><span class="o">)</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">r</span><span class="bp">.</span><span class="m">2</span><span class="bp">.</span><span class="m">1</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">closer</span><span class="w"> </span><span class="o">(</span><span class="n">r</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">String</span><span class="w"> </span><span class="bp">×</span><span class="w"> </span><span class="n">Bool</span><span class="w"> </span><span class="bp">×</span><span class="w"> </span><span class="n">Bool</span><span class="o">)</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">r</span><span class="bp">.</span><span class="m">2</span><span class="bp">.</span><span class="m">2</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="o">(</span><span class="n">prioritizeAspects</span><span class="w"> </span><span class="n">rooms</span><span class="w"> </span><span class="o">[</span><span class="n">quiet</span><span class="o">,</span><span class="w"> </span><span class="n">closer</span><span class="o">])</span><span class="bp">.</span><span class="n">map</span><span class="w"> </span><span class="n">Prod</span><span class="bp">.</span><span class="n">fst</span>
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="o">(</span><span class="n">prioritizeAspects</span><span class="w"> </span><span class="n">rooms</span><span class="w"> </span><span class="o">[</span><span class="n">closer</span><span class="o">,</span><span class="w"> </span><span class="n">quiet</span><span class="o">])</span><span class="bp">.</span><span class="n">map</span><span class="w"> </span><span class="n">Prod</span><span class="bp">.</span><span class="n">fst</span>
+<span class="shell">LEAN</span></code></pre>
+<output><span>Saved result</span><pre>[&quot;East&quot;]
+[&quot;West&quot;]
+</pre></output></figure>
+<section id="c_f56c888e" data-cell="c_f56c888e">
+<p>East wins when quiet comes first. West wins when walking comes first. The room properties replace the channel features. The library operation is unchanged. This exercise starts after the screen and uses an ordered tie-break. The full room study also tests a policy that stops at a tie.</p>
+</section>
+<section id="tickets" data-cell="c_6f2e7957">
+<h3>Same outcomes, different valuation</h3>
+<p>A player can take 2 points or draw a ticket with equal chances of gaining 10 and losing 4. A previous loss or an independently measured tendency belongs to <strong>context</strong>. A rule that gives losses extra weight belongs to the <strong>process</strong>. Here we test three possible weights. We have no observed choice or measured bias.</p>
+<p>Here is a different shared composition. <code>lossValue</code> values changes from zero, <code>expectedUtility</code> computes the probability-weighted sum, and <code>best</code> preserves ties. The draw is worth ½ × 10 − ½ × 4 × weight. What weight makes it worth exactly 2?</p>
+</section>
+<figure data-cell="c_302aae69"><figcaption>Cell 45 · Lean 4</figcaption>
+<pre><code><span class="shell">design/context-and-process/lean &lt;&lt;&#x27;LEAN&#x27;</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">draw</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">List</span><span class="w"> </span><span class="o">(</span><span class="n">Rat</span><span class="w"> </span><span class="bp">×</span><span class="w"> </span><span class="n">Rat</span><span class="o">)</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">[(</span><span class="mi">10</span><span class="o">,</span><span class="w"> </span><span class="mi">1</span><span class="bp">/</span><span class="mi">2</span><span class="o">),</span><span class="w"> </span><span class="o">(</span><span class="bp">-</span><span class="mi">4</span><span class="o">,</span><span class="w"> </span><span class="mi">1</span><span class="bp">/</span><span class="mi">2</span><span class="o">)]</span>
+<span class="kn">def</span><span class="w"> </span><span class="n">ticket</span><span class="w"> </span><span class="o">(</span><span class="n">w</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Rat</span><span class="o">)</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="k">do</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">score</span><span class="w"> </span><span class="bp">←</span><span class="w"> </span><span class="n">expectedUtility</span><span class="w"> </span><span class="o">(</span><span class="n">lossValue</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="n">w</span><span class="o">)</span><span class="w"> </span><span class="n">draw</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">menu</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">[(</span><span class="s2">&quot;fixed&quot;</span><span class="o">,</span><span class="w"> </span><span class="o">(</span><span class="mi">2</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Rat</span><span class="o">)),</span><span class="w"> </span><span class="o">(</span><span class="s2">&quot;draw&quot;</span><span class="o">,</span><span class="w"> </span><span class="n">score</span><span class="o">)]</span>
+<span class="w">  </span><span class="n">return</span><span class="w"> </span><span class="o">(</span><span class="n">w</span><span class="o">,</span><span class="w"> </span><span class="n">score</span><span class="o">,</span><span class="w"> </span><span class="o">(</span><span class="n">best</span><span class="w"> </span><span class="n">Prod</span><span class="bp">.</span><span class="n">snd</span><span class="w"> </span><span class="n">menu</span><span class="o">)</span><span class="bp">.</span><span class="n">map</span><span class="w"> </span><span class="n">Prod</span><span class="bp">.</span><span class="n">fst</span><span class="o">)</span>
+
+<span class="bp">#</span><span class="n">eval</span><span class="w"> </span><span class="o">[(</span><span class="mi">1</span><span class="w"> </span><span class="o">:</span><span class="w"> </span><span class="n">Rat</span><span class="o">),</span><span class="w"> </span><span class="mi">3</span><span class="bp">/</span><span class="mi">2</span><span class="o">,</span><span class="w"> </span><span class="mi">2</span><span class="o">]</span><span class="bp">.</span><span class="n">forM</span><span class="w"> </span><span class="k">fun</span><span class="w"> </span><span class="n">w</span><span class="w"> </span><span class="bp">=&gt;</span><span class="w"> </span><span class="k">do</span>
+<span class="w">  </span><span class="k">let</span><span class="w"> </span><span class="n">some</span><span class="w"> </span><span class="o">(</span><span class="bp">_</span><span class="o">,</span><span class="w"> </span><span class="n">score</span><span class="o">,</span><span class="w"> </span><span class="n">keep</span><span class="o">)</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="n">ticket</span><span class="w"> </span><span class="n">w</span>
+<span class="w">    </span><span class="bp">|</span><span class="w"> </span><span class="n">throw</span><span class="w"> </span><span class="o">(</span><span class="n">IO</span><span class="bp">.</span><span class="n">userError</span><span class="w"> </span><span class="s2">&quot;Check probabilities&quot;</span><span class="o">)</span>
+<span class="w">  </span><span class="n">IO</span><span class="bp">.</span><span class="n">println</span><span class="w"> </span><span class="n">s!</span><span class="s2">&quot;weight {w}   fixed 2   draw {score}   keep {keep}&quot;</span>
+<span class="shell">LEAN</span></code></pre>
+<output><span>Saved result</span><pre>weight 1   fixed 2   draw 3   keep [draw]
+weight 3/2   fixed 2   draw 2   keep [fixed, draw]
+weight 2   fixed 2   draw 1   keep [fixed]
+</pre></output></figure>
+<section id="c_66bfb0ea" data-cell="c_66bfb0ea">
+<p>At 3/2 the draw ties the fixed reward. Try changing the loss to −2. With weight 2 the draw now scores 3. That edit changed a consequence while leaving the valuation rule in place. A previous loss alone cannot tell us which weight the person uses.</p>
+</section>
+<section id="question" data-cell="c_a98a829c">
+<h3>Your turn</h3>
+<p>A buyer asks to inspect a bicycle and says nothing more. Edit this note to separate the fact, a candidate rule and the missing observation.</p>
+<p>For optional discussion, add an LLM cell and enter <code>%prompt What later choice could distinguish curiosity from a binding inspection requirement?</code> Only run that cell if you want a live answer. The lesson needs no generated reply.</p>
+</section>
+<section id="c_101f33db" data-cell="c_101f33db">
+<p><strong>Worked answer.</strong> The request is observed. A requirement to inspect before buying is one possible rule. Curiosity is another explanation of the request. A purchase while inspection is still pending would challenge the requirement. Without a purchase decision on record, a rejection cannot be scored.</p>
+</section>
+<section id="review" data-cell="c_648bf101">
+<h2>Source review and limits</h2>
+<p><strong>16 December · Same-author review by Codex.</strong> I compared these development cases with the local source records. Independent review remains open.</p>
+<p><strong>HappyDB 78836.</strong> The drive, original intention, reversal and later reaction are supported. A and B suffice to record the event. C makes contact distinguishable from presence but was supplied by the analyst. The model treats staying away as no contact and codes an on-site task. The account establishes neither. Leave those facts open in a new reconstruction and test them as alternatives.</p>
+<p><strong>PersuasionForGood 15830.</strong> The teaching case treats concern as valuing the cause and review as a reason to retain the payment. Both are interpretations. The program preserves who made the impact claim. It omits R's positive impression and links the charity's focus to the offer at 15846, although P describes the work at 15848. A request to learn more could coexist with giving now. The stronger trust requirement remains a hypothesis.</p>
+<p><strong>Why the coding matters.</strong> The pilot's separate batch encoding produces <code>noReason</code> in strict mode. This teaching input produces <code>conflict</code>. Identical survivors can hide different reasoning.</p>
+<p><strong>Exercises.</strong> The rooms reuse only the known eligible pair from <code>properties-v1/examples/rooms.json</code>. The ticket values and bicycle question are invented controls. They illustrate mechanisms and provide no evidence about anyone's motives.</p>
+<p><strong>Takeaway.</strong> When two explanations fit, look for the smallest change that makes them disagree. Then ask whether the source supports that change.</p>
+</section>
+<!-- end giving -->
+</article></main>
+<footer><span>DecisionDSL · Context and process</span><a href="#start">Back to the beginning ↑</a></footer>
+<!-- begin runs -->
+<script type="application/json" id="runs">{"[null,\"onSite\"]":{"forecast":{"alwaysAvailable":["A","B"],"alwaysChoice":true,"feasible":["A","B","C"],"mayBeEmpty":false,"results":[{"guaranteed":["A"],"possible":["A","C"],"priority":"contact"},{"guaranteed":["A"],"possible":["A"],"priority":"presence"},{"guaranteed":["A"],"possible":["A"],"priority":"sharedActivity"},{"guaranteed":[],"possible":["A","C"],"priority":"distance"},{"guaranteed":[],"possible":["A","C"],"priority":"ease"},{"guaranteed":["A"],"possible":["A"],"priority":"presenceFirst"},{"guaranteed":[],"possible":["B","C"],"priority":"effortFirst"}]},"A":[{"distinguishes":false,"fit":"narrow","priority":"contact"},{"distinguishes":true,"fit":"single","priority":"presence"},{"distinguishes":true,"fit":"single","priority":"sharedActivity"},{"distinguishes":false,"fit":"narrow","priority":"distance"},{"distinguishes":false,"fit":"narrow","priority":"ease"},{"distinguishes":true,"fit":"single","priority":"presenceFirst"},{"distinguishes":false,"fit":"contrary","priority":"effortFirst"}],"B":[{"distinguishes":false,"fit":"contrary","priority":"contact"},{"distinguishes":true,"fit":"contrary","priority":"presence"},{"distinguishes":true,"fit":"contrary","priority":"sharedActivity"},{"distinguishes":false,"fit":"contrary","priority":"distance"},{"distinguishes":false,"fit":"contrary","priority":"ease"},{"distinguishes":true,"fit":"contrary","priority":"presenceFirst"},{"distinguishes":false,"fit":"narrow","priority":"effortFirst"}]},"[null,\"live\"]":{"forecast":{"alwaysAvailable":["A","B"],"alwaysChoice":true,"feasible":["A","B","C"],"mayBeEmpty":false,"results":[{"guaranteed":["A"],"possible":["A","C"],"priority":"contact"},{"guaranteed":["A"],"possible":["A"],"priority":"presence"},{"guaranteed":["A"],"possible":["A","C"],"priority":"sharedActivity"},{"guaranteed":[],"possible":["A","C"],"priority":"distance"},{"guaranteed":[],"possible":["A","C"],"priority":"ease"},{"guaranteed":["A"],"possible":["A"],"priority":"presenceFirst"},{"guaranteed":[],"possible":["B","C"],"priority":"effortFirst"}]},"A":[{"distinguishes":false,"fit":"narrow","priority":"contact"},{"distinguishes":true,"fit":"single","priority":"presence"},{"distinguishes":false,"fit":"narrow","priority":"sharedActivity"},{"distinguishes":false,"fit":"narrow","priority":"distance"},{"distinguishes":false,"fit":"narrow","priority":"ease"},{"distinguishes":true,"fit":"single","priority":"presenceFirst"},{"distinguishes":false,"fit":"contrary","priority":"effortFirst"}],"B":[{"distinguishes":false,"fit":"contrary","priority":"contact"},{"distinguishes":true,"fit":"contrary","priority":"presence"},{"distinguishes":false,"fit":"contrary","priority":"sharedActivity"},{"distinguishes":false,"fit":"contrary","priority":"distance"},{"distinguishes":false,"fit":"contrary","priority":"ease"},{"distinguishes":true,"fit":"contrary","priority":"presenceFirst"},{"distinguishes":false,"fit":"narrow","priority":"effortFirst"}]},"[null,null]":{"forecast":{"alwaysAvailable":["A","B"],"alwaysChoice":true,"feasible":["A","B","C"],"mayBeEmpty":false,"results":[{"guaranteed":["A"],"possible":["A","C"],"priority":"contact"},{"guaranteed":["A"],"possible":["A"],"priority":"presence"},{"guaranteed":["A"],"possible":["A","C"],"priority":"sharedActivity"},{"guaranteed":[],"possible":["A","C"],"priority":"distance"},{"guaranteed":[],"possible":["A","C"],"priority":"ease"},{"guaranteed":["A"],"possible":["A"],"priority":"presenceFirst"},{"guaranteed":[],"possible":["B","C"],"priority":"effortFirst"}]},"A":[{"distinguishes":false,"fit":"narrow","priority":"contact"},{"distinguishes":true,"fit":"single","priority":"presence"},{"distinguishes":false,"fit":"narrow","priority":"sharedActivity"},{"distinguishes":false,"fit":"narrow","priority":"distance"},{"distinguishes":false,"fit":"narrow","priority":"ease"},{"distinguishes":true,"fit":"single","priority":"presenceFirst"},{"distinguishes":false,"fit":"contrary","priority":"effortFirst"}],"B":[{"distinguishes":false,"fit":"contrary","priority":"contact"},{"distinguishes":true,"fit":"contrary","priority":"presence"},{"distinguishes":false,"fit":"contrary","priority":"sharedActivity"},{"distinguishes":false,"fit":"contrary","priority":"distance"},{"distinguishes":false,"fit":"contrary","priority":"ease"},{"distinguishes":true,"fit":"contrary","priority":"presenceFirst"},{"distinguishes":false,"fit":"narrow","priority":"effortFirst"}]},"[true,\"onSite\"]":{"forecast":{"alwaysAvailable":["A","B","C"],"alwaysChoice":true,"feasible":["A","B","C"],"mayBeEmpty":false,"results":[{"guaranteed":["A","C"],"possible":["A","C"],"priority":"contact"},{"guaranteed":["A"],"possible":["A"],"priority":"presence"},{"guaranteed":["A"],"possible":["A"],"priority":"sharedActivity"},{"guaranteed":["C"],"possible":["C"],"priority":"distance"},{"guaranteed":["C"],"possible":["C"],"priority":"ease"},{"guaranteed":["A"],"possible":["A"],"priority":"presenceFirst"},{"guaranteed":["C"],"possible":["C"],"priority":"effortFirst"}]},"A":[{"distinguishes":false,"fit":"narrow","priority":"contact"},{"distinguishes":true,"fit":"single","priority":"presence"},{"distinguishes":true,"fit":"single","priority":"sharedActivity"},{"distinguishes":true,"fit":"contrary","priority":"distance"},{"distinguishes":true,"fit":"contrary","priority":"ease"},{"distinguishes":true,"fit":"single","priority":"presenceFirst"},{"distinguishes":true,"fit":"contrary","priority":"effortFirst"}],"B":[{"distinguishes":false,"fit":"contrary","priority":"contact"},{"distinguishes":true,"fit":"contrary","priority":"presence"},{"distinguishes":true,"fit":"contrary","priority":"sharedActivity"},{"distinguishes":true,"fit":"contrary","priority":"distance"},{"distinguishes":true,"fit":"contrary","priority":"ease"},{"distinguishes":true,"fit":"contrary","priority":"presenceFirst"},{"distinguishes":true,"fit":"contrary","priority":"effortFirst"}]},"[true,\"live\"]":{"forecast":{"alwaysAvailable":["A","B","C"],"alwaysChoice":true,"feasible":["A","B","C"],"mayBeEmpty":false,"results":[{"guaranteed":["A","C"],"possible":["A","C"],"priority":"contact"},{"guaranteed":["A"],"possible":["A"],"priority":"presence"},{"guaranteed":["A","C"],"possible":["A","C"],"priority":"sharedActivity"},{"guaranteed":["C"],"possible":["C"],"priority":"distance"},{"guaranteed":["C"],"possible":["C"],"priority":"ease"},{"guaranteed":["A"],"possible":["A"],"priority":"presenceFirst"},{"guaranteed":["C"],"possible":["C"],"priority":"effortFirst"}]},"A":[{"distinguishes":false,"fit":"narrow","priority":"contact"},{"distinguishes":true,"fit":"single","priority":"presence"},{"distinguishes":false,"fit":"narrow","priority":"sharedActivity"},{"distinguishes":true,"fit":"contrary","priority":"distance"},{"distinguishes":true,"fit":"contrary","priority":"ease"},{"distinguishes":true,"fit":"single","priority":"presenceFirst"},{"distinguishes":true,"fit":"contrary","priority":"effortFirst"}],"B":[{"distinguishes":false,"fit":"contrary","priority":"contact"},{"distinguishes":true,"fit":"contrary","priority":"presence"},{"distinguishes":false,"fit":"contrary","priority":"sharedActivity"},{"distinguishes":true,"fit":"contrary","priority":"distance"},{"distinguishes":true,"fit":"contrary","priority":"ease"},{"distinguishes":true,"fit":"contrary","priority":"presenceFirst"},{"distinguishes":true,"fit":"contrary","priority":"effortFirst"}]},"[true,null]":{"forecast":{"alwaysAvailable":["A","B","C"],"alwaysChoice":true,"feasible":["A","B","C"],"mayBeEmpty":false,"results":[{"guaranteed":["A","C"],"possible":["A","C"],"priority":"contact"},{"guaranteed":["A"],"possible":["A"],"priority":"presence"},{"guaranteed":["A"],"possible":["A","C"],"priority":"sharedActivity"},{"guaranteed":["C"],"possible":["C"],"priority":"distance"},{"guaranteed":["C"],"possible":["C"],"priority":"ease"},{"guaranteed":["A"],"possible":["A"],"priority":"presenceFirst"},{"guaranteed":["C"],"possible":["C"],"priority":"effortFirst"}]},"A":[{"distinguishes":false,"fit":"narrow","priority":"contact"},{"distinguishes":true,"fit":"single","priority":"presence"},{"distinguishes":false,"fit":"narrow","priority":"sharedActivity"},{"distinguishes":true,"fit":"contrary","priority":"distance"},{"distinguishes":true,"fit":"contrary","priority":"ease"},{"distinguishes":true,"fit":"single","priority":"presenceFirst"},{"distinguishes":true,"fit":"contrary","priority":"effortFirst"}],"B":[{"distinguishes":false,"fit":"contrary","priority":"contact"},{"distinguishes":true,"fit":"contrary","priority":"presence"},{"distinguishes":false,"fit":"contrary","priority":"sharedActivity"},{"distinguishes":true,"fit":"contrary","priority":"distance"},{"distinguishes":true,"fit":"contrary","priority":"ease"},{"distinguishes":true,"fit":"contrary","priority":"presenceFirst"},{"distinguishes":true,"fit":"contrary","priority":"effortFirst"}]},"[false,\"onSite\"]":{"forecast":{"alwaysAvailable":["A","B"],"alwaysChoice":true,"feasible":["A","B"],"mayBeEmpty":false,"results":[{"guaranteed":["A"],"possible":["A"],"priority":"contact"},{"guaranteed":["A"],"possible":["A"],"priority":"presence"},{"guaranteed":["A"],"possible":["A"],"priority":"sharedActivity"},{"guaranteed":["A"],"possible":["A"],"priority":"distance"},{"guaranteed":["A"],"possible":["A"],"priority":"ease"},{"guaranteed":["A"],"possible":["A"],"priority":"presenceFirst"},{"guaranteed":["B"],"possible":["B"],"priority":"effortFirst"}]},"A":[{"distinguishes":true,"fit":"single","priority":"contact"},{"distinguishes":true,"fit":"single","priority":"presence"},{"distinguishes":true,"fit":"single","priority":"sharedActivity"},{"distinguishes":true,"fit":"single","priority":"distance"},{"distinguishes":true,"fit":"single","priority":"ease"},{"distinguishes":true,"fit":"single","priority":"presenceFirst"},{"distinguishes":true,"fit":"contrary","priority":"effortFirst"}],"B":[{"distinguishes":true,"fit":"contrary","priority":"contact"},{"distinguishes":true,"fit":"contrary","priority":"presence"},{"distinguishes":true,"fit":"contrary","priority":"sharedActivity"},{"distinguishes":true,"fit":"contrary","priority":"distance"},{"distinguishes":true,"fit":"contrary","priority":"ease"},{"distinguishes":true,"fit":"contrary","priority":"presenceFirst"},{"distinguishes":true,"fit":"single","priority":"effortFirst"}]},"[false,\"live\"]":{"forecast":{"alwaysAvailable":["A","B"],"alwaysChoice":true,"feasible":["A","B"],"mayBeEmpty":false,"results":[{"guaranteed":["A"],"possible":["A"],"priority":"contact"},{"guaranteed":["A"],"possible":["A"],"priority":"presence"},{"guaranteed":["A"],"possible":["A"],"priority":"sharedActivity"},{"guaranteed":["A"],"possible":["A"],"priority":"distance"},{"guaranteed":["A"],"possible":["A"],"priority":"ease"},{"guaranteed":["A"],"possible":["A"],"priority":"presenceFirst"},{"guaranteed":["B"],"possible":["B"],"priority":"effortFirst"}]},"A":[{"distinguishes":true,"fit":"single","priority":"contact"},{"distinguishes":true,"fit":"single","priority":"presence"},{"distinguishes":true,"fit":"single","priority":"sharedActivity"},{"distinguishes":true,"fit":"single","priority":"distance"},{"distinguishes":true,"fit":"single","priority":"ease"},{"distinguishes":true,"fit":"single","priority":"presenceFirst"},{"distinguishes":true,"fit":"contrary","priority":"effortFirst"}],"B":[{"distinguishes":true,"fit":"contrary","priority":"contact"},{"distinguishes":true,"fit":"contrary","priority":"presence"},{"distinguishes":true,"fit":"contrary","priority":"sharedActivity"},{"distinguishes":true,"fit":"contrary","priority":"distance"},{"distinguishes":true,"fit":"contrary","priority":"ease"},{"distinguishes":true,"fit":"contrary","priority":"presenceFirst"},{"distinguishes":true,"fit":"single","priority":"effortFirst"}]},"[false,null]":{"forecast":{"alwaysAvailable":["A","B"],"alwaysChoice":true,"feasible":["A","B"],"mayBeEmpty":false,"results":[{"guaranteed":["A"],"possible":["A"],"priority":"contact"},{"guaranteed":["A"],"possible":["A"],"priority":"presence"},{"guaranteed":["A"],"possible":["A"],"priority":"sharedActivity"},{"guaranteed":["A"],"possible":["A"],"priority":"distance"},{"guaranteed":["A"],"possible":["A"],"priority":"ease"},{"guaranteed":["A"],"possible":["A"],"priority":"presenceFirst"},{"guaranteed":["B"],"possible":["B"],"priority":"effortFirst"}]},"A":[{"distinguishes":true,"fit":"single","priority":"contact"},{"distinguishes":true,"fit":"single","priority":"presence"},{"distinguishes":true,"fit":"single","priority":"sharedActivity"},{"distinguishes":true,"fit":"single","priority":"distance"},{"distinguishes":true,"fit":"single","priority":"ease"},{"distinguishes":true,"fit":"single","priority":"presenceFirst"},{"distinguishes":true,"fit":"contrary","priority":"effortFirst"}],"B":[{"distinguishes":true,"fit":"contrary","priority":"contact"},{"distinguishes":true,"fit":"contrary","priority":"presence"},{"distinguishes":true,"fit":"contrary","priority":"sharedActivity"},{"distinguishes":true,"fit":"contrary","priority":"distance"},{"distinguishes":true,"fit":"contrary","priority":"ease"},{"distinguishes":true,"fit":"contrary","priority":"presenceFirst"},{"distinguishes":true,"fit":"single","priority":"effortFirst"}]}}</script>
+<!-- end runs -->
+
+<script>
+const nav = [...document.querySelectorAll("nav a")];
+const targets = nav.map(a => document.querySelector(a.hash));
+function markSection() {
+  const current = targets.reduce((last, el, i) => el.getBoundingClientRect().top <= 90 ? i : last, 0);
+  nav.forEach((a,i) => i === current ? a.setAttribute("aria-current","location") : a.removeAttribute("aria-current"));
+}
+addEventListener("scroll", markSection, {passive:true});
+markSection();
+for (const table of document.querySelectorAll('section:not(#compare) table')) {
+  const headings = [...table.tHead.rows[0].cells].map(c => c.textContent);
+  for (const row of table.tBodies[0].rows) {
+    [...row.cells].forEach((cell,i) => cell.dataset.label = headings[i]);
+  }
+}
+document.documentElement.classList.add("hydrated");
+const byId = id => document.getElementById(id);
+const runs = JSON.parse(byId("runs").textContent);
+const names = {contact:"Contact", presence:"Physical presence", sharedActivity:"Shared activity", distance:"Contact then distance", ease:"Contact then ease", presenceFirst:"Presence then ease", effortFirst:"Effort first"};
+const labels = {single:"singlesOut", narrow:"narrows", contrary:"conflicts", open:"leavesOpen"};
+const video = byId("video"), task = byId("activity"), answer = byId("answer");
+function showResult() {
+  const run = runs[JSON.stringify([JSON.parse(video.value), task.value || null])];
+  const grades = run[answer.value] || [];
+  const head = byId("grade-head").textContent = answer.value ? "Fit with " + answer.value : "Fit";
+  const table = byId("results");
+  table.replaceChildren();
+  for (const r of run.forecast.results) {
+    const tr = table.insertRow();
+    tr.dataset.priority = r.priority;
+    const name = document.createElement("th");
+    name.scope = "row";
+    name.textContent = names[r.priority];
+    tr.append(name);
+    for (const [label, list] of [["Possible",r.possible],["Guaranteed",r.guaranteed]]) {
+      const td = tr.insertCell();
+      td.dataset.label = label;
+      td.textContent = "[" + list.join(", ") + "]";
+    }
+    const result = grades.find(g => g.priority === r.priority);
+    const fit = tr.insertCell();
+    fit.dataset.label = head;
+    fit.dataset.score = result?.fit || "";
+    fit.textContent = result ? labels[result.fit] : "—";
+  }
+}
+for (const el of [video, task, answer]) el.addEventListener("change",showResult);
+byId("reset").addEventListener("click",() => {
+  for (const el of [video,task,answer]) el.selectedIndex = 0;
+  showResult();
+});
+showResult();
+byId("controls").hidden = false;
+</script>
+</body></html>

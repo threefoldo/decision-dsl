@@ -1,0 +1,6467 @@
+{
+  "Sa0ay83": {
+    "case": {
+      "key": "Sa0ay83",
+      "limit": "The partner\u2019s reaction added social pressure. The observation tests a constant rule for ending the visit.",
+      "next": "The partner offered to arrange a separate trip home. The writer could agree to a visit or finish the evening separately.",
+      "question": "Did the plan to end a date carry over when the partner offered to leave?",
+      "scope": "Compare decisions about spending the rest of the evening with this partner. Both options allow going home. A separate trip need not mean an empty home.",
+      "situation": "After an evening together the writer felt tired and had an early start the next morning. A possible visit at home had already been discussed."
+    },
+    "clue": {
+      "basis": "context",
+      "cue": "-",
+      "detail": "The writer mentioned fatigue and an early start. A visit at home might still permit rest.",
+      "fact": "fatigue",
+      "key": "Sa0ay83",
+      "observed": "A",
+      "stated": "-"
+    },
+    "kind": "newChoice",
+    "request": {
+      "answers": [
+        "A",
+        "A"
+      ],
+      "comparable": true,
+      "menus": [
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        },
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        }
+      ]
+    },
+    "result": {
+      "comparable": true,
+      "creditedRemaining": [],
+      "includingTies": {
+        "finalRules": [
+          "solitude",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty",
+          "stayIn"
+        ],
+        "initial": [
+          "solitude",
+          "avoidPerson",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty",
+          "skipEvent",
+          "stayIn"
+        ],
+        "steps": [
+          {
+            "before": [
+              "solitude",
+              "avoidPerson",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty",
+              "skipEvent",
+              "stayIn"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ],
+            "remaining": [
+              "solitude",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty",
+              "stayIn"
+            ],
+            "removed": [
+              "avoidPerson",
+              "skipEvent"
+            ],
+            "separates": false
+          }
+        ]
+      },
+      "strict": {
+        "finalRules": [],
+        "initial": [
+          "avoidPerson",
+          "skipEvent"
+        ],
+        "steps": [
+          {
+            "before": [
+              "avoidPerson",
+              "skipEvent"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              }
+            ],
+            "remaining": [],
+            "removed": [
+              "avoidPerson",
+              "skipEvent"
+            ],
+            "separates": false
+          }
+        ]
+      }
+    },
+    "rounds": [
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [],
+              "goals": [],
+              "kept": [
+                "A",
+                "B"
+              ],
+              "motives": [],
+              "paths": [],
+              "routes": [
+                [
+                  "rest",
+                  [
+                    "health",
+                    "relief"
+                  ]
+                ],
+                [
+                  "contact",
+                  [
+                    "connection",
+                    "care"
+                  ]
+                ]
+              ],
+              "source": "Sa0ay83",
+              "state": "open"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [],
+              "evidenceRef": "Sa0ay83/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "rest"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "contact"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sa0ay83",
+              "stated": []
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": [
+            "recovery"
+          ]
+        },
+        "input": {
+          "clues": [
+            {
+              "basis": "context",
+              "fact": "fatigue"
+            }
+          ],
+          "plans": [
+            {
+              "across": null,
+              "alone": null,
+              "available": true,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "A",
+              "outing": false,
+              "pause": true,
+              "promise": null,
+              "social": false
+            },
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "B",
+              "outing": false,
+              "pause": null,
+              "promise": null,
+              "social": true
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Arrange to part after the date",
+            "alone": "?",
+            "available": "1",
+            "channel": "?",
+            "focal": "0",
+            "id": "A",
+            "key": "Sa0ay83",
+            "outing": "0",
+            "pause": "1",
+            "promise": "?",
+            "round": "1",
+            "routes": "rest",
+            "social": "0"
+          },
+          {
+            "action": "Continue the date at home",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "B",
+            "key": "Sa0ay83",
+            "outing": "0",
+            "pause": "?",
+            "promise": "?",
+            "round": "1",
+            "routes": "contact",
+            "social": "1"
+          }
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [],
+              "goals": [],
+              "kept": [
+                "A",
+                "B"
+              ],
+              "motives": [],
+              "paths": [],
+              "routes": [
+                [
+                  "contact",
+                  [
+                    "connection",
+                    "care"
+                  ]
+                ],
+                [
+                  "rest",
+                  [
+                    "health",
+                    "relief"
+                  ]
+                ]
+              ],
+              "source": "Sa0ay83",
+              "state": "open"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [],
+              "evidenceRef": "Sa0ay83/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "contact"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "rest"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sa0ay83",
+              "stated": []
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": []
+        },
+        "input": {
+          "clues": [],
+          "plans": [
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "A",
+              "outing": false,
+              "pause": null,
+              "promise": null,
+              "social": true
+            },
+            {
+              "across": null,
+              "alone": null,
+              "available": true,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "B",
+              "outing": false,
+              "pause": true,
+              "promise": null,
+              "social": false
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Welcome the partner home together",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "A",
+            "key": "Sa0ay83",
+            "outing": "0",
+            "pause": "?",
+            "promise": "?",
+            "round": "2",
+            "routes": "contact",
+            "social": "1"
+          },
+          {
+            "action": "Agree to separate trips home",
+            "alone": "?",
+            "available": "1",
+            "channel": "?",
+            "focal": "0",
+            "id": "B",
+            "key": "Sa0ay83",
+            "outing": "0",
+            "pause": "1",
+            "promise": "?",
+            "round": "2",
+            "routes": "rest",
+            "social": "0"
+          }
+        ]
+      }
+    ]
+  },
+  "Sa0e9gu": {
+    "case": {
+      "key": "Sa0e9gu",
+      "limit": "Adding a guest could change what the agreement meant. The comparison tests a fixed interpretation of the original arrangement.",
+      "next": "The friend proposed adding another guest. After a dispute the roommate offered the party again just as the ride arrived. The original friend still expected to meet.",
+      "question": "Did the earlier commitment still govern a second invitation?",
+      "scope": "The focal person is the original friend. The existing commitment is to meet that friend. Both alternatives involve socializing.",
+      "situation": "A writer had plans with a friend when offered a place at a party with a roommate. The two engagements would overlap."
+    },
+    "clue": {
+      "basis": "reported",
+      "cue": "-",
+      "detail": "The writer attributed the first refusal to plans with the original friend.",
+      "fact": "arrangement",
+      "key": "Sa0e9gu",
+      "observed": "A",
+      "stated": "duty"
+    },
+    "kind": "newChoice",
+    "request": {
+      "answers": [
+        "A",
+        "A"
+      ],
+      "comparable": true,
+      "menus": [
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        },
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        }
+      ]
+    },
+    "result": {
+      "comparable": true,
+      "creditedRemaining": [],
+      "includingTies": {
+        "finalRules": [
+          "solitude",
+          "recovery",
+          "contact",
+          "discreetExchange",
+          "honesty",
+          "skipEvent",
+          "stayIn"
+        ],
+        "initial": [
+          "solitude",
+          "recovery",
+          "obligation",
+          "contact",
+          "company",
+          "discreetExchange",
+          "honesty",
+          "skipEvent",
+          "stayIn"
+        ],
+        "steps": [
+          {
+            "before": [
+              "solitude",
+              "recovery",
+              "obligation",
+              "contact",
+              "company",
+              "discreetExchange",
+              "honesty",
+              "skipEvent",
+              "stayIn"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ],
+            "remaining": [
+              "solitude",
+              "recovery",
+              "contact",
+              "discreetExchange",
+              "honesty",
+              "skipEvent",
+              "stayIn"
+            ],
+            "removed": [
+              "obligation",
+              "company"
+            ],
+            "separates": false
+          }
+        ]
+      },
+      "strict": {
+        "finalRules": [],
+        "initial": [
+          "obligation",
+          "company"
+        ],
+        "steps": [
+          {
+            "before": [
+              "obligation",
+              "company"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "company"
+              }
+            ],
+            "remaining": [],
+            "removed": [
+              "obligation",
+              "company"
+            ],
+            "separates": false
+          }
+        ]
+      }
+    },
+    "rounds": [
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [],
+              "goals": [
+                [
+                  "duty",
+                  [
+                    "A",
+                    "B"
+                  ]
+                ]
+              ],
+              "kept": [
+                "A",
+                "B"
+              ],
+              "motives": [],
+              "paths": [
+                [
+                  "A",
+                  {
+                    "goal": "duty",
+                    "motive": "honorCommitment",
+                    "route": "meetStandard"
+                  }
+                ],
+                [
+                  "A",
+                  {
+                    "goal": "duty",
+                    "motive": "applyStandards",
+                    "route": "meetStandard"
+                  }
+                ],
+                [
+                  "B",
+                  {
+                    "goal": "duty",
+                    "motive": "honorCommitment",
+                    "route": "participate"
+                  }
+                ],
+                [
+                  "B",
+                  {
+                    "goal": "duty",
+                    "motive": "applyStandards",
+                    "route": "participate"
+                  }
+                ]
+              ],
+              "routes": [
+                [
+                  "meetStandard",
+                  [
+                    "duty",
+                    "recognition"
+                  ]
+                ],
+                [
+                  "contact",
+                  [
+                    "connection",
+                    "care"
+                  ]
+                ],
+                [
+                  "participate",
+                  [
+                    "connection",
+                    "duty",
+                    "recognition"
+                  ]
+                ]
+              ],
+              "source": "Sa0e9gu",
+              "state": "open"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [],
+              "evidenceRef": "Sa0e9gu/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "meetStandard",
+                    "contact"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "participate"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sa0e9gu",
+              "stated": [
+                "duty"
+              ]
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": [
+            "obligation"
+          ]
+        },
+        "input": {
+          "clues": [
+            {
+              "basis": "reported",
+              "fact": "arrangement"
+            }
+          ],
+          "plans": [
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "A",
+              "outing": true,
+              "pause": null,
+              "promise": true,
+              "social": true
+            },
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": false,
+              "key": "B",
+              "outing": true,
+              "pause": null,
+              "promise": false,
+              "social": true
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Keep the original engagement",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "A",
+            "key": "Sa0e9gu",
+            "outing": "1",
+            "pause": "?",
+            "promise": "1",
+            "round": "1",
+            "routes": "meetStandard,contact",
+            "social": "1"
+          },
+          {
+            "action": "Go to the party instead",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "0",
+            "id": "B",
+            "key": "Sa0e9gu",
+            "outing": "1",
+            "pause": "?",
+            "promise": "0",
+            "round": "1",
+            "routes": "participate",
+            "social": "1"
+          }
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [],
+              "goals": [
+                [
+                  "duty",
+                  [
+                    "A",
+                    "B"
+                  ]
+                ]
+              ],
+              "kept": [
+                "A",
+                "B"
+              ],
+              "motives": [],
+              "paths": [
+                [
+                  "A",
+                  {
+                    "goal": "duty",
+                    "motive": "honorCommitment",
+                    "route": "participate"
+                  }
+                ],
+                [
+                  "A",
+                  {
+                    "goal": "duty",
+                    "motive": "applyStandards",
+                    "route": "participate"
+                  }
+                ],
+                [
+                  "B",
+                  {
+                    "goal": "duty",
+                    "motive": "honorCommitment",
+                    "route": "meetStandard"
+                  }
+                ],
+                [
+                  "B",
+                  {
+                    "goal": "duty",
+                    "motive": "applyStandards",
+                    "route": "meetStandard"
+                  }
+                ]
+              ],
+              "routes": [
+                [
+                  "participate",
+                  [
+                    "connection",
+                    "duty",
+                    "recognition"
+                  ]
+                ],
+                [
+                  "meetStandard",
+                  [
+                    "duty",
+                    "recognition"
+                  ]
+                ],
+                [
+                  "contact",
+                  [
+                    "connection",
+                    "care"
+                  ]
+                ]
+              ],
+              "source": "Sa0e9gu",
+              "state": "open"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [],
+              "evidenceRef": "Sa0e9gu/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "participate"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "meetStandard",
+                    "contact"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sa0e9gu",
+              "stated": [
+                "duty"
+              ]
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": []
+        },
+        "input": {
+          "clues": [],
+          "plans": [
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": false,
+              "key": "A",
+              "outing": true,
+              "pause": null,
+              "promise": false,
+              "social": true
+            },
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "B",
+              "outing": true,
+              "pause": null,
+              "promise": true,
+              "social": true
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Accept the renewed party invitation",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "0",
+            "id": "A",
+            "key": "Sa0e9gu",
+            "outing": "1",
+            "pause": "?",
+            "promise": "0",
+            "round": "2",
+            "routes": "participate",
+            "social": "1"
+          },
+          {
+            "action": "Meet the original friend and the extra guest",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "B",
+            "key": "Sa0e9gu",
+            "outing": "1",
+            "pause": "?",
+            "promise": "1",
+            "round": "2",
+            "routes": "meetStandard,contact",
+            "social": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "Sa5f5qa": {
+    "case": {
+      "key": "Sa5f5qa",
+      "limit": "The first invitation had no firm duration. The later response cannot establish the student\u2019s exact time limit.",
+      "next": "The partner then proposed a visit of no more than ten minutes. The earlier resolution still applied.",
+      "question": "Would a much shorter visit change the answer?",
+      "scope": "Both choices concerned the same partner and study period. The earlier commitment was the student\u2019s own resolution. A shorter visit still counts as a meeting.",
+      "situation": "With an exam approaching, a student had told a partner they would suspend their usual long daily meetings. The partner understood but was upset. The partner learned the student was nearby and asked to meet."
+    },
+    "clue": {
+      "basis": "context",
+      "cue": "priorAim",
+      "detail": "The student had already announced a resolution to suspend visits. A later explanation is withheld.",
+      "fact": "arrangement",
+      "key": "Sa5f5qa",
+      "observed": "B",
+      "stated": "-"
+    },
+    "kind": "newChoice",
+    "request": {
+      "answers": [
+        "B",
+        "A"
+      ],
+      "comparable": true,
+      "menus": [
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        },
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        }
+      ]
+    },
+    "result": {
+      "comparable": true,
+      "creditedRemaining": [
+        "avoidPerson",
+        "obligation",
+        "skipEvent"
+      ],
+      "includingTies": {
+        "finalRules": [
+          "solitude",
+          "avoidPerson",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty",
+          "skipEvent",
+          "stayIn"
+        ],
+        "initial": [
+          "solitude",
+          "avoidPerson",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty",
+          "skipEvent",
+          "stayIn"
+        ],
+        "steps": [
+          {
+            "before": [
+              "solitude",
+              "avoidPerson",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty",
+              "skipEvent",
+              "stayIn"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ],
+            "remaining": [
+              "solitude",
+              "avoidPerson",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty",
+              "skipEvent",
+              "stayIn"
+            ],
+            "removed": [],
+            "separates": false
+          }
+        ]
+      },
+      "strict": {
+        "finalRules": [
+          "avoidPerson",
+          "obligation",
+          "skipEvent"
+        ],
+        "initial": [
+          "avoidPerson",
+          "obligation",
+          "skipEvent"
+        ],
+        "steps": [
+          {
+            "before": [
+              "avoidPerson",
+              "obligation",
+              "skipEvent"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "skipEvent"
+              }
+            ],
+            "remaining": [
+              "avoidPerson",
+              "obligation",
+              "skipEvent"
+            ],
+            "removed": [],
+            "separates": false
+          }
+        ]
+      }
+    },
+    "rounds": [
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [
+                [
+                  "progress"
+                ]
+              ],
+              "goals": [
+                [
+                  "progress",
+                  [
+                    "A",
+                    "B"
+                  ]
+                ]
+              ],
+              "kept": [
+                "A",
+                "B"
+              ],
+              "motives": [],
+              "paths": [],
+              "routes": [
+                [
+                  "contact",
+                  [
+                    "connection",
+                    "care"
+                  ]
+                ],
+                [
+                  "meetStandard",
+                  [
+                    "duty",
+                    "recognition"
+                  ]
+                ]
+              ],
+              "source": "Sa5f5qa",
+              "state": "open"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [
+                "priorAim"
+              ],
+              "evidenceRef": "Sa5f5qa/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "contact"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "meetStandard"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sa5f5qa",
+              "stated": []
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": [
+            "obligation"
+          ]
+        },
+        "input": {
+          "clues": [
+            {
+              "basis": "context",
+              "fact": "arrangement"
+            }
+          ],
+          "plans": [
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "A",
+              "outing": null,
+              "pause": null,
+              "promise": false,
+              "social": true
+            },
+            {
+              "across": null,
+              "alone": null,
+              "available": true,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "B",
+              "outing": null,
+              "pause": null,
+              "promise": true,
+              "social": false
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Meet the partner nearby",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "A",
+            "key": "Sa5f5qa",
+            "outing": "?",
+            "pause": "?",
+            "promise": "0",
+            "round": "1",
+            "routes": "contact",
+            "social": "1"
+          },
+          {
+            "action": "Keep the resolution to suspend visits",
+            "alone": "?",
+            "available": "1",
+            "channel": "?",
+            "focal": "0",
+            "id": "B",
+            "key": "Sa5f5qa",
+            "outing": "?",
+            "pause": "?",
+            "promise": "1",
+            "round": "1",
+            "routes": "meetStandard",
+            "social": "0"
+          }
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [
+                [
+                  "progress"
+                ]
+              ],
+              "goals": [
+                [
+                  "progress",
+                  [
+                    "A",
+                    "B"
+                  ]
+                ]
+              ],
+              "kept": [
+                "A",
+                "B"
+              ],
+              "motives": [],
+              "paths": [],
+              "routes": [
+                [
+                  "meetStandard",
+                  [
+                    "duty",
+                    "recognition"
+                  ]
+                ],
+                [
+                  "contact",
+                  [
+                    "connection",
+                    "care"
+                  ]
+                ]
+              ],
+              "source": "Sa5f5qa",
+              "state": "open"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [
+                "priorAim"
+              ],
+              "evidenceRef": "Sa5f5qa/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "meetStandard"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "contact"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sa5f5qa",
+              "stated": []
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": []
+        },
+        "input": {
+          "clues": [],
+          "plans": [
+            {
+              "across": null,
+              "alone": null,
+              "available": true,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "A",
+              "outing": null,
+              "pause": null,
+              "promise": true,
+              "social": false
+            },
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "B",
+              "outing": null,
+              "pause": null,
+              "promise": false,
+              "social": true
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Keep the resolution even for a short visit",
+            "alone": "?",
+            "available": "1",
+            "channel": "?",
+            "focal": "0",
+            "id": "A",
+            "key": "Sa5f5qa",
+            "outing": "?",
+            "pause": "?",
+            "promise": "1",
+            "round": "2",
+            "routes": "meetStandard",
+            "social": "0"
+          },
+          {
+            "action": "Agree to a ten-minute visit",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "B",
+            "key": "Sa5f5qa",
+            "outing": "?",
+            "pause": "?",
+            "promise": "0",
+            "round": "2",
+            "routes": "contact",
+            "social": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "Sa6pu2x": {
+    "case": {
+      "key": "Sa6pu2x",
+      "limit": "This is a revision of the same invitation. It is a sensitivity check, with no independent second offer.",
+      "next": "The invitation remained open and the writer reconsidered during the same evening. The writer also mentioned wanting to make an effort for the spouse.",
+      "question": "Did a first refusal settle whether to see the group?",
+      "scope": "The focal people are the couple at the restaurant. Both responses concern joining them that evening.",
+      "situation": "After a falling out with a couple, the writer\u2019s spouse met them at a restaurant. They asked the spouse to invite the writer, who had said they were not ready to see them."
+    },
+    "clue": {
+      "basis": "reported",
+      "cue": "-",
+      "detail": "The writer said they were not ready to see this couple.",
+      "fact": "unwantedEncounter",
+      "key": "Sa6pu2x",
+      "observed": "A",
+      "stated": "-"
+    },
+    "kind": "revision",
+    "request": {
+      "answers": [
+        "A",
+        "A"
+      ],
+      "comparable": false,
+      "menus": [
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        },
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        }
+      ]
+    },
+    "result": {
+      "comparable": false,
+      "creditedRemaining": [
+        "avoidPerson",
+        "skipEvent",
+        "stayIn"
+      ],
+      "includingTies": {
+        "finalRules": [
+          "solitude",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty"
+        ],
+        "initial": [
+          "solitude",
+          "avoidPerson",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty",
+          "skipEvent",
+          "stayIn"
+        ],
+        "steps": [
+          {
+            "before": [
+              "solitude",
+              "avoidPerson",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty",
+              "skipEvent",
+              "stayIn"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ],
+            "remaining": [
+              "solitude",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty"
+            ],
+            "removed": [
+              "avoidPerson",
+              "skipEvent",
+              "stayIn"
+            ],
+            "separates": false
+          }
+        ]
+      },
+      "strict": {
+        "finalRules": [],
+        "initial": [
+          "avoidPerson",
+          "skipEvent",
+          "stayIn"
+        ],
+        "steps": [
+          {
+            "before": [
+              "avoidPerson",
+              "skipEvent",
+              "stayIn"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ],
+            "remaining": [],
+            "removed": [
+              "avoidPerson",
+              "skipEvent",
+              "stayIn"
+            ],
+            "separates": false
+          }
+        ]
+      }
+    },
+    "rounds": [
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [],
+              "goals": [],
+              "kept": [
+                "A",
+                "B"
+              ],
+              "motives": [],
+              "paths": [],
+              "routes": [
+                [
+                  "withdrawal",
+                  [
+                    "relief",
+                    "security"
+                  ]
+                ],
+                [
+                  "participate",
+                  [
+                    "connection",
+                    "duty",
+                    "recognition"
+                  ]
+                ]
+              ],
+              "source": "Sa6pu2x",
+              "state": "open"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [],
+              "evidenceRef": "Sa6pu2x/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "withdrawal"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "participate"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sa6pu2x",
+              "stated": []
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": [
+            "avoidPerson"
+          ]
+        },
+        "input": {
+          "clues": [
+            {
+              "basis": "reported",
+              "fact": "unwantedEncounter"
+            }
+          ],
+          "plans": [
+            {
+              "across": null,
+              "alone": null,
+              "available": true,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "A",
+              "outing": false,
+              "pause": null,
+              "promise": null,
+              "social": false
+            },
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "B",
+              "outing": true,
+              "pause": null,
+              "promise": null,
+              "social": true
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Decline the invitation",
+            "alone": "?",
+            "available": "1",
+            "channel": "?",
+            "focal": "0",
+            "id": "A",
+            "key": "Sa6pu2x",
+            "outing": "0",
+            "pause": "?",
+            "promise": "?",
+            "round": "1",
+            "routes": "withdrawal",
+            "social": "0"
+          },
+          {
+            "action": "Join the couple at the restaurant",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "B",
+            "key": "Sa6pu2x",
+            "outing": "1",
+            "pause": "?",
+            "promise": "?",
+            "round": "1",
+            "routes": "participate",
+            "social": "1"
+          }
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [],
+              "goals": [],
+              "kept": [
+                "A",
+                "B"
+              ],
+              "motives": [],
+              "paths": [],
+              "routes": [
+                [
+                  "participate",
+                  [
+                    "connection",
+                    "duty",
+                    "recognition"
+                  ]
+                ],
+                [
+                  "withdrawal",
+                  [
+                    "relief",
+                    "security"
+                  ]
+                ]
+              ],
+              "source": "Sa6pu2x",
+              "state": "open"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [],
+              "evidenceRef": "Sa6pu2x/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "participate"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "withdrawal"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sa6pu2x",
+              "stated": []
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": []
+        },
+        "input": {
+          "clues": [],
+          "plans": [
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "A",
+              "outing": true,
+              "pause": null,
+              "promise": null,
+              "social": true
+            },
+            {
+              "across": null,
+              "alone": null,
+              "available": true,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "B",
+              "outing": false,
+              "pause": null,
+              "promise": null,
+              "social": false
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Join the group after reconsidering",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "A",
+            "key": "Sa6pu2x",
+            "outing": "1",
+            "pause": "?",
+            "promise": "?",
+            "round": "2",
+            "routes": "participate",
+            "social": "1"
+          },
+          {
+            "action": "Maintain the refusal",
+            "alone": "?",
+            "available": "1",
+            "channel": "?",
+            "focal": "0",
+            "id": "B",
+            "key": "Sa6pu2x",
+            "outing": "0",
+            "pause": "?",
+            "promise": "?",
+            "round": "2",
+            "routes": "withdrawal",
+            "social": "0"
+          }
+        ]
+      }
+    ]
+  },
+  "Sad7s15": {
+    "case": {
+      "key": "Sad7s15",
+      "limit": "A party the following day was only hypothetical. The account reports a renewed request with new information.",
+      "next": "The father asked the writer to reconsider, explaining that the host had made a special effort for them. The event was still scheduled for that day.",
+      "question": "Would knowing who organized a party change the answer?",
+      "scope": "Both decisions concern the same family group and the same day. A private plan to rest was not a commitment to another person.",
+      "situation": "After a stressful trip, the writer had planned a day or two of rest. On arrival the family offered an invitation to a large party the same day."
+    },
+    "clue": {
+      "basis": "reported",
+      "cue": "-",
+      "detail": "The writer reported needing rest after travel.",
+      "fact": "needBreak",
+      "key": "Sad7s15",
+      "observed": "A",
+      "stated": "relief"
+    },
+    "kind": "newChoice",
+    "request": {
+      "answers": [
+        "A",
+        "B"
+      ],
+      "comparable": true,
+      "menus": [
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        },
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        }
+      ]
+    },
+    "result": {
+      "comparable": true,
+      "creditedRemaining": [
+        "avoidPerson",
+        "recovery",
+        "skipEvent",
+        "stayIn"
+      ],
+      "includingTies": {
+        "finalRules": [
+          "solitude",
+          "avoidPerson",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty",
+          "skipEvent",
+          "stayIn"
+        ],
+        "initial": [
+          "solitude",
+          "avoidPerson",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty",
+          "skipEvent",
+          "stayIn"
+        ],
+        "steps": [
+          {
+            "before": [
+              "solitude",
+              "avoidPerson",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty",
+              "skipEvent",
+              "stayIn"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ],
+            "remaining": [
+              "solitude",
+              "avoidPerson",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty",
+              "skipEvent",
+              "stayIn"
+            ],
+            "removed": [],
+            "separates": false
+          }
+        ]
+      },
+      "strict": {
+        "finalRules": [
+          "avoidPerson",
+          "recovery",
+          "skipEvent",
+          "stayIn"
+        ],
+        "initial": [
+          "avoidPerson",
+          "recovery",
+          "skipEvent",
+          "stayIn"
+        ],
+        "steps": [
+          {
+            "before": [
+              "avoidPerson",
+              "recovery",
+              "skipEvent",
+              "stayIn"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ],
+            "remaining": [
+              "avoidPerson",
+              "recovery",
+              "skipEvent",
+              "stayIn"
+            ],
+            "removed": [],
+            "separates": false
+          }
+        ]
+      }
+    },
+    "rounds": [
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [],
+              "goals": [
+                [
+                  "relief",
+                  [
+                    "A"
+                  ]
+                ]
+              ],
+              "kept": [
+                "A"
+              ],
+              "motives": [],
+              "paths": [
+                [
+                  "A",
+                  {
+                    "goal": "relief",
+                    "motive": "regulateMood",
+                    "route": "rest"
+                  }
+                ],
+                [
+                  "A",
+                  {
+                    "goal": "relief",
+                    "motive": "avoidHarm",
+                    "route": "rest"
+                  }
+                ]
+              ],
+              "routes": [
+                [
+                  "rest",
+                  [
+                    "health",
+                    "relief"
+                  ]
+                ],
+                [
+                  "participate",
+                  [
+                    "connection",
+                    "duty",
+                    "recognition"
+                  ]
+                ]
+              ],
+              "source": "Sad7s15",
+              "state": "single"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [],
+              "evidenceRef": "Sad7s15/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "rest"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "participate"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sad7s15",
+              "stated": [
+                "relief"
+              ]
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": [
+            "recovery"
+          ]
+        },
+        "input": {
+          "clues": [
+            {
+              "basis": "reported",
+              "fact": "needBreak"
+            }
+          ],
+          "plans": [
+            {
+              "across": null,
+              "alone": null,
+              "available": true,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "A",
+              "outing": false,
+              "pause": true,
+              "promise": null,
+              "social": false
+            },
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "B",
+              "outing": true,
+              "pause": false,
+              "promise": null,
+              "social": true
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Stay home to rest",
+            "alone": "?",
+            "available": "1",
+            "channel": "?",
+            "focal": "0",
+            "id": "A",
+            "key": "Sad7s15",
+            "outing": "0",
+            "pause": "1",
+            "promise": "?",
+            "round": "1",
+            "routes": "rest",
+            "social": "0"
+          },
+          {
+            "action": "Go with the family to the party",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "B",
+            "key": "Sad7s15",
+            "outing": "1",
+            "pause": "0",
+            "promise": "?",
+            "round": "1",
+            "routes": "participate",
+            "social": "1"
+          }
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [],
+              "goals": [
+                [
+                  "relief",
+                  [
+                    "B"
+                  ]
+                ]
+              ],
+              "kept": [
+                "B"
+              ],
+              "motives": [],
+              "paths": [
+                [
+                  "B",
+                  {
+                    "goal": "relief",
+                    "motive": "regulateMood",
+                    "route": "rest"
+                  }
+                ],
+                [
+                  "B",
+                  {
+                    "goal": "relief",
+                    "motive": "avoidHarm",
+                    "route": "rest"
+                  }
+                ]
+              ],
+              "routes": [
+                [
+                  "participate",
+                  [
+                    "connection",
+                    "duty",
+                    "recognition"
+                  ]
+                ],
+                [
+                  "rest",
+                  [
+                    "health",
+                    "relief"
+                  ]
+                ]
+              ],
+              "source": "Sad7s15",
+              "state": "single"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [],
+              "evidenceRef": "Sad7s15/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "participate"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "rest"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sad7s15",
+              "stated": [
+                "relief"
+              ]
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": []
+        },
+        "input": {
+          "clues": [],
+          "plans": [
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "A",
+              "outing": true,
+              "pause": false,
+              "promise": null,
+              "social": true
+            },
+            {
+              "across": null,
+              "alone": null,
+              "available": true,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "B",
+              "outing": false,
+              "pause": true,
+              "promise": null,
+              "social": false
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Accept the renewed invitation",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "A",
+            "key": "Sad7s15",
+            "outing": "1",
+            "pause": "0",
+            "promise": "?",
+            "round": "2",
+            "routes": "participate",
+            "social": "1"
+          },
+          {
+            "action": "Stay home for the planned rest",
+            "alone": "?",
+            "available": "1",
+            "channel": "?",
+            "focal": "0",
+            "id": "B",
+            "key": "Sad7s15",
+            "outing": "0",
+            "pause": "1",
+            "promise": "?",
+            "round": "2",
+            "routes": "rest",
+            "social": "0"
+          }
+        ]
+      }
+    ]
+  },
+  "Sad9bpa": {
+    "case": {
+      "key": "Sad9bpa",
+      "limit": "Asking both people to leave is an assumed alternative. The uninvited entry was someone else\u2019s action. The writer\u2019s ability to turn the visitors away is unverified.",
+      "next": "The two friends arrived unexpectedly. One entered without permission. The writer then faced the possibility of hosting them for a while.",
+      "question": "Does declining an outing also rule out a visit at home?",
+      "scope": "The focal people are the two visitors. Keep socializing separate from leaving home. The writer had roommates.",
+      "situation": "A tired writer was home when a friend proposed getting together with him and a second friend. Other people lived in the house."
+    },
+    "clue": {
+      "basis": "context",
+      "cue": "-",
+      "detail": "The writer described being tired before the proposed outing.",
+      "fact": "fatigue",
+      "key": "Sad9bpa",
+      "observed": "B",
+      "stated": "-"
+    },
+    "kind": "accessUnknown",
+    "request": {
+      "answers": [
+        "B",
+        "A"
+      ],
+      "comparable": false,
+      "menus": [
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        },
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        }
+      ]
+    },
+    "result": {
+      "comparable": false,
+      "creditedRemaining": [
+        "avoidPerson",
+        "recovery",
+        "skipEvent",
+        "stayIn"
+      ],
+      "includingTies": {
+        "finalRules": [
+          "solitude",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty",
+          "stayIn"
+        ],
+        "initial": [
+          "solitude",
+          "avoidPerson",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty",
+          "skipEvent",
+          "stayIn"
+        ],
+        "steps": [
+          {
+            "before": [
+              "solitude",
+              "avoidPerson",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty",
+              "skipEvent",
+              "stayIn"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ],
+            "remaining": [
+              "solitude",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty",
+              "stayIn"
+            ],
+            "removed": [
+              "avoidPerson",
+              "skipEvent"
+            ],
+            "separates": false
+          }
+        ]
+      },
+      "strict": {
+        "finalRules": [
+          "recovery",
+          "stayIn"
+        ],
+        "initial": [
+          "avoidPerson",
+          "recovery",
+          "skipEvent",
+          "stayIn"
+        ],
+        "steps": [
+          {
+            "before": [
+              "avoidPerson",
+              "recovery",
+              "skipEvent",
+              "stayIn"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ],
+            "remaining": [
+              "recovery",
+              "stayIn"
+            ],
+            "removed": [
+              "avoidPerson",
+              "skipEvent"
+            ],
+            "separates": false
+          }
+        ]
+      }
+    },
+    "rounds": [
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [],
+              "goals": [],
+              "kept": [
+                "A",
+                "B"
+              ],
+              "motives": [],
+              "paths": [],
+              "routes": [
+                [
+                  "participate",
+                  [
+                    "connection",
+                    "duty",
+                    "recognition"
+                  ]
+                ],
+                [
+                  "rest",
+                  [
+                    "health",
+                    "relief"
+                  ]
+                ]
+              ],
+              "source": "Sad9bpa",
+              "state": "open"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [],
+              "evidenceRef": "Sad9bpa/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "participate"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "rest"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sad9bpa",
+              "stated": []
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": [
+            "recovery"
+          ]
+        },
+        "input": {
+          "clues": [
+            {
+              "basis": "context",
+              "fact": "fatigue"
+            }
+          ],
+          "plans": [
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "A",
+              "outing": true,
+              "pause": false,
+              "promise": null,
+              "social": true
+            },
+            {
+              "across": null,
+              "alone": null,
+              "available": true,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "B",
+              "outing": false,
+              "pause": true,
+              "promise": null,
+              "social": false
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Go out to meet the two friends",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "A",
+            "key": "Sad9bpa",
+            "outing": "1",
+            "pause": "0",
+            "promise": "?",
+            "round": "1",
+            "routes": "participate",
+            "social": "1"
+          },
+          {
+            "action": "Stay in and take a break",
+            "alone": "?",
+            "available": "1",
+            "channel": "?",
+            "focal": "0",
+            "id": "B",
+            "key": "Sad9bpa",
+            "outing": "0",
+            "pause": "1",
+            "promise": "?",
+            "round": "1",
+            "routes": "rest",
+            "social": "0"
+          }
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [],
+              "goals": [],
+              "kept": [
+                "A",
+                "B"
+              ],
+              "motives": [],
+              "paths": [],
+              "routes": [
+                [
+                  "contact",
+                  [
+                    "connection",
+                    "care"
+                  ]
+                ],
+                [
+                  "rest",
+                  [
+                    "health",
+                    "relief"
+                  ]
+                ]
+              ],
+              "source": "Sad9bpa",
+              "state": "open"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [],
+              "evidenceRef": "Sad9bpa/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "contact"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "rest"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sad9bpa",
+              "stated": []
+            }
+          }
+        ],
+        "forward": {
+          "available": false,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": []
+        },
+        "input": {
+          "clues": [],
+          "plans": [
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "A",
+              "outing": false,
+              "pause": null,
+              "promise": null,
+              "social": true
+            },
+            {
+              "across": null,
+              "alone": null,
+              "available": null,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "B",
+              "outing": false,
+              "pause": true,
+              "promise": null,
+              "social": false
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Invite the visitors to stay",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "A",
+            "key": "Sad9bpa",
+            "outing": "0",
+            "pause": "?",
+            "promise": "?",
+            "round": "2",
+            "routes": "contact",
+            "social": "1"
+          },
+          {
+            "action": "Ask the visitors to leave",
+            "alone": "?",
+            "available": "?",
+            "channel": "?",
+            "focal": "0",
+            "id": "B",
+            "key": "Sad9bpa",
+            "outing": "0",
+            "pause": "1",
+            "promise": "?",
+            "round": "2",
+            "routes": "rest",
+            "social": "0"
+          }
+        ]
+      }
+    ]
+  },
+  "Sak03jb": {
+    "case": {
+      "key": "Sak03jb",
+      "limit": "The writer initiated the later contact. We compare it to staying in. Whether the group offer was still open is unknown. This case is excluded from the narrower check requiring a renewed offer.",
+      "next": "About an hour later the writer reconsidered whether to contact the separate friend.",
+      "question": "Why decline both invitations and then go out?",
+      "scope": "The focal people are the original group. Compare participation in a social outing that evening. Who else was at home is unknown.",
+      "situation": "An original group of friends and a separate friend both offered to go out that evening. The separate friend had stopped socializing with the group. Some outings with the group had left the writer feeling low."
+    },
+    "clue": {
+      "basis": "context",
+      "cue": "distress",
+      "detail": "The writer described feeling worse after some outings with this group. No general wish for solitude was stated.",
+      "fact": "conflict",
+      "key": "Sak03jb",
+      "observed": "C",
+      "stated": "-"
+    },
+    "kind": "initiative",
+    "request": {
+      "answers": [
+        "C",
+        "B"
+      ],
+      "comparable": true,
+      "menus": [
+        {
+          "keys": [
+            "A",
+            "B",
+            "C"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B",
+                "C"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "B",
+                "C"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A",
+                "B",
+                "C"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A",
+                "B",
+                "C"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B",
+                "C"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B",
+                "C"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B",
+                "C"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "C"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "C"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        },
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        }
+      ]
+    },
+    "result": {
+      "comparable": true,
+      "creditedRemaining": [],
+      "includingTies": {
+        "finalRules": [
+          "solitude",
+          "avoidPerson",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty"
+        ],
+        "initial": [
+          "solitude",
+          "avoidPerson",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty",
+          "skipEvent",
+          "stayIn"
+        ],
+        "steps": [
+          {
+            "before": [
+              "solitude",
+              "avoidPerson",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty",
+              "skipEvent",
+              "stayIn"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "stayIn"
+              }
+            ],
+            "remaining": [
+              "solitude",
+              "avoidPerson",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty"
+            ],
+            "removed": [
+              "skipEvent",
+              "stayIn"
+            ],
+            "separates": false
+          }
+        ]
+      },
+      "strict": {
+        "finalRules": [],
+        "initial": [
+          "skipEvent",
+          "stayIn"
+        ],
+        "steps": [
+          {
+            "before": [
+              "skipEvent",
+              "stayIn"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "stayIn"
+              }
+            ],
+            "remaining": [],
+            "removed": [
+              "skipEvent",
+              "stayIn"
+            ],
+            "separates": false
+          }
+        ]
+      }
+    },
+    "rounds": [
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [
+                [
+                  "relief"
+                ]
+              ],
+              "goals": [
+                [
+                  "relief",
+                  [
+                    "A",
+                    "B"
+                  ]
+                ]
+              ],
+              "kept": [
+                "A",
+                "B"
+              ],
+              "motives": [],
+              "paths": [],
+              "routes": [
+                [
+                  "participate",
+                  [
+                    "connection",
+                    "duty",
+                    "recognition"
+                  ]
+                ]
+              ],
+              "source": "Sak03jb",
+              "state": "open"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [
+                "distress"
+              ],
+              "evidenceRef": "Sak03jb/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "participate"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "participate"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sak03jb",
+              "stated": []
+            }
+          },
+          {
+            "forward": {
+              "cues": [
+                [
+                  "relief"
+                ]
+              ],
+              "goals": [
+                [
+                  "relief",
+                  [
+                    "C"
+                  ]
+                ]
+              ],
+              "kept": [
+                "C"
+              ],
+              "motives": [],
+              "paths": [
+                [
+                  "C",
+                  {
+                    "goal": "relief",
+                    "motive": "regulateMood",
+                    "route": "withdrawal"
+                  }
+                ],
+                [
+                  "C",
+                  {
+                    "goal": "relief",
+                    "motive": "avoidHarm",
+                    "route": "withdrawal"
+                  }
+                ]
+              ],
+              "routes": [
+                [
+                  "participate",
+                  [
+                    "connection",
+                    "duty",
+                    "recognition"
+                  ]
+                ],
+                [
+                  "withdrawal",
+                  [
+                    "relief",
+                    "security"
+                  ]
+                ]
+              ],
+              "source": "Sak03jb",
+              "state": "single"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [
+                "distress"
+              ],
+              "evidenceRef": "Sak03jb/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "participate"
+                  ]
+                },
+                {
+                  "key": "C",
+                  "pressure": null,
+                  "routes": [
+                    "withdrawal"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sak03jb",
+              "stated": []
+            }
+          },
+          {
+            "forward": {
+              "cues": [
+                [
+                  "relief"
+                ]
+              ],
+              "goals": [
+                [
+                  "relief",
+                  [
+                    "C"
+                  ]
+                ]
+              ],
+              "kept": [
+                "C"
+              ],
+              "motives": [],
+              "paths": [
+                [
+                  "C",
+                  {
+                    "goal": "relief",
+                    "motive": "regulateMood",
+                    "route": "withdrawal"
+                  }
+                ],
+                [
+                  "C",
+                  {
+                    "goal": "relief",
+                    "motive": "avoidHarm",
+                    "route": "withdrawal"
+                  }
+                ]
+              ],
+              "routes": [
+                [
+                  "participate",
+                  [
+                    "connection",
+                    "duty",
+                    "recognition"
+                  ]
+                ],
+                [
+                  "withdrawal",
+                  [
+                    "relief",
+                    "security"
+                  ]
+                ]
+              ],
+              "source": "Sak03jb",
+              "state": "single"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [
+                "distress"
+              ],
+              "evidenceRef": "Sak03jb/account",
+              "options": [
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "participate"
+                  ]
+                },
+                {
+                  "key": "C",
+                  "pressure": null,
+                  "routes": [
+                    "withdrawal"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sak03jb",
+              "stated": []
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B",
+              "C"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B",
+                  "C"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "C"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "C"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": [
+            "avoidPerson"
+          ]
+        },
+        "input": {
+          "clues": [
+            {
+              "basis": "context",
+              "fact": "conflict"
+            }
+          ],
+          "plans": [
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "A",
+              "outing": true,
+              "pause": null,
+              "promise": null,
+              "social": true
+            },
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": false,
+              "key": "B",
+              "outing": true,
+              "pause": null,
+              "promise": null,
+              "social": true
+            },
+            {
+              "across": null,
+              "alone": null,
+              "available": true,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "C",
+              "outing": false,
+              "pause": null,
+              "promise": null,
+              "social": false
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Accept the group invitation",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "A",
+            "key": "Sak03jb",
+            "outing": "1",
+            "pause": "?",
+            "promise": "?",
+            "round": "1",
+            "routes": "participate",
+            "social": "1"
+          },
+          {
+            "action": "Accept the separate friend\u2019s invitation",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "0",
+            "id": "B",
+            "key": "Sak03jb",
+            "outing": "1",
+            "pause": "?",
+            "promise": "?",
+            "round": "1",
+            "routes": "participate",
+            "social": "1"
+          },
+          {
+            "action": "Decline both invitations",
+            "alone": "?",
+            "available": "1",
+            "channel": "?",
+            "focal": "0",
+            "id": "C",
+            "key": "Sak03jb",
+            "outing": "0",
+            "pause": "?",
+            "promise": "?",
+            "round": "1",
+            "routes": "withdrawal",
+            "social": "0"
+          }
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [
+                [
+                  "relief"
+                ]
+              ],
+              "goals": [
+                [
+                  "relief",
+                  [
+                    "A"
+                  ]
+                ]
+              ],
+              "kept": [
+                "A"
+              ],
+              "motives": [],
+              "paths": [
+                [
+                  "A",
+                  {
+                    "goal": "relief",
+                    "motive": "regulateMood",
+                    "route": "withdrawal"
+                  }
+                ],
+                [
+                  "A",
+                  {
+                    "goal": "relief",
+                    "motive": "avoidHarm",
+                    "route": "withdrawal"
+                  }
+                ]
+              ],
+              "routes": [
+                [
+                  "withdrawal",
+                  [
+                    "relief",
+                    "security"
+                  ]
+                ],
+                [
+                  "participate",
+                  [
+                    "connection",
+                    "duty",
+                    "recognition"
+                  ]
+                ]
+              ],
+              "source": "Sak03jb",
+              "state": "single"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [
+                "distress"
+              ],
+              "evidenceRef": "Sak03jb/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "withdrawal"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "participate"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sak03jb",
+              "stated": []
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": []
+        },
+        "input": {
+          "clues": [],
+          "plans": [
+            {
+              "across": null,
+              "alone": null,
+              "available": true,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "A",
+              "outing": false,
+              "pause": null,
+              "promise": null,
+              "social": false
+            },
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": false,
+              "key": "B",
+              "outing": true,
+              "pause": null,
+              "promise": null,
+              "social": true
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Keep the evening free of outings",
+            "alone": "?",
+            "available": "1",
+            "channel": "?",
+            "focal": "0",
+            "id": "A",
+            "key": "Sak03jb",
+            "outing": "0",
+            "pause": "?",
+            "promise": "?",
+            "round": "2",
+            "routes": "withdrawal",
+            "social": "0"
+          },
+          {
+            "action": "Contact the separate friend and go out together",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "0",
+            "id": "B",
+            "key": "Sak03jb",
+            "outing": "1",
+            "pause": "?",
+            "promise": "?",
+            "round": "2",
+            "routes": "participate",
+            "social": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "Sb9f2kg": {
+    "case": {
+      "key": "Sb9f2kg",
+      "limit": "The extra trip could differ by day. Changing availability or convenience could explain different answers.",
+      "next": "The same classmate asked about Tuesday. The writer already needed to be on campus for a dance class that day.",
+      "question": "Did declining a classmate mean avoiding him every time?",
+      "scope": "Compare responses to the same person on adjacent days. The choice is whether to agree to meet. Physical company during a declined invitation is unknown.",
+      "situation": "A writer trying to keep some distance from a classmate received an invitation from him for Monday."
+    },
+    "clue": {
+      "basis": "reported",
+      "cue": "-",
+      "detail": "The writer said they were trying to create distance from this classmate.",
+      "fact": "unwantedEncounter",
+      "key": "Sb9f2kg",
+      "observed": "A",
+      "stated": "-"
+    },
+    "kind": "newChoice",
+    "request": {
+      "answers": [
+        "A",
+        "A"
+      ],
+      "comparable": true,
+      "menus": [
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        },
+        {
+          "keys": [
+            "A",
+            "B"
+          ],
+          "predictions": [
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "solitude"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "avoidPerson"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "recovery"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "obligation"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "contact"
+            },
+            {
+              "kept": [
+                "A"
+              ],
+              "rule": "company"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "discreetExchange"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "honesty"
+            },
+            {
+              "kept": [
+                "B"
+              ],
+              "rule": "skipEvent"
+            },
+            {
+              "kept": [
+                "A",
+                "B"
+              ],
+              "rule": "stayIn"
+            }
+          ]
+        }
+      ]
+    },
+    "result": {
+      "comparable": true,
+      "creditedRemaining": [],
+      "includingTies": {
+        "finalRules": [
+          "solitude",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty",
+          "stayIn"
+        ],
+        "initial": [
+          "solitude",
+          "avoidPerson",
+          "recovery",
+          "obligation",
+          "contact",
+          "discreetExchange",
+          "honesty",
+          "skipEvent",
+          "stayIn"
+        ],
+        "steps": [
+          {
+            "before": [
+              "solitude",
+              "avoidPerson",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty",
+              "skipEvent",
+              "stayIn"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ],
+            "remaining": [
+              "solitude",
+              "recovery",
+              "obligation",
+              "contact",
+              "discreetExchange",
+              "honesty",
+              "stayIn"
+            ],
+            "removed": [
+              "avoidPerson",
+              "skipEvent"
+            ],
+            "separates": false
+          }
+        ]
+      },
+      "strict": {
+        "finalRules": [],
+        "initial": [
+          "avoidPerson",
+          "skipEvent"
+        ],
+        "steps": [
+          {
+            "before": [
+              "avoidPerson",
+              "skipEvent"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              }
+            ],
+            "remaining": [],
+            "removed": [
+              "avoidPerson",
+              "skipEvent"
+            ],
+            "separates": false
+          }
+        ]
+      }
+    },
+    "rounds": [
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [],
+              "goals": [],
+              "kept": [
+                "A",
+                "B"
+              ],
+              "motives": [],
+              "paths": [],
+              "routes": [
+                [
+                  "withdrawal",
+                  [
+                    "relief",
+                    "security"
+                  ]
+                ],
+                [
+                  "contact",
+                  [
+                    "connection",
+                    "care"
+                  ]
+                ]
+              ],
+              "source": "Sb9f2kg",
+              "state": "open"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [],
+              "evidenceRef": "Sb9f2kg/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "withdrawal"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "contact"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sb9f2kg",
+              "stated": []
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": [
+            "avoidPerson"
+          ]
+        },
+        "input": {
+          "clues": [
+            {
+              "basis": "reported",
+              "fact": "unwantedEncounter"
+            }
+          ],
+          "plans": [
+            {
+              "across": null,
+              "alone": null,
+              "available": true,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "A",
+              "outing": null,
+              "pause": null,
+              "promise": null,
+              "social": false
+            },
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "B",
+              "outing": null,
+              "pause": null,
+              "promise": null,
+              "social": true
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Decline the Monday invitation",
+            "alone": "?",
+            "available": "1",
+            "channel": "?",
+            "focal": "0",
+            "id": "A",
+            "key": "Sb9f2kg",
+            "outing": "?",
+            "pause": "?",
+            "promise": "?",
+            "round": "1",
+            "routes": "withdrawal",
+            "social": "0"
+          },
+          {
+            "action": "Agree to meet the classmate on Monday",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "B",
+            "key": "Sb9f2kg",
+            "outing": "?",
+            "pause": "?",
+            "promise": "?",
+            "round": "1",
+            "routes": "contact",
+            "social": "1"
+          }
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "forward": {
+              "cues": [],
+              "goals": [],
+              "kept": [
+                "A",
+                "B"
+              ],
+              "motives": [],
+              "paths": [],
+              "routes": [
+                [
+                  "contact",
+                  [
+                    "connection",
+                    "care"
+                  ]
+                ],
+                [
+                  "withdrawal",
+                  [
+                    "relief",
+                    "security"
+                  ]
+                ]
+              ],
+              "source": "Sb9f2kg",
+              "state": "open"
+            },
+            "input": {
+              "basis": "assumed",
+              "cues": [],
+              "evidenceRef": "Sb9f2kg/account",
+              "options": [
+                {
+                  "key": "A",
+                  "pressure": null,
+                  "routes": [
+                    "contact"
+                  ]
+                },
+                {
+                  "key": "B",
+                  "pressure": null,
+                  "routes": [
+                    "withdrawal"
+                  ]
+                }
+              ],
+              "pressureRef": "",
+              "signal": null,
+              "signalRef": "",
+              "source": "Sb9f2kg",
+              "stated": []
+            }
+          }
+        ],
+        "forward": {
+          "available": true,
+          "menu": {
+            "keys": [
+              "A",
+              "B"
+            ],
+            "predictions": [
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "solitude"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "avoidPerson"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "recovery"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "obligation"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "contact"
+              },
+              {
+                "kept": [
+                  "A"
+                ],
+                "rule": "company"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "discreetExchange"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "honesty"
+              },
+              {
+                "kept": [
+                  "B"
+                ],
+                "rule": "skipEvent"
+              },
+              {
+                "kept": [
+                  "A",
+                  "B"
+                ],
+                "rule": "stayIn"
+              }
+            ]
+          },
+          "supported": []
+        },
+        "input": {
+          "clues": [],
+          "plans": [
+            {
+              "across": null,
+              "alone": false,
+              "available": true,
+              "candid": null,
+              "channel": "inPerson",
+              "focal": true,
+              "key": "A",
+              "outing": null,
+              "pause": null,
+              "promise": null,
+              "social": true
+            },
+            {
+              "across": null,
+              "alone": null,
+              "available": true,
+              "candid": null,
+              "channel": null,
+              "focal": false,
+              "key": "B",
+              "outing": null,
+              "pause": null,
+              "promise": null,
+              "social": false
+            }
+          ]
+        },
+        "options": [
+          {
+            "action": "Agree to spend time with him before class",
+            "alone": "0",
+            "available": "1",
+            "channel": "inPerson",
+            "focal": "1",
+            "id": "A",
+            "key": "Sb9f2kg",
+            "outing": "?",
+            "pause": "?",
+            "promise": "?",
+            "round": "2",
+            "routes": "contact",
+            "social": "1"
+          },
+          {
+            "action": "Decline the Tuesday invitation",
+            "alone": "?",
+            "available": "1",
+            "channel": "?",
+            "focal": "0",
+            "id": "B",
+            "key": "Sb9f2kg",
+            "outing": "?",
+            "pause": "?",
+            "promise": "?",
+            "round": "2",
+            "routes": "withdrawal",
+            "social": "0"
+          }
+        ]
+      }
+    ]
+  }
+}

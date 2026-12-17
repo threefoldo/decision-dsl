@@ -1,0 +1,13 @@
+{
+  "considerPlans": "Count only a prerequisite that applies before the decision",
+  "prioritizePlans": "Weigh a planned check alongside other current reasons",
+  "considerEvents": "Ignore the coded change in circumstances",
+  "considerAttributes": "Omit the additional contrast between options",
+  "allowRelationships": "Omit the extra relationship route",
+  "useStricterSource": "Relax the additional checks on who supplied the evidence",
+  "considerExchanges": "Omit replies and reactions to them",
+  "allowWeakPractice": "Allow an earlier act to count as a practice",
+  "preferMethod": "Give a method clarification no special priority",
+  "assumeAffordable": "Suppose a smaller amount is affordable",
+  "requirePersonalCheck": "Allow a reliability route without a check on this offer"
+}

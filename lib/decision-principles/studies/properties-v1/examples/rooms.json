@@ -1,0 +1,31 @@
+{
+  "profile": {
+    "facts": ["remoteGuests", "recording"],
+    "flags": ["video", "quiet"],
+    "measures": ["seats", "walk"],
+    "parameters": {"attendees": 10, "minimizeWalk": false},
+    "requirements": [
+      {"field": "seats", "test": "atLeast", "limit": "attendees"},
+      {"field": "video", "test": "present", "gate": {"all": ["remoteGuests"]}}
+    ],
+    "rules": [
+      {"name": "acoustics", "group": "record", "criteria": [{"field": "quiet", "test": "present"}], "gate": {"all": ["recording"]}},
+      {"name": "distance", "group": "access", "criteria": [{"field": "walk", "test": "lowest"}]}
+    ],
+    "steps": [
+      {"name": "nearby", "op": "collect", "inputs": ["access"], "gate": {"all": ["@minimizeWalk"]}},
+      {"name": "discussion", "op": "collect", "inputs": ["record", "access"], "ordered": true},
+      {"name": "room", "op": "first", "inputs": ["nearby", "discussion"]}
+    ],
+    "outputs": ["room"]
+  },
+  "situation": {
+    "evidence": ["recording", "remoteGuests"],
+    "options": [
+      {"key": "east", "properties": {"seats": 10, "walk": 6, "quiet": true, "video": true}},
+      {"key": "west", "properties": {"seats": 16, "walk": 3, "quiet": false, "video": true}},
+      {"key": "annex", "properties": {"seats": 28, "walk": 1, "quiet": true, "video": false}}
+    ]
+  },
+  "claims": [{"first": "acoustics", "second": "distance", "kind": "actorComparison"}]
+}

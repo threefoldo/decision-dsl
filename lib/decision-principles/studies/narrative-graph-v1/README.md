@@ -1,6 +1,6 @@
 # Universal O(1) NarrativeGraph Study (`narrative-graph-v1`)
 
-[Lean 4 engine & 18 universal rules](../../DecisionPrinciples/V1/NarrativeGraph.lean) · [8-case study & shared KB](Cases.lean)
+[Lean 4 engine & 18 universal rules](../../DecisionPrinciples/V1/NarrativeGraph.lean) · [8-case study & shared KB](Cases.lean) · [Archived notebook](../../../../nbs/1216-story-graph-cases.rnb.json) · [Archived single-case tutorial](../../../../nbs/1216-story-graph-family-visit.rnb.json)
 
 This study separates **compressed universal reasoning rules** from **declarative world knowledge** and **extracted story facts**:
 

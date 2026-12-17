@@ -1,0 +1,12 @@
+{
+  "profile": "shared",
+  "parameters": {"enforceCost": true, "costLimit": 90},
+  "situation": {
+    "evidence": ["basis.goal"],
+    "options": [
+      {"key": "basic", "properties": {"cost": 60, "quality": 65, "duration": 3, "clearance": true, "feature": false}},
+      {"key": "express", "properties": {"cost": 90, "quality": 87, "duration": 2, "clearance": true, "feature": true}},
+      {"key": "custom", "properties": {"cost": 140, "quality": 93, "duration": 1, "clearance": null, "feature": false}}
+    ]
+  }
+}

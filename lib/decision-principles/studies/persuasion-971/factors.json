@@ -1,0 +1,22 @@
+{
+  "source": "971",
+  "evidenceRef": "",
+  "cues": [],
+  "stated": [],
+  "signal": "limitedFunds",
+  "basis": "additional",
+  "signalRef": "persuasionforgood_corpus/utterances.jsonl#974,976,978",
+  "pressureRef": "",
+  "options": [
+    {
+      "key": "G",
+      "routes": ["assistance"],
+      "pressure": null
+    },
+    {
+      "key": "K",
+      "routes": ["reserve"],
+      "pressure": null
+    }
+  ]
+}

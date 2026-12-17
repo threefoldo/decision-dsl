@@ -1,0 +1,1561 @@
+{
+  "counts": {
+    "control": {
+      "n": 11
+    },
+    "explicit": {
+      "alwaysUncertain": {
+        "open": 4
+      },
+      "both": {
+        "open": 4
+      },
+      "canSpare": {
+        "open": 4
+      },
+      "changed": [
+        "2244",
+        "8676"
+      ],
+      "deliveryOnly": {
+        "contrary": 1,
+        "open": 3
+      },
+      "equalBenefit": {
+        "open": 4
+      },
+      "n": 4,
+      "needAll": {
+        "contrary": 1,
+        "open": 3
+      },
+      "observed": {
+        "G": 3,
+        "K": 1
+      },
+      "original": {
+        "contrary": 2,
+        "open": 2
+      },
+      "reserveOnly": {
+        "contrary": 1,
+        "open": 3
+      }
+    },
+    "request": {
+      "alwaysUncertain": {
+        "open": 4
+      },
+      "both": {
+        "open": 3,
+        "single": 1
+      },
+      "canSpare": {
+        "open": 3,
+        "single": 1
+      },
+      "changed": [
+        "1540"
+      ],
+      "deliveryOnly": {
+        "open": 3,
+        "single": 1
+      },
+      "equalBenefit": {
+        "open": 4
+      },
+      "n": 4,
+      "needAll": {
+        "open": 3,
+        "single": 1
+      },
+      "observed": {
+        "G": 3,
+        "K": 1
+      },
+      "original": {
+        "open": 2,
+        "single": 2
+      },
+      "reserveOnly": {
+        "open": 2,
+        "single": 2
+      }
+    }
+  },
+  "results": [
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "415",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": true,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G",
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-415"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "497",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": null,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G",
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-497"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "1939",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": true,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G",
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-1939"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "original": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "2244",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": null,
+          "minimum": null,
+          "protectReserve": true,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "K"
+        ],
+        "original": [
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-2244"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "single",
+          "flipped": "contrary"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "single",
+          "flipped": "contrary"
+        },
+        "original": {
+          "fit": "single",
+          "flipped": "contrary"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "2458",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": true,
+          "minimum": null,
+          "protectReserve": true,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "K"
+        ],
+        "original": [
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-2458"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "6219",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": true,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G",
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-6219"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "8094",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": true,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G",
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-8094"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "15413",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": null,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G",
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-15413"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "canSpare": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "deliveryOnly": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "original": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "reserveOnly": {
+          "fit": "contrary",
+          "flipped": "single"
+        }
+      },
+      "root": "18915",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": true,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": true
+        },
+        "both": [
+          "G"
+        ],
+        "canSpare": [
+          "G"
+        ],
+        "deliveryOnly": [
+          "G"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G"
+        ],
+        "original": [
+          "G"
+        ],
+        "reserveOnly": [
+          "G"
+        ],
+        "source": "PFG-18915"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "14230",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": true,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G",
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-14230"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "canSpare": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "deliveryOnly": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "original": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "reserveOnly": {
+          "fit": "contrary",
+          "flipped": "single"
+        }
+      },
+      "root": "10658",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": true,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": true
+        },
+        "both": [
+          "G"
+        ],
+        "canSpare": [
+          "G"
+        ],
+        "deliveryOnly": [
+          "G"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G"
+        ],
+        "original": [
+          "G"
+        ],
+        "reserveOnly": [
+          "G"
+        ],
+        "source": "PFG-10658"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "single",
+          "flipped": "contrary"
+        },
+        "canSpare": {
+          "fit": "single",
+          "flipped": "contrary"
+        },
+        "deliveryOnly": {
+          "fit": "single",
+          "flipped": "contrary"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "single",
+          "flipped": "contrary"
+        },
+        "original": {
+          "fit": "single",
+          "flipped": "contrary"
+        },
+        "reserveOnly": {
+          "fit": "single",
+          "flipped": "contrary"
+        }
+      },
+      "root": "13782",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": true,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": true
+        },
+        "both": [
+          "G"
+        ],
+        "canSpare": [
+          "G"
+        ],
+        "deliveryOnly": [
+          "G"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G"
+        ],
+        "original": [
+          "G"
+        ],
+        "reserveOnly": [
+          "G"
+        ],
+        "source": "PFG-13782"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "5036",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": true,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G",
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-5036"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "15993",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": true,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G",
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-15993"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "2543",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": null,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G",
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-2543"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "16017",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": true,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G",
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-16017"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "reserveOnly": {
+          "fit": "open",
+          "flipped": "open"
+        }
+      },
+      "root": "3854",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": true,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": false
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G",
+          "K"
+        ],
+        "reserveOnly": [
+          "G",
+          "K"
+        ],
+        "source": "PFG-3854"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "single",
+          "flipped": "contrary"
+        },
+        "reserveOnly": {
+          "fit": "single",
+          "flipped": "contrary"
+        }
+      },
+      "root": "1540",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": null,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": true
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G"
+        ],
+        "reserveOnly": [
+          "G"
+        ],
+        "source": "PFG-1540"
+      }
+    },
+    {
+      "fits": {
+        "alwaysUncertain": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "both": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "canSpare": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "deliveryOnly": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "equalBenefit": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "needAll": {
+          "fit": "open",
+          "flipped": "open"
+        },
+        "original": {
+          "fit": "contrary",
+          "flipped": "single"
+        },
+        "reserveOnly": {
+          "fit": "contrary",
+          "flipped": "single"
+        }
+      },
+      "root": "8676",
+      "tests": {
+        "alwaysUncertain": [
+          "G",
+          "K"
+        ],
+        "assumptions": {
+          "budget": 2,
+          "effective": null,
+          "minimum": null,
+          "protectReserve": false,
+          "seekBenefit": true
+        },
+        "both": [
+          "G",
+          "K"
+        ],
+        "canSpare": [
+          "G",
+          "K"
+        ],
+        "deliveryOnly": [
+          "G",
+          "K"
+        ],
+        "equalBenefit": [
+          "G",
+          "K"
+        ],
+        "needAll": [
+          "G",
+          "K"
+        ],
+        "original": [
+          "G"
+        ],
+        "reserveOnly": [
+          "G"
+        ],
+        "source": "PFG-8676"
+      }
+    }
+  ]
+}

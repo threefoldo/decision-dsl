@@ -1,0 +1,964 @@
+{
+ "format": "ratchet-notebook/1",
+ "project": "decision-dsl",
+ "machine": "norman-msi49",
+ "dir_path": "",
+ "title": "1215-decision-dsl-design",
+ "settings": {
+  "backend": "codex",
+  "mode": "ask",
+  "style": "learning",
+  "model": "",
+  "effort": "",
+  "dialog_tools": true,
+  "rlm": true,
+  "subagent_backend": "",
+  "subagent_model": ""
+ },
+ "updated_at": "2026-12-16T01:33:37.278Z",
+ "cells": [
+  {
+   "id": "c_0907f231",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "# DecisionDSL · What made the difference?\n\n**An executable design lesson · 15 December 2026**  \nA family visit means twelve hours of driving. Someone takes the trip anyway. If our program predicts the visit, have we found their reason?\n\nWe will pick a meeting room, see how a loss can change a calculation, test a donation against a recorded choice, then return to the family visit. In each example you can change one thing and ask **which step changes first?**\n\n| Two parts of a decision | What goes there |\n|---|---|\n| **Context** | The actor, available options, earlier information, experiences and uncertainties. Each claim has an owner and a time. |\n| **Reasoning process** | A library routine that checks requirements, compares consequences or resolves priorities. State its assumptions and when it stops. |\n\nKeep the record separate. Generate the result in Lean, freeze it, then compare it with what happened. A match tells us the explanation fits. Several explanations can fit the same choice."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_bb5250ca",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Run the lesson\n\nRead the saved outputs, or use **Restart & Run All** in the DecisionDSL Ratchet Console. The Python cells call the existing Lean rules. They need this checkout, Python 3.10 or later and the pinned Lean 4.36 toolchain with Lake. No raw corpus or model call is needed. The setup builds the library and checks the code version. The property and layered context studies are experimental.\n\n**Try it** cells can be edited and rerun in place. The other examples keep their original inputs. Save your edits to keep the new outputs. If you only have a few minutes, start with the six room comparisons.\n\nFor optional discussion, insert **+ LLM** after a result. The Console uses Codex in Ask mode. Check **AI Context** to see which preceding cells and outputs it will use. Rerun edited cells first. Run your question separately and return it to a Note before a model-free Run All. The questions below are notes, so you can predict an answer before running anything."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_fce48d2f",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "from copy import deepcopy\nfrom pathlib import Path\nimport json, sys\n\nguide = Path(PROJECT_DIR) / \"design/context-and-process\"\nif sys.version_info < (3, 10) or not (guide / \"design_examples.py\").is_file():\n    raise RuntimeError(\"Open the full DecisionDSL checkout in Ratchet with Python 3.10 or later.\")\nif str(guide) not in sys.path:\n    sys.path.insert(0, str(guide))\nimport design_examples as lab\n\nversion = lab.prepare(\"f24671c5cd837eac577b84ccdbd50c48742ece4718433bd3d2fdd1ee129a88ac\")\nprint(\"DecisionPrinciples 1.7.0  · \", version, \" ·  local Lean drivers ready\")"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "DecisionPrinciples 1.7.0  ·  leanprover/lean4:v4.36.0  ·  local Lean drivers ready\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.19,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_004986bc",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 1 · A room for ten people\n\n**Problem statement · synthetic control.** The organizer will record a meeting with remote guests. A room needs at least ten seats and video. The organizer prefers a quiet room to a shorter walk. The walk numbers are relative distances. Smaller means closer. There is no recorded booking.\n\nThe example is the existing `properties-v1/examples/rooms.json`. Its three alternatives share the same property names, so every check can be applied symmetrically."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_e9e4a198",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "rooms = json.loads(lab.ROOMS.read_text())\noptions = rooms[\"situation\"][\"options\"]\npriority = rooms[\"claims\"][0]\nprint(\"Earlier facts\", \", \".join(rooms[\"situation\"][\"evidence\"]))\nprint(\"Settings\", rooms[\"profile\"][\"parameters\"])\nprint(\"Organizer prefers\", priority[\"first\"], \"over\", priority[\"second\"])\ndisplay_table([{\"Room\": o[\"key\"], **o[\"properties\"]} for o in options])"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "Earlier facts recording, remoteGuests\nSettings {'attendees': 10, 'minimizeWalk': False}\nOrganizer prefers acoustics over distance\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    },
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"Room\", \"seats\", \"walk\", \"quiet\", \"video\"], \"rows\": [[\"east\", 10, 6, true, true], [\"west\", 16, 3, false, true], [\"annex\", 28, 1, true, false]], \"total\": 3, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.0,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_7a38c9f3",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "**Predict before running.** The Annex is both the closest and quiet. Why might it still lose?\n\nLean first checks seats and video. A known failure excludes a room. A missing value that could change eligibility suspends the choice. Among eligible rooms, two comparisons can supply reasons. The quiet comparison supports rooms suitable for recording. The distance comparison supports the shortest walk. The routine applies its leading reason and preserves a tie.\n\nThe cell below exposes the intermediate result at each step. The code formats the trace that Lean returned."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_d386b7cc",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "def keys(items):\n    return \", \".join(items) or \"none\"\n\nbaseline, = lab.room_runs([rooms])\nchecks = baseline[\"eligibility\"]\ndisplay_table([[name, *passed] for name, passed in checks[\"checks\"]],\n              columns=[\"Room\", \"Enough seats?\", \"Video?\"])\nprint(\"Passing both requirements\", keys(checks[\"possible\"]))\nfor test in baseline[\"tests\"]:\n    print(test[\"name\"], \"supports\", keys(test[\"supported\"]))\nprint(\"Final result\", baseline[\"steps\"][-1][\"result\"])"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "Passing both requirements east, west\nacoustics supports east\ndistance supports west\nFinal result {'first': ['acoustics'], 'kept': ['east'], 'state': 'single'}\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    },
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"Room\", \"Enough seats?\", \"Video?\"], \"rows\": [[\"east\", true, true], [\"west\", true, true], [\"annex\", true, false]], \"total\": 3, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.35,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_f56c888e",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "East and West pass. Acoustics favors East and distance favors West. The organizer's priority selects East. A quiet room that fails a requirement never reaches that comparison.\n\n### Try it · Make one change at a time\n\nEdit **`annex_video`** to `True`, `False` or `None` for unknown. Rerun the next cell. Then change only **`walk_first`** to `True`. This hypothetical task setting gives the closest room priority. It leaves the organizer's original statement intact.\n\nPredict which change affects eligibility and which changes the choice among eligible rooms. The trial starts from a fresh copy each time."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_4097bad7",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "annex_video = True\nwalk_first = False\n\ndef room_trial(video, walk):\n    program = deepcopy(rooms)\n    annex = next(o for o in program[\"situation\"][\"options\"] if o[\"key\"] == \"annex\")\n    annex[\"properties\"][\"video\"] = video\n    program[\"parameters\"] = {\"minimizeWalk\": walk}\n    return program\n\ntrial, = lab.room_runs([room_trial(annex_video, walk_first)])\nprint(\"Pending eligibility\", keys(trial[\"eligibility\"][\"pending\"]))\nprint(\"Result\", trial[\"steps\"][-1][\"result\"])"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "Pending eligibility none\nResult {'first': ['acoustics'], 'kept': ['east', 'annex'], 'state': 'tie'}\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.34,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_a8e0a37a",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "**Check your prediction.** Run the six combinations below. Read across to change the process while holding every option fixed. Read down to change one fact about the Annex."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_b46fc965",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "video_states = [False, True, None]\ngrid = lab.room_runs([room_trial(v, w) for v in video_states for w in [False, True]])\n\ndef room_summary(trace):\n    r = trace[\"steps\"][-1][\"result\"]\n    return r[\"state\"] + \" · \" + keys(r[\"kept\"])\n\ndisplay_table([[str(v), room_summary(grid[2*i]), room_summary(grid[2*i+1])]\n               for i, v in enumerate(video_states)],\n              columns=[\"Annex video\", \"Quiet first\", \"Shortest walk first\"])"
+    }
+   ],
+   "output": [
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"Annex video\", \"Quiet first\", \"Shortest walk first\"], \"rows\": [[\"False\", \"single · east\", \"single · west\"], [\"True\", \"tie · east, annex\", \"single · annex\"], [\"None\", \"incomplete · east, west, annex\", \"incomplete · east, west, annex\"]], \"total\": 3, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.35,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_2fbe5fb5",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "With video, East and the Annex tie on quiet. The profile does not use distance to break that tie. Without video, the Annex is excluded. **Unknown video is a third state.** The rooms listed under `incomplete` remain possible while a required check is pending. No winner has been established.\n\n> **Question to explore** · If the organizer wants distance to break a tie between quiet rooms, should you edit a room property or the routine?\n\nChange the routine. It must apply distance to the surviving quiet rooms. Giving distance first priority asks a different question.\n\n### How the two parts grow\n\nHere is the proposed structure. The room profile is one working example. A domain supplies the vocabulary and maps it to shared operations. Each episode supplies data and refers to a routine already in the library.\n\n| Layer | Context | Reasoning process |\n|---|---|---|\n| Core | Typed values, units, actors and unknowns | Test, compare, filter and preserve evidence |\n| Shared patterns | A resource requirement or a preference | Screen requirements, prioritize reasons or compute expected utility |\n| Domain | Seats, equipment and distance | Bind capacity to attendance, then compare suitable rooms |\n| Episode | This meeting and its three rooms | Use the existing profile with a named setting |\n\nFor example, a gift amount and a purchase price can both fill the cost slot in a reserve check. The same check still needs available funds and a minimum balance. Leave the result unresolved if a missing amount could change it."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_6f2e7957",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### A small calculation · Where does a bias go?\n\n**Problem statement · synthetic control.** A player can take **2 points for certain** or draw a ticket with equal chances of **gaining 10** and **losing 4**. The reference point is zero. No choice has been observed.\n\nThe player once lost points in a draw. That belongs in the history. The history alone gives us no multiplier for the next loss. To see why the distinction matters, compare three hypotheses on the same outcomes and probabilities.\n\n1. `lossValue` counts gains at face value and multiplies losses by a weight `w`.\n2. `expectedUtility` multiplies each value by its probability and sums the products. It rejects invalid probabilities.\n3. `best` keeps every option with the highest score.\n\nAt weight 1 the draw is worth ½ × 10 + ½ × (−4) = 3. **Which weight gives a tie?** Predict it before running the Lean snippet. Inside `menu`, each pair is an outcome and its probability."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_302aae69",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "table = lab.lean_table(\"\"\"\nimport DecisionPrinciples.V1\nopen DecisionDSL.Basic Lean\n\ndef menu : List (String × List (Rat × Rat)) :=\n  [(\"fixed\", [(2, 1)]), (\"draw\", [(10, 1/2), (-4, 1/2)])]\n\ndef compareTickets (w : Rat) : Option (List String) := do\n  let scores ← menu.mapM fun (k, xs) => do\n    let v ← expectedUtility (lossValue 0 w) xs\n    return (k, v)\n  let keep := (best Prod.snd scores).map Prod.fst\n  return [toString w] ++ scores.map (fun p => toString p.2) ++ [String.intercalate \", \" keep]\n\n#eval IO.println (toJson ([1, 3/2, 2].map compareTickets)).compress\n\"\"\")\ndisplay_table(table, columns=[\"Loss weight\", \"Fixed\", \"Draw\", \"Best\"])"
+    }
+   ],
+   "output": [
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"Loss weight\", \"Fixed\", \"Draw\", \"Best\"], \"rows\": [[\"1\", \"2\", \"3\", \"draw\"], [\"3/2\", \"2\", \"2\", \"fixed, draw\"], [\"2\", \"2\", \"1\", \"fixed\"]], \"total\": 3, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.2,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_66bfb0ea",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "The draw scores **5 − 2w**. It ties the fixed reward at **w = 3/2**. Even if we saw the player take the fixed reward, many different weights would fit. A different rule could also fit, such as taking the first option worth at least two points.\n\n**Try it.** Replace `(-4, 1/2)` with `(-2, 1/2)` and rerun. You changed a consequence. The valuation rule and all three weights stay fixed. The draw is now worth 3 even at weight 2. Restore `-4` to reproduce the saved table.\n\nAn independently measured tendency could enter context with its source and scope. The operation using that measurement belongs to the process. Here every weight is hypothetical."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_096b3934",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 2 · Does wanting to learn more mean waiting?\n\n**[PersuasionForGood 15830](https://ratchet.reasonrig.com/projects/decision-dsl/p/case-pfg-15830.html) · Problem statement.** A fundraiser asks for some or all of the recipient's task payment. The recipient cares about children in need and has given elsewhere. They decline this request. The question is whether the earlier conversation alone distinguishes giving from keeping.\n\nHere is the exchange in order, abridged from the source and the turn paraphrases in `pages/pfg_turns.psv`. **R** is the recipient. **P** is the fundraiser.\n\n| Turns | What was said |\n|---|---|\n| 15830–15844 | P and R talk about their children and families. At 15837 R expresses concern about hunger and unsafe water. |\n| 15845 · R | I already give small amounts to a few organizations that use the money well. |\n| 15846 · P | Would you give some or all of your task payment to Save the Children? |\n| 15847–15848 | R has not heard of the charity. P describes it. |\n| 15849 · R | It sounds well intentioned. I want to research what it does. |\n| 15850 · P | See the website. A donation could help immediately. |\n\n**Stop the input here.** The impact claim came from P. R's expectation about impact remains unknown.\n\n**At disclosure, 15851.** R declines today, explains a requirement to investigate first and a lack of time, and may consider giving later. **Separate record.** The donation field is zero. We will use the chat position and the field only for scoring. No later donation is established.\n\n**Predict.** Is a wish to investigate already a binding condition? What would justify that interpretation?"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_8c588e7f",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Inspect the extracted context\n\nWe use the archived batch input from `layered-context-v1`. **G** means give any positive amount. **K** means keep everything. G was offered. The study assumes K was possible. Giving a smaller amount still counts as G.\n\nThe first table shows every coded claim. All seven claims share one source reference and the labels `earlier` and `observed`. Check those labels against the conversation."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_2f4075a4",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "case = \"PFG-15830\"\ngift = lab.giving_context(case, \"e53c91b807d0022f54354ea98a178f0986ee852edfbb93c6a695876aa374372b\")\nclaims = gift[\"claims\"]\nprint(gift[\"domain\"], \"· actor priorities\", keys(gift[\"priorityClaims\"]))\nfor e in gift[\"entities\"]:\n    print(e[\"id\"], \"·\", e[\"kind\"], \"· roles\", keys(e[\"roles\"]))\nprint(\"Source reference\", keys(sorted({c[\"sourceRef\"] for c in claims})))\ndisplay_table([[c[\"subject\"], c[\"speaker\"], c[\"prop\"], c[\"value\"][\"value\"]]\n               for c in claims], columns=[\"Who\", \"Speaker\", \"Property\", \"Value\"])"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "CharitableGiving · actor priorities none\nR · Actor · roles PriorGiver\nEnv · Situation · roles none\nThirdParty · External · roles none\nP · Counterparty · roles Fundraiser\nOrg · Charity · roles none\nSource reference PFG-15830/recipientNeed@15837/researchPlan@15849\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    },
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"Who\", \"Speaker\", \"Property\", \"Value\"], \"rows\": [[\"R\", \"actor\", \"actor.otherGiving\", true], [\"R\", \"actor\", \"actor.approval\", true], [\"R\", \"actor\", \"actor.researchPlan\", true], [\"R\", \"actor\", \"scope.plan\", true], [\"P\", \"counterparty\", \"offer.partial\", true], [\"R\", \"actor\", \"cue.recipientNeed\", true], [\"R\", \"actor\", \"cue.sourceDoubt\", true]], \"total\": 7, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.01,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_3fd7f678",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "**What to notice.** The recipient has the role `PriorGiver`. P has the role `Fundraiser`. R's plan appears as `actor.researchPlan` and `scope.plan`. The coding also contains `cue.sourceDoubt`. A wish to learn more may reflect curiosity. These codes can draw on the same sentence.\n\nNow inspect the option properties. A question mark means unknown. There are no numeric measures in this example. We look up each action by its key so swapping the two rows cannot swap their meanings."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_471b89f6",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "def show(value):\n    return \"?\" if value is None else value\n\nactions = {o[\"key\"]: o for o in gift[\"options\"]}\ngive, keep = actions[\"G\"], actions[\"K\"]\nrows = [[\"Origin\", give[\"basis\"], keep[\"basis\"]]]\nrows += [[prop, show(v), show(dict(keep[\"flags\"])[prop])] for prop, v in give[\"flags\"]]\ndisplay_table(rows, columns=[\"Property\", \"G · give\", \"K · keep\"])"
+    }
+   ],
+   "output": [
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"Property\", \"G · give\", \"K · keep\"], \"rows\": [[\"Origin\", \"observed\", \"assumed\"], [\"participates\", true, false], [\"feature\", \"?\", \"?\"], [\"circumstance\", \"?\", \"?\"], [\"attribute\", \"?\", \"?\"], [\"supports_care\", true, false], [\"preserves_reserve\", false, true], [\"preserves_review\", false, false]], \"total\": 8, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.0,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_b990ebd7",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "The important option flags are `supports_care` and `participates`. Giving passes both. Keeping passes neither. These are model assumptions about what each option can do. No vote depends on proof of an actual benefit.\n\n### Apply the library before scoring\n\nThe same context goes to four policies. A **default** supplies an assumption when direct information is missing. For each property the pilot checks, in order, **direct claims → personal history → role in a domain → group → domain**. Conflicting values at the highest applicable level remain in conflict. A property with no applicable source stays unknown.\n\n1. **Strict** uses direct claims and disables defaults.\n2. **Domain** also allows assumptions about giving.\n3. **Soft** also allows group, role and history assumptions, with no policy priority.\n4. **Ordered** keeps the same reasons as Soft and introduces a policy priority.\n\nLean checks binding requirements, compares eligible actions, then resolves the supported reasons. The priority **between reasons** is separate from the order for looking up a property. The table reports survivors after the screen and at the end. We save a copy of the trace before looking up the answers."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_3a8dadf9",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "traces, = lab.giving_runs([gift])\nfrozen_gift = json.dumps({\"keys\": [o[\"key\"] for o in gift[\"options\"]], \"traces\": traces})\ndisplay_table([[name, keys(t[\"screen\"][\"possible\"]), len(t[\"taggedVotes\"]),\n                t[\"result\"][\"state\"], keys(t[\"result\"][\"kept\"])]\n               for name, t in traces.items()],\n              columns=[\"Policy\", \"After screen\", \"Reasons\", \"State\", \"Survivors\"])"
+    }
+   ],
+   "output": [
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"Policy\", \"After screen\", \"Reasons\", \"State\", \"Survivors\"], \"rows\": [[\"Strict\", \"G, K\", 0, \"noReason\", \"G, K\"], [\"Domain\", \"G, K\", 2, \"conflict\", \"G, K\"], [\"Soft\", \"G, K\", 3, \"conflict\", \"G, K\"], [\"Ordered\", \"G, K\", 3, \"single\", \"K\"]], \"total\": 4, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.3,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_a77dc324",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "Both Strict and Domain keep G and K. **`noReason`** means no comparison distinguished the options. **`conflict`** means comparisons pulled in different directions. Neither is a tie on a fully measured scale.\n\nLook inside Ordered. Each row is one reason and the option it supports. The source tier says which assumption made the reason available. An arrow in the priority list means “takes precedence over.”"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_32a829ab",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "ordered = traces[\"Ordered\"]\ndisplay_table([[v[\"name\"], v[\"tier\"], v[\"supports\"]] for v in ordered[\"taggedVotes\"]],\n              columns=[\"Reason\", \"Source tier\", \"Supports\"])\nprint(\"Actor priority\", ordered[\"actorEdges\"] or \"none\")\nfor higher, lower in ordered[\"policyEdges\"]:\n    print(\"Policy priority\", higher, \"→\", lower)"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "Actor priority none\nPolicy priority prior.review_before_committing → domain.values_cause\nPolicy priority domain.org_concern → domain.values_cause\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    },
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"Reason\", \"Source tier\", \"Supports\"], \"rows\": [[\"domain.values_cause\", \"domainDefault\", \"G\"], [\"domain.org_concern\", \"domainDefault\", \"K\"], [\"prior.review_before_committing\", \"personalHistory\", \"K\"]], \"total\": 3, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.0,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_22619dc7",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "Trace turn **15849** from the plan to K. The library connects the two plan codes to `review_before_committing`. That reason favors a nonparticipating action. G commits money now. K does not. The ordered policy ranks this reason above the reason to help.\n\nThere are two qualifications.\n\n- The label `personalHistory` comes from the default rule. It uses the current research plan. It does not establish a history of always investigating first.\n- A separate domain default connects `cue.sourceDoubt` to caution about the organization. It also favors K and outranks helping. Under Soft these reasons remain opposed to helping. Counting two votes against one would change the rule.\n\n### Compare the frozen result with the record\n\nRead both targets now. The last column deliberately supplies G as a control. It changes only the scoring key. A single match means one survivor equal to the record. An open result leaves both options. A contrary result excludes the record."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_64e60862",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "chat, payment = lab.giving_record(case)\nprint(\"First chat position\", chat, \" ·  Donation field\", payment)\ngrades = [lab.giving_scores(frozen_gift, target) for target in (chat, payment, \"G\")]\ndisplay_table([[name] + [column[name] for column in grades] for name in traces],\n              columns=[\"Policy\", \"Chat\", \"Donation\", \"Control G\"])"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "First chat position K  ·  Donation field K\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    },
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"Policy\", \"Chat\", \"Donation\", \"Control G\"], \"rows\": [[\"Strict\", \"open\", \"open\", \"open\"], [\"Domain\", \"open\", \"open\", \"open\"], [\"Soft\", \"open\", \"open\", \"open\"], [\"Ordered\", \"single\", \"single\", \"contrary\"]], \"total\": 4, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.85,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_cc8570a4",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Try it · Is the research plan necessary?\n\nCover up the plan and rerun **Ordered**. Predict whether K will disappear. Then switch `hide_doubt` to `True` and rerun. Change only the two switches. We remove both fields for the plan together because they describe the same plan. The original context and its scores stay fixed.\n\nThese are sensitivity checks on the coding. They cannot tell us how the real conversation would have gone."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_6b35da0f",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "hide_plan = True\nhide_doubt = False\n\nomit = {\"actor.researchPlan\", \"scope.plan\"} if hide_plan else set()\nif hide_doubt:\n    omit.add(\"cue.sourceDoubt\")\nedited = dict(gift, claims=[c for c in claims if c[\"prop\"] not in omit])\nreplay, = lab.giving_runs([edited])\nfor name in [\"Domain\", \"Ordered\"]:\n    r = replay[name][\"result\"]\n    print(name, \"·\", r[\"state\"], \"·\", keys(r[\"kept\"]), \"·\", keys(r[\"first\"]))"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "Domain · conflict · G, K · domain.values_cause, domain.org_concern\nOrdered · single · K · domain.org_concern\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.29,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_1e50ca42",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "**Check your result.** Removing the plan alone leaves Ordered at K through caution. Removing only the doubt cue leaves Ordered at K through review. Removing both lets the reason to help lead and selects G. The original match therefore cannot establish a unique personal reason. We need evidence that distinguishes the two readings.\n\n> **Ask here if useful** · In a new LLM cell, try `%prompt Which earlier statement could distinguish curiosity from a requirement to verify?`\n\nA useful answer would identify a statement that makes giving conditional on completion of a review. The recipient supplies that condition at 15851. Moving it into the earlier input would give the program information it should never have had."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_eac01e71",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### A failure that a correct prediction misses\n\nWhere did K come from? In the pilot, the data adapter took the second option's origin from a **motive clue**. But whether a budget clue exists is a different question from whether the fundraiser offered zero.\n\nThe next cell runs the existing read-only audit. It compares 247 conversations with their earlier offer codes, reverses the options before conversion, restores display order and checks the entire context. Then it binds the offer code to its action key and reruns five policies in Lean. The fifth policy also considers third-party norms. All changes stay in memory."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_89d40dc0",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "from check_review import donation_origin\naudit = donation_origin()\ncounts = audit[\"counts\"]\ndisplay_table([[kind, counts[kind + \"/observed\"], counts[kind + \"/assumed\"]]\n               for kind in [\"explicit\", \"request\"]],\n              columns=[\"Offer code\", \"K labeled observed\", \"K labeled assumed\"])\nprint(\"Labels corrected\", audit[\"changedLabels\"])\nprint(\"Order-sensitive contexts\", audit[\"changedByReordering\"], \"→\", audit[\"changedAfterBinding\"])\nprint(\"Unchanged forecasts\", audit[\"identicalForecasts\"])"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "Labels corrected 70\nOrder-sensitive contexts 235 → 0\nUnchanged forecasts 1235\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    },
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"Offer code\", \"K labeled observed\", \"K labeled assumed\"], \"rows\": [[\"explicit\", 6, 64], [\"request\", 6, 171]], \"total\": 2, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.56,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_a5c0f703",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "**64 + 6 = 70 labels.** Zero was explicitly offered in 64 cases labeled assumed. Six requests were labeled as if zero were explicit. Reordering exposed another measure of the problem. In 235 cases a label followed the position. After binding each label to its action, that count fell to zero.\n\nAll 1,235 forecast summaries stayed identical. The pilot carries flags and measures into the comparison and drops the origin label. Checking accuracy alone could never have found this defect. The smallest repair is to correct the input mapping and keep the evidence for motive clues separate. Whether declining felt possible to a recipient is still open."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_3a8f6f0f",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 3 · Twelve hours on the road\n\n**[HappyDB 78836](https://ratchet.reasonrig.com/projects/decision-dsl/p/case-78836.html) · Problem statement.** Getting home for Easter meant driving six hours each way. That burden had led the writer to plan to stay away. They changed their mind and went to see family. They gave no reason for the reversal.\n\n**Later outcome.** The writer reported no regrets. This is a retrospective account, and the original coder knew the outcome. Running the comparison without an answer tests the computation. It cannot make the earlier coding prospective.\n\nThis is the case from `1215-lean-representation`. The intervention is to offer a rival way of achieving the same goal.\n\n| Key | Action | Where it came from |\n|---|---|---|\n| A | Visit in person | Reported trip |\n| B | Stay away | Earlier plan |\n| C | Join by video | Analyst's hypothetical alternative |\n\nThe next cell shows the exact interaction input. The people and time window are fixed to the family and the Easter visit. The two travel limits are `None`, so neither imposes a hard cutoff. In the table `?` marks a missing value."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_4ba979b1",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "factors = lab.visit_factors()\nvisit = factors[\"interaction\"]\nprint(\"Task\", visit[\"activity\"], \" ·  Time limit\", visit[\"limitMinutes\"],\n      \" ·  Distance limit\", visit[\"limitKm\"])\nfields = list(visit[\"plans\"][0])\ndisplay_table([[show(p[field]) for field in fields] for p in visit[\"plans\"]], columns=fields)"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "Task onSite  ·  Time limit None  ·  Distance limit None\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    },
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"key\", \"channel\", \"available\", \"minutes\", \"effort\", \"distanceKm\"], \"rows\": [[\"A\", \"inPerson\", true, 720, \"?\", \"?\"], [\"B\", \"apart\", true, 0, false, \"?\"], [\"C\", \"liveRemote\", \"?\", 0, false, \"?\"]], \"total\": 3, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.02,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_b82dc06f",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "The 720 minutes are two six-hour drives. `effort` concerns work beyond travel. The model treats B as having no contact and C as a low-effort option. Staying home need not mean losing contact. Both A and B are treated as available in this reconstruction.\n\nThe setting `onSite` assumes a shared activity requires physical presence. The source never names such an activity. We will test how much the result depends on that assumption.\n\n### Let the routines compete\n\nFor each way to fill the missing inputs, Lean derives contact, presence, joint participation and low effort. A preference keeps the options with its desired feature if any have it. Otherwise it keeps the existing menu. Multiple preferences run in order.\n\nWith video available, contact keeps A and C. Asking next for physical presence leaves A. Asking instead for low effort leaves C. **Predict what happens when video access is unknown.**\n\n- **Possible** means the plan survives in at least one completion.\n- **Guaranteed** means the plan survives in every completion, including ties.\n\nThe full comparison has seven priorities. We inspect five that expose the tradeoff. The first four start with contact. The last considers low effort, then contact, then presence."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_e8135ecf",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "prediction, = lab.visit_runs([visit])\nfrozen_visit = json.dumps(prediction)\nreadings = {\"contact\": \"Contact\", \"presence\": \"Contact → presence\",\n            \"sharedActivity\": \"Contact → joint activity\", \"ease\": \"Contact → low effort\",\n            \"effortFirst\": \"Low effort → contact → presence\"}\n\ndef outcomes(run):\n    return {r[\"priority\"]: (keys(r[\"possible\"]), keys(r[\"guaranteed\"])) for r in run[\"results\"]}\n\ndisplay_table([[name, *outcomes(prediction)[p]] for p, name in readings.items()],\n              columns=[\"Priority\", \"Possible\", \"Guaranteed\"])"
+    }
+   ],
+   "output": [
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"Priority\", \"Possible\", \"Guaranteed\"], \"rows\": [[\"Contact\", \"A, C\", \"A\"], [\"Contact → presence\", \"A\", \"A\"], [\"Contact → joint activity\", \"A\", \"A\"], [\"Contact → low effort\", \"A, C\", \"none\"], [\"Low effort → contact → presence\", \"B, C\", \"none\"]], \"total\": 5, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.21,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_40912bd3",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "**A is guaranteed under contact while C is possible.** If a call was available, contact alone cannot distinguish the trip from the call. Presence and joint activity both single out A. Is that twice as much evidence?\n\nFirst compare with the recorded visit. The shared `CaseTrace.lean` driver recomputes the interaction, checks it against our saved prediction through the Python wrapper and supplies the score. The B column is an answer-change control. It has no status as a second observation."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_cfddc02d",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "actual, flipped = lab.visit_scores(factors, frozen_visit, [\"A\", \"B\"])\n\ndef fit(rows, priority):\n    return next(r[\"fit\"] for r in rows if r[\"priority\"] == priority)\n\ndisplay_table([[name, fit(actual, p), fit(flipped, p)] for p, name in readings.items()],\n              columns=[\"Priority\", \"Recorded A\", \"Control B\"])"
+    }
+   ],
+   "output": [
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"Priority\", \"Recorded A\", \"Control B\"], \"rows\": [[\"Contact\", \"narrow\", \"contrary\"], [\"Contact → presence\", \"single\", \"contrary\"], [\"Contact → joint activity\", \"single\", \"contrary\"], [\"Contact → low effort\", \"narrow\", \"contrary\"], [\"Low effort → contact → presence\", \"contrary\", \"narrow\"]], \"total\": 5, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 1.13,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_3ca5eb9a",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "`narrow` means the comparison retains the record along with a rival. `single` and `contrary` have the same meanings as before. These scores use the **possible** survivors.\n\n### Try it · Find a case where two explanations disagree\n\nAssume C is available in **both** rows. Keep the first task on site. In the second, try `\"live\"` for a simultaneous conversation, `\"onSite\"` for a physical activity or `None` for an unknown task. Change `second_task` and run the cell. Each result shows possible / guaranteed survivors."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_6ec18a79",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "second_task = \"live\"\nvideo = deepcopy(visit)\ncall = next(plan for plan in video[\"plans\"] if plan[\"key\"] == \"C\")\ncall[\"available\"] = True\n\ntasks = [video, dict(video, activity=second_task)]\ntwo_runs = lab.visit_runs(tasks)\ndisplay_table([[str(s[\"activity\"]), \" / \".join(outcomes(run)[\"presence\"]),\n                \" / \".join(outcomes(run)[\"sharedActivity\"])]\n               for s, run in zip(tasks, two_runs)],\n              columns=[\"Task\", \"Presence\", \"Joint activity\"])"
+    }
+   ],
+   "output": [
+    {
+     "mime": "application/vnd.ratchet.table+json",
+     "data": "{\"columns\": [\"Task\", \"Presence\", \"Joint activity\"], \"rows\": [[\"onSite\", \"A / A\", \"A / A\"], [\"live\", \"A / A\", \"A, C / A, C\"]], \"total\": 2, \"truncated\": false}",
+     "meta": {
+      "result": false
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.21,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_e24290b6",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "With a live conversation, C can participate without being in the same place. Physical presence still selects A. Joint participation keeps A and C. When the task is unknown, both are possible for joint participation and only A is guaranteed.\n\n### Which part can Lean prove?\n\nThe library defines an on-site activity so that joining it requires sharing a place. The following general fact is proved by definition in `Interaction.lean`.\n\n~~~lean\ntheorem onSiteRequiresPresence (c : Channel) (n : Nat) (e : Bool) :\n    (offers c .onSite n e).joint = (offers c .onSite n e).presence := rfl\n~~~\n\nThe next step is **composition**. If the two features coincide on every plan, first filtering by contact and then testing either feature yields the same list in every completion. The companion proof lifts the small fact to a whole menu. Run this cell to check that proof and inspect its logical dependencies."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_6285ae5c",
+   "runner": "python",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "proofs = lab.proof_report()\nfor line in proofs.splitlines():\n    if any(name in line for name in (\"softChoices\", \"onSite_same_choices\", \"directFirst_eq\")):\n        print(line)"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "'DecisionDSL.Design.softChoices' depends on axioms: [propext]\n'DecisionDSL.Design.onSite_same_choices' depends on axioms: [propext, Quot.sound]\n'DecisionDSL.Design.directFirst_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "python",
+     "seconds": 0.28,
+     "execution_count": 1,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_2866b573",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "`softChoices` shows that a sequence of soft preferences cannot empty a nonempty menu. A hard requirement can. The names in brackets are standard logical dependencies of the Lean proofs. The proofs apply to every menu that satisfies their premises.\n\n`directFirst_eq` concerns the donation example. When direct claims exist, the property lookup can skip the defaults. Lean proves that this shortcut preserves the complete answer, including conflicts and sources. Whether it saves time in a full run is a separate measurement.\n\n**What we learned.** Under `onSite`, these two priorities are indistinguishable by their predictions. Their agreement is one conditional result. We still need evidence of what the family intended to do, whether video was feasible and what the writer valued.\n\n> **Optional question** · Add an LLM cell here and enter `%prompt Why can a guaranteed survivor still have a rival? Use A and C above.`\n\nA guaranteed survivor can share first place in some completions. Uniqueness requires excluding every rival across all completions."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_d11d911d",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 4 · What would make the explanation stronger?\n\n[Decision Quality](https://onlinelibrary.wiley.com/doi/10.1002/9781119176657.ch02) gives six questions about a decision. Use them across both parts of the model. The program can be valid while evidence about what mattered to the actor is missing. Review the connection between the rows.\n\n| Requirement | Donation request | Easter visit |\n|---|---|---|\n| **Frame** | Give from this payment now? Future gifts fall outside the question. | Travel this Easter? The purpose of changing the plan is unknown. |\n| **Creative alternatives** | Was keeping everything actually perceived as an option? | Video is an analyst's probe. The actor may never have considered it. |\n| **Relevant and reliable information** | The fundraiser claimed immediate impact. Did the recipient believe it? | The journey is documented. A task requiring attendance is assumed. |\n| **Values and tradeoffs** | Concern for children is visible. Priority for investigation comes from a policy. | Travel mattered earlier. How much extra value did being together have? |\n| **Sound reasoning** | Two interpretations of one passage may support the same conclusion. | Do two matches carry independent information? The proof identifies when they coincide. |\n| **Commitment to action** | Declining now creates no commitment to donate later. | The trip occurred. Readiness and arrangements at decision time are unclear. |\n\n**Follow the weakest link you can assess.** In the visit, the activity assumption makes two explanations coincide. Ask what the family planned to do and whether participation by video was feasible. In the donation, look for earlier evidence about the role of investigation. A missing answer stays unknown. There is no basis for six numerical ratings here.\n\nFor advice, [improve the frame, alternatives, information and values](https://www.decisioneducation.org/principles-of-decision-quality/process-for-making-quality-decisions) while the expected benefit warrants the time and effort. For reconstruction, preserve the cutoff. A [later outcome](https://www.decisioneducation.org/principles-of-decision-quality/defining-decision-quality) can inform a later decision without rewriting earlier knowledge."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_c5ff48b9",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 5 · How the library grows\n\nThe **person's reasoning** is a hypothesis we test. The **researcher's process** is the reproducible work that tests it. In the design proposed here, choose the eligible routines and the scoring target before opening the record.\n\n~~~text\nEarlier claims → context ─┐\n                          ├→ Lean\nRoutine + settings ───────┘    ↓\n                         freeze trace\n                               ↓\nRecorded choice ──────────→ compare\n                               ↓\n                     fit and evidence review\n~~~\n\nThe notebook `1215-lean-representation` suggests three ways to organize this work.\n\n- A **task process** chooses which steps to run. For a new source, a frozen translator may extract claims. Our examples use existing codes. Python retrieves and checks them, Lean runs the comparisons, and the notebook displays the evidence.\n- An **artifact graph** records which version of each input produced each result. Changing the scoring key changes only the score. Changing an option's origin requires a new input and a replay, even when every prediction agrees.\n- A **skill library** records operations, what each requires and what each guarantees. The small shared core can support many domain routines through composition.\n\n**Reuse a composition when its guarantees fit the next step.** A screen can leave one action. A soft comparison can preserve that action. Neither fact establishes preference over a feasible rival. That requires evidence of another action the person could take.\n\nNew tasks usually need new facts or ways to connect them to a familiar operation. For example, the ticket calculation can compare delivery times once a domain supplies probabilities and a way to value each arrival time. A policy that accepts the first satisfactory option would change the last step.\n\nWhen a prediction fails, check the target and the source first. Correct a faulty binding on the same rules, then test a changed routine on the same input. Count lost matches and new uncertainties as well as improvements. Admit a shared behavioral rule only after checking transfer on fresh cases."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_a98a829c",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Your turn · Transfer the idea\n\nA buyer asks to inspect a bicycle and says nothing more. Can a reviewer score a rejection? Write down the observation, a possible rule, and the missing record. You can edit this note or add **+ LLM** here for discussion.\n\n~~~text\n%%prompt\nHow would I test a binding inspection requirement against simple curiosity?\n~~~\n\nUse the command only in an LLM cell. Ask mode needs a configured Codex connection. This lesson uses no live answer."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_101f33db",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "**Worked answer · synthetic control.** The inspection request is observed. “Never buy before inspecting” is one possible routine. Another allows buying after asking a question. The actual decision is unrecorded, so the case is unscored. A later choice with an inspection still pending could distinguish the two readings if buying was feasible.\n\nKeep that distinction in the case report. **No record** describes the evidence. **No reason, conflict, tie and incomplete** describe different results of a reasoning process."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_648bf101",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## Codex evaluation against the original text\n\n**15 December 2026 · Same-author review.** I checked the two source accounts and the synthetic room specification against the program fields used here. This is a design lesson on development cases. Independent review and testing on fresh groups remain open.\n\n**Rooms · properties-v1.** The input preserves the ten seats needed, video requirement, distances and the organizer's priority. A table of rooms alone describes the facts. The process also specifies when to stop. A rule that automatically broke the quiet tie using distance would change this experiment. There is no real booking to evaluate.\n\n**Tickets · DecisionPrinciples 1.7.0 Basic.** The program preserves the payoffs, probabilities and zero reference point. The previous loss is deliberately absent from the calculation. No supplied observation links that event to a specific weight. The example tests how a weight matters and leaves the player's preference open.\n\n**15830 · layered-context-v1, batch version.** The account supports concern, previous giving, unfamiliarity and a desire to learn. The context captures the research plan. It compresses several passages into a common source reference and loses some distinctions about trust and who expects impact. Interpreting the plan as doubt, a personal habit or a reason that overrides helping needs additional support. A safer next version would attach each source reference to its own claim, preserve the offer wording and test the disputed interpretations separately. The ordered match establishes conditional fit.\n\n**78836 · DecisionPrinciples 1.7.0 Interaction.** The retrospective record supports the long drive, earlier intention to stay away, changed choice and later satisfaction. It leaves video access, plans for a joint activity and the decisive preference unresolved. A two-action record is sufficient to document what happened. The third action is useful for challenging explanations. Preserve its hypothetical origin, allow an unknown activity and test other ways to stay in touch.\n\n**Takeaway.** A reusable rule tells us what follows if its premises hold. The next useful evidence is often a situation in which the surviving explanations make different predictions."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  }
+ ]
+}

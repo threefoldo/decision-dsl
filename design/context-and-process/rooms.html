@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One meeting, six comparisons · DecisionDSL</title>
+<style>
+:root{--ink:#192d35;--muted:#49626b;--edge:#c8d4d1;--green:#096557;--purple:#574590;
+  --light:#e1f2ec;--wash:#efeafb;--paper:#f7f8f4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1070px;margin:auto;padding:26px 30px 40px}
+header,.control-title,.line{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+header{border-bottom:1px solid var(--edge);padding-bottom:12px}
+header strong{letter-spacing:-.04em;font-size:20px}
+small,.caption,footer{font-size:14px;color:var(--muted)}
+h1,h2,p{margin:0}
+h1{font:normal clamp(32px,4.6vw,52px)/1.13 Georgia,serif;letter-spacing:-.035em;margin:22px 0 9px}
+.intro{max-width:76ch;color:var(--muted);margin-bottom:22px}
+.pair,.readout{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{padding:18px 22px;border:1px solid var(--edge);border-top:4px solid var(--color);border-radius:10px;background:white}
+.context{--color:var(--green);--tint:var(--light)}
+.process{--color:var(--purple);--tint:var(--wash)}
+h2{font-weight:650;font-size:19px;letter-spacing:-.02em}
+.control-title{color:var(--color);padding-bottom:10px}
+.control-title small{font-size:12px;font-weight:650;letter-spacing:.1em;text-transform:uppercase}
+fieldset{border:0;margin:0 0 14px;padding:0;min-width:0}
+legend{padding:0;margin:0 0 8px;font-weight:500}
+.choices{display:flex;gap:6px}
+label{flex:1;cursor:pointer;position:relative}
+label span{display:flex;align-items:center;justify-content:center;height:100%;text-align:center;
+  background:white;border:1px solid var(--edge);border-radius:7px;min-height:42px;
+  font-weight:550;font-size:15px;padding:6px 10px;line-height:1.3}
+input{position:absolute;width:1px;opacity:0}
+input:checked+span{color:white;background:var(--color);border-color:var(--color)}
+input:focus-visible+span,summary:focus-visible{outline:3px solid #db891c;outline-offset:3px}
+label:hover span{border-color:var(--color)}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:5px 4px;text-align:right;border-bottom:1px solid #dfe6e3}
+th{font-weight:600}
+thead th{color:var(--muted);font-size:13px}
+th:first-child{text-align:left}
+td[data-change]{font-weight:650;color:var(--color);background:var(--tint)}
+ol{margin:6px 0 0;padding-left:20px;font-size:15px}
+li{padding:3px 0 3px 3px}
+li::marker{font-weight:650;color:var(--color)}
+.readout{margin:18px 0 12px;background:var(--ink);color:white;border-radius:10px;
+  padding:20px 23px;align-items:center}
+.readout small{color:#b1e6d6;text-transform:uppercase;letter-spacing:.075em;font-size:12px;font-weight:650}
+#choice{font:normal 31px/1.18 Georgia,serif;margin:5px 0}
+#why{color:#e0eeed;font-size:15px}
+.line{padding:6px 0;border-bottom:1px solid #ffffff30;font-size:14px}
+.line:last-child{border:none}
+.line span{color:#c6d7da}
+.line strong{text-align:right;font-weight:600}
+details{margin-top:16px;border-top:1px solid var(--edge);padding-top:12px;min-width:0}
+summary{cursor:pointer;color:var(--green);font-weight:600}
+pre{font:13px/1.5 monospace;max-height:390px;overflow:auto;background:white;border:1px solid var(--edge);padding:16px}
+code{font-size:.95em;overflow-wrap:anywhere}
+footer{margin-top:16px}
+@media(max-width:760px){
+  main{padding:14px}.pair,.readout{grid-template-columns:1fr;gap:12px}
+  .panel,.readout{padding:15px}.control-title{padding-bottom:6px}h1{margin-top:16px}
+  label span{font-size:14px;padding:6px}header small{text-align:right;font-size:12px}
+  .line{gap:6px}th,td{font-size:13px;padding:5px 2px}
+}
+@media print{.panel,.readout,label span{print-color-adjust:exact}body{background:white}details{display:none}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>DecisionDSL</strong><small>Design proposal &nbsp; / &nbsp; Synthetic example</small></header>
+<h1>One meeting, six comparisons</h1>
+<p class="intro">Ten attendees need a room with video for remote guests. The meeting will be recorded.
+The organizer puts quiet above a short walk. Change a fact or a priority to see what Lean kept.</p>
+<noscript>Enable JavaScript to browse the saved runs. The design proposal also includes the results table.</noscript>
+<div class="pair">
+<section class="panel context">
+  <div class="control-title"><h2>1 &nbsp; Context</h2><small>What is known</small></div>
+  <fieldset><legend>Does the Annex have video?</legend>
+    <div class="choices">
+      <label><input type="radio" name="video" value="false" checked><span>No</span></label>
+      <label><input type="radio" name="video" value="true"><span>Yes</span></label>
+      <label><input type="radio" name="video" value="null"><span>Unknown</span></label>
+    </div>
+  </fieldset>
+  <table aria-label="Room properties">
+    <thead><tr><th>Room</th><th>Seats</th><th>Quiet</th><th>Walk</th><th>Video</th></tr></thead>
+    <tbody id="rooms"></tbody>
+  </table>
+  <p class="caption" style="margin-top:9px">A lower walk value means a shorter walk.</p>
+</section>
+<section class="panel process">
+  <div class="control-title"><h2>2 &nbsp; Process</h2><small>How to compare</small></div>
+  <fieldset><legend>Which criterion takes priority?</legend>
+    <div class="choices">
+      <label><input type="radio" name="walk" value="false" checked><span>Quiet</span></label>
+      <label><input type="radio" name="walk" value="true"><span>Shortest walk</span></label>
+    </div>
+  </fieldset>
+  <ol>
+    <li>Check capacity and video for every room.</li>
+    <li>Pause if a remaining room’s eligibility is unknown.</li>
+    <li>Use the leading reason. Keep ties within it.</li>
+  </ol>
+  <p class="caption" style="margin-top:9px" id="policy"></p>
+</section>
+</div>
+<section class="readout" aria-live="polite" aria-atomic="true">
+  <div><small id="state"></small><h2 id="choice"></h2><p id="why"></p></div>
+  <div>
+    <div class="line"><span>After eligibility</span><strong id="possible"></strong></div>
+    <div class="line"><span>Quiet favors</span><strong id="quiet"></strong></div>
+    <div class="line"><span>Short walk favors</span><strong id="distance"></strong></div>
+    <div class="line"><span>Deciding step</span><strong id="used"></strong></div>
+  </div>
+</section>
+<p class="caption">Each combination shows a saved Lean run. No choice was recorded. These examples test the comparison rules.</p>
+<details><summary>Inspect the input and complete Lean trace</summary>
+  <p>Run <code>python3 design/context-and-process/rooms.py</code> from the project root to check all six runs.</p>
+  <pre id="run" tabindex="0"></pre>
+</details>
+<footer>Source model &nbsp;·&nbsp; <code>properties-v1/examples/rooms.json</code> &nbsp;·&nbsp; Changes are limited to <code>annex.video</code> and <code>minimizeWalk</code>.</footer>
+</main>
+<script type="application/json" id="runs">
+{
+"[false,false]":{"program":{"profile":{"facts":["remoteGuests","recording"],"flags":["video","quiet"],"measures":["seats","walk"],"parameters":{"attendees":10,"minimizeWalk":false},"requirements":[{"field":"seats","test":"atLeast","limit":"attendees"},{"field":"video","test":"present","gate":{"all":["remoteGuests"]}}],"rules":[{"name":"acoustics","group":"record","criteria":[{"field":"quiet","test":"present"}],"gate":{"all":["recording"]}},{"name":"distance","group":"access","criteria":[{"field":"walk","test":"lowest"}]}],"steps":[{"name":"nearby","op":"collect","inputs":["access"],"gate":{"all":["@minimizeWalk"]}},{"name":"discussion","op":"collect","inputs":["record","access"],"ordered":true},{"name":"room","op":"first","inputs":["nearby","discussion"]}],"outputs":["room"]},"situation":{"evidence":["recording","remoteGuests"],"options":[{"key":"east","properties":{"seats":10,"walk":6,"quiet":true,"video":true}},{"key":"west","properties":{"seats":16,"walk":3,"quiet":false,"video":true}},{"key":"annex","properties":{"seats":28,"walk":1,"quiet":true,"video":false}}]},"claims":[{"first":"acoustics","second":"distance","kind":"actorComparison"}],"parameters":{"minimizeWalk":false}},"forecast":{"forecastHash":"ff43643bb3d368eafbcc89c2affc96bedde6e0c593862089d44ae3dca1d02815","inputHash":"76133fa87a925bcbd14662fae2d381e181d58ff26b8ccb8688782e22f9a2caa9","modelHash":"52a2a167802a87ccfcc5a8acdc4bfe75997cfea3479dda4fcb76dbfc560bff35","keys":["east","west","annex"],"settings":{"switches":[["minimizeWalk",false]],"limits":[["attendees",10]]},"views":null,"trace":{"eligibility":{"active":[{"field":"seats","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":"attendees","test":"atLeast"},{"field":"video","gate":{"all":["remoteGuests"],"any":[],"unlessPresent":[]},"limit":null,"test":"present"}],"checks":[["east",[true,true]],["west",[true,true]],["annex",[true,false]]],"pending":[],"possible":["east","west"],"values":[["east",true],["west",true],["annex",false]]},"facts":["recording","remoteGuests"],"library":null,"outputs":["room"],"steps":[{"enabled":false,"name":"nearby","order":[],"reasons":[],"removed":[],"result":{"first":[],"kept":["east","west"],"state":"noReason"},"used":[]},{"enabled":true,"name":"discussion","order":[["acoustics","distance"]],"reasons":[{"name":"acoustics","supports":"east"},{"name":"distance","supports":"west"}],"removed":[],"result":{"first":["acoustics"],"kept":["east"],"state":"single"},"used":["record","access"]},{"enabled":true,"name":"room","order":[],"reasons":[{"name":"acoustics","supports":"east"}],"removed":[],"result":{"first":["acoustics"],"kept":["east"],"state":"single"},"used":["discussion"]}],"tests":[{"active":[{"field":"quiet","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":null,"test":"present"}],"checks":[["east",[true]],["west",[false]]],"gate":{"all":["recording"],"any":[],"unlessPresent":[]},"group":"record","name":"acoustics","selected":"east","supported":["east"],"values":[["east",true],["west",false]]},{"active":[{"field":"walk","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":null,"test":"lowest"}],"checks":[["east",[false]],["west",[true]]],"gate":{"all":[],"any":[],"unlessPresent":[]},"group":"access","name":"distance","selected":"west","supported":["west"],"values":[["east",false],["west",true]]}]}}},
+"[false,true]":{"program":{"profile":{"facts":["remoteGuests","recording"],"flags":["video","quiet"],"measures":["seats","walk"],"parameters":{"attendees":10,"minimizeWalk":false},"requirements":[{"field":"seats","test":"atLeast","limit":"attendees"},{"field":"video","test":"present","gate":{"all":["remoteGuests"]}}],"rules":[{"name":"acoustics","group":"record","criteria":[{"field":"quiet","test":"present"}],"gate":{"all":["recording"]}},{"name":"distance","group":"access","criteria":[{"field":"walk","test":"lowest"}]}],"steps":[{"name":"nearby","op":"collect","inputs":["access"],"gate":{"all":["@minimizeWalk"]}},{"name":"discussion","op":"collect","inputs":["record","access"],"ordered":true},{"name":"room","op":"first","inputs":["nearby","discussion"]}],"outputs":["room"]},"situation":{"evidence":["recording","remoteGuests"],"options":[{"key":"east","properties":{"seats":10,"walk":6,"quiet":true,"video":true}},{"key":"west","properties":{"seats":16,"walk":3,"quiet":false,"video":true}},{"key":"annex","properties":{"seats":28,"walk":1,"quiet":true,"video":false}}]},"claims":[{"first":"acoustics","second":"distance","kind":"actorComparison"}],"parameters":{"minimizeWalk":true}},"forecast":{"forecastHash":"55b42e8b74d0dce27aebaede17b5a643dd61ff3c5e78ddd69fb91c7e62576fd0","inputHash":"496933b4bdb5323293ef8aa564d9065925206328e7d1081ae242b173029b993f","modelHash":"52a2a167802a87ccfcc5a8acdc4bfe75997cfea3479dda4fcb76dbfc560bff35","keys":["east","west","annex"],"settings":{"switches":[["minimizeWalk",true]],"limits":[["attendees",10]]},"views":null,"trace":{"eligibility":{"active":[{"field":"seats","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":"attendees","test":"atLeast"},{"field":"video","gate":{"all":["remoteGuests"],"any":[],"unlessPresent":[]},"limit":null,"test":"present"}],"checks":[["east",[true,true]],["west",[true,true]],["annex",[true,false]]],"pending":[],"possible":["east","west"],"values":[["east",true],["west",true],["annex",false]]},"facts":["recording","remoteGuests","@minimizeWalk"],"library":null,"outputs":["room"],"steps":[{"enabled":true,"name":"nearby","order":[],"reasons":[{"name":"distance","supports":"west"}],"removed":[],"result":{"first":["distance"],"kept":["west"],"state":"single"},"used":["access"]},{"enabled":true,"name":"discussion","order":[["acoustics","distance"]],"reasons":[{"name":"acoustics","supports":"east"},{"name":"distance","supports":"west"}],"removed":[],"result":{"first":["acoustics"],"kept":["east"],"state":"single"},"used":["record","access"]},{"enabled":true,"name":"room","order":[],"reasons":[{"name":"distance","supports":"west"}],"removed":[],"result":{"first":["distance"],"kept":["west"],"state":"single"},"used":["nearby"]}],"tests":[{"active":[{"field":"quiet","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":null,"test":"present"}],"checks":[["east",[true]],["west",[false]]],"gate":{"all":["recording"],"any":[],"unlessPresent":[]},"group":"record","name":"acoustics","selected":"east","supported":["east"],"values":[["east",true],["west",false]]},{"active":[{"field":"walk","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":null,"test":"lowest"}],"checks":[["east",[false]],["west",[true]]],"gate":{"all":[],"any":[],"unlessPresent":[]},"group":"access","name":"distance","selected":"west","supported":["west"],"values":[["east",false],["west",true]]}]}}},
+"[true,false]":{"program":{"profile":{"facts":["remoteGuests","recording"],"flags":["video","quiet"],"measures":["seats","walk"],"parameters":{"attendees":10,"minimizeWalk":false},"requirements":[{"field":"seats","test":"atLeast","limit":"attendees"},{"field":"video","test":"present","gate":{"all":["remoteGuests"]}}],"rules":[{"name":"acoustics","group":"record","criteria":[{"field":"quiet","test":"present"}],"gate":{"all":["recording"]}},{"name":"distance","group":"access","criteria":[{"field":"walk","test":"lowest"}]}],"steps":[{"name":"nearby","op":"collect","inputs":["access"],"gate":{"all":["@minimizeWalk"]}},{"name":"discussion","op":"collect","inputs":["record","access"],"ordered":true},{"name":"room","op":"first","inputs":["nearby","discussion"]}],"outputs":["room"]},"situation":{"evidence":["recording","remoteGuests"],"options":[{"key":"east","properties":{"seats":10,"walk":6,"quiet":true,"video":true}},{"key":"west","properties":{"seats":16,"walk":3,"quiet":false,"video":true}},{"key":"annex","properties":{"seats":28,"walk":1,"quiet":true,"video":true}}]},"claims":[{"first":"acoustics","second":"distance","kind":"actorComparison"}],"parameters":{"minimizeWalk":false}},"forecast":{"forecastHash":"b27bbc6e2839f1209d236007ebbbc52c4dabfc8ce8f5a047cd5a019e9d413126","inputHash":"c8bed162c72ab319238f1c034dbde5f8244c1451dee2691687a6bb1aae9e82e6","modelHash":"52a2a167802a87ccfcc5a8acdc4bfe75997cfea3479dda4fcb76dbfc560bff35","keys":["east","west","annex"],"settings":{"switches":[["minimizeWalk",false]],"limits":[["attendees",10]]},"views":null,"trace":{"eligibility":{"active":[{"field":"seats","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":"attendees","test":"atLeast"},{"field":"video","gate":{"all":["remoteGuests"],"any":[],"unlessPresent":[]},"limit":null,"test":"present"}],"checks":[["east",[true,true]],["west",[true,true]],["annex",[true,true]]],"pending":[],"possible":["east","west","annex"],"values":[["east",true],["west",true],["annex",true]]},"facts":["recording","remoteGuests"],"library":null,"outputs":["room"],"steps":[{"enabled":false,"name":"nearby","order":[],"reasons":[],"removed":[],"result":{"first":[],"kept":["east","west","annex"],"state":"noReason"},"used":[]},{"enabled":true,"name":"discussion","order":[["acoustics","distance"]],"reasons":[{"name":"acoustics","supports":"east"},{"name":"acoustics","supports":"annex"},{"name":"distance","supports":"annex"}],"removed":[],"result":{"first":["acoustics"],"kept":["east","annex"],"state":"tie"},"used":["record","access"]},{"enabled":true,"name":"room","order":[],"reasons":[{"name":"acoustics","supports":"east"},{"name":"acoustics","supports":"annex"}],"removed":[],"result":{"first":["acoustics"],"kept":["east","annex"],"state":"tie"},"used":["discussion"]}],"tests":[{"active":[{"field":"quiet","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":null,"test":"present"}],"checks":[["east",[true]],["west",[false]],["annex",[true]]],"gate":{"all":["recording"],"any":[],"unlessPresent":[]},"group":"record","name":"acoustics","selected":null,"supported":["east","annex"],"values":[["east",true],["west",false],["annex",true]]},{"active":[{"field":"walk","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":null,"test":"lowest"}],"checks":[["east",[false]],["west",[false]],["annex",[true]]],"gate":{"all":[],"any":[],"unlessPresent":[]},"group":"access","name":"distance","selected":"annex","supported":["annex"],"values":[["east",false],["west",false],["annex",true]]}]}}},
+"[true,true]":{"program":{"profile":{"facts":["remoteGuests","recording"],"flags":["video","quiet"],"measures":["seats","walk"],"parameters":{"attendees":10,"minimizeWalk":false},"requirements":[{"field":"seats","test":"atLeast","limit":"attendees"},{"field":"video","test":"present","gate":{"all":["remoteGuests"]}}],"rules":[{"name":"acoustics","group":"record","criteria":[{"field":"quiet","test":"present"}],"gate":{"all":["recording"]}},{"name":"distance","group":"access","criteria":[{"field":"walk","test":"lowest"}]}],"steps":[{"name":"nearby","op":"collect","inputs":["access"],"gate":{"all":["@minimizeWalk"]}},{"name":"discussion","op":"collect","inputs":["record","access"],"ordered":true},{"name":"room","op":"first","inputs":["nearby","discussion"]}],"outputs":["room"]},"situation":{"evidence":["recording","remoteGuests"],"options":[{"key":"east","properties":{"seats":10,"walk":6,"quiet":true,"video":true}},{"key":"west","properties":{"seats":16,"walk":3,"quiet":false,"video":true}},{"key":"annex","properties":{"seats":28,"walk":1,"quiet":true,"video":true}}]},"claims":[{"first":"acoustics","second":"distance","kind":"actorComparison"}],"parameters":{"minimizeWalk":true}},"forecast":{"forecastHash":"78387bdef7c94e72ee4a58a12e341c556732aea71b6f779291e16ded2d2cdfa3","inputHash":"0ac91926e298520ba11d0d37e70bfbd175ca507e54e457f9974a31364d188d81","modelHash":"52a2a167802a87ccfcc5a8acdc4bfe75997cfea3479dda4fcb76dbfc560bff35","keys":["east","west","annex"],"settings":{"switches":[["minimizeWalk",true]],"limits":[["attendees",10]]},"views":null,"trace":{"eligibility":{"active":[{"field":"seats","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":"attendees","test":"atLeast"},{"field":"video","gate":{"all":["remoteGuests"],"any":[],"unlessPresent":[]},"limit":null,"test":"present"}],"checks":[["east",[true,true]],["west",[true,true]],["annex",[true,true]]],"pending":[],"possible":["east","west","annex"],"values":[["east",true],["west",true],["annex",true]]},"facts":["recording","remoteGuests","@minimizeWalk"],"library":null,"outputs":["room"],"steps":[{"enabled":true,"name":"nearby","order":[],"reasons":[{"name":"distance","supports":"annex"}],"removed":[],"result":{"first":["distance"],"kept":["annex"],"state":"single"},"used":["access"]},{"enabled":true,"name":"discussion","order":[["acoustics","distance"]],"reasons":[{"name":"acoustics","supports":"east"},{"name":"acoustics","supports":"annex"},{"name":"distance","supports":"annex"}],"removed":[],"result":{"first":["acoustics"],"kept":["east","annex"],"state":"tie"},"used":["record","access"]},{"enabled":true,"name":"room","order":[],"reasons":[{"name":"distance","supports":"annex"}],"removed":[],"result":{"first":["distance"],"kept":["annex"],"state":"single"},"used":["nearby"]}],"tests":[{"active":[{"field":"quiet","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":null,"test":"present"}],"checks":[["east",[true]],["west",[false]],["annex",[true]]],"gate":{"all":["recording"],"any":[],"unlessPresent":[]},"group":"record","name":"acoustics","selected":null,"supported":["east","annex"],"values":[["east",true],["west",false],["annex",true]]},{"active":[{"field":"walk","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":null,"test":"lowest"}],"checks":[["east",[false]],["west",[false]],["annex",[true]]],"gate":{"all":[],"any":[],"unlessPresent":[]},"group":"access","name":"distance","selected":"annex","supported":["annex"],"values":[["east",false],["west",false],["annex",true]]}]}}},
+"[null,false]":{"program":{"profile":{"facts":["remoteGuests","recording"],"flags":["video","quiet"],"measures":["seats","walk"],"parameters":{"attendees":10,"minimizeWalk":false},"requirements":[{"field":"seats","test":"atLeast","limit":"attendees"},{"field":"video","test":"present","gate":{"all":["remoteGuests"]}}],"rules":[{"name":"acoustics","group":"record","criteria":[{"field":"quiet","test":"present"}],"gate":{"all":["recording"]}},{"name":"distance","group":"access","criteria":[{"field":"walk","test":"lowest"}]}],"steps":[{"name":"nearby","op":"collect","inputs":["access"],"gate":{"all":["@minimizeWalk"]}},{"name":"discussion","op":"collect","inputs":["record","access"],"ordered":true},{"name":"room","op":"first","inputs":["nearby","discussion"]}],"outputs":["room"]},"situation":{"evidence":["recording","remoteGuests"],"options":[{"key":"east","properties":{"seats":10,"walk":6,"quiet":true,"video":true}},{"key":"west","properties":{"seats":16,"walk":3,"quiet":false,"video":true}},{"key":"annex","properties":{"seats":28,"walk":1,"quiet":true,"video":null}}]},"claims":[{"first":"acoustics","second":"distance","kind":"actorComparison"}],"parameters":{"minimizeWalk":false}},"forecast":{"forecastHash":"bf83a3455191e7bca0de201c912bb55201cdf9665c6999dcb5b4ea2088c5a835","inputHash":"b2f87a66b4f471348de26174a61021bb347f2176793159ee2cefe06c63f4fcb1","modelHash":"52a2a167802a87ccfcc5a8acdc4bfe75997cfea3479dda4fcb76dbfc560bff35","keys":["east","west","annex"],"settings":{"switches":[["minimizeWalk",false]],"limits":[["attendees",10]]},"views":null,"trace":{"eligibility":{"active":[{"field":"seats","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":"attendees","test":"atLeast"},{"field":"video","gate":{"all":["remoteGuests"],"any":[],"unlessPresent":[]},"limit":null,"test":"present"}],"checks":[["east",[true,true]],["west",[true,true]],["annex",[true,null]]],"pending":["annex"],"possible":["east","west","annex"],"values":[["east",true],["west",true],["annex",null]]},"facts":["recording","remoteGuests"],"library":null,"outputs":["room"],"steps":[{"enabled":false,"name":"room","order":[],"reasons":[],"removed":[],"result":{"first":[],"kept":["east","west","annex"],"state":"incomplete"},"used":[]}],"tests":[]}}},
+"[null,true]":{"program":{"profile":{"facts":["remoteGuests","recording"],"flags":["video","quiet"],"measures":["seats","walk"],"parameters":{"attendees":10,"minimizeWalk":false},"requirements":[{"field":"seats","test":"atLeast","limit":"attendees"},{"field":"video","test":"present","gate":{"all":["remoteGuests"]}}],"rules":[{"name":"acoustics","group":"record","criteria":[{"field":"quiet","test":"present"}],"gate":{"all":["recording"]}},{"name":"distance","group":"access","criteria":[{"field":"walk","test":"lowest"}]}],"steps":[{"name":"nearby","op":"collect","inputs":["access"],"gate":{"all":["@minimizeWalk"]}},{"name":"discussion","op":"collect","inputs":["record","access"],"ordered":true},{"name":"room","op":"first","inputs":["nearby","discussion"]}],"outputs":["room"]},"situation":{"evidence":["recording","remoteGuests"],"options":[{"key":"east","properties":{"seats":10,"walk":6,"quiet":true,"video":true}},{"key":"west","properties":{"seats":16,"walk":3,"quiet":false,"video":true}},{"key":"annex","properties":{"seats":28,"walk":1,"quiet":true,"video":null}}]},"claims":[{"first":"acoustics","second":"distance","kind":"actorComparison"}],"parameters":{"minimizeWalk":true}},"forecast":{"forecastHash":"4032d076a700f15997293c8fb67aff512b9dfe1494135572dd6640d30c282fca","inputHash":"5dee21d03566b06033e420b8f7315877c95fb41123d5e20b5abf428bfd39c69d","modelHash":"52a2a167802a87ccfcc5a8acdc4bfe75997cfea3479dda4fcb76dbfc560bff35","keys":["east","west","annex"],"settings":{"switches":[["minimizeWalk",true]],"limits":[["attendees",10]]},"views":null,"trace":{"eligibility":{"active":[{"field":"seats","gate":{"all":[],"any":[],"unlessPresent":[]},"limit":"attendees","test":"atLeast"},{"field":"video","gate":{"all":["remoteGuests"],"any":[],"unlessPresent":[]},"limit":null,"test":"present"}],"checks":[["east",[true,true]],["west",[true,true]],["annex",[true,null]]],"pending":["annex"],"possible":["east","west","annex"],"values":[["east",true],["west",true],["annex",null]]},"facts":["recording","remoteGuests","@minimizeWalk"],"library":null,"outputs":["room"],"steps":[{"enabled":false,"name":"room","order":[],"reasons":[],"removed":[],"result":{"first":[],"kept":["east","west","annex"],"state":"incomplete"},"used":[]}],"tests":[]}}}
+}
+</script>
+<script>
+const byId = id => document.getElementById(id)
+const runs = JSON.parse(byId("runs").textContent)
+const names = {east:"East",west:"West",annex:"Annex"}
+const show = keys => keys.map(k => names[k]).join(" and ")
+const bool = value => value === null ? "Unknown" : value ? "Yes" : "No"
+const get = name => JSON.parse(document.querySelector('input[name="'+name+'"]:checked').value)
+const explanations = {
+  incomplete: ["Eligibility incomplete","Comparison paused","The Annex could qualify. Confirm its video setup before applying either priority."],
+  tie: ["Tie",null,"Both rooms are quiet. Distance cannot break the tie under this routine."],
+  acoustics: ["One room survives",null,"Quiet wins over the shorter walk to West."],
+  distance: ["One room survives",null,"The shortest walk takes precedence over the organizer’s stated priority."]
+}
+function display() {
+  const walk = get("walk")
+  const saved = runs[JSON.stringify([get("video"),walk])]
+  const t = saved.forecast.trace
+  const final = t.steps.find(s => s.name === "room")
+  const r = final.result
+  const rows = byId("rooms")
+  rows.replaceChildren()
+  for (const option of saved.program.situation.options) {
+    const tr = rows.insertRow()
+    const title = document.createElement("th")
+    title.scope = "row"
+    title.textContent = names[option.key]
+    tr.append(title)
+    const p = option.properties
+    for (const v of [p.seats,bool(p.quiet),p.walk,bool(p.video)]) tr.insertCell().textContent = v
+    if (option.key === "annex") tr.lastElementChild.dataset.change = ""
+  }
+  byId("policy").textContent = walk ?
+    "Hypothetical override. Try the shortest walk first." :
+    "Default. Apply the organizer’s stated priority."
+  const [state,choice,why] = explanations[r.state] || explanations[r.first[0]]
+  byId("state").textContent = state
+  byId("choice").textContent = choice || show(r.kept)
+  byId("why").textContent = why
+  byId("possible").textContent = t.eligibility.possible.map(k => names[k]).join(", ")
+  for (const [id,name] of [["quiet","acoustics"],["distance","distance"]]) {
+    const comparison = t.tests.find(c => c.name === name)
+    byId(id).textContent = comparison ? show(comparison.supported) : "Not run"
+  }
+  byId("used").textContent = {discussion:"Quiet first",nearby:"Shortest walk first"}[final.used[0]] || "Eligibility"
+  byId("run").textContent = JSON.stringify(saved,null,2)
+}
+document.querySelectorAll("input").forEach(el => el.addEventListener("change",display))
+display()
+</script>
+</body>
+</html>

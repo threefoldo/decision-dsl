@@ -1,0 +1,110 @@
+{
+  "all": {
+    "early": {
+      "alignedOnly": 66,
+      "bothSides": 26,
+      "noAnchor": 154,
+      "rivalOnly": 39
+    },
+    "first": [
+      "18538",
+      "744",
+      "21",
+      "15205",
+      "2894",
+      "6504",
+      "4794"
+    ],
+    "full": {
+      "alignedOnly": 86,
+      "bothSides": 46,
+      "noAnchor": 116,
+      "rivalOnly": 37
+    },
+    "n": 285,
+    "original": {
+      "alignedOnly": 85,
+      "bothSides": 40,
+      "noAnchor": 123,
+      "rivalOnly": 37
+    },
+    "rival": [
+      "16830",
+      "6464",
+      "7292",
+      "18872"
+    ],
+    "rules": {
+      "advice": {
+        "conditional": 3,
+        "incomplete": 4
+      },
+      "fairness": {
+        "incomplete": 4,
+        "sensitivity": 2
+      },
+      "peerExample": {
+        "conditional": 8,
+        "incomplete": 4
+      },
+      "perceivedCost": {
+        "conditional": 3,
+        "incomplete": 4
+      },
+      "priorCommitment": {
+        "conditional": 6,
+        "incomplete": 2
+      },
+      "trustRequirement": {
+        "conditional": 6,
+        "incomplete": 15
+      },
+      "trustThreshold": {
+        "sensitivity": 2
+      }
+    },
+    "tested": 52
+  },
+  "gaps": {
+    "early": {
+      "alignedOnly": 2,
+      "bothSides": 2,
+      "noAnchor": 12
+    },
+    "first": [
+      "15205",
+      "2894",
+      "6504",
+      "4794"
+    ],
+    "full": {
+      "alignedOnly": 2,
+      "bothSides": 2,
+      "noAnchor": 12
+    },
+    "n": 16,
+    "original": {
+      "noAnchor": 16
+    },
+    "rival": [],
+    "rules": {
+      "advice": {
+        "conditional": 2
+      },
+      "peerExample": {
+        "conditional": 1,
+        "incomplete": 1
+      },
+      "perceivedCost": {
+        "incomplete": 2
+      },
+      "priorCommitment": {
+        "conditional": 2
+      },
+      "trustRequirement": {
+        "incomplete": 2
+      }
+    },
+    "tested": 6
+  }
+}

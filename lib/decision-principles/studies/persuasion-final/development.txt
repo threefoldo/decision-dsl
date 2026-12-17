@@ -1,0 +1,372 @@
+51 7n5x Recipient took the fundraising role
+52 5 Social issues and relief abroad
+53 3 General interest in donating
+54 5r4 Familiar with the charity
+55 3 Asked about the mission
+56 11r10n7 Noncash gifts and basic needs
+57 7r6 Had heard of the charity
+58 7r6 Interest in getting involved
+59 11 Volunteering and overseas work
+60 15z10n5 Tutoring and hands-on help
+61 1r0 Immediate appeal for task earnings
+62 9 Possible future support
+63 15d13 Direct program spending
+64 7 Matching another donor
+65 17n7 Children lacking basic necessities
+66 11r2q5 Administrative costs and another charity
+67 5r4 Past donations through online tasks
+68 11n7 Hardship facing children
+69 -r8q11 Program expenses and overseas work
+70 9n7 Help for families in crisis
+71 9 Unclear instructions about giving
+72 15z14 Preference for local causes
+73 13z12n9 Disaster recovery and volunteering
+74 7 Matching the fundraiser’s pledge
+75 5x Preference for domestic charities
+76 11z10 Questions about the fundraiser
+77 15r14q9 Salaries and education programs
+78 13z12d9 Financial health of the charity
+79 5r4 Payment procedure
+80 7r6 Familiarity with child relief
+81 5r4 Disaster relief donations
+82 7q5 Checking how the money is used
+83 11z10n7b9 Children’s charities and a small pension
+84 7 International reach and financial reports
+85 11n7 Domestic hunger and splitting donations
+86 5r2 Previous support for a hospital
+87 15z14n7 Distress about children’s hardship
+88 9 Past gift during a different task
+89 7r6 Fundraising methods
+90 7z6 Children and the future
+91 9r8 Request for background information
+92 3x Asked for a charity and amount
+93 15n3 News from abroad and local giving
+94 11q5 Review of charity ratings
+95 5 Domestic work and another cause
+96 9r2n5 Equal opportunity for children
+97 5 Comparison with another organization
+98 7 Interest in the cause
+99 9r8 Concerns about overlapping charities
+100 5r4 Interest in helping children
+101 9n5 Lack of parental support
+102 11r0d5 Doubts about funds reaching beneficiaries
+103 15r14n7b13 Reduced income and family obligations
+104 15r8n13 Children affected by war
+105 13 Response to a personal appeal
+106 19z10d15 Concerns about misuse of funds
+107 9r8n5 School charities and hardship
+108 1z0 Opening offer including zero
+109 17r16n11 Food needs and news coverage
+110 7 Rare donations
+111 9n1 Children’s nutrition and small gifts
+112 7b1x Limited cash and reversed roles
+113 1r0 Request for part of the payment
+114 1r0 Opening appeal for children abroad
+115 7x Familiarity with the charity
+116 3r2 Given to the charity before
+117 5z4 Asked about the charity
+118 15r14n11 Recalled children living in danger
+119 13n7b11 Volunteering on a tight budget
+120 17r16 Farm animals as aid
+121 1r0 Opening appeal for a share
+122 7r6n5 Importance of relief work
+123 7r6 Past donations to children’s charities
+124 7z6n5 Children with few resources
+125 13r12d11 Concerns about administrative spending
+126 11x Past interest in giving
+127 15r2n13 Checking the charity’s work
+128 9x Conditional response to an appeal
+129 9x Payment source unclear
+130 7z6 Recognized the charity
+131 3r2 Request after a greeting
+132 23r22 Sports conversation before the appeal
+133 3 Conditional support for donations
+134 17r16n15d13 Concern about relief in a war zone
+135 13r12d9 Worried about a fake website
+136 11r10 Nonfinancial charity and mutual obligations
+137 13z12q5 How contributions are used
+138 9r6 Requested background on the organization
+139 15r12d5 Concern about hurricane relief
+140 15r2q9 Local partners and funding
+141 7r4 Asked which cause would benefit
+142 15z14q7 Nonprofit status and the effect of a gift
+143 9 Past gifts for sick children
+144 11z10n9 Need for relief in Syria
+145 9 Asked the fundraiser for a suggestion
+146 9z8n5 Reaction to distressing news
+147 13r10b11s11 Could afford only a small amount
+148 11n9d7 Relief amid concerns about spending
+149 3 Early expression of willingness
+150 17z14 Questions about domestic work
+151 9r8n7 Child hunger and food distribution
+152 5 Interest in international relief
+153 3 Tentative support
+154 19r18d9 Previous sponsorship and delivery concerns
+155 9z6d7 Delivery through the task
+156 3r2 Early request for a contribution
+157 5r4 Conversation about the task
+158 7r6n5 Importance of children’s welfare
+159 9 Asked about typical gifts
+160 7r6 Personal views on charity
+161 17 Small gifts instead of snacks
+162 -x Confusion over which payment existed
+163 5x Previously supported this charity
+164 7r6 Remembered the organization
+165 11d7 Experience with misused donations
+166 7r6n5 Responsibility to care for children
+167 5 Initial reaction to the cause
+168 15r14 Preference for low overhead
+169 11n9 Serious problems facing children
+170 11r10n9 Hurricane damage and domestic relief
+171 5 Previously gave to other charities
+172 3r2 Proposed joint giving
+173 15r14n11 Childhood cancer and another charity
+174 9z8q5 Keeping the whole payment explicitly allowed
+175 11n7 Choosing among charities
+176 7 Early appeal after small talk
+177 5 Asked about money raised
+178 13 Past donations and international work
+179 5r4n3 Reaction to children’s circumstances
+180 11r8q9 Charity efficiency
+181 15q7 Administration and sponsorship
+182 9 Asked about monthly contributions
+183 5r4 Charity’s concern for children
+184 17z16 Convenient payroll deduction
+185 19z18 Domestic relief work
+186 15r14n11d5 Domestic hunger and overhead
+187 3r2 Familiar with the charity
+188 3r2 Approval of the organization
+189 7x Recipient also asked for a gift
+190 11d5 Previous experience with fraud
+191 11r10 Favorite charities and longevity
+192 11z10 Asked about the donation process
+193 11r4 Bonus treated as personal money
+194 17r12d9 Evidence of program impact
+195 15z14q7 Share of donations reaching children
+196 7r6 Unspecified cause at first request
+197 5x General offer to help children
+198 9 Questions about the intended beneficiaries
+199 3x Heard of donations through the task
+200 17z16n11 Local projects and children abroad
+201 11r10 Concern about high salaries elsewhere
+202 17r16 Interest in visiting a facility
+203 21n5b3x Family needs and hunger relief
+204 17r16n1 Rounding up for charity
+205 3 Asked the other person to give
+206 15z8n7 Children’s future and global reach
+207 13z12n9 Local children as a priority
+208 3r0 Asked for information about the charity
+209 7r6 Unfamiliar organization
+210 13n3d7 Hunger and misdirected donations
+211 9r8n5b7 Household bills and displaced children
+212 5q3 Preference for direct food aid
+213 9n7 Importance of helping children
+214 9r8 Occasional charitable giving
+215 3r0n1 Moral importance of supporting the charity
+216 15z14n7q9 Relief at home and abroad
+217 7 Campus representatives and joint giving
+218 9n5 Safe housing for children
+219 9r8 Faith and geographic reach
+220 1r0 Immediate request for task pay
+221 3 Conditional interest in giving
+222 13 Regular support for local groups
+223 13n9 Malnutrition and indirect aid
+224 13 Cost of supporting one child
+225 19r14n7q13 Childhood poverty and legitimacy
+226 7 Sponsoring individual children
+227 11r10n9 Need for help and domestic programs
+228 15z14n1 Vulnerable children and past giving
+229 3r2 Asked to share earnings
+230 3x General willingness to donate for children
+231 3r2 Appeal for part of task pay
+232 5x Declined further information
+233 19r18n7q15 Child hunger and delivery checks
+234 9r8 Previous gift to an animal shelter
+235 15z14n13q11 Helping children and program spending
+236 15r14n11 Importance of the charity’s work
+237 17z16 Discussion of water shortages
+238 11z10x Fundraiser encouraged keeping the bonus
+239 9r8q1 Use of funds and refugee support
+240 1 Early request without payment terms
+241 7n5 Interest in helping the organization
+242 13z12 Frequent donations elsewhere
+243 3 Initial willingness to contribute
+244 9r8q5 Financial reporting and trust
+245 17z16n7 Hunger and previous donations
+246 15r12 Geographic reach and donation levels
+247 7r6 Legal help and daily support
+248 15r14 Interest in low administrative costs
+249 15r14 Regular giving elsewhere
+250 11z10q5 Distribution of donations
+251 17z16 Familiarity with the organization
+252 15r6n7q13 Local needs and reaching families
+253 13r12n5q9 Charity transparency
+254 9r8n3 Children’s suffering and small gifts
+255 5n3 Importance of caring for children
+256 7 Discussion of an amount
+257 11r10 Asked about refugee support
+258 15n7 Children born into difficult circumstances
+259 11r10 Domestic reach and number served
+260 9n5 Hardship overseas
+261 17n7 Happiness from helping others
+262 7 Questioned priorities
+263 9r8 Countries receiving relief
+264 1r0 Request for two dollars
+265 9z8 Asked how to help
+266 9r8d7 Charity expenses and a bonus
+267 7x Financial hesitation
+268 1r0 Opening request for reward money
+269 15r14n13 Recent parent and previous donor
+270 9r2q5 Direct services and donated funds
+271 5n3 Support for helping children
+272 11r10 Worthy cause after casual conversation
+273 13r12 Past help after a hurricane
+274 9r8 New experience with a paid chat
+275 1r0 Opening request for earnings
+276 13r12n3 Importance of caring for children
+277 3 Early willingness to contribute
+278 11r10d9 Uncertainty about legitimacy
+279 17z16 Research before donating
+280 7 Asked about countries served
+281 17x Inconsistent discussion of several charities
+282 23z20n3 Basic needs and education
+283 15n11 Family separation and reunification
+284 7 Asked for a website
+285 7x Unclear source of income requested
+286 17z16q9 Financial disclosure and volunteering
+287 3q1 Share of funds reaching children
+288 15 Asked about domestic work
+289 7r0 Geographic scope of relief
+290 15z14q11 Checked the allocation online
+291 15z14b13q11 Limited giving budget and salary costs
+292 13q3 Sponsorship and minimum gifts
+293 3 Asked about the charity’s work
+294 7r6 Past gifts when money was available
+295 -r12b5q15 Income target and delivery procedure
+296 17z16n15t11 Children hurt by conflict
+297 11z10t7 Preference for domestic animal charities
+298 9 Children in the United States
+299 1 Tentative response to the opening appeal
+300 13 Sponsorship and television adverts
+301 3r2 Familiarity with the charity
+302 5x Unclear wording and timing
+303 19 Asked about matching contributions
+304 1r0 Immediate appeal for part of earnings
+305 15n11 Previous giving and child hardship
+306 7r6 Familiarity with relief work
+307 11n5 Volunteering and vulnerable children
+308 7 Asked about feeding children
+309 11n9 Food, clothing and shelter
+310 -r0n11q13 Child sponsorship and allocation
+311 11n5 Children facing hardship
+312 13q11 Regular giving and use of funds
+313 17r16 First experiences earning online
+314 3r0 Asked about the charity’s work
+315 7 Past fundraising experience
+316 11x Ambiguous reply to payment request
+317 7q5 Request received outside the task
+318 5q3 Share reaching children
+319 9r8 Coffee spending and giving
+320 7 Past giving to local groups
+321 7z6 Initial reaction to the program
+322 11 Previous gifts and Syrian aid
+323 1 Early willingness to give
+324 7 Recognition of the charity
+325 5r4 Little information before the appeal
+326 15r4n3q11 Ensuring help reaches children
+327 7 Interested in the charity’s mission
+328 9 Familiarity with the charity
+329 15r14n13 Support after television appeals
+330 -z16d15 Prior experience with fraud
+331 7z6 Reaction to news about children
+332 1 Early interest in making a donation
+333 15 Conditional support after research
+334 9 Asked how to get involved
+335 -x Unrelated replies to the appeal
+336 15r14 Asked about ways to contribute
+337 17r16n5 Hunger and unstable housing
+338 5z4 Local hospital as an alternative
+339 11r10n9 Moral duty to help children
+340 1r0 Request for part of task payment
+341 9n7 Safety and medical care
+342 19r18 Parenthood and caring for others
+343 11r10 Asked about the study instructions
+344 21r12q17 Crisis response and operating costs
+345 13r12q9 Allocation of donations
+346 21z20n19b13 Concern about separated families
+347 7r0q3 Unclear beneficiaries
+348 -r16q19 Rights and use of funds
+349 17n15d15 Education and use of donations
+350 7 Wanted more research
+351 1r0 Opening appeal from task earnings
+352 9 Asked how to help
+353 7 International mission and support
+354 5 Early support for helping a child
+355 13r12n9 Importance of children’s charities
+356 3 Preference for another charity
+357 17r12n13b13 Transparent reporting and financial limits
+358 13z12q3 Trust and a minimum contribution
+359 11r10n3q7 Hurricane aftermath and reputation
+360 11b7q9 Proposed amount seemed expensive
+361 5 Early willingness to help
+362 3r2 Appeal after a greeting
+363 11 Previous volunteering for children
+364 15r14n9q7 Clean water and charity reputation
+365 19r14n11 Children’s suffering and domestic work
+366 9 Past charitable giving
+367 5n3 Children’s need for help
+368 15 Mentoring children
+369 9r8 Regular charitable giving
+370 15z12n3b11 Small budget and vulnerable children
+371 19z18q7 Hypothetical dollar and program share
+372 13r12 Existing support for another charity
+373 1 Immediate agreement
+374 15r14n7q7 Local needs and confidence in charity
+375 11 Past donation to this organization
+376 7r4 Asked about programs at home
+377 17z16n1 Food security and education
+378 11q9 Purpose of donations
+379 15z14n11q7 Program share and children’s future
+380 11r6 Volunteering and tax treatment
+381 5r4 Request to hear the proposal
+382 13r12n9 Witnessed poverty abroad
+383 -z4q5 Staffing costs and earmarking
+384 19n5 International partnerships
+385 9r8 Regular animal shelter donations
+386 11z10n9 Greater concern for local children
+387 13r12n11 Importance of helping children
+388 11z10q5 Nonprofit status and children helped
+389 15r14q9 Legitimacy and history
+390 19r18n9q13 Volunteer work and regulation
+391 9 Existing monthly gifts
+392 5 Initial reaction to the cause
+393 9q5 Charity handling of contributions
+394 15r6n11q9 Children working and charity reputation
+395 13 Compassion as a parent
+396 9 Support for familiar charities
+397 15x Recipient seeking a donation agreement
+398 1r0 Immediate task payment request
+399 11n9 Children affected by disasters
+400 3r0x Confusion about incentives
+401 5q3 Reputation of the charity
+402 19z18n7 Importance of children’s causes
+403 9 Interest in worthwhile causes
+404 21n9 Interest in overseas relief
+405 13r12n11d5 Relief overseas and overhead concerns
+406 21r16n7 Child hunger and a new organization
+407 13r10n5 Children growing up in war zones
+408 3n1 Importance of giving time or money
+409 3x Tentative interest before more details
+410 11r10 Hearing about disaster relief
+411 7r2 Current charitable giving habits
+412 17z16d15 Concern about overhead
+413 11 Children served by the organization
+414 17n11 Poverty and inequality
+415 17 Interest in several charitable causes
+416 5 Preference for other causes
+417 11 Uncertain about the task reward
+418 9r8 Cost of meals compared with coffee
+419 17n7 Interest in community support
+420 19d15 Financial transparency and executive spending
+421 17q7 Confusion over which charity would benefit
+422 9 Tentative interest in giving

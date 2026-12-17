@@ -1,0 +1,374 @@
+{
+  "A31": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "B",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "A39": {
+    "fit": "contrary",
+    "grade": "bothSides",
+    "observed": "A",
+    "priority": [
+      "B"
+    ],
+    "reversePriority": [
+      "A"
+    ],
+    "swappedCheck": {
+      "fit": "single",
+      "grade": "bothSides"
+    },
+    "without": [
+      [
+        "priorAct",
+        []
+      ]
+    ]
+  },
+  "A41": {
+    "fit": "contrary",
+    "grade": "noAnchor",
+    "observed": "A",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "single",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "A42": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "A",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "A43": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "A",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "A45": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "B",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "A46": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "A",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "A50": {
+    "fit": "open",
+    "grade": "bothSides",
+    "observed": "B",
+    "priority": [
+      "A"
+    ],
+    "reversePriority": [
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "bothSides"
+    },
+    "without": [
+      [
+        "priorAct",
+        []
+      ]
+    ]
+  },
+  "E39": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "B",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "E40": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "B",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "E47": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "A",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "E63": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "A",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "E71": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "B",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "E75": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "B",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "R54": {
+    "fit": "open",
+    "grade": "bothSides",
+    "observed": "A",
+    "priority": [
+      "A"
+    ],
+    "reversePriority": [
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "bothSides"
+    },
+    "without": [
+      [
+        "priorAct",
+        []
+      ]
+    ]
+  },
+  "R55": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "B",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "R61": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "B",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "R72": {
+    "fit": "open",
+    "grade": "alignedOnly",
+    "observed": "A",
+    "priority": [
+      "A"
+    ],
+    "reversePriority": [
+      "A"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "rivalOnly"
+    },
+    "without": [
+      [
+        "routine",
+        []
+      ]
+    ]
+  },
+  "R78": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "B",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  },
+  "R79": {
+    "fit": "open",
+    "grade": "noAnchor",
+    "observed": "A",
+    "priority": [
+      "A",
+      "B"
+    ],
+    "reversePriority": [
+      "A",
+      "B"
+    ],
+    "swappedCheck": {
+      "fit": "open",
+      "grade": "noAnchor"
+    },
+    "without": []
+  }
+}

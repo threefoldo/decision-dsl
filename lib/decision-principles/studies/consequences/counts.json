@@ -1,0 +1,31 @@
+{
+  "cases": 8,
+  "combinations": 752,
+  "directRobust": 1,
+  "fullRobust": 0,
+  "grade": {
+    "open": 10
+  },
+  "reuse": {
+    "activityRestores": 1,
+    "attendanceFeasible": 1,
+    "complianceLasts": 1,
+    "exchangeBuildsSupport": 2,
+    "exposureMatters": 1,
+    "practiceSuffices": 2,
+    "preparationTransfers": 1,
+    "remainingRequirementsMet": 3,
+    "resourceUsedWell": 5,
+    "responseReceived": 2,
+    "timePutToUse": 2
+  },
+  "routeRobust": 0,
+  "screened": 11,
+  "steps": 21,
+  "tests": 10,
+  "via": {
+    "neither": 4,
+    "recorded": 2,
+    "rival": 4
+  }
+}

@@ -1,5 +1,5 @@
 name = "decision_principles"
-version = "1.6.0"
+version = "1.7.0"
 defaultTargets = ["DecisionPrinciples"]
 
 [[lean_lib]]
@@ -9,3 +9,7 @@ roots = ["DecisionPrinciples", "DecisionPrinciples.Foundations", "DecisionPrinci
 [[lean_exe]]
 name = "narrative-graph-v2"
 root = "DecisionPrinciples.V2.Runner"
+
+[[lean_exe]]
+name = "survey-reversal-v1"
+root = "DecisionPrinciples.V2.SurveyRunner"

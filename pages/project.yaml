@@ -69,9 +69,20 @@ pages:
       - learning/notebooks/decision-dsl/functional-v0.6/data/single-cycle-01/results.json
       - learning/notebooks/decision-dsl/functional-v0.6/data/two-loop-experiments-01/results.json
       - pages/research.py
+      - pages/verification.py
+      - pages/repair.py
+      - pages/repair_program.py
+      - pages/properties.py
+      - pages/PropertyTrace.lean
+      - pages/narrative.py
+      - pages/narrative_review.py
       - pages/problems.psv
       - pages/CaseTrace.lean
       - pages/case_runs.py
+      - pages/DonationTrace.lean
+      - pages/pfg_turns.psv
+      - pages/pfg_trace.py
+      - pages/pfg_reader.py
       - .claude/skills/decision-translate/SKILL.md
       - pages/studies.yaml
       - design/knowledge-library-plan.md

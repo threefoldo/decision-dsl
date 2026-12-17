@@ -1,0 +1,198 @@
+{
+ "format": "ratchet-notebook/1",
+ "id": "nb_d28d048d1dbd",
+ "rev": 378,
+ "project": "decision-dsl",
+ "machine": "norman-msi49",
+ "dir_path": "",
+ "title": "1215-lean-representation",
+ "settings": {
+  "backend": "codex",
+  "mode": "ask",
+  "style": "standard",
+  "model": "",
+  "effort": "",
+  "dialog_tools": true,
+  "rlm": true,
+  "subagent_backend": "",
+  "subagent_model": ""
+ },
+ "updated_at": "2026-12-15T20:00:21.849Z",
+ "cells": [
+  {
+   "id": "c_cf5b4d8d",
+   "runner": "llm",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "My understanding is Lean can represent and verify any logic, just like Physics to the real world. Even though Physics laws cannot determine how the real-world works, those laws are the core of everything. I hope Lean can play the same role in any domain/tasks processed by LLM. The small kernel represented in Lean will represent the basic rules/logic and composited rules/logic, ensure all the implementations are bind to those verified rules/laws. Without the Lean kernel, the execution of LLM (skills, scripts) will lose the foundation, they can do anything but not unified and cannot be verified once they reach certain level of complexity. Only a Lean kernel can guarantee that no matter how complex the system is, all the rules are composed of verified rules, and the whole system is verified and can be predicted."
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "I think your intuition captures a fundamental architectural principle for building complex LLM systems.\n\n**The more powerful and flexible the LLM becomes, the more valuable a small, stable, formally verified foundation becomes.**\n\nI would refine your physics analogy slightly.\n\n## 1. Lean as the foundation of an artificial world\n\n| Physical world | LLM-driven system |\n|---|---|\n| Mathematical logic | Lean's trusted kernel |\n| Fundamental physical laws | Verified domain principles |\n| Derived physical laws | Composed rules and theorems |\n| Initial conditions | Structured inputs and evidence |\n| Physical experiments | Empirical evaluation |\n| Engineering | Skills, scripts and applications |\n| Physical constraints | Enforced execution constraints |\n\nAn engineer can invent a new machine without inventing new physical laws. Similarly, an LLM should be able to construct a new application without independently inventing its fundamental reasoning rules.\n\nThere is one critical difference. **Nature automatically obeys physical laws. Software must be architecturally constrained to obey its formal rules.**\n\nThat is the central engineering challenge.\n\n## 2. The architecture I would pursue\n\n```text\n          LLM skills and applications\n                       │\n          Structured representations\n                       │\n           Composed domain rules\n                       │\n          Fundamental principles\n                       │\n            Lean's trusted kernel\n```\n\nEach layer builds on the guarantees established beneath it.\n\n| Layer | Responsibility |\n|---|---|\n| Lean kernel | Check the validity of formal proofs |\n| Fundamental principles | Establish reusable operations and invariants |\n| Composed rules | Prove that combining operations preserves required properties |\n| Domain representations | Express domain-specific knowledge and assumptions |\n| LLM | Translate unstructured information into structured data |\n| Execution layer | Enforce verified operations and prevent bypasses |\n\nThe important property is **compositional verification**.\n\nSuppose we establish that an initial state satisfies an invariant and every permitted operation preserves that invariant.\n\nWe can then prove by induction that **any finite sequence of permitted operations preserves the invariant**, regardless of how many operations are involved.\n\nThat is how a small foundation can provide guarantees about enormously complex systems.\n\n## 3. DecisionDSL already demonstrates this principle\n\nI inspected [LayeredContext.lean](lib/decision-principles/DecisionPrinciples/V1/LayeredContext.lean) and rechecked its proofs using the project's pinned Lean 4.36 toolchain.\n\nConsider the rule that information obtained after a decision must never influence its forward prediction.\n\nThe project establishes this progressively through three theorems.\n\n| Theorem | Guaranteed property |\n|---|---|\n| `activeClaims_excludes_non_earlier` | Later evidence cannot enter the active claims |\n| `resolveProperty_cutoff_sound` | Later evidence cannot change property resolution |\n| `evaluate_cutoff_sound` | Later evidence cannot change the complete evaluation |\n\nI also proved a stronger generalization in memory, without modifying the repository.\n\n> Given identical earlier claims in the same order and all other inputs unchanged, arbitrary changes to the remaining claims leave the entire evaluation trace unchanged.\n\nLean accepted the proof using only its standard axioms.\n\nThis is precisely the kind of reusable law you are describing. It applies across domains, policies, options and knowledge hierarchies.\n\n## 4. Where the guarantee ends\n\nI tested a hypothetical travel decision with two routes.\n\n- Route A takes five minutes.\n- Route B takes nine minutes.\n- The policy favors shorter travel when the traveler is in a hurry.\n\n| Evidence supplied | Lean result |\n|---|---|\n| No evidence of urgency | A and B remain possible |\n| Urgency reported after the decision | A and B remain possible |\n| Urgency reported before the decision | A selected |\n\nThe verified rule behaves exactly as intended.\n\nBut suppose an LLM incorrectly translates a later observation into an earlier observation. Lean will faithfully derive the wrong real-world conclusion from that incorrectly encoded premise.\n\nThis exposes three distinct responsibilities.\n\n- **Formal correctness** — Does the conclusion follow from the premises?\n- **Representational correctness** — Do the premises faithfully represent reality?\n- **Empirical validity** — Do the proposed principles explain actual behavior?\n\nLean can establish the first. The other two require additional evidence and validation. The [Lean reference on validating proofs](https://lean-lang.org/doc/reference/4.36.0/ValidatingProofs/) explicitly discusses this distinction.\n\n## 5. Can everything ultimately be verified?\n\nLean is extraordinarily expressive, but no general computational system can automatically settle every possible question about arbitrary programs. Lean's own mathematical library formally proves the [undecidability of the halting problem](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/Halting.html).\n\nLean is also one of several systems capable of providing a small trusted proof kernel, alongside systems such as [Rocq](https://rocq-prover.org/about).\n\nNevertheless, your architectural objective remains achievable in a meaningful form.\n\nWe can guarantee that every **accepted operation** satisfies specified laws, provided that we establish the relevant proofs, verify their composition and prevent execution from bypassing those laws.\n\nWe can even guarantee properties of unpredictable systems. An LLM may produce an unpredictable sequence of proposals while every accepted proposal satisfies a predictable set of constraints.\n\n## 6. The broader vision for DecisionDSL\n\nI would elevate the following into a foundational design principle for the project.\n\n> **Every consequential result must be derivable from explicit evidence, declared assumptions and verified operations. Every composition must preserve the invariants required by its application.**\n\nUnder this principle, the knowledge library becomes increasingly valuable as it grows. New tasks reuse established principles. New principles extend the range of expressible tasks. New proofs strengthen existing guarantees.\n\nThe LLM provides flexibility. Lean provides consistency. Empirical investigation provides grounding in reality.\n\n**The ultimate objective is to allow intelligence to scale in complexity without requiring trust to scale at the same rate.**"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "llm",
+     "usage": {
+      "prompt_tokens": 653498,
+      "completion_tokens": 5390,
+      "total_tokens": 658888,
+      "cost": 0,
+      "model": "codex",
+      "seconds": 168.4,
+      "backend": "codex",
+      "mode": "ask",
+      "rlm": true,
+      "python_steps": 0,
+      "subagents": 0,
+      "compactions": 0
+     },
+     "session": "01a27b3a-e281-77c3-82bf-d2dd7bca587a",
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_81b57744",
+   "runner": "llm",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "On top of the Lean kernel, there will be artifact graph and skill library, then all kinds of processes for tasks. The whole system is built layer by layer, and each layer can be verified directly or indirectly. So, the system can evolve without losing control. The self-improvement and growing only means the addition of compositions of existing rules."
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "I would make **verified composition the mechanism of self-improvement**.\n\nThe most powerful aspect of your architecture is that a verified process can itself become a reusable skill. The system can recursively build higher-level capabilities while keeping its trusted foundation small.\n\n## 1. The architecture\n\n```text\n         Complex task processes\n                   │\n          Composed skills\n                   │\n     Artifact graph + Skill library\n                   │\n       Verified domain principles\n                   │\n          Lean proof kernel\n```\n\n| Layer | Responsibility | Verification |\n|---|---|---|\n| Lean kernel | Logical soundness | Proof checking |\n| Principles | Fundamental operations and invariants | Direct proofs |\n| Artifact graph | Evidence, dependencies and provenance | Structural and semantic constraints |\n| Skill library | Reusable transformations | Input and output contracts |\n| Processes | Coordination of skills | Compositional proofs |\n\nHigher layers can inherit guarantees from lower layers without repeatedly proving everything from scratch.\n\n## 2. The fundamental law of composition\n\nSuppose we have two verified skills.\n\n```text\nSkill A: P → Q\nSkill B: R → S\n```\n\nIf we can prove `Q → R`, we can construct another verified skill.\n\n```text\nSkill C = B ∘ A\n\nSkill C: P → S\n```\n\nI implemented this general composition principle in memory and checked it with Lean 4.36. Lean accepted the composition proof without any axioms.\n\nThe resulting skill can participate in further compositions. There is no predetermined limit on the depth of this construction.\n\n## 3. Where control must be enforced\n\nI also tested this idea against DecisionDSL's existing [Properties.lean](lib/decision-principles/DecisionPrinciples/V1/Properties.lean).\n\nIts `noReplacement` theorem establishes that the `extend` operation preserves existing reasons.\n\nI proved a generalization in Lean.\n\n> Any finite sequence of plain `extend` operations preserves every original reason.\n\nThen I tested two hypothetical routes, where A is faster and B is cheaper.\n\n| Composition | Result |\n|---|---|\n| Extend speed reasoning with cost reasoning | Conflict between A and B |\n| Same composition followed by a filter removing speed | B survives alone |\n\nLean verified the distinction.\n\nBoth operations are available in the library. Their composition can nevertheless lose the original preservation guarantee.\n\n**The composition rules themselves must therefore specify which guarantees survive composition.**\n\n## 4. Self-improvement as a recursive process\n\n```text\nObserve an unsolved task\n          ↓\nDiscover a new composition\n          ↓\nVerify its contracts\n          ↓\nEvaluate its effectiveness\n          ↓\nRegister it as a versioned skill\n          ↓\nReuse it in more complex processes\n          ↺\n```\n\nThe artifact graph records how each capability was constructed, which assumptions it depends on, which guarantees it inherits and which evaluations support its usefulness.\n\nThis gives the system two complementary forms of memory.\n\n- **Artifact graph** — what the system knows and how it knows it.\n- **Skill library** — what the system can do and under what conditions.\n\n## 5. The boundary of autonomous evolution\n\nI would distinguish three kinds of growth.\n\n| Change | Admission requirement |\n|---|---|\n| New composition of existing skills | Verified contracts |\n| New derived principle | Proof from existing principles |\n| New fundamental assumption | Explicit review and versioned foundation change |\n\nThe first two can support autonomous growth. The third changes the foundation itself.\n\nEven a formally correct composition needs empirical evaluation to establish whether it improves task performance. The mechanism that selects skills must also obey verified constraints.\n\nI would express the overarching design principle as follows.\n\n> **The system may autonomously expand what it can do, provided every new capability is derivable from its existing foundation, preserves the required invariants, and remains traceable through the artifact graph.**\n\nUnder this architecture, self-improvement becomes the discovery, verification and accumulation of reusable compositions. The system can grow in capability without proportionally growing the amount of logic we must trust."
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "llm",
+     "usage": {
+      "prompt_tokens": 599273,
+      "completion_tokens": 6544,
+      "total_tokens": 605817,
+      "cost": 0,
+      "model": "codex",
+      "seconds": 189.8,
+      "backend": "codex",
+      "mode": "ask",
+      "rlm": true,
+      "python_steps": 0,
+      "subagents": 0,
+      "compactions": 0
+     },
+     "session": "01a27b3d-ec01-72e0-8993-7c23577e77e4",
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_8620fdfa",
+   "runner": "llm",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "Compression is the ultimate form of intelligence. So, that means finding the simplest representation (the most general solution) of any problem is the goal for all tasks. However, when actually executing a solution, we don't want to start everything from scratch, but reusing existing patterns composed of basic rules/solutions, so then we can get a valid solution while at the same reaching that solution within minimal time. That's the two constraints for any complex project, reliable solutions and fast execution. "
+    }
+   ],
+   "output": [
+    {
+     "mime": "application/vnd.ratchet.rlm-trace+json",
+     "meta": {},
+     "data": "{\"backend\": \"codex\", \"model\": \"codex\", \"mode\": \"ask\", \"seconds\": 187.9, \"usage\": {\"prompt_tokens\": 440846, \"completion_tokens\": 6846, \"total_tokens\": 447692, \"cost\": 0.0, \"model\": \"codex\"}, \"steps\": [], \"subagents\": [], \"compactions\": [], \"friction_nudge\": \"Harness friction detected (2 user correction(s)) — run refine(dry_run=True) to preview improvements.\"}"
+    },
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "I think this gives us a fundamental design principle for the entire system.\n\n> **Compress knowledge into general principles. Accumulate verified compositions to accelerate execution.**\n\nThese are two complementary forms of intelligence.\n\n- **Abstraction** eliminates the need to learn the same underlying principle repeatedly.\n- **Reuse** eliminates the need to discover the same solution repeatedly.\n\nA system needs both to become increasingly capable and efficient.\n\n## 1. The two objectives\n\n| | Knowledge representation | Solution execution |\n|---|---|---|\n| Objective | Minimum independent rules | Minimum execution cost |\n| Mechanism | Abstraction and generalization | Composition and reuse |\n| Accumulated asset | Verified principles | Verified skills |\n| Quality measure | Explanatory coverage per rule | Time to a valid solution |\n\nThe simplest representation and the fastest implementation can be very different. A short program that exhaustively searches for a solution could take enormous time to execute.\n\nThis is why the skill library can grow substantially while the fundamental rule library remains small.\n\n## 2. The architecture\n\n```text\n           Task-specific processes\n                      │\n           Specialized solutions\n                      │\n              Composed skills\n                      │\n             Reusable patterns\n                      │\n           Fundamental principles\n                      │\n              Lean proof kernel\n\n    Generalization ↓       ↑ Specialization\n    Compression            Faster execution\n```\n\nIntelligence develops in both directions.\n\n**Downward**, the system discovers common structures among different solutions and compresses them into more general principles.\n\n**Upward**, the system constructs increasingly specialized solutions from those principles and retains useful compositions for future execution.\n\nThe artifact graph connects the two directions through explicit derivations and dependencies.\n\n## 3. A concrete example from DecisionDSL\n\nI tested this idea against [LayeredContext.lean](lib/decision-principles/DecisionPrinciples/V1/LayeredContext.lean).\n\nThe existing general evaluator collects observations and applicable background knowledge before resolving a property.\n\nAn existing theorem, `observed_dominates_priors`, establishes that matching direct observations dominate background assumptions.\n\nThis permits a faster implementation.\n\n```text\nCollect matching earlier observations\n    │\n    ├── Observations exist\n    │       └── Resolve observations directly\n    │\n    └── No observations\n            └── Consult permitted background knowledge\n```\n\nI implemented this optimization in memory and proved its equivalence using Lean 4.36.\n\n```lean\ntheorem evaluateFast_eq\n    (pol : Policy) (kh : KnowledgeHierarchy)\n    (ctx : ObservedContext) :\n    evaluateFast pol kh ctx = evaluate pol kh ctx\n```\n\nLean verified equality for every input, including the complete decision trace, provenance, conflicts and validation errors.\n\nI then benchmarked both implementations using 20 premises and 1,000 synthetic background rules.\n\n| Directly observed premises | Original | Optimized | Speedup |\n|---|---:|---:|---:|\n| 20 of 20 | 1.972 ms | 0.202 ms | **9.77×** |\n| 10 of 20 | 1.895 ms | 1.029 ms | **1.84×** |\n| 0 of 20 | 1.847 ms | 1.851 ms | 1.00× |\n\nThese are median timings across 12 synthetic benchmark trials. No repository files were changed.\n\nThe interesting result is that **an existing verified principle allowed us to eliminate unnecessary computation without introducing any new domain assumption.**\n\n## 4. Self-improvement becomes a continuous cycle\n\n```text\nSolve a problem\n       ↓\nIdentify reusable patterns\n       ↓\nExtract general principles\n       ↓\nVerify their correctness\n       ↓\nConstruct efficient compositions\n       ↓\nVerify their equivalence\n       ↓\nRegister and reuse them\n       ↓\nSolve more complex problems\n       ↺\n```\n\nEvery successful cycle can contribute to either or both objectives.\n\n- **Knowledge improvement** — fewer independent principles explain more problems.\n- **Execution improvement** — fewer computational steps produce equivalent results.\n\nThe skill library effectively stores the results of previous problem-solving efforts, including work that would otherwise have to be rediscovered.\n\n## 5. The optimization objective\n\nI would formulate the system's execution objective as:\n\n\\[\n\\underset{s \\in \\mathcal S}{\\operatorname{minimize}}\n\\quad \\operatorname{ExecutionCost}(s,x)\n\\]\n\nsubject to\n\n\\[\n\\operatorname{Verified}(s)\n\\quad\\land\\quad\n\\operatorname{Applicable}(s,x)\n\\quad\\land\\quad\n\\operatorname{SatisfiesSpecification}(s,x)\n\\]\n\nReliability is a hard constraint. Efficiency is the optimization objective among valid solutions.\n\nAt the knowledge level, we seek the smallest set of independent principles that preserves the required distinctions and explanatory coverage across tasks.\n\n## 6. What a mature intelligent system looks like\n\nAs the system evolves, ideally:\n\n- The **Lean foundation** remains small and stable.\n- The **principle library** becomes more general.\n- The **artifact graph** becomes richer and more interconnected.\n- The **skill library** becomes more specialized and efficient.\n- The **execution engine** becomes better at selecting applicable compositions.\n- The **average cost of solving familiar problems** decreases.\n\nA particularly useful test for an optimization is whether removing it would increase execution time while leaving the specified result unchanged.\n\nUltimately, I would summarize your vision this way.\n\n> **Intelligence is the ability to compress accumulated knowledge into reusable principles and expand those principles into reliable solutions with minimal computational effort.**\n\nThe system becomes more intelligent when it needs fewer independent assumptions to understand more problems and less repeated work to solve them."
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "llm",
+     "usage": {
+      "prompt_tokens": 440846,
+      "completion_tokens": 6846,
+      "total_tokens": 447692,
+      "cost": 0,
+      "model": "codex",
+      "seconds": 187.9,
+      "backend": "codex",
+      "mode": "ask",
+      "rlm": true,
+      "python_steps": 0,
+      "subagents": 0,
+      "compactions": 0,
+      "friction_nudge": "Harness friction detected (2 user correction(s)) — run refine(dry_run=True) to preview improvements."
+     },
+     "session": "01a27b47-6778-70a3-9114-65fd398c0945",
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_0295ff4a",
+   "runner": "llm",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "Find one example from DecisionDSL project covering everything from the lowest level to the highest level."
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "# One complete example — Why drive twelve hours for Easter?\n\n[HappyDB case 78836](pages/own/site/case-78836.html) demonstrates nearly every layer of your proposed architecture, including how the system evolves while preserving existing capabilities.\n\n**Problem statement.** A person planned to stay away from their family at Easter because visiting required six hours of driving each way. They changed their mind and drove home. They never explained why.\n\nDecisionDSL examines three alternatives.\n\n| Option | Action | Travel | Availability |\n|---|---|---:|---|\n| A | Visit family in person | 720 minutes | Yes |\n| B | Stay away | 0 minutes | Yes |\n| C | Join by video | 0 minutes | Unknown |\n\nC is a hypothetical alternative introduced to test the explanation. The recorded choice is A.\n\n## 1. The complete architecture\n\n```text\nLevel 8   Research question and human-readable explanation\n                             ↑\nLevel 7   Case execution, evaluation and publication\n                             ↑\nLevel 6   Skill library and process model\n                             ↑\nLevel 5   Artifact graph and evidence dependencies\n                             ↑\nLevel 4   Domain-specific reasoning\n                             ↑\nLevel 3   Composed decision principles\n                             ↑\nLevel 2   Fundamental decision operations\n                             ↑\nLevel 1   Lean proof kernel\n```\n\nLet's follow this particular decision through every level.\n\n## 2. Level 1 — Lean proof kernel\n\nThe foundation is Lean 4.36, which checks that formal proofs follow from their definitions and assumptions.\n\nFor example, [Interaction.lean](lib/decision-principles/DecisionPrinciples/Interaction.lean#L51) contains this theorem.\n\n```lean\ntheorem remoteCannotSharePlace (a : Activity) (n : Nat) (e : Bool) :\n    (offers .liveRemote a n e).presence = false := rfl\n```\n\nUnder the defined model, remote communication cannot provide physical presence.\n\nI rechecked this theorem. Lean accepts it without any axioms.\n\nThis is a small, reusable law that knows nothing about Easter, families or this particular decision.\n\n## 3. Level 2 — Fundamental decision operations\n\n[Foundations/Choice.lean](lib/decision-principles/DecisionPrinciples/Foundations/Choice.lean#L31) defines a basic operation.\n\n```lean\ndef eliminateByAspect {α : Type}\n    (hasAspect : α → Bool) (options : List α) : List α :=\n  let hits := options.filter hasAspect\n  if hits.isEmpty then options else hits\n```\n\nThe principle is simple.\n\n- Keep alternatives satisfying a preferred property.\n- Preserve all alternatives if none satisfies it.\n- Preserve ties.\n\nApplied to our case, assuming video is available:\n\n```text\nInitial alternatives             [A, B, C]\nPrefer family contact            [A, C]\nPrefer physical presence         [A]\n```\n\nThe same operation can be used in purchasing, transportation, employment or virtually any other decision domain.\n\n## 4. Level 3 — Composed decision principles\n\n[ChoiceRules.lean](lib/decision-principles/DecisionPrinciples/ChoiceRules.lean#L8) composes this fundamental operation into an arbitrarily long sequence of preferences.\n\n```lean\ndef prioritizeAspects {α : Type}\n    (menu : List α) (aspects : List (α → Bool)) : List α :=\n  aspects.foldl\n    (fun choices aspect =>\n      Basic.eliminateByAspect aspect choices) menu\n```\n\nI additionally proved the following properties in memory using Lean, without modifying the repository.\n\n- Any finite sequence of these preferences preserves at least one alternative when starting with a nonempty menu.\n- Appending preferences cannot introduce previously eliminated alternatives.\n- Adding physical presence after contact can only narrow the possible and guaranteed survivors, even with unknown availability.\n\nThis is **compositional verification**. The guarantees hold regardless of how many preferences are composed.\n\n## 5. Level 4 — Domain-specific reasoning\n\n[Interaction.lean](lib/decision-principles/DecisionPrinciples/Interaction.lean#L43) introduces knowledge about communication channels and activities.\n\nLean derives these features for the Easter case.\n\n| Option | Contact | Physical presence | Shared on-site activity | Low effort |\n|---|---|---|---|---|\n| A | Yes | Yes | Yes | No |\n| B | No | No | No | Yes |\n| C, if available | Yes | No | No | Yes |\n\nThe library then composes different priorities using the same underlying operation.\n\n```lean\n| .contact =>\n    [Features.contact]\n\n| .presence =>\n    [Features.contact, Features.presence]\n\n| .presenceFirst =>\n    [Features.contact, Features.presence, Features.light]\n```\n\nThe system can now test competing explanations without changing the fundamental decision operations.\n\n## 6. Level 5 — Artifact graph\n\nThe case's actual dependency structure can be reconstructed from the project files.\n\n```text\nHappyDB 78836\n      │\n      ├── Problem statement\n      ├── Source evidence\n      ├── Alternative actions\n      ├── Relationship evidence\n      └── Interaction conditions\n                │\n                ▼\n        Structured factors\n                │\n                ▼\n        Lean reasoning trace\n                │\n                ├── Candidate goals\n                ├── Candidate motives\n                ├── Rival explanations\n                └── Conditional predictions\n                            │\nRecorded choice ────────────┤\n                            ▼\n                     Scored results\n                            │\n                            ▼\n                    Published case\n```\n\nEach artifact has a corresponding implementation.\n\n| Artifact | Project file |\n|---|---|\n| Problem statement | [problems.psv](pages/problems.psv#L24) |\n| Evidence and original alternatives | [cases.psv](lib/decision-principles/studies/reconstruction-100/cases.psv#L24) |\n| Hypothetical video alternative | [challenges.psv](lib/decision-principles/studies/reconstruction-100/challenges.psv#L12) |\n| Relationship evidence | [context.psv](lib/decision-principles/studies/motives-100/context.psv#L24) |\n| Interaction conditions | [plans.psv](lib/decision-principles/studies/interaction/plans.psv#L3) |\n| Frozen reasoning results | [traces.jsonl](lib/decision-principles/studies/interaction/traces.jsonl#L2) |\n| Published explanation | [Case 78836](pages/own/site/case-78836.html) |\n\nThis dependency graph provides traceability. The current implementation enforces much of it through shared identifiers, validation, checksums and replay tests.\n\n## 7. Level 6 — Skill library\n\nThe [skill registry](library/index.v1.yaml#L41) defines reusable capabilities above these artifacts.\n\n| Skill | Responsibility |\n|---|---|\n| `decision-translate` | Translate source material into structured factors |\n| `case-input` | Load and validate factors |\n| `case-trace` | Execute Lean reasoning |\n| `case-batch` | Process collections of decisions |\n| `build-pages` | Generate human-readable results |\n| `check-cases-and-pages` | Verify consistency with saved results |\n\nThe [translation skill](.claude/skills/decision-translate/SKILL.md) explicitly excludes inferred motives, rankings and conclusions from its output.\n\nFor this case, the saved factors already exist, so execution requires no LLM call.\n\nThe LLM can contribute to the system while the reasoning remains reproducible independently of the model.\n\n## 8. Level 7 — Complete task process\n\nThe [case workflow](library/catalog.v1.md) composes the skills into a complete research process.\n\n```text\nLoad evidence\n     ↓\nValidate structured factors\n     ↓\nGenerate candidate goals\n     ↓\nGenerate candidate motives\n     ↓\nSearch for unresolved distinctions\n     ↓\nCompare interaction priorities\n     ↓\nScore against the recorded choice\n     ↓\nVerify and publish\n```\n\nThe actual case goes through four reasoning runs.\n\n| Run | Question | Result |\n|---|---|---|\n| Goals | Could family connection explain the decision? | A and C |\n| Motives | Could maintaining a relationship explain it? | A and C |\n| Alternatives | Can the existing motive paths break the tie? | Unresolved |\n| Interaction | Could physical presence distinguish the actions? | A |\n\nThe fourth capability resolves a distinction that the earlier capabilities could not resolve, conditional on the proposed preference.\n\n## 9. Level 8 — Answer the original human question\n\nHere are the results I reproduced using the project's Lean driver.\n\n| Hypothesis | Video unavailable | Video available |\n|---|---|---|\n| Want family contact | A | A, C |\n| Prefer physical presence after contact | A | A |\n| Want a shared on-site activity | A | A |\n| Prefer low effort after contact | A | C |\n| Put low effort first | B | C |\n\nThe resulting explanation is meaningful to a human reader.\n\n> Wanting family contact alone cannot distinguish driving home from joining remotely when video is available. Wanting physical presence or participating in an on-site activity can distinguish them. The person's actual reason remains unknown.\n\nThe system also identifies the next useful research question. Did the family want to do something together that required being physically present?\n\n## 10. How the system actually evolved\n\nThis is particularly relevant to your vision of self-improvement.\n\nI compared the archived DecisionDSL releases **1.6.0 and 1.7.0** and verified their checksums.\n\n| Component | Evolution from 1.6 to 1.7 |\n|---|---|\n| Fundamental choice operations | Unchanged |\n| Composed choice rules | Unchanged |\n| Evidence rules | Unchanged |\n| Motive rules | Unchanged |\n| Original case inputs | Unchanged |\n| Interaction reasoning | Added |\n| Interaction study and checks | Added |\n\nI also replayed the study using the existing compiled library and pinned Lean toolchain.\n\n- **100 historical results remained identical.**\n- All 29 interaction traces matched their saved results.\n- Changing the recorded answer from A to B preserved the forward predictions.\n- Giving C the same physical opportunities as A preserved the tie.\n- Removing channel information preserved uncertainty.\n\nThe additional proofs were checked in memory. No repository files were changed. The replay used frozen project inputs because the original HappyDB CSV was unavailable locally.\n\n## 11. What this demonstrates about your architecture\n\nDecisionDSL already exhibits a substantial part of your proposed architecture.\n\n| Layer | Current verification mechanism |\n|---|---|\n| Lean kernel | Formal proof checking |\n| Fundamental principles | Executable definitions and selected proofs |\n| Composed principles | Proofs and behavioral checks |\n| Domain knowledge | Explicit definitions, assumptions and proofs |\n| Artifact dependencies | Validation, provenance and checksums |\n| Skills | Input contracts and regression tests |\n| Processes | End-to-end replay |\n| Human explanations | Evidence review and empirical evaluation |\n\nThe remaining architectural opportunity is to formalize more of the artifact dependencies, skill contracts and process composition rules in Lean itself. The current system does not yet provide an end-to-end formal proof covering all those layers.\n\nThere is also an important lesson from the release comparison. Growth required both composing existing operations and introducing explicit knowledge about physical interaction. The latter deserves separate review because it adds assumptions about the domain.\n\n**The Easter case demonstrates how a system can grow from a tiny, general operation into a meaningful explanation of human behavior while preserving its previous capabilities and making its assumptions inspectable.**"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "llm",
+     "usage": {
+      "prompt_tokens": 1704622,
+      "completion_tokens": 11604,
+      "total_tokens": 1716226,
+      "cost": 0,
+      "model": "codex",
+      "seconds": 310.6,
+      "backend": "codex",
+      "mode": "ask",
+      "rlm": true,
+      "python_steps": 0,
+      "subagents": 0,
+      "compactions": 0
+     },
+     "session": "01a27b42-1e1e-7620-bb35-19549a0c2476",
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_e294faad",
+   "runner": "llm",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": ""
+    }
+   ],
+   "output": [],
+   "meta": {}
+  }
+ ]
+}

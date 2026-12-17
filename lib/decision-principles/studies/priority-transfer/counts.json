@@ -1,0 +1,42 @@
+{
+  "earlier": {
+    "changes": [],
+    "grade": {
+      "match": 28,
+      "open": 24,
+      "rival": 5
+    },
+    "n": 57,
+    "source": {
+      "conflict": 3,
+      "noReason": 21,
+      "single": 33
+    },
+    "unranked": {
+      "conflict": 3,
+      "noReason": 21,
+      "single": 33
+    }
+  },
+  "new": {
+    "changes": [
+      "Sa7kj8e",
+      "Sagdkvu"
+    ],
+    "grade": {
+      "match": 3,
+      "open": 7
+    },
+    "n": 10,
+    "source": {
+      "conflict": 6,
+      "noReason": 1,
+      "single": 3
+    },
+    "unranked": {
+      "conflict": 8,
+      "noReason": 1,
+      "single": 1
+    }
+  }
+}

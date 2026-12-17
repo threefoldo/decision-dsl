@@ -741,7 +741,7 @@ def build() -> None:
 
     <section>
       <h2>Data in the Lean studies</h2>
-      <p><a href="cases.html">HappyDB and Wikipedia</a> supply the 100 retrospective decisions. <a href="run-masked.html">A separate vote study</a> used masked rationales. Psych-101 provides <a href="run-risk.html">gambling</a>, <a href="run-time.html">timing</a>, <a href="run-explore.html">exploration</a> and <a href="run-pilot.html">rating</a> trials. <a href="run-casino.html">CaSiNo</a> records proposals and priorities. Each experiment includes the location of the saved record.</p>
+      <p><a href="cases.html">HappyDB and Wikipedia</a> supply 100 original decisions, 20 new accounts and two interaction controls. The <a href="run-persuasion.html">PersuasionForGood pilot</a> adds 19 donation conversations. A <a href="run-persuasion50.html">follow-up on 50 more conversations</a> tests what a small gift leaves and whether it helps. The <a href="run-persuasionfinal.html">final 438 cases</a> complete the <a href="pfg-inventory.html">1,017-record inventory</a>. The <a href="run-transfer.html">transfer test</a> compares 57 decisions in HappyDB and Scruples. The <a href="run-priority.html">priority study</a> revisits these and adds 10 decisions. The <a href="run-effectiveness.html">effectiveness study</a> tests 130 assumptions about what the actions can achieve. The <a href="run-consequences.html">consequences study</a> follows ten possible chains beyond the immediate decision. The <a href="run-rivals.html">rival motives study</a> compares 13 decisions and seven hypothetical menus. The <a href="run-follow.html">follow-up study</a> checks later decisions in eight accounts and 183 timing sequences. The <a href="run-narrative.html">three-source pilot</a> checks 90 accounts and retains 43 comparisons. <a href="run-masked.html">A separate vote study</a> used masked rationales. Psych-101 provides <a href="run-risk.html">gambling</a>, <a href="run-time.html">timing</a>, <a href="run-explore.html">exploration</a> and <a href="run-pilot.html">rating</a> trials. <a href="run-casino.html">CaSiNo</a> records proposals and priorities. Each experiment includes the location of the saved record.</p>
       <h2>Source Corpora (<code>corpus/</code>)</h2>
       <div class="card-grid">
         <div class="card">
@@ -864,7 +864,8 @@ def build() -> None:
     """
 
     overview_body = research.overview()
-    experiments_body = research.study_index() + experiments_body
+    studies = research.generate()
+    experiments_body = research.study_index(research.case_count(studies)) + experiments_body
     structure_body += workspace_body
     pages = {
         "index.html": page_shell("Overview", "index.html", overview_body, built_at, last_event_id),
@@ -875,7 +876,7 @@ def build() -> None:
         "structure.html": page_shell("Workspace & History", "structure.html", structure_body, built_at, last_event_id),
     }
 
-    for name, (title, body) in research.generate().items():
+    for name, (title, body) in studies.items():
         pages[name] = page_shell(title, name, body, built_at, last_event_id)
 
     OUT_DIR.parent.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,30 @@
+id|counterpart|window|task|A|B|C|assumptions|gap
+78633|Family|Future beach gathering|onSite|T,?,?,?|A,?,?,?|T,?,?,?|Both properties could host the gathering. Selling alone offers no meeting in this test.|Does ownership add anything to an equally available rental?
+78836|Family|Easter visit|onSite|T,y,720,?|A,y,0,n|R,?,0,n|Two six-hour legs. Staying away excludes contact in this comparison. Video is a proposed low-effort option.|Was video available, and did the family want a shared physical activity?
+74380|School staff|Appreciation lunch|onSite|T,y,?,y|T,?,?,n|A,?,?,?|Helping takes extra work. Both attendance options allow meeting staff. Sending food alone assumes no direct interaction.|Was helping important beyond being present?
+71958|Longtime friend|Reunion|live|T,y,?,?|A,?,0,n|R,?,0,n|Treat the reunion as in person. A phone call could allow a live conversation.|Could a call have provided the same experience?
+74323|Father|Visit after a year|live|T,y,?,?|A,?,0,n|R,?,0,n|Treat the visit as in person. A low-effort video conversation is a test.|Could they connect remotely and did either want to share a place?
+72276|Partner|Birthday outing|onSite|T,y,?,?|T,?,?,?||Both activities could take place together. The dinner is hypothetical.|Which activity would the partner prefer?
+72988|Parents|Reunion after a year|onSite|T,y,?,?|A,?,0,n|T,?,0,n|Both households could host the reunion. The second venue shifts travel to the parents.|Could the parents travel, and whose costs mattered?
+45651|Coworkers|First meeting|live|T,y,?,?|M,?,0,n||Email is treated as asynchronous. Its current availability is unreported.|Was meeting required or preferred?
+110046|Partner|Weeknight|live|R,y,0,n|T,n,?,?||The speaker explicitly ruled out an in-person meeting. Distance alone would not establish that.|The blocked alternative prevents a preference comparison.
+97528|Coworkers|Workday|?|?,y,0,n|?,?,?,y||The office option assumes additional preparation before leaving. Neither channel is reported.|No social objective or workplace interaction is specified.
+114065|Delivery staff|Delivery window|onSite|?,y,0,n|A,?,?,y||The office option assumes extra preparation and absence from home. A delivery may be contactless.|Does receiving the appliances require personal contact?
+119038|Coworkers|Workday|?|?,y,0,n|?,?,?,y||Assume extra preparation for an office day. Household chores are a later outcome.|No evidence of a social objective or communication channel.
+121398|Coworkers|Rainy workday|?|?,y,0,n|?,?,?,y||Assume additional preparation for going out in the rain. The contact channel is unspecified.|Was rain a deciding consideration or a benefit noticed later?
+125234|Partner|Morning departure|onSite|T,y,0,n|M,?,0,n||The test task is a physical farewell. A text message is asynchronous.|Was an embrace important before the decision?
+90416|Sister|Visit|live|T,y,?,y|R,?,0,n||Assume extra trip preparation for the interstate visit. Video could support conversation.|Would remote conversation satisfy the purpose of seeing her?
+90825|Grandmother|Visit|live|T,y,?,?|R,?,0,n||Compare the opportunity to talk. The photographs appeared during the visit.|Did they plan to share an experience requiring physical presence?
+94422|Spouse|Ultrasound appointment|onSite|T,y,?,?|R,?,?,?||Remote participation is a test with unknown access. The task is attending at the same site.|Would the clinic permit remote participation?
+95511|Family|Trip home|live|T,y,?,y|R,?,0,n||Assume extra preparation for the flight. Assume a video call could allow conversation.|Did seeing family require being together in person?
+100084|Younger brother|Visit|live|T,y,?,?|R,?,0,n||A phone conversation is hypothetical. The brother’s later excitement is excluded.|Could a phone call have served the same aim?
+90057|Friend|Show|onSite|T,y,?,?|A,?,?,?||Alone means no contact with this friend during the event.|Did the writer prefer company or simply attend together?
+90534|Family|Festival|onSite|T,y,?,?|A,?,?,?||Solo attendance excludes family contact in this test.|Was attending together important to anyone?
+91416|Friends|Concert|onSite|T,y,?,?|A,?,?,?||Both options offer music. Solo attendance removes contact with the friends.|What does company add to seeing the same artist?
+92235|Father and brother|Game|live|T,y,?,?|T,?,0,n||The hypothetical home gathering is co-located and includes a live broadcast.|Would the venue matter if they could watch together at home?
+92464|Friends|Show|onSite|T,y,?,?|A,?,?,?||Both options could offer access to the performers. Only one includes friends.|Does seeing the performers explain the choice of companions?
+93638|Daughter|Contact that day|live|R,y,0,n|M,?,0,n||Compare real-time conversation with asynchronous text.|Was hearing her voice an advance goal?
+94621|Mother|Day of the call|live|R,y,0,n|T,?,?,?||The visit is hypothetical. Travel and feasibility are unknown.|Could they meet that day?
+94695|Former partner|Contact that day|live|R,y,0,n|M,?,0,n||The test distinguishes a live conversation from asynchronous messages.|Was a live exchange needed?
+96383|Mother|Mother’s Day|live|R,y,0,n|R,?,0,n||Both remote modes offer a live conversation. The rule ignores visual detail.|Did seeing each other matter beyond hearing each other?
+96529|Mother|Conversation|live|R,y,0,n|T,?,?,?||A visit is hypothetical. Its travel burden and availability are unknown.|Was phone contact preferred or simply available?

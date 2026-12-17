@@ -1,0 +1,665 @@
+{
+  "byDataset": {
+    "Amazon": {
+      "baseline": {
+        "conflict": 0,
+        "contrary": 2,
+        "open": 16,
+        "single": 1,
+        "unscored": 4
+      },
+      "candidate": {
+        "conflict": 0,
+        "contrary": 2,
+        "open": 16,
+        "single": 1,
+        "unscored": 4
+      },
+      "menus": {
+        "confirmed": {
+          "conflict": 0,
+          "contrary": 1,
+          "open": 6,
+          "single": 0,
+          "unscored": 0
+        },
+        "unknown": {
+          "conflict": 0,
+          "contrary": 1,
+          "open": 10,
+          "single": 1,
+          "unscored": 4
+        }
+      }
+    },
+    "HappyDB": {
+      "baseline": {
+        "conflict": 1,
+        "contrary": 0,
+        "open": 15,
+        "single": 4,
+        "unscored": 0
+      },
+      "candidate": {
+        "conflict": 1,
+        "contrary": 0,
+        "open": 15,
+        "single": 4,
+        "unscored": 0
+      },
+      "menus": {
+        "assumed": {
+          "conflict": 1,
+          "contrary": 0,
+          "open": 14,
+          "single": 4,
+          "unscored": 0
+        },
+        "explicit": {
+          "conflict": 0,
+          "contrary": 0,
+          "open": 1,
+          "single": 0,
+          "unscored": 0
+        }
+      }
+    },
+    "PersuasionForGood": {
+      "baseline": {
+        "conflict": 6,
+        "contrary": 33,
+        "open": 161,
+        "single": 47,
+        "unscored": 0
+      },
+      "candidate": {
+        "conflict": 0,
+        "contrary": 9,
+        "open": 235,
+        "single": 3,
+        "unscored": 0
+      },
+      "menus": {
+        "explicit": {
+          "conflict": 3,
+          "contrary": 11,
+          "open": 40,
+          "single": 16,
+          "unscored": 0
+        },
+        "request": {
+          "conflict": 3,
+          "contrary": 22,
+          "open": 121,
+          "single": 31,
+          "unscored": 0
+        }
+      }
+    },
+    "Reddit SHP": {
+      "baseline": {
+        "conflict": 0,
+        "contrary": 0,
+        "open": 12,
+        "single": 1,
+        "unscored": 23
+      },
+      "candidate": {
+        "conflict": 0,
+        "contrary": 0,
+        "open": 12,
+        "single": 1,
+        "unscored": 23
+      },
+      "menus": {
+        "confirmed": {
+          "conflict": 0,
+          "contrary": 0,
+          "open": 6,
+          "single": 0,
+          "unscored": 4
+        },
+        "unknown": {
+          "conflict": 0,
+          "contrary": 0,
+          "open": 6,
+          "single": 1,
+          "unscored": 19
+        }
+      }
+    },
+    "Scruples": {
+      "baseline": {
+        "conflict": 7,
+        "contrary": 3,
+        "open": 13,
+        "single": 24,
+        "unscored": 0
+      },
+      "candidate": {
+        "conflict": 4,
+        "contrary": 3,
+        "open": 14,
+        "single": 26,
+        "unscored": 0
+      },
+      "menus": {
+        "assumed": {
+          "conflict": 2,
+          "contrary": 1,
+          "open": 4,
+          "single": 7,
+          "unscored": 0
+        },
+        "explicit": {
+          "conflict": 5,
+          "contrary": 2,
+          "open": 9,
+          "single": 17,
+          "unscored": 0
+        }
+      }
+    },
+    "Stack Exchange": {
+      "baseline": {
+        "conflict": 0,
+        "contrary": 1,
+        "open": 12,
+        "single": 1,
+        "unscored": 19
+      },
+      "candidate": {
+        "conflict": 0,
+        "contrary": 1,
+        "open": 12,
+        "single": 1,
+        "unscored": 19
+      },
+      "menus": {
+        "confirmed": {
+          "conflict": 0,
+          "contrary": 0,
+          "open": 5,
+          "single": 0,
+          "unscored": 1
+        },
+        "unknown": {
+          "conflict": 0,
+          "contrary": 1,
+          "open": 7,
+          "single": 1,
+          "unscored": 18
+        }
+      }
+    }
+  },
+  "changes": {
+    "donations": {
+      "conflict-contrary": 5,
+      "conflict-single": 1,
+      "contrary-open": 29,
+      "single-open": 45
+    },
+    "general": {
+      "conflict-contrary": 5,
+      "conflict-single": 4,
+      "contrary-open": 29,
+      "single-open": 46
+    }
+  },
+  "chat": {
+    "different": 33,
+    "same": 128,
+    "unknown": 86
+  },
+  "groups": [
+    {
+      "cases": [
+        "PFG-497",
+        "PFG-15413",
+        "PFG-14311",
+        "PFG-2813",
+        "PFG-3529",
+        "PFG-14789",
+        "PFG-17302",
+        "PFG-7209",
+        "PFG-19078",
+        "PFG-13578",
+        "PFG-7539",
+        "PFG-1500",
+        "PFG-15601",
+        "PFG-14290",
+        "PFG-7660",
+        "PFG-2995",
+        "PFG-992",
+        "PFG-5624",
+        "PFG-9955",
+        "PFG-8344"
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "menu": "explicit",
+      "observed": {
+        "G": 9,
+        "K": 11
+      }
+    },
+    {
+      "cases": [
+        "PFG-2244",
+        "PFG-2501"
+      ],
+      "kept": [
+        "K"
+      ],
+      "menu": "explicit",
+      "observed": {
+        "G": 1,
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-13782",
+        "PFG-14107",
+        "PFG-15746",
+        "PFG-20123",
+        "PFG-12542",
+        "PFG-18955",
+        "PFG-19099",
+        "PFG-10055",
+        "PFG-6831",
+        "PFG-15624",
+        "PFG-2412",
+        "PFG-3631",
+        "PFG-11728",
+        "PFG-18352",
+        "PFG-7843",
+        "PFG-6281",
+        "PFG-9387",
+        "PFG-11831",
+        "PFG-18372",
+        "PFG-9002",
+        "PFG-11851",
+        "PFG-8364",
+        "PFG-10433",
+        "PFG-6979",
+        "PFG-11319",
+        "PFG-18103",
+        "PFG-16546",
+        "PFG-13477",
+        "PFG-16668",
+        "PFG-4162",
+        "PFG-15830",
+        "PFG-5665"
+      ],
+      "kept": [
+        "G"
+      ],
+      "menu": "request",
+      "observed": {
+        "G": 19,
+        "K": 13
+      }
+    },
+    {
+      "cases": [
+        "PFG-2543",
+        "PFG-17785",
+        "PFG-17080",
+        "PFG-20043",
+        "PFG-7949",
+        "PFG-6109",
+        "PFG-8199",
+        "PFG-11279",
+        "PFG-5927",
+        "PFG-16830",
+        "PFG-7292",
+        "PFG-8054",
+        "PFG-8074",
+        "PFG-17403",
+        "PFG-17613",
+        "PFG-8655",
+        "PFG-5460",
+        "PFG-12189",
+        "PFG-19410",
+        "PFG-9447",
+        "PFG-15952",
+        "PFG-16118",
+        "PFG-18036",
+        "PFG-4041",
+        "PFG-4894",
+        "PFG-3201",
+        "PFG-16810"
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "menu": "request",
+      "observed": {
+        "G": 14,
+        "K": 13
+      }
+    },
+    {
+      "cases": [
+        "PFG-3854",
+        "PFG-2481",
+        "PFG-7782",
+        "PFG-10950",
+        "PFG-12996",
+        "PFG-20711",
+        "PFG-10225",
+        "PFG-10725",
+        "PFG-908",
+        "PFG-6647",
+        "PFG-1154",
+        "PFG-3936",
+        "PFG-11238",
+        "PFG-19716",
+        "PFG-9124",
+        "PFG-15932",
+        "PFG-4466",
+        "PFG-18662",
+        "PFG-12036",
+        "PFG-17953",
+        "PFG-951",
+        "PFG-11525",
+        "PFG-19310",
+        "PFG-3914",
+        "PFG-14596",
+        "PFG-6464",
+        "PFG-2833",
+        "PFG-15020",
+        "PFG-12126",
+        "PFG-14474",
+        "PFG-17738",
+        "PFG-2669",
+        "PFG-1480",
+        "PFG-6197",
+        "PFG-3283",
+        "PFG-8302",
+        "PFG-5077",
+        "PFG-17242",
+        "PFG-7021",
+        "PFG-12014",
+        "PFG-1032",
+        "PFG-1605",
+        "PFG-5137",
+        "PFG-6939",
+        "PFG-13538",
+        "PFG-17342",
+        "PFG-13618",
+        "PFG-11566",
+        "PFG-1667",
+        "PFG-11485",
+        "PFG-2588",
+        "PFG-5278",
+        "PFG-4874",
+        "PFG-14270",
+        "PFG-16271",
+        "PFG-10930",
+        "PFG-5197",
+        "PFG-10369",
+        "PFG-11095",
+        "PFG-11075",
+        "PFG-12315",
+        "PFG-143",
+        "PFG-17038",
+        "PFG-2793",
+        "PFG-16228",
+        "PFG-14616",
+        "PFG-163",
+        "PFG-14702",
+        "PFG-11465",
+        "PFG-8736",
+        "PFG-16850",
+        "PFG-6444",
+        "PFG-3731",
+        "PFG-5805",
+        "PFG-18724",
+        "PFG-2854",
+        "PFG-20812",
+        "PFG-19267",
+        "PFG-21",
+        "PFG-15645",
+        "PFG-6171",
+        "PFG-13842",
+        "PFG-2711",
+        "PFG-12057",
+        "PFG-15665",
+        "PFG-13721",
+        "PFG-3303",
+        "PFG-1834",
+        "PFG-16444",
+        "PFG-6323",
+        "PFG-16321",
+        "PFG-7082",
+        "PFG-9912",
+        "PFG-5725"
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "menu": "request",
+      "observed": {
+        "G": 57,
+        "K": 37
+      }
+    },
+    {
+      "cases": [
+        "PFG-1540",
+        "PFG-8220",
+        "PFG-18784",
+        "PFG-16166",
+        "PFG-14189",
+        "PFG-18744",
+        "PFG-11647",
+        "PFG-5865",
+        "PFG-2184",
+        "PFG-1215",
+        "PFG-7271",
+        "PFG-4567",
+        "PFG-18143",
+        "PFG-3016",
+        "PFG-868",
+        "PFG-11136",
+        "PFG-15226",
+        "PFG-6527"
+      ],
+      "kept": [
+        "G"
+      ],
+      "menu": "request",
+      "observed": {
+        "G": 11,
+        "K": 7
+      }
+    },
+    {
+      "cases": [
+        "PFG-8676",
+        "PFG-599",
+        "PFG-18311",
+        "PFG-13122"
+      ],
+      "kept": [
+        "G"
+      ],
+      "menu": "explicit",
+      "observed": {
+        "G": 2,
+        "K": 2
+      }
+    },
+    {
+      "cases": [
+        "PFG-14917",
+        "PFG-19922",
+        "PFG-7681",
+        "PFG-9871",
+        "PFG-5705",
+        "PFG-13884",
+        "PFG-10991",
+        "PFG-11953",
+        "PFG-3386",
+        "PFG-12274",
+        "PFG-8800",
+        "PFG-7640",
+        "PFG-6007",
+        "PFG-2649",
+        "PFG-17676",
+        "PFG-8424",
+        "PFG-6383",
+        "PFG-3874",
+        "PFG-2284",
+        "PFG-8404"
+      ],
+      "kept": [
+        "G"
+      ],
+      "menu": "explicit",
+      "observed": {
+        "G": 13,
+        "K": 7
+      }
+    },
+    {
+      "cases": [
+        "PFG-12379",
+        "PFG-183",
+        "PFG-12078",
+        "PFG-14250",
+        "PFG-7164",
+        "PFG-12420",
+        "PFG-19119",
+        "PFG-3241",
+        "PFG-744",
+        "PFG-19036",
+        "PFG-11688",
+        "PFG-2392",
+        "PFG-13985",
+        "PFG-3771",
+        "PFG-475",
+        "PFG-15145",
+        "PFG-5420",
+        "PFG-14958",
+        "PFG-2753",
+        "PFG-4487"
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "menu": "explicit",
+      "observed": {
+        "G": 13,
+        "K": 7
+      }
+    },
+    {
+      "cases": [
+        "PFG-1959",
+        "PFG-18538"
+      ],
+      "kept": [
+        "K"
+      ],
+      "menu": "request",
+      "observed": {
+        "G": 1,
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-17466"
+      ],
+      "kept": [
+        "K"
+      ],
+      "menu": "explicit",
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-14433",
+        "PFG-12788",
+        "PFG-4834"
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "menu": "explicit",
+      "observed": {
+        "G": 3
+      }
+    },
+    {
+      "cases": [
+        "PFG-14830",
+        "PFG-4365",
+        "PFG-9934"
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "menu": "request",
+      "observed": {
+        "G": 2,
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-18872"
+      ],
+      "kept": [
+        "K"
+      ],
+      "menu": "request",
+      "observed": {
+        "G": 1
+      }
+    }
+  ],
+  "review": {
+    "domain": 8,
+    "general": 3,
+    "input": 11,
+    "record": 4,
+    "unknown": 13
+  },
+  "scopes": {
+    "baseline": {
+      "conflict": 14,
+      "contrary": 39,
+      "open": 229,
+      "single": 78,
+      "unscored": 46
+    },
+    "donations": {
+      "conflict": 8,
+      "contrary": 15,
+      "open": 303,
+      "single": 34,
+      "unscored": 46
+    },
+    "general": {
+      "conflict": 5,
+      "contrary": 15,
+      "open": 304,
+      "single": 36,
+      "unscored": 46
+    }
+  }
+}

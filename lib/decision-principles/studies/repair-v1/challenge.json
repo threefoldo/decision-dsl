@@ -1,0 +1,2202 @@
+{
+  "assignments": [
+    {
+      "count": 8,
+      "match": 134,
+      "mismatch": 11
+    },
+    {
+      "count": 4,
+      "match": 134,
+      "mismatch": 13
+    },
+    {
+      "count": 4,
+      "match": 135,
+      "mismatch": 12
+    },
+    {
+      "count": 8,
+      "match": 135,
+      "mismatch": 14
+    },
+    {
+      "count": 20,
+      "match": 136,
+      "mismatch": 13
+    },
+    {
+      "count": 26,
+      "match": 136,
+      "mismatch": 15
+    },
+    {
+      "count": 8,
+      "match": 136,
+      "mismatch": 17
+    },
+    {
+      "count": 12,
+      "match": 137,
+      "mismatch": 12
+    },
+    {
+      "count": 14,
+      "match": 137,
+      "mismatch": 14
+    },
+    {
+      "count": 30,
+      "match": 137,
+      "mismatch": 16
+    },
+    {
+      "count": 16,
+      "match": 137,
+      "mismatch": 18
+    },
+    {
+      "count": 8,
+      "match": 137,
+      "mismatch": 24
+    },
+    {
+      "count": 4,
+      "match": 137,
+      "mismatch": 26
+    },
+    {
+      "count": 20,
+      "match": 138,
+      "mismatch": 15
+    },
+    {
+      "count": 37,
+      "match": 138,
+      "mismatch": 17
+    },
+    {
+      "count": 8,
+      "match": 138,
+      "mismatch": 18
+    },
+    {
+      "count": 12,
+      "match": 138,
+      "mismatch": 19
+    },
+    {
+      "count": 4,
+      "match": 138,
+      "mismatch": 20
+    },
+    {
+      "count": 4,
+      "match": 138,
+      "mismatch": 25
+    },
+    {
+      "count": 8,
+      "match": 138,
+      "mismatch": 27
+    },
+    {
+      "count": 30,
+      "match": 139,
+      "mismatch": 14
+    },
+    {
+      "count": 41,
+      "match": 139,
+      "mismatch": 16
+    },
+    {
+      "count": 42,
+      "match": 139,
+      "mismatch": 18
+    },
+    {
+      "count": 4,
+      "match": 139,
+      "mismatch": 19
+    },
+    {
+      "count": 28,
+      "match": 139,
+      "mismatch": 20
+    },
+    {
+      "count": 8,
+      "match": 139,
+      "mismatch": 21
+    },
+    {
+      "count": 18,
+      "match": 139,
+      "mismatch": 24
+    },
+    {
+      "count": 4,
+      "match": 139,
+      "mismatch": 25
+    },
+    {
+      "count": 33,
+      "match": 139,
+      "mismatch": 26
+    },
+    {
+      "count": 10,
+      "match": 139,
+      "mismatch": 27
+    },
+    {
+      "count": 12,
+      "match": 139,
+      "mismatch": 28
+    },
+    {
+      "count": 4,
+      "match": 139,
+      "mismatch": 29
+    },
+    {
+      "count": 2,
+      "match": 140,
+      "mismatch": 12
+    },
+    {
+      "count": 2,
+      "match": 140,
+      "mismatch": 13
+    },
+    {
+      "count": 1,
+      "match": 140,
+      "mismatch": 14
+    },
+    {
+      "count": 7,
+      "match": 140,
+      "mismatch": 15
+    },
+    {
+      "count": 12,
+      "match": 140,
+      "mismatch": 17
+    },
+    {
+      "count": 28,
+      "match": 140,
+      "mismatch": 19
+    },
+    {
+      "count": 4,
+      "match": 140,
+      "mismatch": 20
+    },
+    {
+      "count": 14,
+      "match": 140,
+      "mismatch": 21
+    },
+    {
+      "count": 2,
+      "match": 140,
+      "mismatch": 22
+    },
+    {
+      "count": 21,
+      "match": 140,
+      "mismatch": 25
+    },
+    {
+      "count": 2,
+      "match": 140,
+      "mismatch": 26
+    },
+    {
+      "count": 34,
+      "match": 140,
+      "mismatch": 27
+    },
+    {
+      "count": 8,
+      "match": 140,
+      "mismatch": 28
+    },
+    {
+      "count": 26,
+      "match": 140,
+      "mismatch": 29
+    },
+    {
+      "count": 8,
+      "match": 140,
+      "mismatch": 30
+    },
+    {
+      "count": 1,
+      "match": 141,
+      "mismatch": 13
+    },
+    {
+      "count": 1,
+      "match": 141,
+      "mismatch": 14
+    },
+    {
+      "count": 2,
+      "match": 141,
+      "mismatch": 15
+    },
+    {
+      "count": 29,
+      "match": 141,
+      "mismatch": 16
+    },
+    {
+      "count": 44,
+      "match": 141,
+      "mismatch": 18
+    },
+    {
+      "count": 12,
+      "match": 141,
+      "mismatch": 19
+    },
+    {
+      "count": 24,
+      "match": 141,
+      "mismatch": 20
+    },
+    {
+      "count": 6,
+      "match": 141,
+      "mismatch": 21
+    },
+    {
+      "count": 16,
+      "match": 141,
+      "mismatch": 22
+    },
+    {
+      "count": 6,
+      "match": 141,
+      "mismatch": 23
+    },
+    {
+      "count": 36,
+      "match": 141,
+      "mismatch": 26
+    },
+    {
+      "count": 32,
+      "match": 141,
+      "mismatch": 27
+    },
+    {
+      "count": 58,
+      "match": 141,
+      "mismatch": 28
+    },
+    {
+      "count": 32,
+      "match": 141,
+      "mismatch": 29
+    },
+    {
+      "count": 23,
+      "match": 141,
+      "mismatch": 30
+    },
+    {
+      "count": 8,
+      "match": 141,
+      "mismatch": 31
+    },
+    {
+      "count": 14,
+      "match": 142,
+      "mismatch": 14
+    },
+    {
+      "count": 2,
+      "match": 142,
+      "mismatch": 15
+    },
+    {
+      "count": 11,
+      "match": 142,
+      "mismatch": 16
+    },
+    {
+      "count": 17,
+      "match": 142,
+      "mismatch": 17
+    },
+    {
+      "count": 2,
+      "match": 142,
+      "mismatch": 18
+    },
+    {
+      "count": 18,
+      "match": 142,
+      "mismatch": 19
+    },
+    {
+      "count": 13,
+      "match": 142,
+      "mismatch": 21
+    },
+    {
+      "count": 4,
+      "match": 142,
+      "mismatch": 22
+    },
+    {
+      "count": 10,
+      "match": 142,
+      "mismatch": 23
+    },
+    {
+      "count": 5,
+      "match": 142,
+      "mismatch": 24
+    },
+    {
+      "count": 27,
+      "match": 142,
+      "mismatch": 25
+    },
+    {
+      "count": 6,
+      "match": 142,
+      "mismatch": 26
+    },
+    {
+      "count": 54,
+      "match": 142,
+      "mismatch": 27
+    },
+    {
+      "count": 28,
+      "match": 142,
+      "mismatch": 28
+    },
+    {
+      "count": 67,
+      "match": 142,
+      "mismatch": 29
+    },
+    {
+      "count": 44,
+      "match": 142,
+      "mismatch": 30
+    },
+    {
+      "count": 44,
+      "match": 142,
+      "mismatch": 31
+    },
+    {
+      "count": 18,
+      "match": 142,
+      "mismatch": 32
+    },
+    {
+      "count": 18,
+      "match": 142,
+      "mismatch": 34
+    },
+    {
+      "count": 9,
+      "match": 142,
+      "mismatch": 36
+    },
+    {
+      "count": 3,
+      "match": 143,
+      "mismatch": 13
+    },
+    {
+      "count": 5,
+      "match": 143,
+      "mismatch": 14
+    },
+    {
+      "count": 11,
+      "match": 143,
+      "mismatch": 15
+    },
+    {
+      "count": 6,
+      "match": 143,
+      "mismatch": 16
+    },
+    {
+      "count": 18,
+      "match": 143,
+      "mismatch": 17
+    },
+    {
+      "count": 18,
+      "match": 143,
+      "mismatch": 18
+    },
+    {
+      "count": 4,
+      "match": 143,
+      "mismatch": 19
+    },
+    {
+      "count": 23,
+      "match": 143,
+      "mismatch": 20
+    },
+    {
+      "count": 6,
+      "match": 143,
+      "mismatch": 21
+    },
+    {
+      "count": 4,
+      "match": 143,
+      "mismatch": 22
+    },
+    {
+      "count": 1,
+      "match": 143,
+      "mismatch": 23
+    },
+    {
+      "count": 4,
+      "match": 143,
+      "mismatch": 24
+    },
+    {
+      "count": 4,
+      "match": 143,
+      "mismatch": 25
+    },
+    {
+      "count": 2,
+      "match": 143,
+      "mismatch": 26
+    },
+    {
+      "count": 1,
+      "match": 143,
+      "mismatch": 27
+    },
+    {
+      "count": 25,
+      "match": 143,
+      "mismatch": 28
+    },
+    {
+      "count": 32,
+      "match": 143,
+      "mismatch": 29
+    },
+    {
+      "count": 61,
+      "match": 143,
+      "mismatch": 30
+    },
+    {
+      "count": 18,
+      "match": 143,
+      "mismatch": 31
+    },
+    {
+      "count": 35,
+      "match": 143,
+      "mismatch": 32
+    },
+    {
+      "count": 4,
+      "match": 143,
+      "mismatch": 33
+    },
+    {
+      "count": 9,
+      "match": 143,
+      "mismatch": 35
+    },
+    {
+      "count": 18,
+      "match": 143,
+      "mismatch": 37
+    },
+    {
+      "count": 1,
+      "match": 144,
+      "mismatch": 15
+    },
+    {
+      "count": 22,
+      "match": 144,
+      "mismatch": 16
+    },
+    {
+      "count": 4,
+      "match": 144,
+      "mismatch": 17
+    },
+    {
+      "count": 40,
+      "match": 144,
+      "mismatch": 18
+    },
+    {
+      "count": 14,
+      "match": 144,
+      "mismatch": 19
+    },
+    {
+      "count": 15,
+      "match": 144,
+      "mismatch": 20
+    },
+    {
+      "count": 14,
+      "match": 144,
+      "mismatch": 21
+    },
+    {
+      "count": 7,
+      "match": 144,
+      "mismatch": 22
+    },
+    {
+      "count": 1,
+      "match": 144,
+      "mismatch": 26
+    },
+    {
+      "count": 55,
+      "match": 144,
+      "mismatch": 27
+    },
+    {
+      "count": 50,
+      "match": 144,
+      "mismatch": 28
+    },
+    {
+      "count": 68,
+      "match": 144,
+      "mismatch": 29
+    },
+    {
+      "count": 40,
+      "match": 144,
+      "mismatch": 30
+    },
+    {
+      "count": 49,
+      "match": 144,
+      "mismatch": 31
+    },
+    {
+      "count": 40,
+      "match": 144,
+      "mismatch": 32
+    },
+    {
+      "count": 50,
+      "match": 144,
+      "mismatch": 33
+    },
+    {
+      "count": 4,
+      "match": 144,
+      "mismatch": 34
+    },
+    {
+      "count": 72,
+      "match": 144,
+      "mismatch": 36
+    },
+    {
+      "count": 36,
+      "match": 144,
+      "mismatch": 38
+    },
+    {
+      "count": 21,
+      "match": 145,
+      "mismatch": 15
+    },
+    {
+      "count": 17,
+      "match": 145,
+      "mismatch": 16
+    },
+    {
+      "count": 24,
+      "match": 145,
+      "mismatch": 17
+    },
+    {
+      "count": 19,
+      "match": 145,
+      "mismatch": 18
+    },
+    {
+      "count": 43,
+      "match": 145,
+      "mismatch": 19
+    },
+    {
+      "count": 16,
+      "match": 145,
+      "mismatch": 20
+    },
+    {
+      "count": 30,
+      "match": 145,
+      "mismatch": 21
+    },
+    {
+      "count": 14,
+      "match": 145,
+      "mismatch": 22
+    },
+    {
+      "count": 5,
+      "match": 145,
+      "mismatch": 23
+    },
+    {
+      "count": 2,
+      "match": 145,
+      "mismatch": 26
+    },
+    {
+      "count": 6,
+      "match": 145,
+      "mismatch": 27
+    },
+    {
+      "count": 7,
+      "match": 145,
+      "mismatch": 28
+    },
+    {
+      "count": 5,
+      "match": 145,
+      "mismatch": 29
+    },
+    {
+      "count": 21,
+      "match": 145,
+      "mismatch": 30
+    },
+    {
+      "count": 11,
+      "match": 145,
+      "mismatch": 31
+    },
+    {
+      "count": 8,
+      "match": 145,
+      "mismatch": 32
+    },
+    {
+      "count": 6,
+      "match": 145,
+      "mismatch": 33
+    },
+    {
+      "count": 10,
+      "match": 145,
+      "mismatch": 34
+    },
+    {
+      "count": 35,
+      "match": 145,
+      "mismatch": 35
+    },
+    {
+      "count": 36,
+      "match": 145,
+      "mismatch": 37
+    },
+    {
+      "count": 72,
+      "match": 145,
+      "mismatch": 39
+    },
+    {
+      "count": 3,
+      "match": 146,
+      "mismatch": 15
+    },
+    {
+      "count": 6,
+      "match": 146,
+      "mismatch": 16
+    },
+    {
+      "count": 15,
+      "match": 146,
+      "mismatch": 17
+    },
+    {
+      "count": 18,
+      "match": 146,
+      "mismatch": 18
+    },
+    {
+      "count": 18,
+      "match": 146,
+      "mismatch": 19
+    },
+    {
+      "count": 46,
+      "match": 146,
+      "mismatch": 20
+    },
+    {
+      "count": 22,
+      "match": 146,
+      "mismatch": 21
+    },
+    {
+      "count": 20,
+      "match": 146,
+      "mismatch": 22
+    },
+    {
+      "count": 14,
+      "match": 146,
+      "mismatch": 23
+    },
+    {
+      "count": 3,
+      "match": 146,
+      "mismatch": 26
+    },
+    {
+      "count": 6,
+      "match": 146,
+      "mismatch": 27
+    },
+    {
+      "count": 7,
+      "match": 146,
+      "mismatch": 28
+    },
+    {
+      "count": 37,
+      "match": 146,
+      "mismatch": 29
+    },
+    {
+      "count": 57,
+      "match": 146,
+      "mismatch": 30
+    },
+    {
+      "count": 77,
+      "match": 146,
+      "mismatch": 31
+    },
+    {
+      "count": 4,
+      "match": 146,
+      "mismatch": 32
+    },
+    {
+      "count": 2,
+      "match": 146,
+      "mismatch": 33
+    },
+    {
+      "count": 4,
+      "match": 146,
+      "mismatch": 34
+    },
+    {
+      "count": 4,
+      "match": 146,
+      "mismatch": 35
+    },
+    {
+      "count": 72,
+      "match": 146,
+      "mismatch": 38
+    },
+    {
+      "count": 36,
+      "match": 146,
+      "mismatch": 40
+    },
+    {
+      "count": 30,
+      "match": 147,
+      "mismatch": 17
+    },
+    {
+      "count": 13,
+      "match": 147,
+      "mismatch": 18
+    },
+    {
+      "count": 50,
+      "match": 147,
+      "mismatch": 19
+    },
+    {
+      "count": 26,
+      "match": 147,
+      "mismatch": 20
+    },
+    {
+      "count": 43,
+      "match": 147,
+      "mismatch": 21
+    },
+    {
+      "count": 18,
+      "match": 147,
+      "mismatch": 22
+    },
+    {
+      "count": 37,
+      "match": 147,
+      "mismatch": 23
+    },
+    {
+      "count": 15,
+      "match": 147,
+      "mismatch": 24
+    },
+    {
+      "count": 2,
+      "match": 147,
+      "mismatch": 25
+    },
+    {
+      "count": 18,
+      "match": 147,
+      "mismatch": 27
+    },
+    {
+      "count": 9,
+      "match": 147,
+      "mismatch": 28
+    },
+    {
+      "count": 17,
+      "match": 147,
+      "mismatch": 29
+    },
+    {
+      "count": 14,
+      "match": 147,
+      "mismatch": 30
+    },
+    {
+      "count": 11,
+      "match": 147,
+      "mismatch": 31
+    },
+    {
+      "count": 19,
+      "match": 147,
+      "mismatch": 32
+    },
+    {
+      "count": 14,
+      "match": 147,
+      "mismatch": 33
+    },
+    {
+      "count": 108,
+      "match": 147,
+      "mismatch": 37
+    },
+    {
+      "count": 36,
+      "match": 147,
+      "mismatch": 39
+    },
+    {
+      "count": 72,
+      "match": 147,
+      "mismatch": 41
+    },
+    {
+      "count": 21,
+      "match": 148,
+      "mismatch": 17
+    },
+    {
+      "count": 20,
+      "match": 148,
+      "mismatch": 18
+    },
+    {
+      "count": 21,
+      "match": 148,
+      "mismatch": 19
+    },
+    {
+      "count": 21,
+      "match": 148,
+      "mismatch": 20
+    },
+    {
+      "count": 35,
+      "match": 148,
+      "mismatch": 21
+    },
+    {
+      "count": 28,
+      "match": 148,
+      "mismatch": 22
+    },
+    {
+      "count": 24,
+      "match": 148,
+      "mismatch": 23
+    },
+    {
+      "count": 20,
+      "match": 148,
+      "mismatch": 24
+    },
+    {
+      "count": 10,
+      "match": 148,
+      "mismatch": 25
+    },
+    {
+      "count": 4,
+      "match": 148,
+      "mismatch": 26
+    },
+    {
+      "count": 3,
+      "match": 148,
+      "mismatch": 27
+    },
+    {
+      "count": 20,
+      "match": 148,
+      "mismatch": 28
+    },
+    {
+      "count": 19,
+      "match": 148,
+      "mismatch": 29
+    },
+    {
+      "count": 33,
+      "match": 148,
+      "mismatch": 30
+    },
+    {
+      "count": 24,
+      "match": 148,
+      "mismatch": 31
+    },
+    {
+      "count": 22,
+      "match": 148,
+      "mismatch": 32
+    },
+    {
+      "count": 17,
+      "match": 148,
+      "mismatch": 33
+    },
+    {
+      "count": 6,
+      "match": 148,
+      "mismatch": 34
+    },
+    {
+      "count": 3,
+      "match": 149,
+      "mismatch": 18
+    },
+    {
+      "count": 25,
+      "match": 149,
+      "mismatch": 19
+    },
+    {
+      "count": 9,
+      "match": 149,
+      "mismatch": 20
+    },
+    {
+      "count": 53,
+      "match": 149,
+      "mismatch": 21
+    },
+    {
+      "count": 36,
+      "match": 149,
+      "mismatch": 22
+    },
+    {
+      "count": 18,
+      "match": 149,
+      "mismatch": 23
+    },
+    {
+      "count": 14,
+      "match": 149,
+      "mismatch": 24
+    },
+    {
+      "count": 18,
+      "match": 149,
+      "mismatch": 25
+    },
+    {
+      "count": 10,
+      "match": 149,
+      "mismatch": 26
+    },
+    {
+      "count": 3,
+      "match": 149,
+      "mismatch": 28
+    },
+    {
+      "count": 25,
+      "match": 149,
+      "mismatch": 29
+    },
+    {
+      "count": 37,
+      "match": 149,
+      "mismatch": 30
+    },
+    {
+      "count": 45,
+      "match": 149,
+      "mismatch": 31
+    },
+    {
+      "count": 29,
+      "match": 149,
+      "mismatch": 32
+    },
+    {
+      "count": 25,
+      "match": 149,
+      "mismatch": 33
+    },
+    {
+      "count": 12,
+      "match": 149,
+      "mismatch": 34
+    },
+    {
+      "count": 4,
+      "match": 149,
+      "mismatch": 35
+    },
+    {
+      "count": 108,
+      "match": 149,
+      "mismatch": 39
+    },
+    {
+      "count": 2,
+      "match": 150,
+      "mismatch": 15
+    },
+    {
+      "count": 1,
+      "match": 150,
+      "mismatch": 17
+    },
+    {
+      "count": 18,
+      "match": 150,
+      "mismatch": 19
+    },
+    {
+      "count": 10,
+      "match": 150,
+      "mismatch": 20
+    },
+    {
+      "count": 21,
+      "match": 150,
+      "mismatch": 21
+    },
+    {
+      "count": 17,
+      "match": 150,
+      "mismatch": 22
+    },
+    {
+      "count": 23,
+      "match": 150,
+      "mismatch": 23
+    },
+    {
+      "count": 10,
+      "match": 150,
+      "mismatch": 24
+    },
+    {
+      "count": 14,
+      "match": 150,
+      "mismatch": 25
+    },
+    {
+      "count": 5,
+      "match": 150,
+      "mismatch": 26
+    },
+    {
+      "count": 5,
+      "match": 150,
+      "mismatch": 27
+    },
+    {
+      "count": 27,
+      "match": 150,
+      "mismatch": 28
+    },
+    {
+      "count": 30,
+      "match": 150,
+      "mismatch": 29
+    },
+    {
+      "count": 26,
+      "match": 150,
+      "mismatch": 30
+    },
+    {
+      "count": 36,
+      "match": 150,
+      "mismatch": 31
+    },
+    {
+      "count": 43,
+      "match": 150,
+      "mismatch": 32
+    },
+    {
+      "count": 36,
+      "match": 150,
+      "mismatch": 33
+    },
+    {
+      "count": 38,
+      "match": 150,
+      "mismatch": 34
+    },
+    {
+      "count": 6,
+      "match": 150,
+      "mismatch": 35
+    },
+    {
+      "count": 4,
+      "match": 150,
+      "mismatch": 36
+    },
+    {
+      "count": 3,
+      "match": 151,
+      "mismatch": 16
+    },
+    {
+      "count": 3,
+      "match": 151,
+      "mismatch": 18
+    },
+    {
+      "count": 12,
+      "match": 151,
+      "mismatch": 19
+    },
+    {
+      "count": 9,
+      "match": 151,
+      "mismatch": 20
+    },
+    {
+      "count": 15,
+      "match": 151,
+      "mismatch": 21
+    },
+    {
+      "count": 3,
+      "match": 151,
+      "mismatch": 22
+    },
+    {
+      "count": 30,
+      "match": 151,
+      "mismatch": 23
+    },
+    {
+      "count": 16,
+      "match": 151,
+      "mismatch": 24
+    },
+    {
+      "count": 1,
+      "match": 151,
+      "mismatch": 25
+    },
+    {
+      "count": 6,
+      "match": 151,
+      "mismatch": 26
+    },
+    {
+      "count": 2,
+      "match": 151,
+      "mismatch": 27
+    },
+    {
+      "count": 2,
+      "match": 151,
+      "mismatch": 28
+    },
+    {
+      "count": 3,
+      "match": 151,
+      "mismatch": 29
+    },
+    {
+      "count": 18,
+      "match": 151,
+      "mismatch": 30
+    },
+    {
+      "count": 16,
+      "match": 151,
+      "mismatch": 31
+    },
+    {
+      "count": 39,
+      "match": 151,
+      "mismatch": 32
+    },
+    {
+      "count": 66,
+      "match": 151,
+      "mismatch": 33
+    },
+    {
+      "count": 8,
+      "match": 151,
+      "mismatch": 34
+    },
+    {
+      "count": 30,
+      "match": 151,
+      "mismatch": 35
+    },
+    {
+      "count": 4,
+      "match": 151,
+      "mismatch": 36
+    },
+    {
+      "count": 8,
+      "match": 151,
+      "mismatch": 37
+    },
+    {
+      "count": 5,
+      "match": 152,
+      "mismatch": 17
+    },
+    {
+      "count": 8,
+      "match": 152,
+      "mismatch": 19
+    },
+    {
+      "count": 11,
+      "match": 152,
+      "mismatch": 21
+    },
+    {
+      "count": 4,
+      "match": 152,
+      "mismatch": 22
+    },
+    {
+      "count": 12,
+      "match": 152,
+      "mismatch": 23
+    },
+    {
+      "count": 11,
+      "match": 152,
+      "mismatch": 24
+    },
+    {
+      "count": 7,
+      "match": 152,
+      "mismatch": 25
+    },
+    {
+      "count": 2,
+      "match": 152,
+      "mismatch": 27
+    },
+    {
+      "count": 27,
+      "match": 152,
+      "mismatch": 30
+    },
+    {
+      "count": 42,
+      "match": 152,
+      "mismatch": 31
+    },
+    {
+      "count": 71,
+      "match": 152,
+      "mismatch": 32
+    },
+    {
+      "count": 8,
+      "match": 152,
+      "mismatch": 33
+    },
+    {
+      "count": 39,
+      "match": 152,
+      "mismatch": 34
+    },
+    {
+      "count": 4,
+      "match": 152,
+      "mismatch": 35
+    },
+    {
+      "count": 52,
+      "match": 152,
+      "mismatch": 36
+    },
+    {
+      "count": 3,
+      "match": 153,
+      "mismatch": 16
+    },
+    {
+      "count": 4,
+      "match": 153,
+      "mismatch": 17
+    },
+    {
+      "count": 4,
+      "match": 153,
+      "mismatch": 18
+    },
+    {
+      "count": 2,
+      "match": 153,
+      "mismatch": 19
+    },
+    {
+      "count": 11,
+      "match": 153,
+      "mismatch": 20
+    },
+    {
+      "count": 6,
+      "match": 153,
+      "mismatch": 21
+    },
+    {
+      "count": 6,
+      "match": 153,
+      "mismatch": 22
+    },
+    {
+      "count": 1,
+      "match": 153,
+      "mismatch": 23
+    },
+    {
+      "count": 6,
+      "match": 153,
+      "mismatch": 24
+    },
+    {
+      "count": 5,
+      "match": 153,
+      "mismatch": 25
+    },
+    {
+      "count": 3,
+      "match": 153,
+      "mismatch": 26
+    },
+    {
+      "count": 27,
+      "match": 153,
+      "mismatch": 30
+    },
+    {
+      "count": 30,
+      "match": 153,
+      "mismatch": 31
+    },
+    {
+      "count": 6,
+      "match": 153,
+      "mismatch": 32
+    },
+    {
+      "count": 22,
+      "match": 153,
+      "mismatch": 33
+    },
+    {
+      "count": 6,
+      "match": 153,
+      "mismatch": 34
+    },
+    {
+      "count": 38,
+      "match": 153,
+      "mismatch": 35
+    },
+    {
+      "count": 3,
+      "match": 154,
+      "mismatch": 17
+    },
+    {
+      "count": 6,
+      "match": 154,
+      "mismatch": 18
+    },
+    {
+      "count": 9,
+      "match": 154,
+      "mismatch": 19
+    },
+    {
+      "count": 6,
+      "match": 154,
+      "mismatch": 20
+    },
+    {
+      "count": 16,
+      "match": 154,
+      "mismatch": 21
+    },
+    {
+      "count": 8,
+      "match": 154,
+      "mismatch": 22
+    },
+    {
+      "count": 8,
+      "match": 154,
+      "mismatch": 23
+    },
+    {
+      "count": 1,
+      "match": 154,
+      "mismatch": 24
+    },
+    {
+      "count": 3,
+      "match": 154,
+      "mismatch": 25
+    },
+    {
+      "count": 9,
+      "match": 154,
+      "mismatch": 32
+    },
+    {
+      "count": 6,
+      "match": 154,
+      "mismatch": 33
+    },
+    {
+      "count": 96,
+      "match": 154,
+      "mismatch": 34
+    },
+    {
+      "count": 6,
+      "match": 155,
+      "mismatch": 18
+    },
+    {
+      "count": 10,
+      "match": 155,
+      "mismatch": 19
+    },
+    {
+      "count": 10,
+      "match": 155,
+      "mismatch": 20
+    },
+    {
+      "count": 12,
+      "match": 155,
+      "mismatch": 21
+    },
+    {
+      "count": 16,
+      "match": 155,
+      "mismatch": 22
+    },
+    {
+      "count": 8,
+      "match": 155,
+      "mismatch": 23
+    },
+    {
+      "count": 10,
+      "match": 155,
+      "mismatch": 24
+    },
+    {
+      "count": 3,
+      "match": 155,
+      "mismatch": 25
+    },
+    {
+      "count": 39,
+      "match": 155,
+      "mismatch": 33
+    },
+    {
+      "count": 6,
+      "match": 156,
+      "mismatch": 18
+    },
+    {
+      "count": 3,
+      "match": 156,
+      "mismatch": 19
+    },
+    {
+      "count": 8,
+      "match": 156,
+      "mismatch": 20
+    },
+    {
+      "count": 6,
+      "match": 156,
+      "mismatch": 21
+    },
+    {
+      "count": 16,
+      "match": 156,
+      "mismatch": 22
+    },
+    {
+      "count": 18,
+      "match": 156,
+      "mismatch": 23
+    },
+    {
+      "count": 11,
+      "match": 156,
+      "mismatch": 24
+    },
+    {
+      "count": 12,
+      "match": 156,
+      "mismatch": 25
+    },
+    {
+      "count": 4,
+      "match": 156,
+      "mismatch": 26
+    },
+    {
+      "count": 27,
+      "match": 156,
+      "mismatch": 32
+    },
+    {
+      "count": 8,
+      "match": 157,
+      "mismatch": 19
+    },
+    {
+      "count": 12,
+      "match": 157,
+      "mismatch": 20
+    },
+    {
+      "count": 19,
+      "match": 157,
+      "mismatch": 21
+    },
+    {
+      "count": 12,
+      "match": 157,
+      "mismatch": 22
+    },
+    {
+      "count": 25,
+      "match": 157,
+      "mismatch": 23
+    },
+    {
+      "count": 8,
+      "match": 157,
+      "mismatch": 24
+    },
+    {
+      "count": 12,
+      "match": 157,
+      "mismatch": 25
+    },
+    {
+      "count": 16,
+      "match": 157,
+      "mismatch": 26
+    },
+    {
+      "count": 5,
+      "match": 157,
+      "mismatch": 27
+    },
+    {
+      "count": 15,
+      "match": 158,
+      "mismatch": 20
+    },
+    {
+      "count": 17,
+      "match": 158,
+      "mismatch": 22
+    },
+    {
+      "count": 6,
+      "match": 158,
+      "mismatch": 23
+    },
+    {
+      "count": 27,
+      "match": 158,
+      "mismatch": 24
+    },
+    {
+      "count": 19,
+      "match": 158,
+      "mismatch": 26
+    },
+    {
+      "count": 6,
+      "match": 158,
+      "mismatch": 28
+    },
+    {
+      "count": 11,
+      "match": 159,
+      "mismatch": 21
+    },
+    {
+      "count": 10,
+      "match": 159,
+      "mismatch": 23
+    },
+    {
+      "count": 24,
+      "match": 159,
+      "mismatch": 24
+    },
+    {
+      "count": 24,
+      "match": 159,
+      "mismatch": 25
+    },
+    {
+      "count": 16,
+      "match": 159,
+      "mismatch": 27
+    },
+    {
+      "count": 8,
+      "match": 159,
+      "mismatch": 29
+    },
+    {
+      "count": 3,
+      "match": 160,
+      "mismatch": 20
+    },
+    {
+      "count": 28,
+      "match": 160,
+      "mismatch": 22
+    },
+    {
+      "count": 17,
+      "match": 160,
+      "mismatch": 24
+    },
+    {
+      "count": 11,
+      "match": 160,
+      "mismatch": 26
+    },
+    {
+      "count": 16,
+      "match": 160,
+      "mismatch": 28
+    },
+    {
+      "count": 3,
+      "match": 161,
+      "mismatch": 21
+    },
+    {
+      "count": 9,
+      "match": 161,
+      "mismatch": 23
+    },
+    {
+      "count": 12,
+      "match": 161,
+      "mismatch": 25
+    },
+    {
+      "count": 12,
+      "match": 161,
+      "mismatch": 27
+    },
+    {
+      "count": 6,
+      "match": 162,
+      "mismatch": 22
+    },
+    {
+      "count": 4,
+      "match": 162,
+      "mismatch": 24
+    },
+    {
+      "count": 32,
+      "match": 162,
+      "mismatch": 26
+    },
+    {
+      "count": 3,
+      "match": 163,
+      "mismatch": 23
+    },
+    {
+      "count": 12,
+      "match": 164,
+      "mismatch": 24
+    }
+  ],
+  "baseline": {
+    "code": "00000000",
+    "corrected": 0,
+    "match": 162,
+    "mismatch": 26,
+    "reopened": 0,
+    "reversed": 0,
+    "undecided": 172,
+    "withdrawn": 0
+  },
+  "bestPreserved": {
+    "code": "00000000",
+    "corrected": 0,
+    "match": 162,
+    "mismatch": 26,
+    "reopened": 0,
+    "reversed": 0,
+    "undecided": 172,
+    "withdrawn": 0
+  },
+  "changed": 43,
+  "families": [
+    {
+      "general": "care",
+      "name": "doubt",
+      "names": [
+        "specificDoubt",
+        "path.avoidUncertainty"
+      ]
+    },
+    {
+      "general": "care",
+      "name": "sector",
+      "names": [
+        "sectorCaution"
+      ]
+    },
+    {
+      "general": "care",
+      "name": "focus",
+      "names": [
+        "differentFocus"
+      ]
+    },
+    {
+      "general": "care",
+      "name": "channel",
+      "names": [
+        "serviceInstead",
+        "separateChannel",
+        "noncashPractice"
+      ]
+    },
+    {
+      "general": "care",
+      "name": "history",
+      "names": [
+        "pastSuffices"
+      ]
+    },
+    {
+      "general": "care",
+      "name": "check",
+      "names": [
+        "reliability"
+      ]
+    },
+    {
+      "general": "financialResilience",
+      "name": "size",
+      "names": [
+        "flexibleGift"
+      ]
+    },
+    {
+      "general": "financialResilience",
+      "name": "method",
+      "names": [
+        "taskMethod",
+        "partialOpportunity"
+      ]
+    }
+  ],
+  "frontier": [
+    {
+      "assignments": 12,
+      "code": "00000020",
+      "corrected": 3,
+      "match": 164,
+      "mismatch": 24,
+      "reopened": 0,
+      "reversed": 1,
+      "undecided": 172,
+      "withdrawn": 0
+    },
+    {
+      "assignments": 3,
+      "code": "21000020",
+      "corrected": 6,
+      "match": 163,
+      "mismatch": 23,
+      "reopened": 1,
+      "reversed": 4,
+      "undecided": 174,
+      "withdrawn": 1
+    },
+    {
+      "assignments": 6,
+      "code": "01000020",
+      "corrected": 3,
+      "match": 162,
+      "mismatch": 22,
+      "reopened": 2,
+      "reversed": 1,
+      "undecided": 176,
+      "withdrawn": 2
+    },
+    {
+      "assignments": 3,
+      "code": "10000020",
+      "corrected": 3,
+      "match": 161,
+      "mismatch": 21,
+      "reopened": 3,
+      "reversed": 1,
+      "undecided": 178,
+      "withdrawn": 3
+    },
+    {
+      "assignments": 3,
+      "code": "11000020",
+      "corrected": 3,
+      "match": 160,
+      "mismatch": 20,
+      "reopened": 4,
+      "reversed": 1,
+      "undecided": 180,
+      "withdrawn": 4
+    },
+    {
+      "assignments": 8,
+      "code": "10010020",
+      "corrected": 3,
+      "match": 157,
+      "mismatch": 19,
+      "reopened": 5,
+      "reversed": 1,
+      "undecided": 184,
+      "withdrawn": 7
+    },
+    {
+      "assignments": 6,
+      "code": "11010020",
+      "corrected": 3,
+      "match": 156,
+      "mismatch": 18,
+      "reopened": 6,
+      "reversed": 1,
+      "undecided": 186,
+      "withdrawn": 8
+    },
+    {
+      "assignments": 3,
+      "code": "10110020",
+      "corrected": 3,
+      "match": 154,
+      "mismatch": 17,
+      "reopened": 7,
+      "reversed": 1,
+      "undecided": 189,
+      "withdrawn": 10
+    },
+    {
+      "assignments": 3,
+      "code": "11110020",
+      "corrected": 3,
+      "match": 153,
+      "mismatch": 16,
+      "reopened": 8,
+      "reversed": 1,
+      "undecided": 191,
+      "withdrawn": 11
+    },
+    {
+      "assignments": 2,
+      "code": "11110010",
+      "corrected": 0,
+      "match": 150,
+      "mismatch": 15,
+      "reopened": 11,
+      "reversed": 0,
+      "undecided": 195,
+      "withdrawn": 12
+    },
+    {
+      "assignments": 3,
+      "code": "11111020",
+      "corrected": 3,
+      "match": 143,
+      "mismatch": 13,
+      "reopened": 11,
+      "reversed": 1,
+      "undecided": 204,
+      "withdrawn": 21
+    },
+    {
+      "assignments": 2,
+      "code": "11111010",
+      "corrected": 0,
+      "match": 140,
+      "mismatch": 12,
+      "reopened": 14,
+      "reversed": 0,
+      "undecided": 208,
+      "withdrawn": 22
+    },
+    {
+      "assignments": 8,
+      "code": "00111110",
+      "corrected": 0,
+      "match": 134,
+      "mismatch": 11,
+      "reopened": 15,
+      "reversed": 0,
+      "undecided": 215,
+      "withdrawn": 28
+    }
+  ],
+  "improved": 0,
+  "preserved": 1,
+  "single": [
+    {
+      "code": "00000001",
+      "corrected": 0,
+      "match": 161,
+      "mismatch": 25,
+      "reopened": 1,
+      "reversed": 0,
+      "undecided": 174,
+      "withdrawn": 1
+    },
+    {
+      "code": "00000002",
+      "corrected": 1,
+      "match": 162,
+      "mismatch": 26,
+      "reopened": 0,
+      "reversed": 1,
+      "undecided": 172,
+      "withdrawn": 0
+    },
+    {
+      "code": "00000010",
+      "corrected": 0,
+      "match": 161,
+      "mismatch": 23,
+      "reopened": 3,
+      "reversed": 0,
+      "undecided": 176,
+      "withdrawn": 1
+    },
+    {
+      "code": "00000020",
+      "corrected": 3,
+      "match": 164,
+      "mismatch": 24,
+      "reopened": 0,
+      "reversed": 1,
+      "undecided": 172,
+      "withdrawn": 0
+    },
+    {
+      "code": "00000100",
+      "corrected": 0,
+      "match": 149,
+      "mismatch": 21,
+      "reopened": 5,
+      "reversed": 0,
+      "undecided": 190,
+      "withdrawn": 13
+    },
+    {
+      "code": "00000200",
+      "corrected": 5,
+      "match": 154,
+      "mismatch": 34,
+      "reopened": 0,
+      "reversed": 13,
+      "undecided": 172,
+      "withdrawn": 0
+    },
+    {
+      "code": "00001000",
+      "corrected": 0,
+      "match": 149,
+      "mismatch": 23,
+      "reopened": 3,
+      "reversed": 0,
+      "undecided": 188,
+      "withdrawn": 13
+    },
+    {
+      "code": "00002000",
+      "corrected": 3,
+      "match": 152,
+      "mismatch": 36,
+      "reopened": 0,
+      "reversed": 13,
+      "undecided": 172,
+      "withdrawn": 0
+    },
+    {
+      "code": "00010000",
+      "corrected": 0,
+      "match": 158,
+      "mismatch": 24,
+      "reopened": 2,
+      "reversed": 0,
+      "undecided": 178,
+      "withdrawn": 4
+    },
+    {
+      "code": "00020000",
+      "corrected": 2,
+      "match": 160,
+      "mismatch": 28,
+      "reopened": 0,
+      "reversed": 4,
+      "undecided": 172,
+      "withdrawn": 0
+    },
+    {
+      "code": "00100000",
+      "corrected": 0,
+      "match": 158,
+      "mismatch": 24,
+      "reopened": 2,
+      "reversed": 0,
+      "undecided": 178,
+      "withdrawn": 4
+    },
+    {
+      "code": "00200000",
+      "corrected": 2,
+      "match": 160,
+      "mismatch": 28,
+      "reopened": 0,
+      "reversed": 4,
+      "undecided": 172,
+      "withdrawn": 0
+    },
+    {
+      "code": "01000000",
+      "corrected": 0,
+      "match": 160,
+      "mismatch": 24,
+      "reopened": 2,
+      "reversed": 0,
+      "undecided": 176,
+      "withdrawn": 2
+    },
+    {
+      "code": "02000000",
+      "corrected": 2,
+      "match": 162,
+      "mismatch": 26,
+      "reopened": 0,
+      "reversed": 2,
+      "undecided": 172,
+      "withdrawn": 0
+    },
+    {
+      "code": "10000000",
+      "corrected": 0,
+      "match": 159,
+      "mismatch": 23,
+      "reopened": 3,
+      "reversed": 0,
+      "undecided": 178,
+      "withdrawn": 3
+    },
+    {
+      "code": "20000000",
+      "corrected": 3,
+      "match": 162,
+      "mismatch": 26,
+      "reopened": 0,
+      "reversed": 3,
+      "undecided": 172,
+      "withdrawn": 0
+    }
+  ],
+  "total": 6561
+}

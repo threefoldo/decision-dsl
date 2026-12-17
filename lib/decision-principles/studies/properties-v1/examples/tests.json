@@ -1,0 +1,21 @@
+{
+  "planning": [
+    {},
+    {"prioritizePlans": false},
+    {"considerPlans": false}
+  ],
+  "service": [
+    {},
+    {"costLimit": 60},
+    {"costLimit": 59},
+    {"costLimit": 140, "requireClearance": true},
+    {"enforceDuration": true, "durationLimit": 2},
+    {"enforceQuality": true, "qualityFloor": 88}
+  ],
+  "rooms": [
+    {},
+    {"minimizeWalk": true},
+    {"attendees": 11},
+    {"attendees": 17}
+  ]
+}

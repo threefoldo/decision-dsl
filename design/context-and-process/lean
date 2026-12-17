@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+"""Run visible Lean blocks from Ratchet. No notebook outputs are inputs."""
+import json
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+LIB = ROOT / "lib/decision-principles"
+BOOK = ROOT / "nbs/1215-decision-dsl-design.rnb.json"
+HEADER = re.compile(r"design/context-and-process/lean(?: --book [\w-]+)?((?: [A-Z]+)*) <<'([A-Z]+)'")
+PRELUDE = """import DecisionPrinciples.V1.LayeredContext
+
+open DecisionDSL DecisionDSL.Basic DecisionDSL.Interaction
+namespace DesignLesson"""
+END = "end DesignLesson"
+
+
+def snippets(book):
+    for number, cell in enumerate(book["cells"], 1):
+        if cell["runner"] != "shell":
+            continue
+        text = cell["input"][0]["data"].strip()
+        line, _, rest = text.partition("\n")
+        match = HEADER.fullmatch(line)
+        if not match:
+            continue
+        parents, name = match.groups()
+        source, _, closing = rest.rpartition("\n")
+        if closing != name:
+            raise ValueError(f"Expected {name} on a line by itself at the end of the cell.")
+        yield number, parents.split(), name, source
+
+
+def blocks(book):
+    """A named here-document exports the declarations preceding its first Lean command."""
+    found = {}
+    for _, parents, name, source in snippets(book):
+        if name == "LEAN":
+            continue
+        if name in found or name == "GIVING":
+            raise ValueError(f"Duplicate block {name}. Use LEAN for independent experiments.")
+        declarations = re.split(r"(?m)^#", source, maxsplit=1)[0].rstrip()
+        found[name] = (parents, declarations)
+    return found
+
+
+def giving():
+    """Use only the published definitions above the first case. Exclude answers and tests."""
+    check = (LIB / "studies/layered-context-v1/Check.lean").read_text()
+    start = check.index("def sharedHierarchy :")
+    end = check.index("/-! ## Case 1:", start)
+    return "open DecisionDSL.LayeredContext\n" + check[start:end].rstrip()
+
+
+def export(book, path=BOOK):
+    """One ordinary Lean file, in notebook order. Keep the exact classroom commands."""
+    cells = list(snippets(book))
+    if path == BOOK:
+        sections = [PRELUDE,
+                    "-- Generated from nbs/" + BOOK.name + " by design/context-and-process/lean --export",
+                    "-- Run from lib/decision-principles with lake env lean ../../design/context-and-process/DesignLesson.lean"]
+    else:
+        sections = ["-- Generated from nbs/" + path.name + " by design/context-and-process/lean --book "
+                    + path.name.removesuffix(".rnb.json") + " --export"]
+    known = set()
+    for number, parents, name, source in cells:
+        if "GIVING" in parents and "GIVING" not in known:
+            sections.append("-- Shared policies from studies/layered-context-v1/Check.lean\n" + giving())
+            known.add("GIVING")
+        if not set(parents) <= known:
+            raise ValueError(f"Cell {number} needs earlier definitions from {parents}.")
+        if name != "LEAN":
+            known.add(name)
+        title = f" · {name}" if name != "LEAN" else ""
+        sections.append(f"-- Cell {number}{title}\n" + source)
+    if path == BOOK:
+        sections.append(END)
+    return "\n\n".join(sections) + "\n"
+
+
+def assemble(names, body, book, path=BOOK):
+    exports = blocks(book)
+    # Only the original design lesson uses an implicit import and namespace.
+    parts = [PRELUDE] if path == BOOK else []
+    included = set()
+
+    def include(name, stack):
+        if name in included:
+            return
+        if name in stack:
+            raise ValueError(f"Circular cell dependency at {name}.")
+        if name == "GIVING":
+            parts.append(giving())
+        else:
+            if name not in exports:
+                raise ValueError(f"Missing {name}. Save {path.name} before running dependent cells.")
+            parents, source = exports[name]
+            for parent in parents:
+                include(parent, stack + [name])
+            parts.append(source)
+        included.add(name)
+
+    for name in names:
+        include(name, [])
+    parts.append(body)
+    if path == BOOK:
+        parts.append(END)
+    return "\n\n".join(parts) + "\n"
+
+
+def main():
+    args = sys.argv[1:]
+    path = BOOK
+    if args[:1] == ["--book"]:
+        if len(args) < 2 or not re.fullmatch(r"[\w-]+", args[1]):
+            raise ValueError("Use --book with a notebook name in nbs/ without .rnb.json.")
+        path = BOOK.with_name(args[1] + ".rnb.json")
+        args = args[2:]
+    book = json.loads(path.read_text())
+    if args == ["--export"]:
+        print(export(book, path), end="")
+        return 0
+    show = args[:1] == ["--source"]
+    names = args[1:] if show else args
+    program = assemble(names, sys.stdin.read(), book, path)
+    if show:
+        print(program, end="")
+        return 0
+    lake = shutil.which("lake") or str(Path.home() / ".elan/bin/lake")
+    if not Path(lake).is_file():
+        raise ValueError("Install elan and the toolchain in lib/decision-principles/lean-toolchain.")
+    module = "DecisionPrinciples.V1.LayeredContext" if path == BOOK else "DecisionPrinciples.V1"
+    build = subprocess.run([lake, "build", module],
+                           cwd=LIB, capture_output=True, text=True)
+    if build.returncode:
+        raise ValueError("The Lean library did not build.\n" + build.stdout + build.stderr)
+    return subprocess.run([lake, "env", "lean", "--stdin"], cwd=LIB, input=program, text=True).returncode
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except (ValueError, OSError, KeyError) as error:
+        sys.exit(f"Cannot run the Lean lesson. {error}")

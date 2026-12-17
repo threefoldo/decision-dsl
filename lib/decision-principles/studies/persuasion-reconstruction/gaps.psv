@@ -1,0 +1,17 @@
+root|turn|factor|detail
+13863|13864|smallCost|The recipient considered the entire payment small.
+2370|2373|bareReply|The recipient expressed possible interest.
+15205|15210|priorGift|The recipient had supported this organization before.
+2894|2901|deliveryPreference|The recipient wanted funds to reach recipients directly and disliked promotional spending.
+3569|3570|bareReply|The recipient selected zero.
+847|848|bareReply|The recipient expressed possible willingness to give a portion.
+15165|15168|bareReply|The recipient offered a quarter.
+6504|6517|priorGift|The recipient had given to this organization before.
+3814|3815|bareReply|The recipient declined politely.
+11546|11555|allocationQuery|The recipient asked how much went to children and how much to administration.
+10473|10478|minimumQuery|The recipient asked whether a minimum applied.
+15495|15500|optionalGesture|The recipient described contributing as voluntary and a nice gesture.
+3794|3803|equalSplit|The recipient proposed splitting the payment evenly.
+4794|4803|requestedAdvice|The recipient asked the fundraiser to suggest an amount.
+18229|18230|manyCauses|The recipient mentioned many good causes and asked why this one deserved support.
+14851|14866|externalRating|The recipient reported a high rating and a 13 percent overhead figure.

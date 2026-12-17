@@ -1,0 +1,11 @@
+{
+  "profile": "shared",
+  "parameters": {"considerPlans": true, "prioritizePlans": true},
+  "situation": {
+    "evidence": ["scope.plan", "basis.goal", {"fact": "event.risk", "phase": "disclosure"}],
+    "options": [
+      {"key": "now", "properties": {"participates": true, "feature": true, "circumstance": true}},
+      {"key": "wait", "properties": {"participates": false, "feature": false, "circumstance": false}}
+    ]
+  }
+}

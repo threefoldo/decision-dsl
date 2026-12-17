@@ -1,0 +1,2052 @@
+[
+  {
+    "amount": "0.25",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "3466",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "single",
+    "flipped": "contrary",
+    "observed": "K",
+    "root": "9548",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "original": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "contrary",
+    "flipped": "single",
+    "observed": "K",
+    "root": "14917",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "canSpare": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "deliveryOnly": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "original": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "reserveOnly": {
+        "fit": "contrary",
+        "flipped": "single"
+      }
+    }
+  },
+  {
+    "amount": "2.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "17785",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.2",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "17080",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "20.0",
+    "fit": "single",
+    "flipped": "contrary",
+    "observed": "G",
+    "root": "19922",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "canSpare": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "deliveryOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "original": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "reserveOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      }
+    }
+  },
+  {
+    "amount": "0.75",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "7619",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.15",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "20043",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.5",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "18392",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "10493",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "7949",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "2481",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "1072",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "17425",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.25",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "12379",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "309",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "14311",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.5",
+    "fit": "single",
+    "flipped": "contrary",
+    "observed": "G",
+    "root": "8220",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "reserveOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      }
+    }
+  },
+  {
+    "amount": "0.15",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "7782",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.5",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "1317",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "10950",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "contrary",
+    "flipped": "single",
+    "observed": "K",
+    "root": "7681",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "canSpare": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "deliveryOnly": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "original": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "reserveOnly": {
+        "fit": "contrary",
+        "flipped": "single"
+      }
+    }
+  },
+  {
+    "amount": "1.0",
+    "fit": "single",
+    "flipped": "contrary",
+    "observed": "G",
+    "root": "18784",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "reserveOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      }
+    }
+  },
+  {
+    "amount": "2.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "12996",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "1.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "13058",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "contrary",
+    "flipped": "single",
+    "observed": "K",
+    "root": "15041",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "reserveOnly": {
+        "fit": "contrary",
+        "flipped": "single"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "20711",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.1",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "1813",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "1.0",
+    "fit": "single",
+    "flipped": "contrary",
+    "observed": "G",
+    "root": "8780",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "canSpare": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "deliveryOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "original": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "reserveOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "8920",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "contrary",
+    "flipped": "single",
+    "observed": "K",
+    "root": "1113",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "canSpare": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "deliveryOnly": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "original": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "reserveOnly": {
+        "fit": "contrary",
+        "flipped": "single"
+      }
+    }
+  },
+  {
+    "amount": "0.3",
+    "fit": "single",
+    "flipped": "contrary",
+    "observed": "G",
+    "root": "9871",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "canSpare": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "deliveryOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "original": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "reserveOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "single",
+    "flipped": "contrary",
+    "observed": "K",
+    "root": "1959",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "original": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.05",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "10225",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.25",
+    "fit": "contrary",
+    "flipped": "single",
+    "observed": "G",
+    "root": "17466",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "original": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "12440",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "2264",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.1",
+    "fit": "single",
+    "flipped": "contrary",
+    "observed": "G",
+    "root": "4223",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "canSpare": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "deliveryOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "original": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "reserveOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      }
+    }
+  },
+  {
+    "amount": "0.2",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "10349",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "2813",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.2",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "10725",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "contrary",
+    "flipped": "single",
+    "observed": "K",
+    "root": "16166",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "contrary",
+        "flipped": "single"
+      },
+      "reserveOnly": {
+        "fit": "contrary",
+        "flipped": "single"
+      }
+    }
+  },
+  {
+    "amount": "1.72",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "908",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "1.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "6647",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "1337",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "15787",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "2.0",
+    "fit": "single",
+    "flipped": "contrary",
+    "observed": "G",
+    "root": "7102",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "canSpare": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "deliveryOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "original": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "reserveOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      }
+    }
+  },
+  {
+    "amount": "0.5",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "G",
+    "root": "6109",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open",
+    "observed": "K",
+    "root": "11054",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "canSpare": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "deliveryOnly": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "original": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "reserveOnly": {
+        "fit": "open",
+        "flipped": "open"
+      }
+    }
+  },
+  {
+    "amount": "0.25",
+    "fit": "single",
+    "flipped": "contrary",
+    "observed": "G",
+    "root": "14107",
+    "tests": {
+      "alwaysUncertain": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "both": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "canSpare": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "deliveryOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "equalBenefit": {
+        "fit": "open",
+        "flipped": "open"
+      },
+      "needAll": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "original": {
+        "fit": "single",
+        "flipped": "contrary"
+      },
+      "reserveOnly": {
+        "fit": "single",
+        "flipped": "contrary"
+      }
+    }
+  }
+]

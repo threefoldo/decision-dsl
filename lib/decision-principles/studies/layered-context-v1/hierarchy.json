@@ -1,0 +1,584 @@
+{
+  "version": "layered-corpus-v1.0",
+  "rules": [
+    {
+      "id": "Domain(CharitableGiving).need_values_cause",
+      "tier": "domainDefault",
+      "requiredDomain": "CharitableGiving",
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "R",
+          "prop": "cue.recipientNeed",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "R",
+      "prop": "values_cause",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(CharitableGiving).helpValue_values_cause",
+      "tier": "domainDefault",
+      "requiredDomain": "CharitableGiving",
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "R",
+          "prop": "actor.helpValue",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "R",
+      "prop": "values_cause",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(CharitableGiving).approval_values_cause",
+      "tier": "domainDefault",
+      "requiredDomain": "CharitableGiving",
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "R",
+          "prop": "actor.approval",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "R",
+      "prop": "values_cause",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(CharitableGiving).sectorConcern_caution",
+      "tier": "domainDefault",
+      "requiredDomain": "CharitableGiving",
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "R",
+          "prop": "actor.sectorConcern",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "R",
+      "prop": "org_concern",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(CharitableGiving).specificConcern_caution",
+      "tier": "domainDefault",
+      "requiredDomain": "CharitableGiving",
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "R",
+          "prop": "actor.specificConcern",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "R",
+      "prop": "org_concern",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(CharitableGiving).sourceDoubt_caution",
+      "tier": "domainDefault",
+      "requiredDomain": "CharitableGiving",
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "R",
+          "prop": "cue.sourceDoubt",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "R",
+      "prop": "org_concern",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.loss_favor",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.loss",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "favor_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.request_favor",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.request",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "favor_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.breach_favor",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.breach",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "favor_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.careRequest_favor",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.careRequest",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "favor_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.commitment_favor",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.commitment",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "favor_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.access_favor",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.access",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "favor_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.friction_avoid",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.friction",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "avoid_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.priorLimit_avoid",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.priorLimit",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "avoid_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.risk_avoid",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.risk",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "avoid_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.requestLoad_avoid",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.requestLoad",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "avoid_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.strained_avoid",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.strained",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "avoid_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.imbalance_avoid",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.imbalance",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "avoid_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.relaxed_avoid",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.relaxed",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "avoid_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.exposure_avoid",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.exposure",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "avoid_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Domain(All).event.expense_avoid",
+      "tier": "domainDefault",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "Env",
+          "prop": "event.expense",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "Env",
+      "prop": "avoid_circumstance",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "Interaction(BudgetConstrained\u00d7CharitableGiving).conserve_funds",
+      "tier": "roleDomainPrior",
+      "requiredDomain": "CharitableGiving",
+      "requiredRoles": [
+        [
+          "R",
+          "BudgetConstrained"
+        ]
+      ],
+      "whenClaims": [],
+      "subject": "R",
+      "prop": "conserve_funds",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "PersonalHistory(researchPlan).review_before_committing",
+      "tier": "personalHistory",
+      "requiredDomain": "CharitableGiving",
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "R",
+          "prop": "actor.researchPlan",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        },
+        {
+          "subject": "R",
+          "prop": "scope.plan",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "R",
+      "prop": "review_before_committing",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "PersonalHistory(basis.routine).continue_practice",
+      "tier": "personalHistory",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "R",
+          "prop": "basis.routine",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "R",
+      "prop": "continue_practice",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    },
+    {
+      "id": "PersonalHistory(basis.prior).continue_practice",
+      "tier": "personalHistory",
+      "requiredDomain": null,
+      "requiredRoles": [],
+      "whenClaims": [
+        {
+          "subject": "R",
+          "prop": "basis.prior",
+          "value": {
+            "kind": "bool",
+            "value": true
+          },
+          "speaker": "actor"
+        }
+      ],
+      "subject": "R",
+      "prop": "continue_practice",
+      "value": {
+        "kind": "bool",
+        "value": true
+      }
+    }
+  ]
+}

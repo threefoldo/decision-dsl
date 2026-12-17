@@ -1,0 +1,8 @@
+id|x|y|aloneX|focalX|pauseX|promiseX|channelX|aloneY|focalY|pauseY|promiseY|channelY
+same|Stay home alone, rest and keep an agreed quiet watch|Join an active outing with the focal person and miss the watch|1|0|1|1|apart|0|1|0|0|inPerson
+visitor|Rest alone|Rest with a welcome visitor while the focal person is away|1|0|1|1|apart|0|0|1|1|inPerson
+guest|Join a gathering without the focal person|Join the same gathering with the focal person|0|0|0|1|inPerson|0|1|0|1|inPerson
+rest|Work alone|Rest with a welcome visitor|1|0|0|1|apart|0|0|1|1|inPerson
+duty|Take a break alone and miss an appointment|Attend the promised meeting with the focal person|1|0|1|0|apart|0|1|0|1|inPerson
+company|Rest in a group that includes the focal person|Join an activity with others without the focal person|0|1|1|1|inPerson|0|0|0|1|inPerson
+call|Stay physically alone and exchange messages|Stay physically alone without contact|1|0|1|1|message|1|0|1|1|apart

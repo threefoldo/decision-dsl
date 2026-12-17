@@ -29,6 +29,420 @@ narrativegraph:
     python3 studies/narrative-graph-v2-1/show.py H100011.1
   needs: Python 3.10 or later and the pinned Lean toolchain. The saved readings replay offline. Checking original source spans also requires the local corpus.
 
+verification:
+  group: How we explain a choice
+  name: Which mismatches warrant a library change?
+  tag: Library verification · six datasets
+  finding: The existing comparison uniquely matched 78 choices, missed 39 and left 243 undecided. Requiring more evidence for care corrected none of the misses.
+  question: Can the same rules recover the recorded choice from the situation and alternatives alone?
+  input: Reuse 406 two-option programs from seven studies. Include eligible development donations, HappyDB and Scruples comparisons, and the three narrative pilots and their follow-up. Keep the 46 questions without a recorded action unscored.
+  steps:
+    - Inspect the source and action key. Use the original structured factors. Keep both the chat position and the recorded donation outside the program.
+    - Run CaseTrace with factors alone. Check the trace after hiding references, renaming and reversing options, removing clues, matching routes and hiding either route list.
+    - Test a proposed rule on those same goal and motive predictions. Withhold a care vote when an acknowledgment of need is its only support.
+    - Freeze both results and score them against the record. Check the earlier results and score the same forecasts against the opposite answer as a control.
+    - Trace each mismatch to the source and propose a check of the record, input, missing evidence, domain interpretation or shared rule.
+    - In a separate retrospective comparison, keep the earlier donation rules fixed while varying affordability and peer clues independently. Stop before the reply.
+  example: In PFG-15830 the acknowledgment of need suggests care. Only giving offers assistance. The recipient kept the payment. On the same input pattern 19 gave and 13 kept it. A desire to research the charity was visible before the decision and absent from this input.
+  code: [../../pages/CaseTrace.lean, evidenceContrast]
+  read: CaseTrace applies each supported goal or motive separately. Trial.lean takes the resulting directions and tests whether care should contribute. Its noRepair theorem proves that removing votes cannot make an excluded action the sole survivor.
+  file: studies/verification-v1/Trial.lean
+  more: [DecisionPrinciples/Evidence.lean, DecisionPrinciples/Reconstruction.lean, studies/verification-v1/PLAN.md, studies/verification-v1/programs.py, studies/verification-v1/engine.py, studies/verification-v1/verify.py, studies/verification-v1/donations.py, ../../pages/DonationTrace.lean]
+  result: In the general trial, 29 mismatches and 46 matches became undecided. Of the opposing directions, four became matches and five became mismatches. Applying the change only to donations also corrected zero mismatches.
+  limit: This is a retrospective comparison of one rule on existing coding. The register records a single reader's assessment. Some alternatives are assumed. No new rule was adopted.
+  record: studies/verification-v1/README.md
+  run: |
+    python3 studies/verification-v1/verify.py
+    python3 studies/verification-v1/donations.py
+    python3 studies/verification-v1/test_verification.py
+  needs: Python 3.10 or later and the pinned Lean toolchain. Original source checks are optional and use the local corpus.
+
+repair:
+  group: How we explain a choice
+  name: Can we recover the missed decisions?
+  tag: Rechecking all 282 failures · development study
+  finding: One experimental policy recovered 85 choices and kept 77 of the 78 earlier matches. Of the original failures, 95 still had no matching reason across all the tests.
+  question: Which changes to the input, reasoning or priority of reasons can resolve a mismatch or a tie without losing earlier matches?
+  input: Reuse the 406 programs and the original evidence windows. Review earlier statements, constraints, events, relationships and routes. Keep the 46 comparisons without a recorded choice unscored.
+  steps:
+    - Check the original result against the same CaseTrace run. Change facts and routes separately and together.
+    - Use Lean to test alternative principles, timing, prior practice, questions, specific obstacles and broader routes on both actions.
+    - Give each available reason priority in turn and test every pair of present reasons. Keep opposing directions visible.
+    - Try nine final policies on the same reason pool. Remove eight groups of inputs in turn and test option symmetry and missing evidence.
+    - Compare the frozen forecasts with the record. Score the first clear chat position separately. Report which cases would need a different assumption or new evidence.
+    - Challenge care and budget pressure with eight competing assumptions across all 6,561 priority assignments. Check every correction against earlier matches.
+  example: In PFG-15830 a plan to research this charity appears before the choice. Earlier concern supports giving. Adding the investigation and an option to wait creates a conflict. Giving a current investigation priority selects keeping the payment. The recipient mentioned a lack of time only at disclosure.
+  code: [studies/repair-v1/Sweep.lean, oneLeader]
+  read: If a group of top reasons has only one direction, a single member of that group already has that direction by itself. This sets a limit on how many more choices a change of priority could recover from the same reasons.
+  file: studies/repair-v1/Bounded.lean
+  more: [studies/repair-v1/Run.lean, studies/repair-v1/Refine.lean, studies/repair-v1/Scope.lean, studies/repair-v1/Focus.lean, studies/repair-v1/Bridge.lean, studies/repair-v1/Challenge.lean, studies/repair-v1/PLAN.md, studies/repair-v1/CHALLENGE.md, studies/repair-v1/revisit.py, studies/repair-v1/pipeline.py, studies/repair-v1/inputs.py, studies/repair-v1/report.py, studies/repair-v1/sensitivity.py, studies/repair-v1/challenge.py, studies/repair-v1/audit_sources.py, ../../pages/repair_program.py]
+  result: With one policy, 162 of 360 choices matched, 26 went the other way and 172 remained undecided. A further 102 of the original failures fit only under another assumption. These fits cannot be counted together as a prediction.
+  limit: One reader revisited these sources after the earlier errors were known. The policy is experimental. Test it on fresh cases before changing the shared or domain library.
+  record: studies/repair-v1/README.md
+  run: |
+    python3 studies/repair-v1/revisit.py
+    python3 studies/repair-v1/sensitivity.py
+    python3 studies/repair-v1/challenge.py
+    python3 studies/repair-v1/test_repair.py
+  needs: Python 3.10 or later and the pinned Lean toolchain. Original source checks use the local corpus.
+
+properties:
+  group: How we explain a choice
+  name: How does the task change the decision?
+  tag: Shared comparisons · 406 programs
+  finding: The shared evaluator reproduced 32,886 prior comparisons. Changing one task setting at a time changed the default result for 63 of 406 programs.
+  question: Can task properties determine which reasons apply and which take priority while the situation and options remain fixed?
+  input: Use the earlier unlabelled programs from six datasets. Describe the task separately with typed properties, eligibility conditions, thresholds and priority settings. Three unscored examples use the same operations on new tasks.
+  steps:
+    - Run CaseTrace on the original and alternative factor sets. Keep all answers separate.
+    - Apply the same eligibility requirements to every option. Keep known failures distinct from missing properties.
+    - Use Lean to derive the active comparisons, then combine supported reasons in the order specified by the task.
+    - Freeze the forecasts and run seven controls and eleven separate changes to task settings.
+    - Separately test all 729 menus of three options with two properties each. Vary the timing, eligibility rule and option order.
+    - Check the distinct reasons, leaders and surviving keys against the earlier study. Score the recorded decision and the first chat position separately.
+  example: In PFG-15830 the earlier wish to learn more was coded as a plan. Giving the plan priority selects keeping the payment. Equal weight leaves both actions. Requiring an explicit prerequisite for delay selects giving.
+  code: [DecisionPrinciples/V1/Properties.lean, combine]
+  read: The first supported group can contain opposing reasons. Combining groups by agreement requires every group to support the same direction. Extending a conclusion preserves its existing reasons.
+  file: DecisionPrinciples/V1/Properties.lean
+  more: [../../pages/PropertyTrace.lean, studies/properties-v1/Check.lean, studies/properties-v1/MenuCheck.lean, studies/properties-v1/profiles/shared.json, studies/properties-v1/profiles/comparison.json, studies/properties-v1/examples/rooms.json, studies/properties-v1/PLAN.md, studies/properties-v1/inputs_map.py, studies/properties-v1/profile_data.py, studies/properties-v1/runner.py, studies/properties-v1/controls.py, studies/properties-v1/replay.py]
+  result: The default policy kept 162 matches, 26 mismatches and 172 undecided results. Another 46 choices remained unscored. Merging two names for the same event in 51 trials preserved every distinct direction.
+  limit: These are retrospective checks on known examples. The hypothetical settings are unscored. Independent cases are needed to test the merit of a policy.
+  record: studies/properties-v1/README.md
+  run: |
+    lake build DecisionPrinciples.V1.Properties
+    lake env lean studies/properties-v1/Check.lean
+    lake env lean --run studies/properties-v1/MenuCheck.lean
+    python3 studies/properties-v1/replay.py
+    python3 studies/properties-v1/test_properties.py
+  needs: Python 3.10 or later and the pinned Lean toolchain. The replay uses the saved inputs and needs no source corpus or model.
+
+review:
+  group: How we explain a choice
+  name: Can two readers locate the same decision?
+  tag: Source review · 123 new development records
+  finding: Both instructions matched 3 of 25 pairs that shared a line. Neither matched all four fields on any of the 20 reported choices.
+  question: Does explicitly asking a reader to repeat a line number help it find both actions, the decision and the purpose?
+  input: The first 50 unused development groups from Stack Exchange and Reddit SHP and the 23 remaining Amazon groups provided 123 accounts. Eight authored examples checked the interface. The two readers saw the stories separately. Neither saw the other reading before both were frozen.
+  steps:
+    - Freeze the sample, comparison and thresholds. Leave all three sources’ reserves closed. Examine eleven earlier cases separately.
+    - Make four local translations of each source. Change one sentence, alternate instruction order and repeat with a second seed. Preserve invalid readings.
+    - Save action references, access, purpose and other evidence separately from choices. Run CaseTrace and Standards on identical actions, then score completed choices only.
+    - Compare exact references. Check what happens when two cited lines together cover the same pair. Test earlier evidence and rival means separately.
+  example: A reviewer described a patterned shirt and a plain alternative together. Both local readings added a line narrowing the model. The purchase line still matched. In a different review the local readings described an earlier toy entirely.
+  code: [../../pages/CaseTrace.lean, evidenceContrast]
+  read: Lean tests the possible routes to each goal. Standards checks conditional paths separately. Unknown routes leave the goal comparison open. A later score compares a previously frozen result with the recorded choice.
+  file: studies/narrative-pilot/Forward.lean
+  more: [DecisionPrinciples/Standards.lean, studies/standards-transfer/Run.lean, studies/narrative-review/PLAN.md, studies/narrative-review/comparison.py, studies/narrative-review/replay.py]
+  result: Eleven reported choices had evidence for both options. Goals favored the rival once and stayed open ten times. The principles supplied opposing paths once and no distinction ten times. The only single principle match among all twenty relied on repeated registration and uncertain access.
+  limit: The primary coding was retrospective. The source review was by the same reader. Agreement on a line cannot establish the intended decision or private motive. The separate check on earlier examples cannot replace independent review.
+  record: studies/narrative-review/README.md
+  run: |
+    python3 studies/narrative-review/replay.py
+    python3 studies/narrative-review/inspect_round.py
+    python3 studies/narrative-review/agreement.py
+  needs: Python 3.10 or later and the pinned Lean toolchain. The saved translations replay offline. The optional check of the original text and prompts uses the local corpus.
+
+narrative:
+  group: How we explain a choice
+  name: Which decisions can we test in everyday accounts?
+  tag: Stack Exchange, Reddit SHP and Amazon · development pilot
+  finding: Seven of 26 reported choices had clear access to both actions. Neither test picked a single action in any of the seven.
+  question: When a writer mentions two actions, can we establish a choice, access to both and an earlier reason that distinguishes them?
+  input: After grouping 10,323 records, we took 20 development hits and ten misses per source. Each of the 90 writers or threads supplied at most one comparison. Reserved groups stayed closed.
+  steps:
+    - Freeze the original search and sample. Review the writer’s own account. Separate open questions, reported choices and later events. Record every exclusion.
+    - Assign keys by source ID. Give Lean only the earlier evidence, possible means and structured roles. Save both forward tests before providing the reported choices separately.
+    - Remove clues, share routes and roles, hide one option’s means, reverse the menu and exchange the key names. Change the answer separately for completed choices.
+    - Compare the primary translation with a second frozen reading of the original source. Report disagreements separately from the behavioral comparisons.
+  example: A team could reflect on its work or resume urgent tasks. Both activities offered a route to progress. The goal alone could not distinguish the team’s decision to return to work.
+  code: [../../pages/CaseTrace.lean, evidenceContrast]
+  read: The first test retains the options picked by any distinguishing goal. With no distinction both survive. The second test reports conditional directions under the five principles and keeps opposing paths separate.
+  file: studies/narrative-pilot/Forward.lean
+  more: [DecisionPrinciples/Standards.lean, studies/standards-transfer/Run.lean, studies/narrative-pilot/PLAN.md, studies/narrative-pilot/pilot.py]
+  result: Of the 19 choices with uncertain access, the goal test picked the reported action alone in three and the rival alone in one. The five principles picked the rival alone twice and supported both sides three times. Seventeen unresolved comparisons received no score.
+  limit: The writers may reveal their decisions in the source. The second reading often differed about the actions and their timing. These development results support no rule promotion.
+  record: studies/narrative-pilot/README.md
+  run: |
+    python3 studies/narrative-pilot/pilot.py
+  needs: Python 3.10 or later and the pinned Lean toolchain. Rechecking the source inventory requires the local collections.
+follow:
+  group: How we explain a choice
+  name: Does the same rule explain the next decision?
+  tag: Scruples and Psych-101 · recorded follow-up choices
+  finding: In four of six comparable social accounts, every rule that picked the first action alone failed on the next choice. In two, several rules still fit. In a separate timing study, a single surviving rule picked the next action correctly 45 times out of 160.
+  question: After a rule fits one choice, what later evidence could rule it out?
+  input: The three earlier examples with several matching motives lacked comparable follow-ups. Eight other accounts supplied pairs of decisions. Six qualified for comparison. Separately, 183 people made 2,028 parsed timing decisions in the earlier Psych-101 check sample.
+  steps:
+    - Identify one actor, the alternatives and the scope of each decision. Separate a new choice from a revision or a response with uncertain access.
+    - Give Lean the actions and their features without either answer. Keep rules that predicted the first recorded action alone. Track which also have an earlier clue. Repeat separately allowing initial ties.
+    - For each later offer, use only the rules still in play. If any two allow disjoint answers the offer separates them. Reveal the answer and remove only rules that excluded it.
+    - Check the first prediction after one rule remains. Compare it with choosing the more common side in the development sample. Continue through every parsed choice even if no rule remains.
+  example: Someone declined both a group outing and a separate invitation, then went out with the separate friend an hour later. Staying in fails as a fixed priority. Avoiding the group fits both choices but also allowed accepting the friend’s first invitation.
+  code: [DecisionPrinciples/FollowThrough.lean, replay]
+  read: Each rule supplies a set of possible actions. Lean checks that every action belongs to the menu and the same rules are supplied throughout. The noReturn theorem proves that a discarded rule cannot reappear in the update.
+  file: studies/follow-through/Run.lean
+  more: [studies/follow-through/Check.lean, DecisionPrinciples/RivalMotives.lean, DecisionPrinciples/Motives.lean, studies/foundations/Predict.lean, DecisionPrinciples/Foundations/Choice.lean, ../../pages/CaseTrace.lean, studies/follow-through/PLAN.md, studies/follow-through/follow.py]
+  result: No social comparison singled out a motive. Across the timing sequences, 177 of 183 people eventually contradicted all four fixed rules. Always choosing the left offer matched 115 of the same 160 next choices.
+  limit: The social accounts were selected with outcomes visible. Changing priorities or circumstances can defeat a fixed rule. The timing study reuses earlier data and parameters. The tests establish conditional compatibility only.
+  record: studies/follow-through/README.md
+  run: |
+    python3 studies/follow-through/follow.py
+  needs: Python 3.10 or later and the pinned Lean toolchain. Rechecking the raw transcripts also requires Python 3.11 and the two local corpus directories.
+rivals:
+  group: How we explain a choice
+  name: Why can the same action fit different motives?
+  tag: HappyDB and Scruples · rival explanations
+  finding: Multiple motives selected the same recorded action in three cases. Across 13 decisions, six had a single evidence-supported choice and seven stayed open. Five of six motive pairs could predict opposite choices in a follow-up test.
+  question: When a person withdraws from a group, what distinguishes wanting solitude, avoiding one individual, needing rest and keeping an earlier commitment?
+  input: Twelve previously inspected or deliberately selected accounts supplied 13 decisions. One account supplied two separate decisions. Four decisions came from HappyDB and nine from Scruples. The seven follow-up menus are hypothetical.
+  steps:
+    - Fix the comparison window, people, actions and access. Record physical company separately from the channel used to communicate. Store the decision separately.
+    - Run the earlier goal and channel rules. Test eight possible motives on the same actions in Lean. Keep every motive that would select each option, including unsupported possibilities.
+    - Allow only the actor’s reported reasons and contextual clues for this decision to contribute. Hide reported reasons, remove clues in turn and repeat assuming both options were available.
+    - Compare pure motives on standardized follow-up choices. Opposite single predictions separate both motives. A tie on one side permits a test in only one direction.
+  example: A writer welcomed a holiday alone. Another writer stayed in a separate room after mistreatment. Both actions fit solitude and avoidance. Accepting a welcome visitor would contradict a strict demand to be alone while remaining consistent with avoiding one person.
+  code: [DecisionPrinciples/RivalMotives.lean, feature]
+  read: The rules compare physical company, the presence of a particular person, rest, commitments and communication. An unknown feature stays open. The distinction between being alone and avoiding one person follows from the definition of physical separation. The driver computes each prediction before reading the answer for scoring.
+  file: studies/rival-motives/Run.lean
+  more: [studies/rival-motives/Check.lean, DecisionPrinciples/Motives.lean, DecisionPrinciples/Interaction.lean, ../../pages/CaseTrace.lean, studies/rival-motives/PLAN.md, studies/rival-motives/probes.psv, studies/rival-motives/replay.py]
+  result: Six single choices agreed with the record. Five comparisons lacked verified access, one had conflicting reasons and one lacked a supported distinction. Hiding the stated reasons gave four matches, one rival and eight open cases. Assuming access gave eight matches, one rival and four open cases.
+  limit: This study used selected development examples. One reviewer could see the outcomes. A stated reason can explain why the reconstruction fits. The exercise cannot establish what the person privately intended or how they would respond to a hypothetical offer.
+  record: studies/rival-motives/README.md
+  run: |
+    python3 studies/rival-motives/replay.py
+  needs: Python 3.10 or later and the repository Lean toolchain. Checking the original source digests and repeating the HappyDB screen also requires the local corpus.
+consequences:
+  group: How we explain a choice
+  name: Which steps connect an action to a later outcome?
+  tag: HappyDB and Scruples · intermediate consequences
+  finding: Ten chains in eight decisions required 21 steps. Two chains could support the recorded action alone, four could support the rival alone and four could support neither alone. No winner held across every tested combination.
+  question: Does a conclusion about an immediate effect still follow when success depends on what happens afterward?
+  input: Revisit all 11 decisions with competing reasons. Of 20 immediate goals, ten had a starting effect fixed for at least one action by the plan or the writer’s stated expectation. Three decisions had no such goal. The later success tests are hypotheses.
+  steps:
+    - Keep the same actions, immediate evidence, conditional principles and priority statements. Extend one eligible goal at a time for both actions.
+    - Use the general Lean library to work back from the proposed later outcome to the earlier effect. Follow the resulting steps forward with a separate condition for each.
+    - Check the original result with all steps enabled. Break each link in turn. Vary the unknown effects and links, first with this route alone and then allowing alternative means.
+    - Find the smallest sufficient assumptions for each choice. Only count a chain as supporting a sole winner if its own goal distinguishes that action. Score the recorded decision separately across the full set of possibilities.
+  example: A student shortened calls to protect study time. Study time is a resource. Using it effectively may lead to adequate preparation, which may in turn improve exam performance. The schedule settles the question of time. Performance depends on three additional conditions.
+  code: [DecisionPrinciples/Consequences.lean, propagate]
+  read: Lean derives the steps from a library of possible mechanisms. The tested goal contributes only once, at the end. Breaking a link blocks this path. Other means can still lead to success. The choices and scores are recomputed with the same goal and priority rules as before.
+  file: studies/consequences/Run.lean
+  more: [studies/consequences/Check.lean, DecisionPrinciples/Effectiveness.lean, DecisionPrinciples/Priority.lean, studies/consequences/PLAN.md, studies/consequences/tests.psv, studies/consequences/chains.py]
+  result: We tested 752 combinations. The only previously robust result concerned protecting study hours. It became open when the goal changed to assessment performance, even before other means were allowed. The ten tests include two different goals each for the calculator and paid work decisions.
+  limit: One reviewer knew the choices. The same link conditions apply to both actions and the same priorities carry over to the later criteria. These are explicit assumptions. The counts describe possible explanations. They cannot establish actual beliefs, later outcomes or probabilities.
+  record: studies/consequences/README.md
+  run: |
+    python3 studies/consequences/chains.py
+  needs: Python 3.10 or later. Replay includes the earlier studies and Lean checks. The local corpus is optional for verifying the original source digests.
+effectiveness:
+  group: How we explain a choice
+  name: What if an action works differently than assumed?
+  tag: HappyDB and Scruples · beliefs and outcomes
+  finding: Of 31 single-choice results with a supported goal, 22 could reopen, two could reverse and seven survived every single change. Five further single choices had no goal to vary.
+  question: Does a conclusion depend on what the person expected an action to achieve? Which missing beliefs could explain each option?
+  input: Reuse all 67 decisions in the priority study. Vary each of the 130 action and goal pairs across the 46 decisions with supported goals. Review the original accounts for all 11 cases with competing reasons before applying priorities.
+  steps:
+    - Reconstruct the earlier result from the same goals, plans, route dictionary, conditional principles and priority statements.
+    - Change success to failure or failure to success for one action and one goal at a time. Keep all other effects fixed.
+    - In each of the 11 detailed cases define one success test per goal for both actions. Separate the writer’s reported expectations from plan details, other speakers’ views, later outcomes and unknown effects.
+    - Try all combinations of the unknown effects. Recompute the reasons and applicable comparisons each time. Find the smallest sets of additional assumptions that would force each action. Score the original evidence separately.
+  example: A worker believed a firm instruction would secure immediate compliance. Would asking gently work too? Unless that option would fail, putting security first does not by itself explain the tone. The visitor’s later objection cannot supply the missing belief.
+  code: [DecisionPrinciples/Effectiveness.lean, compareEffects]
+  read: The same end cannot pick a winner when both actions achieve it or both fail. A priority matters only when the relevant reasons distinguish actions. Lean tests each assignment of unknown effects and keeps every compatible outcome.
+  file: studies/effectiveness/Run.lean
+  more: [studies/effectiveness/Check.lean, DecisionPrinciples/Priority.lean, DecisionPrinciples/Evidence.lean, DecisionPrinciples/Standards.lean, studies/effectiveness/PLAN.md, studies/effectiveness/effects.psv, studies/effectiveness/replay.py]
+  result: Across 64 combinations in 11 detailed cases, only the study schedule had the same unique answer in every combination for its case. It matched the recorded action. Ten stayed open. Reported expectations alone gave no robust winner. In three cases, settling every unknown effect still could not pick a sole winner without another kind of evidence.
+  limit: These are previously reviewed examples. The reviewer knew the decisions. Success criteria and alternatives are interpretations. Independent variation can admit unlikely combinations. A robust answer about time protected for study says nothing about actual grades.
+  record: studies/effectiveness/README.md
+  run: |
+    python3 studies/effectiveness/replay.py
+  needs: Python 3.10 or later. The replay checks the earlier priority study, the Lean controls and every saved result. A local corpus is optional for checking source hashes.
+priority:
+  group: How we explain a choice
+  name: Which reason takes priority?
+  tag: HappyDB and Scruples · competing reasons
+  finding: Eleven of 67 decisions had reasons on opposite sides. Two writers gave a usable priority. Both comparisons selected the recorded action under the initial assumptions.
+  question: Can a writer’s own comparison of two concerns distinguish between competing explanations? What extra assumption would select each action when the order is unknown?
+  input: We replayed 57 earlier decisions. We reviewed 10 more HappyDB accounts and 24 Scruples posts from different development groups. One HappyDB and nine Scruples decisions qualified. Seven of the ten described both options.
+  steps:
+    - Keep the problem, possible actions, later events and recorded action separate. Record whose comparison it was and which decision it concerned.
+    - Run CaseTrace and the five principles. Retain each reason that individually distinguishes one action. Count no votes.
+    - Apply a comparison only when the actor ranked the relevant concerns and both distinguish the options. Keep every option supported by a reason that could come first.
+    - Remove and reverse the comparison. Test assumptions about shared routes separately. Score only the original evidence against the recorded choice.
+  example: In Scruples agdkvu long calls would take hours during exam week. The student explicitly gave study priority over time with a partner. Reversing this comparison selects long calls. If brief messages also meet the need for contact, study time alone distinguishes the plans.
+  code: [DecisionPrinciples/Priority.lean, resolve]
+  read: A reason can come first when no other applicable reason ranks above it. Lean checks for cycles and collects all such reasons. For each option it also tests sufficient extra assumptions. Changing the answer only changes scoring.
+  file: studies/priority-transfer/Run.lean
+  more: [studies/priority-transfer/Check.lean, DecisionPrinciples/Standards.lean, DecisionPrinciples/Evidence.lean, ../../pages/CaseTrace.lean, studies/priority-transfer/PLAN.md, studies/priority-transfer/select_priority.py, studies/priority-transfer/priority.py]
+  result: Among the 57 earlier cases, 28 selected the recorded choice, five selected its rival and 24 stayed open, including three conflicts. In the ten additional cases the number of conflicts fell from eight to six. Three selected the recorded choice and one lacked a distinguishing reason. The two comparisons that resolved conflicts both came from Scruples.
+  limit: These are targeted development examples. One reader saw the outcomes. In the workplace case, allowing a gentle request to achieve immediate compliance reverses the result. Neither the priority nor the effectiveness of either action was independently verified.
+  record: studies/priority-transfer/README.md
+  run: |
+    lake env lean studies/priority-transfer/Check.lean
+    python3 studies/priority-transfer/priority.py
+  needs: Python 3.10 or later. The replay uses frozen inputs. Checking the source selection also requires local copies of both datasets.
+transfer:
+  group: How we explain a choice
+  name: Do the five principles travel beyond fundraising?
+  tag: "HappyDB and Scruples · transfer test"
+  finding: In 57 decisions the five principles supported only the recorded choice nine times, both directions once and only the rival four times. They left 43 without a distinction.
+  question: Do the same rules for prior commitments, social influence, fairness, perceived cost and trust work when people describe ordinary life and interpersonal disputes?
+  input: We reviewed 45 HappyDB accounts and 54 Scruples posts. The pilot included 20 search hits and ten misses per source. Two targeted searches supplied another 39 accounts. The original inventory covers 133,860 records. Reserved groups stayed closed.
+  steps:
+    - Keep one development account per group. Record every exclusion. Use the writer’s own reported decision and separate later events from earlier clues.
+    - Codex codes the two alternatives, cues, available routes, signals and their source basis. Label any alternative supplied by the reviewer. Keep the answer in a separate file.
+    - Run CaseTrace on goals and the unchanged five principles on the same options. Each comparison has its own inputs and result.
+    - Remove clues individually. Give the rival the same opportunities. Reverse priorities, reverse the menu, rename both options and change the answer. Preserve conflicting explanations.
+  example: In Scruples aiy2tk the writer normally initiated contact. Their friend never did. Habit suggests reaching out again. Matching the friend’s effort suggests stopping. Lean keeps both. Removing the routine leaves stopping, the reported decision.
+  code: [DecisionPrinciples/Standards.lean, tests]
+  read: The same functions used in the donation study check the conditions for each reason. Only a conditional path that distinguishes one option contributes. The study driver tests each reason in both priority orders and compares the original result with the recorded action.
+  file: studies/standards-transfer/Run.lean
+  more: [DecisionPrinciples/Requirement.lean, DecisionPrinciples/ChoiceRules.lean, ../../pages/CaseTrace.lean, studies/standards-transfer/PLAN.md, studies/standards-transfer/RECHECK.md, studies/standards-transfer/select_cases.py, studies/standards-transfer/recheck.py, studies/standards-transfer/transfer.py]
+  result: The earlier goal comparison matched 26 decisions, favored the rival in three and left 28 open. Four of its open cases had a conditional match under the five principles. Only one of these four described both options. Low cost paired with a valued benefit supported participation in both datasets.
+  limit: One reader could see the decisions. Of 57 comparisons, 30 used an assumed rival, including 18 of 19 HappyDB cases. The additional samples targeted particular clues. None of the rules qualifies for promotion.
+  record: studies/standards-transfer/README.md
+  run: |
+    python3 studies/standards-transfer/transfer.py
+  needs: Python 3.10 or newer. Frozen cases suffice for replay. The optional corpus check verifies source hashes and rebuilds both selections.
+standards:
+  group: How we explain a choice
+  name: When do past actions or other people’s advice change the explanation?
+  tag: "PersuasionForGood · five additional principles"
+  finding: Seven cases gained a first possible reason. Four others gained a rival explanation. The recorded choice alone had support in 86 cases, up from 85.
+  question: Can prior commitments, social influence, fairness, perceived cost or trust requirements help explain the same decisions?
+  input: Reuse all 285 eligible decisions. A local search found 430 candidate recipient turns. Codex translated 68 observations from 40 conversations including replies from fundraisers. Earlier clues were reused across the full set.
+  steps:
+    - Keep the first reconstruction fixed. Separate earlier evidence, reasons at disclosure, the chat position and the recorded donation.
+    - Test both options under each applicable principle. A prior gift may support repeating a practice or deciding enough has been done.
+    - Check whether the required facts are present. Compare a hard trust threshold and hypothetical peer choices separately. Remove one signal at a time.
+    - Add the conditional paths to the earlier ones. Keep both directions when they conflict. Compare the resulting set against each answer.
+  example: In 2894 the recipient asked how much to give. The fundraiser suggested a dollar. Assuming the recipient follows this advice on whether to take part, giving fits. Removing either the question or the reply eliminates that path. The amount itself was never scored.
+  code: [DecisionPrinciples/Standards.lean, tests]
+  read: Each rule supplies a criterion and the assumptions needed to apply it. The shared requirement rule singles out one option only if it satisfies the criterion and every rival fails. The driver tests the same rules on a workplace shift.
+  file: studies/persuasion-principles/Run.lean
+  more: [DecisionPrinciples/Requirement.lean, DecisionPrinciples/Abduction.lean, studies/persuasion-principles/PLAN.md, studies/persuasion-principles/observations.psv, studies/persuasion-principles/screen_topics.py, studies/persuasion-principles/compare.py]
+  result: The additional tests ran in 52 conversations. Among the 16 previously unsupported reserve cases, two now have a conditional path for the recorded decision and two have paths for both choices. Twelve still lack a distinguishing clue.
+  limit: The same cases informed rule design. Adding paths can only increase or preserve coverage. A recommendation might influence the amount alone. The calculations cannot identify private motives or demonstrate predictive improvement.
+  record: studies/persuasion-principles/README.md
+  run: |
+    python3 studies/persuasion-principles/compare.py
+  needs: Python 3.10 or newer. The study includes an optional archive check.
+abduction:
+  group: How we explain a choice
+  name: Which reasons could explain giving or keeping?
+  tag: "PersuasionForGood · reconstructing reasons"
+  finding: Of 25 previously open reserved cases, five had clues for the recorded choice alone, two for both choices and two for the alternative alone. Sixteen still lacked a distinguishing clue.
+  question: Which possible motives fit the recorded action, which fit the person’s first position in chat, and what assumptions does each explanation need?
+  input: All 285 eligible decisions across the three earlier studies. Codex translated additional recipient statements into facts with turn references. The 222 controls and 510 unreviewed records remain outside this analysis.
+  steps:
+    - Separate the first stated position and the recorded donation. Preserve ambiguity and changes. Withhold both labels from the Lean function that builds chains.
+    - Run the general rules on earlier clues. Run them again including reasons given in the first possible decision turn. Exclude later turns.
+    - For each proposed motive, Lean checks which option offers the path through the goal and means. Show the unsupported premises and test the rival option too.
+    - Keep reasons with a clue ahead of speculation. Count missing premises within each group. Count an option once if a chain with a clue distinguishes it. Compare both records separately.
+  example: In 14810 the recipient preferred hands-on work and said money would fail to solve the problem. That blocks the proposed route from giving to effective help. If an ineffective expense is worth avoiding, waiting conserves resources. This chain fits keeping the payment.
+  code: [DecisionPrinciples/Abduction.lean, generate]
+  read: The same route must lead to the goal and the motive in the library. If both options offer it, both survive. Only the audit reads either answer. The driver also tests a workplace decision about consulting a team.
+  file: studies/persuasion-reconstruction/Run.lean
+  more: [DecisionPrinciples/Motives.lean, DecisionPrinciples/Evidence.lean, DecisionPrinciples/Reconstruction.lean, studies/persuasion-reconstruction/PLAN.md, studies/persuasion-reconstruction/reconstruct.py, studies/persuasion-reconstruction/prior.psv, studies/persuasion-reconstruction/disclosure.psv, studies/persuasion-reconstruction/context.psv, studies/persuasion-reconstruction/gaps.psv]
+  result: Across all 285 cases, clues supported only the recorded option in 85, both options in 40 and only the alternative in 37. In 123 cases no clue distinguished either. Of 185 clear first positions, 36 differed from the donation field.
+  limit: This retrospective analysis reuses a previously opened reserve. One reader coded the clues. A stated position can change. A matching chain depends on its assumptions and cannot establish a person’s private motive.
+  record: studies/persuasion-reconstruction/README.md
+  run: |
+    python3 studies/persuasion-reconstruction/reconstruct.py
+  needs: Python 3.10 or newer. The archive is optional.
+persuasionfinal:
+  group: How we explain a choice
+  name: Does asking where money goes imply doubt?
+  tag: "PersuasionForGood · final study"
+  finding: A question about spending preceded both giving and keeping. The refined test matched seven of 37 reserved choices, contradicted five and left 25 open.
+  question: Can we infer whether a person will give from their task earnings using their earlier statements about children’s needs, personal resources and the charity?
+  input: Every one of the 1,017 conversations has a screening record. The final study covers 362 remaining development leads, 56 reserved leads and ten missed records from each split. The earlier 69 cases retain their original runs.
+  steps:
+    - Search for a reference to payment and a contribution in the same fundraiser turn. Review the conversation up to the first possible commitment. Exclude that entire turn.
+    - Record prior recipient evidence only. Score explicit zero offers and conditional requests separately. Retain incomplete or ambiguous exchanges as controls.
+    - Run the pilot and the first revision. Refine the delivery assumption by separating a request for information from skepticism, confidence or expected failure. Also try requiring affirmative support for delivery.
+    - Freeze the development inputs and predictions. Apply the same protocol to the reserve. Freeze those records before comparing the predictions with the separate donation field.
+  example: In 5947 the recipient asked about administrative costs and recognized basic needs. In 6730 the recipient asked whether children facing hunger could trust the help to arrive. If only giving helps, Lean keeps giving for both. The first person gave fifty cents and the second gave zero.
+  code: [studies/persuasion-final/Delivery.lean, evaluate]
+  read: The program calls the shared rules that connect cues to goals. It checks both orders of helping and protecting a reserve. For each order it considers all supported delivery outcomes and spending limits. A question alone retains the assumption that the gift works. The strict test also tries failure unless the recipient explicitly expects success.
+  file: studies/persuasion-final/Delivery.lean
+  more: [DecisionPrinciples/Sufficiency.lean, studies/persuasion-final/PLAN.md, studies/persuasion-final/review.py, studies/persuasion-final/translate.py, studies/persuasion-final/finish.py, studies/persuasion-50/Run.lean, studies/persuasion-50/Score.lean]
+  result: Of the 56 reserved hits, eight offered zero explicitly, 29 required an assumption about declining, and 19 were excluded. Always giving matched 28 of 37. The refined rules singled out the recorded choice seven times. They provided no improvement in matches over the pilot.
+  limit: A single reader translated the dialogues. The reader could see later statements in chat. The donation amounts were withheld through the prediction step. The two audits found a missed request each. These results concern the selected conversations and cannot establish actual motives. No rule was promoted.
+  record: studies/persuasion-final/README.md
+  run: |
+    python3 studies/persuasion-final/finish.py
+  needs: Python 3.10 or newer. The study record includes the optional archive audit.
+persuasion50:
+  group: How we explain a choice
+  name: Does a small gift leave enough?
+  tag: "PersuasionForGood · 50 more conversations"
+  finding: Five decisions changed when Lean allowed for uncertain budgets and delivery. Two contradictions and three matches became open. No new choice was singled out.
+  question: If someone is short of money or asks where donations go, what follows about giving part of their payment?
+  input: From 412 further development leads, review the first 50 in a fixed order. Eight offered zero explicitly. Nineteen rely on an assumed right to decline. Keep the other 23 for timing checks only.
+  steps:
+    - Drop the entire first turn that indicates a decision. Translate earlier recipient statements into cues with turn references. Keep the recorded donation separate.
+    - Apply the pilot rules. Only giving offers assistance and only keeping preserves the entire payment.
+    - Let a partial gift preserve enough if the required reserve permits it. If the recipient questions delivery, test both success and failure. Try both priority orders. Keep all surviving actions.
+    - Freeze both predictions before reading the donation field. Score a unique choice separately from a tie. Change the answer, reverse the menu and remove the evidence.
+  example: In 17466 the recipient had little money and gave a quarter. Keeping everything protects the full payment. If a small gift could also leave enough, financial caution alone cannot distinguish the choices. In 1959 a similar budget concern preceded a zero gift.
+  code: [DecisionPrinciples/Sufficiency.lean, survivors]
+  read: Each plan specifies its cost and whether it offers the desired benefit. For every relevant minimum reserve and delivery outcome, choose tries each priority order. The union of survivors shows which choices remain possible. A single survivor must hold across the alternatives tested here.
+  file: studies/persuasion-50/Checks.lean
+  more: [studies/persuasion-50/Run.lean, studies/persuasion-50/Inclusion.lean, studies/persuasion-50/Score.lean, studies/persuasion-50/PLAN.md, studies/persuasion-50/screen.py, studies/persuasion-50/replay50.py, studies/persuasion-50/cases.psv]
+  result: Across 27 scored conversations the pilot rules gave six matches, four contradictions and 17 open choices. With both changes there were three matches, two contradictions and 22 open choices. Always giving matched 17 and always keeping matched ten. The rules remain experimental.
+  limit: This is a development sample. Thirty conversations share a connected group. The coder could see later chat during the timing review. No independent reader checked the translation. None of the usable prefixes established a required minimum. The 79 reserved conversations stayed out of the study.
+  record: studies/persuasion-50/README.md
+  run: |
+    lake env lean studies/persuasion-50/Inclusion.lean
+    python3 studies/persuasion-50/replay50.py
+  needs: Python 3.10 or newer. The saved inputs suffice for replay. The study record includes an optional check against the local archive.
+persuasion:
+  group: How we explain a choice
+  name: Can someone short of money still give?
+  tag: "Local pilot · PersuasionForGood"
+  finding: Lean singled out two recorded choices, contradicted two and left four open. One recipient gave a penny despite limited funds. Another valued helping children and kept the payment.
+  question: Before the recipient commits, do their own words distinguish giving any amount from keeping the whole payment?
+  input: Nine previously reviewed conversations and ten more from separate development groups. Four explicitly offered zero, four asked about giving part of the task payment and eleven serve as controls.
+  steps:
+    - Group the 1,017 conversations by shared participants and duplicates. Reserve 79 conversations. Select ten additional development groups without opening the recorded donations.
+    - Stop before the first recipient commitment. Record only earlier recipient cues and the fundraiser’s offer. Keep early disclosures and unclear offers as controls.
+    - Compare giving any positive amount with keeping the full payment. Lean follows each supported reason separately. Keep both actions when the reasons disagree or none separates them.
+    - Change one assumption at a time. Freeze the predictions, then score against the recipient’s recorded donation. Compare with always giving and always keeping.
+  example: In 2244 the recipient said money was tight. Keeping every cent preserves the full payment. If giving one cent could also leave enough for essentials, both choices survive. The conversation does not specify the minimum the person needed to keep.
+  code: [../../pages/CaseTrace.lean, evidenceContrast]
+  read: The function takes factors alone. It uses predict for goals and comparePriorities for possible motives. A reason gets a vote only when it leaves one action. A separate scoring step reads the observed action.
+  file: studies/persuasion-pilot/Checks.lean
+  more: [studies/persuasion-pilot/PLAN.md, studies/persuasion-pilot/sample.py, studies/persuasion-pilot/replay.py, studies/persuasion-pilot/cases.psv, studies/persuasion-pilot/eligibility.psv, studies/persuasion-pilot/audit.py, studies/persuasion-pilot/rescreen.py]
+  result: With zero explicitly offered, Lean left two cases open and contradicted two recorded choices. For the four requests where declining was assumed possible, two giving predictions matched and two cases stayed open. Always giving matched six of eight.
+  limit: This was a development pilot. Nine outcomes were previously known. The ten additional amounts stayed separate until the predictions were saved. A full-turn audit after scoring restored 8676 to the explicit group without changing its prediction. Coding had no independent review. Neither conditional match establishes the actual motive.
+  record: studies/persuasion-pilot/README.md
+  run: |
+    python3 studies/persuasion-pilot/replay.py
+  needs: Python 3.10 or newer. The saved inputs suffice. The study record includes an optional source audit using the local archive.
+interaction:
+  group: How we explain a choice
+  name: Why meet in person when a call might work?
+  tag: "1.7 · Physical and social interaction"
+  finding: On 20 new accounts, granting unknown access changed at least one result in eight cases. None confirmed that both options were available.
+  question: Can we separate wanting contact, sharing a place and doing something together from having only one feasible option?
+  input: Replay 100 original decisions. Use the seven existing contact menus, keep two additional controls separate, and test 20 new HappyDB accounts from different writers. Five each came from searches for remote work, visits, events and calls.
+  steps:
+    - Freeze the rules and selection procedure. Record the counterpart, time window, task and options. Separate hypothetical alternatives, unknown facts and later reactions.
+    - Run the older connection rule over the full menu. Compute each channel’s capabilities and remove options that violate a known constraint.
+    - Try seven priority orders. Keep options that survive in any completion of missing facts and identify those that survive in every completion.
+    - Score against the recorded action. Check whether at least two options were always feasible. Repeat with unconfirmed access granted, leaving explicit barriers intact.
+  example: In 110046 a weeknight meeting was impossible. The old rule kept video and meeting. Every new priority leaves video alone. Even a preference for being together would give this result.
+  code: [DecisionPrinciples/Interaction.lean, compareOptions]
+  read: One completion fills in unknowns consistently for the whole menu. The union gives all possible survivors. The intersection gives guaranteed survivors. A tie may contain guaranteed survivors. The recorded answer is absent from this function.
+  file: studies/interaction/Checks.lean
+  more: [studies/interaction/PLAN.md, studies/interaction/plans.psv, studies/interaction/new.psv, studies/interaction/select_cases.py, studies/interaction/replay.py]
+  result: All 100 earlier outputs matched. Of seven original menus, adding presence to contact narrowed three. Only one always had a choice. Among 20 new accounts, if both options were available and sharing a place mattered after contact, ten favored the recorded action, two favored its rival and eight left both possible.
+  limit: The coder saw the decision. Nineteen fresh rivals were proposed for testing. No new account established a preference for a particular channel. Fifteen lacked a separate connection goal. The 93 original decisions without channel data received no new comparison.
+  record: studies/interaction/README.md
+  run: |
+    python3 studies/interaction/replay.py
+  needs: Python 3.10 or newer. The saved codes suffice. To check the sample separately, add --csv followed by the path to the pinned HappyDB original_hm.csv.
 gaps:
   group: How we explain a choice
   name: Where does the explanation break?

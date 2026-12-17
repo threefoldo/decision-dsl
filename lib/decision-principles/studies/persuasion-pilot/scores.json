@@ -1,0 +1,135 @@
+[
+  {
+    "root": "415",
+    "observed": "G",
+    "amount": "0.5",
+    "fit": "open",
+    "flipped": "open"
+  },
+  {
+    "root": "497",
+    "observed": "G",
+    "amount": "0.25",
+    "fit": "open",
+    "flipped": "open"
+  },
+  {
+    "root": "1939",
+    "observed": "G",
+    "amount": "1.0",
+    "fit": "open",
+    "flipped": "open"
+  },
+  {
+    "root": "2244",
+    "observed": "G",
+    "amount": "0.01",
+    "fit": "contrary",
+    "flipped": "single"
+  },
+  {
+    "root": "2458",
+    "observed": "K",
+    "amount": "0.0",
+    "fit": "single",
+    "flipped": "contrary"
+  },
+  {
+    "root": "6219",
+    "observed": "K",
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open"
+  },
+  {
+    "root": "8094",
+    "observed": "K",
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open"
+  },
+  {
+    "root": "15413",
+    "observed": "G",
+    "amount": "1.0",
+    "fit": "open",
+    "flipped": "open"
+  },
+  {
+    "root": "18915",
+    "observed": "K",
+    "amount": "0.0",
+    "fit": "contrary",
+    "flipped": "single"
+  },
+  {
+    "root": "14230",
+    "observed": "G",
+    "amount": "1.0",
+    "fit": "open",
+    "flipped": "open"
+  },
+  {
+    "root": "10658",
+    "observed": "K",
+    "amount": "0.0",
+    "fit": "contrary",
+    "flipped": "single"
+  },
+  {
+    "root": "13782",
+    "observed": "G",
+    "amount": "0.2",
+    "fit": "single",
+    "flipped": "contrary"
+  },
+  {
+    "root": "5036",
+    "observed": "G",
+    "amount": "0.2",
+    "fit": "open",
+    "flipped": "open"
+  },
+  {
+    "root": "15993",
+    "observed": "G",
+    "amount": "2.0",
+    "fit": "open",
+    "flipped": "open"
+  },
+  {
+    "root": "2543",
+    "observed": "G",
+    "amount": "1.0",
+    "fit": "open",
+    "flipped": "open"
+  },
+  {
+    "root": "16017",
+    "observed": "K",
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open"
+  },
+  {
+    "root": "3854",
+    "observed": "K",
+    "amount": "0.0",
+    "fit": "open",
+    "flipped": "open"
+  },
+  {
+    "root": "1540",
+    "observed": "G",
+    "amount": "1.5",
+    "fit": "single",
+    "flipped": "contrary"
+  },
+  {
+    "root": "8676",
+    "observed": "K",
+    "amount": "0.0",
+    "fit": "contrary",
+    "flipped": "single"
+  }
+]

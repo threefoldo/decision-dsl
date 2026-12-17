@@ -1,0 +1,51 @@
+case|lines|kind|featureA|featureB|feature|limit
+H86452|1,2|offer|present|absent|Taking up an invitation to play together|Only the friend's enthusiasm is known.
+H43810|1|offer|absent|present|Taking up an offer of food|No hunger is stated. The later payment offer is excluded.
+H105366|1,2|more|absent|present|Going beyond the distance already reached|The initial minimum has already been met. More need not be better.
+H28766|1|available|present|absent|Taking a current opportunity to acquire a wanted item|The price alone is not a goal.
+H77872|1|offer|absent|present|Joining the meal with the people invited|Enjoyment comes later.
+H48795|1|available|unknown|unknown|Fitting the visit into a known free interval|There is no information on either schedule.
+H120051|1|novel|unknown|unknown|New material relative to previous viewing|No earlier viewing history is supplied.
+H53609|1|urgent|unknown|unknown|Freeing a workspace needed for a prior plan|The subsequent benefit cannot supply an earlier need.
+H39502|1|offer|unknown|unknown|Acting on a request from the other person|No invitation is recorded.
+H116464|1|available|unknown|absent|Reading something already known to be relevant|The author could have discovered its relevance afterwards.
+H124475|1|fee|unknown|absent|Committing to a known charge within a prior spending limit|A favorable retrospective assessment does not give a limit or an earlier price.
+H98566|1|fee|unknown|absent|Paying a known price relative to a prior target|The description of the deal supplies no earlier comparison.
+Sb7j03v|6,9|exposure|present|absent|Reopening a disputed invitation with the host after exclusion|Actual consequences for the group are not given. This tests direct confrontation only.
+S9y3cyy|26,30,58,63|exposure|absent|present|Reopening contact with the group involved in earlier mistreatment|Another response is not guaranteed.
+Saiy2tk|40,43,46|exposure|present|absent|Initiating another exchange with a person who has not replied|A new interaction might be welcome.
+Sa1m73h|10,11,12,13|urgent|present|absent|Getting a submission on record while another copy is public|This says nothing about who will receive credit.
+Sb3yrs9|2,5|offer|present|absent|Accepting the request for a full hug|A request by the other person does not express the actor's preference.
+H68896|1|available|unknown|absent|Using a previously offered opportunity to get a reference|An agreement after the request does not establish an earlier offer.
+Sazeh7m|5,6,7,8,9|exposure|present|absent|Entering another exchange with the person who repeated the jeer|The earlier smile could support a different interpretation.
+Saj51lf|5|more|present|absent|Choosing the largest apparent amount in otherwise similar bottles|There is a goal of getting water. The actual contents were unknown and maximizing quantity was not requested.
+Sa6dves|27,28,29,30|expression|present|absent|Discussing an existing grievance with others|The earlier anger is clear. No independent preference for venting is recorded.
+Sagdkvu|3,4|urgent|present|absent|Reserving uninterrupted time as deadlines approach|The marginal cost of a call is not known.
+Sb2gpgu|4,6,8|exposure|present|absent|Maintaining contact with a dismissive group|A future response might differ.
+E08|5,6,29|urgent|present|absent|Returning sooner to work under immediate delivery pressure|A standing expectation of reflection also applies.
+E16|2,3|offer|unknown|present|Participating in the meal with the host|Declining one dish need not prevent taking part in the meal.
+E24|10,11|exposure|present|absent|Reopening contact about a twice unanswered invitation|Another invitation may get a different response.
+R01|7|fee|present|absent|Paying the new-device price in this transaction|A lower rival price is a possibility in the menu. Recovery is not assured.
+R03|6,7,8,9,10|exposure|present|absent|New physical contact with the driver after the collision|An aversion to contact is a hypothesis. The driver offered a hug.
+R05|3,4,5,6,7,8,9|prompt|absent|present|Completing the transaction on the buyer's return without an additional step|The buyer's earlier interest and the price adjustment do not establish a deadline. Insistence at transfer is excluded.
+R10|4,5,6,16,17|exposure|absent|present|Renewing availability after repeated off-hours calls|The prior demands involved a different episode.
+R15|3|fee|present|absent|Accepting the quoted percentage immediately|The cost of seeking another provider is unknown.
+A02|3,21,22,23,24,25|fee|absent|present|Committing now to the quoted replacement charge plus shipping|Earlier quote only. The later objection, success of repair and total comparative costs are excluded.
+A03|20|available|absent|present|Accessing the specific local stock already encountered|Immediate access may matter. The rival seller's stock is unknown.
+A05|7|available|present|unknown|Using the desired deferred billing method|The alternative seller's terms are absent. Later credit experience is excluded.
+A06|2|novel|present|absent|Adding a response to criticism instead of another similar positive account|Both critical and positive reviews exist. The writer's stated review aim is excluded.
+A07|4,5,6,7,8|novel|present|absent|Trying a different sequence after the previous attempts|A change alone cannot establish effectiveness.
+A08|5,6,7|fee|present|absent|Accepting a new monthly fee after a free trial|The existing service is already included.
+A10|5,6,7,10,11|manual|absent|present|Manually addressing the interface after failure of automated discovery|The app and the default browser are different. Neither browser is known to work better.
+A12|4,5,6,7,8|novel|absent|present|Using a different channel after the earlier difficulty|The new audience may matter.
+A20|2,3,4|available|unknown|unknown|Access to the same packaged guarantee through each seller|The guarantee concerns the product. It is not known to differ by seller.
+A25|2,3|fee|unknown|unknown|Paying an additional charge for the same quantity|Comparable prices are missing.
+E39|4,5,6|exposure|present|absent|Keeping open a channel that revealed personal information|A repeat is possible but unknown.
+E71|8,9|exposure|present|absent|Entering an exchange with the child in the parent's presence|The earlier failure to intervene gives no clear prediction of the response.
+E75|6,7|fee|possible|unknown|Requiring a payment from the friend at this gathering|Limited resources do not establish the costs or who pays.
+R61|5|exposure|unknown|unknown|Renewing contact after a prior dispute with these neighbours|Past contact was between other people. A shared structure does not establish a previous dispute.
+R67|3,5|fee|unknown|unknown|Committing to a larger immediate outlay|Neither a repair quote nor the next car's price is given.
+A39|5,7,8,9,12,14,15|fee|absent|unknown|Committing to a new fee for future issues|The terms and time of another charge are uncertain.
+A42|2,3,4|novel|present|absent|Obtaining a pattern distinct from the plain shirts already owned|Earlier ownership is known. The stated decision to try a pattern is excluded.
+A46|3|fee|absent|unknown|Committing to a quoted charge for the material upgrade|The separate finish charge gives no price for a material upgrade.
+A50|12,14,17,25,28|fee|present|absent|Taking on the specified shipping charge for the proposed exchange|The cost of a different remedy is unknown. Refusal and the later explanation are excluded.

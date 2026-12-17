@@ -1,0 +1,154 @@
+{
+  "bindings": 61,
+  "cases": 406,
+  "changed": 63,
+  "chat": {
+    "contrary": 18,
+    "open": 100,
+    "single": 43
+  },
+  "controls": {
+    "anonymous": 32886,
+    "equal": 32886,
+    "hideFirst": 32886,
+    "hideSecond": 32886,
+    "noEvidence": 32886,
+    "rename": 32886,
+    "reverse": 32886
+  },
+  "datasets": {
+    "Amazon": {
+      "changed": 6,
+      "open": 4,
+      "single": 15,
+      "unscored": 4
+    },
+    "HappyDB": {
+      "changed": 3,
+      "open": 9,
+      "single": 11
+    },
+    "PersuasionForGood": {
+      "changed": 30,
+      "contrary": 26,
+      "open": 153,
+      "single": 68
+    },
+    "Reddit SHP": {
+      "changed": 4,
+      "open": 1,
+      "single": 12,
+      "unscored": 23
+    },
+    "Scruples": {
+      "changed": 15,
+      "open": 2,
+      "single": 45
+    },
+    "Stack Exchange": {
+      "changed": 5,
+      "open": 3,
+      "single": 11,
+      "unscored": 19
+    }
+  },
+  "families": 8,
+  "grades": {
+    "contrary": 26,
+    "open": 172,
+    "single": 162,
+    "unscored": 46
+  },
+  "parity": {
+    "aliasCases": 41,
+    "aliases": 51,
+    "trials": 32886
+  },
+  "policies": 81,
+  "primary": "bounded",
+  "rules": 26,
+  "states": {
+    "conflict": 9,
+    "noReason": 163,
+    "single": 188
+  },
+  "variations": {
+    "allowRelationships": {
+      "choices": 16,
+      "primaryChoices": 3,
+      "primaryReasons": 3,
+      "reasoning": 16,
+      "value": false
+    },
+    "allowWeakPractice": {
+      "choices": 9,
+      "primaryChoices": 0,
+      "primaryReasons": 2,
+      "reasoning": 81,
+      "value": true
+    },
+    "assumeAffordable": {
+      "choices": 94,
+      "primaryChoices": 10,
+      "primaryReasons": 10,
+      "reasoning": 103,
+      "value": true
+    },
+    "considerAttributes": {
+      "choices": 307,
+      "primaryChoices": 11,
+      "primaryReasons": 18,
+      "reasoning": 578,
+      "value": false
+    },
+    "considerEvents": {
+      "choices": 1017,
+      "primaryChoices": 19,
+      "primaryReasons": 41,
+      "reasoning": 1886,
+      "value": false
+    },
+    "considerExchanges": {
+      "choices": 154,
+      "primaryChoices": 0,
+      "primaryReasons": 0,
+      "reasoning": 253,
+      "value": false
+    },
+    "considerPlans": {
+      "choices": 177,
+      "primaryChoices": 5,
+      "primaryReasons": 5,
+      "reasoning": 192,
+      "value": false
+    },
+    "preferMethod": {
+      "choices": 26,
+      "primaryChoices": 2,
+      "primaryReasons": 2,
+      "reasoning": 34,
+      "value": false
+    },
+    "prioritizePlans": {
+      "choices": 98,
+      "primaryChoices": 4,
+      "primaryReasons": 5,
+      "reasoning": 256,
+      "value": false
+    },
+    "requirePersonalCheck": {
+      "choices": 62,
+      "primaryChoices": 11,
+      "primaryReasons": 11,
+      "reasoning": 66,
+      "value": false
+    },
+    "useStricterSource": {
+      "choices": 72,
+      "primaryChoices": 4,
+      "primaryReasons": 4,
+      "reasoning": 81,
+      "value": false
+    }
+  }
+}

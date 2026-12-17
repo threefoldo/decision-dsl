@@ -1,0 +1,16 @@
+{
+  "actorOnlyRobust": 0,
+  "decisions": 67,
+  "initialSingle": 36,
+  "match": 1,
+  "neitherCanWinAlone": 3,
+  "noGoals": 5,
+  "open": 10,
+  "opens": 22,
+  "reversed": 2,
+  "reviewed": 11,
+  "stable": 7,
+  "testedLinks": 130,
+  "withGoals": 46,
+  "worlds": 64
+}

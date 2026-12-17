@@ -1,0 +1,3565 @@
+{
+  "study": "survey-reversal-v1",
+  "replay_backends": [
+    "agy",
+    "codex",
+    "claude-code"
+  ],
+  "kb_verified": {
+    "circumstances": 46,
+    "kbFacts": 88,
+    "ok": true,
+    "wellFormed": true
+  },
+  "derivation_report": {
+    "proposed_count": 6,
+    "accepted": [
+      {
+        "id": "d_compound_balanced_scale3_opt2",
+        "coreStepsCompressed": 5,
+        "summary": "Compresses positive support, compound negative strain, tension, balanced tradeoff, and 3-point mixed appraisal into one step yielding opt_2.",
+        "witness_rules": [
+          "c_kb_pos",
+          "c_compound_strain",
+          "c_tension",
+          "c_balanced",
+          "c_appraise_3_opt2_mix"
+        ]
+      },
+      {
+        "id": "d_kb_outweighs_neg_scale4_opt3",
+        "coreStepsCompressed": 5,
+        "summary": "Compresses positive support, negative strain, tension, negative dominance, and 4-point negative appraisal into one step yielding opt_3.",
+        "witness_rules": [
+          "c_kb_pos",
+          "c_kb_neg",
+          "c_tension",
+          "c_outweighs_neg",
+          "c_appraise_4_opt3_neg"
+        ]
+      },
+      {
+        "id": "d_kb_balanced_scale4_opt2",
+        "coreStepsCompressed": 5,
+        "summary": "Compresses positive support, negative strain, tension, balanced tradeoff, and 4-point mixed appraisal into one step yielding opt_2.",
+        "witness_rules": [
+          "c_kb_pos",
+          "c_kb_neg",
+          "c_tension",
+          "c_balanced",
+          "c_appraise_4_opt2_mix"
+        ]
+      },
+      {
+        "id": "d_compound_outweighs_neg_scale3_opt3",
+        "coreStepsCompressed": 5,
+        "summary": "Compresses positive support, compound negative strain, tension, negative dominance, and 3-point negative appraisal into one step yielding opt_3.",
+        "witness_rules": [
+          "c_kb_pos",
+          "c_compound_strain",
+          "c_tension",
+          "c_outweighs_neg",
+          "c_appraise_3_opt3_neg"
+        ]
+      },
+      {
+        "id": "d_kb_outweighs_pos_capped_scale4_opt2",
+        "coreStepsCompressed": 6,
+        "summary": "Compresses positive support, negative strain, tension, positive dominance, ceiling cap, and 4-point capped appraisal into one step yielding opt_2.",
+        "witness_rules": [
+          "c_kb_pos",
+          "c_kb_neg",
+          "c_cap_top",
+          "c_tension",
+          "c_outweighs_pos",
+          "c_appraise_4_opt2_cap"
+        ]
+      },
+      {
+        "id": "d_kb_balanced_scale3_opt2",
+        "coreStepsCompressed": 5,
+        "summary": "Compresses positive support, negative strain, tension, balanced tradeoff, and 3-point mixed appraisal into one step yielding opt_2.",
+        "witness_rules": [
+          "c_kb_pos",
+          "c_kb_neg",
+          "c_tension",
+          "c_balanced",
+          "c_appraise_3_opt2_mix"
+        ]
+      }
+    ],
+    "rejected": [],
+    "total_verified_derived_rules": 6
+  },
+  "cohort_stats": {
+    "n_solved": 2,
+    "kb_entries": 88,
+    "distinct_latent_facts_used": 4,
+    "latent_fact_usage": {
+      "sleep_and_stress_exhaustion": 2,
+      "low_wage_pay_ceiling": 1,
+      "adequate_role_fit": 1,
+      "long_work_hours": 1
+    },
+    "core_rule_usage": {
+      "c_kb_pos": 2,
+      "c_kb_neg": 2,
+      "c_compound_strain": 2,
+      "c_cap_top": 2,
+      "c_tension": 2,
+      "c_outweighs_neg": 2,
+      "c_balanced": 2,
+      "c_appraise_3_opt2_mix": 2,
+      "c_appraise_4_opt3_neg": 2,
+      "c_spillover_neg": 2,
+      "c_outweighs_pos": 1,
+      "c_appraise_3_opt3_neg": 1,
+      "c_appraise_4_opt2_cap": 1,
+      "c_appraise_4_opt2_mix": 1
+    },
+    "derived_rule_usage": {
+      "d_compound_balanced_scale3_opt2": 2,
+      "d_kb_outweighs_neg_scale4_opt3": 2,
+      "d_compound_outweighs_neg_scale3_opt3": 1,
+      "d_kb_outweighs_pos_capped_scale4_opt2": 1,
+      "d_kb_balanced_scale4_opt2": 1
+    },
+    "total_core_steps": 41,
+    "total_accelerated_steps": 8,
+    "total_step_reduction": 33,
+    "step_reduction_pct": 80.49
+  },
+  "counterfactual_check": {
+    "skipped": false,
+    "perturbation": "finalter: better -> worse (finances_improving -> finances_worsening)",
+    "original_satfin": 2,
+    "counterfactual_lean_answers": {
+      "satfin": 3,
+      "satjob": 2,
+      "health": 3,
+      "happy": 3
+    },
+    "counterfactual_replay": {
+      "agy": {
+        "satfin": 3,
+        "satjob": 2,
+        "health": 3,
+        "happy": 3
+      },
+      "codex": {
+        "satfin": 3,
+        "satjob": 2,
+        "health": 3,
+        "happy": 3
+      },
+      "claude-code": {
+        "satfin": 3,
+        "satjob": 2,
+        "health": 3,
+        "happy": 3
+      }
+    },
+    "all_shifted_satfin_to_3": true
+  },
+  "participants": [
+    {
+      "id": "P0997",
+      "split": "evaluation",
+      "iter_solved": 1,
+      "target_answers": {
+        "happy": 3,
+        "satfin": 2,
+        "satjob": 2,
+        "health": 3
+      },
+      "story_facts": [
+        {
+          "atom": {
+            "pred": "actor",
+            "args": [
+              "P0997"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0997/id",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "item_scale",
+            "args": [
+              "satfin",
+              "scale3"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "survey/satfin",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "item_scale",
+            "args": [
+              "satjob",
+              "scale4"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "survey/satjob",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "item_scale",
+            "args": [
+              "health",
+              "scale4"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "survey/health",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "item_scale",
+            "args": [
+              "happy",
+              "scale3"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "survey/happy",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0997",
+              "low_income"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0997/income16",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0997",
+              "finances_improving"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0997/finalter",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0997",
+              "working_full_time"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0997/wrkstat",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0997",
+              "job_secure"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0997/joblose",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0997",
+              "job_mobility_easy"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0997/jobfind",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0997",
+              "unmarried"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0997/marital",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0997",
+              "has_children"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0997/childs",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0997",
+              "infant_dependent"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0997/babies",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0997",
+              "young_adult"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0997/age",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0997",
+              "frequent_friend_contact"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0997/socfrend",
+          "depth": 0
+        }
+      ],
+      "hypotheses": [
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0997",
+              "low_wage_pay_ceiling"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/work_pay",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0997",
+              "sleep_and_stress_exhaustion"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/health_fatigue",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "balanced_tradeoff",
+            "args": [
+              "P0997",
+              "satfin",
+              "upward_financial_trajectory",
+              "low_income_infant_budget_squeeze"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/satfin_tradeoff",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "outweighs",
+            "args": [
+              "P0997",
+              "perceived_job_stability",
+              "underpaid_for_hours_worked"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/satjob_tradeoff",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "outweighs",
+            "args": [
+              "P0997",
+              "chronic_fatigue_and_stress",
+              "youth_baseline_vitality"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/health_tradeoff",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "outweighs",
+            "args": [
+              "P0997",
+              "solo_infant_parenting_pressure",
+              "regular_peer_companionship"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/happy_tradeoff",
+          "depth": 0
+        }
+      ],
+      "rationale": "P0997 is a young, unmarried, low-income full-time worker caring for an infant with improving finances, job security, and frequent friend contact. Only two ecologically grounded latent circumstances are needed: low_wage_pay_ceiling (fitting full-time low-income work) caps job satisfaction while perceived_job_stability outweighs underpaid_for_hours_worked; sleep_and_stress_exhaustion (fitting full-time work plus solo infant care) outweighs youth_baseline_vitality on health and spills over to happiness; upward_financial_trajectory balances low_income_infant_budget_squeeze on finances; and solo_infant_parenting_pressure outweighs regular_peer_companionship on happiness.",
+      "blind_story": "### Recorded Survey Background (Hard Facts; Missing Fields Unknown)\nContext: United States, 2021; partial contemporaneous survey profile; missing circumstances unknown.\n- age: 27\n- sex: male\n- educ: 12th grade\n- degree: high school\n- marital: never married\n- childs: 1\n- wrkstat: working full time\n- income16: $12,500 to $14,999\n- region: south\n- adults: unknown (not available in this year)\n- hrs1: 36\n- hrs2: unknown (iap)\n- joblose: not too likely\n- jobfind: somewhat easy\n- finalter: better\n- socfrend: once or twice a week\n- socrel: about once a month\n- babies: 1\n- preteen: 0\n- teens: 0\n\n### Hypothesized Upstream Personal Circumstances (Ecological Context)\n- `low_wage_pay_ceiling`: hourly/annual compensation is low relative to full-time hours worked\n- `sleep_and_stress_exhaustion`: experiences persistent sleep disruption and physical fatigue from daily demands\n\n### Structural Appraisal Framing (How Competing Factors Weigh Together)\n- On `satfin`: the positive factor (`upward_financial_trajectory`) and negative factor (`low_income_infant_budget_squeeze`) genuinely offset each other in balance, leaving the respondent in the middle rather than at either extreme.\n- Precedence: `perceived_job_stability` carries more weight for this respondent than `underpaid_for_hours_worked`.\n- Precedence: `chronic_fatigue_and_stress` carries more weight for this respondent than `youth_baseline_vitality`.\n- Precedence: `solo_infant_parenting_pressure` carries more weight for this respondent than `regular_peer_companionship`.",
+      "lean_eval": {
+        "acceleratedStepCount": 4,
+        "appraisalsMatchExact": true,
+        "consistency": {
+          "errors": [],
+          "ok": true
+        },
+        "coreRuleCount": 25,
+        "coreStepCount": 21,
+        "derivedAppraisalsAccelerated": [
+          [
+            "satfin",
+            [
+              "opt_2"
+            ]
+          ],
+          [
+            "satjob",
+            [
+              "opt_2"
+            ]
+          ],
+          [
+            "health",
+            [
+              "opt_3"
+            ]
+          ],
+          [
+            "happy",
+            [
+              "opt_3"
+            ]
+          ]
+        ],
+        "derivedAppraisalsCore": [
+          [
+            "satfin",
+            [
+              "opt_2"
+            ]
+          ],
+          [
+            "satjob",
+            [
+              "opt_2"
+            ]
+          ],
+          [
+            "health",
+            [
+              "opt_3"
+            ]
+          ],
+          [
+            "happy",
+            [
+              "opt_3"
+            ]
+          ]
+        ],
+        "derivedRuleCount": 6,
+        "derivedRulesVerified": true,
+        "id": "P0997",
+        "itemTraces": [
+          {
+            "activeSignals": [
+              {
+                "args": [
+                  "P0997",
+                  "satfin",
+                  "upward_financial_trajectory"
+                ],
+                "pred": "domain_pos"
+              },
+              {
+                "args": [
+                  "P0997",
+                  "satfin",
+                  "tight_income_constraint"
+                ],
+                "pred": "domain_neg"
+              },
+              {
+                "args": [
+                  "P0997",
+                  "satfin",
+                  "low_income_infant_budget_squeeze"
+                ],
+                "pred": "domain_neg"
+              },
+              {
+                "args": [
+                  "P0997",
+                  "satfin",
+                  "low_income_ceiling"
+                ],
+                "pred": "ceiling_blocked"
+              }
+            ],
+            "derivedOptions": [
+              "opt_2"
+            ],
+            "item": "satfin",
+            "stepsAccelerated": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "satfin",
+                    "opt_2"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "satfin",
+                      "scale3"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "finances_improving"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "finances_improving",
+                      "satfin",
+                      "upward_financial_trajectory"
+                    ],
+                    "pred": "supports_domain"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "low_income"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "infant_dependent"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "low_income",
+                      "infant_dependent",
+                      "satfin",
+                      "low_income_infant_budget_squeeze"
+                    ],
+                    "pred": "compound_strain"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "satfin",
+                      "upward_financial_trajectory",
+                      "low_income_infant_budget_squeeze"
+                    ],
+                    "pred": "balanced_tradeoff"
+                  }
+                ],
+                "ruleId": "d_compound_balanced_scale3_opt2"
+              }
+            ],
+            "stepsCore": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "satfin",
+                    "upward_financial_trajectory"
+                  ],
+                  "pred": "domain_pos"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "finances_improving"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "finances_improving",
+                      "satfin",
+                      "upward_financial_trajectory"
+                    ],
+                    "pred": "supports_domain"
+                  }
+                ],
+                "ruleId": "c_kb_pos"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "satfin",
+                    "low_income_infant_budget_squeeze"
+                  ],
+                  "pred": "domain_neg"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "low_income"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "infant_dependent"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "low_income",
+                      "infant_dependent",
+                      "satfin",
+                      "low_income_infant_budget_squeeze"
+                    ],
+                    "pred": "compound_strain"
+                  }
+                ],
+                "ruleId": "c_compound_strain"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "satfin",
+                    "upward_financial_trajectory",
+                    "low_income_infant_budget_squeeze"
+                  ],
+                  "pred": "domain_tension"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997",
+                      "satfin",
+                      "upward_financial_trajectory"
+                    ],
+                    "pred": "domain_pos"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "satfin",
+                      "low_income_infant_budget_squeeze"
+                    ],
+                    "pred": "domain_neg"
+                  }
+                ],
+                "ruleId": "c_tension"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "satfin",
+                    "upward_financial_trajectory"
+                  ],
+                  "pred": "net_mixed"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997",
+                      "satfin",
+                      "upward_financial_trajectory",
+                      "low_income_infant_budget_squeeze"
+                    ],
+                    "pred": "domain_tension"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "satfin",
+                      "upward_financial_trajectory",
+                      "low_income_infant_budget_squeeze"
+                    ],
+                    "pred": "balanced_tradeoff"
+                  }
+                ],
+                "ruleId": "c_balanced"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "satfin",
+                    "opt_2"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "satfin",
+                      "scale3"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "satfin",
+                      "upward_financial_trajectory"
+                    ],
+                    "pred": "net_mixed"
+                  }
+                ],
+                "ruleId": "c_appraise_3_opt2_mix"
+              }
+            ]
+          },
+          {
+            "activeSignals": [
+              {
+                "args": [
+                  "P0997",
+                  "satjob",
+                  "perceived_job_stability"
+                ],
+                "pred": "domain_pos"
+              },
+              {
+                "args": [
+                  "P0997",
+                  "satjob",
+                  "labor_market_leverage"
+                ],
+                "pred": "domain_pos"
+              },
+              {
+                "args": [
+                  "P0997",
+                  "satjob",
+                  "underpaid_for_hours_worked"
+                ],
+                "pred": "domain_neg"
+              },
+              {
+                "args": [
+                  "P0997",
+                  "satjob",
+                  "full_time_low_wage_mismatch"
+                ],
+                "pred": "domain_neg"
+              },
+              {
+                "args": [
+                  "P0997",
+                  "satjob",
+                  "low_wage_satisfaction_cap"
+                ],
+                "pred": "ceiling_blocked"
+              }
+            ],
+            "derivedOptions": [
+              "opt_2"
+            ],
+            "item": "satjob",
+            "stepsAccelerated": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "satjob",
+                    "opt_2"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "satjob",
+                      "scale4"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "job_secure"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "job_secure",
+                      "satjob",
+                      "perceived_job_stability"
+                    ],
+                    "pred": "supports_domain"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "low_wage_pay_ceiling"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "low_wage_pay_ceiling",
+                      "satjob",
+                      "underpaid_for_hours_worked"
+                    ],
+                    "pred": "strains_domain"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "perceived_job_stability",
+                      "underpaid_for_hours_worked"
+                    ],
+                    "pred": "outweighs"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "low_wage_pay_ceiling"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "low_wage_pay_ceiling",
+                      "satjob",
+                      "low_wage_satisfaction_cap"
+                    ],
+                    "pred": "caps_domain"
+                  }
+                ],
+                "ruleId": "d_kb_outweighs_pos_capped_scale4_opt2"
+              }
+            ],
+            "stepsCore": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "satjob",
+                    "perceived_job_stability"
+                  ],
+                  "pred": "domain_pos"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "job_secure"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "job_secure",
+                      "satjob",
+                      "perceived_job_stability"
+                    ],
+                    "pred": "supports_domain"
+                  }
+                ],
+                "ruleId": "c_kb_pos"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "satjob",
+                    "underpaid_for_hours_worked"
+                  ],
+                  "pred": "domain_neg"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "low_wage_pay_ceiling"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "low_wage_pay_ceiling",
+                      "satjob",
+                      "underpaid_for_hours_worked"
+                    ],
+                    "pred": "strains_domain"
+                  }
+                ],
+                "ruleId": "c_kb_neg"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "satjob",
+                    "perceived_job_stability",
+                    "underpaid_for_hours_worked"
+                  ],
+                  "pred": "domain_tension"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997",
+                      "satjob",
+                      "perceived_job_stability"
+                    ],
+                    "pred": "domain_pos"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "satjob",
+                      "underpaid_for_hours_worked"
+                    ],
+                    "pred": "domain_neg"
+                  }
+                ],
+                "ruleId": "c_tension"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "satjob",
+                    "perceived_job_stability"
+                  ],
+                  "pred": "net_positive"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997",
+                      "satjob",
+                      "perceived_job_stability",
+                      "underpaid_for_hours_worked"
+                    ],
+                    "pred": "domain_tension"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "perceived_job_stability",
+                      "underpaid_for_hours_worked"
+                    ],
+                    "pred": "outweighs"
+                  }
+                ],
+                "ruleId": "c_outweighs_pos"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "satjob",
+                    "low_wage_satisfaction_cap"
+                  ],
+                  "pred": "ceiling_blocked"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "low_wage_pay_ceiling"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "low_wage_pay_ceiling",
+                      "satjob",
+                      "low_wage_satisfaction_cap"
+                    ],
+                    "pred": "caps_domain"
+                  }
+                ],
+                "ruleId": "c_cap_top"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "satjob",
+                    "opt_2"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "satjob",
+                      "scale4"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "satjob",
+                      "perceived_job_stability"
+                    ],
+                    "pred": "net_positive"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "satjob",
+                      "low_wage_satisfaction_cap"
+                    ],
+                    "pred": "ceiling_blocked"
+                  }
+                ],
+                "ruleId": "c_appraise_4_opt2_cap"
+              }
+            ]
+          },
+          {
+            "activeSignals": [
+              {
+                "args": [
+                  "P0997",
+                  "health",
+                  "youth_baseline_vitality"
+                ],
+                "pred": "domain_pos"
+              },
+              {
+                "args": [
+                  "P0997",
+                  "health",
+                  "chronic_fatigue_and_stress"
+                ],
+                "pred": "domain_neg"
+              },
+              {
+                "args": [
+                  "P0997",
+                  "health",
+                  "resource_health_access_cap"
+                ],
+                "pred": "ceiling_blocked"
+              }
+            ],
+            "derivedOptions": [
+              "opt_3"
+            ],
+            "item": "health",
+            "stepsAccelerated": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "health",
+                    "opt_3"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "health",
+                      "scale4"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "young_adult"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "young_adult",
+                      "health",
+                      "youth_baseline_vitality"
+                    ],
+                    "pred": "supports_domain"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "sleep_and_stress_exhaustion"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "sleep_and_stress_exhaustion",
+                      "health",
+                      "chronic_fatigue_and_stress"
+                    ],
+                    "pred": "strains_domain"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "chronic_fatigue_and_stress",
+                      "youth_baseline_vitality"
+                    ],
+                    "pred": "outweighs"
+                  }
+                ],
+                "ruleId": "d_kb_outweighs_neg_scale4_opt3"
+              }
+            ],
+            "stepsCore": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "health",
+                    "youth_baseline_vitality"
+                  ],
+                  "pred": "domain_pos"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "young_adult"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "young_adult",
+                      "health",
+                      "youth_baseline_vitality"
+                    ],
+                    "pred": "supports_domain"
+                  }
+                ],
+                "ruleId": "c_kb_pos"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "health",
+                    "chronic_fatigue_and_stress"
+                  ],
+                  "pred": "domain_neg"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "sleep_and_stress_exhaustion"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "sleep_and_stress_exhaustion",
+                      "health",
+                      "chronic_fatigue_and_stress"
+                    ],
+                    "pred": "strains_domain"
+                  }
+                ],
+                "ruleId": "c_kb_neg"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "health",
+                    "youth_baseline_vitality",
+                    "chronic_fatigue_and_stress"
+                  ],
+                  "pred": "domain_tension"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997",
+                      "health",
+                      "youth_baseline_vitality"
+                    ],
+                    "pred": "domain_pos"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "health",
+                      "chronic_fatigue_and_stress"
+                    ],
+                    "pred": "domain_neg"
+                  }
+                ],
+                "ruleId": "c_tension"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "health",
+                    "chronic_fatigue_and_stress"
+                  ],
+                  "pred": "net_negative"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997",
+                      "health",
+                      "youth_baseline_vitality",
+                      "chronic_fatigue_and_stress"
+                    ],
+                    "pred": "domain_tension"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "chronic_fatigue_and_stress",
+                      "youth_baseline_vitality"
+                    ],
+                    "pred": "outweighs"
+                  }
+                ],
+                "ruleId": "c_outweighs_neg"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "health",
+                    "opt_3"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "health",
+                      "scale4"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "health",
+                      "chronic_fatigue_and_stress"
+                    ],
+                    "pred": "net_negative"
+                  }
+                ],
+                "ruleId": "c_appraise_4_opt3_neg"
+              }
+            ]
+          },
+          {
+            "activeSignals": [
+              {
+                "args": [
+                  "P0997",
+                  "happy",
+                  "regular_peer_companionship"
+                ],
+                "pred": "domain_pos"
+              },
+              {
+                "args": [
+                  "P0997",
+                  "happy",
+                  "solo_infant_parenting_pressure"
+                ],
+                "pred": "domain_neg"
+              },
+              {
+                "args": [
+                  "P0997",
+                  "happy",
+                  "scarcity_happiness_cap"
+                ],
+                "pred": "ceiling_blocked"
+              },
+              {
+                "args": [
+                  "P0997",
+                  "happy",
+                  "impaired_health_wellbeing_drag"
+                ],
+                "pred": "domain_neg"
+              }
+            ],
+            "derivedOptions": [
+              "opt_3"
+            ],
+            "item": "happy",
+            "stepsAccelerated": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "happy",
+                    "opt_3"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "happy",
+                      "scale3"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "frequent_friend_contact"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "frequent_friend_contact",
+                      "happy",
+                      "regular_peer_companionship"
+                    ],
+                    "pred": "supports_domain"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "unmarried"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "infant_dependent"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "unmarried",
+                      "infant_dependent",
+                      "happy",
+                      "solo_infant_parenting_pressure"
+                    ],
+                    "pred": "compound_strain"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "solo_infant_parenting_pressure",
+                      "regular_peer_companionship"
+                    ],
+                    "pred": "outweighs"
+                  }
+                ],
+                "ruleId": "d_compound_outweighs_neg_scale3_opt3"
+              }
+            ],
+            "stepsCore": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "happy",
+                    "regular_peer_companionship"
+                  ],
+                  "pred": "domain_pos"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "frequent_friend_contact"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "frequent_friend_contact",
+                      "happy",
+                      "regular_peer_companionship"
+                    ],
+                    "pred": "supports_domain"
+                  }
+                ],
+                "ruleId": "c_kb_pos"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "happy",
+                    "solo_infant_parenting_pressure"
+                  ],
+                  "pred": "domain_neg"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "unmarried"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "infant_dependent"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "unmarried",
+                      "infant_dependent",
+                      "happy",
+                      "solo_infant_parenting_pressure"
+                    ],
+                    "pred": "compound_strain"
+                  }
+                ],
+                "ruleId": "c_compound_strain"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "happy",
+                    "regular_peer_companionship",
+                    "solo_infant_parenting_pressure"
+                  ],
+                  "pred": "domain_tension"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997",
+                      "happy",
+                      "regular_peer_companionship"
+                    ],
+                    "pred": "domain_pos"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "happy",
+                      "solo_infant_parenting_pressure"
+                    ],
+                    "pred": "domain_neg"
+                  }
+                ],
+                "ruleId": "c_tension"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "happy",
+                    "solo_infant_parenting_pressure"
+                  ],
+                  "pred": "net_negative"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0997",
+                      "happy",
+                      "regular_peer_companionship",
+                      "solo_infant_parenting_pressure"
+                    ],
+                    "pred": "domain_tension"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "solo_infant_parenting_pressure",
+                      "regular_peer_companionship"
+                    ],
+                    "pred": "outweighs"
+                  }
+                ],
+                "ruleId": "c_outweighs_neg"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0997",
+                    "happy",
+                    "opt_3"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "happy",
+                      "scale3"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0997",
+                      "happy",
+                      "solo_infant_parenting_pressure"
+                    ],
+                    "pred": "net_negative"
+                  }
+                ],
+                "ruleId": "c_appraise_3_opt3_neg"
+              }
+            ]
+          }
+        ],
+        "rulesFiredAccelerated": [
+          "d_compound_balanced_scale3_opt2",
+          "d_kb_outweighs_neg_scale4_opt3",
+          "d_compound_outweighs_neg_scale3_opt3",
+          "d_kb_outweighs_pos_capped_scale4_opt2",
+          "c_kb_pos",
+          "c_kb_neg",
+          "c_compound_strain",
+          "c_cap_top",
+          "c_spillover_neg",
+          "c_tension",
+          "c_outweighs_pos",
+          "c_outweighs_neg",
+          "c_balanced",
+          "c_appraise_3_opt2_mix",
+          "c_appraise_3_opt3_neg",
+          "c_appraise_4_opt2_cap",
+          "c_appraise_4_opt3_neg"
+        ],
+        "rulesFiredCore": [
+          "c_kb_pos",
+          "c_kb_neg",
+          "c_compound_strain",
+          "c_cap_top",
+          "c_tension",
+          "c_outweighs_pos",
+          "c_outweighs_neg",
+          "c_balanced",
+          "c_appraise_3_opt2_mix",
+          "c_appraise_3_opt3_neg",
+          "c_appraise_4_opt2_cap",
+          "c_appraise_4_opt3_neg",
+          "c_spillover_neg"
+        ],
+        "stepReduction": 17
+      },
+      "lean_answers": {
+        "satfin": 2,
+        "satjob": 2,
+        "health": 3,
+        "happy": 3
+      },
+      "stats_check": {
+        "ok": true,
+        "latent_holds_count": 2,
+        "structural_hypotheses_count": 4,
+        "total_hypotheses": 6,
+        "max_latent_holds": 5,
+        "empirical_item_marginals": {
+          "happy": 0.22375,
+          "satfin": 0.4625,
+          "satjob": 0.41375,
+          "health": 0.18
+        },
+        "marginal_log_likelihood": -4.8656
+      },
+      "multi_llm_replay": {
+        "agy": {
+          "ok": true,
+          "model": "agy",
+          "seconds": 29.32,
+          "answers": {
+            "satfin": 2,
+            "satjob": 2,
+            "health": 3,
+            "happy": 3
+          },
+          "brief_reasons": {
+            "satfin": "An improving financial trend (finalter: better) and the strain of supporting an infant on $12,500 to $14,999 offset each other in balance, leaving him more or less satisfied.",
+            "satjob": "Perceived job stability (not too likely to lose his job and somewhat easy to find another) outweighs being underpaid for 36 full-time hours, keeping him moderately satisfied.",
+            "health": "Persistent sleep disruption, fatigue, and daily stress carry more weight than his baseline vitality at age 27, lowering his general health to fair.",
+            "happy": "The pressure of parenting an infant while never married outweighs regular weekly companionship with friends, leaving him not too happy overall."
+          }
+        },
+        "codex": {
+          "ok": true,
+          "model": "codex",
+          "seconds": 8.87,
+          "answers": {
+            "satfin": 2,
+            "satjob": 2,
+            "health": 3,
+            "happy": 3
+          },
+          "brief_reasons": {
+            "satfin": "Improving finances balance the strain of supporting an infant on a low income.",
+            "satjob": "Perceived job stability outweighs dissatisfaction with low pay, suggesting moderate satisfaction.",
+            "health": "Persistent fatigue and sleep disruption outweigh youthful vitality, suggesting fair health.",
+            "happy": "The pressure of solo infant parenting outweighs the emotional benefits of regular companionship."
+          }
+        },
+        "claude-code": {
+          "ok": true,
+          "model": "claude-fable-5-2",
+          "seconds": 6.85,
+          "answers": {
+            "satfin": 2,
+            "satjob": 2,
+            "health": 3,
+            "happy": 3
+          },
+          "brief_reasons": {
+            "satfin": "His improving finances and the squeeze of a low income with a baby offset each other, leaving him in the middle.",
+            "satjob": "Feeling secure in his job outweighs being underpaid for his hours, but the low pay keeps him from being very satisfied.",
+            "health": "Ongoing sleep disruption and fatigue outweigh the vitality expected at age 27, pulling his rating down to fair.",
+            "happy": "The pressure of parenting an infant while unmarried, along with exhaustion, outweighs the lift from seeing friends regularly."
+          }
+        }
+      },
+      "replay_matches": {
+        "agy": true,
+        "codex": true,
+        "claude-code": true
+      },
+      "all_replay_exact": true,
+      "agent_explanations": {
+        "satfin": "Although his financial situation has recently been getting better, his annual income of $12,500 to $14,999 reflects a low-wage pay ceiling that creates a tight budget squeeze while supporting an infant. Because this upward financial trajectory and the low-income infant budget squeeze genuinely offset each other in balance, he lands in the middle rather than at either extreme. As a result, he reports being 'More or less satisfied' with his financial situation.",
+        "satjob": "Working 36 hours a week full time, he benefits from perceived job stability, viewing job loss as not too likely and finding another job as somewhat easy. Although a low-wage pay ceiling leaves him underpaid for his full-time hours at $12,500 to $14,999 per year, job stability carries more weight for him than low compensation. That weighting keeps his appraisal on the positive side while the pay shortfall caps it below the highest tier at 'Moderately satisfied.'",
+        "health": "At age 27, he benefits from youth baseline vitality, yet he faces persistent sleep disruption and physical fatigue from daily demands. Because chronic fatigue and stress carry more weight in his self-appraisal than his youthful baseline, they pull down his assessment of his general health. Consequently, he rates his overall health as 'Fair' rather than good or excellent.",
+        "happy": "While he has regular peer companionship\u2014socializing with friends once or twice a week and relatives about once a month\u2014solo infant parenting pressure as a never-married father of a baby carries more weight for him. This primary burden is compounded by cross-domain spillovers from persistent sleep-and-stress exhaustion and the tight budget of a $12,500 to $14,999 income. Together, these pressures outweigh his regular social contact and leave him feeling 'Not too happy' overall."
+      },
+      "reasoning_audit": {
+        "overall_similarity": 0.9,
+        "per_item": {
+          "satfin": {
+            "similarity": 0.93,
+            "shared_factors": [
+              "finances_improving -> upward_financial_trajectory (positive)",
+              "low_income + infant_dependent -> low_income_infant_budget_squeeze (negative)",
+              "balanced_tradeoff between trajectory and budget squeeze -> net_mixed -> opt_2"
+            ],
+            "prose_only_gaps": [],
+            "code_only_extras": [
+              "tight_income_constraint is active as a separate negative signal but unused in the fired chain",
+              "low_income_ceiling is active but unused; the prose treats low pay as a source of the squeeze, not as a cap on the answer"
+            ],
+            "verdict": "aligned"
+          },
+          "satjob": {
+            "similarity": 0.94,
+            "shared_factors": [
+              "job_secure -> perceived_job_stability (positive)",
+              "job_mobility_easy -> labor_market_leverage (positive, active signal)",
+              "low_wage_pay_ceiling -> underpaid_for_hours_worked (negative)",
+              "perceived_job_stability outweighs underpaid_for_hours_worked -> net_positive",
+              "low_wage_satisfaction_cap blocks the top tier -> opt_2"
+            ],
+            "prose_only_gaps": [
+              "Ease of finding another job is cited as support, but labor_market_leverage does not enter the fired chain"
+            ],
+            "code_only_extras": [
+              "full_time_low_wage_mismatch is active as a separate negative signal, largely duplicating underpaid_for_hours_worked"
+            ],
+            "verdict": "aligned"
+          },
+          "health": {
+            "similarity": 0.9,
+            "shared_factors": [
+              "young_adult -> youth_baseline_vitality (positive)",
+              "sleep_and_stress_exhaustion -> chronic_fatigue_and_stress (negative)",
+              "chronic_fatigue_and_stress outweighs youth_baseline_vitality -> net_negative -> opt_3"
+            ],
+            "prose_only_gaps": [
+              "The prose states sleep disruption and fatigue as fact, while the trace holds sleep_and_stress_exhaustion only as a latent hypothesis with no recorded fact behind it"
+            ],
+            "code_only_extras": [
+              "resource_health_access_cap is active but not mentioned in the prose and unused in the fired chain"
+            ],
+            "verdict": "aligned"
+          },
+          "happy": {
+            "similarity": 0.84,
+            "shared_factors": [
+              "frequent_friend_contact -> regular_peer_companionship (positive)",
+              "unmarried + infant_dependent -> solo_infant_parenting_pressure (negative)",
+              "solo_infant_parenting_pressure outweighs regular_peer_companionship -> net_negative -> opt_3",
+              "impaired_health_wellbeing_drag as the exhaustion spillover (active signal)",
+              "scarcity_happiness_cap as the low-income effect (active ceiling)"
+            ],
+            "prose_only_gaps": [
+              "Monthly contact with relatives has no corresponding fact in the trace",
+              "The exhaustion and tight-budget spillovers are said to compound the main burden, but neither enters the fired chain",
+              "The tight budget is described as a negative pressure, while the trace encodes it only as a ceiling"
+            ],
+            "code_only_extras": [],
+            "verdict": "aligned"
+          }
+        },
+        "suggested_refinement": "For happy, add a rule that combines solo_infant_parenting_pressure with impaired_health_wellbeing_drag and a low-income strain signal, so the cross-domain spillovers contribute to net_negative instead of remaining active but unused. Add a recorded fact for monthly contact with relatives, and tie sleep_and_stress_exhaustion to recorded evidence or mark it as an assumption in the prose.",
+        "deterministic_concept_overlap": {
+          "satfin": 0.75,
+          "satjob": 0.857,
+          "health": 0.727,
+          "happy": 0.769
+        },
+        "reviewer_backend": "claude-code"
+      },
+      "audit_ok": true,
+      "kb_updates_applied": [],
+      "history": [
+        {
+          "iter": 1,
+          "stage": "complete",
+          "lean_match": true,
+          "replay_matches": {
+            "agy": true,
+            "codex": true,
+            "claude-code": true
+          },
+          "audit_similarity": 0.9
+        }
+      ],
+      "fully_verified": true
+    },
+    {
+      "id": "P0910",
+      "split": "development",
+      "iter_solved": 2,
+      "target_answers": {
+        "happy": 2,
+        "satfin": 2,
+        "satjob": 2,
+        "health": 3
+      },
+      "story_facts": [
+        {
+          "atom": {
+            "pred": "actor",
+            "args": [
+              "P0910"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0910/id",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "item_scale",
+            "args": [
+              "satfin",
+              "scale3"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "survey/satfin",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "item_scale",
+            "args": [
+              "satjob",
+              "scale4"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "survey/satjob",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "item_scale",
+            "args": [
+              "health",
+              "scale4"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "survey/health",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "item_scale",
+            "args": [
+              "happy",
+              "scale3"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "survey/happy",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0910",
+              "low_income"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0910/income16",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0910",
+              "finances_improving"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0910/finalter",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0910",
+              "keeping_house"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0910/wrkstat",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0910",
+              "unmarried"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0910/marital",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0910",
+              "has_children"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0910/childs",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0910",
+              "infant_dependent"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0910/babies",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0910",
+              "young_adult"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0910/age",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0910",
+              "frequent_friend_contact"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0910/socfrend",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0910",
+              "frequent_family_contact"
+            ]
+          },
+          "kind": "storyFact",
+          "source": "P0910/socrel",
+          "depth": 0
+        }
+      ],
+      "hypotheses": [
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0910",
+              "adequate_role_fit"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/role_fit",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0910",
+              "long_work_hours"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/role_hours",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "holds",
+            "args": [
+              "P0910",
+              "sleep_and_stress_exhaustion"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/health_fatigue",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "balanced_tradeoff",
+            "args": [
+              "P0910",
+              "satfin",
+              "upward_financial_trajectory",
+              "low_income_infant_budget_squeeze"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/tradeoff_satfin",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "balanced_tradeoff",
+            "args": [
+              "P0910",
+              "satjob",
+              "manageable_routine_fit",
+              "overwork_fatigue"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/tradeoff_satjob",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "outweighs",
+            "args": [
+              "P0910",
+              "chronic_fatigue_and_stress",
+              "youth_baseline_vitality"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/tradeoff_health",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "balanced_tradeoff",
+            "args": [
+              "P0910",
+              "happy",
+              "regular_kin_support",
+              "solo_infant_parenting_pressure"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/tradeoff_happy_family",
+          "depth": 0
+        },
+        {
+          "atom": {
+            "pred": "balanced_tradeoff",
+            "args": [
+              "P0910",
+              "happy",
+              "regular_peer_companionship",
+              "impaired_health_wellbeing_drag"
+            ]
+          },
+          "kind": "hypothesis",
+          "source": "hyp/tradeoff_happy_peers",
+          "depth": 0
+        }
+      ],
+      "rationale": "For a young unmarried homemaker raising children including an infant on a low but improving income, an upward financial trajectory balances against the low-income infant budget squeeze. Keeping house provides a manageable daily routine that balances against long hours of domestic and caregiving work, while persistent sleep disruption and stress outweigh baseline youth vitality. In overall happiness, regular family and peer contact are genuinely offset in balance by solo infant parenting pressures and the wellbeing drag from depleted health rather than outweighing them.",
+      "blind_story": "### Recorded Survey Background (Hard Facts; Missing Fields Unknown)\nContext: United States, 2021; partial contemporaneous survey profile; missing circumstances unknown.\n- age: 31\n- sex: male\n- educ: 12th grade\n- degree: high school\n- marital: never married\n- childs: 3\n- wrkstat: keeping house\n- income16: under $1,000\n- region: south\n- adults: unknown (not available in this year)\n- hrs1: unknown (iap)\n- hrs2: unknown (iap)\n- joblose: unknown (iap)\n- jobfind: unknown (iap)\n- finalter: better\n- socfrend: once or twice a week\n- socrel: several times a month\n- babies: 2 or more (top-coded in current cumulative release)\n- preteen: 0\n- teens: 0\n\n### Hypothesized Upstream Personal Circumstances (Ecological Context)\n- `adequate_role_fit`: work routine is predictable and manageable without major workplace conflict\n- `long_work_hours`: working long weekly hours (50+ hours/week)\n- `sleep_and_stress_exhaustion`: experiences persistent sleep disruption and physical fatigue from daily demands\n\n### Structural Appraisal Framing (How Competing Factors Weigh Together)\n- On `satfin`: the positive factor (`upward_financial_trajectory`) and negative factor (`low_income_infant_budget_squeeze`) genuinely offset each other in balance, leaving the respondent in the middle rather than at either extreme.\n- On `satjob`: the positive factor (`manageable_routine_fit`) and negative factor (`overwork_fatigue`) genuinely offset each other in balance, leaving the respondent in the middle rather than at either extreme.\n- Precedence: `chronic_fatigue_and_stress` carries more weight for this respondent than `youth_baseline_vitality`.\n- On `happy`: the positive factor (`regular_kin_support`) and negative factor (`solo_infant_parenting_pressure`) genuinely offset each other in balance, leaving the respondent in the middle rather than at either extreme.\n- On `happy`: the positive factor (`regular_peer_companionship`) and negative factor (`impaired_health_wellbeing_drag`) genuinely offset each other in balance, leaving the respondent in the middle rather than at either extreme.",
+      "lean_eval": {
+        "acceleratedStepCount": 4,
+        "appraisalsMatchExact": true,
+        "consistency": {
+          "errors": [],
+          "ok": true
+        },
+        "coreRuleCount": 25,
+        "coreStepCount": 20,
+        "derivedAppraisalsAccelerated": [
+          [
+            "satfin",
+            [
+              "opt_2"
+            ]
+          ],
+          [
+            "satjob",
+            [
+              "opt_2"
+            ]
+          ],
+          [
+            "health",
+            [
+              "opt_3"
+            ]
+          ],
+          [
+            "happy",
+            [
+              "opt_2"
+            ]
+          ]
+        ],
+        "derivedAppraisalsCore": [
+          [
+            "satfin",
+            [
+              "opt_2"
+            ]
+          ],
+          [
+            "satjob",
+            [
+              "opt_2"
+            ]
+          ],
+          [
+            "health",
+            [
+              "opt_3"
+            ]
+          ],
+          [
+            "happy",
+            [
+              "opt_2"
+            ]
+          ]
+        ],
+        "derivedRuleCount": 6,
+        "derivedRulesVerified": true,
+        "id": "P0910",
+        "itemTraces": [
+          {
+            "activeSignals": [
+              {
+                "args": [
+                  "P0910",
+                  "satfin",
+                  "upward_financial_trajectory"
+                ],
+                "pred": "domain_pos"
+              },
+              {
+                "args": [
+                  "P0910",
+                  "satfin",
+                  "tight_income_constraint"
+                ],
+                "pred": "domain_neg"
+              },
+              {
+                "args": [
+                  "P0910",
+                  "satfin",
+                  "low_income_infant_budget_squeeze"
+                ],
+                "pred": "domain_neg"
+              },
+              {
+                "args": [
+                  "P0910",
+                  "satfin",
+                  "low_income_ceiling"
+                ],
+                "pred": "ceiling_blocked"
+              }
+            ],
+            "derivedOptions": [
+              "opt_2"
+            ],
+            "item": "satfin",
+            "stepsAccelerated": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "satfin",
+                    "opt_2"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "satfin",
+                      "scale3"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "finances_improving"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "finances_improving",
+                      "satfin",
+                      "upward_financial_trajectory"
+                    ],
+                    "pred": "supports_domain"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "low_income"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "infant_dependent"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "low_income",
+                      "infant_dependent",
+                      "satfin",
+                      "low_income_infant_budget_squeeze"
+                    ],
+                    "pred": "compound_strain"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "satfin",
+                      "upward_financial_trajectory",
+                      "low_income_infant_budget_squeeze"
+                    ],
+                    "pred": "balanced_tradeoff"
+                  }
+                ],
+                "ruleId": "d_compound_balanced_scale3_opt2"
+              }
+            ],
+            "stepsCore": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "satfin",
+                    "upward_financial_trajectory"
+                  ],
+                  "pred": "domain_pos"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "finances_improving"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "finances_improving",
+                      "satfin",
+                      "upward_financial_trajectory"
+                    ],
+                    "pred": "supports_domain"
+                  }
+                ],
+                "ruleId": "c_kb_pos"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "satfin",
+                    "low_income_infant_budget_squeeze"
+                  ],
+                  "pred": "domain_neg"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "low_income"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "infant_dependent"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "low_income",
+                      "infant_dependent",
+                      "satfin",
+                      "low_income_infant_budget_squeeze"
+                    ],
+                    "pred": "compound_strain"
+                  }
+                ],
+                "ruleId": "c_compound_strain"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "satfin",
+                    "upward_financial_trajectory",
+                    "low_income_infant_budget_squeeze"
+                  ],
+                  "pred": "domain_tension"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910",
+                      "satfin",
+                      "upward_financial_trajectory"
+                    ],
+                    "pred": "domain_pos"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "satfin",
+                      "low_income_infant_budget_squeeze"
+                    ],
+                    "pred": "domain_neg"
+                  }
+                ],
+                "ruleId": "c_tension"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "satfin",
+                    "upward_financial_trajectory"
+                  ],
+                  "pred": "net_mixed"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910",
+                      "satfin",
+                      "upward_financial_trajectory",
+                      "low_income_infant_budget_squeeze"
+                    ],
+                    "pred": "domain_tension"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "satfin",
+                      "upward_financial_trajectory",
+                      "low_income_infant_budget_squeeze"
+                    ],
+                    "pred": "balanced_tradeoff"
+                  }
+                ],
+                "ruleId": "c_balanced"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "satfin",
+                    "opt_2"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "satfin",
+                      "scale3"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "satfin",
+                      "upward_financial_trajectory"
+                    ],
+                    "pred": "net_mixed"
+                  }
+                ],
+                "ruleId": "c_appraise_3_opt2_mix"
+              }
+            ]
+          },
+          {
+            "activeSignals": [
+              {
+                "args": [
+                  "P0910",
+                  "satjob",
+                  "manageable_routine_fit"
+                ],
+                "pred": "domain_pos"
+              },
+              {
+                "args": [
+                  "P0910",
+                  "satjob",
+                  "overwork_fatigue"
+                ],
+                "pred": "domain_neg"
+              }
+            ],
+            "derivedOptions": [
+              "opt_2"
+            ],
+            "item": "satjob",
+            "stepsAccelerated": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "satjob",
+                    "opt_2"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "satjob",
+                      "scale4"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "adequate_role_fit"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "adequate_role_fit",
+                      "satjob",
+                      "manageable_routine_fit"
+                    ],
+                    "pred": "supports_domain"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "long_work_hours"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "long_work_hours",
+                      "satjob",
+                      "overwork_fatigue"
+                    ],
+                    "pred": "strains_domain"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "satjob",
+                      "manageable_routine_fit",
+                      "overwork_fatigue"
+                    ],
+                    "pred": "balanced_tradeoff"
+                  }
+                ],
+                "ruleId": "d_kb_balanced_scale4_opt2"
+              }
+            ],
+            "stepsCore": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "satjob",
+                    "manageable_routine_fit"
+                  ],
+                  "pred": "domain_pos"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "adequate_role_fit"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "adequate_role_fit",
+                      "satjob",
+                      "manageable_routine_fit"
+                    ],
+                    "pred": "supports_domain"
+                  }
+                ],
+                "ruleId": "c_kb_pos"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "satjob",
+                    "overwork_fatigue"
+                  ],
+                  "pred": "domain_neg"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "long_work_hours"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "long_work_hours",
+                      "satjob",
+                      "overwork_fatigue"
+                    ],
+                    "pred": "strains_domain"
+                  }
+                ],
+                "ruleId": "c_kb_neg"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "satjob",
+                    "manageable_routine_fit",
+                    "overwork_fatigue"
+                  ],
+                  "pred": "domain_tension"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910",
+                      "satjob",
+                      "manageable_routine_fit"
+                    ],
+                    "pred": "domain_pos"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "satjob",
+                      "overwork_fatigue"
+                    ],
+                    "pred": "domain_neg"
+                  }
+                ],
+                "ruleId": "c_tension"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "satjob",
+                    "manageable_routine_fit"
+                  ],
+                  "pred": "net_mixed"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910",
+                      "satjob",
+                      "manageable_routine_fit",
+                      "overwork_fatigue"
+                    ],
+                    "pred": "domain_tension"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "satjob",
+                      "manageable_routine_fit",
+                      "overwork_fatigue"
+                    ],
+                    "pred": "balanced_tradeoff"
+                  }
+                ],
+                "ruleId": "c_balanced"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "satjob",
+                    "opt_2"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "satjob",
+                      "scale4"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "satjob",
+                      "manageable_routine_fit"
+                    ],
+                    "pred": "net_mixed"
+                  }
+                ],
+                "ruleId": "c_appraise_4_opt2_mix"
+              }
+            ]
+          },
+          {
+            "activeSignals": [
+              {
+                "args": [
+                  "P0910",
+                  "health",
+                  "youth_baseline_vitality"
+                ],
+                "pred": "domain_pos"
+              },
+              {
+                "args": [
+                  "P0910",
+                  "health",
+                  "chronic_fatigue_and_stress"
+                ],
+                "pred": "domain_neg"
+              },
+              {
+                "args": [
+                  "P0910",
+                  "health",
+                  "resource_health_access_cap"
+                ],
+                "pred": "ceiling_blocked"
+              }
+            ],
+            "derivedOptions": [
+              "opt_3"
+            ],
+            "item": "health",
+            "stepsAccelerated": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "health",
+                    "opt_3"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "health",
+                      "scale4"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "young_adult"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "young_adult",
+                      "health",
+                      "youth_baseline_vitality"
+                    ],
+                    "pred": "supports_domain"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "sleep_and_stress_exhaustion"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "sleep_and_stress_exhaustion",
+                      "health",
+                      "chronic_fatigue_and_stress"
+                    ],
+                    "pred": "strains_domain"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "chronic_fatigue_and_stress",
+                      "youth_baseline_vitality"
+                    ],
+                    "pred": "outweighs"
+                  }
+                ],
+                "ruleId": "d_kb_outweighs_neg_scale4_opt3"
+              }
+            ],
+            "stepsCore": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "health",
+                    "youth_baseline_vitality"
+                  ],
+                  "pred": "domain_pos"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "young_adult"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "young_adult",
+                      "health",
+                      "youth_baseline_vitality"
+                    ],
+                    "pred": "supports_domain"
+                  }
+                ],
+                "ruleId": "c_kb_pos"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "health",
+                    "chronic_fatigue_and_stress"
+                  ],
+                  "pred": "domain_neg"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "sleep_and_stress_exhaustion"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "sleep_and_stress_exhaustion",
+                      "health",
+                      "chronic_fatigue_and_stress"
+                    ],
+                    "pred": "strains_domain"
+                  }
+                ],
+                "ruleId": "c_kb_neg"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "health",
+                    "youth_baseline_vitality",
+                    "chronic_fatigue_and_stress"
+                  ],
+                  "pred": "domain_tension"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910",
+                      "health",
+                      "youth_baseline_vitality"
+                    ],
+                    "pred": "domain_pos"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "health",
+                      "chronic_fatigue_and_stress"
+                    ],
+                    "pred": "domain_neg"
+                  }
+                ],
+                "ruleId": "c_tension"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "health",
+                    "chronic_fatigue_and_stress"
+                  ],
+                  "pred": "net_negative"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910",
+                      "health",
+                      "youth_baseline_vitality",
+                      "chronic_fatigue_and_stress"
+                    ],
+                    "pred": "domain_tension"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "chronic_fatigue_and_stress",
+                      "youth_baseline_vitality"
+                    ],
+                    "pred": "outweighs"
+                  }
+                ],
+                "ruleId": "c_outweighs_neg"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "health",
+                    "opt_3"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "health",
+                      "scale4"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "health",
+                      "chronic_fatigue_and_stress"
+                    ],
+                    "pred": "net_negative"
+                  }
+                ],
+                "ruleId": "c_appraise_4_opt3_neg"
+              }
+            ]
+          },
+          {
+            "activeSignals": [
+              {
+                "args": [
+                  "P0910",
+                  "happy",
+                  "regular_peer_companionship"
+                ],
+                "pred": "domain_pos"
+              },
+              {
+                "args": [
+                  "P0910",
+                  "happy",
+                  "regular_kin_support"
+                ],
+                "pred": "domain_pos"
+              },
+              {
+                "args": [
+                  "P0910",
+                  "happy",
+                  "solo_infant_parenting_pressure"
+                ],
+                "pred": "domain_neg"
+              },
+              {
+                "args": [
+                  "P0910",
+                  "happy",
+                  "scarcity_happiness_cap"
+                ],
+                "pred": "ceiling_blocked"
+              },
+              {
+                "args": [
+                  "P0910",
+                  "happy",
+                  "impaired_health_wellbeing_drag"
+                ],
+                "pred": "domain_neg"
+              }
+            ],
+            "derivedOptions": [
+              "opt_2"
+            ],
+            "item": "happy",
+            "stepsAccelerated": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "happy",
+                    "opt_2"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "happy",
+                      "scale3"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "frequent_family_contact"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "frequent_family_contact",
+                      "happy",
+                      "regular_kin_support"
+                    ],
+                    "pred": "supports_domain"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "unmarried"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "infant_dependent"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "unmarried",
+                      "infant_dependent",
+                      "happy",
+                      "solo_infant_parenting_pressure"
+                    ],
+                    "pred": "compound_strain"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "happy",
+                      "regular_kin_support",
+                      "solo_infant_parenting_pressure"
+                    ],
+                    "pred": "balanced_tradeoff"
+                  }
+                ],
+                "ruleId": "d_compound_balanced_scale3_opt2"
+              }
+            ],
+            "stepsCore": [
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "happy",
+                    "regular_kin_support"
+                  ],
+                  "pred": "domain_pos"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "frequent_family_contact"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "frequent_family_contact",
+                      "happy",
+                      "regular_kin_support"
+                    ],
+                    "pred": "supports_domain"
+                  }
+                ],
+                "ruleId": "c_kb_pos"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "happy",
+                    "solo_infant_parenting_pressure"
+                  ],
+                  "pred": "domain_neg"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910"
+                    ],
+                    "pred": "actor"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "unmarried"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "infant_dependent"
+                    ],
+                    "pred": "holds"
+                  },
+                  {
+                    "args": [
+                      "unmarried",
+                      "infant_dependent",
+                      "happy",
+                      "solo_infant_parenting_pressure"
+                    ],
+                    "pred": "compound_strain"
+                  }
+                ],
+                "ruleId": "c_compound_strain"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "happy",
+                    "regular_kin_support",
+                    "solo_infant_parenting_pressure"
+                  ],
+                  "pred": "domain_tension"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910",
+                      "happy",
+                      "regular_kin_support"
+                    ],
+                    "pred": "domain_pos"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "happy",
+                      "solo_infant_parenting_pressure"
+                    ],
+                    "pred": "domain_neg"
+                  }
+                ],
+                "ruleId": "c_tension"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "happy",
+                    "regular_kin_support"
+                  ],
+                  "pred": "net_mixed"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "P0910",
+                      "happy",
+                      "regular_kin_support",
+                      "solo_infant_parenting_pressure"
+                    ],
+                    "pred": "domain_tension"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "happy",
+                      "regular_kin_support",
+                      "solo_infant_parenting_pressure"
+                    ],
+                    "pred": "balanced_tradeoff"
+                  }
+                ],
+                "ruleId": "c_balanced"
+              },
+              {
+                "conclusion": {
+                  "args": [
+                    "P0910",
+                    "happy",
+                    "opt_2"
+                  ],
+                  "pred": "domain_appraisal"
+                },
+                "layer": "derived",
+                "premises": [
+                  {
+                    "args": [
+                      "happy",
+                      "scale3"
+                    ],
+                    "pred": "item_scale"
+                  },
+                  {
+                    "args": [
+                      "P0910",
+                      "happy",
+                      "regular_kin_support"
+                    ],
+                    "pred": "net_mixed"
+                  }
+                ],
+                "ruleId": "c_appraise_3_opt2_mix"
+              }
+            ]
+          }
+        ],
+        "rulesFiredAccelerated": [
+          "d_compound_balanced_scale3_opt2",
+          "d_kb_outweighs_neg_scale4_opt3",
+          "d_kb_balanced_scale4_opt2",
+          "c_kb_pos",
+          "c_kb_neg",
+          "c_compound_strain",
+          "c_cap_top",
+          "c_spillover_neg",
+          "c_tension",
+          "c_outweighs_neg",
+          "c_balanced",
+          "c_appraise_3_opt2_mix",
+          "c_appraise_4_opt2_mix",
+          "c_appraise_4_opt3_neg"
+        ],
+        "rulesFiredCore": [
+          "c_kb_pos",
+          "c_kb_neg",
+          "c_compound_strain",
+          "c_cap_top",
+          "c_tension",
+          "c_outweighs_neg",
+          "c_balanced",
+          "c_appraise_3_opt2_mix",
+          "c_appraise_4_opt2_mix",
+          "c_appraise_4_opt3_neg",
+          "c_spillover_neg"
+        ],
+        "stepReduction": 16
+      },
+      "lean_answers": {
+        "satfin": 2,
+        "satjob": 2,
+        "health": 3,
+        "happy": 2
+      },
+      "stats_check": {
+        "ok": true,
+        "latent_holds_count": 3,
+        "structural_hypotheses_count": 5,
+        "total_hypotheses": 8,
+        "max_latent_holds": 5,
+        "empirical_item_marginals": {
+          "happy": 0.555,
+          "satfin": 0.545,
+          "satjob": 0.465,
+          "health": 0.175
+        },
+        "marginal_log_likelihood": -3.7044
+      },
+      "multi_llm_replay": {
+        "agy": {
+          "ok": true,
+          "model": "agy",
+          "seconds": 0.0,
+          "answers": {
+            "satfin": 2,
+            "satjob": 2,
+            "health": 3,
+            "happy": 2
+          },
+          "brief_reasons": {
+            "satfin": "An improving financial trajectory offsets the budget strain of very low income and caring for young children, leaving him more or less satisfied.",
+            "satjob": "A predictable, manageable work routine balances out the fatigue from long weekly hours, resulting in moderate satisfaction rather than an extreme.",
+            "health": "Persistent sleep disruption, fatigue, and daily stress outweigh the baseline vitality of being 31, dragging his general health down to fair.",
+            "happy": "Regular socializing with friends and relatives balances the pressures of solo parenting young children and impaired health, leaving him pretty happy."
+          }
+        },
+        "codex": {
+          "ok": true,
+          "model": "codex",
+          "seconds": 0.0,
+          "answers": {
+            "satfin": 2,
+            "satjob": 2,
+            "health": 3,
+            "happy": 2
+          },
+          "brief_reasons": {
+            "satfin": "Improving finances offset the strain of very low income and infant-related expenses.",
+            "satjob": "A manageable routine balances the fatigue associated with long working hours.",
+            "health": "Persistent exhaustion and sleep disruption outweigh the vitality associated with youth.",
+            "happy": "Regular contact with friends and relatives balances parenting pressures and fatigue."
+          }
+        },
+        "claude-code": {
+          "ok": true,
+          "model": "claude-fable-5-2",
+          "seconds": 0.0,
+          "answers": {
+            "satfin": 2,
+            "satjob": 2,
+            "health": 3,
+            "happy": 2
+          },
+          "brief_reasons": {
+            "satfin": "His finances have been getting better, but a very low-income background and the cost of two or more babies offset that, leaving him more or less satisfied.",
+            "satjob": "A predictable, manageable home routine is offset by long hours and fatigue, leaving him moderately satisfied.",
+            "health": "Persistent sleep disruption and physical fatigue outweigh the baseline vitality of being 31, pointing to fair health.",
+            "happy": "Regular contact with relatives and friends balances the strain of parenting young children and reduced wellbeing, leaving him pretty happy."
+          }
+        }
+      },
+      "replay_matches": {
+        "agy": true,
+        "codex": true,
+        "claude-code": true
+      },
+      "all_replay_exact": true,
+      "agent_explanations": {
+        "satfin": "Respondent P0910 reports that his financial situation has been getting better, giving him an upward financial trajectory that supports his financial outlook. At the same time, his very low reported income (under $1,000) while raising three children, including two or more babies, creates a severe infant budget squeeze. Because this upward financial trajectory and low-income infant budget squeeze genuinely offset each other in balance, he lands in the middle at 'More or less satisfied' rather than at either extreme.",
+        "satjob": "In his work keeping house, he benefits from a predictable, manageable routine without major conflict, providing an adequate role fit. However, this positive routine fit is weighed down by overwork fatigue stemming from working long weekly hours (50+ hours/week) alongside persistent sleep disruption and physical fatigue from daily demands. Because his manageable routine fit and overwork fatigue genuinely offset each other in balance, his work satisfaction settles in the middle at 'Moderately satisfied.'",
+        "health": "Although being 31 years old provides a baseline of youthful vitality, he experiences persistent sleep disruption and physical fatigue from daily demands alongside long weekly work hours (50+ hours/week). For this respondent, chronic fatigue and stress carry more weight than his youthful baseline vitality. As a result, this ongoing exhaustion outweighs his age-based baseline and pulls his self-rated general health down to 'Fair.'",
+        "happy": "His general happiness is buffered by regular kin support from socializing with relatives several times a month and regular peer companionship from socializing with friends once or twice a week. Yet those positive supports are directly counterbalanced by the pressure of solo infant parenting\u2014being never married with three children, including two or more babies\u2014and by the cross-domain wellbeing drag from his impaired ('Fair') health. Because regular kin support offsets his solo infant parenting pressure and regular peer companionship offsets the impaired-health wellbeing drag, these competing forces remain in balance and place him in the middle at 'Pretty happy.'"
+      },
+      "reasoning_audit": {
+        "overall_similarity": 0.84,
+        "per_item": {
+          "satfin": {
+            "similarity": 0.89,
+            "shared_factors": [
+              "finances_improving -> upward_financial_trajectory (positive)",
+              "low_income + infant_dependent -> low_income_infant_budget_squeeze (negative)",
+              "balanced_tradeoff between trajectory and squeeze -> net_mixed -> opt_2"
+            ],
+            "prose_only_gaps": [],
+            "code_only_extras": [
+              "tight_income_constraint is a separate active negative with no tradeoff against the positive signal shown",
+              "low_income_ceiling blocks the top option, but the prose mentions no cap"
+            ],
+            "verdict": "aligned"
+          },
+          "satjob": {
+            "similarity": 0.8,
+            "shared_factors": [
+              "adequate_role_fit -> manageable_routine_fit (positive)",
+              "long_work_hours -> overwork_fatigue (negative)",
+              "balanced_tradeoff between routine fit and fatigue -> net_mixed -> opt_2"
+            ],
+            "prose_only_gaps": [
+              "Sleep disruption and physical fatigue are cited as job strains, but sleep_and_stress_exhaustion does not feed satjob in the trace",
+              "Keeping house is cited as the work context, but the recorded keeping_house fact is not a premise in the satjob chain",
+              "Role fit and 50+ hour weeks are stated as fact, while Lean holds both only as hypotheses"
+            ],
+            "code_only_extras": [],
+            "verdict": "partially_aligned"
+          },
+          "health": {
+            "similarity": 0.82,
+            "shared_factors": [
+              "young_adult -> youth_baseline_vitality (positive)",
+              "sleep_and_stress_exhaustion -> chronic_fatigue_and_stress (negative)",
+              "outweighs(chronic_fatigue_and_stress, youth_baseline_vitality) -> net_negative -> opt_3"
+            ],
+            "prose_only_gaps": [
+              "Long weekly work hours are cited as a health strain, but long_work_hours does not feed health in the trace",
+              "Exhaustion is stated as fact, while Lean holds it only as a hypothesis"
+            ],
+            "code_only_extras": [
+              "resource_health_access_cap is an active ceiling, but the prose mentions no resource or access limit"
+            ],
+            "verdict": "partially_aligned"
+          },
+          "happy": {
+            "similarity": 0.85,
+            "shared_factors": [
+              "frequent_family_contact -> regular_kin_support (positive)",
+              "frequent_friend_contact -> regular_peer_companionship (positive)",
+              "unmarried + infant_dependent -> solo_infant_parenting_pressure (negative)",
+              "impaired_health_wellbeing_drag as cross-domain spillover (negative)",
+              "balanced_tradeoff between kin support and solo parenting pressure -> net_mixed -> opt_2"
+            ],
+            "prose_only_gaps": [
+              "The peer companionship vs. impaired health offset appears as active signals and a balanced_tradeoff hypothesis, but its tension and net_mixed steps are not in the displayed trace"
+            ],
+            "code_only_extras": [
+              "scarcity_happiness_cap is an active ceiling, but the prose mentions no scarcity limit on happiness"
+            ],
+            "verdict": "aligned"
+          }
+        },
+        "suggested_refinement": "Link sleep_and_stress_exhaustion to satjob and long_work_hours to health, or drop those claims from the prose. Show the spillover derivation and the peer companionship vs. impaired health chain in the happy trace. Have the prose mention the three active ceilings or mark them as non-decisive. No step uses an answer label as a premise, but the balanced_tradeoff and outweighs hypotheses are specific to this respondent and fix each outcome, so they need support independent of the recorded answers.",
+        "deterministic_concept_overlap": {
+          "satfin": 0.75,
+          "satjob": 0.909,
+          "health": 0.818,
+          "happy": 0.615
+        },
+        "reviewer_backend": "claude-code"
+      },
+      "audit_ok": true,
+      "kb_updates_applied": [],
+      "history": [
+        {
+          "iter": 1,
+          "stage": "complete",
+          "lean_match": true,
+          "replay_matches": {
+            "agy": false,
+            "codex": true,
+            "claude-code": true
+          },
+          "audit_similarity": 0.87
+        },
+        {
+          "iter": 2,
+          "stage": "complete",
+          "lean_match": true,
+          "replay_matches": {
+            "agy": true,
+            "codex": true,
+            "claude-code": true
+          },
+          "audit_similarity": 0.84
+        }
+      ],
+      "fully_verified": true
+    }
+  ]
+}

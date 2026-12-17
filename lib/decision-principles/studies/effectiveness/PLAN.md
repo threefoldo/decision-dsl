@@ -1,0 +1,9 @@
+# What does each option achieve?
+
+Keep the 67 decisions, their goals, signals, presumed alternatives and priority statements frozen. First reproduce the earlier result from available routes in Lean. For every goal test each action separately with the opposite effectiveness assumption. Report how many previously unique conclusions lose uniqueness, reverse, or remain stable against every single change. Keep cases without supported goals separate.
+
+Review all 11 cases where opposing reasons existed before priority comparisons, including the three previously tested with a shared route. Use a common success criterion for both options for each supported end. Record only what the account supplies. Distinguish an actor’s reported expectation about that decision, a consequence required by the described plan, reports from others, later outcomes and assumptions. A means that could work gives no assurance that it will. Absence of a means in the first coding does not establish failure. Neither the choice nor the subsequent effect supplies an expectation.
+
+Hold established plan features and explicit expectations fixed. Vary all remaining action and goal pairs independently. Compare with reported expectations alone. Retain the set of possible winners, whether either action wins alone in every completion, and the smallest additional sets of assumptions sufficient for each action to win alone. Distinguish an open result from contradictory inputs. No frequency is a probability. No new preference or causal law is inferred.
+
+Check the recorded answer only after running Lean, then change that answer, reverse the menu, exchange keys, equalize effectiveness and remove evidence. Reproduce the three earlier shared-route tests. Keep the reserve closed. This is an exploratory audit of already reviewed examples.

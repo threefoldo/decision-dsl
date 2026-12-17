@@ -1,0 +1,36 @@
+{
+ "format": "ratchet-notebook/1",
+ "id": "nb_8051cc13511c",
+ "rev": 419,
+ "project": "decision-dsl",
+ "machine": "norman-msi49",
+ "dir_path": "",
+ "title": "1217-task-1",
+ "settings": {
+  "backend": "claude-code",
+  "mode": "ask",
+  "style": "standard",
+  "model": "",
+  "effort": "",
+  "dialog_tools": true,
+  "rlm": true,
+  "subagent_backend": "",
+  "subagent_model": ""
+ },
+ "updated_at": "2026-12-17T22:05:11.634Z",
+ "cells": [
+  {
+   "id": "c_e0a0776a",
+   "runner": "llm",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "Design an approach to reconstruct the reasoning graphs"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  }
+ ]
+}

@@ -1,0 +1,1018 @@
+root|component|split|seen|original|firstHit|cohort|batch|reason|decision
+0|0|development|True|False|-|screened-out|-|no same-turn payment and contribution match|-
+21|0|development|True|False|35|development|7|request|PFG-21
+41|0|development|True|False|-|screened-out|-|no same-turn payment and contribution match|-
+61|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+82|0|development|False|False|-|development-miss|-|control|PFG-82
+103|103|reserve|False|False|-|reserve-miss|-|control|PFG-103
+123|0|development|False|False|139|development|7|control|PFG-123
+143|0|development|False|False|153|development|6|request|PFG-143
+163|163|development|True|False|175|development|6|request|PFG-163
+183|0|development|True|False|197|development|2|explicit|PFG-183
+203|0|development|False|False|-|development-miss|-|control|PFG-203
+225|225|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+245|245|development|True|False|-|screened-out|-|no same-turn payment and contribution match|-
+267|267|development|False|False|275|development|4|control|PFG-267
+289|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+309|309|development|True|False|327|first50|-|control|PFG-309
+330|330|development|True|False|-|screened-out|-|no same-turn payment and contribution match|-
+352|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+373|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+393|393|reserve|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+415|0|development|True|True|423|pilot|-|control|PFG-415
+435|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+455|0|development|False|False|465|development|8|control|PFG-455
+475|475|development|False|False|483|development|6|explicit|PFG-475
+497|497|development|True|True|515|pilot|-|explicit|PFG-497
+518|0|development|True|False|536|development|4|control|PFG-518
+539|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+559|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+579|579|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+599|0|development|True|False|613|development|5|explicit|PFG-599
+619|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+639|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+659|659|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+682|682|development|True|False|-|screened-out|-|no same-turn payment and contribution match|-
+704|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+724|724|development|False|False|732|development|4|uncertain|PFG-724
+744|0|development|False|False|756|development|4|explicit|PFG-744
+765|0|development|True|False|-|screened-out|-|no same-turn payment and contribution match|-
+787|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+807|807|reserve|False|False|-|reserve-miss|-|control|PFG-807
+827|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+847|847|reserve|False|False|847|reserve|1|request|PFG-847
+868|0|development|False|False|882|development|8|request|PFG-868
+888|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+908|908|development|True|False|916|first50|-|request|PFG-908
+929|929|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+951|0|development|False|False|959|development|2|request|PFG-951
+971|971|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+992|0|development|False|False|1010|development|8|explicit|PFG-992
+1012|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1032|0|development|True|False|1036|development|4|request|PFG-1032
+1052|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1072|0|development|True|False|1092|first50|-|control|PFG-1072
+1093|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1113|0|development|True|False|1129|first50|-|control|PFG-1113
+1133|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1154|1154|development|False|False|1158|development|2|request|PFG-1154
+1174|1174|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1195|0|development|True|False|-|screened-out|-|no same-turn payment and contribution match|-
+1215|1215|development|False|False|1227|development|6|request|PFG-1215
+1236|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1256|1256|development|False|False|1272|development|3|control|PFG-1256
+1276|1276|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1297|1297|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1317|0|development|False|False|1321|first50|-|control|PFG-1317
+1337|0|development|False|False|1349|first50|-|control|PFG-1337
+1358|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1378|1378|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1398|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1419|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1440|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1460|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1480|1480|development|False|False|1492|development|3|request|PFG-1480
+1500|1500|development|False|False|1502|development|5|explicit|PFG-1500
+1520|1520|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1540|1540|development|False|False|1554|pilot|-|request|PFG-1540
+1560|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1580|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1605|0|development|False|False|1607|development|4|request|PFG-1605
+1626|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1646|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1667|1667|development|False|False|1677|development|5|request|PFG-1667
+1689|1154|development|False|False|1701|development|7|control|PFG-1689
+1709|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1729|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1749|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1769|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1789|1789|reserve|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1813|0|development|False|False|1827|first50|-|control|PFG-1813
+1834|1834|development|False|False|1840|development|8|request|PFG-1834
+1855|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1877|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1897|579|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1917|1917|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+1939|1939|development|True|True|1941|pilot|-|control|PFG-1939
+1959|0|development|False|False|1959|first50|-|request|PFG-1959
+1980|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2001|0|development|False|False|2013|development|3|uncertain|PFG-2001
+2023|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2043|0|development|False|False|2059|development|6|control|PFG-2043
+2063|1500|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2083|2083|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2103|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2124|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2144|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2164|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2184|0|development|False|False|2190|development|6|request|PFG-2184
+2204|2204|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2224|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2244|1256|development|True|True|2256|pilot|-|explicit|PFG-2244
+2264|2264|development|False|False|2276|first50|-|control|PFG-2264
+2284|0|development|False|False|2294|development|8|explicit|PFG-2284
+2308|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2328|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2350|1789|reserve|False|False|2350|reserve|2|request|PFG-2350
+2370|2370|reserve|False|False|2372|reserve|1|request|PFG-2370
+2392|0|development|False|False|2408|development|5|explicit|PFG-2392
+2412|2412|development|False|False|2434|development|4|request|PFG-2412
+2438|2438|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2458|1917|development|True|True|2472|pilot|-|control|PFG-2458
+2481|2481|development|False|False|2481|first50|-|request|PFG-2481
+2501|0|development|False|False|2515|development|6|explicit|PFG-2501
+2521|2521|reserve|False|False|2529|reserve|1|request|PFG-2521
+2543|2543|development|False|False|2547|pilot|-|request|PFG-2543
+2566|2566|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2588|0|development|False|False|2600|development|5|request|PFG-2588
+2608|2608|development|False|False|2616|development|2|control|PFG-2608
+2629|2629|reserve|False|False|2639|reserve|1|explicit|PFG-2629
+2649|0|development|False|False|2663|development|5|explicit|PFG-2649
+2669|0|development|False|False|2681|development|3|request|PFG-2669
+2689|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2711|2711|development|False|False|2711|development|8|request|PFG-2711
+2731|2731|reserve|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2753|2753|development|False|False|2759|development|7|explicit|PFG-2753
+2773|2773|reserve|False|False|-|reserve-miss|-|control|PFG-2773
+2793|2711|development|False|False|2793|development|6|request|PFG-2793
+2813|0|development|False|False|2829|first50|-|explicit|PFG-2813
+2833|2833|development|False|False|2849|development|3|request|PFG-2833
+2854|2854|development|False|False|2854|development|7|request|PFG-2854
+2874|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2894|2894|reserve|False|False|2902|reserve|1|request|PFG-2894
+2914|2914|development|False|False|2928|development|8|control|PFG-2914
+2934|2934|reserve|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2954|2954|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+2974|807|reserve|False|False|2990|reserve|1|uncertain|PFG-2974
+2995|0|development|False|False|3007|development|8|explicit|PFG-2995
+3016|3016|development|False|False|3030|development|8|request|PFG-3016
+3037|3037|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3057|0|development|False|False|3067|development|9|uncertain|PFG-3057
+3077|0|development|False|False|-|development-miss|-|control|PFG-3077
+3097|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3117|3117|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3139|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3160|3160|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3180|3180|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3201|0|development|False|False|3217|development|7|request|PFG-3201
+3221|3221|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3241|0|development|False|False|3255|development|3|explicit|PFG-3241
+3261|3261|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3283|3283|development|False|False|3285|development|4|request|PFG-3283
+3303|0|development|False|False|3307|development|8|request|PFG-3303
+3323|3323|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3343|0|development|False|False|3355|development|2|control|PFG-3343
+3366|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3386|0|development|False|False|3396|development|3|explicit|PFG-3386
+3406|3406|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3426|3426|development|False|False|3442|development|4|control|PFG-3426
+3446|3446|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3466|0|development|False|False|3472|first50|-|control|PFG-3466
+3486|3486|development|False|False|3496|development|2|control|PFG-3486
+3508|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3529|3529|development|False|False|3539|development|2|explicit|PFG-3529
+3549|3549|development|False|False|3551|development|8|control|PFG-3549
+3569|3569|reserve|False|False|3569|reserve|1|request|PFG-3569
+3590|3590|reserve|False|False|-|reserve-miss|-|control|PFG-3590
+3610|3610|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3631|3631|development|False|False|3637|development|4|request|PFG-3631
+3651|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3671|1540|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3691|3691|reserve|False|False|3705|reserve|1|uncertain|PFG-3691
+3711|1256|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3731|0|development|False|False|3731|development|7|request|PFG-3731
+3751|0|development|False|False|3755|development|6|control|PFG-3751
+3771|0|development|False|False|3787|development|6|explicit|PFG-3771
+3794|3794|reserve|False|False|3802|reserve|1|explicit|PFG-3794
+3814|3814|reserve|False|False|3832|reserve|1|request|PFG-3814
+3834|3834|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3854|3854|development|False|False|3854|pilot|-|request|PFG-3854
+3874|3874|development|False|False|3890|development|8|explicit|PFG-3874
+3894|0|development|False|False|-|development-miss|-|control|PFG-3894
+3914|0|development|False|False|3914|development|3|request|PFG-3914
+3936|3936|development|False|False|3942|development|2|request|PFG-3936
+3956|3956|development|False|False|3974|development|2|control|PFG-3956
+3978|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+3998|3998|development|False|False|4012|development|7|control|PFG-3998
+4019|309|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4041|0|development|False|False|4053|development|7|request|PFG-4041
+4061|4061|development|False|False|4073|development|7|control|PFG-4061
+4081|0|development|False|False|4089|development|6|control|PFG-4081
+4102|4102|development|False|False|4112|development|4|control|PFG-4102
+4122|4122|development|False|False|4128|development|9|control|PFG-4122
+4142|4142|reserve|False|False|-|reserve-miss|-|control|PFG-4142
+4162|0|development|False|False|4174|development|8|request|PFG-4162
+4183|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4203|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4223|0|development|False|False|4237|first50|-|control|PFG-4223
+4244|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4264|0|development|False|False|4274|development|8|control|PFG-4264
+4284|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4304|579|development|False|False|4318|development|5|control|PFG-4304
+4324|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4345|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4365|0|development|False|False|4371|development|5|request|PFG-4365
+4385|0|development|False|False|4391|development|2|uncertain|PFG-4385
+4405|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4426|4426|reserve|False|False|4438|reserve|1|request|PFG-4426
+4446|4446|reserve|False|False|4446|reserve|1|request|PFG-4446
+4466|0|development|False|False|4472|development|2|request|PFG-4466
+4487|0|development|False|False|4491|development|7|explicit|PFG-4487
+4507|4507|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4527|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4547|0|development|False|False|4555|development|7|control|PFG-4547
+4567|0|development|False|False|4571|development|7|request|PFG-4567
+4587|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4608|0|development|False|False|4624|development|5|control|PFG-4608
+4630|4630|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4650|4102|development|False|False|4664|development|2|control|PFG-4650
+4670|4670|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4690|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4710|0|development|False|False|4722|development|2|uncertain|PFG-4710
+4731|4731|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4752|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4773|3016|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4794|4794|reserve|False|False|4804|reserve|1|request|PFG-4794
+4814|4814|development|False|False|4822|development|5|control|PFG-4814
+4834|4834|development|False|False|4846|development|8|explicit|PFG-4834
+4854|4854|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4874|0|development|False|False|4874|development|5|request|PFG-4874
+4894|0|development|False|False|4894|development|7|request|PFG-4894
+4914|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4934|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4955|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4975|4975|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+4996|1378|development|False|False|5008|development|7|control|PFG-4996
+5016|0|development|False|False|5026|development|6|control|PFG-5016
+5036|5036|development|False|False|-|pilot|-|control|PFG-5036
+5056|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5077|0|development|False|False|5083|development|4|request|PFG-5077
+5097|5097|reserve|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5117|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5137|0|development|False|False|5139|development|4|request|PFG-5137
+5157|5157|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5177|5177|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5197|5197|development|False|False|5209|development|5|request|PFG-5197
+5217|5217|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5238|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5258|5258|development|False|False|5266|development|5|control|PFG-5258
+5278|5278|development|False|False|5286|development|5|request|PFG-5278
+5299|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5320|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5340|163|development|False|False|5344|development|9|control|PFG-5340
+5360|0|development|False|False|5372|development|7|control|PFG-5360
+5380|5380|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5400|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5420|0|development|False|False|5430|development|6|explicit|PFG-5420
+5440|5440|development|False|False|5456|development|6|control|PFG-5440
+5460|0|development|False|False|5472|development|4|request|PFG-5460
+5480|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5500|0|development|False|False|5516|development|4|control|PFG-5500
+5520|5520|development|False|False|5532|development|3|control|PFG-5520
+5540|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5561|0|development|False|False|5579|development|2|control|PFG-5561
+5582|5582|reserve|False|False|5590|reserve|1|control|PFG-5582
+5603|5582|reserve|False|False|5615|reserve|1|control|PFG-5603
+5624|5624|development|False|False|5626|development|8|explicit|PFG-5624
+5645|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5665|0|development|False|False|5675|development|9|request|PFG-5665
+5685|5685|development|False|False|5697|development|4|control|PFG-5685
+5705|5705|development|False|False|5715|development|2|explicit|PFG-5705
+5725|0|development|False|False|-|development-miss|-|request|PFG-5725
+5745|1378|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5765|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5785|5785|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5805|0|development|False|False|5811|development|7|request|PFG-5805
+5825|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5845|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5865|0|development|False|False|5883|development|5|request|PFG-5865
+5886|5886|development|False|False|5900|development|5|uncertain|PFG-5886
+5907|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5927|0|development|False|False|5941|development|2|request|PFG-5927
+5947|3794|reserve|False|False|5959|reserve|1|explicit|PFG-5947
+5967|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+5987|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6007|0|development|False|False|6019|development|5|explicit|PFG-6007
+6027|0|development|False|False|6037|development|8|control|PFG-6027
+6047|6047|development|False|False|6053|development|4|control|PFG-6047
+6069|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6089|1256|development|False|False|6105|development|8|control|PFG-6089
+6109|0|development|False|False|6119|first50|-|request|PFG-6109
+6131|6131|reserve|False|False|6141|reserve|2|control|PFG-6131
+6151|6151|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6171|6171|development|False|False|6191|development|7|request|PFG-6171
+6197|6197|development|False|False|6203|development|3|request|PFG-6197
+6219|2914|development|True|True|6235|pilot|-|control|PFG-6219
+6240|6240|reserve|False|False|6248|reserve|1|request|PFG-6240
+6261|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6281|0|development|False|False|6285|development|4|request|PFG-6281
+6302|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6323|0|development|False|False|6333|development|8|request|PFG-6323
+6343|6343|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6363|0|development|False|False|6369|development|6|control|PFG-6363
+6383|0|development|False|False|6399|development|6|explicit|PFG-6383
+6404|0|development|False|False|6408|development|4|uncertain|PFG-6404
+6424|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6444|0|development|False|False|6446|development|7|request|PFG-6444
+6464|6464|development|False|False|6466|development|3|request|PFG-6464
+6484|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6504|6504|reserve|False|False|6518|reserve|1|request|PFG-6504
+6527|0|development|False|False|6543|development|9|request|PFG-6527
+6547|6547|development|False|False|6565|development|8|control|PFG-6547
+6567|6567|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6587|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6607|6607|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6627|6627|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6647|0|development|False|False|6653|first50|-|request|PFG-6647
+6667|6667|reserve|False|False|-|reserve-miss|-|control|PFG-6667
+6687|0|development|False|False|6701|development|3|uncertain|PFG-6687
+6710|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6730|6730|reserve|False|False|6742|reserve|1|explicit|PFG-6730
+6751|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6771|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6791|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6811|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6831|1215|development|False|False|6837|development|3|request|PFG-6831
+6851|6851|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6875|6875|reserve|False|False|6891|reserve|1|request|PFG-6875
+6898|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6919|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6939|0|development|False|False|6949|development|4|request|PFG-6939
+6959|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+6979|6979|development|False|False|6993|development|7|request|PFG-6979
+7000|7000|development|False|False|7014|development|5|control|PFG-7000
+7021|0|development|False|False|7035|development|4|request|PFG-7021
+7042|0|development|False|False|7058|development|6|control|PFG-7042
+7062|7062|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7082|0|development|False|False|7092|development|9|request|PFG-7082
+7102|7102|development|False|False|7120|first50|-|control|PFG-7102
+7124|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7144|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7164|7164|development|False|False|7164|development|3|explicit|PFG-7164
+7188|0|development|False|False|7204|development|7|control|PFG-7188
+7209|0|development|False|False|7223|development|3|explicit|PFG-7209
+7231|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7251|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7271|0|development|False|False|7271|development|7|request|PFG-7271
+7292|7292|development|False|False|7304|development|3|request|PFG-7292
+7313|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7333|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7353|0|development|False|False|7367|development|5|control|PFG-7353
+7373|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7394|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7414|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7434|7434|development|False|False|7452|development|8|control|PFG-7434
+7455|7455|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7475|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7497|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7519|7519|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7539|3426|development|False|False|7541|development|4|explicit|PFG-7539
+7559|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7579|7000|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7599|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7619|0|development|False|False|7639|first50|-|control|PFG-7619
+7640|0|development|False|False|7648|development|5|explicit|PFG-7640
+7660|7660|development|False|False|7664|development|7|explicit|PFG-7660
+7681|3529|development|False|False|7697|first50|-|explicit|PFG-7681
+7701|7701|development|False|False|7705|development|5|control|PFG-7701
+7721|7721|reserve|False|False|7727|reserve|1|control|PFG-7721
+7741|7741|reserve|False|False|-|reserve-miss|-|control|PFG-7741
+7762|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7782|0|development|False|False|7794|first50|-|request|PFG-7782
+7802|0|development|False|False|7816|development|2|control|PFG-7802
+7823|0|development|False|False|7829|development|4|uncertain|PFG-7823
+7843|0|development|False|False|7857|development|4|request|PFG-7843
+7866|7866|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7886|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7906|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7929|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+7949|7949|development|False|False|7963|first50|-|request|PFG-7949
+7970|7970|development|False|False|7982|development|5|control|PFG-7970
+7990|7990|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8010|5258|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8032|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8054|6627|development|False|False|8066|development|3|request|PFG-8054
+8074|8074|development|False|False|8086|development|3|request|PFG-8074
+8094|8094|development|True|True|-|pilot|-|control|PFG-8094
+8115|7519|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8137|8137|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8158|0|development|False|False|8170|development|4|control|PFG-8158
+8179|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8199|8199|development|False|False|8219|development|2|request|PFG-8199
+8220|8220|development|False|False|8236|first50|-|request|PFG-8220
+8241|3446|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8261|6667|reserve|False|False|8281|reserve|2|control|PFG-8261
+8282|8282|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8302|8302|development|False|False|8306|development|4|request|PFG-8302
+8323|8323|reserve|False|False|8337|reserve|1|control|PFG-8323
+8344|0|development|False|False|8360|development|9|explicit|PFG-8344
+8364|0|development|False|False|8378|development|6|request|PFG-8364
+8384|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8404|5685|development|False|False|8422|development|9|explicit|PFG-8404
+8424|6047|development|False|False|8444|development|6|explicit|PFG-8424
+8448|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8468|8468|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8489|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8509|8509|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8531|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8551|8551|development|False|False|8555|development|7|uncertain|PFG-8551
+8572|8572|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8592|8592|reserve|False|False|8606|reserve|1|control|PFG-8592
+8613|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8635|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8655|8655|development|False|False|8663|development|4|request|PFG-8655
+8676|8676|development|False|False|8690|pilot|-|explicit|PFG-8676
+8696|0|development|False|False|8704|development|5|control|PFG-8696
+8716|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8736|0|development|False|False|8736|development|6|request|PFG-8736
+8759|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8780|0|development|False|False|8788|first50|-|control|PFG-8780
+8800|8800|development|False|False|8816|development|4|explicit|PFG-8800
+8820|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8840|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8860|0|development|False|False|8872|development|8|control|PFG-8860
+8880|6627|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8900|0|development|False|False|-|development-miss|-|control|PFG-8900
+8920|0|development|False|False|8932|first50|-|control|PFG-8920
+8940|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8960|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+8982|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9002|0|development|False|False|9016|development|5|request|PFG-9002
+9022|9022|development|False|False|9036|development|5|control|PFG-9022
+9043|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9063|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9083|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9104|847|reserve|False|False|9118|reserve|1|control|PFG-9104
+9124|0|development|False|False|9128|development|2|request|PFG-9124
+9145|2438|development|False|False|9157|development|3|control|PFG-9145
+9165|0|development|False|False|9173|development|3|control|PFG-9165
+9185|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9205|9205|development|False|False|9219|development|7|control|PFG-9205
+9226|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9246|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9266|9266|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9287|2438|development|False|False|9295|development|4|control|PFG-9287
+9307|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9327|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9347|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9367|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9387|0|development|False|False|9403|development|5|request|PFG-9387
+9407|0|development|False|False|9417|development|7|control|PFG-9407
+9427|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9447|0|development|False|False|9455|development|6|request|PFG-9447
+9467|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9487|2438|development|False|False|9495|development|8|control|PFG-9487
+9507|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9527|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9548|0|development|False|False|9562|first50|-|control|PFG-9548
+9568|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9588|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9608|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9630|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9650|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9670|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9690|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9710|4426|reserve|False|False|9722|reserve|1|request|PFG-9710
+9730|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9750|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9770|9770|development|False|False|9788|development|6|control|PFG-9770
+9790|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9810|9810|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9830|9830|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9851|2438|development|False|False|9859|development|6|control|PFG-9851
+9871|4122|development|False|False|9875|first50|-|explicit|PFG-9871
+9891|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9912|9912|development|False|False|9914|development|9|request|PFG-9912
+9934|0|development|False|False|9950|development|8|request|PFG-9934
+9955|0|development|False|False|9965|development|8|explicit|PFG-9955
+9975|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+9995|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10015|0|development|False|False|10023|development|6|control|PFG-10015
+10035|2438|development|False|False|10041|development|4|control|PFG-10035
+10055|0|development|False|False|10069|development|3|request|PFG-10055
+10077|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10097|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10118|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10140|10140|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10160|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10182|2438|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10203|847|reserve|False|False|10203|reserve|1|request|PFG-10203
+10225|10225|development|False|False|10235|first50|-|request|PFG-10225
+10246|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10266|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10286|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10308|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10329|10329|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10349|0|development|False|False|10365|first50|-|control|PFG-10349
+10369|0|development|False|False|10375|development|5|request|PFG-10369
+10390|1378|development|False|False|10406|development|3|uncertain|PFG-10390
+10412|0|development|False|False|10430|development|6|control|PFG-10412
+10433|0|development|False|False|10445|development|6|request|PFG-10433
+10453|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10473|10473|reserve|False|False|10481|reserve|1|request|PFG-10473
+10493|0|development|False|False|10509|first50|-|control|PFG-10493
+10514|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10534|9830|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10557|10557|development|False|False|10575|development|7|control|PFG-10557
+10577|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10597|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10617|0|development|False|False|10635|development|6|control|PFG-10617
+10638|10638|development|False|False|10652|development|6|control|PFG-10638
+10658|10658|development|False|False|-|pilot|-|control|PFG-10658
+10679|10679|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10700|10700|reserve|False|False|10722|reserve|1|request|PFG-10700
+10725|0|development|False|False|10735|first50|-|request|PFG-10725
+10745|0|development|False|False|10763|development|2|control|PFG-10745
+10766|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10787|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10809|0|development|False|False|10825|development|6|control|PFG-10809
+10829|10829|reserve|False|False|10843|reserve|1|request|PFG-10829
+10850|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10870|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10890|1378|development|False|False|10902|development|4|control|PFG-10890
+10910|10910|development|False|False|10922|development|8|control|PFG-10910
+10930|10930|development|False|False|10940|development|5|request|PFG-10930
+10950|10950|development|False|False|10952|first50|-|request|PFG-10950
+10970|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+10991|0|development|False|False|11005|development|2|explicit|PFG-10991
+11011|11011|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11032|11032|development|False|False|11040|development|2|control|PFG-11032
+11054|11054|development|False|False|11070|first50|-|control|PFG-11054
+11075|0|development|False|False|11089|development|5|request|PFG-11075
+11095|11095|development|False|False|11109|development|5|request|PFG-11095
+11115|11115|development|False|False|11133|development|5|uncertain|PFG-11115
+11136|0|development|False|False|11154|development|8|request|PFG-11136
+11156|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11177|11177|development|False|False|11189|development|5|control|PFG-11177
+11197|0|development|False|False|11215|development|7|control|PFG-11197
+11218|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11238|0|development|False|False|11244|development|2|request|PFG-11238
+11258|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11279|0|development|False|False|11287|development|2|request|PFG-11279
+11299|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11319|0|development|False|False|11335|development|7|request|PFG-11319
+11339|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11359|11359|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11380|11380|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11400|11400|reserve|False|False|11412|reserve|1|uncertain|PFG-11400
+11422|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11443|11443|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11465|11465|development|False|False|11465|development|6|request|PFG-11465
+11485|11485|development|False|False|11491|development|5|request|PFG-11485
+11505|11505|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11525|0|development|False|False|11533|development|2|request|PFG-11525
+11546|11546|reserve|False|False|11558|reserve|1|request|PFG-11546
+11566|8074|development|False|False|11582|development|5|request|PFG-11566
+11587|1378|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11607|11607|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11627|11627|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11647|0|development|False|False|11661|development|5|request|PFG-11647
+11667|11667|reserve|False|False|11673|reserve|1|control|PFG-11667
+11688|11688|development|False|False|11698|development|4|explicit|PFG-11688
+11708|11708|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11728|11728|development|False|False|11734|development|4|request|PFG-11728
+11749|11749|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11770|11770|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11791|3590|reserve|False|False|11807|reserve|1|control|PFG-11791
+11811|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11831|11831|development|False|False|11831|development|5|request|PFG-11831
+11851|11851|development|False|False|11859|development|6|request|PFG-11851
+11871|2521|reserve|False|False|-|reserve-miss|-|request|PFG-11871
+11891|163|development|False|False|11909|development|7|uncertain|PFG-11891
+11913|11913|reserve|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11933|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11953|0|development|False|False|11959|development|3|explicit|PFG-11953
+11974|11974|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+11994|11994|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12014|12014|development|False|False|12018|development|4|request|PFG-12014
+12036|12036|development|False|False|12050|development|2|request|PFG-12036
+12057|12057|development|False|False|12059|development|8|request|PFG-12057
+12078|12078|development|False|False|12088|development|2|explicit|PFG-12078
+12105|12105|development|False|False|12123|development|2|control|PFG-12105
+12126|12126|development|False|False|12144|development|3|request|PFG-12126
+12147|1256|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12167|12167|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12189|12189|development|False|False|12203|development|5|request|PFG-12189
+12209|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12229|12229|reserve|False|False|-|reserve-miss|-|uncertain|PFG-12229
+12249|8074|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12274|12274|development|False|False|12282|development|3|explicit|PFG-12274
+12294|12294|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12315|12315|development|False|False|12325|development|6|request|PFG-12315
+12336|12336|reserve|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12359|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12379|12379|development|False|False|12387|first50|-|explicit|PFG-12379
+12399|12399|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12420|12420|development|False|False|12424|development|3|explicit|PFG-12420
+12440|12440|development|False|False|12456|first50|-|control|PFG-12440
+12461|5886|development|False|False|12477|development|5|control|PFG-12461
+12482|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12502|10930|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12522|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12542|3426|development|False|False|12562|development|3|request|PFG-12542
+12564|12564|development|False|False|12574|development|6|uncertain|PFG-12564
+12584|0|development|False|False|12602|development|2|control|PFG-12584
+12604|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12624|12624|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12645|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12665|12665|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12687|12687|reserve|False|False|12695|reserve|1|control|PFG-12687
+12707|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12727|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12747|12747|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12767|0|development|False|False|12785|development|3|control|PFG-12767
+12788|0|development|False|False|12808|development|7|explicit|PFG-12788
+12810|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12831|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12852|12852|development|False|False|12856|development|6|control|PFG-12852
+12872|12872|development|False|False|12882|development|7|control|PFG-12872
+12894|12894|reserve|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12914|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12935|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12955|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12976|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+12996|0|development|False|False|12998|first50|-|request|PFG-12996
+13018|13018|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13038|0|development|False|False|13050|development|6|uncertain|PFG-13038
+13058|0|development|False|False|13074|first50|-|control|PFG-13058
+13078|0|development|False|False|-|development-miss|-|control|PFG-13078
+13098|6171|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13122|13122|development|False|False|13136|development|8|explicit|PFG-13122
+13142|3037|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13164|13164|reserve|False|False|13180|reserve|1|request|PFG-13164
+13185|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13205|0|development|False|False|13221|development|2|control|PFG-13205
+13225|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13245|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13265|13265|development|False|False|13281|development|3|control|PFG-13265
+13287|13287|development|False|False|13303|development|2|control|PFG-13287
+13308|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13328|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13352|13352|reserve|False|False|13360|reserve|1|request|PFG-13352
+13372|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13392|0|development|False|False|13414|development|9|control|PFG-13392
+13415|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13437|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13457|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13477|0|development|False|False|13491|development|8|request|PFG-13477
+13498|13498|development|False|False|13514|development|4|control|PFG-13498
+13518|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13538|13538|development|False|False|13542|development|4|request|PFG-13538
+13558|13558|development|False|False|13576|development|4|control|PFG-13558
+13578|13578|development|False|False|13586|development|4|explicit|PFG-13578
+13598|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13618|0|development|False|False|13632|development|5|request|PFG-13618
+13638|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13658|13658|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13680|5157|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13701|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13721|1378|development|False|False|13733|development|8|request|PFG-13721
+13742|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13762|13762|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13782|13782|development|False|False|13790|pilot|-|request|PFG-13782
+13802|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13822|13822|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13842|13842|development|False|False|13852|development|7|request|PFG-13842
+13863|13863|reserve|False|False|13863|reserve|1|explicit|PFG-13863
+13884|13884|development|False|False|13896|development|2|explicit|PFG-13884
+13904|0|development|False|False|13922|development|3|uncertain|PFG-13904
+13925|13925|development|False|False|13939|development|3|control|PFG-13925
+13945|13945|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13965|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+13985|13985|development|False|False|13995|development|5|explicit|PFG-13985
+14005|1378|development|False|False|14017|development|6|uncertain|PFG-14005
+14025|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14045|14045|reserve|False|False|-|reserve-miss|-|control|PFG-14045
+14065|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14086|0|development|False|False|14104|development|6|control|PFG-14086
+14107|0|development|False|False|14121|first50|-|request|PFG-14107
+14129|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14149|6240|reserve|False|False|14155|reserve|1|request|PFG-14149
+14169|3037|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14189|14189|development|False|False|14205|development|3|request|PFG-14189
+14210|14210|reserve|False|False|14214|reserve|1|control|PFG-14210
+14230|14230|development|False|False|-|pilot|-|control|PFG-14230
+14250|0|development|False|False|14256|development|2|explicit|PFG-14250
+14270|0|development|False|False|14272|development|5|request|PFG-14270
+14290|0|development|False|False|14300|development|6|explicit|PFG-14290
+14311|14311|development|False|False|14321|first50|-|explicit|PFG-14311
+14332|14332|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14352|14352|development|False|False|14360|development|2|control|PFG-14352
+14373|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14393|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14413|14413|development|False|False|14427|development|3|control|PFG-14413
+14433|14433|development|False|False|14443|development|2|explicit|PFG-14433
+14454|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14474|14474|development|False|False|14476|development|3|request|PFG-14474
+14495|14474|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14515|14515|reserve|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14535|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14555|2438|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14576|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14596|1154|development|False|False|14596|development|3|request|PFG-14596
+14616|14616|development|False|False|14626|development|6|request|PFG-14616
+14637|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14657|14657|development|False|False|14673|development|9|control|PFG-14657
+14679|14679|reserve|False|False|14687|reserve|1|control|PFG-14679
+14702|14702|development|False|False|14710|development|6|request|PFG-14702
+14725|13164|reserve|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14749|14749|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14769|163|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14789|14789|development|False|False|14799|development|3|explicit|PFG-14789
+14810|14679|reserve|False|False|14826|reserve|2|explicit|PFG-14810
+14830|0|development|False|False|14834|development|3|request|PFG-14830
+14851|14851|reserve|False|False|14867|reserve|1|request|PFG-14851
+14872|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14897|2934|reserve|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14917|0|development|False|False|14925|first50|-|explicit|PFG-14917
+14938|14938|reserve|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14958|7164|development|False|False|14964|development|7|explicit|PFG-14958
+14979|14979|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+14999|14999|development|False|False|15013|development|2|control|PFG-14999
+15020|15020|development|False|False|15020|development|3|request|PFG-15020
+15041|15041|development|False|False|15061|first50|-|control|PFG-15041
+15062|0|development|False|False|15070|development|4|control|PFG-15062
+15082|7519|development|False|False|15088|development|8|control|PFG-15082
+15102|15102|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15125|0|development|False|False|15137|development|6|control|PFG-15125
+15145|0|development|False|False|15161|development|6|explicit|PFG-15145
+15165|3590|reserve|False|False|15183|reserve|1|request|PFG-15165
+15185|1154|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15205|3590|reserve|False|False|15211|reserve|1|explicit|PFG-15205
+15226|4122|development|False|False|15232|development|8|request|PFG-15226
+15248|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15268|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15288|724|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15308|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15329|15329|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15349|1378|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15370|15370|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15390|0|development|False|False|15410|development|8|control|PFG-15390
+15413|0|development|True|True|-|pilot|-|explicit|PFG-15413
+15433|14474|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15455|15455|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15475|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15495|15495|reserve|False|False|15511|reserve|1|request|PFG-15495
+15515|0|development|False|False|15533|development|8|uncertain|PFG-15515
+15536|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15556|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15576|579|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15601|0|development|False|False|15615|development|6|explicit|PFG-15601
+15624|0|development|False|False|15626|development|3|request|PFG-15624
+15645|15645|development|False|False|15645|development|7|request|PFG-15645
+15665|0|development|False|False|15673|development|8|request|PFG-15665
+15685|15685|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15705|15705|development|False|False|15709|development|5|control|PFG-15705
+15725|15725|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15746|0|development|False|False|15756|development|2|request|PFG-15746
+15766|15766|development|False|False|15778|development|4|control|PFG-15766
+15787|0|development|False|False|15807|first50|-|control|PFG-15787
+15810|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15830|15329|development|False|False|15846|development|9|request|PFG-15830
+15852|15852|development|False|False|15862|development|7|control|PFG-15852
+15872|15872|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15892|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+15912|0|development|False|False|15912|development|8|uncertain|PFG-15912
+15932|0|development|False|False|15936|development|2|request|PFG-15932
+15952|15952|development|False|False|15954|development|6|request|PFG-15952
+15972|0|development|False|False|-|development-miss|-|control|PFG-15972
+15993|15993|development|False|False|-|pilot|-|control|PFG-15993
+16017|16017|development|False|False|16031|pilot|-|control|PFG-16017
+16037|9770|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16058|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16078|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16098|0|development|False|False|16110|development|2|control|PFG-16098
+16118|0|development|False|False|16124|development|6|request|PFG-16118
+16145|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16166|0|development|False|False|16178|first50|-|request|PFG-16166
+16187|0|development|False|False|16207|development|7|control|PFG-16187
+16208|0|development|False|False|16218|development|6|control|PFG-16208
+16228|0|development|False|False|16246|development|6|request|PFG-16228
+16248|12229|reserve|False|False|16264|reserve|2|request|PFG-16248
+16271|0|development|False|False|16273|development|5|request|PFG-16271
+16291|3691|reserve|False|False|16301|reserve|2|control|PFG-16291
+16321|16321|development|False|False|16339|development|8|request|PFG-16321
+16341|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16361|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16381|16381|development|False|False|16389|development|5|uncertain|PFG-16381
+16401|16401|reserve|False|False|16419|reserve|1|request|PFG-16401
+16423|4670|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16444|16444|development|False|False|16448|development|8|request|PFG-16444
+16464|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16484|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16506|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16526|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16546|16546|development|False|False|16558|development|8|request|PFG-16546
+16566|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16586|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16606|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16626|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16647|16647|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16668|16668|development|False|False|16680|development|8|request|PFG-16668
+16689|0|development|False|False|16705|development|2|control|PFG-16689
+16709|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16729|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16750|0|development|False|False|16756|development|4|uncertain|PFG-16750
+16770|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16790|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16810|11095|development|False|False|16824|development|8|request|PFG-16810
+16830|16830|development|False|False|16830|development|3|request|PFG-16830
+16850|0|development|False|False|16856|development|6|request|PFG-16850
+16870|0|development|False|False|16880|development|3|uncertain|PFG-16870
+16890|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16912|16912|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16932|16932|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16955|309|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16977|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+16997|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17018|17018|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17038|0|development|False|False|17046|development|6|request|PFG-17038
+17059|17059|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17080|0|development|False|False|17086|first50|-|request|PFG-17080
+17100|0|development|False|False|17114|development|3|control|PFG-17100
+17120|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17140|0|development|False|False|17150|development|8|control|PFG-17140
+17160|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17181|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17201|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17221|309|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17242|17242|development|False|False|17248|development|4|request|PFG-17242
+17262|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17282|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17302|309|development|False|False|17314|development|3|explicit|PFG-17302
+17322|0|development|False|False|17336|development|8|control|PFG-17322
+17342|0|development|False|False|17348|development|4|request|PFG-17342
+17363|17363|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17383|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17403|17403|development|False|False|17405|development|3|request|PFG-17403
+17425|17425|development|False|False|17437|first50|-|control|PFG-17425
+17445|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17466|17466|development|False|False|17478|first50|-|explicit|PFG-17466
+17486|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17506|0|development|False|False|17520|development|5|control|PFG-17506
+17526|0|development|False|False|17532|development|7|control|PFG-17526
+17547|0|development|False|False|17557|development|7|control|PFG-17547
+17567|0|development|False|False|-|development-miss|-|control|PFG-17567
+17588|17588|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17613|2438|development|False|False|17631|development|4|request|PFG-17613
+17634|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17655|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17676|17676|development|False|False|17692|development|5|explicit|PFG-17676
+17696|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17717|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17738|0|development|False|False|17760|development|3|request|PFG-17738
+17764|3446|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17785|13122|development|False|False|17789|first50|-|request|PFG-17785
+17805|6667|reserve|False|False|17825|reserve|1|control|PFG-17805
+17828|0|development|False|False|17846|development|8|control|PFG-17828
+17850|17850|reserve|False|False|17852|reserve|1|control|PFG-17850
+17871|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17893|3037|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17913|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17933|17933|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17953|17953|development|False|False|17963|development|2|request|PFG-17953
+17974|1256|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+17994|17994|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18015|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18036|18036|development|False|False|18048|development|7|request|PFG-18036
+18061|18061|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18083|18083|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18103|18103|development|False|False|18113|development|7|request|PFG-18103
+18123|18123|development|False|False|18131|development|2|control|PFG-18123
+18143|4122|development|False|False|18153|development|8|request|PFG-18143
+18164|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18186|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18206|18206|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18229|847|reserve|False|False|18229|reserve|1|request|PFG-18229
+18249|18249|reserve|False|False|18259|reserve|1|request|PFG-18249
+18271|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18291|15725|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18311|18311|development|False|False|18325|development|5|explicit|PFG-18311
+18331|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18352|0|development|False|False|18362|development|4|request|PFG-18352
+18372|0|development|False|False|18382|development|5|request|PFG-18372
+18392|0|development|False|False|18402|first50|-|control|PFG-18392
+18413|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18433|18433|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18453|1174|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18473|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18494|18433|development|False|False|18496|development|4|uncertain|PFG-18494
+18515|18515|reserve|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18538|0|development|False|False|18548|development|3|request|PFG-18538
+18558|5685|development|False|False|18572|development|3|control|PFG-18558
+18581|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18601|0|development|False|False|18615|development|7|control|PFG-18601
+18621|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18642|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18662|0|development|False|False|18680|development|2|request|PFG-18662
+18682|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18704|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18724|0|development|False|False|18738|development|7|request|PFG-18724
+18744|18744|development|False|False|18758|development|4|request|PFG-18744
+18764|0|development|False|False|18782|development|2|control|PFG-18764
+18784|2543|development|False|False|18798|first50|-|request|PFG-18784
+18804|15725|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18825|18825|development|False|False|18851|development|8|control|PFG-18825
+18852|15725|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18872|0|development|False|False|18884|development|6|request|PFG-18872
+18895|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+18915|0|development|True|True|18921|pilot|-|control|PFG-18915
+18935|0|development|False|False|18945|development|8|control|PFG-18935
+18955|0|development|False|False|18963|development|3|request|PFG-18955
+18976|7164|development|False|False|18986|development|2|control|PFG-18976
+18996|1500|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19016|0|development|False|False|19030|development|7|control|PFG-19016
+19036|0|development|False|False|19054|development|4|explicit|PFG-19036
+19058|19058|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19078|0|development|False|False|19084|development|4|explicit|PFG-19078
+19099|0|development|False|False|19115|development|3|request|PFG-19099
+19119|0|development|False|False|19125|development|3|explicit|PFG-19119
+19139|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19160|682|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19183|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19207|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19227|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19247|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19267|0|development|False|False|19271|development|7|request|PFG-19267
+19288|0|development|False|False|19304|development|8|control|PFG-19288
+19310|0|development|False|False|19314|development|2|request|PFG-19310
+19330|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19350|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19370|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19390|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19410|0|development|False|False|19418|development|5|request|PFG-19410
+19430|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19451|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19471|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19491|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19511|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19532|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19552|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19572|0|development|False|False|19588|development|5|uncertain|PFG-19572
+19595|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19615|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19635|0|development|False|False|19641|development|2|uncertain|PFG-19635
+19655|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19675|0|development|False|False|19693|development|7|control|PFG-19675
+19695|0|development|False|False|19711|development|4|control|PFG-19695
+19716|0|development|False|False|19716|development|2|request|PFG-19716
+19740|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19761|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19781|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19801|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19821|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19841|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19861|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19881|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19902|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19922|0|development|False|False|19926|first50|-|explicit|PFG-19922
+19942|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19962|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+19982|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20002|20002|development|False|False|20012|development|7|uncertain|PFG-20002
+20023|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20043|0|development|False|False|20047|first50|-|request|PFG-20043
+20063|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20083|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20103|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20123|0|development|False|False|20125|development|2|request|PFG-20123
+20143|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20163|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20183|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20203|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20223|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20243|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20263|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20283|0|development|False|False|-|development-miss|-|control|PFG-20283
+20303|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20323|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20343|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20363|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20383|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20403|847|reserve|False|False|20419|reserve|1|explicit|PFG-20403
+20423|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20443|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20463|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20483|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20503|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20523|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20530|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20550|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20570|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20590|0|development|False|False|20602|development|8|control|PFG-20590
+20610|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20630|20630|development|False|False|20640|development|7|control|PFG-20630
+20650|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20670|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20690|0|development|False|False|20704|development|7|control|PFG-20690
+20711|0|development|False|False|20725|first50|-|request|PFG-20711
+20731|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20751|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20771|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20791|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20812|0|development|False|False|20820|development|7|request|PFG-20812
+20832|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20852|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20872|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20892|0|development|False|False|-|screened-out|-|no same-turn payment and contribution match|-
+20912|20912|development|False|False|20928|development|2|control|PFG-20912

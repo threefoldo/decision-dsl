@@ -1,0 +1,847 @@
+{
+  "A01": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "neither"
+  },
+  "A02": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "A03": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "primaryOnly"
+  },
+  "A04": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "A05": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "A06": {
+    "refs": {
+      "completed": 10,
+      "first": 8,
+      "purpose": 0,
+      "second": 9
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": false,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "A07": {
+    "refs": {
+      "completed": 9,
+      "first": 5,
+      "purpose": 0,
+      "second": 9
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": true,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "A08": {
+    "refs": {
+      "completed": 7,
+      "first": 6,
+      "purpose": 9,
+      "second": 7
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": true,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "A09": {
+    "refs": {
+      "completed": 18,
+      "first": 11,
+      "purpose": 0,
+      "second": 12
+    },
+    "state": "secondOnly"
+  },
+  "A10": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "A11": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "A12": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "A13": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "A14": {
+    "refs": {
+      "completed": 0,
+      "first": 3,
+      "purpose": 0,
+      "second": 4
+    },
+    "sameActions": false,
+    "sameCompletion": false,
+    "sameDecisionLine": false,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "A15": {
+    "refs": {
+      "completed": 0,
+      "first": 4,
+      "purpose": 0,
+      "second": 5
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": true,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "A16": {
+    "refs": {
+      "completed": 1,
+      "first": 4,
+      "purpose": 0,
+      "second": 5
+    },
+    "sameActions": false,
+    "sameCompletion": false,
+    "sameDecisionLine": false,
+    "samePurpose": true,
+    "samePurposeLine": true,
+    "state": "both"
+  },
+  "A17": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "neither"
+  },
+  "A18": {
+    "refs": {
+      "completed": 10,
+      "first": 4,
+      "purpose": 0,
+      "second": 5
+    },
+    "state": "secondOnly"
+  },
+  "A19": {
+    "refs": {
+      "completed": 0,
+      "first": 5,
+      "purpose": 0,
+      "second": 6
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": true,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "A20": {
+    "refs": {
+      "completed": 8,
+      "first": 4,
+      "purpose": 0,
+      "second": 5
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": false,
+    "samePurpose": true,
+    "samePurposeLine": true,
+    "state": "both"
+  },
+  "A21": {
+    "refs": {
+      "completed": 5,
+      "first": 3,
+      "purpose": 5,
+      "second": 5
+    },
+    "state": "secondOnly"
+  },
+  "A22": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "neither"
+  },
+  "A23": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "A24": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "neither"
+  },
+  "A25": {
+    "refs": {
+      "completed": 3,
+      "first": 2,
+      "purpose": 3,
+      "second": 3
+    },
+    "sameActions": false,
+    "sameCompletion": false,
+    "sameDecisionLine": false,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "A26": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "neither"
+  },
+  "A27": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "neither"
+  },
+  "A28": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "A29": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "A30": {
+    "refs": {
+      "completed": 4,
+      "first": 2,
+      "purpose": 0,
+      "second": 4
+    },
+    "state": "secondOnly"
+  },
+  "E01": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "primaryOnly"
+  },
+  "E02": {
+    "refs": {
+      "completed": 0,
+      "first": 12,
+      "purpose": 0,
+      "second": 13
+    },
+    "sameActions": false,
+    "sameCompletion": false,
+    "sameDecisionLine": false,
+    "samePurpose": true,
+    "samePurposeLine": true,
+    "state": "both"
+  },
+  "E03": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "E04": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "E05": {
+    "refs": {
+      "completed": 11,
+      "first": 9,
+      "purpose": 0,
+      "second": 10
+    },
+    "sameActions": true,
+    "sameCompletion": false,
+    "sameDecisionLine": false,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "E06": {
+    "refs": {
+      "completed": 4,
+      "first": 2,
+      "purpose": 7,
+      "second": 4
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": true,
+    "samePurpose": true,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "E07": {
+    "refs": {
+      "completed": 27,
+      "first": 17,
+      "purpose": 0,
+      "second": 18
+    },
+    "state": "secondOnly"
+  },
+  "E08": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "primaryOnly"
+  },
+  "E09": {
+    "refs": {
+      "completed": 0,
+      "first": 7,
+      "purpose": 14,
+      "second": 8
+    },
+    "sameActions": false,
+    "sameCompletion": false,
+    "sameDecisionLine": false,
+    "samePurpose": true,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "E10": {
+    "refs": {
+      "completed": 45,
+      "first": 38,
+      "purpose": 44,
+      "second": 40
+    },
+    "sameActions": false,
+    "sameCompletion": false,
+    "sameDecisionLine": false,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "E11": {
+    "refs": {
+      "completed": 6,
+      "first": 4,
+      "purpose": 0,
+      "second": 5
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": false,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "E12": {
+    "refs": {
+      "completed": 0,
+      "first": 16,
+      "purpose": 0,
+      "second": 17
+    },
+    "state": "secondOnly"
+  },
+  "E13": {
+    "refs": {
+      "completed": 31,
+      "first": 30,
+      "purpose": 0,
+      "second": 31
+    },
+    "state": "secondOnly"
+  },
+  "E14": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "E15": {
+    "refs": {
+      "completed": 5,
+      "first": 6,
+      "purpose": 3,
+      "second": 7
+    },
+    "sameActions": true,
+    "sameCompletion": false,
+    "sameDecisionLine": false,
+    "samePurpose": true,
+    "samePurposeLine": true,
+    "state": "both"
+  },
+  "E16": {
+    "refs": {
+      "completed": 0,
+      "first": 6,
+      "purpose": 0,
+      "second": 7
+    },
+    "sameActions": false,
+    "sameCompletion": false,
+    "sameDecisionLine": false,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "E17": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "E18": {
+    "refs": {
+      "completed": 10,
+      "first": 2,
+      "purpose": 0,
+      "second": 3
+    },
+    "state": "secondOnly"
+  },
+  "E19": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "neither"
+  },
+  "E20": {
+    "refs": {
+      "completed": 0,
+      "first": 9,
+      "purpose": 5,
+      "second": 10
+    },
+    "state": "secondOnly"
+  },
+  "E21": {
+    "refs": {
+      "completed": 0,
+      "first": 1,
+      "purpose": 0,
+      "second": 1
+    },
+    "state": "secondOnly"
+  },
+  "E22": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "E23": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "E24": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "E25": {
+    "refs": {
+      "completed": 5,
+      "first": 3,
+      "purpose": 0,
+      "second": 4
+    },
+    "state": "secondOnly"
+  },
+  "E26": {
+    "refs": {
+      "completed": 0,
+      "first": 7,
+      "purpose": 6,
+      "second": 8
+    },
+    "state": "secondOnly"
+  },
+  "E27": {
+    "refs": {
+      "completed": 0,
+      "first": 4,
+      "purpose": 0,
+      "second": 4
+    },
+    "state": "secondOnly"
+  },
+  "E28": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "neither"
+  },
+  "E29": {
+    "refs": {
+      "completed": 0,
+      "first": 5,
+      "purpose": 0,
+      "second": 6
+    },
+    "state": "secondOnly"
+  },
+  "E30": {
+    "refs": {
+      "completed": 0,
+      "first": 1,
+      "purpose": 0,
+      "second": 2
+    },
+    "state": "secondOnly"
+  },
+  "R01": {
+    "refs": {
+      "completed": 7,
+      "first": 3,
+      "purpose": 0,
+      "second": 4
+    },
+    "sameActions": false,
+    "sameCompletion": false,
+    "sameDecisionLine": false,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "R02": {
+    "refs": {
+      "completed": 12,
+      "first": 10,
+      "purpose": 0,
+      "second": 11
+    },
+    "state": "secondOnly"
+  },
+  "R03": {
+    "refs": {
+      "completed": 11,
+      "first": 8,
+      "purpose": 0,
+      "second": 11
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": true,
+    "samePurpose": true,
+    "samePurposeLine": true,
+    "state": "both"
+  },
+  "R04": {
+    "refs": {
+      "completed": 0,
+      "first": 7,
+      "purpose": 0,
+      "second": 12
+    },
+    "sameActions": false,
+    "sameCompletion": false,
+    "sameDecisionLine": false,
+    "samePurpose": true,
+    "samePurposeLine": true,
+    "state": "both"
+  },
+  "R05": {
+    "refs": {
+      "completed": 12,
+      "first": 11,
+      "purpose": 0,
+      "second": 12
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": false,
+    "samePurpose": true,
+    "samePurposeLine": true,
+    "state": "both"
+  },
+  "R06": {
+    "refs": {
+      "completed": 35,
+      "first": 2,
+      "purpose": 0,
+      "second": 31
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": false,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "R07": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "R08": {
+    "refs": {
+      "completed": 10,
+      "first": 9,
+      "purpose": 13,
+      "second": 10
+    },
+    "sameActions": true,
+    "sameCompletion": true,
+    "sameDecisionLine": true,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "R09": {
+    "refs": {
+      "completed": 0,
+      "first": 12,
+      "purpose": 0,
+      "second": 15
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": true,
+    "samePurpose": true,
+    "samePurposeLine": true,
+    "state": "both"
+  },
+  "R10": {
+    "refs": {
+      "completed": 6,
+      "first": 5,
+      "purpose": 0,
+      "second": 6
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": true,
+    "samePurpose": true,
+    "samePurposeLine": true,
+    "state": "both"
+  },
+  "R11": {
+    "refs": {
+      "completed": 40,
+      "first": 38,
+      "purpose": 0,
+      "second": 39
+    },
+    "sameActions": false,
+    "sameCompletion": false,
+    "sameDecisionLine": false,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "R12": {
+    "refs": {
+      "completed": 0,
+      "first": 21,
+      "purpose": 22,
+      "second": 22
+    },
+    "state": "secondOnly"
+  },
+  "R13": {
+    "refs": {
+      "completed": 0,
+      "first": 11,
+      "purpose": 18,
+      "second": 18
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": true,
+    "samePurpose": true,
+    "samePurposeLine": true,
+    "state": "both"
+  },
+  "R14": {
+    "refs": {
+      "completed": 12,
+      "first": 8,
+      "purpose": 0,
+      "second": 10
+    },
+    "state": "secondOnly"
+  },
+  "R15": {
+    "refs": {
+      "completed": 4,
+      "first": 3,
+      "purpose": 0,
+      "second": 4
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": false,
+    "samePurpose": true,
+    "samePurposeLine": true,
+    "state": "both"
+  },
+  "R16": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "R17": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "primaryOnly"
+  },
+  "R18": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "R19": {
+    "refs": {
+      "completed": 3,
+      "first": 3,
+      "purpose": 0,
+      "second": 3
+    },
+    "sameActions": true,
+    "sameCompletion": false,
+    "sameDecisionLine": false,
+    "samePurpose": true,
+    "samePurposeLine": true,
+    "state": "both"
+  },
+  "R20": {
+    "refs": {
+      "completed": 0,
+      "first": 12,
+      "purpose": 11,
+      "second": 13
+    },
+    "sameActions": false,
+    "sameCompletion": true,
+    "sameDecisionLine": true,
+    "samePurpose": false,
+    "samePurposeLine": false,
+    "state": "both"
+  },
+  "R21": {
+    "refs": {
+      "completed": 3,
+      "first": 2,
+      "purpose": 3,
+      "second": 4
+    },
+    "state": "secondOnly"
+  },
+  "R22": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "neither"
+  },
+  "R23": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "neither"
+  },
+  "R24": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "R25": {
+    "refs": {
+      "completed": 0,
+      "first": 4,
+      "purpose": 0,
+      "second": 5
+    },
+    "state": "secondOnly"
+  },
+  "R26": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "R27": {
+    "refs": null,
+    "state": "unusable"
+  },
+  "R28": {
+    "refs": {
+      "completed": 0,
+      "first": 0,
+      "purpose": 0,
+      "second": 0
+    },
+    "state": "neither"
+  },
+  "R29": {
+    "refs": {
+      "completed": 0,
+      "first": 3,
+      "purpose": 4,
+      "second": 4
+    },
+    "state": "secondOnly"
+  },
+  "R30": {
+    "refs": {
+      "completed": 2,
+      "first": 3,
+      "purpose": 0,
+      "second": 5
+    },
+    "state": "secondOnly"
+  }
+}

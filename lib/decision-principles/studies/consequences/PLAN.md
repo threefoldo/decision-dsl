@@ -1,0 +1,9 @@
+# Following consequences beyond the immediate action
+
+Use all eleven development decisions reviewed for effectiveness. Select every earlier goal for which at least one action has an explicit expectation or an effect guaranteed by the described plan. Show the other cases and goals too. Reuse choices, priority statements, comparison menus, signals, goals and the two existing Lean drivers without modification. Keep the reserve closed.
+
+For each selected goal, change the definition of success for both alternatives together. Test one goal at a time. Map the immediate test to a starting point and a later test within the same goal. Lean must find the intervening steps in its general library. The later tests are proposed interpretations. Do not infer that the writer ranked them as they ranked the original goals. Keep an additional opportunity after an exam as a separate, unscored example.
+
+Give each step an unknown condition, shared by both alternatives for this comparison. Reproduce the immediate result with all steps enabled and no other means. Test breaking each step. Then vary all steps without another route, and finally allow each action to reach the later outcome independently by other means. A blocked path alone cannot rule out success. Keep every other goal and earlier rule in the comparison. Find the smallest additional assumptions that suffice to force each choice under all remaining completions. Distinguish conditional support from a unique result across all completions. No completion counts as a likelihood.
+
+Use the recorded answer only to score the final possible set. Check the earlier traces, original source hashes, reversed order, renamed actions, changed answers, missing evidence and identical outcomes. Compare against the prior result at every stage. This is a sensitivity study of previously read examples. Do not infer additional stated motives, causal effects or probabilities.

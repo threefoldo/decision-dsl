@@ -1,0 +1,920 @@
+{
+ "format": "ratchet-notebook/1",
+ "project": "decision-dsl",
+ "machine": "norman-msi49",
+ "dir_path": "",
+ "settings": {
+  "backend": "codex",
+  "mode": "ask",
+  "style": "learning",
+  "model": "",
+  "effort": "",
+  "dialog_tools": true,
+  "rlm": true,
+  "subagent_backend": "",
+  "subagent_model": ""
+ },
+ "title": "1216-family-visit-codex",
+ "updated_at": "2026-12-17T00:42:15.717Z",
+ "cells": [
+  {
+   "id": "c_c650e333",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "# The family visit · What code does one decision need?\n\n**[HappyDB 78836](https://ratchet.reasonrig.com/projects/decision-dsl/p/case-78836.html) · Lean 4 walkthrough · 16 December 2026**\n\n**Problem statement.** A writer planned to stay away from family at Easter because the drive took six hours each way. They changed their mind, drove home and spent the holiday with family. What made the trip worth twelve hours on the road? The writer gives no reason for the change.\n\n**Later outcome.** They reported no regrets. This reaction came after the decision.\n\n| Key | Action in this comparison | Where it came from |\n|---|---|---|\n| A | Drive home | The visit in the account |\n| B | Stay away | The writer's earlier plan |\n| C | Join by video | A rival added by the analyst. We do not know whether it was available or considered. |\n\n**Predict.** Suppose video was available and B involved no contact. If all that mattered was contact, which plans would survive?"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_14e85ea5",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 1 · What changes from case to case?\n\n**A and C both give contact.** A rule that seeks contact alone cannot tell them apart. We will see exactly where C drops out when a second preference enters.\n\nOnly one new value is needed to make this forecast, `visit`. The answer enters afterward. **No decision rule was generated for this family.**\n\n~~~text\nstudy data  →  visit  →  compareOptions  →  forecast\n                                               ↓\nrecorded choice  ───────────────────────→  assess  →  fit\n~~~"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_db5223f3",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### How to tell where the code comes from\n\n| Label in the lesson | What it means | Examples |\n|---|---|---|\n| **Case** | Data written in Lean from the existing study codes | `visit`, 720 minutes, unknown access to C |\n| **Library** | Code that already exists in DecisionDSL | `Situation`, `offers`, `choose`, `compareOptions`, `assess` |\n| **Record** | The answer we hold aside until scoring | `recorded` |\n| **Lesson** | Local names, print commands and proofs that show how the run works | `forecast`, `worldsFor`, `grade`, `softChain` |\n| **Test** | A deliberately changed input or answer | A 719-minute cap, a different activity or scoring against B |\n\nA line can contain more than one kind of code. In `def forecast := compareOptions visit`, **we name** the result, **the library computes** it and **the case supplies** its input."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_26b6e850",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Reading and running the code\n\nRead the saved results or choose **Restart & Run All** in Ratchet. This notebook uses the existing DecisionDSL checkout, Lean 4.36.0, Lake and Python 3.10 or later. No model call or external dataset is needed to replay it.\n\nAll executable cells use the Shell runner. The first and last lines tell the shell how to run the Lean code between them.\n\n- `design/context-and-process/lean` is a small Python launcher. `--book 1216-family-visit` selects this file. It assembles Lean source, builds the library with Lake and passes the source to Lean.\n- `<<'LIB'` sends the lines up to the closing `LIB` to the launcher. The quotes keep the shell from interpreting Lean symbols. A later header such as `LIB <<'VISIT'` reuses the saved declarations from `LIB` and names the new block `VISIT`. `LEAN` marks an experiment with no declarations to reuse.\n- Only declarations before a block's first `#` command are reused. Save an edited block before running dependent cells. Saved output never becomes input.\n- `--` starts a Lean comment. `#check` asks for a type. `#eval` runs code. They work even when the Shell editor colors them like comments.\n\nFor optional discussion, insert **+ LLM** after the relevant result, inspect **AI Context** and use Ask mode. Worked answers are included here."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_236fdd80",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Library · load the reusable code\n\n`import` loads the public entry point. `open` lets us use names from three namespaces without spelling out their prefixes each time. `DecisionDSL` has shared routines, `Basic` has elementary operations and `Interaction` describes ways people meet.\n\nIn `α := String` we tell Lean to use text keys such as `\"A\"`. Read the arrow in the result as “takes a situation and returns a comparison.” Look for an argument that could supply the writer's answer."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_0b579123",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit <<'LIB'\nimport DecisionPrinciples.V1\nopen DecisionDSL DecisionDSL.Basic DecisionDSL.Interaction\n\n#check (compareOptions (α := String))  -- Lesson · inspect the type\nLIB"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "compareOptions : Situation String → Interaction.Comparison String\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_223ab549",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 2 · The exact case input\n\nThe type above has one argument, a `Situation`. It contains a task, limits and plans. There is no field for a chosen plan.\n\nThe study already coded this case. In `lib/decision-principles/studies/interaction/plans.psv`, line 3 gives the task and three plan codes below. The names A, B and C come from the study's menu.\n\n| Key | Stored code | Meaning |\n|---|---|---|\n| A | `T,y,720,?` | In person, available, 720 travel minutes, extra effort unknown |\n| B | `A,y,0,n` | Apart, available, no travel, no extra effort |\n| C | `R,?,0,n` | Live remote, access unknown, no travel, no extra effort |\n\nThe **A inside B's code** means *apart*. It is a channel code. The key **A** names the drive."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_d7ef0f80",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Case · generate data from the existing codes\n\n**How the Lean block was generated.** `python3 pages/case_runs.py 78836 --factors` exports the existing coding without an answer. The lesson's formatter, `visit_source` in `design/context-and-process/check_family_visit.py`, writes the `interaction` portion as a Lean value. It spells out even the default distance fields. No language model had to translate this record again.\n\n- `def visit : Situation String :=` gives a name, a library type and a value. Braces build a record. `:=` fills a field. Square brackets hold the list of three `Plan` records.\n- `some` supplies a value. The dot in `.inPerson` selects a named member of the expected type. `none` in a plan means unknown. `some false` means the model explicitly says no.\n- `activity := some .onSite` assumes joint participation requires physical attendance. Both `limit` fields are `none`, so there is no binding travel cap. `distanceKm` is unknown for all plans.\n- `visit.plans.map fun p => …` visits each plan and returns the triple in parentheses. The dots in `p.key` and `p.minutes` read fields.\n\n**Predict** the difference between the second and third entries of the printed list."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_14034575",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit LIB <<'VISIT'\n-- Case · generated from the study's interaction input\ndef visit : Situation String := {\n  activity := some .onSite, limitMinutes := none, limitKm := none\n  plans := [\n    { key := \"A\", channel := some .inPerson,\n      available := some true, minutes := some 720,\n      effort := none, distanceKm := none },\n    { key := \"B\", channel := some .apart,\n      available := some true, minutes := some 0,\n      effort := some false, distanceKm := none },\n    { key := \"C\", channel := some .liveRemote,\n      available := none, minutes := some 0,\n      effort := some false, distanceKm := none }\n  ]\n}\n#eval visit.plans.map fun p => (p.key, p.available, p.minutes)  -- Lesson\nVISIT"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "[(\"A\", some true, some 720), (\"B\", some true, some 0), (\"C\", none, some 0)]\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_8619ecab",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Lesson and library · make the forecast\n\nB and C both take zero travel minutes. B is treated as available. C may be unavailable. The twelve hours in A are `2 × 6 × 60 = 720` minutes. Extra effort means work beyond travel.\n\nOnly the `def visit` record above is generated input. The `#eval` line is an inspection. You could delete that line and get the same forecast.\n\nThe next definition calls the existing `compareOptions`. Lean infers the result type. The two commands read different fields of that result.\n\n- `feasible` lists plans available in **at least one** consistent version of the situation.\n- `alwaysAvailable` lists plans available in **every** version.\n\nThese are access checks. We have yet to ask which options survive a preference."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_9f1aeb19",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit VISIT <<'FORECAST'\n-- Lesson · name the output of one library call\ndef forecast := compareOptions visit\n\n#eval forecast.feasible\n#eval forecast.alwaysAvailable\nFORECAST"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "[\"A\", \"B\", \"C\"]\n[\"A\", \"B\"]\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_10a34c43",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 3 · Open the library call\n\nC appears in the first list only. A and B appear in both. How did the library get from three plan records to two lists?\n\nThe [design notebook](https://ratchet.reasonrig.com/notebooks/project/decision-dsl?file=1215-decision-dsl-design.rnb.json) describes four layers. Read down this table to follow the call from this episode to one elementary operation.\n\n| Layer | What the context supplies | What the process does |\n|---|---|---|\n| Episode | This visit, A, B, C and the 720 minutes | Call `compareOptions visit` |\n| Interaction domain | `Plan`, `Channel`, `Activity` and `Features` | `completions` builds menus. `offers` derives features. `choose` selects an ordered list of tests. |\n| Shared pattern | A list of options and tests | `prioritizeAspects` applies the tests in order |\n| Core | Each option either passes a test or fails it | `eliminateByAspect` applies one soft preference |"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_91c69fc1",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Library · fill the gaps without guessing one answer\n\nThe layers tell us **where a definition belongs**. The trace shows **what happens during a run**. The functions that expose it belong to this lesson. We defined `forecast` without them.\n\nA **completion** is one consistent way to fill the unknowns and find the feasible menu. This is the definition in `DecisionPrinciples/Interaction.lean`, lines 57–60.\n\n~~~lean\ndef possibilities {α} (x : Option α) (domain : List α) : List α :=\n  match x with\n  | some known => [known]\n  | none => domain\n~~~\n\n`α` is a placeholder for a type. `Option α` means we may know a value of that type. `match` selects a branch. A known value gives one possibility. A missing value gives the entire supplied list.\n\nFor the task, `.onSite` gives one possibility. For C's availability, `none` gives false and true. A's extra effort can also vary, but either way its travel time rules out zero effort. Identical feature records are combined."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_fa0ab37e",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Lesson · show the menus the library considered\n\n`worldsFor` exposes the same two operations used inside `compareOptions`. Its argument `s` could be any situation with text keys.\n\n1. `possibilities` supplies candidate activities. The three allowed values are an on-site activity, a live exchange and no shared task.\n2. For each `task`, `completions` applies the two travel limits and availability checks to all plans. Every plan in one menu uses the same task. `flatMap` joins the resulting lists of menus.\n3. `worlds` names the menus for this visit. Each item has a key and features, written `String × Features`. `keys` takes the first part of each pair with `Prod.fst`. The last line applies `keys` to every menu.\n\n**Predict** the two menus before running the cell. Which one contains C?"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_8660734c",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit VISIT <<'WORLDS'\n-- Lesson · expose the menus inside compareOptions\ndef worldsFor (s : Situation String) :=\n  (possibilities s.activity [.onSite, .live, .noTask]).flatMap\n    fun task => completions task s.limitMinutes s.limitKm s.plans\n\ndef worlds := worldsFor visit\ndef keys (xs : List (String × Features)) := xs.map Prod.fst\n\n#eval worlds.map keys\nWORLDS"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "[[\"A\", \"B\"], [\"A\", \"B\", \"C\"]]\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_606de71a",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Library · what does each plan make possible?\n\nWithout video the menu is A, B. With it the menu is A, B, C. An unavailable plan disappears before any preference runs.\n\nHere is the rule used inside the menu builder, from `Interaction.lean`, lines 43–49. It takes a channel `c`, activity `a`, a nonnegative number of minutes (`Nat`) and a yes/no extra-effort flag (`Bool`).\n\n~~~lean\ndef offers (c : Channel) (a : Activity) (minutes : Nat) (effort : Bool) : Features :=\n  let together := c == .inPerson\n  let joint := match a with\n    | .onSite => together\n    | .live => together || c == .liveRemote\n    | .noTask => false\n  ⟨c != .apart, together, joint, minutes == 0 && !effort⟩\n~~~\n\n`let` names an intermediate result. The first line asks whether the channel is in person. The next three branches decide whether joint participation is possible. The live branch uses `||` for “or.” The final brackets fill the four `Features` fields in order."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_ce7e4efb",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "| Field | How the code computes it | C if available |\n|---|---|---|\n| `contact` | `!= .apart` means any channel except being apart | true |\n| `presence` | `== .inPerson` requires a shared place | false |\n| `joint` | On site requires presence. Live also allows remote contact. No task gives false. | false for the coded task |\n| `light` | Zero travel **and** no extra effort. `&&` means “and” and `!` negates a flag. | true |\n\n**Lesson code below.** `forM` runs a printing action for each menu `w`. `do` groups those actions. `for (key, f) in w` takes each pair apart. `IO.println` prints a line, and `s!\"…{f.contact}…\"` inserts a value into the text. The operator `++` joins two strings into one line."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_248f3ebf",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit WORLDS <<'LEAN'\n-- Lesson · print the features of each available plan\n#eval worlds.forM fun w => do\n  IO.println s!\"menu {keys w}\"\n  for (key, f) in w do\n    IO.println (s!\"  {key}  contact {f.contact}  presence {f.presence}  \" ++\n      s!\"joint {f.joint}  light {f.light}\")\nLEAN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "menu [A, B]\n  A  contact true  presence true  joint true  light false\n  B  contact false  presence false  joint false  light true\nmenu [A, B, C]\n  A  contact true  presence true  joint true  light false\n  B  contact false  presence false  joint false  light true\n  C  contact true  presence false  joint false  light true\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_e59e715e",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Core library · apply one preference\n\nTake the second menu. Contact is true for A and C. Presence is true only for A. Which plans would remain if the first test were contact alone?\n\nHere is `DecisionPrinciples/Foundations/Choice.lean`, lines 31–33.\n\n~~~lean\ndef eliminateByAspect {α : Type} (hasAspect : α → Bool) (options : List α) : List α :=\n  let hits := options.filter hasAspect\n  if hits.isEmpty then options else hits\n~~~\n\n- `{α : Type}` lets Lean infer the kind of option. `hasAspect : α → Bool` is a yes/no test for one option. Both the input and the result are lists of the same type.\n- `filter` keeps the options that pass. We call them `hits`.\n- If there are hits, keep them. If there are none, keep the previous menu. That last clause makes the preference **soft**.\n\nContact therefore leaves **A and C**. A hard availability check could remove the last option. This preference cannot."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_b53402e2",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Shared library · compose the steps\n\n`DecisionPrinciples/ChoiceRules.lean`, lines 8–9, turns one preference into an ordered sequence.\n\n~~~lean\ndef prioritizeAspects {α : Type} (menu : List α) (aspects : List (α → Bool)) : List α :=\n  aspects.foldl (fun choices aspect => Basic.eliminateByAspect aspect choices) menu\n~~~\n\n`aspects` holds the tests. `foldl` starts with `menu` and goes left to right. Its function takes the current `choices` and the next `aspect`. The survivors become the input to the next step. A later preference cannot bring back an eliminated option."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_6a1c7e46",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Domain library · supply the actual tests\n\nHere are `criteria` and `choose` from `Interaction.lean`, lines 101–111.\n\n~~~lean\ndef criteria : Priority → List (Features → Bool)\n  | .contact => [Features.contact]\n  | .presence => [Features.contact, Features.presence]\n  | .sharedActivity => [Features.contact, Features.joint]\n  | .distance => [Features.contact, fun f => !f.presence]\n  | .presenceFirst => [Features.contact, Features.presence, Features.light]\n  | .effortFirst => [Features.light, Features.contact, Features.presence]\n  | .ease => [Features.contact, Features.light]\n\ndef choose {α} (p : Priority) (world : List (α × Features)) : List α :=\n  (prioritizeAspects world ((criteria p).map fun test x => test x.2)).map Prod.fst\n~~~"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_dd7b8ee2",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "Each line starting with a vertical bar maps a priority to tests, in order. Read `.presence` as “seek contact, then prefer a shared place.” The other rows test different priorities on the same menu.\n\n- `.sharedActivity` asks about participation after contact. `.distance` prefers separate places after contact. `!f.presence` reverses the presence flag.\n- `.ease` breaks a contact tie with low effort. `.presenceFirst` puts presence ahead of ease after contact. `.effortFirst` tries low effort before contact and presence.\n- `choose` takes a priority `p` and a complete menu `world`. `criteria p` supplies feature tests. `fun test x => test x.2` applies each test to the feature part of a pair. The last `map Prod.fst` returns the surviving keys.\n\n**Prediction.** Trace the priority `.presence` through A, B, C. At what step does video disappear?"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_89c2b0d2",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Lesson · watch the individual steps\n\n`contact` and `here` are short local names for reading two existing fields. The `p` here is one key-feature pair. `p.2` is its second part.\n\nThe variable `first` shows one call to the core operation. `both` shows the ordered pattern starting from the same menu. The last line calls the library routine directly. All three use library code. The lesson just puts their answers next to each other."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_94681fa3",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit WORLDS <<'STEPS'\n-- Lesson · read two features from a pair\ndef contact (p : String × Features) := p.2.contact\ndef here    (p : String × Features) := p.2.presence\n\n-- Compare the individual steps with the library's named routine\n#eval worlds.forM fun w => do\n  let first := keys (eliminateByAspect contact w)\n  let both := keys (prioritizeAspects w [contact, here])\n  IO.println s!\"menu {keys w} → contact {first} → presence {both}\"\n  IO.println s!\"  choose .presence returns {choose .presence w}\"\nSTEPS"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "menu [A, B] → contact [A] → presence [A]\n  choose .presence returns [A]\nmenu [A, B, C] → contact [A, C] → presence [A]\n  choose .presence returns [A]\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_4eb94854",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "**Follow C.** In the second menu, contact removes B, giving A and C. Presence removes C, giving A. With no video, the first step already leaves A. The named routine and the two explicit tests agree in both menus.\n\nThis distinction matters. Without C, contact and physical presence make the same prediction. The analyst added C specifically to see whether the two explanations could disagree."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_5e81ff8e",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 4 · Turn those menus into a forecast\n\nHere is the library function we called with `visit`. It lives in `Interaction.lean`, lines 130–141.\n\n~~~lean\ndef compareOptions {α} [DecidableEq α] (s : Situation α) : Comparison α :=\n  let ids := s.plans.map (·.key)\n  let worlds := (possibilities s.activity [.onSite,.live,.noTask]).flatMap fun a =>\n    completions a s.limitMinutes s.limitKm s.plans\n  let menus := worlds.map fun w => w.map Prod.fst\n  let union := fun (sets : List (List α)) => ids.filter fun k => sets.any (·.contains k)\n  let common := fun (sets : List (List α)) => ids.filter fun k => sets.all (·.contains k)\n  let policies : List Priority := [.contact,.presence,.sharedActivity,.distance,.ease,.presenceFirst,.effortFirst]\n  let results := policies.map fun p =>\n    let kept := worlds.map (choose p)\n    Result.mk p (union kept) (common kept)\n  ⟨union menus, common menus, menus.any List.isEmpty, menus.all (fun m => m.length ≥ 2), results⟩\n~~~"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_366ff916",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "| Name in the code | Meaning in this visit |\n|---|---|\n| `[DecidableEq α]` | Lean needs a way to check whether two keys are equal. Text keys already have one. |\n| `ids` | A, B, C in input order. `(·.key)` is shorthand for `fun p => p.key`. |\n| `worlds` and `menus` | The complete menus with their features, then just the keys. |\n| `union` | Keep a key `k` if **any** list contains it. `contains k` tests membership. |\n| `common` | Keep a key if **all** lists contain it. A tie still counts as surviving. |\n| `policies` | The seven priorities the library tests for every situation. The case selects no favorite. |\n| `results` and `kept` | For each priority, run `choose` on every completion. `Result.mk` stores that priority, its possible survivors and its guaranteed survivors. |"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_2e587121",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "The final line builds a comparison. Its first two fields summarize availability. The next two ask whether any menu is empty and whether every menu has at least two options. The last field contains the seven prediction rows.\n\n**Try the contact row by hand.** The lists are [A] and [A, C]. What are their union and intersection?"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_474cfc87",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Lesson · print the library result\n\n`label` only shortens printed names. `[Repr α]` asks for a printable representation. `reprStr` produces text. `splitOn \".\"` cuts a full name into parts. `|>` passes that list to `getLast!`, which retrieves the final part. For example, a long Lean name ending in `.presence` becomes `presence`.\n\nThe loop reads each row `r` of the original `forecast`. It prints the priority and two lists. It never calls the earlier display helpers `worldsFor`, `contact` or `here`."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_86980fdd",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit FORECAST <<'REPORT'\n-- Lesson · shorten names for display\ndef label {α} [Repr α] (x : α) := (reprStr x).splitOn \".\" |>.getLast!\n\n#eval forecast.results.forM fun r => do\n  let name := label r.priority\n  IO.println s!\"{name}   possible {r.possible}   guaranteed {r.guaranteed}\"\nREPORT"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "contact   possible [A, C]   guaranteed [A]\npresence   possible [A]   guaranteed [A]\nsharedActivity   possible [A]   guaranteed [A]\ndistance   possible [A, C]   guaranteed []\nease   possible [A, C]   guaranteed []\npresenceFirst   possible [A]   guaranteed [A]\neffortFirst   possible [B, C]   guaranteed []\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_4f2a5e6d",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "**Contact** has possible [A, C] and guaranteed [A]. A survives in both menus. C survives only with video. A guaranteed survivor can still share first place.\n\n**Effort first** has possible [B, C] and guaranteed []. With no call, only B is light. With a call, B and C are light and contact breaks the tie in favor of C. The empty guaranteed list means the winner changes.\n\n**Physical presence and shared activity** each keep only A. They could be two descriptions of the same distinction under our assumptions. We will test that next."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_e2f04d99",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 5 · Only now compare with the record\n\nThe writer went home, so the recorded key is A. Use the **possible** set for scoring. A rival survives if the known facts still allow it. We keep the guaranteed set visible to show uncertainty.\n\n### Library · the scoring rule\n\nHere is `DecisionPrinciples/Reconstruction.lean`, lines 13–21.\n\n~~~lean\ndef assess {α : Type} [DecidableEq α] (menu : List α) (observed : α) (predicted : List α) : Fit :=\n  let offered := menu.eraseDups\n  let allowed := predicted.eraseDups\n  if !offered.contains observed || !allowed.all offered.contains then .invalidMenu\n  else if allowed.isEmpty then .leavesOpen\n  else if !allowed.contains observed then .conflicts\n  else if allowed.length == offered.length then .leavesOpen\n  else if allowed.length == 1 then .singlesOut\n  else .narrows\n~~~"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_c6b802e9",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "`assess` takes the original keys, the recorded key and one prediction. `eraseDups` removes repeated keys. Lean takes the first applicable branch.\n\n1. A record outside the menu or any predicted key outside it gives `invalidMenu`. The operator `||` means “or.”\n2. An empty prediction gives `leavesOpen`. A nonempty prediction excluding the record gives `conflicts`.\n3. Keeping the whole menu gives `leavesOpen`. Keeping only the record gives `singlesOut`. Keeping the record and some rivals while eliminating others gives `narrows`.\n\n### Record and lesson · score the same forecast twice\n\n`recorded` is the second piece of case-specific information, supplied only for comparison. `grade` is a local shortcut for calling `Reconstruction.assess` on one `Interaction.Result String` row. It takes all the keys from `visit.plans`. It reads `r.possible` without modifying it.\n\nThe two `let` lines grade the same row against A and a deliberately changed answer B. **Predict** which column will agree with the physical-presence rule."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_c417f9cb",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit REPORT <<'LEAN'\n-- Record · the writer visited\ndef recorded := \"A\"\n\n-- Lesson · give the library the original keys, one record and one prediction\ndef grade (answer : String) (r : Interaction.Result String) :=\n  Reconstruction.assess (visit.plans.map (·.key)) answer r.possible\n\n-- Test · change only the record to B\n#eval forecast.results.forM fun r => do\n  let actual := label (grade recorded r)\n  let control := label (grade \"B\" r)\n  IO.println s!\"{label r.priority}   {recorded} {actual}   B {control}\"\nLEAN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "contact   A narrows   B conflicts\npresence   A singlesOut   B conflicts\nsharedActivity   A singlesOut   B conflicts\ndistance   A narrows   B conflicts\nease   A narrows   B conflicts\npresenceFirst   A singlesOut   B conflicts\neffortFirst   A conflicts   B narrows\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_55c2b095",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "A is the only survivor under presence, so A gets `singlesOut` and B gets `conflicts`. Contact alone gets `narrows` for A. It still permits C. Effort first excludes the actual visit.\n\nA mismatch challenges that particular priority under this coding. Before changing a rule, check whether the account really supports the assumptions about B, C and the activity. A match establishes compatibility with the stated inputs. It cannot identify the writer's motive.\n\n**Connection to the case page.** The existing driver, `pages/CaseTrace.lean`, calls `Interaction.compareOptions` and `Reconstruction.assess`. In its interaction section the labels `single`, `narrow` and `contrary` correspond here to `singlesOut`, `narrows` and `conflicts`. The page also runs separate tests about goals and motives. Their inputs are outside this notebook's comparison."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_89764904",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 6 · Change one thing at a time\n\n### Test 1 · What if the writer never specified an activity?\n\nThat is exactly what happened. The coded `.onSite` was an assumption. Keep video access unknown. Remove only that activity assumption.\n\n**Lesson code.** `compareTask` takes a situation and returns an `IO Unit` action. It prints information without returning a new decision. `s.activity.map label` shortens the name if present. `getD` supplies the display word “unknown” if the value is missing.\n\nThe loop computes all seven rows. The `if` limits the display to two. Each pair means **possible / guaranteed**. The second `#eval` uses `{ visit with … }` to copy the situation while replacing just one field. Which row can now let C survive?"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_7be60b75",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit REPORT <<'COMPARE'\n-- Lesson · print two rows of an ordinary library forecast\ndef compareTask (s : Situation String) : IO Unit := do\n  IO.println (s.activity.map label |>.getD \"unknown\")\n  for r in (compareOptions s).results do\n    if r.priority == .presence || r.priority == .sharedActivity then\n      IO.println s!\"  {label r.priority}   {r.possible} / {r.guaranteed}\"\n\n-- Test · remove only the on-site assumption\n#eval compareTask visit\n#eval compareTask { visit with activity := none }\nCOMPARE"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "onSite\n  presence   [A] / [A]\n  sharedActivity   [A] / [A]\nunknown\n  presence   [A] / [A]\n  sharedActivity   [A, C] / [A]\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_f8cd9159",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "**Result.** Physical presence still gives A. Shared activity now permits C in some completions. With the task unknown, Lean considers a live conversation as well as an on-site activity and no shared task. When there is no task, the joint test finds no hits and keeps the contact survivors.\n\n### Test 2 · Can we separate the two explanations?\n\nNow suppose video is available. Keep that assumption fixed across three rows. The library function `assumeAccess` fills in unknown availability as true. It leaves known barriers intact. Here it changes only C.\n\n`trial` is local test code. It makes a copy with that access and the requested activity. The list tries an on-site activity, a live conversation and an unspecified task. `Activity.onSite` names the type explicitly so Lean can infer the shorter `.live`. The loop passes each variation to `compareTask`.\n\n**Predict** which activity makes C a guaranteed survivor under shared activity."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_e3288ffb",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit COMPARE <<'LEAN'\n-- Test · fix access, then vary the activity\ndef trial (task : Option Activity) := { assumeAccess visit with activity := task }\n\n#eval [some Activity.onSite, some .live, none].forM fun task =>\n  compareTask (trial task)\nLEAN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "onSite\n  presence   [A] / [A]\n  sharedActivity   [A] / [A]\nlive\n  presence   [A] / [A]\n  sharedActivity   [A, C] / [A, C]\nunknown\n  presence   [A] / [A]\n  sharedActivity   [A, C] / [A]\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_56b8de5f",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "A live conversation lets A and C participate. Only A supplies a shared place. This is why knowing what the family planned to do would be informative.\n\n**Edit it.** Remove `assumeAccess` from `{ assumeAccess visit with … }` in the preceding cell and run just that cell. C should leave the guaranteed list for a live conversation. It might be unavailable. Restore `assumeAccess` afterward.\n\n### Test 3 · Can a preference undo a hard limit?\n\n`capped` copies `visit` and sets a hypothetical limit one minute below the trip. The first command prints feasible options. The loop shows each remaining menu and applies the unchanged presence routine.\n\n**Predict** what happens to A at 719 minutes. If B is the only plan left and offers no contact, can the preference remove it too?"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_f6c838f7",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit WORLDS <<'LEAN'\n-- Test · set a hypothetical limit, leaving the original visit intact\ndef capped := { visit with limitMinutes := some 719 }\n\n#eval (compareOptions capped).feasible\n#eval (worldsFor capped).forM fun w => do\n  IO.println s!\"feasible {keys w} → kept {choose .presence w}\"\nLEAN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "[\"B\", \"C\"]\nfeasible [B] → kept [B]\nfeasible [B, C] → kept [C]\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_df27ab35",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "A is gone before any preference runs. In the first menu neither test finds a hit, so B stays. In the second, contact leaves C and the preference for presence cannot restore A.\n\n**Edit it.** Change `719` to `720` and rerun this cell. The limit is inclusive, so A returns and wins under presence in both menus. Restore `719`. The account gives a travel time, with no evidence of either limit."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_d69a41fa",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 7 · Which guarantees come from Lean?\n\n### Lesson proofs · a soft preference cannot empty a nonempty menu\n\nThese two proofs come from the design lesson. Neither runs inside `compareOptions`. They apply to any option type and use no case data.\n\n**Read the statement first.** `theorem` names a claim and requires a proof. `h : menu ≠ []` means we assume the starting list is nonempty. The expression after the final colon says the result is also nonempty. `by` starts the proof.\n\n`#print axioms` asks which assumptions Lean's proof checker needed beyond the definitions and explicit premises."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_21d5a00e",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "| Line of the proof | Why it works |\n|---|---|\n| `unfold eliminateByAspect` | Replace the name with the definition from the library. |\n| `cases menu.filter test` | The list of matches is either empty or starts with an item. |\n| `nil` and `exact h` | No matches means we keep the original menu. Its assumed nonemptiness proves the claim. |\n| `cons first rest` | At least one match exists. Lean's `List.cons_ne_nil` says a list with a first item cannot be empty. |\n| `induction tests generalizing menu` | Prove the sequence claim for every starting menu, including the smaller menu left by a step. |\n| `nil` and `cons test rest ih` | With no tests, use `h`. Otherwise `softStep` proves the first result nonempty. `ih` applies the same guarantee to the remaining tests. Lean infers the menu at `_`. |"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_870b39f0",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit LIB <<'LEAN'\n-- Lesson · two general proofs, independent of the visit\ntheorem softStep {α : Type} (menu : List α) (test : α → Bool)\n    (h : menu ≠ []) : eliminateByAspect test menu ≠ [] := by\n  unfold eliminateByAspect\n  cases menu.filter test with\n  | nil => exact h\n  | cons first rest => exact List.cons_ne_nil first rest\n\ntheorem softChain {α : Type} (menu : List α) (tests : List (α → Bool))\n    (h : menu ≠ []) : prioritizeAspects menu tests ≠ [] := by\n  induction tests generalizing menu with\n  | nil => exact h\n  | cons test rest ih => exact ih _ (softStep menu test h)\n\n#print axioms softStep\n#print axioms softChain\nLEAN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "'softStep' does not depend on any axioms\n'softChain' does not depend on any axioms\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_ffe3c611",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Lesson proof and library theorem · why the two explanations coincide\n\n`composed` is a **lesson proof**. For any menu `w` of keys and features, the library's `choose .presence` gives the same keys as the ordered tests `[contact, here]`. `=` states equality. `rfl` works because both expressions reduce to the same definition.\n\n`example` checks a claim without giving it a new name. It supplies any channel `c`, travel time `t` and effort flag `e` to **the existing library theorem** `onSiteRequiresPresence` in `Interaction.lean`, lines 54–55. That theorem equates the two feature values when the task is on site."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_227941ed",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit STEPS <<'LEAN'\n-- Lesson · check the expansion and reuse a library theorem\ntheorem composed (w : List (String × Features)) :\n    choose .presence w = keys (prioritizeAspects w [contact, here]) := rfl\n\nexample (c : Channel) (t : Nat) (e : Bool) :\n    (offers c .onSite t e).joint = (offers c .onSite t e).presence :=\n  onSiteRequiresPresence c t e\n\n#print axioms composed\n#print axioms onSiteRequiresPresence\nLEAN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "'composed' does not depend on any axioms\n'DecisionDSL.Interaction.onSiteRequiresPresence' does not depend on any axioms\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_0a68cac1",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "The proofs report no axiom dependencies. Their scope matters. Both priorities first ask about contact. When the task is on site, the two second tests have the same truth value for every plan. Counting the two successful rows as independent evidence would count the same distinction twice.\n\nThe library proves an equality **given** the activity setting. Only the source could establish that this family had such an activity in mind."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_aa1df3b8",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 8 · What would you write for the next visit?\n\nImagine a different family, one hour each way, with a video link confirmed. They plan a live conversation. You have no record of their eventual choice.\n\n**Your turn.** In this note, list the fields you would replace, the code you would keep and the step you would skip. You can add an LLM cell with `%prompt What would count as independent evidence for a preference for presence?` if you want to discuss it."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_b1603fee",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "**Worked answer.** Keep the same three actions for this exercise. Change A's minutes to `some 120`, C's availability to `some true` and the task to `some .live`. Keep the library and the call `compareOptions visit`. Physical presence still singles out A among those plans. Shared activity keeps A and C. Without a record, stop before `grade`.\n\n**What would ship with a new case?** The situation data and its evidence references. If a choice is known, keep it separately. The local trace helpers, tests and proofs can all be removed without changing the output of `compareOptions`. The shared study driver can read the same data as JSON. It needs no new Lean rule or generated explanation per family."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_f840835e",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Which definitions can I reuse?\n\nHere is a quick reference for the Lean names defined in this notebook.\n\n| Origin | Names | What changes for another case? |\n|---|---|---|\n| Generated case input | `visit` | Replace the data. The shape comes from the library. |\n| Separate record | `recorded` | Supply an observed key only when one is known. |\n| Local call and display | `forecast`, `label`, `grade`, `compareTask` | Reuse the calls and formatting if helpful. |\n| Local trace | `worldsFor`, `worlds`, `keys`, `contact`, `here` | These show intermediate steps. The forecast runs without them. |\n| Local tests | `trial`, `capped` | Choose variations that probe the new evidence. |\n| Local proofs | `softStep`, `softChain`, `composed`, the unnamed `example` | The statements have no family-specific inputs. |"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_5f03b1e4",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Where does the shared code live?\n\nThe paths below start in `lib/decision-principles/DecisionPrinciples/`. The code excerpts in the notes quote the library. Lean runs the imported definitions.\n\n- **Data and interaction rules.** `Interaction.lean` defines `Situation`, `Plan`, `Channel`, `Activity`, `Features`, `Priority`, `Result` and `Comparison`. It supplies `possibilities`, `completions`, `offers`, `criteria`, `choose`, `compareOptions`, `assumeAccess` and the proof `onSiteRequiresPresence`.\n- **Reusable preferences.** `Foundations/Choice.lean` defines `eliminateByAspect`. `ChoiceRules.lean` defines `prioritizeAspects`.\n- **Comparison with the record.** `Reconstruction.lean` defines `Fit` and `assess`.\n- **Lean itself** supplies the language, basic types, lists, printing and proof tools. The Shell launcher simply passes the selected blocks to Lean.\n\n**Inspect the boundary.** From the project root, `python3 design/context-and-process/check_family_visit.py --input` prints only the generated value. To see the imports and one call alongside it, run `design/context-and-process/lean --book 1216-family-visit --source FORECAST </dev/null`. The empty input lets the launcher print the assembled declarations without adding any commands. The complete worked program is `design/context-and-process/FamilyVisit.lean`."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_e41064c8",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## Codex evaluation against the original text\n\n**16 December 2026 · Same-author review of the Interaction 1.7 case using DecisionPrinciples.V1.** I compared the program and opening paraphrase with the [HappyDB snapshot](https://github.com/megagonlabs/HappyDB/blob/b9e529e1e639db96871b6fa3250bf8664ba1ff85/happydb/data/original_hm.csv), `hmid 78836`. The account is retrospective. The original coder knew that the trip happened. This is a reconstruction of a development case.\n\n**Preserved.** The long drive explains why the writer initially planned to stay away. The writer went home for Easter and saw family. Two six-hour legs supply 720 minutes. The record and the later lack of regret stay outside the forecast.\n\n**What the coding adds.** Completing the trip supports its feasibility in hindsight. The earlier plan supports treating staying away as an option. The source leaves open whether B involved a call, whether C existed and whether attendance was required for an activity. Assigning no extra effort to B and C is also an assumption. The input omits the change of intention over time. A single menu cannot explain that change.\n\n**What to keep open.** A two-option record is enough to document the reversal. The extra plan C helps test the difference between contact and presence. For a fresh reconstruction, keep the activity unknown and treat the on-site setting as a test. Ask what the family planned to do, whether a call was feasible and which consideration mattered to the writer. The source supports the trip. Its decisive reason remains unknown."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  }
+ ],
+ "id": "nb_360027fc06de6cb367225643",
+ "rev": 381
+}

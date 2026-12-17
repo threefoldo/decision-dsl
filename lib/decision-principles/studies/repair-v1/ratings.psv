@@ -1,0 +1,4 @@
+case|lines|ratingA|ratingB|merit|defect|earlierReputation
+A13|7,8,9,10|2|1|yes|yes|unknown
+A43|3,4,5,7|4|3|unknown|yes|yes
+A45|2,3|5|4|yes|yes|unknown

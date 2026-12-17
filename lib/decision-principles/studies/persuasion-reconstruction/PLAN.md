@@ -1,0 +1,9 @@
+# Donation reconstruction · version 1
+
+Revisit the 285 eligible cases from all three frozen studies. Keep their earlier predictions, labels and evidence cutoffs intact. The 222 controls lack a reliable decision window and the 510 unsampled misses have no reviewed menu. Do not treat either as attempts. The reserve was used previously. This analysis is retrospective.
+
+Read all available first disclosure turns from the recipient (stop). Code a positive or zero position only for a clear stated amount, affirmative commitment, refusal or inability. Leave exploratory questions, conditional positions, hedges and ambiguous assents unknown. This field and the separate donation sign go only to the scorer. Retain differences. The first position can change later. Never read a difference as deception. A bare stated choice, a suggested amount or polite approval supplies no reason.
+
+Reuse the old evidence and separately code concrete details from the disclosure. Inspect prior recipient turns for specific competing uses, research requirements and comments on small contributions. Preserve timing and cite each turn. Do not infer a binding requirement from mere scarcity, a failed transfer from an inquiry, an all-or-nothing commitment from a suggested amount, or a default from zero being available. Keep later discussion outside the reconstruction.
+
+Run identical hypotheses for every menu. Generate from both options before supplying either label. Name each missing premise. Rank within each direction by whether there is a relevant clue, then by missing premise count. Count distinct cases. Show the rival chain even when it ranks lower. A goal with no evidence is speculative. Do not count agreement with an unsupported story as an explanation. Compare prefix-only with expanded evidence. Test missing and contradictory evidence, reversed and renamed options, an equally capable rival and a different recorded action. No prediction claims, no training, no promotion.

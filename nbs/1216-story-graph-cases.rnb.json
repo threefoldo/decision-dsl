@@ -1,0 +1,273 @@
+{
+ "format": "ratchet-notebook/1",
+ "project": "decision-dsl",
+ "machine": "norman-msi49",
+ "dir_path": "",
+ "settings": {
+  "backend": "agy",
+  "mode": "ask",
+  "style": "learning",
+  "model": "",
+  "effort": "",
+  "dialog_tools": true,
+  "rlm": true,
+  "subagent_backend": "",
+  "subagent_model": ""
+ },
+ "title": "1216-story-graph-cases",
+ "updated_at": "2026-12-17T01:34:43.000Z",
+ "cells": [
+  {
+   "id": "c_77820c5e",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "# Universal O(1) StoryGraph \u00b7 18 Fixed Rules Across 8 Real Cases (6 Domains)\n\n**`DecisionPrinciples.V1.StoryGraph.universalRules` \u00b7 `studies/story-graph-v1` \u00b7 16 December 2026**\n\n### The Compression Principle: Rules Must Not Grow With Cases\n\nIf adding a new story requires adding new reasoning rules, the rule library grows as $O(N)$ and cannot generalize to unseen problems. The fix is a strict **3-way separation**:\n\n~~~text\n1. Universal Reasoning Rules (O(1) \u2014 18 FIXED domain-free rules in StoryGraph.lean)\n        NEVER grows with new cases. Zero domain nouns (\"Easter\", \"soda\", \"charity\", ...).\n        Captures compressed laws of reasoning: ontology inheritance, norms, goal-means,\n        costs, prerequisites, blocked substitutes, tension, and phase-gated connections.\n   +\n2. Declarative World Knowledge (sharedWorldKB \u2014 pure data triples, NOT reasoning rules)\n        instance_of(Easter, major_family_holiday), norm_of(major_family_holiday, gather_in_person),\n        imposes_cost(round_trip_12h, travel_burden), promotes(healthy_drink, health), ...\n   +\n3. Extracted Story Facts (storyFact \u2014 visible dots from one story, tagged before/decision/after)\n        \u2502\n        \u25bc  deriveUniversal sharedWorldKB storyDots\n   Materialized invisible dots + exact proof cones + honest open gaps\n~~~\n\n### Eight Real Cases Across Six Domains (All Solved by the Exact Same 18 Rules)\n\n| # | Case ID | Domain | Complete Story |\n|---:|---|---|---|\n| 1 | **HappyDB-78836** | Family Holiday | Easter visit meant driving 6h each way (12h); initially planned to stay away; changed mind and drove home. Later: no regrets. |\n| 2 | **HappyDB-75932** | Health & Habit | Usually ordered soda; trying to get healthy; asked for water instead. Later: felt good. |\n| 3 | **HappyDB-114065** | Work & Logistics | Washer/dryer delivery due; also preferred avoiding commute; worked from home. |\n| 4 | **HappyDB-110046** | Relationship | Missed girlfriend 2h away; could not meet in person that weeknight; video chatted. Later: felt valued and settled. |\n| 5 | **PFG-15830** | Charitable Giving | Parent concerned about hungry children; gives only to trusted orgs; unfamiliar with Save the Children; declined today (`K`). |\n| 6 | **Scruples-Sad7s15** | Family & Rest | Planned rest after stressful trip; family invited to large party and host made special effort; stayed home to rest. |\n| 7 | **HappyDB-78466** *(+0 rules)* | Health & Work | Ill on a workday; going in meant forcing oneself to work while sick; called in sick. |\n| 8 | **HappyDB-80675** *(+0 rules)* | Commute & Wellness | Going from work to class 2 miles away; Metro was an option; walked to class. Later: fresh air cleared mind. |",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_e0a322f7",
+   "runner": "shell",
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   },
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "Build completed successfully (63 jobs).\n=== Universal O(1) StoryGraph Matrix (8 Real Cases, 6 Domains, 18 Fixed Rules) ===\n  HappyDB-78836 (Family Holiday)\n    0-hyp:   visible=11  materialized=9  connected=[initial_plan, later_feeling]  open=[changed_mind, actual_action]\n    +bridge: hyps=2  materialized=11  connected=[initial_plan, changed_mind, actual_action, later_feeling]  open=[]\n  HappyDB-75932 (Health & Habit)\n    0-hyp:   visible=11  materialized=13  connected=[initial_plan, later_feeling]  open=[actual_action]\n    +bridge: hyps=1  materialized=14  connected=[initial_plan, actual_action, later_feeling]  open=[]\n  HappyDB-114065 (Work & Logistics)\n    0-hyp:   visible=8  materialized=6  connected=[actual_action]  open=[]\n    +bridge: hyps=0  materialized=6  connected=[actual_action]  open=[]\n  HappyDB-110046 (Relationship)\n    0-hyp:   visible=10  materialized=9  connected=[actual_action, later_feeling]  open=[]\n    +bridge: hyps=0  materialized=9  connected=[actual_action, later_feeling]  open=[]\n  PFG-15830 (Charitable Giving)\n    0-hyp:   visible=9  materialized=6  connected=[]  open=[actual_action]\n    +bridge: hyps=1  materialized=7  connected=[actual_action]  open=[]\n  Scruples-Sad7s15 (Family & Rest)\n    0-hyp:   visible=10  materialized=8  connected=[initial_plan]  open=[actual_action]\n    +bridge: hyps=1  materialized=9  connected=[initial_plan, actual_action]  open=[]\n  HappyDB-78466 (Health & Work)\n    0-hyp:   visible=9  materialized=9  connected=[actual_action]  open=[]\n    +bridge: hyps=0  materialized=9  connected=[actual_action]  open=[]\n  HappyDB-80675 (Commute & Wellness)\n    0-hyp:   visible=9  materialized=8  connected=[later_feeling]  open=[actual_action]\n    +bridge: hyps=1  materialized=9  connected=[actual_action, later_feeling]  open=[]\n\n=== Universal Rule Reuse Across All 8 Cases ===\n  u_category_norm (2/8 cases): [HappyDB-78836, Scruples-Sad7s15]\n  u_category_promotes (6/8 cases): [HappyDB-75932, HappyDB-114065, HappyDB-110046, PFG-15830, HappyDB-78466, HappyDB-80675]\n  u_category_harms (2/8 cases): [HappyDB-75932, HappyDB-78466]\n  u_property_cost (6/8 cases): [HappyDB-78836, HappyDB-75932, HappyDB-114065, Scruples-Sad7s15, HappyDB-78466, HappyDB-80675]\n  u_norm_expects (2/8 cases): [HappyDB-78836, Scruples-Sad7s15]\n  u_expectation_motivates (2/8 cases): [HappyDB-78836, Scruples-Sad7s15]\n  u_goal_promotes (6/8 cases): [HappyDB-75932, HappyDB-114065, HappyDB-110046, PFG-15830, HappyDB-78466, HappyDB-80675]\n  u_goal_harms (2/8 cases): [HappyDB-75932, HappyDB-78466]\n  u_cost_deters (6/8 cases): [HappyDB-78836, HappyDB-75932, HappyDB-114065, Scruples-Sad7s15, HappyDB-78466, HappyDB-80675]\n  u_unmet_prereq (1/8 cases): [PFG-15830]\n  u_competing_forces (5/8 cases): [HappyDB-78836, HappyDB-75932, PFG-15830, Scruples-Sad7s15, HappyDB-80675]\n  u_blocked_substitute (1/8 cases): [HappyDB-110046]\n  u_connect_initial_plan (3/8 cases): [HappyDB-78836, HappyDB-75932, Scruples-Sad7s15]\n  u_connect_substitute (1/8 cases): [HappyDB-110046]\n  u_connect_action_precedence (3/8 cases): [HappyDB-78836, HappyDB-75932, HappyDB-80675]\n  u_connect_avoid_precedence (2/8 cases): [PFG-15830, Scruples-Sad7s15]\n  u_connect_reversal (1/8 cases): [HappyDB-78836]\n  u_connect_outcome (4/8 cases): [HappyDB-78836, HappyDB-75932, HappyDB-110046, HappyDB-80675]\n'DecisionDSL.StoryGraph.after_excluded_from_before' depends on axioms: [propext]\n'DecisionDSL.StoryGraph.decision_excluded_from_before' depends on axioms: [propext]\n'DecisionDSL.StoryGraph.derive_preserves_seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DecisionDSL.StoryGraph.no_silent_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "input": [
+    {
+     "mime": "text/plain",
+     "data": "cd lib/decision-principles && PATH=\"$HOME/.elan/bin:$PATH\" lake build DecisionPrinciples.V1.StoryGraph && PATH=\"$HOME/.elan/bin:$PATH\" lake env lean studies/story-graph-v1/Cases.lean",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_4563cf3b",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "## 1 \u00b7 Inspect the 18 Fixed Universal Rules (`DecisionPrinciples.V1.StoryGraph.universalRules`)\n\nNotice that we import `universalRules` directly from the library\u2014this notebook defines **zero new reasoning rules**. Every rule below is 100% domain-free and compressed into four universal groups:\n1. **Ontology & Property Inheritance (4):** `u_category_norm`, `u_category_promotes`, `u_category_harms`, `u_property_cost`\n2. **Motivational Reasoning (6):** `u_norm_expects`, `u_expectation_motivates`, `u_goal_promotes`, `u_goal_harms`, `u_cost_deters`, `u_unmet_prereq`\n3. **Structural Combination (2):** `u_competing_forces`, `u_blocked_substitute`\n4. **Phase-Gated Story Connection (6):** `u_connect_initial_plan`, `u_connect_substitute`, `u_connect_action_precedence`, `u_connect_avoid_precedence`, `u_connect_reversal`, `u_connect_outcome`",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_0dd55ba2",
+   "runner": "shell",
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   },
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "Library universalRules count: 18 (fixed O(1))\n  u_category_norm  [commonSense | max=before]  \u2014 An occasion inherits the cultural or social norms of its category.\n  u_category_promotes  [commonSense | max=before]  \u2014 An option inherits the goals promoted by its category.\n  u_category_harms  [commonSense | max=before]  \u2014 An option inherits the goals harmed by its category.\n  u_property_cost  [commonSense | max=before]  \u2014 An option inherits the effort or burden imposed by its properties.\n  u_norm_expects  [derived | max=before]  \u2014 An active norm makes an action that fulfills it expected behavior.\n  u_expectation_motivates  [derived | max=before]  \u2014 Expected behavior generates a normative pro-reason for that action.\n  u_goal_promotes  [derived | max=before]  \u2014 An option that promotes an active goal generates a pro-reason.\n  u_goal_harms  [derived | max=before]  \u2014 An option that harms an active goal generates a con-reason.\n  u_cost_deters  [derived | max=before]  \u2014 A cost deters the costly option and provides a pro-reason for an option avoiding it.\n  u_unmet_prereq  [derived | max=before]  \u2014 An unmet prerequisite deters acting now and favors the option that avoids acting.\n  u_competing_forces  [derived | max=before]  \u2014 Opposing pro- and con-reasons on an option create motivational tension.\n  u_blocked_substitute  [derived | max=before]  \u2014 When a goal-serving option is blocked, a feasible goal-serving substitute is forced.\n  u_connect_initial_plan  [derived | max=before]  \u2014 A pro-reason for the initial plan connects that pre-choice baseline.\n  u_connect_substitute  [derived | max=decision]  \u2014 A forced feasible substitute directly connects the chosen action.\n  u_connect_action_precedence  [derived | max=decision]  \u2014 Under tension, pro_reason outweighing con_reason connects taking the action.\n  u_connect_avoid_precedence  [derived | max=decision]  \u2014 Under tension, con_reason outweighing pro_reason connects choosing the avoidance option.\n  u_connect_reversal  [derived | max=decision]  \u2014 A salience shift toward a pro-reason connects reversing an initial plan.\n  u_connect_outcome  [derived | max=after]  \u2014 Acting on a valued pro-reason is retrospectively coherent with a positive feeling.\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "input": [
+    {
+     "mime": "text/plain",
+     "data": "design/context-and-process/lean --book 1216-story-graph-cases <<'UNIV'\nimport DecisionPrinciples.V1.StoryGraph\n\nopen DecisionDSL.StoryGraph\n\ndef tagOf {\u03b1} [Repr \u03b1] (x : \u03b1) : String :=\n  (reprStr x).splitOn \".\" |>.getLast!\n\ndef renderStep (s : Step) : String :=\n  let prems := String.intercalate \" \u2227 \" (s.premises.map Atom.render)\n  s!\"  [{tagOf s.layer} | {s.ruleId}]  {prems}  ==>  {s.conclusion.render}\"\n\n#eval IO.println s!\"Library universalRules count: {universalRules.length} (fixed O(1))\"\n#eval universalRules.forM fun r =>\n  IO.println s!\"  {r.id}  [{tagOf r.layer} | max={tagOf r.maxPhase}]  \u2014 {r.summary}\"\nUNIV",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_10acf950",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "## 2 \u00b7 Shared Declarative World KB + 8 Extracted Cases\n\nAll domain knowledge lives in `sharedWorldKB` as pure declarative data triples (`instance_of`, `norm_of`, `promotes`, `harms`, `imposes_cost`). The **exact same `sharedWorldKB`** is passed to every case; grounded story predicates (`occasion`, `option`) ensure unrelated KB facts never fire on unrelated stories.",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_4d7a5970",
+   "runner": "shell",
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   },
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "Shared declarative KB facts: 23\nLoaded 8 cases across 6 domains: [HappyDB-78836, HappyDB-75932, HappyDB-114065, HappyDB-110046, PFG-15830, Scruples-Sad7s15, HappyDB-78466, HappyDB-80675]\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "input": [
+    {
+     "mime": "text/plain",
+     "data": "design/context-and-process/lean --book 1216-story-graph-cases UNIV <<'DATA'\ndef kbFact (pred : String) (args : List String) (src : String) : Node :=\n  { atom := \u27e8pred, args\u27e9, kind := .worldKnowledge, phase := .before, source := src }\n\ndef kbFeeling (feel : String) : Node :=\n  { atom := \u27e8\"instance_of\", [feel, \"positive_feeling\"]\u27e9,\n    kind := .worldKnowledge, phase := .after, source := \"kb/affect\" }\n\n/-- One shared declarative common-sense KB passed identically to EVERY case.\n    Ground-level story predicates (`occasion`, `option`) ensure unrelated KB facts\n    never fire or clutter an unrelated story. -/\ndef sharedWorldKB : List Node := [\n  -- Calendar & social norms\n  kbFact \"instance_of\" [\"Easter\", \"major_family_holiday\"] \"kb/calendar\",\n  kbFact \"instance_of\" [\"Thanksgiving\", \"major_family_holiday\"] \"kb/calendar\",\n  kbFact \"norm_of\"     [\"major_family_holiday\", \"gather_with_family_in_person\"] \"kb/culture\",\n  kbFact \"norm_of\"     [\"host_special_effort\", \"reciprocity_attendance\"] \"kb/social\",\n\n  -- Category -> promoted / harmed goals\n  kbFact \"promotes\" [\"healthy_drink\", \"health\"] \"kb/nutrition\",\n  kbFact \"harms\"    [\"high_sugar_drink\", \"health\"] \"kb/nutrition\",\n  kbFact \"promotes\" [\"present_for_delivery\", \"receive_delivery\"] \"kb/logistics\",\n  kbFact \"promotes\" [\"in_person_visit\", \"live_contact\"] \"kb/communication\",\n  kbFact \"promotes\" [\"live_video_call\", \"live_contact\"] \"kb/communication\",\n  kbFact \"promotes\" [\"child_welfare_donation\", \"help_children\"] \"kb/charity\",\n  kbFact \"promotes\" [\"rest_while_ill\", \"recover_from_illness\"] \"kb/health\",\n  kbFact \"harms\"    [\"work_while_ill\", \"recover_from_illness\"] \"kb/health\",\n  kbFact \"promotes\" [\"outdoor_walk\", \"mental_refreshment\"] \"kb/wellness\",\n\n  -- Property -> imposed cost / burden\n  kbFact \"imposes_cost\" [\"round_trip_12h\", \"travel_burden\"] \"kb/effort\",\n  kbFact \"imposes_cost\" [\"daily_commute\", \"travel_burden\"] \"kb/effort\",\n  kbFact \"imposes_cost\" [\"long_walk_2mi\", \"physical_effort\"] \"kb/effort\",\n  kbFact \"imposes_cost\" [\"breaks_usual_habit\", \"habit_inertia\"] \"kb/psychology\",\n  kbFact \"imposes_cost\" [\"draining_while_fatigued\", \"exhaustion_burden\"] \"kb/health\",\n  kbFact \"imposes_cost\" [\"strains_ill_body\", \"physical_strain\"] \"kb/health\",\n\n  -- Positive retrospective evaluations (used only in `.after` coherence)\n  kbFeeling \"no_regrets\",\n  kbFeeling \"felt_good\",\n  kbFeeling \"felt_valued_settled\",\n  kbFeeling \"cleared_mind\"\n]\n\nstructure StoryCase where\n  id : String\n  domain : String\n  title : String\n  dots : List Node\n  targets : List String\n  bridges : List Node := []\n\ndef dot (pred : String) (args : List String) (phase : Phase := .before) (src : String := \"\") : Node :=\n  { atom := \u27e8pred, args\u27e9, kind := .storyFact, phase := phase, source := src }\n\ndef hyp (pred : String) (args : List String) (src : String) : Node :=\n  { atom := \u27e8pred, args\u27e9, kind := .hypothesis, phase := .before, source := src }\n\n-- Case 1: HappyDB 78836 (Family Holiday \u2014 Easter 12-hour drive)\ndef case78836 : StoryCase := {\n  id := \"HappyDB-78836\"\n  domain := \"Family Holiday\"\n  title := \"Easter 12-hour drive home after planning to stay away\"\n  targets := [\"initial_plan\", \"changed_mind\", \"actual_action\", \"later_feeling\"]\n  dots := [\n    dot \"actor\"         [\"writer\"] .before \"78836/s1\",\n    dot \"occasion\"      [\"Easter\"] .before \"78836/s1\",\n    dot \"option\"        [\"drive_home\"] .before \"78836/s1\",\n    dot \"option\"        [\"stay_away\"] .before \"78836/s2\",\n    dot \"fulfills\"      [\"drive_home\", \"gather_with_family_in_person\"] .before \"78836/s1\",\n    dot \"has_property\"  [\"drive_home\", \"round_trip_12h\"] .before \"78836/s1\",\n    dot \"avoids\"        [\"stay_away\", \"drive_home\"] .before \"78836/s2\",\n    dot \"initial_plan\"  [\"writer\", \"stay_away\"] .before \"78836/s2\",\n    dot \"changed_mind\"  [\"writer\", \"stay_away\", \"drive_home\"] .decision \"78836/s3\",\n    dot \"actual_action\" [\"writer\", \"drive_home\"] .decision \"78836/s3\",\n    dot \"later_feeling\" [\"writer\", \"no_regrets\"] .after \"78836/s4\"\n  ]\n  bridges := [\n    hyp \"outweighs\"      [\"writer\", \"gather_with_family_in_person\", \"travel_burden\"] \"bridge/tradition_over_travel\",\n    hyp \"salience_shift\" [\"writer\", \"gather_with_family_in_person\"] \"bridge/holiday_salience\"\n  ]\n}\n\n-- Case 2: HappyDB 75932 (Health & Habit \u2014 Water instead of usual soda)\ndef case75932 : StoryCase := {\n  id := \"HappyDB-75932\"\n  domain := \"Health & Habit\"\n  title := \"Asking for water instead of usual soda while trying to get healthy\"\n  targets := [\"initial_plan\", \"actual_action\", \"later_feeling\"]\n  dots := [\n    dot \"actor\"         [\"writer\"] .before \"75932/s1\",\n    dot \"has_goal\"      [\"writer\", \"health\"] .before \"75932/s1\",\n    dot \"option\"        [\"order_water\"] .before \"75932/s2\",\n    dot \"option\"        [\"order_soda\"] .before \"75932/s1\",\n    dot \"instance_of\"   [\"order_water\", \"healthy_drink\"] .before \"75932/s2\",\n    dot \"instance_of\"   [\"order_soda\", \"high_sugar_drink\"] .before \"75932/s1\",\n    dot \"has_property\"  [\"order_water\", \"breaks_usual_habit\"] .before \"75932/s1\",\n    dot \"avoids\"        [\"order_soda\", \"order_water\"] .before \"75932/s1\",\n    dot \"initial_plan\"  [\"writer\", \"order_soda\"] .before \"75932/s1\",\n    dot \"actual_action\" [\"writer\", \"order_water\"] .decision \"75932/s2\",\n    dot \"later_feeling\" [\"writer\", \"felt_good\"] .after \"75932/s3\"\n  ]\n  bridges := [\n    hyp \"outweighs\" [\"writer\", \"health\", \"habit_inertia\"] \"bridge/health_over_habit\"\n  ]\n}\n\n-- Case 3: HappyDB 114065 (Work & Logistics \u2014 WFH on appliance delivery day, 0 hypotheses!)\ndef case114065 : StoryCase := {\n  id := \"HappyDB-114065\"\n  domain := \"Work & Logistics\"\n  title := \"Working from home when washer/dryer delivery is due\"\n  targets := [\"actual_action\"]\n  dots := [\n    dot \"actor\"         [\"writer\"] .before \"114065/s1\",\n    dot \"has_goal\"      [\"writer\", \"receive_delivery\"] .before \"114065/s1\",\n    dot \"option\"        [\"work_from_home\"] .before \"114065/s1\",\n    dot \"option\"        [\"go_to_office\"] .before \"114065/s1\",\n    dot \"instance_of\"   [\"work_from_home\", \"present_for_delivery\"] .before \"114065/s1\",\n    dot \"has_property\"  [\"go_to_office\", \"daily_commute\"] .before \"114065/s1\",\n    dot \"avoids\"        [\"work_from_home\", \"go_to_office\"] .before \"114065/s1\",\n    dot \"actual_action\" [\"writer\", \"work_from_home\"] .decision \"114065/s2\"\n  ]\n  bridges := []\n}\n\n-- Case 4: HappyDB 110046 (Relationship \u2014 Weeknight video call when in-person is blocked, 0 hypotheses!)\ndef case110046 : StoryCase := {\n  id := \"HappyDB-110046\"\n  domain := \"Relationship\"\n  title := \"Video chatting on a weeknight when meeting 2 hours away is infeasible\"\n  targets := [\"actual_action\", \"later_feeling\"]\n  dots := [\n    dot \"actor\"         [\"writer\"] .before \"110046/s1\",\n    dot \"has_goal\"      [\"writer\", \"live_contact\"] .before \"110046/s1\",\n    dot \"option\"        [\"meet_in_person\"] .before \"110046/s1\",\n    dot \"option\"        [\"video_chat\"] .before \"110046/s2\",\n    dot \"instance_of\"   [\"meet_in_person\", \"in_person_visit\"] .before \"110046/s1\",\n    dot \"instance_of\"   [\"video_chat\", \"live_video_call\"] .before \"110046/s2\",\n    dot \"blocked\"       [\"writer\", \"meet_in_person\"] .before \"110046/s1\",\n    dot \"feasible\"      [\"writer\", \"video_chat\"] .before \"110046/s2\",\n    dot \"actual_action\" [\"writer\", \"video_chat\"] .decision \"110046/s2\",\n    dot \"later_feeling\" [\"writer\", \"felt_valued_settled\"] .after \"110046/s3\"\n  ]\n  bridges := []\n}\n\n-- Case 5: PersuasionForGood 15830 (Charitable Giving \u2014 Parent declines unfamiliar charity)\ndef casePFG15830 : StoryCase := {\n  id := \"PFG-15830\"\n  domain := \"Charitable Giving\"\n  title := \"Parent declines unfamiliar charity offer before researching it\"\n  targets := [\"actual_action\"]\n  dots := [\n    dot \"actor\"           [\"recipient\"] .before \"pfg#15833\",\n    dot \"has_goal\"        [\"recipient\", \"help_children\"] .before \"pfg#15837\",\n    dot \"option\"          [\"donate_now\"] .before \"pfg#15846\",\n    dot \"option\"          [\"keep_payment\"] .before \"pfg#15846\",\n    dot \"instance_of\"     [\"donate_now\", \"child_welfare_donation\"] .before \"pfg#15848\",\n    dot \"requires_before\" [\"recipient\", \"donate_now\", \"verify_org_trust\"] .before \"pfg#15845\",\n    dot \"unmet\"           [\"recipient\", \"verify_org_trust\"] .before \"pfg#15847\",\n    dot \"avoids\"          [\"keep_payment\", \"donate_now\"] .before \"pfg#15846\",\n    dot \"actual_action\"   [\"recipient\", \"keep_payment\"] .decision \"pfg#15851/record\"\n  ]\n  bridges := [\n    hyp \"outweighs\" [\"recipient\", \"verify_org_trust\", \"help_children\"] \"bridge/vetting_over_immediate_gift\"\n  ]\n}\n\n-- Case 6: Scruples Sad7s15 (Family & Rest \u2014 Staying home to rest despite host's special effort)\ndef caseSad7s15 : StoryCase := {\n  id := \"Scruples-Sad7s15\"\n  domain := \"Family & Rest\"\n  title := \"Keeping planned rest after stressful trip despite host's special effort\"\n  targets := [\"initial_plan\", \"actual_action\"]\n  dots := [\n    dot \"actor\"         [\"writer\"] .before \"Sad7s15/s1\",\n    dot \"occasion\"      [\"family_party\"] .before \"Sad7s15/s1\",\n    dot \"instance_of\"   [\"family_party\", \"host_special_effort\"] .before \"Sad7s15/s2\",\n    dot \"option\"        [\"attend_party\"] .before \"Sad7s15/s1\",\n    dot \"option\"        [\"stay_home_rest\"] .before \"Sad7s15/s1\",\n    dot \"fulfills\"      [\"attend_party\", \"reciprocity_attendance\"] .before \"Sad7s15/s2\",\n    dot \"has_property\"  [\"attend_party\", \"draining_while_fatigued\"] .before \"Sad7s15/s1\",\n    dot \"avoids\"        [\"stay_home_rest\", \"attend_party\"] .before \"Sad7s15/s1\",\n    dot \"initial_plan\"  [\"writer\", \"stay_home_rest\"] .before \"Sad7s15/s1\",\n    dot \"actual_action\" [\"writer\", \"stay_home_rest\"] .decision \"Sad7s15/r2\"\n  ]\n  bridges := [\n    hyp \"outweighs\" [\"writer\", \"exhaustion_burden\", \"reciprocity_attendance\"] \"bridge/recovery_over_reciprocity\"\n  ]\n}\n\n-- Case 7 (NEW! +0 rules!): HappyDB 78466 (Health & Work \u2014 Calling in sick on a workday, 0 hypotheses!)\ndef case78466 : StoryCase := {\n  id := \"HappyDB-78466\"\n  domain := \"Health & Work\"\n  title := \"Calling in sick rather than forcing oneself to work while ill\"\n  targets := [\"actual_action\"]\n  dots := [\n    dot \"actor\"         [\"writer\"] .before \"78466/s1\",\n    dot \"has_goal\"      [\"writer\", \"recover_from_illness\"] .before \"78466/s1\",\n    dot \"option\"        [\"call_in_sick\"] .before \"78466/s2\",\n    dot \"option\"        [\"go_to_work_sick\"] .before \"78466/s1\",\n    dot \"instance_of\"   [\"call_in_sick\", \"rest_while_ill\"] .before \"78466/s2\",\n    dot \"instance_of\"   [\"go_to_work_sick\", \"work_while_ill\"] .before \"78466/s1\",\n    dot \"has_property\"  [\"go_to_work_sick\", \"strains_ill_body\"] .before \"78466/s1\",\n    dot \"avoids\"        [\"call_in_sick\", \"go_to_work_sick\"] .before \"78466/s2\",\n    dot \"actual_action\" [\"writer\", \"call_in_sick\"] .decision \"78466/s2\"\n  ]\n  bridges := []\n}\n\n-- Case 8 (NEW! +0 rules!): HappyDB 80675 (Commute & Wellness \u2014 Walking 2 miles to class instead of Metro)\ndef case80675 : StoryCase := {\n  id := \"HappyDB-80675\"\n  domain := \"Commute & Wellness\"\n  title := \"Walking two miles to class instead of taking the Metro\"\n  targets := [\"actual_action\", \"later_feeling\"]\n  dots := [\n    dot \"actor\"         [\"writer\"] .before \"80675/s1\",\n    dot \"has_goal\"      [\"writer\", \"mental_refreshment\"] .before \"80675/s1\",\n    dot \"option\"        [\"walk_to_class\"] .before \"80675/s2\",\n    dot \"option\"        [\"take_metro\"] .before \"80675/s1\",\n    dot \"instance_of\"   [\"walk_to_class\", \"outdoor_walk\"] .before \"80675/s2\",\n    dot \"has_property\"  [\"walk_to_class\", \"long_walk_2mi\"] .before \"80675/s1\",\n    dot \"avoids\"        [\"take_metro\", \"walk_to_class\"] .before \"80675/s1\",\n    dot \"actual_action\" [\"writer\", \"walk_to_class\"] .decision \"80675/s2\",\n    dot \"later_feeling\" [\"writer\", \"cleared_mind\"] .after \"80675/s3\"\n  ]\n  bridges := [\n    hyp \"outweighs\" [\"writer\", \"mental_refreshment\", \"physical_effort\"] \"bridge/refreshment_over_effort\"\n  ]\n}\n\ndef allCases : List StoryCase :=\n  [case78836, case75932, case114065, case110046, casePFG15830, caseSad7s15, case78466, case80675]\n\ndef inspectCase (c : StoryCase) (withBridges : Bool := false) : IO Unit := do\n  let seed := if withBridges then c.dots ++ c.bridges else c.dots\n  let g := deriveUniversal sharedWorldKB seed\n  let rep := auditCoverage g c.targets\n  let mode := if withBridges then \"+bridge\" else \"0-hyp\"\n  IO.println s!\"=== {c.id} ({c.domain}) \u00b7 {mode} ===\"\n  IO.println s!\"  {c.title}\"\n  IO.println s!\"  Dots: {rep.visibleCount} visible | {rep.invisibleCount} materialized | {rep.hypothesisCount} hypothesis | {rep.stepCount} steps\"\n  IO.println s!\"  Connected: {rep.connected}   |   Open gaps: {rep.unconnected}\"\n  IO.println \"  Materialized invisible dots:\"\n  for n in materializedDots g do\n    IO.println s!\"    d={n.depth}  [{tagOf n.kind} | {tagOf n.phase}]  {n.atom.render}  (via {n.source})\"\n\n#eval IO.println s!\"Shared declarative KB facts: {sharedWorldKB.length}\"\n#eval IO.println s!\"Loaded {allCases.length} cases across 6 domains: {allCases.map StoryCase.id}\"\nDATA",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_fd54d07a",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "## 3 \u00b7 Zero-Hypothesis Stories: Unopposed Alignment & Blocked Substitutes\n\nThree stories from three different domains\u2014**HappyDB-114065** (delivery day WFH), **HappyDB-78466** (calling in sick \u2014 newly added with **+0 rules!**), and **HappyDB-110046** (weeknight video chat)\u2014connect **100% of their story targets with 0 hypotheses** using the exact same 18 universal rules!",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_d1609459",
+   "runner": "shell",
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   },
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "=== HappyDB-114065 (Work & Logistics) \u00b7 0-hyp ===\n  Working from home when washer/dryer delivery is due\n  Dots: 8 visible | 6 materialized | 0 hypothesis | 6 steps\n  Connected: [actual_action]   |   Open gaps: []\n  Materialized invisible dots:\n    d=1  [commonSense | before]  promotes(work_from_home, receive_delivery)  (via u_category_promotes)\n    d=1  [commonSense | before]  has_cost(go_to_office, travel_burden)  (via u_property_cost)\n    d=1  [derived | before]  pro_reason(writer, present_for_delivery, receive_delivery)  (via u_goal_promotes)\n    d=2  [derived | before]  pro_reason(writer, work_from_home, receive_delivery)  (via u_goal_promotes)\n    d=2  [derived | before]  con_reason(writer, go_to_office, travel_burden)  (via u_cost_deters)\n    d=2  [derived | before]  pro_reason(writer, work_from_home, travel_burden)  (via u_cost_deters)\n\n=== HappyDB-78466 (Health & Work) \u00b7 0-hyp ===\n  Calling in sick rather than forcing oneself to work while ill\n  Dots: 9 visible | 9 materialized | 0 hypothesis | 9 steps\n  Connected: [actual_action]   |   Open gaps: []\n  Materialized invisible dots:\n    d=1  [commonSense | before]  promotes(call_in_sick, recover_from_illness)  (via u_category_promotes)\n    d=1  [commonSense | before]  harms(go_to_work_sick, recover_from_illness)  (via u_category_harms)\n    d=1  [commonSense | before]  has_cost(go_to_work_sick, physical_strain)  (via u_property_cost)\n    d=1  [derived | before]  pro_reason(writer, rest_while_ill, recover_from_illness)  (via u_goal_promotes)\n    d=2  [derived | before]  pro_reason(writer, call_in_sick, recover_from_illness)  (via u_goal_promotes)\n    d=1  [derived | before]  con_reason(writer, work_while_ill, recover_from_illness)  (via u_goal_harms)\n    d=2  [derived | before]  con_reason(writer, go_to_work_sick, recover_from_illness)  (via u_goal_harms)\n    d=2  [derived | before]  con_reason(writer, go_to_work_sick, physical_strain)  (via u_cost_deters)\n    d=2  [derived | before]  pro_reason(writer, call_in_sick, physical_strain)  (via u_cost_deters)\n\n=== HappyDB-110046 (Relationship) \u00b7 0-hyp ===\n  Video chatting on a weeknight when meeting 2 hours away is infeasible\n  Dots: 10 visible | 9 materialized | 0 hypothesis | 9 steps\n  Connected: [actual_action, later_feeling]   |   Open gaps: []\n  Materialized invisible dots:\n    d=1  [commonSense | before]  promotes(meet_in_person, live_contact)  (via u_category_promotes)\n    d=1  [commonSense | before]  promotes(video_chat, live_contact)  (via u_category_promotes)\n    d=1  [derived | before]  pro_reason(writer, in_person_visit, live_contact)  (via u_goal_promotes)\n    d=1  [derived | before]  pro_reason(writer, live_video_call, live_contact)  (via u_goal_promotes)\n    d=2  [derived | before]  pro_reason(writer, meet_in_person, live_contact)  (via u_goal_promotes)\n    d=2  [derived | before]  pro_reason(writer, video_chat, live_contact)  (via u_goal_promotes)\n    d=2  [derived | before]  forced_substitute(writer, video_chat, meet_in_person, live_contact)  (via u_blocked_substitute)\n    d=3  [derived | decision]  explains(actual_action, video_chat, live_contact)  (via u_connect_substitute)\n    d=3  [derived | after]  coherent(later_feeling, felt_valued_settled, live_contact)  (via u_connect_outcome)\n\nProof cone for `actual_action(writer, video_chat)` (0 hypotheses):\n  [commonSense | u_category_promotes]  option(meet_in_person) \u2227 instance_of(meet_in_person, in_person_visit) \u2227 promotes(in_person_visit, live_contact)  ==>  promotes(meet_in_person, live_contact)\n  [commonSense | u_category_promotes]  option(video_chat) \u2227 instance_of(video_chat, live_video_call) \u2227 promotes(live_video_call, live_contact)  ==>  promotes(video_chat, live_contact)\n  [derived | u_blocked_substitute]  has_goal(writer, live_contact) \u2227 promotes(meet_in_person, live_contact) \u2227 blocked(writer, meet_in_person) \u2227 promotes(video_chat, live_contact) \u2227 feasible(writer, video_chat)  ==>  forced_substitute(writer, video_chat, meet_in_person, live_contact)\n  [derived | u_connect_substitute]  forced_substitute(writer, video_chat, meet_in_person, live_contact) \u2227 actual_action(writer, video_chat)  ==>  explains(actual_action, video_chat, live_contact)\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "input": [
+    {
+     "mime": "text/plain",
+     "data": "design/context-and-process/lean --book 1216-story-graph-cases DATA <<'LEAN'\n#eval inspectCase case114065 false\n#eval IO.println \"\"\n#eval inspectCase case78466 false\n#eval IO.println \"\"\n#eval inspectCase case110046 false\n#eval IO.println \"\nProof cone for `actual_action(writer, video_chat)` (0 hypotheses):\"\n#eval (traceCone (deriveUniversal sharedWorldKB case110046.dots) \u27e8\"explains\", [\"actual_action\", \"video_chat\", \"live_contact\"]\u27e9).forM fun s =>\n  IO.println (renderStep s)\nLEAN",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_82b14150",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "## 4 \u00b7 Tension & Reversal Stories: Same 18 Rules Materialize Every Invisible Dot\n\nInspect **HappyDB-78836** (Easter drive), **PFG-15830** (charitable giving), **Scruples-Sad7s15** (family party vs. rest), and **HappyDB-80675** (walking 2 miles to class \u2014 newly added with **+0 rules!**).\n\nNotice how **Easter (78836)** and **Party (Sad7s15)** fire the *exact same* universal normative chain (`u_category_norm \u2192 u_norm_expects \u2192 u_expectation_motivates`) and cost chain (`u_property_cost \u2192 u_cost_deters`), yet resolve in opposite directions! And **Walk vs. Metro (80675)** works out of the box with **+0 rules**!",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_4fc7ca5b",
+   "runner": "shell",
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   },
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "=== HappyDB-78836 (Family Holiday) \u00b7 0-hyp ===\n  Easter 12-hour drive home after planning to stay away\n  Dots: 11 visible | 9 materialized | 0 hypothesis | 9 steps\n  Connected: [initial_plan, later_feeling]   |   Open gaps: [changed_mind, actual_action]\n  Materialized invisible dots:\n    d=1  [commonSense | before]  active_norm(Easter, gather_with_family_in_person)  (via u_category_norm)\n    d=1  [commonSense | before]  has_cost(drive_home, travel_burden)  (via u_property_cost)\n    d=2  [derived | before]  expected_behavior(writer, drive_home, gather_with_family_in_person)  (via u_norm_expects)\n    d=3  [derived | before]  pro_reason(writer, drive_home, gather_with_family_in_person)  (via u_expectation_motivates)\n    d=2  [derived | before]  con_reason(writer, drive_home, travel_burden)  (via u_cost_deters)\n    d=2  [derived | before]  pro_reason(writer, stay_away, travel_burden)  (via u_cost_deters)\n    d=4  [derived | before]  tension(writer, drive_home, gather_with_family_in_person, travel_burden)  (via u_competing_forces)\n    d=3  [derived | before]  explains(initial_plan, stay_away, travel_burden)  (via u_connect_initial_plan)\n    d=4  [derived | after]  coherent(later_feeling, no_regrets, gather_with_family_in_person)  (via u_connect_outcome)\n  Proof cone for `tension` in Easter 78836:\n  [commonSense | u_category_norm]  occasion(Easter) \u2227 instance_of(Easter, major_family_holiday) \u2227 norm_of(major_family_holiday, gather_with_family_in_person)  ==>  active_norm(Easter, gather_with_family_in_person)\n  [derived | u_norm_expects]  actor(writer) \u2227 active_norm(Easter, gather_with_family_in_person) \u2227 fulfills(drive_home, gather_with_family_in_person)  ==>  expected_behavior(writer, drive_home, gather_with_family_in_person)\n  [commonSense | u_property_cost]  option(drive_home) \u2227 has_property(drive_home, round_trip_12h) \u2227 imposes_cost(round_trip_12h, travel_burden)  ==>  has_cost(drive_home, travel_burden)\n  [derived | u_expectation_motivates]  expected_behavior(writer, drive_home, gather_with_family_in_person)  ==>  pro_reason(writer, drive_home, gather_with_family_in_person)\n  [derived | u_cost_deters]  actor(writer) \u2227 has_cost(drive_home, travel_burden) \u2227 avoids(stay_away, drive_home)  ==>  con_reason(writer, drive_home, travel_burden)\n  [derived | u_competing_forces]  pro_reason(writer, drive_home, gather_with_family_in_person) \u2227 con_reason(writer, drive_home, travel_burden)  ==>  tension(writer, drive_home, gather_with_family_in_person, travel_burden)\n\n=== PFG-15830 (Charitable Giving) \u00b7 0-hyp ===\n  Parent declines unfamiliar charity offer before researching it\n  Dots: 9 visible | 6 materialized | 0 hypothesis | 6 steps\n  Connected: []   |   Open gaps: [actual_action]\n  Materialized invisible dots:\n    d=1  [commonSense | before]  promotes(donate_now, help_children)  (via u_category_promotes)\n    d=1  [derived | before]  pro_reason(recipient, child_welfare_donation, help_children)  (via u_goal_promotes)\n    d=2  [derived | before]  pro_reason(recipient, donate_now, help_children)  (via u_goal_promotes)\n    d=1  [derived | before]  con_reason(recipient, donate_now, verify_org_trust)  (via u_unmet_prereq)\n    d=1  [derived | before]  pro_reason(recipient, keep_payment, verify_org_trust)  (via u_unmet_prereq)\n    d=3  [derived | before]  tension(recipient, donate_now, help_children, verify_org_trust)  (via u_competing_forces)\n\n=== Scruples-Sad7s15 (Family & Rest) \u00b7 0-hyp ===\n  Keeping planned rest after stressful trip despite host's special effort\n  Dots: 10 visible | 8 materialized | 0 hypothesis | 8 steps\n  Connected: [initial_plan]   |   Open gaps: [actual_action]\n  Materialized invisible dots:\n    d=1  [commonSense | before]  active_norm(family_party, reciprocity_attendance)  (via u_category_norm)\n    d=1  [commonSense | before]  has_cost(attend_party, exhaustion_burden)  (via u_property_cost)\n    d=2  [derived | before]  expected_behavior(writer, attend_party, reciprocity_attendance)  (via u_norm_expects)\n    d=3  [derived | before]  pro_reason(writer, attend_party, reciprocity_attendance)  (via u_expectation_motivates)\n    d=2  [derived | before]  con_reason(writer, attend_party, exhaustion_burden)  (via u_cost_deters)\n    d=2  [derived | before]  pro_reason(writer, stay_home_rest, exhaustion_burden)  (via u_cost_deters)\n    d=4  [derived | before]  tension(writer, attend_party, reciprocity_attendance, exhaustion_burden)  (via u_competing_forces)\n    d=3  [derived | before]  explains(initial_plan, stay_home_rest, exhaustion_burden)  (via u_connect_initial_plan)\n\n=== HappyDB-80675 (Commute & Wellness) \u00b7 0-hyp ===\n  Walking two miles to class instead of taking the Metro\n  Dots: 9 visible | 8 materialized | 0 hypothesis | 8 steps\n  Connected: [later_feeling]   |   Open gaps: [actual_action]\n  Materialized invisible dots:\n    d=1  [commonSense | before]  promotes(walk_to_class, mental_refreshment)  (via u_category_promotes)\n    d=1  [commonSense | before]  has_cost(walk_to_class, physical_effort)  (via u_property_cost)\n    d=1  [derived | before]  pro_reason(writer, outdoor_walk, mental_refreshment)  (via u_goal_promotes)\n    d=2  [derived | before]  pro_reason(writer, walk_to_class, mental_refreshment)  (via u_goal_promotes)\n    d=2  [derived | before]  con_reason(writer, walk_to_class, physical_effort)  (via u_cost_deters)\n    d=2  [derived | before]  pro_reason(writer, take_metro, physical_effort)  (via u_cost_deters)\n    d=3  [derived | before]  tension(writer, walk_to_class, mental_refreshment, physical_effort)  (via u_competing_forces)\n    d=3  [derived | after]  coherent(later_feeling, cleared_mind, mental_refreshment)  (via u_connect_outcome)\n  With +1 explicit bridge on HappyDB-80675:\n    connected=[actual_action, later_feeling]  open=[]\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "input": [
+    {
+     "mime": "text/plain",
+     "data": "design/context-and-process/lean --book 1216-story-graph-cases DATA <<'LEAN'\n#eval inspectCase case78836 false\n#eval IO.println \"  Proof cone for `tension` in Easter 78836:\"\n#eval (traceCone (deriveUniversal sharedWorldKB case78836.dots) \u27e8\"tension\", [\"writer\", \"drive_home\", \"gather_with_family_in_person\", \"travel_burden\"]\u27e9).forM fun s =>\n  IO.println (renderStep s)\n\n#eval IO.println \"\"\n#eval inspectCase casePFG15830 false\n#eval IO.println \"\"\n#eval inspectCase caseSad7s15 false\n#eval IO.println \"\"\n#eval inspectCase case80675 false\n#eval IO.println \"  With +1 explicit bridge on HappyDB-80675:\"\n#eval do\n  let g := deriveUniversal sharedWorldKB (case80675.dots ++ case80675.bridges)\n  let r := auditCoverage g case80675.targets\n  IO.println s!\"    connected={r.connected}  open={r.unconnected}\"\nLEAN",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_2dc3cfe8",
+   "runner": "note",
+   "meta": {},
+   "output": [],
+   "input": [
+    {
+     "mime": "text/markdown",
+     "data": "## 5 \u00b7 Compression Audit & Machine-Checked Guarantees Across All 8 Cases\n\nVerify that:\n1. **`universalRules.length == 18`** (fixed $O(1)$ across 1, 6, or 8 cases).\n2. **Zero domain words** appear inside any universal rule.\n3. **14 of 18 universal rules** fire across 2\u20136 different domains!\n4. **Zero silent hypotheses**, **post-outcome isolation**, and **decision-blindness** hold across all 8 cases.",
+     "meta": {}
+    }
+   ]
+  },
+  {
+   "id": "c_3796d8cd",
+   "runner": "shell",
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   },
+   "output": [
+    {
+     "mime": "text/plain",
+     "data": "=== Reuse of the 18 Universal Rules Across 8 Real Cases (6 Domains) ===\n  u_category_norm (2/8): [HappyDB-78836, Scruples-Sad7s15]\n  u_category_promotes (6/8): [HappyDB-75932, HappyDB-114065, HappyDB-110046, PFG-15830, HappyDB-78466, HappyDB-80675]\n  u_category_harms (2/8): [HappyDB-75932, HappyDB-78466]\n  u_property_cost (6/8): [HappyDB-78836, HappyDB-75932, HappyDB-114065, Scruples-Sad7s15, HappyDB-78466, HappyDB-80675]\n  u_norm_expects (2/8): [HappyDB-78836, Scruples-Sad7s15]\n  u_expectation_motivates (2/8): [HappyDB-78836, Scruples-Sad7s15]\n  u_goal_promotes (6/8): [HappyDB-75932, HappyDB-114065, HappyDB-110046, PFG-15830, HappyDB-78466, HappyDB-80675]\n  u_goal_harms (2/8): [HappyDB-75932, HappyDB-78466]\n  u_cost_deters (6/8): [HappyDB-78836, HappyDB-75932, HappyDB-114065, Scruples-Sad7s15, HappyDB-78466, HappyDB-80675]\n  u_unmet_prereq (1/8): [PFG-15830]\n  u_competing_forces (5/8): [HappyDB-78836, HappyDB-75932, PFG-15830, Scruples-Sad7s15, HappyDB-80675]\n  u_blocked_substitute (1/8): [HappyDB-110046]\n  u_connect_initial_plan (3/8): [HappyDB-78836, HappyDB-75932, Scruples-Sad7s15]\n  u_connect_substitute (1/8): [HappyDB-110046]\n  u_connect_action_precedence (3/8): [HappyDB-78836, HappyDB-75932, HappyDB-80675]\n  u_connect_avoid_precedence (2/8): [PFG-15830, Scruples-Sad7s15]\n  u_connect_reversal (1/8): [HappyDB-78836]\n  u_connect_outcome (4/8): [HappyDB-78836, HappyDB-75932, HappyDB-110046, HappyDB-80675]\n\nAll O(1) compression and cross-domain guarantees passed.\n",
+     "meta": {
+      "stream": "stdout"
+     }
+    }
+   ],
+   "input": [
+    {
+     "mime": "text/plain",
+     "data": "design/context-and-process/lean --book 1216-story-graph-cases DATA <<'LEAN'\n-- 1. Constant O(1) rule count + domain-free check\n#guard universalRules.length == 18\ndef domainWords : List String :=\n  [\"Easter\", \"Thanksgiving\", \"soda\", \"water\", \"charity\", \"party\",\n   \"commute\", \"video\", \"sick\", \"walk\", \"delivery\", \"no_regrets\"]\n#guard universalRules.all fun r =>\n  !domainWords.any fun w => (r.premises ++ r.conclusions).any fun a => a.pred == w || a.args.contains w\n\n-- 2. Formal invariants across all 8 cases\ndef beforeMat (g : Graph) : List Atom :=\n  ((materializedDots g).filter (\u00b7.phase == .before)).map (\u00b7.atom)\n\n#guard allCases.all fun c => (nodesByKind (deriveUniversal sharedWorldKB c.dots) .hypothesis).isEmpty\n#guard allCases.all fun c =>\n  beforeMat (deriveUniversal sharedWorldKB c.dots) ==\n  beforeMat (deriveUniversal sharedWorldKB (c.dots.filter (\u00b7.phase != .after)))\n#guard allCases.all fun c =>\n  beforeMat (deriveUniversal sharedWorldKB c.dots) ==\n  beforeMat (deriveUniversal sharedWorldKB (c.dots.filter (\u00b7.phase == .before)))\n#guard allCases.all fun c =>\n  (auditCoverage (deriveUniversal sharedWorldKB (c.dots ++ c.bridges)) c.targets).unconnected.isEmpty\n\n-- 3. Print reuse count for every universal rule across all 8 cases\n#eval IO.println \"=== Reuse of the 18 Universal Rules Across 8 Real Cases (6 Domains) ===\"\n#eval universalRules.forM fun r => do\n  let fired := allCases.filterMap fun (c : StoryCase) =>\n    if (deriveUniversal sharedWorldKB (c.dots ++ c.bridges)).steps.any (\u00b7.ruleId == r.id)\n    then some c.id else none\n  IO.println s!\"  {r.id} ({fired.length}/8): {fired}\"\n\n#eval IO.println \"\nAll O(1) compression and cross-domain guarantees passed.\"\nLEAN",
+     "meta": {}
+    }
+   ]
+  }
+ ]
+}

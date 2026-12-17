@@ -1,0 +1,524 @@
+{
+ "format": "ratchet-notebook/1",
+ "project": "decision-dsl",
+ "machine": "norman-msi49",
+ "dir_path": "",
+ "settings": {
+  "backend": "agy",
+  "mode": "ask",
+  "style": "learning",
+  "model": "",
+  "effort": "",
+  "dialog_tools": true,
+  "rlm": true,
+  "subagent_backend": "",
+  "subagent_model": ""
+ },
+ "title": "1216-tutorial-family-visit-codex",
+ "updated_at": "2026-12-17T00:39:34.014Z",
+ "cells": [
+  {
+   "id": "c_9960791e",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "# Tutorial · Applying the Latest DecisionDSL to the Family Visit Case\n\n**HappyDB 78836 · End-to-End Walkthrough (`DecisionPrinciples.V1` 1.7.0 + `LayeredContext`) · 16 December 2026**\n\nThis tutorial answers four practical questions on one concrete case:\n1. **How do you apply the latest version of DecisionDSL** to a real narrative decision?\n2. **What is the extracted data**, and what must stay out of it?\n3. **How do you apply rules from the library** to reach a traceable conclusion?\n4. **How do you compare conclusions and update either the extracted data or the rules** to get a genuinely better result?\n\n---\n\n### Problem statement · HappyDB 78836\n\n- **Source ID:** `78836` ([pages/problems.psv](pages/problems.psv), line 24; [case page](https://ratchet.reasonrig.com/projects/decision-dsl/p/case-78836.html))\n- **Decision question:** *Why drive six hours each way for Easter after deciding to stay away?*\n- **Situation (before choosing):** Visiting family for Easter meant driving six hours there and six hours back (12 hours / 720 minutes total). The length of the trip had led the writer to plan to stay away.\n- **Recorded decision (held aside until scoring):** They changed their mind, drove home, and spent Easter with their family. They did not say what changed their mind.\n- **Later outcome (audit only, never forward input):** They reported having no regrets.\n\n| Option Key | Action | Origin in this comparison |\n|---|---|---|\n| **A** | Drive home (6h each way = 720 min) | Observed in the account (the trip taken) |\n| **B** | Stay away (0 min travel) | Observed in the account (the writer's earlier plan) |\n| **C** | Join by video (0 min travel, remote) | Analyst-added rival (availability not reported) |"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_af59722f",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 1 · How the Latest DecisionDSL Works\n\nDecisionDSL separates **what was known before the choice** (pure data) from **reusable Lean 4 rules** (library logic), and keeps the **recorded choice** outside both until the forward forecast is frozen:\n\n~~~text\nSource account (HappyDB 78836)\n   │  [translate once — no motives, rankings, or answer]\n   ▼\nLayer 1 · ObservedContext   (entities, roles, claims with speaker/phase/basis, options with unknowns)\n   +\nLayer 2 · KnowledgeHierarchy (versioned defeasible priors: domainDefault < groupPrior < roleDomainPrior < personalHistory < observed)\n   │\n   ▼  Layer 3 · resolveProperty  (strict precedence lattice; equal-tier clashes → .conflict; modes: strict / withDomain / withGroup / withPriors)\nResolved facts + provenance tags\n   │\n   ▼  Layer 4 · evaluate  (Stage 1 Hard Screen → Stage 2 Symmetric ReasonRules → Stage 3 Explicit Priority Resolver)\nFrozen DecisionTrace  (surviving options, observed vs. prior votes, actorEdges vs. policyEdges)\n   │\n   ▼  Separate scoring step (Reconstruction.assess)\nFit vs. recorded choice (\"A\") + flipped-answer control (\"B\")\n~~~\n\nTwo complementary layers of the library are live in this checkout:\n- **Released v1.7.0 (`DecisionPrinciples.V1`)**: domain-specific modules such as `Interaction.compareOptions`, `Evidence`, `Motives`, `Gaps`, and `Reconstruction.assess`, run in batch by `pages/CaseTrace.lean`.\n- **Latest experimental architecture (`DecisionPrinciples.V1.LayeredContext`, built on `DecisionPrinciples.V1.Properties` and `DecisionPrinciples.V1`)**: separates raw `ObservedContext`, defeasible `KnowledgeHierarchy` priors, provenance-preserving resolution, and a shallow 3-stage process (`screen → evaluate → resolve`) with zero `drop` hacks and zero `unlessPresent` silence-as-evidence.\n\n### How to run this notebook\n\nChoose **Restart & Run All** in Ratchet, or run individual Shell cells top-to-bottom.\n- The first cell ensures `DecisionPrinciples.V1.LayeredContext` is built with Lake.\n- Lean cells use `design/context-and-process/lean --book 1216-tutorial-family-visit`. Named blocks (`LIB`, `CTX`, `POLICIES`, ...) export declarations above their first `#` command so later cells reuse them cleanly. `LEAN` marks a standalone experiment."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_a0d3e7da",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "cd lib/decision-principles && PATH=\"$HOME/.elan/bin:$PATH\" lake build DecisionPrinciples.V1.LayeredContext"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "Build completed successfully (65 jobs).\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_15b75755",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-tutorial-family-visit <<'LIB'\nimport DecisionPrinciples.V1.LayeredContext\n\nopen DecisionDSL DecisionDSL.Basic DecisionDSL.Interaction\nopen DecisionDSL.Properties DecisionDSL.LayeredContext\n\n-- Short display helper for inductive tag names (e.g. `.domainDefault` -> `\"domainDefault\"`)\ndef shortLabel {α} [Repr α] (x : α) : String :=\n  (reprStr x).splitOn \".\" |>.getLast!\n\n-- Verify the two main forward entry points never take a recorded answer\n#check (compareOptions (α := String))\n#check @DecisionDSL.LayeredContext.evaluate\nLIB"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "compareOptions : Interaction.Situation String → Interaction.Comparison String\nevaluate : Policy → KnowledgeHierarchy → ObservedContext → Except String DecisionTrace\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_08566cbc",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 2 · What Is the Extracted Data?\n\nIn DecisionDSL, an LLM (`decision-translate`) is used **only** when raw text has not yet been coded. When structured factors already exist, skip the model and inspect the frozen data directly.\n\n### 2A · Existing v1.7.0 Extracted Factors (`pages/case_runs.py 78836 --factors`)\n\nRun the project exporter below. Notice that **neither the story prose nor the recorded answer (`\"A\"`) appears in the output**."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_3cdfd77c",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "python3 pages/case_runs.py 78836 --factors | python3 -m json.tool"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "{\n    \"source\": \"78836\",\n    \"evidenceRef\": \"reconstruction-100/cases.psv#78836/source audit\",\n    \"cues\": [\n        \"socialOccasion\"\n    ],\n    \"stated\": [],\n    \"signal\": \"relationship\",\n    \"basis\": \"additional\",\n    \"signalRef\": \"motives-100/context.psv#78836/clue\",\n    \"pressureRef\": \"motives-100/context.psv#78836/competing consideration\",\n    \"options\": [\n        {\n            \"key\": \"A\",\n            \"routes\": [\n                \"contact\",\n                \"participate\"\n            ],\n            \"pressure\": false\n        },\n        {\n            \"key\": \"B\",\n            \"routes\": [\n                \"avoidEffort\"\n            ],\n            \"pressure\": true\n        },\n        {\n            \"key\": \"C\",\n            \"routes\": [\n                \"contact\",\n                \"participate\"\n            ],\n            \"pressure\": true\n        }\n    ],\n    \"interaction\": {\n        \"activity\": \"onSite\",\n        \"limitMinutes\": null,\n        \"limitKm\": null,\n        \"plans\": [\n            {\n                \"key\": \"A\",\n                \"channel\": \"inPerson\",\n                \"available\": true,\n                \"minutes\": 720,\n                \"effort\": null,\n                \"distanceKm\": null\n            },\n            {\n                \"key\": \"B\",\n                \"channel\": \"apart\",\n                \"available\": true,\n                \"minutes\": 0,\n                \"effort\": false,\n                \"distanceKm\": null\n            },\n            {\n                \"key\": \"C\",\n                \"channel\": \"liveRemote\",\n                \"available\": null,\n                \"minutes\": 0,\n                \"effort\": false,\n                \"distanceKm\": null\n            }\n        ]\n    }\n}\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_515c4ea7",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Auditing What Came from the Source vs. What Was Assumed\n\nBefore running any rules, separate **observed facts**, **analyst assumptions**, **unknowns**, and **post-cutoff outcomes**:\n\n| Field / Claim | Source status | Why this distinction matters |\n|---|---|---|\n| `Event.occasion = \"easter_family\"` | **Observed** (`earlier`) | Directly stated in HappyDB 78836 (`socialOccasion`, family Easter). |\n| `W.deterred_by_long_drive = true`, `A.travel_minutes = 720` | **Observed** (`earlier`) | Directly stated: six hours each way originally led the writer to plan to stay away. |\n| `A` (drive home), `B` (stay away) | **Observed** options | Both appear in the account; completing the trip supports `A` available, earlier plan supports `B` available. |\n| `C` (video call), `C.available = none` | **Assumed** rival + **unknown** | Added by the analyst to test contact vs. physical presence; availability was never reported. |\n| `activity = \"onSite\"` (in v1.7.0) | **Unstated assumption** | HappyDB 78836 names no specific activity requiring physical attendance. Keep this visible so we can remove and test it in Section 5! |\n| `B.contact = false` | **Modeling assumption** | Staying away does not strictly rule out a phone call; worth keeping visible as an editable assumption. |\n| `W.no_regrets = true` | **Later outcome** (`phase = .later`) | Happened *after* choosing. Must be excluded from forward reasoning. |\n\n### 2B · Encoding the Same Case in Layer 1 (`ObservedContext`)\n\nIn the latest `DecisionPrinciples.V1.LayeredContext`, every claim carries `(subject, prop, value, speaker, phase, basis, sourceRef)` and every option carries `basis` (`observed` vs. `assumed`), `flags`, and `measures`.\n\nNotice three upgrades over the flat v1.7.0 JSON:\n1. **Explicit cutoff (`phase`)**: `\"no_regrets\"` is preserved in `visitCtx.claims` with `phase := .later` for audit, and Lean's `activeClaims` automatically filters it out.\n2. **Explicit option origin (`basis`)**: `A` and `B` are `.observed`; `C` is `.assumed` with `available := none`.\n3. **Zero unstated activity baked into the base facts**: `joint_on_site` is left `none` (unknown) on `A` and `C`, and **no** inferred preference (`values_contact`, `values_in_person`) is smuggled into `ObservedContext`."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_a3454991",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-tutorial-family-visit LIB <<'CTX'\n-- Released v1.7.0 Interaction input (exact mechanical match to `pages/case_runs.py 78836 --factors`)\ndef visitV1 : Situation String := {\n  activity := some .onSite\n  limitMinutes := none\n  limitKm := none\n  plans := [\n    { key := \"A\", channel := some .inPerson,\n      available := some true, minutes := some 720,\n      effort := none, distanceKm := none },\n    { key := \"B\", channel := some .apart,\n      available := some true, minutes := some 0,\n      effort := some false, distanceKm := none },\n    { key := \"C\", channel := some .liveRemote,\n      available := none, minutes := some 0,\n      effort := some false, distanceKm := none }\n  ]\n}\n\n-- Latest Layer 1 ObservedContext (pure extracted data, answer-free, cutoff-tagged)\ndef visitCtx : ObservedContext := {\n  domain := \"FamilyVisit\"\n  entities := [\n    { id := \"W\", kind := \"Actor\", roles := [\"FamilyMember\"] },\n    { id := \"Event\", kind := \"Occasion\", roles := [\"FamilyHoliday\"] }\n  ]\n  claims := [\n    { subject := \"Event\", prop := \"occasion\", value := .s \"easter_family\",\n      speaker := .actor, phase := .earlier, basis := .observed,\n      sourceRef := \"happydb#78836/situation\" },\n    { subject := \"W\", prop := \"deterred_by_long_drive\", value := .b true,\n      speaker := .actor, phase := .earlier, basis := .observed,\n      sourceRef := \"happydb#78836/initial_plan\" },\n    -- Stored for audit only; phase := .later guarantees zero effect on forward evaluation\n    { subject := \"W\", prop := \"no_regrets\", value := .b true,\n      speaker := .actor, phase := .later, basis := .observed,\n      sourceRef := \"happydb#78836/outcome\" }\n  ]\n  options := [\n    { key := \"A\", basis := .observed,\n      flags := [(\"available\", some true), (\"contact\", some true),\n                (\"in_person\", some true), (\"joint_on_site\", none)],\n      measures := [(\"travel_minutes\", some 720)] },\n    { key := \"B\", basis := .observed,\n      flags := [(\"available\", some true), (\"contact\", some false),\n                (\"in_person\", some false), (\"joint_on_site\", some false)],\n      measures := [(\"travel_minutes\", some 0)] },\n    { key := \"C\", basis := .assumed,\n      flags := [(\"available\", none), (\"contact\", some true),\n                (\"in_person\", some false), (\"joint_on_site\", none)],\n      measures := [(\"travel_minutes\", some 0)] }\n  ]\n  priorityClaims := []\n}\n\n-- Observed-only 2-option slice (A and B, directly from HappyDB 78836)\ndef visitCtxAB : ObservedContext :=\n  { visitCtx with options := visitCtx.options.filter (·.key != \"C\") }\n\n-- Counterfactual 3-option slice where video availability is confirmed (C.available = true)\ndef visitCtxWithVideo : ObservedContext :=\n  { visitCtx with\n    options := visitCtx.options.map fun o =>\n      if o.key == \"C\" then\n        { o with flags := o.flags.map fun (k, v) =>\n            if k == \"available\" then (k, some true) else (k, v) }\n      else o }\n\n-- Inspect active (pre-cutoff) claims and option origins\n#eval IO.println \"Active claims (only phase = .earlier):\"\n#eval (activeClaims visitCtx).forM fun c =>\n  IO.println s!\"  {c.subject}.{c.prop} = {reprStr c.value}  [{shortLabel c.phase}, {shortLabel c.speaker}, {c.sourceRef}]\"\n#eval IO.println \"Options (key, basis, available, travel_minutes):\"\n#eval visitCtx.options.forM fun o =>\n  IO.println s!\"  {o.key}  basis={shortLabel o.basis}  available={reprStr (o.flags.lookup \"available\" |>.join)}  travel={reprStr (o.measures.lookup \"travel_minutes\" |>.join)}\"\nCTX"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "Active claims (only phase = .earlier):\n  Event.occasion = DecisionDSL.LayeredContext.Val.s \"easter_family\"  [earlier, actor, happydb#78836/situation]\n  W.deterred_by_long_drive = DecisionDSL.LayeredContext.Val.b true  [earlier, actor, happydb#78836/initial_plan]\nOptions (key, basis, available, travel_minutes):\n  A  basis=observed  available=some true  travel=some 720\n  B  basis=observed  available=some true  travel=some 0\n  C  basis=assumed  available=none  travel=some 0\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_e0f55259",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 3 · How to Apply Rules from the Library to Reach a Conclusion\n\nNotice what just happened in Layer 1: `W.no_regrets` disappeared from `activeClaims` automatically because `phase = .later`. Only the two pre-cutoff observations remain.\n\nNow we apply **reusable library rules** in two ways and see what each produces:\n- **3A · Released v1.7.0 (`DecisionPrinciples.V1.Interaction.compareOptions`)**: enumerates all consistent completions of unknowns (`[A, B]` without video, `[A, B, C]` with video), derives features via `offers`, and runs all 7 built-in interaction priorities via `prioritizeAspects` / `eliminateByAspect`.\n- **3B · Latest `DecisionPrinciples.V1.LayeredContext.evaluate`**: separates Layer 2 defeasible priors (`KnowledgeHierarchy`) from Layer 4 shallow 3-stage policies (`ScreenRule` → `ReasonRule` → explicit priority resolution) and climbs an **Ablation Ladder** (`strict` → `withDomain` → `withPriors` → `withPriors + policyPriorities`).\n\n### 3A · Running the Released v1.7.0 `Interaction` Rules"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_143b8d0f",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-tutorial-family-visit CTX <<'VONE'\ndef forecastV1 := compareOptions visitV1\n\n#eval IO.println s!\"Feasible in some completion: {forecastV1.feasible}\"\n#eval IO.println s!\"Always available:            {forecastV1.alwaysAvailable}\"\n#eval IO.println \"All 7 library priorities (possible / guaranteed):\"\n#eval forecastV1.results.forM fun r =>\n  IO.println s!\"  {shortLabel r.priority}  possible={r.possible}  guaranteed={r.guaranteed}\"\nVONE"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "Feasible in some completion: [A, B, C]\nAlways available:            [A, B]\nAll 7 library priorities (possible / guaranteed):\n  contact  possible=[A, C]  guaranteed=[A]\n  presence  possible=[A]  guaranteed=[A]\n  sharedActivity  possible=[A]  guaranteed=[A]\n  distance  possible=[A, C]  guaranteed=[]\n  ease  possible=[A, C]  guaranteed=[]\n  presenceFirst  possible=[A]  guaranteed=[A]\n  effortFirst  possible=[B, C]  guaranteed=[]\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_55bc598c",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### 3B · Running the Latest `LayeredContext` 3-Stage Process (Ablation Ladder)\n\nIn `LayeredContext`, we do **not** hardcode unstated preferences into the case data. Instead:\n- **Layer 2 (`familyHierarchy`)** holds versioned defeasible priors strictly below `.observed`:\n  1. `Domain(FamilyVisit).holiday_in_person` (`tier = .domainDefault`): an Easter family holiday defaults to `W.values_in_person = true`.\n  2. `Interaction(FamilyMember×FamilyVisit).values_contact` (`tier = .roleDomainPrior`): a `FamilyMember` on a `FamilyVisit` defaults to `W.values_contact = true`.\n- **Layer 4 (`Policy`)** composes three shallow stages with zero `drop` screens and zero `unlessPresent` negations:\n  1. **Stage 1 (`ScreenRule`)**: `must_be_available` checks `flagTrue \"available\"`. If any surviving option is unknown (`none`), Stage 1 **suspends** with `state = \"incomplete\"`.\n  2. **Stage 2 (`ReasonRule`)**: three symmetric rules evaluated across every eligible option:\n     - `avoid_long_travel` (triggered by observed `deterred_by_long_drive` → `.measureLowest \"travel_minutes\"`)\n     - `seek_family_contact` (triggered by `values_contact` → `.flagTrue \"contact\"`)\n     - `prefer_in_person` (triggered by `values_in_person` → `.flagTrue \"in_person\"`)\n  3. **Stage 3 (`Policy`)**: resolves Stage 2 votes using `Properties.resolve`, recording `actorEdges` and `policyEdges` separately.\n\nWatch what happens across **five policies** on the exact same `ObservedContext`!"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_dfabb6ff",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-tutorial-family-visit CTX <<'POLICIES'\n-- Layer 2: Versioned Knowledge Hierarchy (positive-premise-only, strictly below .observed)\ndef familyHierarchy : KnowledgeHierarchy := {\n  version := \"family-visit-v1.0\"\n  rules := [\n    { id := \"Domain(FamilyVisit).holiday_in_person\"\n      tier := .domainDefault\n      requiredDomain := some \"FamilyVisit\"\n      whenClaims := [{ subject := \"Event\", prop := \"occasion\", value := .s \"easter_family\" }]\n      subject := \"W\", prop := \"values_in_person\", value := .b true },\n    { id := \"Interaction(FamilyMember×FamilyVisit).values_contact\"\n      tier := .roleDomainPrior\n      requiredDomain := some \"FamilyVisit\"\n      requiredRoles := [(\"W\", \"FamilyMember\")]\n      whenClaims := [{ subject := \"Event\", prop := \"occasion\", value := .s \"easter_family\" }]\n      subject := \"W\", prop := \"values_contact\", value := .b true }\n  ]\n}\n\n-- Layer 4 Stage 1: Hard Feasibility Screens\ndef screenAvailable : ScreenRule := {\n  name := \"must_be_available\"\n  premises := []\n  tests := [.flagTrue \"available\"]\n}\n\ndef screenMaxDrive (limit : Nat) : ScreenRule := {\n  name := s!\"travel_cap_{limit}m\"\n  premises := [{ subject := \"W\", prop := \"deterred_by_long_drive\", expected := .b true }]\n  tests := [.measureAtMost \"travel_minutes\" limit]\n}\n\n-- Layer 4 Stage 2: Symmetric Reason Evaluators\ndef reasonAvoidTravel : ReasonRule := {\n  name := \"avoid_long_travel\"\n  premises := [{ subject := \"W\", prop := \"deterred_by_long_drive\", expected := .b true }]\n  tests := [.measureLowest \"travel_minutes\"]\n}\n\ndef reasonContact : ReasonRule := {\n  name := \"seek_family_contact\"\n  premises := [{ subject := \"W\", prop := \"values_contact\", expected := .b true }]\n  tests := [.flagTrue \"contact\"]\n}\n\ndef reasonInPerson : ReasonRule := {\n  name := \"prefer_in_person\"\n  premises := [{ subject := \"W\", prop := \"values_in_person\", expected := .b true }]\n  tests := [.flagTrue \"in_person\"]\n}\n\ndef baseReasons : List ReasonRule := [reasonAvoidTravel, reasonContact, reasonInPerson]\n\n-- Layer 4 Stage 3: Ablation Ladder Policies\ndef polStrict : Policy := {\n  name := \"1_strict_observed\"\n  mode := .strict\n  screens := [screenAvailable]\n  reasons := baseReasons\n}\n\ndef polDomain : Policy := {\n  name := \"2_with_domain\"\n  mode := .withDomain\n  screens := [screenAvailable]\n  reasons := baseReasons\n}\n\ndef polPriorsEqual : Policy := {\n  name := \"3_with_priors_equal\"\n  mode := .withPriors\n  screens := [screenAvailable]\n  reasons := baseReasons\n}\n\ndef polPriorsContactFirst : Policy := {\n  name := \"4_priors_contact_first\"\n  mode := .withPriors\n  screens := [screenAvailable]\n  reasons := baseReasons\n  policyPriorities := [\n    (\"seek_family_contact\", \"avoid_long_travel\"),\n    (\"seek_family_contact\", \"prefer_in_person\")\n  ]\n}\n\ndef polPriorsInPersonFirst : Policy := {\n  name := \"5_priors_in_person_first\"\n  mode := .withPriors\n  screens := [screenAvailable]\n  reasons := baseReasons\n  policyPriorities := [\n    (\"prefer_in_person\", \"avoid_long_travel\"),\n    (\"prefer_in_person\", \"seek_family_contact\")\n  ]\n}\n\ndef ladder : List Policy :=\n  [polStrict, polDomain, polPriorsEqual, polPriorsContactFirst, polPriorsInPersonFirst]\n\ndef showTrace (label : String) (pol : Policy) (kh : KnowledgeHierarchy)\n    (ctx : ObservedContext) : IO Unit := do\n  match evaluate pol kh ctx with\n  | .error msg => IO.println s!\"  {label} | ERROR: {msg}\"\n  | .ok tr =>\n    let votes := tr.taggedVotes.map fun v =>\n      s!\"{v.name}->{v.supports} ({shortLabel v.tier})\"\n    let edges := (tr.actorEdges.map fun e => s!\"actor:{e.1}>{e.2}\") ++\n                 (tr.policyEdges.map fun e => s!\"policy:{e.1}>{e.2}\")\n    IO.println s!\"  {label}\"\n    IO.println s!\"    state={tr.result.state}  kept={tr.result.kept}  leaders={tr.result.first}\"\n    if !tr.screen.pending.isEmpty then\n      IO.println s!\"    pending(unknown screen)={tr.screen.pending}\"\n    IO.println s!\"    votes={votes}\"\n    if !edges.isEmpty then\n      IO.println s!\"    edges={edges}\"\n\n#eval IO.println \"=== (i) 3-option menu with unknown C availability (visitCtx) ===\"\n#eval showTrace \"visitCtx (C.available=none)\" polPriorsEqual familyHierarchy visitCtx\n\n#eval IO.println \"=== (ii) Observed 2-option menu from narrative (visitCtxAB: A, B) ===\"\n#eval ladder.forM fun p => showTrace p.name p familyHierarchy visitCtxAB\n\n#eval IO.println \"=== (iii) 3-option counterfactual menu with confirmed video (visitCtxWithVideo: A, B, C) ===\"\n#eval ladder.forM fun p => showTrace p.name p familyHierarchy visitCtxWithVideo\nPOLICIES"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "=== (i) 3-option menu with unknown C availability (visitCtx) ===\n  visitCtx (C.available=none)\n    state=incomplete  kept=[A, B, C]  leaders=[]\n    pending(unknown screen)=[C]\n    votes=[]\n=== (ii) Observed 2-option menu from narrative (visitCtxAB: A, B) ===\n  1_strict_observed\n    state=single  kept=[B]  leaders=[avoid_long_travel]\n    votes=[avoid_long_travel->B (observed)]\n  2_with_domain\n    state=conflict  kept=[A, B]  leaders=[avoid_long_travel, prefer_in_person]\n    votes=[avoid_long_travel->B (observed), prefer_in_person->A (domainDefault)]\n  3_with_priors_equal\n    state=conflict  kept=[A, B]  leaders=[avoid_long_travel, seek_family_contact, prefer_in_person]\n    votes=[avoid_long_travel->B (observed), seek_family_contact->A (roleDomainPrior), prefer_in_person->A (domainDefault)]\n  4_priors_contact_first\n    state=single  kept=[A]  leaders=[seek_family_contact]\n    votes=[avoid_long_travel->B (observed), seek_family_contact->A (roleDomainPrior), prefer_in_person->A (domainDefault)]\n    edges=[policy:seek_family_contact>avoid_long_travel, policy:seek_family_contact>prefer_in_person]\n  5_priors_in_person_first\n    state=single  kept=[A]  leaders=[prefer_in_person]\n    votes=[avoid_long_travel->B (observed), seek_family_contact->A (roleDomainPrior), prefer_in_person->A (domainDefault)]\n    edges=[policy:prefer_in_person>avoid_long_travel, policy:prefer_in_person>seek_family_contact]\n=== (iii) 3-option counterfactual menu with confirmed video (visitCtxWithVideo: A, B, C) ===\n  1_strict_observed\n    state=tie  kept=[B, C]  leaders=[avoid_long_travel]\n    votes=[avoid_long_travel->B (observed), avoid_long_travel->C (observed)]\n  2_with_domain\n    state=conflict  kept=[A, B, C]  leaders=[avoid_long_travel, prefer_in_person]\n    votes=[avoid_long_travel->B (observed), avoid_long_travel->C (observed), prefer_in_person->A (domainDefault)]\n  3_with_priors_equal\n    state=conflict  kept=[A, B, C]  leaders=[avoid_long_travel, seek_family_contact, prefer_in_person]\n    votes=[avoid_long_travel->B (observed), avoid_long_travel->C (observed), seek_family_contact->A (roleDomainPrior), seek_family_contact->C (roleDomainPrior), prefer_in_person->A (domainDefault)]\n  4_priors_contact_first\n    state=tie  kept=[A, C]  leaders=[seek_family_contact]\n    votes=[avoid_long_travel->B (observed), avoid_long_travel->C (observed), seek_family_contact->A (roleDomainPrior), seek_family_contact->C (roleDomainPrior), prefer_in_person->A (domainDefault)]\n    edges=[policy:seek_family_contact>avoid_long_travel, policy:seek_family_contact>prefer_in_person]\n  5_priors_in_person_first\n    state=single  kept=[A]  leaders=[prefer_in_person]\n    votes=[avoid_long_travel->B (observed), avoid_long_travel->C (observed), seek_family_contact->A (roleDomainPrior), seek_family_contact->C (roleDomainPrior), prefer_in_person->A (domainDefault)]\n    edges=[policy:prefer_in_person>avoid_long_travel, policy:prefer_in_person>seek_family_contact]\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_2421c2cb",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Reading the Three Traces\n\nLook at how informative the `LayeredContext` output is compared to a bare prediction:\n1. **Unknown availability suspends honestly (`visitCtx`):** When `C.available = none`, `must_be_available` returns `state = incomplete`, `pending = [C]`. DecisionDSL refuses to pretend video was available or unavailable.\n2. **Strict observed mode reproduces the writer's initial plan (`1_strict_observed`):** The *only* pre-cutoff reason explicitly reported in HappyDB 78836 is `deterred_by_long_drive` (`avoid_long_travel`, tagged `observed`). So strict mode keeps `[B]` on the 2-option menu and ties `[B, C]` when video is confirmed! That is **not a bug** — it accurately reflects what the text actually states before the unexplained change of mind.\n3. **Priors surface the hidden conflict (`2_with_domain` & `3_with_priors_equal`):** Allowing `domainDefault` (`prefer_in_person -> A`) and `roleDomainPrior` (`seek_family_contact -> A, C`) creates an explicit `conflict`, with every vote tagged by its epistemic tier (`observed` vs. `domainDefault` vs. `roleDomainPrior`).\n4. **Policies make priority hypotheses explicit (`4_priors_contact_first` vs. `5_priors_in_person_first`):**\n   - Putting `seek_family_contact` first yields `state = tie, kept = [A, C]` — showing that **contact alone cannot tell driving (`A`) apart from video (`C`)**.\n   - Putting `prefer_in_person` first yields `state = single, kept = [A]`, and logs `edges = [policy:prefer_in_person>avoid_long_travel, policy:prefer_in_person>seek_family_contact]` (`actorEdges = []`), making clear that the priority is a **policy hypothesis**, not an actor quote."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_44cf5822",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 4 · How to Compare Conclusions Against the Record (Without Leakage)\n\nOnly **after** freezing the forward forecasts do we supply `recorded := \"A\"` to `Reconstruction.assess`. We always score the **very same frozen forecast** against a flipped control (`\"B\"`) to verify that changing the observed answer changes only the score, never the forward trace.\n\nLet's score both the v1.7.0 `Interaction` forecast and the `LayeredContext` Ablation Ladder side by side."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_e5e83efb",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-tutorial-family-visit VONE POLICIES <<'SCORE'\n-- Held-out record enters ONLY here\ndef recorded      := \"A\"\ndef flippedAnswer := \"B\"\n\ndef scoreMenu (menu : List String) (answer : String) (kept : List String) : String :=\n  shortLabel (Reconstruction.assess menu answer kept)\n\n#eval IO.println \"=== A · v1.7.0 Interaction scores (recorded A vs control B) ===\"\n#eval forecastV1.results.forM fun r => do\n  let menu := visitV1.plans.map Plan.key\n  IO.println s!\"  {shortLabel r.priority}  kept={r.possible}  | vs A={scoreMenu menu recorded r.possible}  | vs B={scoreMenu menu flippedAnswer r.possible}\"\n\n#eval IO.println \"=== B · LayeredContext scores on visitCtxAB (A, B) ===\"\n#eval ladder.forM fun p => do\n  match evaluate p familyHierarchy visitCtxAB with\n  | .error e => IO.println s!\"  {p.name}: ERROR {e}\"\n  | .ok tr =>\n    let menu := visitCtxAB.options.map OptionItem.key\n    IO.println s!\"  {p.name}  kept={tr.result.kept} ({tr.result.state})  | vs A={scoreMenu menu recorded tr.result.kept}  | vs B={scoreMenu menu flippedAnswer tr.result.kept}\"\n\n#eval IO.println \"=== C · LayeredContext scores on visitCtxWithVideo (A, B, C) ===\"\n#eval ladder.forM fun p => do\n  match evaluate p familyHierarchy visitCtxWithVideo with\n  | .error e => IO.println s!\"  {p.name}: ERROR {e}\"\n  | .ok tr =>\n    let menu := visitCtxWithVideo.options.map OptionItem.key\n    IO.println s!\"  {p.name}  kept={tr.result.kept} ({tr.result.state})  | vs A={scoreMenu menu recorded tr.result.kept}  | vs B={scoreMenu menu flippedAnswer tr.result.kept}\"\nSCORE"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "=== A · v1.7.0 Interaction scores (recorded A vs control B) ===\n  contact  kept=[A, C]  | vs A=narrows  | vs B=conflicts\n  presence  kept=[A]  | vs A=singlesOut  | vs B=conflicts\n  sharedActivity  kept=[A]  | vs A=singlesOut  | vs B=conflicts\n  distance  kept=[A, C]  | vs A=narrows  | vs B=conflicts\n  ease  kept=[A, C]  | vs A=narrows  | vs B=conflicts\n  presenceFirst  kept=[A]  | vs A=singlesOut  | vs B=conflicts\n  effortFirst  kept=[B, C]  | vs A=conflicts  | vs B=narrows\n=== B · LayeredContext scores on visitCtxAB (A, B) ===\n  1_strict_observed  kept=[B] (single)  | vs A=conflicts  | vs B=singlesOut\n  2_with_domain  kept=[A, B] (conflict)  | vs A=leavesOpen  | vs B=leavesOpen\n  3_with_priors_equal  kept=[A, B] (conflict)  | vs A=leavesOpen  | vs B=leavesOpen\n  4_priors_contact_first  kept=[A] (single)  | vs A=singlesOut  | vs B=conflicts\n  5_priors_in_person_first  kept=[A] (single)  | vs A=singlesOut  | vs B=conflicts\n=== C · LayeredContext scores on visitCtxWithVideo (A, B, C) ===\n  1_strict_observed  kept=[B, C] (tie)  | vs A=conflicts  | vs B=narrows\n  2_with_domain  kept=[A, B, C] (conflict)  | vs A=leavesOpen  | vs B=leavesOpen\n  3_with_priors_equal  kept=[A, B, C] (conflict)  | vs A=leavesOpen  | vs B=leavesOpen\n  4_priors_contact_first  kept=[A, C] (tie)  | vs A=narrows  | vs B=conflicts\n  5_priors_in_person_first  kept=[A] (single)  | vs A=singlesOut  | vs B=conflicts\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_10218d70",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Why \"Matching `A`\" Is Not Automatically a Better Result\n\nComparing the three tables exposes **three diagnostic traps** that DecisionDSL is designed to catch:\n\n| Apparent result | What looks tempting | What the audit actually reveals |\n|---|---|---|\n| `v1.7.0`: both `presence` and `sharedActivity` give `singlesOut A` | \"Two independent rules both matched `A`!\" | **False independence.** The library theorem `onSiteRequiresPresence` proves that under `activity := some .onSite`, `joint` and `presence` are mathematically identical. Because `.onSite` was an unstated analyst assumption, those two matches are one assumption counted twice. |\n| `LayeredContext`: `1_strict_observed` gives `conflicts` against `A` (`kept = [B]`) | \"Strict mode failed — let's hack the data so it picks `A`!\" | **Honest diagnosis, not a bug.** The source explicitly reports the 12-hour deterrent (`B`) and explicitly *omits* what changed the writer's mind. A mismatch in `strict` mode tells you the exact explanatory gap. |\n| `LayeredContext`: `5_priors_in_person_first` gives `singlesOut A` | \"We recovered `A`!\" | **Conditional hypothesis only.** Every `A`-favoring vote came from `domainDefault`/`roleDomainPrior`, and the tie-breaking edge came from `policyEdges`, with `actorEdges = []`. That is a clean *conditional explanation*, never proof of the writer's actual motive. |\n\n**Key rule for improving results:** Follow the verification order from `studies/verification-v1` and `design/context-and-process/decision-quality.md`:\n1. **Check the extracted data first** (target, cutoff, unstated assumptions, unknowns, speaker attribution).\n2. **Test one context update at a time** while holding the library rules fixed.\n3. **Test one rule/policy update at a time** while holding the extracted data fixed.\n4. **Never invent an unobserved personal preference just to turn a `conflict` or `conflicts` into `singlesOut`.**"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_bb947154",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 5 · Updating Extracted Data vs. Updating Rules to Get a Better Result\n\n### 5A · Updating the Extracted Data (Holding Library Rules Fixed)\n\nHere are **three concrete data updates**, each changing one thing while holding the rules completely fixed:\n\n1. **Fix an over-coded assumption (`Interaction`):** Remove `activity := some .onSite` → `activity := none`, and probe `some .live` with `assumeAccess`. Now `presence` and `sharedActivity` **separate**: `presence` keeps `[A]`, while `sharedActivity` keeps `[A, C]` under `.live`. That tells us what single factual question about the family's Easter plan would distinguish the two explanations!\n2. **Add genuine pre-cutoff actor priority evidence (`LayeredContext`):** Suppose a follow-up interview revealed the writer had said beforehand *\"being together in person mattered more to me than avoiding the drive\"* (`Priority.Claim` with `kind := .actorComparison`). Hold the **equal-priority** policy `3_with_priors_equal` fixed (zero `policyPriorities`): it now resolves to `single [A]`, logged transparently under **`actorEdges`** instead of `policyEdges`!\n3. **Override a prior with a direct actor observation (`LayeredContext`):** Suppose instead the writer said beforehand *\"I don't care about being there in person\"* (`values_in_person = false`, `tier = .observed`). Even under `5_priors_in_person_first`, Lean's `observed_dominates_priors` theorem ensures the direct observation overrides `Domain(FamilyVisit).holiday_in_person`, knocking out `prefer_in_person`!"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_6b7d7680",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-tutorial-family-visit VONE POLICIES <<'DATAUPDATE'\n-- Data Update 1 (v1.7.0 Interaction): remove the unstated `.onSite` assumption\ndef showTwo (tag : String) (s : Situation String) : IO Unit := do\n  IO.println s!\"  {tag}\"\n  for r in (compareOptions s).results do\n    if r.priority == .presence || r.priority == .sharedActivity then\n      IO.println s!\"    {shortLabel r.priority}  possible={r.possible}  guaranteed={r.guaranteed}\"\n\n-- Data Update 2 (LayeredContext): add an explicit pre-cutoff actor priority claim\ndef visitCtxActorPriority : ObservedContext :=\n  { visitCtxWithVideo with\n    priorityClaims := [\n      { kind := .actorComparison, first := \"prefer_in_person\", second := \"avoid_long_travel\" },\n      { kind := .actorComparison, first := \"prefer_in_person\", second := \"seek_family_contact\" }\n    ] }\n\n-- Data Update 3 (LayeredContext): direct actor observation overrides domainDefault\ndef visitCtxActorRejectsInPerson : ObservedContext :=\n  { visitCtxWithVideo with\n    claims := { subject := \"W\", prop := \"values_in_person\", value := .b false,\n                speaker := .actor, phase := .earlier, basis := .observed,\n                sourceRef := \"counterfactual/actor_says_video_is_fine\" } :: visitCtxWithVideo.claims }\n\n#eval IO.println \"=== Data Update 1 · Remove unstated `.onSite` assumption (rules fixed) ===\"\n#eval showTwo \"original (activity = onSite, C.available = none)\" visitV1\n#eval showTwo \"repaired (activity = none,   C.available = none)\" { visitV1 with activity := none }\n#eval showTwo \"probe    (activity = live,   C.available = true)\" { assumeAccess visitV1 with activity := some .live }\n\n#eval IO.println \"=== Data Update 2 · Actor priority claim resolves equal policy via actorEdges ===\"\n#eval showTrace \"3_with_priors_equal + actorComparison\" polPriorsEqual familyHierarchy visitCtxActorPriority\n\n#eval IO.println \"=== Data Update 3 · Direct observation overrides Domain default ===\"\n#eval showTrace \"5_priors_in_person_first + observed values_in_person=false\" polPriorsInPersonFirst familyHierarchy visitCtxActorRejectsInPerson\nDATAUPDATE"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "=== Data Update 1 · Remove unstated `.onSite` assumption (rules fixed) ===\n  original (activity = onSite, C.available = none)\n    presence  possible=[A]  guaranteed=[A]\n    sharedActivity  possible=[A]  guaranteed=[A]\n  repaired (activity = none,   C.available = none)\n    presence  possible=[A]  guaranteed=[A]\n    sharedActivity  possible=[A, C]  guaranteed=[A]\n  probe    (activity = live,   C.available = true)\n    presence  possible=[A]  guaranteed=[A]\n    sharedActivity  possible=[A, C]  guaranteed=[A, C]\n=== Data Update 2 · Actor priority claim resolves equal policy via actorEdges ===\n  3_with_priors_equal + actorComparison\n    state=single  kept=[A]  leaders=[prefer_in_person]\n    votes=[avoid_long_travel->B (observed), avoid_long_travel->C (observed), seek_family_contact->A (roleDomainPrior), seek_family_contact->C (roleDomainPrior), prefer_in_person->A (domainDefault)]\n    edges=[actor:prefer_in_person>avoid_long_travel, actor:prefer_in_person>seek_family_contact]\n=== Data Update 3 · Direct observation overrides Domain default ===\n  5_priors_in_person_first + observed values_in_person=false\n    state=conflict  kept=[A, B, C]  leaders=[avoid_long_travel, seek_family_contact]\n    votes=[avoid_long_travel->B (observed), avoid_long_travel->C (observed), seek_family_contact->A (roleDomainPrior), seek_family_contact->C (roleDomainPrior)]\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_5b1e7cb3",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### 5B · Updating the Rules / Policy Applied (Holding Extracted Data Fixed)\n\nNow hold `visitCtxWithVideo` completely **fixed** and change only the rules in `Policy` or `KnowledgeHierarchy`:\n\n1. **Rule strength test — Soft reason vs. Hard feasibility screen:** What if we treat `\"deterred_by_long_drive\"` not as a soft `ReasonRule`, but as a **hard Stage 1 `ScreenRule`** capping travel at 360 minutes (6 hours total)?\n   - Stage 1 eliminates `A` (720 min > 360 min) *before any preference runs*.\n   - On `visitCtxAB`, Stage 1 stops immediately with `required [B]`.\n   - On `visitCtxWithVideo`, Stage 1 leaves `[B, C]` and `seek_family_contact` selects `single [C]`.\n   - Both **conflict** with the recorded choice `A` (`conflicts`) — cleanly falsifying the hard-cap rule!\n2. **Hierarchy test — Adding a competing equal-tier prior (no silent MRO):** Suppose we add a second `domainDefault` rule saying holiday travelers default to `values_in_person = false` (e.g., remote-friendly family norm). Instead of silently picking whichever rule was listed first, `resolveProperty` returns **`.conflict`** at `.domainDefault` tier, blocking `prefer_in_person` safely!"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_e76704e6",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-tutorial-family-visit POLICIES <<'RULEUPDATE'\n-- Rule Update 1: Escalate travel deterrence into a hard Stage 1 screen (360-minute cap)\ndef polHardCap360 : Policy := {\n  name := \"hard_cap_360m\"\n  mode := .withPriors\n  screens := [screenAvailable, screenMaxDrive 360]\n  reasons := baseReasons\n  policyPriorities := [\n    (\"prefer_in_person\", \"avoid_long_travel\"),\n    (\"prefer_in_person\", \"seek_family_contact\")\n  ]\n}\n\n-- Rule Update 2: Add a competing equal-tier domainDefault rule (tests no-silent-MRO conflict preservation)\ndef competingHierarchy : KnowledgeHierarchy := {\n  version := \"family-visit-v1.1-conflict-test\"\n  rules := familyHierarchy.rules ++ [\n    { id := \"Domain(FamilyVisit).remote_holiday_norm\"\n      tier := .domainDefault\n      requiredDomain := some \"FamilyVisit\"\n      whenClaims := [{ subject := \"Event\", prop := \"occasion\", value := .s \"easter_family\" }]\n      subject := \"W\", prop := \"values_in_person\", value := .b false }\n  ]\n}\n\n#eval IO.println \"=== Rule Update 1 · Hard travel screen (360m) vs Soft reason (data fixed) ===\"\n#eval showTrace \"hard_cap_360m on visitCtxAB (A, B)\" polHardCap360 familyHierarchy visitCtxAB\n#eval showTrace \"hard_cap_360m on visitCtxWithVideo (A, B, C)\" polHardCap360 familyHierarchy visitCtxWithVideo\n\n#eval IO.println \"=== Rule Update 2 · Equal-tier competing defaults produce explicit .conflict ===\"\n#eval IO.println s!\"  resolveProperty W.values_in_person = {reprStr (resolveProperty .withDomain visitCtxWithVideo competingHierarchy \"W\" \"values_in_person\")}\"\n#eval showTrace \"5_priors_in_person_first under competingHierarchy\" polPriorsInPersonFirst competingHierarchy visitCtxWithVideo\nRULEUPDATE"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "=== Rule Update 1 · Hard travel screen (360m) vs Soft reason (data fixed) ===\n  hard_cap_360m on visitCtxAB (A, B)\n    state=required  kept=[B]  leaders=[]\n    votes=[]\n  hard_cap_360m on visitCtxWithVideo (A, B, C)\n    state=single  kept=[C]  leaders=[seek_family_contact]\n    votes=[seek_family_contact->C (roleDomainPrior)]\n=== Rule Update 2 · Equal-tier competing defaults produce explicit .conflict ===\n  resolveProperty W.values_in_person = DecisionDSL.LayeredContext.ResolvedValue.conflict\n  [{ value := DecisionDSL.LayeredContext.Val.b true,\n     sources := [{ tier := DecisionDSL.LayeredContext.Tier.domainDefault,\n                   source := \"Domain(FamilyVisit).holiday_in_person\",\n                   speaker := DecisionDSL.LayeredContext.SpeakerRole.analyst,\n                   basis := DecisionDSL.LayeredContext.Basis.assumed }] },\n   { value := DecisionDSL.LayeredContext.Val.b false,\n     sources := [{ tier := DecisionDSL.LayeredContext.Tier.domainDefault,\n                   source := \"Domain(FamilyVisit).remote_holiday_norm\",\n                   speaker := DecisionDSL.LayeredContext.SpeakerRole.analyst,\n                   basis := DecisionDSL.LayeredContext.Basis.assumed }] }]\n  (DecisionDSL.LayeredContext.Tier.domainDefault)\n  5_priors_in_person_first under competingHierarchy\n    state=conflict  kept=[A, B, C]  leaders=[avoid_long_travel, seek_family_contact]\n    votes=[avoid_long_travel->B (observed), avoid_long_travel->C (observed), seek_family_contact->A (roleDomainPrior), seek_family_contact->C (roleDomainPrior)]\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_5c7f245e",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### 5C · Machine-Checked Verification Controls & Axiom Audit\n\nBefore accepting *any* update to extracted data or library rules, run the standard DecisionDSL controls. Every `#guard` below must pass in Lean 4, and `#print axioms` confirms the library theorems depend on zero `sorry` and zero custom axioms:\n1. **Post-cutoff invariance:** Removing `\"no_regrets\"` (`phase = .later`) leaves `evaluate` identical.\n2. **Strict-mode purity:** Replacing `familyHierarchy` with an empty hierarchy leaves `.strict` mode identical.\n3. **Option-order invariance:** Reversing `[A, B]` to `[B, A]` preserves the exact surviving option set.\n4. **Speaker boundary:** Adding a `.thirdParty` claim (`\"relative thinks W values in-person\"`) cannot trigger an `.actor`-filtered premise.\n5. **Answer-blindness:** Changing the recorded key `\"A\"` → `\"B\"` flips only `Reconstruction.assess` (`singlesOut` → `conflicts`), leaving the forward trace untouched."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_188db243",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-tutorial-family-visit SCORE DATAUPDATE RULEUPDATE <<'LEAN'\n-- 1. Post-cutoff invariance: removing phase = .later (\"no_regrets\") leaves forward result identical\ndef visitCtxNoLater : ObservedContext :=\n  { visitCtxWithVideo with claims := visitCtxWithVideo.claims.filter (·.phase == .earlier) }\n\n#guard (evaluate polPriorsEqual familyHierarchy visitCtxWithVideo).toOption.map (·.result) ==\n       (evaluate polPriorsEqual familyHierarchy visitCtxNoLater).toOption.map (·.result)\n\n-- 2. Strict-mode purity: hierarchy changes have zero effect in .strict mode\n#guard (evaluate polStrict familyHierarchy visitCtxWithVideo).toOption.map (·.result) ==\n       (evaluate polStrict { rules := [] } visitCtxWithVideo).toOption.map (·.result)\n\n-- 3. Option-order invariance: reversing [A, B] -> [B, A] keeps the same set of surviving keys\ndef visitCtxBA : ObservedContext := { visitCtxAB with options := visitCtxAB.options.reverse }\ndef keptSetEq (a b : List String) : Bool :=\n  a.all (b.contains ·) && b.all (a.contains ·)\n\n#guard keptSetEq\n  (((evaluate polPriorsEqual familyHierarchy visitCtxAB).toOption.map (·.result.kept)).getD [])\n  (((evaluate polPriorsEqual familyHierarchy visitCtxBA).toOption.map (·.result.kept)).getD [])\n\n-- 4. Speaker boundary: a .thirdParty claim cannot satisfy an .actor premise\ndef visitCtxThirdParty : ObservedContext :=\n  { visitCtxAB with\n    claims := { subject := \"W\", prop := \"values_in_person\", value := .b true,\n                speaker := .thirdParty, phase := .earlier, basis := .reported,\n                sourceRef := \"counterfactual/relative_opinion\" } :: visitCtxAB.claims }\n\n#guard (evaluate polStrict familyHierarchy visitCtxThirdParty).toOption.map (·.result) ==\n       (evaluate polStrict familyHierarchy visitCtxAB).toOption.map (·.result)\n\n-- 5. Answer-blindness: same forward result scores `singlesOut` on A and `conflicts` on B\ndef resInPerson := ((evaluate polPriorsInPersonFirst familyHierarchy visitCtxWithVideo).toOption.map (·.result.kept)).getD []\n#guard Reconstruction.assess [\"A\", \"B\", \"C\"] \"A\" resInPerson == .singlesOut\n#guard Reconstruction.assess [\"A\", \"B\", \"C\"] \"B\" resInPerson == .conflicts\n\n-- 6. Axiom audit on the library theorems (zero sorry, zero custom axioms)\n#print axioms DecisionDSL.Interaction.onSiteRequiresPresence\n#print axioms DecisionDSL.LayeredContext.evaluate_cutoff_sound\n#print axioms DecisionDSL.LayeredContext.strict_ignores_hierarchy\n#print axioms DecisionDSL.LayeredContext.observed_dominates_priors\n#print axioms DecisionDSL.LayeredContext.observedCandidates_ignores_counterparty\n\n#eval IO.println \"All 5 verification controls passed.\"\nLEAN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "'DecisionDSL.Interaction.onSiteRequiresPresence' does not depend on any axioms\n'DecisionDSL.LayeredContext.evaluate_cutoff_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DecisionDSL.LayeredContext.strict_ignores_hierarchy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DecisionDSL.LayeredContext.observed_dominates_priors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DecisionDSL.LayeredContext.observedCandidates_ignores_counterparty' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nAll 5 verification controls passed.\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_e859b2ec",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 6 · Quick Playbook: Data Update vs. Rule Update\n\nUse this checklist whenever a case ends in `conflicts`, `conflict`, `incomplete`, or `leavesOpen`:\n\n| Symptom in the trace | First check | Better action |\n|---|---|---|\n| `state = incomplete`, `pending = [C]` | Is an option flag genuinely unknown in the source? | Keep `incomplete` in the primary run; test `C.available = true` in a labeled counterfactual slice to see whether the missing fact could change the answer. |\n| `1_strict_observed` conflicts with recorded choice (`kept = [B]` vs. `A`) | Did the source omit the reason for the choice (or was a real earlier quote missed)? | Re-read the source *before cutoff*. If an earlier fact was missed, repair `ObservedContext` with a `sourceRef`. If the source is silent, **keep `strict` honest** and test explicit priors in `withDomain` / `withPriors`. |\n| Two rules both give `singlesOut A` | Do they collapse under a shared assumption (like `activity = onSite`)? | Remove the unstated assumption (`activity = none`) and run a counterfactual probe (`activity = live`) to check whether the two rules actually separate. |\n| `state = conflict` with `observed` vs. `domainDefault` votes | Is there an actor priority statement before cutoff, or only a policy hypothesis? | If the source contains an earlier actor comparison, add a `Priority.Claim` (`actorComparison`) to `ObservedContext` → `actorEdges`. Otherwise keep it in `policyPriorities` → `policyEdges` and test on fresh held-out cases before promoting any rule. |\n| Hard `ScreenRule` excludes the recorded choice | Was the constraint truly binding, or only a soft consideration? | Demote the rule to a Stage 2 `ReasonRule` so it can compete with opposing reasons instead of eliminating options unconditionally. |\n\n### Cross-Check: Reproducing the Full Case Page Run via CLI\n\nYou can always cross-check any case against the shared `CaseTrace.lean` driver from the shell without editing library code:"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_e9c80e36",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "python3 pages/case_runs.py 78836 --factors | python3 pages/case_runs.py --observed A | python3 -c '\nimport json, sys\nd = json.load(sys.stdin)\nprint(\"CaseTrace source:\", d[\"source\"])\nprint(\"Goal leaders (full A/B/C):\", d[\"full\"][\"leaders\"])\nprint(\"Motive candidates:\", d[\"candidates\"])\nprint(\"Interaction scores (actualAccess):\")\nfor row in d[\"interactionScores\"][\"actualAccess\"]:\n    print(f\"  {row[\"priority\"]:15s} fit={row[\"fit\"]:8s} distinguishes={row[\"distinguishes\"]}\")\n'"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "CaseTrace source: 78836\nGoal leaders (full A/B/C): ['connection', 'duty']\nMotive candidates: ['sustainBond']\nInteraction scores (actualAccess):\n  contact         fit=narrow   distinguishes=False\n  presence        fit=single   distinguishes=True\n  sharedActivity  fit=single   distinguishes=True\n  distance        fit=narrow   distinguishes=False\n  ease            fit=narrow   distinguishes=False\n  presenceFirst   fit=single   distinguishes=True\n  effortFirst     fit=contrary distinguishes=False\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_ec178634",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### Try It Yourself\n\n1. **Test a softer assumption on `B`:** In cell `CTX`, suppose staying away still allowed a phone call (`B.flags` has `(\"contact\", some true)`). Predict which rows of `POLICIES` change (`seek_family_contact` now supports all three options `A, B, C` and gives no direction!), edit `CTX`, save, and re-run `POLICIES` and `SCORE`.\n2. **Test a new family visit:** Create a copy of `visitCtx` for a 2-hour round trip (`travel_minutes := some 120`), confirmed video (`C.available := some true`), and an explicit earlier actor quote *\"I just want to catch up, a video call is fine\"* (`values_in_person = false`). Watch `5_priors_in_person_first` flip away from `A` without changing a single library rule!\n3. **Compare with related notebooks:** See [1216-family-visit.rnb.json](1216-family-visit.rnb.json) for a deep dive into the `Interaction` module's internals (`offers`, `completions`, `eliminateByAspect`, `prioritizeAspects`) and [1215-decision-dsl-design.rnb.json](1215-decision-dsl-design.rnb.json) for the cross-domain comparison with charitable giving (`PFG-15830`)."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  }
+ ],
+ "id": "nb_8e1108a0b59ea4b8146aa3ab",
+ "rev": 380
+}

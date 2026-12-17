@@ -1,0 +1,6740 @@
+{
+  "after": 198,
+  "byDataset": {
+    "Amazon": {
+      "bounded": {
+        "corrected": 2,
+        "match": 15,
+        "mismatch": 0,
+        "newErrors": 0,
+        "reopened": 0,
+        "resolved": 12,
+        "reversed": 0,
+        "undecided": 4,
+        "unscored": 4,
+        "withdrawn": 0
+      },
+      "failed": 18,
+      "original": {
+        "corrected": 0,
+        "match": 1,
+        "mismatch": 2,
+        "newErrors": 0,
+        "reopened": 0,
+        "resolved": 0,
+        "reversed": 0,
+        "undecided": 16,
+        "unscored": 4,
+        "withdrawn": 0
+      },
+      "residual": 4,
+      "total": 23,
+      "unsupported": 3
+    },
+    "HappyDB": {
+      "bounded": {
+        "corrected": 0,
+        "match": 11,
+        "mismatch": 0,
+        "newErrors": 0,
+        "reopened": 0,
+        "resolved": 7,
+        "reversed": 0,
+        "undecided": 9,
+        "unscored": 0,
+        "withdrawn": 0
+      },
+      "failed": 16,
+      "original": {
+        "corrected": 0,
+        "match": 4,
+        "mismatch": 0,
+        "newErrors": 0,
+        "reopened": 0,
+        "resolved": 0,
+        "reversed": 0,
+        "undecided": 16,
+        "unscored": 0,
+        "withdrawn": 0
+      },
+      "residual": 9,
+      "total": 20,
+      "unsupported": 5
+    },
+    "PersuasionForGood": {
+      "bounded": {
+        "corrected": 7,
+        "match": 68,
+        "mismatch": 26,
+        "newErrors": 0,
+        "reopened": 0,
+        "resolved": 14,
+        "reversed": 0,
+        "undecided": 153,
+        "unscored": 0,
+        "withdrawn": 0
+      },
+      "failed": 200,
+      "original": {
+        "corrected": 0,
+        "match": 47,
+        "mismatch": 33,
+        "newErrors": 0,
+        "reopened": 0,
+        "resolved": 0,
+        "reversed": 0,
+        "undecided": 167,
+        "unscored": 0,
+        "withdrawn": 0
+      },
+      "residual": 179,
+      "total": 247,
+      "unsupported": 85
+    },
+    "Reddit SHP": {
+      "bounded": {
+        "corrected": 0,
+        "match": 12,
+        "mismatch": 0,
+        "newErrors": 0,
+        "reopened": 0,
+        "resolved": 11,
+        "reversed": 0,
+        "undecided": 1,
+        "unscored": 23,
+        "withdrawn": 0
+      },
+      "failed": 12,
+      "original": {
+        "corrected": 0,
+        "match": 1,
+        "mismatch": 0,
+        "newErrors": 0,
+        "reopened": 0,
+        "resolved": 0,
+        "reversed": 0,
+        "undecided": 12,
+        "unscored": 23,
+        "withdrawn": 0
+      },
+      "residual": 1,
+      "total": 36,
+      "unsupported": 1
+    },
+    "Scruples": {
+      "bounded": {
+        "corrected": 3,
+        "match": 45,
+        "mismatch": 0,
+        "newErrors": 0,
+        "reopened": 0,
+        "resolved": 18,
+        "reversed": 0,
+        "undecided": 2,
+        "unscored": 0,
+        "withdrawn": 0
+      },
+      "failed": 23,
+      "original": {
+        "corrected": 0,
+        "match": 24,
+        "mismatch": 3,
+        "newErrors": 0,
+        "reopened": 0,
+        "resolved": 0,
+        "reversed": 0,
+        "undecided": 20,
+        "unscored": 0,
+        "withdrawn": 0
+      },
+      "residual": 2,
+      "total": 47,
+      "unsupported": 0
+    },
+    "Stack Exchange": {
+      "bounded": {
+        "corrected": 1,
+        "match": 11,
+        "mismatch": 0,
+        "newErrors": 0,
+        "reopened": 0,
+        "resolved": 10,
+        "reversed": 0,
+        "undecided": 3,
+        "unscored": 19,
+        "withdrawn": 1
+      },
+      "failed": 13,
+      "original": {
+        "corrected": 0,
+        "match": 1,
+        "mismatch": 1,
+        "newErrors": 0,
+        "reopened": 0,
+        "resolved": 0,
+        "reversed": 0,
+        "undecided": 12,
+        "unscored": 19,
+        "withdrawn": 0
+      },
+      "residual": 3,
+      "total": 33,
+      "unsupported": 1
+    }
+  },
+  "collisions": {
+    "cases": 81,
+    "groups": 175,
+    "minimum": 30,
+    "mixed": 15,
+    "unsupported": 60
+  },
+  "comparison": {
+    "after": {
+      "conflict": 9,
+      "contrary": 26,
+      "open": 163,
+      "single": 162
+    },
+    "before": {
+      "conflict": 14,
+      "contrary": 39,
+      "open": 229,
+      "single": 78
+    }
+  },
+  "controlStates": {
+    "conflict": 5,
+    "noReason": 27,
+    "single": 14
+  },
+  "data": {
+    "changed": 87,
+    "evidence": 68,
+    "routes": 26
+  },
+  "diagnoses": {
+    "alternative": 102,
+    "noDirection": 68,
+    "onlyRival": 27,
+    "recovered": 85,
+    "retained": 77,
+    "unscored": 46,
+    "withdrawn": 1
+  },
+  "failed": 282,
+  "masked": [
+    {
+      "cases": [
+        "PFG-497"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-2244"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-15413"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-13782"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-2543"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-3854",
+        "PFG-2481",
+        "PFG-3914",
+        "PFG-14596",
+        "PFG-15020",
+        "PFG-11465",
+        "PFG-3731",
+        "PFG-15645",
+        "PFG-2711"
+      ],
+      "menu": "request",
+      "minimum": 4,
+      "observed": {
+        "G": 5,
+        "K": 4
+      }
+    },
+    {
+      "cases": [
+        "PFG-1540"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-8676"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-14917"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-17785"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-17080"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-19922"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-20043"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-7949"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-12379"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-14311"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-8220"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-7782",
+        "PFG-12126",
+        "PFG-2588",
+        "PFG-13721"
+      ],
+      "menu": "request",
+      "minimum": 1,
+      "observed": {
+        "G": 1,
+        "K": 3
+      }
+    },
+    {
+      "cases": [
+        "PFG-10950",
+        "PFG-6647",
+        "PFG-1154",
+        "PFG-14474",
+        "PFG-17738",
+        "PFG-3283",
+        "PFG-17242",
+        "PFG-12014",
+        "PFG-17342",
+        "PFG-163",
+        "PFG-14702",
+        "PFG-6444",
+        "PFG-18724",
+        "PFG-6171",
+        "PFG-12057",
+        "PFG-16444"
+      ],
+      "menu": "request",
+      "minimum": 5,
+      "observed": {
+        "G": 11,
+        "K": 5
+      }
+    },
+    {
+      "cases": [
+        "PFG-7681"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-18784"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-12996",
+        "PFG-8302",
+        "PFG-5077",
+        "PFG-1605",
+        "PFG-14270"
+      ],
+      "menu": "request",
+      "minimum": 2,
+      "observed": {
+        "G": 3,
+        "K": 2
+      }
+    },
+    {
+      "cases": [
+        "PFG-20711"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-9871",
+        "PFG-13884",
+        "PFG-10991",
+        "PFG-11953"
+      ],
+      "menu": "explicit",
+      "minimum": 2,
+      "observed": {
+        "G": 2,
+        "K": 2
+      }
+    },
+    {
+      "cases": [
+        "PFG-1959"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-10225"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-17466"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-2813"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-10725",
+        "PFG-1032",
+        "PFG-5137",
+        "PFG-14616",
+        "PFG-8736",
+        "PFG-5805",
+        "PFG-19267"
+      ],
+      "menu": "request",
+      "minimum": 2,
+      "observed": {
+        "G": 5,
+        "K": 2
+      }
+    },
+    {
+      "cases": [
+        "PFG-16166"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-908"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-6109"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-14107"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-15746"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-3936"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-11238"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-5705"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-19716",
+        "PFG-4874",
+        "PFG-2793",
+        "PFG-16228",
+        "PFG-16321"
+      ],
+      "menu": "request",
+      "minimum": 2,
+      "observed": {
+        "G": 3,
+        "K": 2
+      }
+    },
+    {
+      "cases": [
+        "PFG-8199"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-9124"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-11279"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-183"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-12078"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-5927"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-3529"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-15932"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-4466",
+        "PFG-12036",
+        "PFG-17953",
+        "PFG-951",
+        "PFG-2833",
+        "PFG-1480",
+        "PFG-1667",
+        "PFG-143",
+        "PFG-2854",
+        "PFG-3303",
+        "PFG-9912"
+      ],
+      "menu": "request",
+      "minimum": 4,
+      "observed": {
+        "G": 7,
+        "K": 4
+      }
+    },
+    {
+      "cases": [
+        "PFG-18662",
+        "PFG-19310",
+        "PFG-2669"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 3
+      }
+    },
+    {
+      "cases": [
+        "PFG-14433"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-14250",
+        "PFG-14958"
+      ],
+      "menu": "explicit",
+      "minimum": 1,
+      "observed": {
+        "G": 1,
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-20123",
+        "PFG-11728"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 2
+      }
+    },
+    {
+      "cases": [
+        "PFG-11525"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-16830"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-14830"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-12542"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-14789"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-18955"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-7164"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-19099",
+        "PFG-6831",
+        "PFG-3631",
+        "PFG-11319"
+      ],
+      "menu": "request",
+      "minimum": 1,
+      "observed": {
+        "G": 3,
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-6464"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-12420"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-10055"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-7292"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-15624"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-19119",
+        "PFG-2392",
+        "PFG-3771",
+        "PFG-2753",
+        "PFG-4487"
+      ],
+      "menu": "explicit",
+      "minimum": 2,
+      "observed": {
+        "G": 3,
+        "K": 2
+      }
+    },
+    {
+      "cases": [
+        "PFG-14189"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-8054"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-17302"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-8074"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-17403",
+        "PFG-4041"
+      ],
+      "menu": "request",
+      "minimum": 1,
+      "observed": {
+        "G": 1,
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-6197",
+        "PFG-11095"
+      ],
+      "menu": "request",
+      "minimum": 1,
+      "observed": {
+        "G": 1,
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-7209"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-3386"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-12274"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-18538"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-3241"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-2412",
+        "PFG-18103"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 2
+      }
+    },
+    {
+      "cases": [
+        "PFG-17613"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-19078"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-7021"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-18352"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-7843"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-13578"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-6281"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-8655"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-744"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-19036"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-18744"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-6939",
+        "PFG-10930",
+        "PFG-7082"
+      ],
+      "menu": "request",
+      "minimum": 1,
+      "observed": {
+        "G": 2,
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-11688"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-13538"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-5460"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-7539"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-8800"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-13618"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-11566"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-9387"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-7640"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-6007"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-11485"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-4365"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-11831"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-599"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-5278"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-11647"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-18372",
+        "PFG-16546"
+      ],
+      "menu": "request",
+      "minimum": 1,
+      "observed": {
+        "G": 1,
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-2649"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-16271"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-5865"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-18311"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-9002"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-12189"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-13985"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-19410"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-17676"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-5197"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-10369",
+        "PFG-20812"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 2
+      }
+    },
+    {
+      "cases": [
+        "PFG-11075"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-1500"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-2184"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-1215"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-11851"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-12315"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-17038"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-475"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-9447"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-8364"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-15952"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-10433"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-16118"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-15145"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-8424"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-15601"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-14290"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-2501"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-16850"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-18872"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-6383"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-5420"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-7271"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-4567"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-6979"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-7660"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-21"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-13842"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-18036"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-12788"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-4894"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-3201"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-9934"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-2995"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-18143"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-3016"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-13477"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-15665",
+        "PFG-6323"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 2
+      }
+    },
+    {
+      "cases": [
+        "PFG-4834"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-992"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-868"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-3874"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-13122"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-1834"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-16668"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-5624"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-2284"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-4162"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-9955"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-16810"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-11136"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-15226"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-8404"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-6527"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-15830"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-5665"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "G": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-8344"
+      ],
+      "menu": "explicit",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    },
+    {
+      "cases": [
+        "PFG-5725"
+      ],
+      "menu": "request",
+      "minimum": 0,
+      "observed": {
+        "K": 1
+      }
+    }
+  ],
+  "negativeOnly": [
+    "PFG-3936"
+  ],
+  "pairs": {
+    "initial": {
+      "all": 3233,
+      "scored": 3219
+    },
+    "priority": {
+      "all": 3669,
+      "scored": 3655
+    }
+  },
+  "policies": {
+    "affordable": {
+      "corrected": 13,
+      "match": 150,
+      "mismatch": 32,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 60,
+      "reversed": 0,
+      "undecided": 178,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "agree": {
+      "corrected": 13,
+      "match": 145,
+      "mismatch": 26,
+      "newErrors": 1,
+      "reopened": 1,
+      "resolved": 60,
+      "reversed": 0,
+      "undecided": 189,
+      "unscored": 46,
+      "withdrawn": 6
+    },
+    "alongside": {
+      "corrected": 1,
+      "match": 134,
+      "mismatch": 26,
+      "newErrors": 4,
+      "reopened": 16,
+      "resolved": 69,
+      "reversed": 0,
+      "undecided": 200,
+      "unscored": 46,
+      "withdrawn": 14
+    },
+    "alternate": {
+      "corrected": 0,
+      "match": 131,
+      "mismatch": 59,
+      "newErrors": 29,
+      "reopened": 9,
+      "resolved": 76,
+      "reversed": 0,
+      "undecided": 170,
+      "unscored": 46,
+      "withdrawn": 23
+    },
+    "amount": {
+      "corrected": 13,
+      "match": 153,
+      "mismatch": 39,
+      "newErrors": 12,
+      "reopened": 0,
+      "resolved": 64,
+      "reversed": 1,
+      "undecided": 168,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute": {
+      "corrected": 4,
+      "match": 142,
+      "mismatch": 40,
+      "newErrors": 13,
+      "reopened": 10,
+      "resolved": 67,
+      "reversed": 2,
+      "undecided": 178,
+      "unscored": 46,
+      "withdrawn": 5
+    },
+    "binding": {
+      "corrected": 1,
+      "match": 89,
+      "mismatch": 30,
+      "newErrors": 2,
+      "reopened": 10,
+      "resolved": 13,
+      "reversed": 0,
+      "undecided": 241,
+      "unscored": 46,
+      "withdrawn": 3
+    },
+    "bounded": {
+      "corrected": 13,
+      "match": 162,
+      "mismatch": 26,
+      "newErrors": 0,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 0,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "broad": {
+      "corrected": 4,
+      "match": 143,
+      "mismatch": 64,
+      "newErrors": 38,
+      "reopened": 10,
+      "resolved": 67,
+      "reversed": 1,
+      "undecided": 153,
+      "unscored": 46,
+      "withdrawn": 5
+    },
+    "burden": {
+      "corrected": 8,
+      "match": 153,
+      "mismatch": 37,
+      "newErrors": 13,
+      "reopened": 8,
+      "resolved": 72,
+      "reversed": 1,
+      "undecided": 170,
+      "unscored": 46,
+      "withdrawn": 4
+    },
+    "caution": {
+      "corrected": 11,
+      "match": 131,
+      "mismatch": 46,
+      "newErrors": 17,
+      "reopened": 8,
+      "resolved": 54,
+      "reversed": 9,
+      "undecided": 183,
+      "unscored": 46,
+      "withdrawn": 3
+    },
+    "cautious": {
+      "corrected": 17,
+      "match": 157,
+      "mismatch": 41,
+      "newErrors": 13,
+      "reopened": 0,
+      "resolved": 69,
+      "reversed": 6,
+      "undecided": 162,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "change": {
+      "corrected": 8,
+      "match": 147,
+      "mismatch": 39,
+      "newErrors": 15,
+      "reopened": 8,
+      "resolved": 66,
+      "reversed": 1,
+      "undecided": 174,
+      "unscored": 46,
+      "withdrawn": 4
+    },
+    "channel": {
+      "corrected": 14,
+      "match": 152,
+      "mismatch": 33,
+      "newErrors": 8,
+      "reopened": 0,
+      "resolved": 61,
+      "reversed": 0,
+      "undecided": 175,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "coexist": {
+      "corrected": 4,
+      "match": 121,
+      "mismatch": 31,
+      "newErrors": 8,
+      "reopened": 12,
+      "resolved": 47,
+      "reversed": 0,
+      "undecided": 208,
+      "unscored": 46,
+      "withdrawn": 8
+    },
+    "combined": {
+      "corrected": 14,
+      "match": 179,
+      "mismatch": 49,
+      "newErrors": 22,
+      "reopened": 0,
+      "resolved": 93,
+      "reversed": 2,
+      "undecided": 132,
+      "unscored": 46,
+      "withdrawn": 4
+    },
+    "consensus": {
+      "corrected": 0,
+      "match": 72,
+      "mismatch": 23,
+      "newErrors": 0,
+      "reopened": 16,
+      "resolved": 0,
+      "reversed": 0,
+      "undecided": 265,
+      "unscored": 46,
+      "withdrawn": 6
+    },
+    "context": {
+      "corrected": 3,
+      "match": 109,
+      "mismatch": 33,
+      "newErrors": 8,
+      "reopened": 11,
+      "resolved": 36,
+      "reversed": 0,
+      "undecided": 218,
+      "unscored": 46,
+      "withdrawn": 8
+    },
+    "converge": {
+      "corrected": 4,
+      "match": 123,
+      "mismatch": 30,
+      "newErrors": 6,
+      "reopened": 11,
+      "resolved": 48,
+      "reversed": 0,
+      "undecided": 207,
+      "unscored": 46,
+      "withdrawn": 7
+    },
+    "corroborate": {
+      "corrected": 3,
+      "match": 107,
+      "mismatch": 25,
+      "newErrors": 1,
+      "reopened": 12,
+      "resolved": 33,
+      "reversed": 0,
+      "undecided": 228,
+      "unscored": 46,
+      "withdrawn": 7
+    },
+    "current": {
+      "corrected": 9,
+      "match": 139,
+      "mismatch": 34,
+      "newErrors": 10,
+      "reopened": 7,
+      "resolved": 58,
+      "reversed": 1,
+      "undecided": 187,
+      "unscored": 46,
+      "withdrawn": 5
+    },
+    "delay": {
+      "corrected": 9,
+      "match": 128,
+      "mismatch": 41,
+      "newErrors": 14,
+      "reopened": 5,
+      "resolved": 47,
+      "reversed": 2,
+      "undecided": 191,
+      "unscored": 46,
+      "withdrawn": 4
+    },
+    "evidence": {
+      "corrected": 0,
+      "match": 81,
+      "mismatch": 36,
+      "newErrors": 0,
+      "reopened": 3,
+      "resolved": 4,
+      "reversed": 0,
+      "undecided": 243,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "existing": {
+      "corrected": 1,
+      "match": 88,
+      "mismatch": 41,
+      "newErrors": 11,
+      "reopened": 8,
+      "resolved": 19,
+      "reversed": 0,
+      "undecided": 231,
+      "unscored": 46,
+      "withdrawn": 10
+    },
+    "expanded": {
+      "corrected": 0,
+      "match": 83,
+      "mismatch": 59,
+      "newErrors": 29,
+      "reopened": 9,
+      "resolved": 28,
+      "reversed": 0,
+      "undecided": 218,
+      "unscored": 46,
+      "withdrawn": 23
+    },
+    "extend": {
+      "corrected": 13,
+      "match": 180,
+      "mismatch": 48,
+      "newErrors": 22,
+      "reopened": 0,
+      "resolved": 89,
+      "reversed": 0,
+      "undecided": 132,
+      "unscored": 46,
+      "withdrawn": 0
+    },
+    "extended": {
+      "corrected": 13,
+      "match": 152,
+      "mismatch": 40,
+      "newErrors": 15,
+      "reopened": 3,
+      "resolved": 66,
+      "reversed": 2,
+      "undecided": 168,
+      "unscored": 46,
+      "withdrawn": 3
+    },
+    "fallback": {
+      "corrected": 13,
+      "match": 176,
+      "mismatch": 33,
+      "newErrors": 7,
+      "reopened": 0,
+      "resolved": 86,
+      "reversed": 0,
+      "undecided": 151,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "familiar": {
+      "corrected": 8,
+      "match": 148,
+      "mismatch": 39,
+      "newErrors": 15,
+      "reopened": 8,
+      "resolved": 67,
+      "reversed": 1,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 4
+    },
+    "flexible": {
+      "corrected": 16,
+      "match": 167,
+      "mismatch": 30,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 75,
+      "reversed": 1,
+      "undecided": 163,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "focused": {
+      "corrected": 13,
+      "match": 152,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 62,
+      "reversed": 0,
+      "undecided": 181,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "grounded": {
+      "corrected": 13,
+      "match": 131,
+      "mismatch": 17,
+      "newErrors": 7,
+      "reopened": 17,
+      "resolved": 60,
+      "reversed": 1,
+      "undecided": 212,
+      "unscored": 46,
+      "withdrawn": 19
+    },
+    "guarded": {
+      "corrected": 1,
+      "match": 125,
+      "mismatch": 53,
+      "newErrors": 14,
+      "reopened": 0,
+      "resolved": 47,
+      "reversed": 1,
+      "undecided": 182,
+      "unscored": 46,
+      "withdrawn": 0
+    },
+    "habit": {
+      "corrected": 3,
+      "match": 111,
+      "mismatch": 37,
+      "newErrors": 12,
+      "reopened": 11,
+      "resolved": 39,
+      "reversed": 0,
+      "undecided": 212,
+      "unscored": 46,
+      "withdrawn": 9
+    },
+    "interest": {
+      "corrected": 5,
+      "match": 145,
+      "mismatch": 54,
+      "newErrors": 26,
+      "reopened": 8,
+      "resolved": 68,
+      "reversed": 2,
+      "undecided": 161,
+      "unscored": 46,
+      "withdrawn": 4
+    },
+    "invitation": {
+      "corrected": 3,
+      "match": 121,
+      "mismatch": 53,
+      "newErrors": 32,
+      "reopened": 15,
+      "resolved": 55,
+      "reversed": 0,
+      "undecided": 186,
+      "unscored": 46,
+      "withdrawn": 15
+    },
+    "involvement": {
+      "corrected": 13,
+      "match": 143,
+      "mismatch": 26,
+      "newErrors": 16,
+      "reopened": 17,
+      "resolved": 72,
+      "reversed": 1,
+      "undecided": 191,
+      "unscored": 46,
+      "withdrawn": 19
+    },
+    "method": {
+      "corrected": 14,
+      "match": 157,
+      "mismatch": 33,
+      "newErrors": 8,
+      "reopened": 0,
+      "resolved": 66,
+      "reversed": 0,
+      "undecided": 170,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "narrow": {
+      "corrected": 0,
+      "match": 83,
+      "mismatch": 36,
+      "newErrors": 8,
+      "reopened": 11,
+      "resolved": 19,
+      "reversed": 0,
+      "undecided": 241,
+      "unscored": 46,
+      "withdrawn": 14
+    },
+    "oneWay": {
+      "corrected": 0,
+      "match": 100,
+      "mismatch": 27,
+      "newErrors": 16,
+      "reopened": 28,
+      "resolved": 64,
+      "reversed": 0,
+      "undecided": 233,
+      "unscored": 46,
+      "withdrawn": 42
+    },
+    "oneWayLast": {
+      "corrected": 13,
+      "match": 187,
+      "mismatch": 42,
+      "newErrors": 16,
+      "reopened": 0,
+      "resolved": 96,
+      "reversed": 0,
+      "undecided": 131,
+      "unscored": 46,
+      "withdrawn": 0
+    },
+    "opportunity": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "ordered": {
+      "corrected": 0,
+      "match": 89,
+      "mismatch": 41,
+      "newErrors": 11,
+      "reopened": 9,
+      "resolved": 21,
+      "reversed": 0,
+      "undecided": 230,
+      "unscored": 46,
+      "withdrawn": 10
+    },
+    "original": {
+      "corrected": 0,
+      "match": 78,
+      "mismatch": 39,
+      "newErrors": 0,
+      "reopened": 0,
+      "resolved": 0,
+      "reversed": 0,
+      "undecided": 243,
+      "unscored": 46,
+      "withdrawn": 0
+    },
+    "partial": {
+      "corrected": 5,
+      "match": 135,
+      "mismatch": 50,
+      "newErrors": 22,
+      "reopened": 8,
+      "resolved": 58,
+      "reversed": 2,
+      "undecided": 175,
+      "unscored": 46,
+      "withdrawn": 4
+    },
+    "partialFirst": {
+      "corrected": 16,
+      "match": 169,
+      "mismatch": 25,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 77,
+      "reversed": 1,
+      "undecided": 166,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "partialLast": {
+      "corrected": 13,
+      "match": 162,
+      "mismatch": 26,
+      "newErrors": 0,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 0,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "pending": {
+      "corrected": 9,
+      "match": 115,
+      "mismatch": 36,
+      "newErrors": 9,
+      "reopened": 4,
+      "resolved": 36,
+      "reversed": 1,
+      "undecided": 209,
+      "unscored": 46,
+      "withdrawn": 7
+    },
+    "plans": {
+      "corrected": 9,
+      "match": 114,
+      "mismatch": 33,
+      "newErrors": 7,
+      "reopened": 4,
+      "resolved": 34,
+      "reversed": 0,
+      "undecided": 213,
+      "unscored": 46,
+      "withdrawn": 7
+    },
+    "pooled": {
+      "corrected": 0,
+      "match": 100,
+      "mismatch": 27,
+      "newErrors": 16,
+      "reopened": 28,
+      "resolved": 64,
+      "reversed": 0,
+      "undecided": 233,
+      "unscored": 46,
+      "withdrawn": 42
+    },
+    "preserve": {
+      "corrected": 11,
+      "match": 149,
+      "mismatch": 34,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 60,
+      "reversed": 0,
+      "undecided": 177,
+      "unscored": 46,
+      "withdrawn": 0
+    },
+    "protect": {
+      "corrected": 5,
+      "match": 149,
+      "mismatch": 49,
+      "newErrors": 15,
+      "reopened": 0,
+      "resolved": 66,
+      "reversed": 0,
+      "undecided": 162,
+      "unscored": 46,
+      "withdrawn": 0
+    },
+    "replace": {
+      "corrected": 13,
+      "match": 146,
+      "mismatch": 30,
+      "newErrors": 6,
+      "reopened": 2,
+      "resolved": 60,
+      "reversed": 0,
+      "undecided": 184,
+      "unscored": 46,
+      "withdrawn": 5
+    },
+    "report": {
+      "corrected": 6,
+      "match": 121,
+      "mismatch": 54,
+      "newErrors": 23,
+      "reopened": 4,
+      "resolved": 45,
+      "reversed": 2,
+      "undecided": 185,
+      "unscored": 46,
+      "withdrawn": 6
+    },
+    "request": {
+      "corrected": 14,
+      "match": 160,
+      "mismatch": 62,
+      "newErrors": 32,
+      "reopened": 4,
+      "resolved": 80,
+      "reversed": 9,
+      "undecided": 138,
+      "unscored": 46,
+      "withdrawn": 3
+    },
+    "reroute": {
+      "corrected": 1,
+      "match": 135,
+      "mismatch": 36,
+      "newErrors": 8,
+      "reopened": 10,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 189,
+      "unscored": 46,
+      "withdrawn": 14
+    },
+    "retain": {
+      "corrected": 0,
+      "match": 144,
+      "mismatch": 54,
+      "newErrors": 15,
+      "reopened": 0,
+      "resolved": 66,
+      "reversed": 0,
+      "undecided": 162,
+      "unscored": 46,
+      "withdrawn": 0
+    },
+    "reverse": {
+      "corrected": 3,
+      "match": 106,
+      "mismatch": 36,
+      "newErrors": 12,
+      "reopened": 12,
+      "resolved": 39,
+      "reversed": 0,
+      "undecided": 218,
+      "unscored": 46,
+      "withdrawn": 14
+    },
+    "revised": {
+      "corrected": 0,
+      "match": 88,
+      "mismatch": 30,
+      "newErrors": 2,
+      "reopened": 11,
+      "resolved": 13,
+      "reversed": 0,
+      "undecided": 242,
+      "unscored": 46,
+      "withdrawn": 3
+    },
+    "routes": {
+      "corrected": 0,
+      "match": 81,
+      "mismatch": 33,
+      "newErrors": 1,
+      "reopened": 7,
+      "resolved": 5,
+      "reversed": 0,
+      "undecided": 246,
+      "unscored": 46,
+      "withdrawn": 2
+    },
+    "routine": {
+      "corrected": 4,
+      "match": 120,
+      "mismatch": 48,
+      "newErrors": 21,
+      "reopened": 8,
+      "resolved": 45,
+      "reversed": 0,
+      "undecided": 192,
+      "unscored": 46,
+      "withdrawn": 7
+    },
+    "satisfied": {
+      "corrected": 8,
+      "match": 108,
+      "mismatch": 60,
+      "newErrors": 24,
+      "reopened": 8,
+      "resolved": 42,
+      "reversed": 13,
+      "undecided": 192,
+      "unscored": 46,
+      "withdrawn": 7
+    },
+    "scope": {
+      "corrected": 0,
+      "match": 92,
+      "mismatch": 30,
+      "newErrors": 2,
+      "reopened": 11,
+      "resolved": 18,
+      "reversed": 0,
+      "undecided": 238,
+      "unscored": 46,
+      "withdrawn": 4
+    },
+    "scoped": {
+      "corrected": 13,
+      "match": 150,
+      "mismatch": 32,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 60,
+      "reversed": 0,
+      "undecided": 178,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "sequence": {
+      "corrected": 10,
+      "match": 164,
+      "mismatch": 49,
+      "newErrors": 23,
+      "reopened": 5,
+      "resolved": 82,
+      "reversed": 2,
+      "undecided": 147,
+      "unscored": 46,
+      "withdrawn": 4
+    },
+    "service": {
+      "corrected": 14,
+      "match": 148,
+      "mismatch": 34,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 60,
+      "reversed": 3,
+      "undecided": 178,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "sharedFirst": {
+      "corrected": 3,
+      "match": 150,
+      "mismatch": 37,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 69,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 0
+    },
+    "sharedRoute": {
+      "corrected": 0,
+      "match": 79,
+      "mismatch": 36,
+      "newErrors": 0,
+      "reopened": 3,
+      "resolved": 4,
+      "reversed": 0,
+      "undecided": 245,
+      "unscored": 46,
+      "withdrawn": 3
+    },
+    "situated": {
+      "corrected": 4,
+      "match": 123,
+      "mismatch": 40,
+      "newErrors": 14,
+      "reopened": 10,
+      "resolved": 47,
+      "reversed": 1,
+      "undecided": 197,
+      "unscored": 46,
+      "withdrawn": 5
+    },
+    "specific": {
+      "corrected": 9,
+      "match": 148,
+      "mismatch": 40,
+      "newErrors": 15,
+      "reopened": 7,
+      "resolved": 66,
+      "reversed": 2,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 3
+    },
+    "stable": {
+      "corrected": 9,
+      "match": 136,
+      "mismatch": 24,
+      "newErrors": 1,
+      "reopened": 7,
+      "resolved": 55,
+      "reversed": 0,
+      "undecided": 200,
+      "unscored": 46,
+      "withdrawn": 6
+    },
+    "supplement": {
+      "corrected": 13,
+      "match": 170,
+      "mismatch": 31,
+      "newErrors": 5,
+      "reopened": 0,
+      "resolved": 79,
+      "reversed": 0,
+      "undecided": 159,
+      "unscored": 46,
+      "withdrawn": 0
+    },
+    "unranked": {
+      "corrected": 0,
+      "match": 87,
+      "mismatch": 41,
+      "newErrors": 11,
+      "reopened": 9,
+      "resolved": 19,
+      "reversed": 0,
+      "undecided": 232,
+      "unscored": 46,
+      "withdrawn": 10
+    },
+    "uptake": {
+      "corrected": 5,
+      "match": 118,
+      "mismatch": 39,
+      "newErrors": 11,
+      "reopened": 7,
+      "resolved": 42,
+      "reversed": 1,
+      "undecided": 203,
+      "unscored": 46,
+      "withdrawn": 6
+    },
+    "variety": {
+      "corrected": 8,
+      "match": 151,
+      "mismatch": 38,
+      "newErrors": 14,
+      "reopened": 8,
+      "resolved": 70,
+      "reversed": 1,
+      "undecided": 171,
+      "unscored": 46,
+      "withdrawn": 4
+    },
+    "verify": {
+      "corrected": 5,
+      "match": 124,
+      "mismatch": 41,
+      "newErrors": 14,
+      "reopened": 9,
+      "resolved": 47,
+      "reversed": 2,
+      "undecided": 195,
+      "unscored": 46,
+      "withdrawn": 4
+    },
+    "weakThenPartial": {
+      "corrected": 13,
+      "match": 178,
+      "mismatch": 32,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 88,
+      "reversed": 0,
+      "undecided": 150,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "weaker": {
+      "corrected": 13,
+      "match": 178,
+      "mismatch": 32,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 88,
+      "reversed": 0,
+      "undecided": 150,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "wideCheck": {
+      "corrected": 13,
+      "match": 169,
+      "mismatch": 30,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 79,
+      "reversed": 0,
+      "undecided": 161,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "wider": {
+      "corrected": 17,
+      "match": 182,
+      "mismatch": 35,
+      "newErrors": 11,
+      "reopened": 0,
+      "resolved": 90,
+      "reversed": 2,
+      "undecided": 143,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "withhold": {
+      "corrected": 0,
+      "match": 36,
+      "mismatch": 15,
+      "newErrors": 5,
+      "reopened": 29,
+      "resolved": 4,
+      "reversed": 0,
+      "undecided": 309,
+      "unscored": 46,
+      "withdrawn": 46
+    }
+  },
+  "positions": {
+    "affordable": {
+      "corrected": 2,
+      "match": 44,
+      "mismatch": 20,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 7,
+      "reversed": 0,
+      "undecided": 97,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "agree": {
+      "corrected": 2,
+      "match": 41,
+      "mismatch": 17,
+      "newErrors": 4,
+      "reopened": 1,
+      "resolved": 5,
+      "reversed": 0,
+      "undecided": 103,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "alongside": {
+      "corrected": 0,
+      "match": 41,
+      "mismatch": 22,
+      "newErrors": 9,
+      "reopened": 3,
+      "resolved": 9,
+      "reversed": 0,
+      "undecided": 98,
+      "unscored": 86,
+      "withdrawn": 3
+    },
+    "alternate": {
+      "corrected": 0,
+      "match": 38,
+      "mismatch": 38,
+      "newErrors": 24,
+      "reopened": 2,
+      "resolved": 11,
+      "reversed": 0,
+      "undecided": 85,
+      "unscored": 86,
+      "withdrawn": 8
+    },
+    "amount": {
+      "corrected": 2,
+      "match": 43,
+      "mismatch": 27,
+      "newErrors": 12,
+      "reopened": 0,
+      "resolved": 7,
+      "reversed": 1,
+      "undecided": 91,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "attribute": {
+      "corrected": 0,
+      "match": 49,
+      "mismatch": 23,
+      "newErrors": 9,
+      "reopened": 3,
+      "resolved": 16,
+      "reversed": 1,
+      "undecided": 89,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "binding": {
+      "corrected": 0,
+      "match": 36,
+      "mismatch": 17,
+      "newErrors": 3,
+      "reopened": 2,
+      "resolved": 2,
+      "reversed": 0,
+      "undecided": 108,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "bounded": {
+      "corrected": 2,
+      "match": 43,
+      "mismatch": 18,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 6,
+      "reversed": 0,
+      "undecided": 100,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "broad": {
+      "corrected": 0,
+      "match": 69,
+      "mismatch": 29,
+      "newErrors": 15,
+      "reopened": 3,
+      "resolved": 36,
+      "reversed": 1,
+      "undecided": 63,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "burden": {
+      "corrected": 0,
+      "match": 49,
+      "mismatch": 23,
+      "newErrors": 9,
+      "reopened": 3,
+      "resolved": 16,
+      "reversed": 1,
+      "undecided": 89,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "caution": {
+      "corrected": 1,
+      "match": 47,
+      "mismatch": 33,
+      "newErrors": 13,
+      "reopened": 2,
+      "resolved": 18,
+      "reversed": 7,
+      "undecided": 81,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "cautious": {
+      "corrected": 3,
+      "match": 39,
+      "mismatch": 34,
+      "newErrors": 15,
+      "reopened": 0,
+      "resolved": 7,
+      "reversed": 6,
+      "undecided": 88,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "change": {
+      "corrected": 0,
+      "match": 49,
+      "mismatch": 23,
+      "newErrors": 9,
+      "reopened": 3,
+      "resolved": 16,
+      "reversed": 1,
+      "undecided": 89,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "channel": {
+      "corrected": 2,
+      "match": 43,
+      "mismatch": 22,
+      "newErrors": 7,
+      "reopened": 0,
+      "resolved": 7,
+      "reversed": 1,
+      "undecided": 96,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "coexist": {
+      "corrected": 0,
+      "match": 42,
+      "mismatch": 19,
+      "newErrors": 6,
+      "reopened": 3,
+      "resolved": 9,
+      "reversed": 0,
+      "undecided": 100,
+      "unscored": 86,
+      "withdrawn": 2
+    },
+    "combined": {
+      "corrected": 3,
+      "match": 64,
+      "mismatch": 22,
+      "newErrors": 9,
+      "reopened": 0,
+      "resolved": 27,
+      "reversed": 0,
+      "undecided": 75,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "consensus": {
+      "corrected": 0,
+      "match": 33,
+      "mismatch": 13,
+      "newErrors": 0,
+      "reopened": 3,
+      "resolved": 0,
+      "reversed": 0,
+      "undecided": 115,
+      "unscored": 86,
+      "withdrawn": 2
+    },
+    "context": {
+      "corrected": 0,
+      "match": 42,
+      "mismatch": 19,
+      "newErrors": 6,
+      "reopened": 3,
+      "resolved": 9,
+      "reversed": 0,
+      "undecided": 100,
+      "unscored": 86,
+      "withdrawn": 2
+    },
+    "converge": {
+      "corrected": 0,
+      "match": 41,
+      "mismatch": 19,
+      "newErrors": 6,
+      "reopened": 3,
+      "resolved": 7,
+      "reversed": 0,
+      "undecided": 101,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "corroborate": {
+      "corrected": 0,
+      "match": 39,
+      "mismatch": 17,
+      "newErrors": 4,
+      "reopened": 3,
+      "resolved": 5,
+      "reversed": 0,
+      "undecided": 105,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "current": {
+      "corrected": 1,
+      "match": 43,
+      "mismatch": 20,
+      "newErrors": 6,
+      "reopened": 2,
+      "resolved": 9,
+      "reversed": 1,
+      "undecided": 98,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "delay": {
+      "corrected": 2,
+      "match": 51,
+      "mismatch": 24,
+      "newErrors": 9,
+      "reopened": 1,
+      "resolved": 16,
+      "reversed": 2,
+      "undecided": 86,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "evidence": {
+      "corrected": 0,
+      "match": 35,
+      "mismatch": 16,
+      "newErrors": 0,
+      "reopened": 0,
+      "resolved": 0,
+      "reversed": 0,
+      "undecided": 110,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "existing": {
+      "corrected": 0,
+      "match": 40,
+      "mismatch": 22,
+      "newErrors": 9,
+      "reopened": 3,
+      "resolved": 8,
+      "reversed": 0,
+      "undecided": 99,
+      "unscored": 86,
+      "withdrawn": 3
+    },
+    "expanded": {
+      "corrected": 0,
+      "match": 35,
+      "mismatch": 37,
+      "newErrors": 23,
+      "reopened": 2,
+      "resolved": 8,
+      "reversed": 0,
+      "undecided": 89,
+      "unscored": 86,
+      "withdrawn": 8
+    },
+    "extend": {
+      "corrected": 2,
+      "match": 49,
+      "mismatch": 37,
+      "newErrors": 23,
+      "reopened": 0,
+      "resolved": 12,
+      "reversed": 0,
+      "undecided": 75,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "extended": {
+      "corrected": 2,
+      "match": 51,
+      "mismatch": 24,
+      "newErrors": 9,
+      "reopened": 1,
+      "resolved": 16,
+      "reversed": 2,
+      "undecided": 86,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "fallback": {
+      "corrected": 2,
+      "match": 56,
+      "mismatch": 21,
+      "newErrors": 7,
+      "reopened": 0,
+      "resolved": 19,
+      "reversed": 0,
+      "undecided": 84,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "familiar": {
+      "corrected": 0,
+      "match": 49,
+      "mismatch": 23,
+      "newErrors": 9,
+      "reopened": 3,
+      "resolved": 16,
+      "reversed": 1,
+      "undecided": 89,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "flexible": {
+      "corrected": 5,
+      "match": 57,
+      "mismatch": 18,
+      "newErrors": 7,
+      "reopened": 0,
+      "resolved": 17,
+      "reversed": 0,
+      "undecided": 86,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "focused": {
+      "corrected": 2,
+      "match": 43,
+      "mismatch": 18,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 6,
+      "reversed": 0,
+      "undecided": 100,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "grounded": {
+      "corrected": 2,
+      "match": 30,
+      "mismatch": 13,
+      "newErrors": 7,
+      "reopened": 9,
+      "resolved": 7,
+      "reversed": 1,
+      "undecided": 118,
+      "unscored": 86,
+      "withdrawn": 13
+    },
+    "guarded": {
+      "corrected": 0,
+      "match": 50,
+      "mismatch": 26,
+      "newErrors": 9,
+      "reopened": 0,
+      "resolved": 16,
+      "reversed": 1,
+      "undecided": 85,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "habit": {
+      "corrected": 0,
+      "match": 47,
+      "mismatch": 21,
+      "newErrors": 8,
+      "reopened": 3,
+      "resolved": 15,
+      "reversed": 0,
+      "undecided": 93,
+      "unscored": 86,
+      "withdrawn": 3
+    },
+    "interest": {
+      "corrected": 1,
+      "match": 68,
+      "mismatch": 23,
+      "newErrors": 9,
+      "reopened": 2,
+      "resolved": 34,
+      "reversed": 1,
+      "undecided": 70,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "invitation": {
+      "corrected": 0,
+      "match": 63,
+      "mismatch": 21,
+      "newErrors": 9,
+      "reopened": 4,
+      "resolved": 34,
+      "reversed": 0,
+      "undecided": 77,
+      "unscored": 86,
+      "withdrawn": 6
+    },
+    "involvement": {
+      "corrected": 2,
+      "match": 43,
+      "mismatch": 11,
+      "newErrors": 5,
+      "reopened": 9,
+      "resolved": 20,
+      "reversed": 1,
+      "undecided": 107,
+      "unscored": 86,
+      "withdrawn": 13
+    },
+    "method": {
+      "corrected": 2,
+      "match": 53,
+      "mismatch": 18,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 16,
+      "reversed": 0,
+      "undecided": 90,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "narrow": {
+      "corrected": 0,
+      "match": 38,
+      "mismatch": 23,
+      "newErrors": 10,
+      "reopened": 3,
+      "resolved": 6,
+      "reversed": 0,
+      "undecided": 100,
+      "unscored": 86,
+      "withdrawn": 3
+    },
+    "oneWay": {
+      "corrected": 0,
+      "match": 31,
+      "mismatch": 16,
+      "newErrors": 8,
+      "reopened": 8,
+      "resolved": 19,
+      "reversed": 0,
+      "undecided": 114,
+      "unscored": 86,
+      "withdrawn": 23
+    },
+    "oneWayLast": {
+      "corrected": 2,
+      "match": 59,
+      "mismatch": 25,
+      "newErrors": 11,
+      "reopened": 0,
+      "resolved": 22,
+      "reversed": 0,
+      "undecided": 77,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "opportunity": {
+      "corrected": 2,
+      "match": 43,
+      "mismatch": 18,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 6,
+      "reversed": 0,
+      "undecided": 100,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "ordered": {
+      "corrected": 0,
+      "match": 40,
+      "mismatch": 22,
+      "newErrors": 9,
+      "reopened": 3,
+      "resolved": 8,
+      "reversed": 0,
+      "undecided": 99,
+      "unscored": 86,
+      "withdrawn": 3
+    },
+    "original": {
+      "corrected": 0,
+      "match": 35,
+      "mismatch": 16,
+      "newErrors": 0,
+      "reopened": 0,
+      "resolved": 0,
+      "reversed": 0,
+      "undecided": 110,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "partial": {
+      "corrected": 1,
+      "match": 63,
+      "mismatch": 21,
+      "newErrors": 7,
+      "reopened": 2,
+      "resolved": 29,
+      "reversed": 1,
+      "undecided": 77,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "partialFirst": {
+      "corrected": 5,
+      "match": 51,
+      "mismatch": 15,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 11,
+      "reversed": 0,
+      "undecided": 95,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "partialLast": {
+      "corrected": 2,
+      "match": 43,
+      "mismatch": 18,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 6,
+      "reversed": 0,
+      "undecided": 100,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "pending": {
+      "corrected": 2,
+      "match": 45,
+      "mismatch": 19,
+      "newErrors": 6,
+      "reopened": 1,
+      "resolved": 9,
+      "reversed": 0,
+      "undecided": 97,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "plans": {
+      "corrected": 2,
+      "match": 43,
+      "mismatch": 19,
+      "newErrors": 6,
+      "reopened": 1,
+      "resolved": 7,
+      "reversed": 0,
+      "undecided": 99,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "pooled": {
+      "corrected": 0,
+      "match": 31,
+      "mismatch": 16,
+      "newErrors": 8,
+      "reopened": 8,
+      "resolved": 19,
+      "reversed": 0,
+      "undecided": 114,
+      "unscored": 86,
+      "withdrawn": 23
+    },
+    "preserve": {
+      "corrected": 2,
+      "match": 44,
+      "mismatch": 20,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 7,
+      "reversed": 0,
+      "undecided": 97,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "protect": {
+      "corrected": 0,
+      "match": 51,
+      "mismatch": 25,
+      "newErrors": 9,
+      "reopened": 0,
+      "resolved": 16,
+      "reversed": 0,
+      "undecided": 85,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "replace": {
+      "corrected": 2,
+      "match": 43,
+      "mismatch": 19,
+      "newErrors": 6,
+      "reopened": 1,
+      "resolved": 7,
+      "reversed": 0,
+      "undecided": 99,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "report": {
+      "corrected": 2,
+      "match": 57,
+      "mismatch": 22,
+      "newErrors": 9,
+      "reopened": 1,
+      "resolved": 21,
+      "reversed": 0,
+      "undecided": 82,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "request": {
+      "corrected": 3,
+      "match": 69,
+      "mismatch": 36,
+      "newErrors": 16,
+      "reopened": 0,
+      "resolved": 38,
+      "reversed": 7,
+      "undecided": 56,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "reroute": {
+      "corrected": 0,
+      "match": 41,
+      "mismatch": 23,
+      "newErrors": 10,
+      "reopened": 3,
+      "resolved": 9,
+      "reversed": 0,
+      "undecided": 97,
+      "unscored": 86,
+      "withdrawn": 3
+    },
+    "retain": {
+      "corrected": 0,
+      "match": 51,
+      "mismatch": 25,
+      "newErrors": 9,
+      "reopened": 0,
+      "resolved": 16,
+      "reversed": 0,
+      "undecided": 85,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "reverse": {
+      "corrected": 0,
+      "match": 40,
+      "mismatch": 26,
+      "newErrors": 13,
+      "reopened": 3,
+      "resolved": 11,
+      "reversed": 0,
+      "undecided": 95,
+      "unscored": 86,
+      "withdrawn": 6
+    },
+    "revised": {
+      "corrected": 0,
+      "match": 36,
+      "mismatch": 17,
+      "newErrors": 3,
+      "reopened": 2,
+      "resolved": 2,
+      "reversed": 0,
+      "undecided": 108,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "routes": {
+      "corrected": 0,
+      "match": 34,
+      "mismatch": 16,
+      "newErrors": 1,
+      "reopened": 1,
+      "resolved": 0,
+      "reversed": 0,
+      "undecided": 111,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "routine": {
+      "corrected": 1,
+      "match": 58,
+      "mismatch": 25,
+      "newErrors": 11,
+      "reopened": 1,
+      "resolved": 23,
+      "reversed": 0,
+      "undecided": 78,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "satisfied": {
+      "corrected": 3,
+      "match": 42,
+      "mismatch": 41,
+      "newErrors": 19,
+      "reopened": 1,
+      "resolved": 15,
+      "reversed": 10,
+      "undecided": 78,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "scope": {
+      "corrected": 0,
+      "match": 35,
+      "mismatch": 17,
+      "newErrors": 3,
+      "reopened": 2,
+      "resolved": 2,
+      "reversed": 0,
+      "undecided": 109,
+      "unscored": 86,
+      "withdrawn": 2
+    },
+    "scoped": {
+      "corrected": 2,
+      "match": 44,
+      "mismatch": 20,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 7,
+      "reversed": 0,
+      "undecided": 97,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "sequence": {
+      "corrected": 2,
+      "match": 66,
+      "mismatch": 22,
+      "newErrors": 8,
+      "reopened": 1,
+      "resolved": 31,
+      "reversed": 1,
+      "undecided": 73,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "service": {
+      "corrected": 3,
+      "match": 43,
+      "mismatch": 21,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 7,
+      "reversed": 2,
+      "undecided": 97,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "sharedFirst": {
+      "corrected": 0,
+      "match": 41,
+      "mismatch": 20,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 6,
+      "reversed": 0,
+      "undecided": 100,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "sharedRoute": {
+      "corrected": 0,
+      "match": 35,
+      "mismatch": 16,
+      "newErrors": 0,
+      "reopened": 0,
+      "resolved": 0,
+      "reversed": 0,
+      "undecided": 110,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "situated": {
+      "corrected": 0,
+      "match": 49,
+      "mismatch": 23,
+      "newErrors": 9,
+      "reopened": 3,
+      "resolved": 16,
+      "reversed": 1,
+      "undecided": 89,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "specific": {
+      "corrected": 1,
+      "match": 50,
+      "mismatch": 24,
+      "newErrors": 9,
+      "reopened": 2,
+      "resolved": 16,
+      "reversed": 2,
+      "undecided": 87,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "stable": {
+      "corrected": 1,
+      "match": 39,
+      "mismatch": 17,
+      "newErrors": 4,
+      "reopened": 2,
+      "resolved": 5,
+      "reversed": 0,
+      "undecided": 105,
+      "unscored": 86,
+      "withdrawn": 2
+    },
+    "supplement": {
+      "corrected": 2,
+      "match": 47,
+      "mismatch": 23,
+      "newErrors": 9,
+      "reopened": 0,
+      "resolved": 10,
+      "reversed": 0,
+      "undecided": 91,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "unranked": {
+      "corrected": 0,
+      "match": 40,
+      "mismatch": 22,
+      "newErrors": 9,
+      "reopened": 3,
+      "resolved": 8,
+      "reversed": 0,
+      "undecided": 99,
+      "unscored": 86,
+      "withdrawn": 3
+    },
+    "uptake": {
+      "corrected": 1,
+      "match": 48,
+      "mismatch": 22,
+      "newErrors": 9,
+      "reopened": 2,
+      "resolved": 13,
+      "reversed": 0,
+      "undecided": 91,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "variety": {
+      "corrected": 0,
+      "match": 49,
+      "mismatch": 23,
+      "newErrors": 9,
+      "reopened": 3,
+      "resolved": 16,
+      "reversed": 1,
+      "undecided": 89,
+      "unscored": 86,
+      "withdrawn": 1
+    },
+    "verify": {
+      "corrected": 1,
+      "match": 50,
+      "mismatch": 24,
+      "newErrors": 9,
+      "reopened": 2,
+      "resolved": 16,
+      "reversed": 2,
+      "undecided": 87,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "weakThenPartial": {
+      "corrected": 2,
+      "match": 56,
+      "mismatch": 21,
+      "newErrors": 7,
+      "reopened": 0,
+      "resolved": 19,
+      "reversed": 0,
+      "undecided": 84,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "weaker": {
+      "corrected": 2,
+      "match": 56,
+      "mismatch": 21,
+      "newErrors": 7,
+      "reopened": 0,
+      "resolved": 19,
+      "reversed": 0,
+      "undecided": 84,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "wideCheck": {
+      "corrected": 2,
+      "match": 47,
+      "mismatch": 23,
+      "newErrors": 9,
+      "reopened": 0,
+      "resolved": 10,
+      "reversed": 0,
+      "undecided": 91,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "wider": {
+      "corrected": 5,
+      "match": 63,
+      "mismatch": 19,
+      "newErrors": 7,
+      "reopened": 0,
+      "resolved": 24,
+      "reversed": 1,
+      "undecided": 79,
+      "unscored": 86,
+      "withdrawn": 0
+    },
+    "withhold": {
+      "corrected": 0,
+      "match": 0,
+      "mismatch": 8,
+      "newErrors": 5,
+      "reopened": 13,
+      "resolved": 0,
+      "reversed": 0,
+      "undecided": 153,
+      "unscored": 86,
+      "withdrawn": 35
+    }
+  },
+  "prior": {
+    "access": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "accountGiven": {
+      "corrected": 12,
+      "match": 166,
+      "mismatch": 44,
+      "newErrors": 16,
+      "reopened": 0,
+      "resolved": 78,
+      "reversed": 1,
+      "undecided": 150,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "advice": {
+      "corrected": 14,
+      "match": 161,
+      "mismatch": 26,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "answerOutstanding": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 31,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 1,
+      "undecided": 168,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "arrangements": {
+      "corrected": 13,
+      "match": 172,
+      "mismatch": 39,
+      "newErrors": 13,
+      "reopened": 0,
+      "resolved": 82,
+      "reversed": 0,
+      "undecided": 149,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "askHow": {
+      "corrected": 14,
+      "match": 172,
+      "mismatch": 39,
+      "newErrors": 14,
+      "reopened": 0,
+      "resolved": 81,
+      "reversed": 0,
+      "undecided": 149,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.available": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.exposure": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.expression": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.fee": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.manual": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.more": {
+      "corrected": 13,
+      "match": 162,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 0,
+      "undecided": 171,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.novel": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.offer": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 1,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.prompt": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.urgent": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "autonomy": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "care": {
+      "corrected": 5,
+      "match": 154,
+      "mismatch": 40,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 0,
+      "undecided": 166,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "caution": {
+      "corrected": 17,
+      "match": 165,
+      "mismatch": 33,
+      "newErrors": 7,
+      "reopened": 0,
+      "resolved": 75,
+      "reversed": 4,
+      "undecided": 162,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "checkPrice": {
+      "corrected": 13,
+      "match": 164,
+      "mismatch": 35,
+      "newErrors": 8,
+      "reopened": 0,
+      "resolved": 75,
+      "reversed": 1,
+      "undecided": 161,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "checkThisOffer": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 69,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "connection": {
+      "corrected": 12,
+      "match": 156,
+      "mismatch": 31,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 67,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "currentCheck": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "differentFocus": {
+      "corrected": 15,
+      "match": 160,
+      "mismatch": 31,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 4,
+      "undecided": 169,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "discovery": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "duty": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "economy": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "endpoints": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "engagement": {
+      "corrected": 14,
+      "match": 180,
+      "mismatch": 42,
+      "newErrors": 16,
+      "reopened": 0,
+      "resolved": 90,
+      "reversed": 1,
+      "undecided": 138,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.breach": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.careRequest": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.commitment": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 69,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.expense": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.exposure": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.friction": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.imbalance": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.loss": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.priorLimit": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.relaxed": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.repeat": {
+      "corrected": 13,
+      "match": 158,
+      "mismatch": 29,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 68,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.request": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.requestLoad": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.risk": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.strained": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "fairness": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.advice": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.avoid": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.dislike": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.dispute": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.fear": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.goal": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.harm": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.need": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.policy": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 1,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.prior": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 69,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.regret": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.request": {
+      "corrected": 13,
+      "match": 156,
+      "mismatch": 31,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 67,
+      "reversed": 1,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.required": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.routine": {
+      "corrected": 13,
+      "match": 157,
+      "mismatch": 30,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 68,
+      "reversed": 1,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.taste": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "financialResilience": {
+      "corrected": 12,
+      "match": 161,
+      "mismatch": 33,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 0,
+      "undecided": 166,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "flexibleGift": {
+      "corrected": 16,
+      "match": 167,
+      "mismatch": 26,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 75,
+      "reversed": 1,
+      "undecided": 167,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "function": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "givingHistory": {
+      "corrected": 12,
+      "match": 171,
+      "mismatch": 39,
+      "newErrors": 12,
+      "reopened": 0,
+      "resolved": 82,
+      "reversed": 0,
+      "undecided": 150,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "health": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "helpAim": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "impactUnanswered": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "income": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "infrequentGiving": {
+      "corrected": 14,
+      "match": 159,
+      "mismatch": 31,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 2,
+      "undecided": 170,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "methodBeforeStudy": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "noncashPractice": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 29,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 1,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "otherPriority": {
+      "corrected": 15,
+      "match": 160,
+      "mismatch": 32,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 73,
+      "reversed": 5,
+      "undecided": 168,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "partialOpportunity": {
+      "corrected": 14,
+      "match": 170,
+      "mismatch": 38,
+      "newErrors": 12,
+      "reopened": 0,
+      "resolved": 80,
+      "reversed": 1,
+      "undecided": 152,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "pastSuffices": {
+      "corrected": 16,
+      "match": 159,
+      "mismatch": 51,
+      "newErrors": 15,
+      "reopened": 0,
+      "resolved": 79,
+      "reversed": 13,
+      "undecided": 150,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "path.avoidUncertainty": {
+      "corrected": 16,
+      "match": 164,
+      "mismatch": 30,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 74,
+      "reversed": 3,
+      "undecided": 166,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "path.help": {
+      "corrected": 7,
+      "match": 160,
+      "mismatch": 34,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 76,
+      "reversed": 0,
+      "undecided": 166,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "path.opportunityCost": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 35,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 3,
+      "undecided": 166,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "path.protectReserve": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 32,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 167,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "path.verification": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 1,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "payConcern": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 29,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 170,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "peerExample": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 29,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 170,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "pendingCheck": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "perceivedCost": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "pleasure": {
+      "corrected": 12,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "praise": {
+      "corrected": 10,
+      "match": 176,
+      "mismatch": 55,
+      "newErrors": 25,
+      "reopened": 0,
+      "resolved": 90,
+      "reversed": 1,
+      "undecided": 129,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "preservation": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "priorCheck": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 1,
+      "undecided": 171,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "priorCommitment": {
+      "corrected": 12,
+      "match": 146,
+      "mismatch": 34,
+      "newErrors": 6,
+      "reopened": 2,
+      "resolved": 61,
+      "reversed": 3,
+      "undecided": 180,
+      "unscored": 46,
+      "withdrawn": 2
+    },
+    "progress": {
+      "corrected": 12,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "recipientReaction": {
+      "corrected": 14,
+      "match": 167,
+      "mismatch": 32,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 77,
+      "reversed": 1,
+      "undecided": 161,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "reliability": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 30,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 1,
+      "undecided": 171,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "relief": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 28,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "repeatGiving": {
+      "corrected": 12,
+      "match": 166,
+      "mismatch": 31,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 77,
+      "reversed": 0,
+      "undecided": 163,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "reputation": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "research": {
+      "corrected": 13,
+      "match": 158,
+      "mismatch": 30,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 69,
+      "reversed": 1,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "researchPlan": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 30,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 1,
+      "undecided": 171,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "reserve": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 32,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 167,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "sectorCaution": {
+      "corrected": 15,
+      "match": 163,
+      "mismatch": 30,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 73,
+      "reversed": 2,
+      "undecided": 167,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "security": {
+      "corrected": 12,
+      "match": 161,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 171,
+      "unscored": 46,
+      "withdrawn": 0
+    },
+    "separateChannel": {
+      "corrected": 14,
+      "match": 162,
+      "mismatch": 28,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 170,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "serviceInstead": {
+      "corrected": 14,
+      "match": 158,
+      "mismatch": 29,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 3,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "simplicity": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "specificDoubt": {
+      "corrected": 14,
+      "match": 161,
+      "mismatch": 27,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "sustainBond": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 1,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "tailoring": {
+      "corrected": 12,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "taskMethod": {
+      "corrected": 14,
+      "match": 166,
+      "mismatch": 29,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 75,
+      "reversed": 0,
+      "undecided": 165,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "trustRequirement": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "unmetCondition": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "valuedHelp": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 69,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "valuedImpact": {
+      "corrected": 13,
+      "match": 163,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 74,
+      "reversed": 1,
+      "undecided": 169,
+      "unscored": 46,
+      "withdrawn": 1
+    }
+  },
+  "priority": {
+    "access": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "accountGiven": {
+      "corrected": 12,
+      "match": 166,
+      "mismatch": 44,
+      "newErrors": 16,
+      "reopened": 0,
+      "resolved": 78,
+      "reversed": 1,
+      "undecided": 150,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "advice": {
+      "corrected": 14,
+      "match": 161,
+      "mismatch": 26,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "answerOutstanding": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 31,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 1,
+      "undecided": 168,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "arrangements": {
+      "corrected": 13,
+      "match": 172,
+      "mismatch": 39,
+      "newErrors": 13,
+      "reopened": 0,
+      "resolved": 82,
+      "reversed": 0,
+      "undecided": 149,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "askHow": {
+      "corrected": 14,
+      "match": 172,
+      "mismatch": 39,
+      "newErrors": 14,
+      "reopened": 0,
+      "resolved": 81,
+      "reversed": 0,
+      "undecided": 149,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.available": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.exposure": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.expression": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.fee": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.manual": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.more": {
+      "corrected": 13,
+      "match": 162,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 0,
+      "undecided": 171,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.novel": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.offer": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 1,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.prompt": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "attribute.urgent": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "autonomy": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "care": {
+      "corrected": 5,
+      "match": 154,
+      "mismatch": 40,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 0,
+      "undecided": 166,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "caution": {
+      "corrected": 17,
+      "match": 165,
+      "mismatch": 33,
+      "newErrors": 7,
+      "reopened": 0,
+      "resolved": 75,
+      "reversed": 4,
+      "undecided": 162,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "checkPrice": {
+      "corrected": 13,
+      "match": 164,
+      "mismatch": 35,
+      "newErrors": 8,
+      "reopened": 0,
+      "resolved": 75,
+      "reversed": 1,
+      "undecided": 161,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "checkThisOffer": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 69,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "connection": {
+      "corrected": 12,
+      "match": 156,
+      "mismatch": 31,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 67,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "currentCheck": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "differentFocus": {
+      "corrected": 15,
+      "match": 160,
+      "mismatch": 31,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 4,
+      "undecided": 169,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "discovery": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "duty": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "economy": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "endpoints": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "engagement": {
+      "corrected": 14,
+      "match": 180,
+      "mismatch": 42,
+      "newErrors": 16,
+      "reopened": 0,
+      "resolved": 90,
+      "reversed": 1,
+      "undecided": 138,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.breach": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.careRequest": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.commitment": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 69,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.expense": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.exposure": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.friction": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.imbalance": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.loss": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.priorLimit": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.relaxed": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.repeat": {
+      "corrected": 13,
+      "match": 158,
+      "mismatch": 29,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 68,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.request": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.requestLoad": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.risk": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "event.strained": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "fairness": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.advice": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.avoid": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.dislike": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.dispute": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.fear": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.goal": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.harm": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.need": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.policy": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 1,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.prior": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 69,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.regret": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.request": {
+      "corrected": 13,
+      "match": 156,
+      "mismatch": 31,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 67,
+      "reversed": 1,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.required": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.routine": {
+      "corrected": 13,
+      "match": 157,
+      "mismatch": 30,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 68,
+      "reversed": 1,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "feature.taste": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "financialResilience": {
+      "corrected": 12,
+      "match": 161,
+      "mismatch": 33,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 0,
+      "undecided": 166,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "flexibleGift": {
+      "corrected": 16,
+      "match": 167,
+      "mismatch": 26,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 75,
+      "reversed": 1,
+      "undecided": 167,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "function": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "givingHistory": {
+      "corrected": 12,
+      "match": 171,
+      "mismatch": 39,
+      "newErrors": 12,
+      "reopened": 0,
+      "resolved": 82,
+      "reversed": 0,
+      "undecided": 150,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "health": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "helpAim": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "impactUnanswered": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "income": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "infrequentGiving": {
+      "corrected": 14,
+      "match": 159,
+      "mismatch": 31,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 2,
+      "undecided": 170,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "methodBeforeStudy": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "noncashPractice": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 29,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 1,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "otherPriority": {
+      "corrected": 15,
+      "match": 160,
+      "mismatch": 32,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 73,
+      "reversed": 5,
+      "undecided": 168,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "partialOpportunity": {
+      "corrected": 14,
+      "match": 170,
+      "mismatch": 38,
+      "newErrors": 12,
+      "reopened": 0,
+      "resolved": 80,
+      "reversed": 1,
+      "undecided": 152,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "pastSuffices": {
+      "corrected": 16,
+      "match": 159,
+      "mismatch": 51,
+      "newErrors": 15,
+      "reopened": 0,
+      "resolved": 79,
+      "reversed": 13,
+      "undecided": 150,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "path.avoidUncertainty": {
+      "corrected": 16,
+      "match": 164,
+      "mismatch": 30,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 74,
+      "reversed": 3,
+      "undecided": 166,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "path.help": {
+      "corrected": 7,
+      "match": 160,
+      "mismatch": 34,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 76,
+      "reversed": 0,
+      "undecided": 166,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "path.opportunityCost": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 35,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 3,
+      "undecided": 166,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "path.protectReserve": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 32,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 167,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "path.verification": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 1,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "payConcern": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 29,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 170,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "peerExample": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 29,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 170,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "pendingCheck": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "perceivedCost": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "pleasure": {
+      "corrected": 12,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "praise": {
+      "corrected": 10,
+      "match": 176,
+      "mismatch": 55,
+      "newErrors": 25,
+      "reopened": 0,
+      "resolved": 90,
+      "reversed": 1,
+      "undecided": 129,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "preservation": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "priorCheck": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 72,
+      "reversed": 1,
+      "undecided": 171,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "priorCommitment": {
+      "corrected": 12,
+      "match": 146,
+      "mismatch": 34,
+      "newErrors": 6,
+      "reopened": 2,
+      "resolved": 61,
+      "reversed": 3,
+      "undecided": 180,
+      "unscored": 46,
+      "withdrawn": 2
+    },
+    "progress": {
+      "corrected": 12,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "recipientReaction": {
+      "corrected": 14,
+      "match": 167,
+      "mismatch": 32,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 77,
+      "reversed": 1,
+      "undecided": 161,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "reliability": {
+      "corrected": 18,
+      "match": 168,
+      "mismatch": 61,
+      "newErrors": 27,
+      "reopened": 0,
+      "resolved": 86,
+      "reversed": 13,
+      "undecided": 131,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "relief": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 28,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "repeatGiving": {
+      "corrected": 12,
+      "match": 166,
+      "mismatch": 31,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 77,
+      "reversed": 0,
+      "undecided": 163,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "reputation": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "research": {
+      "corrected": 13,
+      "match": 158,
+      "mismatch": 30,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 69,
+      "reversed": 1,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "researchPlan": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 30,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 1,
+      "undecided": 171,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "reserve": {
+      "corrected": 13,
+      "match": 161,
+      "mismatch": 32,
+      "newErrors": 6,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 167,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "sectorCaution": {
+      "corrected": 15,
+      "match": 163,
+      "mismatch": 30,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 73,
+      "reversed": 2,
+      "undecided": 167,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "security": {
+      "corrected": 12,
+      "match": 161,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 171,
+      "unscored": 46,
+      "withdrawn": 0
+    },
+    "separateChannel": {
+      "corrected": 14,
+      "match": 162,
+      "mismatch": 28,
+      "newErrors": 3,
+      "reopened": 0,
+      "resolved": 71,
+      "reversed": 0,
+      "undecided": 170,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "serviceInstead": {
+      "corrected": 14,
+      "match": 158,
+      "mismatch": 29,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 3,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "simplicity": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "specificDoubt": {
+      "corrected": 14,
+      "match": 161,
+      "mismatch": 27,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 172,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "sustainBond": {
+      "corrected": 12,
+      "match": 143,
+      "mismatch": 47,
+      "newErrors": 10,
+      "reopened": 0,
+      "resolved": 64,
+      "reversed": 10,
+      "undecided": 170,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "tailoring": {
+      "corrected": 12,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "taskMethod": {
+      "corrected": 14,
+      "match": 166,
+      "mismatch": 29,
+      "newErrors": 4,
+      "reopened": 0,
+      "resolved": 75,
+      "reversed": 0,
+      "undecided": 165,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "trustRequirement": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "unmetCondition": {
+      "corrected": 13,
+      "match": 160,
+      "mismatch": 27,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 70,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "valuedHelp": {
+      "corrected": 13,
+      "match": 159,
+      "mismatch": 28,
+      "newErrors": 2,
+      "reopened": 0,
+      "resolved": 69,
+      "reversed": 0,
+      "undecided": 173,
+      "unscored": 46,
+      "withdrawn": 1
+    },
+    "valuedImpact": {
+      "corrected": 13,
+      "match": 163,
+      "mismatch": 28,
+      "newErrors": 1,
+      "reopened": 0,
+      "resolved": 74,
+      "reversed": 1,
+      "undecided": 169,
+      "unscored": 46,
+      "withdrawn": 1
+    }
+  },
+  "priorityOnly": [
+    "PFG-12315",
+    "PFG-7271"
+  ],
+  "reached": 187,
+  "scored": 360,
+  "stages": {
+    "events": 71,
+    "final": 0,
+    "first priority": 2,
+    "inquiries": 9,
+    "none": 95,
+    "routes": 9,
+    "scope": 19,
+    "second priority": 1,
+    "translation": 76
+  },
+  "timing": {
+    "after": {
+      "changed": 72,
+      "newDirection": 34,
+      "noReply": 15,
+      "positions": {
+        "different": 28,
+        "same": 89,
+        "unknown": 62
+      },
+      "total": 179,
+      "unique": 21
+    },
+    "all": {
+      "changed": 99,
+      "newDirection": 35,
+      "noReply": 15,
+      "positions": {
+        "different": 33,
+        "same": 128,
+        "unknown": 86
+      },
+      "total": 247,
+      "unique": 21
+    },
+    "failed": {
+      "changed": 81,
+      "newDirection": 35,
+      "noReply": 15,
+      "positions": {
+        "different": 32,
+        "same": 97,
+        "unknown": 71
+      },
+      "total": 200,
+      "unique": 21
+    },
+    "unsupported": {
+      "changed": 37,
+      "newDirection": 18,
+      "noReply": 15,
+      "positions": {
+        "different": 15,
+        "same": 41,
+        "unknown": 29
+      },
+      "total": 85,
+      "unique": 10
+    }
+  },
+  "total": 406,
+  "unscored": 46,
+  "withoutSupport": 95
+}

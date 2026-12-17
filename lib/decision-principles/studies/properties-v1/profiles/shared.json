@@ -1,0 +1,424 @@
+{
+  "externalReasons": [],
+  "facts": [
+    "cleared",
+    "outstanding",
+    "actor.methodQuestion",
+    "merit",
+    "defect",
+    "reputation",
+    "scope.before",
+    "scope.plan",
+    "scope.after",
+    "scope.habit",
+    "scope.willing",
+    "scope.standard",
+    "basis.required",
+    "basis.avoid",
+    "basis.goal",
+    "basis.regret",
+    "basis.fear",
+    "basis.dislike",
+    "basis.taste",
+    "basis.need",
+    "basis.harm",
+    "basis.dispute",
+    "basis.routine",
+    "basis.prior",
+    "basis.policy",
+    "basis.request",
+    "basis.advice",
+    "basis.change",
+    "event.met",
+    "event.loss",
+    "event.request",
+    "event.breach",
+    "event.repeat",
+    "event.careRequest",
+    "event.commitment",
+    "event.access",
+    "event.friction",
+    "event.priorLimit",
+    "event.risk",
+    "event.requestLoad",
+    "event.strained",
+    "event.imbalance",
+    "event.relaxed",
+    "event.exposure",
+    "event.expense",
+    "attribute.fee",
+    "attribute.urgent",
+    "attribute.exposure",
+    "attribute.expression",
+    "attribute.manual",
+    "attribute.offer",
+    "attribute.novel",
+    "attribute.available",
+    "attribute.more",
+    "attribute.prompt"
+  ],
+  "flags": [
+    "participates",
+    "feature",
+    "circumstance",
+    "attribute",
+    "clearance"
+  ],
+  "measures": [
+    "cost",
+    "duration",
+    "quality",
+    "level"
+  ],
+  "parameters": {
+    "considerPlans": true,
+    "prioritizePlans": true,
+    "considerEvents": true,
+    "considerAttributes": true,
+    "requireClearance": false,
+    "enforceCost": false,
+    "enforceDuration": false,
+    "enforceQuality": false,
+    "costLimit": 0,
+    "durationLimit": 0,
+    "qualityFloor": 0,
+    "lowEndpoint": 1,
+    "highEndpoint": 5
+  },
+  "definitions": [
+    {"name": "scheduledReview", "gate": {"all": ["scope.plan", "@considerPlans"], "unlessPresent": ["cleared"]}},
+    {"name": "currentReview", "gate": {"any": [["scope.before", "scheduledReview"]], "unlessPresent": ["cleared"]}},
+    {"name": "planApplies", "gate": {"all": ["scheduledReview"], "unlessPresent": ["actor.methodQuestion"]}},
+    {"name": "decisionReview", "gate": {"any": [["scope.before", "planApplies"]], "unlessPresent": ["cleared"]}},
+    {"name": "equalPlan", "gate": {"all": ["planApplies"], "unlessPresent": ["@prioritizePlans"]}}
+  ],
+  "requirements": [
+    {"field": "clearance", "test": "present", "gate": {"all": ["@requireClearance"]}},
+    {"field": "cost", "test": "atMost", "limit": "costLimit", "gate": {"all": ["@enforceCost"]}},
+    {"field": "duration", "test": "atMost", "limit": "durationLimit", "gate": {"all": ["@enforceDuration"]}},
+    {"field": "quality", "test": "atLeast", "limit": "qualityFloor", "gate": {"all": ["@enforceQuality"]}}
+  ],
+  "families": [
+    {
+      "criteria": [
+        {
+          "field": "feature",
+          "test": "present"
+        }
+      ],
+      "bindings": [
+        {
+          "fact": "basis.required",
+          "name": "feature.required",
+          "group": "conditions"
+        },
+        {
+          "fact": "basis.goal",
+          "name": "feature.goal",
+          "group": "personal"
+        },
+        {
+          "fact": "basis.regret",
+          "name": "feature.regret",
+          "group": "personal"
+        },
+        {
+          "fact": "basis.taste",
+          "name": "feature.taste",
+          "group": "circumstances"
+        },
+        {
+          "fact": "basis.need",
+          "name": "feature.need",
+          "group": "circumstances"
+        },
+        {
+          "fact": "basis.routine",
+          "name": "feature.routine",
+          "group": "practices"
+        },
+        {
+          "fact": "basis.prior",
+          "name": "feature.prior",
+          "group": "practices"
+        },
+        {
+          "fact": "basis.policy",
+          "name": "feature.policy",
+          "group": "requests"
+        },
+        {
+          "fact": "basis.request",
+          "name": "feature.request",
+          "group": "requests"
+        },
+        {
+          "fact": "basis.advice",
+          "name": "feature.advice",
+          "group": "requests"
+        }
+      ]
+    },
+    {
+      "criteria": [
+        {
+          "field": "feature",
+          "test": "absent"
+        }
+      ],
+      "bindings": [
+        {
+          "fact": "basis.avoid",
+          "name": "feature.avoid",
+          "group": "conditions"
+        },
+        {
+          "fact": "basis.fear",
+          "name": "feature.fear",
+          "group": "personal"
+        },
+        {
+          "fact": "basis.dislike",
+          "name": "feature.dislike",
+          "group": "personal"
+        },
+        {
+          "fact": "basis.harm",
+          "name": "feature.harm",
+          "group": "circumstances"
+        },
+        {
+          "fact": "basis.dispute",
+          "name": "feature.dispute",
+          "group": "circumstances"
+        },
+        {
+          "fact": "basis.routine",
+          "name": "feature.routine",
+          "group": "opposites"
+        },
+        {
+          "fact": "basis.prior",
+          "name": "feature.prior",
+          "group": "opposites"
+        },
+        {
+          "fact": "basis.change",
+          "name": "feature.change",
+          "group": "opposites"
+        }
+      ]
+    },
+    {
+      "criteria": [
+        {
+          "field": "circumstance",
+          "test": "present"
+        }
+      ],
+      "bindings": [
+        {
+          "fact": "event.loss",
+          "name": "event.loss",
+          "group": "events"
+        },
+        {
+          "fact": "event.request",
+          "name": "event.request",
+          "group": "events"
+        },
+        {
+          "fact": "event.breach",
+          "name": "event.breach",
+          "group": "events"
+        },
+        {
+          "fact": "event.repeat",
+          "name": "event.repeat",
+          "group": "events"
+        },
+        {
+          "fact": "event.careRequest",
+          "name": "event.careRequest",
+          "group": "events"
+        },
+        {
+          "fact": "event.commitment",
+          "name": "event.commitment",
+          "group": "events"
+        },
+        {
+          "fact": "event.access",
+          "name": "event.access",
+          "group": "events"
+        }
+      ],
+      "gate": {
+        "all": [
+          "@considerEvents"
+        ]
+      }
+    },
+    {
+      "criteria": [
+        {
+          "field": "circumstance",
+          "test": "absent"
+        }
+      ],
+      "bindings": [
+        {
+          "fact": "event.friction",
+          "name": "event.friction",
+          "group": "events"
+        },
+        {
+          "fact": "event.priorLimit",
+          "name": "event.priorLimit",
+          "group": "events"
+        },
+        {
+          "fact": "event.risk",
+          "name": "event.risk",
+          "group": "events"
+        },
+        {
+          "fact": "event.requestLoad",
+          "name": "event.requestLoad",
+          "group": "events"
+        },
+        {
+          "fact": "event.strained",
+          "name": "event.strained",
+          "group": "events"
+        },
+        {
+          "fact": "event.imbalance",
+          "name": "event.imbalance",
+          "group": "events"
+        },
+        {
+          "fact": "event.relaxed",
+          "name": "event.relaxed",
+          "group": "events"
+        },
+        {
+          "fact": "event.exposure",
+          "name": "event.exposure",
+          "group": "events"
+        },
+        {
+          "fact": "event.expense",
+          "name": "event.expense",
+          "group": "events"
+        }
+      ],
+      "gate": {
+        "all": [
+          "@considerEvents"
+        ]
+      }
+    },
+    {
+      "criteria": [
+        {
+          "field": "attribute",
+          "test": "present"
+        }
+      ],
+      "bindings": [
+        {
+          "fact": "attribute.urgent",
+          "name": "attribute.urgent",
+          "group": "attributes"
+        },
+        {
+          "fact": "attribute.expression",
+          "name": "attribute.expression",
+          "group": "attributes"
+        },
+        {
+          "fact": "attribute.manual",
+          "name": "attribute.manual",
+          "group": "attributes"
+        },
+        {
+          "fact": "attribute.offer",
+          "name": "attribute.offer",
+          "group": "attributes"
+        },
+        {
+          "fact": "attribute.novel",
+          "name": "attribute.novel",
+          "group": "attributes"
+        },
+        {
+          "fact": "attribute.available",
+          "name": "attribute.available",
+          "group": "attributes"
+        },
+        {
+          "fact": "attribute.more",
+          "name": "attribute.more",
+          "group": "attributes"
+        },
+        {
+          "fact": "attribute.prompt",
+          "name": "attribute.prompt",
+          "group": "attributes"
+        }
+      ],
+      "gate": {
+        "all": [
+          "@considerAttributes"
+        ]
+      }
+    },
+    {
+      "criteria": [
+        {
+          "field": "attribute",
+          "test": "absent"
+        }
+      ],
+      "bindings": [
+        {
+          "fact": "attribute.fee",
+          "name": "attribute.fee",
+          "group": "attributes"
+        },
+        {
+          "fact": "attribute.exposure",
+          "name": "attribute.exposure",
+          "group": "attributes"
+        }
+      ],
+      "gate": {
+        "all": [
+          "@considerAttributes"
+        ]
+      }
+    }
+  ],
+  "rules": [
+    {"name": "unmetCondition", "group": "prerequisite", "criteria": [{"field": "participates", "test": "absent"}], "gate": {"all": ["scope.before", "outstanding"], "unlessPresent": ["cleared"]}},
+    {"name": "checkThisOffer", "group": "intended", "criteria": [{"field": "participates", "test": "absent"}], "gate": {"all": ["currentReview"]}},
+    {"name": "currentCheck", "group": "investigation", "criteria": [{"field": "participates", "test": "absent"}], "gate": {"all": ["decisionReview"]}},
+    {"name": "endpoints", "group": "rating", "criteria": [{"field": "level", "test": "above", "limit": "lowEndpoint", "gate": {"all": ["merit"]}}, {"field": "level", "test": "below", "limit": "highEndpoint", "gate": {"all": ["defect"]}}]},
+    {"name": "reputation", "group": "priorQuality", "criteria": [{"field": "level", "test": "highest"}], "gate": {"all": ["reputation"]}}
+  ],
+  "steps": [
+    {"name": "currentSituation", "op": "collect", "inputs": ["events", "rating"]},
+    {"name": "newCircumstances", "op": "collect", "inputs": ["currentSituation"], "drop": [{"names": ["event.repeat"], "gate": {}}]},
+    {"name": "chargesAndDeadlines", "op": "collect", "inputs": ["attributes"], "only": ["attribute.urgent", "attribute.fee"]},
+    {"name": "directAttribute", "op": "collect", "inputs": ["attributes"], "only": ["attribute.exposure", "attribute.expression", "attribute.novel", "attribute.manual", "attribute.prompt", "attribute.available"]},
+    {"name": "priorityReview", "op": "collect", "inputs": ["investigation"], "gate": {"unlessPresent": ["equalPlan"]}},
+    {"name": "equalReview", "op": "collect", "inputs": ["investigation"], "gate": {"all": ["equalPlan"]}},
+    {"name": "localChange", "op": "first", "inputs": ["chargesAndDeadlines", "newCircumstances", "priorityReview"]},
+    {"name": "sharedContext", "op": "collect", "inputs": ["circumstances", "conditions", "personal", "equalReview"]},
+    {"name": "choice", "op": "first", "inputs": ["prerequisite", "localChange", "directAttribute", "sharedContext", "practices"]}
+  ],
+  "outputs": [
+    "choice"
+  ]
+}

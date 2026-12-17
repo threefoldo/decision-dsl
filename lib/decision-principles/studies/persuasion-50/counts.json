@@ -1,0 +1,96 @@
+{
+  "control": {
+    "n": 23
+  },
+  "explicit": {
+    "alwaysUncertain": {
+      "open": 8
+    },
+    "both": {
+      "contrary": 2,
+      "open": 4,
+      "single": 2
+    },
+    "canSpare": {
+      "contrary": 2,
+      "open": 4,
+      "single": 2
+    },
+    "changed": [
+      "17466"
+    ],
+    "deliveryOnly": {
+      "contrary": 3,
+      "open": 3,
+      "single": 2
+    },
+    "equalBenefit": {
+      "open": 8
+    },
+    "n": 8,
+    "needAll": {
+      "contrary": 3,
+      "open": 3,
+      "single": 2
+    },
+    "observed": {
+      "G": 4,
+      "K": 4
+    },
+    "original": {
+      "contrary": 3,
+      "open": 3,
+      "single": 2
+    },
+    "reserveOnly": {
+      "contrary": 2,
+      "open": 4,
+      "single": 2
+    }
+  },
+  "request": {
+    "alwaysUncertain": {
+      "open": 19
+    },
+    "both": {
+      "open": 18,
+      "single": 1
+    },
+    "canSpare": {
+      "open": 18,
+      "single": 1
+    },
+    "changed": [
+      "8220",
+      "18784",
+      "1959",
+      "16166"
+    ],
+    "deliveryOnly": {
+      "open": 17,
+      "single": 2
+    },
+    "equalBenefit": {
+      "open": 19
+    },
+    "n": 19,
+    "needAll": {
+      "open": 17,
+      "single": 2
+    },
+    "observed": {
+      "G": 13,
+      "K": 6
+    },
+    "original": {
+      "contrary": 1,
+      "open": 14,
+      "single": 4
+    },
+    "reserveOnly": {
+      "contrary": 1,
+      "open": 15,
+      "single": 3
+    }
+  }
+}

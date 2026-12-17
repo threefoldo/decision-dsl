@@ -56,9 +56,23 @@ entries:
   - {id: verify-narrative-graph-events, version: "2.1", kind: check, file: lib/decision-principles/studies/narrative-graph-v2-1/Check.lean, status: in use}
   - {id: check-narrative-graph-scale, version: "2.1", kind: check, file: lib/decision-principles/studies/narrative-graph-v2-1/test_scale.py, status: in use, latest_test: "lib/decision-principles/studies/narrative-graph-v2-1/summary.json"}
 
+  # DecisionDSL v2 Survey Reversal (Constrained NarrativeGraph Search + Verified Derived Rules)
+  - {id: survey-story-propose, version: "1.0", kind: skill, file: .claude/skills/survey-story-propose/SKILL.md, status: in use}
+  - {id: survey-kb-update, version: "1.0", kind: skill, file: .claude/skills/survey-kb-update/SKILL.md, status: in use}
+  - {id: survey-rule-derive, version: "1.0", kind: skill, file: .claude/skills/survey-rule-derive/SKILL.md, status: in use}
+  - {id: survey-reasoning-audit, version: "1.0", kind: skill, file: .claude/skills/survey-reasoning-audit/SKILL.md, status: in use}
+  - {id: verify-survey-reversal-v1, version: "1.0", kind: check, file: lib/decision-principles/studies/survey-reversal-v1/Verify.lean, status: in use}
+  - {id: check-survey-reversal-v1, version: "1.0", kind: check, file: lib/decision-principles/studies/survey-reversal-v1/test_survey_reversal.py, status: in use, latest_test: "lib/decision-principles/studies/survey-reversal-v1/summary.json"}
+
   # DecisionDSL translation and deterministic execution
-  - {id: decision-translate, version: "1.0", kind: skill, file: .claude/skills/decision-translate/SKILL.md, status: in use}
+  - {id: decision-translate, version: "1.2", kind: skill, file: .claude/skills/decision-translate/SKILL.md, status: in use}
   - {id: case-input, version: "1", kind: skill, file: pages/case_runs.py, status: in use}
+  - {id: case-batch, version: "1", kind: skill, file: pages/batch_runs.py, status: in use}
+  - {id: check-case-batch, version: "1", kind: check, file: pages/test_batch_runs.py, status: in use}
+  - {id: check-reasoning-library, version: "1", kind: check, file: lib/decision-principles/studies/verification-v1/verify.py, status: in use, latest_test: "lib/decision-principles/studies/verification-v1/test_verification.py"}
+  - {id: revisit-missed-choices, version: "1", kind: check, file: lib/decision-principles/studies/repair-v1/revisit.py, status: in use, latest_test: "lib/decision-principles/studies/repair-v1/test_repair.py"}
+  - {id: check-task-properties, version: "1", kind: check, file: lib/decision-principles/studies/properties-v1/replay.py, status: in use, latest_test: "lib/decision-principles/studies/properties-v1/test_properties.py"}
+  - {id: check-source-reading, version: "1", kind: check, file: lib/decision-principles/studies/narrative-review/independent.py, status: in use, latest_test: "lib/decision-principles/studies/narrative-review/test_review.py"}
   - {id: case-trace, version: "1", kind: skill, file: pages/CaseTrace.lean, status: in use}
   - {id: build-pages, version: "2", kind: skill, file: pages/build_pages.py, status: in use}
   - {id: check-cases-and-pages, version: "1", kind: check, file: pages/test_pages.py, status: in use}

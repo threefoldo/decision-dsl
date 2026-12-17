@@ -1,0 +1,689 @@
+{
+ "format": "ratchet-notebook/1",
+ "project": "decision-dsl",
+ "machine": "norman-msi49",
+ "dir_path": "",
+ "settings": {
+  "backend": "codex",
+  "mode": "ask",
+  "style": "learning",
+  "model": "",
+  "effort": "",
+  "dialog_tools": true,
+  "rlm": true,
+  "subagent_backend": "",
+  "subagent_model": ""
+ },
+ "title": "1216-family-visit-revision-claude",
+ "updated_at": "2026-12-17T00:39:30.611Z",
+ "cells": [
+  {
+   "id": "c_89f2ea98",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "# The family visit · Find the mistake, then fix the data or the rule\n\n[HappyDB 78836](https://ratchet.reasonrig.com/projects/decision-dsl/p/case-78836.html) · [Walk through the earlier Interaction code](https://ratchet.reasonrig.com/notebooks/project/decision-dsl?file=1216-family-visit.rnb.json) · 16 December 2026\n\n**Problem statement.** Visiting family for Easter meant driving six hours each way. The writer had planned to **stay away (B)** because of the drive. They changed their mind and **drove home (A)**. Why does the first forecast miss the trip, and which change can we defend?\n\n**Later outcome.** The writer reported no regrets.\n\nHere is the result for the policy that allows a default and gives neither reason priority.\n\n| What we ran | Forecast | Against the trip | Other 360 scored decisions |\n|---|---|---|---|\n| Shipped rules | B | Wrong | Starting point |\n| + The fact about time together on each option and a rule that reads the holiday | A and B | Undecided | None changed |\n| + A priority of time together over the drive | A | Match | Never used, so untested |\n\nThe third row matches, and we still stop at the second. The notebook shows why."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_e2ad0ffb",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 1 · Load the rules\n\nUse the experimental **LayeredContext** module from 15 December. The public entry point `V1.lean` does not export it. Build it first, then let Lean read the study's defaults and five policies from disk. A policy says which assumptions and comparisons to allow.\n\nChoose **Restart & Run All** or run the Shell cells in order from the repository root with Lake, Lean 4.36.0 and Python 3.10 or later. The lesson works offline.\n\nSave edits before running a dependent cell. A block such as `LIB` shares the definitions above its first `#` command. Later cells name the blocks they need. `LEAN` marks a one-off experiment."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_4cd9f28d",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "(cd lib/decision-principles && PATH=\"$PATH:$HOME/.elan/bin\" lake build DecisionPrinciples.V1.LayeredContext)"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "Build completed successfully (65 jobs).\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_6bed8671",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit-revision <<'LIB'\nimport DecisionPrinciples.V1.LayeredContext\nimport Lean.Elab.Term\nopen Lean DecisionDSL DecisionDSL.Properties DecisionDSL.LayeredContext\nopen DecisionDSL.Reconstruction.Explanation\nopen DecisionDSL.Reconstruction.Motives (suggestsMotive)\n\ndef loadStudy (α) [FromJson α] (file : String) : IO α := do\n  let text ← IO.FS.readFile (\"studies/layered-context-v1/\" ++ file)\n  IO.ofExcept ((Json.parse text).bind fromJson?)\n\ndef shipped : IO (KnowledgeHierarchy × List Policy) := do\n  let h ← loadStudy KnowledgeHierarchy \"hierarchy.json\"\n  let ps ← loadStudy (List Policy) \"policies.json\"\n  return (h, ps)\n\n-- Read the Route type itself, so the check in §12 covers every route.\nelab \"allRoutes\" : term => do\n  let info ← getConstInfoInduct ``Route\n  Meta.mkListLit (mkConst ``Route) (info.ctors.map fun n => mkConst n)\n\n-- Display helpers for short names and aligned columns.\ndef label [Repr α] (x : α) := ((reprStr x).splitOn \".\").getLast!\ndef col (s : String) (width : Nat) :=\n  s ++ String.ofList (List.replicate (width - s.length) ' ')\n\n#eval show IO Unit from do\n  let (h, ps) ← shipped\n  IO.println s!\"{h.version} · {h.rules.length} defaults · {ps.length} policies\"\nLIB"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "layered-corpus-v1.0 · 25 defaults · 5 policies\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_5819a632",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 2 · Read the existing codes\n\nStart with the account in `pages/problems.psv`, line 24. We use its paraphrase and the two sentence references below. The old coding already names the holiday, the relationship and what each plan offers.\n\nA **route** is one way a plan might serve a goal. **Pressure** is true when the plan avoids the two drives. C is an analyst's proposed video call. Set it aside until we test a rival."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_43adb5d6",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "python3 pages/case_runs.py 78836 --factors | python3 -c '\nimport json, sys\nf = json.load(sys.stdin)\nprint(\"Cues\", \", \".join(f[\"cues\"]), \" · Signal\", f[\"signal\"])\nfor o in f[\"options\"]:\n    print(\"{}   routes {:23} pressure {}\".format(o[\"key\"], \", \".join(o[\"routes\"]), o[\"pressure\"]))\n'"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "Cues socialOccasion  · Signal relationship\nA   routes contact, participate    pressure False\nB   routes avoidEffort             pressure True\nC   routes contact, participate    pressure True\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_549d6322",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### What goes into the new run?\n\nR is the writer. **Earlier** means the information concerns the situation before choosing. The account itself is retrospective. Both plans are observed because the writer mentions both. Keep the answer separate.\n\n| Source words (paraphrased) | Stored fact | Existing code or new here |\n|---|---|---|\n| Easter holiday | `R cue.socialOccasion true` · earlier · 78836 sentence 1 | Existing cue |\n| Seeing family | `R signal.relationship true` · earlier · 78836 sentence 1 | Existing signal |\n| Planned to stay away because of the six hours each way | `R basis.dislike true` · earlier · 78836 sentence 2 | New here. The old code kept the drive only as a competing consideration. |\n| No regrets | `R reaction.noRegret true` · later · 78836 sentence 2 | New here. Kept for the record. No rule reads it. |\n| Drive home | A · observed · `participates true` · `feature true` | Existing option, new flags |\n| Stay away | B · observed · `participates false` · `feature false` | Existing option, new flags. This was the writer's own plan. |\n\nThe writer gives the drive as their own objection. We use the shipped name for something the actor dislikes. Here `feature` means the plan includes the long drive. So its true and false values reverse the pressure column above.\n\n**Leave out** why the writer changed their mind, what the family planned and whether a call was possible. All three are unknown."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_2e468663",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 3 · Write the facts and the two plans\n\nThe defaults for a claim are the actor as speaker, an earlier date and an observed basis. Set the date of the reaction explicitly. A flag can be `some true`, `some false` or `none` for unknown."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_6ccba123",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit-revision LIB <<'VISIT'\ndef yes := Val.b true\ndef visit : ObservedContext := {\n  domain := \"EverydayChoice\"\n  entities := [{ id := \"R\", kind := \"Actor\" }, { id := \"Env\", kind := \"Situation\" }]\n  claims := [\n    { subject := \"R\", prop := \"cue.socialOccasion\", value := yes, sourceRef := \"78836 sentence 1\" },\n    { subject := \"R\", prop := \"signal.relationship\", value := yes, sourceRef := \"78836 sentence 1\" },\n    { subject := \"R\", prop := \"basis.dislike\", value := yes, sourceRef := \"78836 sentence 2\" },\n    { subject := \"R\", prop := \"reaction.noRegret\", value := yes, phase := .later,\n      sourceRef := \"78836 sentence 2\" }]\n  options := [\n    { key := \"A\", basis := .observed, flags := [(\"participates\", some true), (\"feature\", some true)] },\n    { key := \"B\", basis := .observed, flags := [(\"participates\", some false), (\"feature\", some false)] }] }\n\ndef flagText (v : Option Bool) := (v.map toString).getD \"unknown\"\n\n#eval show IO Unit from do\n  for c in visit.claims do\n    let v ← IO.ofExcept ((toJson c.value).getObjVal? \"value\")\n    IO.println s!\"{c.subject} {col c.prop 20} {v}  {label c.speaker}  {col (label c.phase) 7} {c.sourceRef}\"\n  for o in visit.options do\n    let flags := o.flags.map fun (k, v) => k ++ \"=\" ++ flagText v\n    IO.println s!\"{o.key} {label o.basis}  {String.intercalate \"  \" flags}\"\nVISIT"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "R cue.socialOccasion   true  actor  earlier 78836 sentence 1\nR signal.relationship  true  actor  earlier 78836 sentence 1\nR basis.dislike        true  actor  earlier 78836 sentence 2\nR reaction.noRegret    true  actor  later   78836 sentence 2\nA observed  participates=true  feature=true\nB observed  participates=false  feature=false\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_73f2151a",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 4 · Where does each piece belong?\n\n| Scope | Context | Process |\n|---|---|---|\n| Core | Typed claims with a speaker and phase. A flag can be unknown. | Check one flag on one option. |\n| Shared patterns | Defaults that can apply in any domain | Screen the options, find reasons, then apply priorities. |\n| Domain | Visit facts and flags for joining in and making the drive | Specify which reason reads which flag. Disliking the drive favors a plan without it. |\n| Episode | This writer's four claims and the plans A and B | None. The case adds no rule. |\n\nThe evaluator divides the work into facts, defaults, resolution of each needed claim and the three steps above."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_e08d91c5",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 5 · Run before looking at the record\n\nA screen checks a requirement. A reason can favor a plan without ruling out its rival. A priority says which reason comes first when they disagree.\n\nAll five policies get the same menu. The first accepts only direct observations. The second also allows domain defaults. The others allow more assumptions, priorities or other speakers. Look for a reason that actually uses Easter."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_64152bc0",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit-revision VISIT <<'RUN'\ndef forecast (p : Policy) (h : KnowledgeHierarchy) (c : ObservedContext) :=\n  IO.ofExcept (evaluate p h c)\n\ndef baseline : IO (List DecisionTrace) := do\n  let (h, policies) ← shipped\n  policies.mapM fun p => forecast p h visit\n\ndef optionsText : Names → String\n  | [] => \"none\"\n  | [k] => k\n  | ks => \"{\" ++ String.intercalate \",\" ks ++ \"}\"\n\ndef kept (t : DecisionTrace) := optionsText t.result.kept\ndef fired (t : DecisionTrace) := String.intercalate \" · \" <|\n  (t.reasons.filter (·.active)).map fun r => r.name ++ \" → \" ++ optionsText r.supported\n\n#eval show IO Unit from do\n  IO.println \"Policy                      After screen   Active reasons          Result\"\n  for t in ← baseline do\n    let possible := optionsText t.screen.possible\n    IO.println s!\"{col t.policy 27} {col possible 14} {col (fired t) 23} {t.result.state} {kept t}\"\nRUN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "Policy                      After screen   Active reasons          Result\n1_strict_observed           {A,B}          feature.dislike → B     single B\n2_domain_equal              {A,B}          feature.dislike → B     single B\n3_priors_soft               {A,B}          feature.dislike → B     single B\n4_priors_ordered            {A,B}          feature.dislike → B     single B\n5_priors_plus_third_party   {A,B}          feature.dislike → B     single B\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_691bbd7d",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "Follow the second row by hand. Both plans pass the screen. The writer dislikes the drive, so the rule looks for a plan **without** that feature. A has it. B lacks it. Only B gets support.\n\n## 6 · Compare with the trip\n\nNow supply **A**, the trip. Then deliberately flip the scoring key to B. Predict which part of the line will change."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_e670b576",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit-revision RUN <<'SCORE'\ndef recorded := \"A\"\n\ndef grade (t : DecisionTrace) (answer : String) :=\n  label (Reconstruction.assess (visit.options.map (·.key)) answer t.result.kept)\n\n#eval show IO Unit from do\n  let forecasts ← baseline\n  for t in forecasts do\n    let compare := fun key => s!\"forecast {kept t} vs {key} → {grade t key}\"\n    IO.println s!\"{col t.policy 27} {compare recorded}   |   {compare \"B\"}\"\nSCORE"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "1_strict_observed           forecast B vs A → conflicts   |   forecast B vs B → singlesOut\n2_domain_equal              forecast B vs A → conflicts   |   forecast B vs B → singlesOut\n3_priors_soft               forecast B vs A → conflicts   |   forecast B vs B → singlesOut\n4_priors_ordered            forecast B vs A → conflicts   |   forecast B vs B → singlesOut\n5_priors_plus_third_party   forecast B vs A → conflicts   |   forecast B vs B → singlesOut\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_ba6f8cfb",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 7 · Diagnose the miss\n\nAll five forecasts exclude A (`conflicts`). Each singles out B (`singlesOut`). Only the score changes when we flip the key. Check these questions in order.\n\n1. **Is the record right?** Yes. A is the trip. B was the earlier plan.\n2. **Is the source coded right?** The trip takes twelve hours on the road. Only A has that burden.\n3. **Is a fact missing?** The routes distinguish the plans. The option flags still omit time together.\n4. **Is a rule missing?** List every shipped default, reason and screen that reads each earlier fact. Then ask the older library what the two clues suggest."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_8dc2f108",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit-revision RUN <<'LEAN'\n#eval show IO Unit from do\n  let (h, ps) ← shipped\n  for c in activeClaims visit do\n    let reads := fun (p : Premise) => p.subject == c.subject && p.prop == c.prop\n    let defaults := h.rules.filter fun r =>\n      r.whenClaims.any fun m => m.subject == c.subject && m.prop == c.prop\n    let reasons := (ps.flatMap (·.reasons)).filter fun r => r.premises.any reads\n    let screens := (ps.flatMap (·.screens)).filter fun s => s.premises.any reads\n    let why := (reasons.map (·.name)).eraseDups\n    let checks := (screens.map (·.name)).eraseDups\n    IO.println s!\"{col c.prop 20} defaults {defaults.map (·.id)}  reasons {col (toString why) 18} screens {checks}\"\n\n#eval IO.println s!\"socialOccasion → {(suggests .socialOccasion).map label}\"\n#eval IO.println s!\"relationship   → {(suggestsMotive .relationship).map label}\"\nLEAN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "cue.socialOccasion   defaults []  reasons []                 screens []\nsignal.relationship  defaults []  reasons []                 screens []\nbasis.dislike        defaults []  reasons [feature.dislike]  screens []\nsocialOccasion → [connection, duty]\nrelationship   → [sustainBond]\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_60e1c2d8",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "The older library suggests time together (`connection`) or duty for a social occasion. Family suggests maintaining a bond. The newer rules skip this step. None reads either clue.\n\n## 8 · Change the data with the rules fixed\n\nTry two separate edits under policy 2. First remove the objection to driving. Then restore it and add one flag for time together. Use the same route test for both plans. The earlier comparison treats staying away as no contact. That is a modeling assumption.\n\n**Predict** whether the flag alone will move the forecast."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_50d8a51c",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit-revision RUN <<'DATA'\ndef domainPolicy (ps : List Policy) : IO Policy := do\n  let some p := ps.find? (·.name == \"2_domain_equal\")\n    | throw (IO.userError \"Missing 2_domain_equal\")\n  return p\n\ndef withoutObjection := { visit with\n  claims := visit.claims.filter (·.prop != \"basis.dislike\") }\n\ndef visitRoutes : List (String × List Route) :=\n  [(\"A\", [.contact, .participate]), (\"B\", [.avoidEffort])]\n\ndef addFlag (o : OptionItem) : OptionItem :=\n  let flag := (visitRoutes.lookup o.key).map fun routes =>\n    routes.any fun r => (serves r).contains .connection\n  { o with flags := o.flags ++ [(\"supports_connection\", flag)] }\n\ndef withFlag := { visit with options := visit.options.map addFlag }\n\n#eval show IO Unit from do\n  let (h, ps) ← shipped\n  let p ← domainPolicy ps\n  let removed ← forecast p h withoutObjection\n  IO.println s!\"Remove objection  {removed.result.state} {kept removed}\"\n  for o in withFlag.options do\n    let flag := (o.flags.lookup \"supports_connection\").join\n    IO.println s!\"{o.key}  supports_connection={flagText flag}\"\n  let added ← forecast p h withFlag\n  IO.println s!\"Add flag only     {fired added}  {added.result.state} {kept added}\"\nDATA"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "Remove objection  noReason {A,B}\nA  supports_connection=true\nB  supports_connection=false\nAdd flag only     feature.dislike → B  single B\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_2d303ba4",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "Removing the objection leaves both plans for lack of a reason. Reject that edit. It erases the writer's own explanation for the first plan. The new flag preserves the account but leaves B alone. Nothing reads it yet.\n\n## 9 · Change the rule and test all four combinations\n\nTry one link in two parts. A **default** lets a social occasion suggest that time together matters, in any domain. A **reason** then favors a plan that offers it. A direct statement can override a default. Append both parts to copies of the shipped lists.\n\nRead across a row to change just the rules. Read down a column to change just the data."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_465d7bb8",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit-revision DATA <<'RULE'\ndef fromCue (cue : String) : DefaultRule := {\n  id := \"Domain(All).\" ++ cue ++ \"_values_connection\"\n  tier := .domainDefault, requiredDomain := none\n  whenClaims := [{ subject := \"R\", prop := cue, value := yes }]\n  subject := \"R\", prop := \"values_connection\", value := yes }\n\ndef timeReason : ReasonRule := {\n  name := \"domain.values_connection\"\n  premises := [{ subject := \"R\", prop := \"values_connection\", expected := yes }]\n  tests := [.flagTrue \"supports_connection\"] }\n\nstructure Proposal where\n  defaults : List DefaultRule\n  reasons : List ReasonRule\n  priorities : List Priority.Edge := []\n  deriving ToJson\n\ndef narrow : Proposal := {\n  defaults := [fromCue \"cue.socialOccasion\"], reasons := [timeReason] }\n\ndef revised (p : Policy) (h : KnowledgeHierarchy) (c : ObservedContext)\n    (edit : Proposal := narrow) : IO DecisionTrace :=\n  forecast { p with reasons := p.reasons ++ edit.reasons,\n                    policyPriorities := p.policyPriorities ++ edit.priorities }\n           { h with rules := h.rules ++ edit.defaults } c\n\n-- Keep the variants for §§11–12 tied to the exact same rule.\ndef timeFirst : Priority.Edge := (timeReason.name, \"feature.dislike\")\ndef ranked := { narrow with priorities := [timeFirst] }\ndef wide := { narrow with defaults := narrow.defaults ++\n  [fromCue \"cue.separation\", fromCue \"cue.anticipatedCompany\"] }\n\ndef proposals := Json.mkObj [\n  (\"routes\", toJson ((allRoutes : List Route).filter fun r => (serves r).contains .connection)),\n  (\"narrow\", toJson narrow), (\"wide\", toJson wide), (\"priority\", toJson ranked) ]\n\n#eval show IO Unit from do\n  let (h, ps) ← shipped\n  let p ← domainPolicy ps\n  IO.println s!\"{col p.name 20} old rules   new rules   Reasons under new rules\"\n  for (name, c) in [(\"Old data\", visit), (\"With flag\", withFlag)] do\n    let old ← forecast p h c\n    let new ← revised p h c\n    IO.println s!\"{col name 20} {col (kept old) 11} {col (kept new) 11} {fired new}\"\n  for strict in ps.filter (·.name == \"1_strict_observed\") do\n    let t ← revised strict h withFlag\n    IO.println s!\"{strict.name} with both edits → {kept t}  ({fired t})\"\nRULE"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "2_domain_equal       old rules   new rules   Reasons under new rules\nOld data             B           B           feature.dislike → B · domain.values_connection → none\nWith flag            B           {A,B}       feature.dislike → B · domain.values_connection → A\n1_strict_observed with both edits → B  (feature.dislike → B)\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_cb2ac633",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "Only the two edits together give A a reason. With the old data the new reason has no flag to test, so it supports neither plan. With both edits, the reasons disagree. Strict mode still picks B because it refuses defaults.\n\nDuty would also favor A through participation. Treating that as independent support would count the same holiday cue twice.\n\n## 10 · Check the dates\n\nTry a **deliberate error**. Read “no regrets” as a claim that time together mattered. Add it first as a later reaction, then misdate it as earlier. The library theorem `evaluate_cutoff_sound` proves that adding a later claim leaves the entire run unchanged. The `example` applies it to this claim."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_2885b5cb",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit-revision RULE <<'LEAN'\ndef feeling : Claim := {\n  subject := \"R\", prop := \"values_connection\", value := yes,\n  sourceRef := \"78836 sentence 2 · no regrets\", phase := .later }\n\nexample (p : Policy) (h : KnowledgeHierarchy) :\n    evaluate p h { withFlag with claims := feeling :: withFlag.claims } =\n    evaluate p h withFlag :=\n  evaluate_cutoff_sound p h withFlag feeling (by decide)\n\n#eval show IO Unit from do\n  let (h, ps) ← shipped\n  let dated := fun phase =>\n    { withFlag with claims := { feeling with phase := phase } :: withFlag.claims }\n  IO.println \"Policy                      No addition   Later     Misdated earlier\"\n  for p in ps do\n    let base ← revised p h withFlag\n    let late ← revised p h (dated .later)\n    let early ← revised p h (dated .earlier)\n    IO.println s!\"{col p.name 27} {col (kept base) 13} {col (kept late) 9} {kept early}\"\nLEAN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "Policy                      No addition   Later     Misdated earlier\n1_strict_observed           B             B         {A,B}\n2_domain_equal              {A,B}         {A,B}     {A,B}\n3_priors_soft               {A,B}         {A,B}     {A,B}\n4_priors_ordered            {A,B}         {A,B}     {A,B}\n5_priors_plus_third_party   {A,B}         {A,B}     {A,B}\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_835fa9b7",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "Reject the earlier date. It makes strict mode treat a later feeling as something the writer said before choosing. We would be using the result to explain the choice. Even the feeling itself does not tell us what the writer valued.\n\n## 11 · Try each priority\n\nReturn to the two reasons under policy 2. Leave the facts alone. Try each reason first, then compare with A. The first name in a priority pair takes precedence."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_74f3eda4",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit-revision RULE SCORE <<'LEAN'\n#eval show IO Unit from do\n  let (h, ps) ← shipped\n  let p ← domainPolicy ps\n  let driveFirst := { narrow with priorities := [timeFirst.swap] }\n  for (order, edit) in [(\"Neither first\", narrow), (\"Time together first\", ranked),\n                        (\"Avoid the drive first\", driveFirst)] do\n    let t ← revised p h withFlag edit\n    IO.println s!\"{col order 22} {fired t}   {col (kept t) 6} vs {recorded} → {grade t recorded}\"\nLEAN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "Neither first          feature.dislike → B · domain.values_connection → A   {A,B}  vs A → leavesOpen\nTime together first    feature.dislike → B · domain.values_connection → A   A      vs A → singlesOut\nAvoid the drive first  feature.dislike → B · domain.values_connection → A   B      vs A → conflicts\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_52ecf041",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "Without a priority, opposing reasons leave the choice open (`leavesOpen`). The priority alone chooses the winner. “Decided to go anyway” tells us the choice. It gives no ordering of the reasons.\n\n## 12 · Check the edit on other decisions\n\nTest three proposals on 406 other decisions. **Narrow** reads a social occasion. **Wide** also reads separation or expected company. **Priority** adds time together first to the narrow rule. Compare policy 2 with policy 4, which also allows broader assumptions and existing priorities.\n\nLean finds every route that can serve time together. The script adds the flag to each option from its coded routes. Unknown routes stay unknown. It changes nothing else in the cases. It checks the shipped forecasts against the published ones and runs all proposals before opening the answers. Lean scores the 360 decisions with a record. The other 46 stay unscored.\n\n**Votes** counts cases where the new reason favors an option. **Both** counts cases where both reasons in the proposed priority vote."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_e44c2df9",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit-revision RULE <<'LEAN' | python3 lib/decision-principles/studies/family-visit-v1/check_rule.py\n#eval IO.println (toJson proposals).compress\nLEAN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "Verified 406 cases × 5 policies. Scoring 360 choices.\nBefore and after show match/wrong/undecided. Both = votes from both reasons.\nEdit      Policy             Before       After        Votes      Both  Changed\nnarrow    2_domain_equal     163/43/154   163/43/154   1 H77872   0     0\nnarrow    4_priors_ordered   177/59/124   177/59/124   1 H77872   0     0\nwide      2_domain_equal     163/43/154   162/43/155   6          0     1 Sagdkvu match→undecided\nwide      4_priors_ordered   177/59/124   176/59/125   6          0     1 Sagdkvu match→undecided\npriority  2_domain_equal     163/43/154   163/43/154   1 H77872   0     0\npriority  4_priors_ordered   177/59/124   177/59/124   1 H77872   0     0\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_7050d863",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "### How much did that test?\n\nThe starting counts match the published ones. Under both policies the narrow rule changes **0 of 360**. Only one other decision has the cue. In [H77872](https://ratchet.reasonrig.com/projects/decision-dsl/p/case-transfer-H77872.html#problem) a birthday invitation already favored attending. The new reason agrees. That is thin evidence for the edit.\n\nThe wide rule gains no matches and loses [Sagdkvu](https://ratchet.reasonrig.com/projects/decision-dsl/p/case-priority-Sagdkvu.html#problem). A student put schoolwork ahead of long calls. Separation now gives calls a competing reason. The student's comparison names study progress and time together. The active reasons use different names, so Lean cannot apply that comparison. A match becomes undecided.\n\n**The priority remains untested.** None of the 360 scored decisions has both votes."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_6ee7c641",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 13 · Suppose a video call was available\n\nAdd **C, join by video**, as an analyst's assumption. Here it counts as joining in and offers time together without driving. The account leaves access unknown. This evaluator cannot automatically run both possibilities for unknown access. The [Interaction walkthrough](https://ratchet.reasonrig.com/notebooks/project/decision-dsl?file=1216-family-visit.rnb.json) can.\n\n**Predict** whether putting time together first still singles out the trip."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_ac340c2c",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit-revision RULE <<'LEAN'\ndef video : OptionItem := {\n  key := \"C\", basis := .assumed\n  flags := [(\"participates\", some true), (\"feature\", some false),\n            (\"supports_connection\", some true)] }\n\n#eval show IO Unit from do\n  let (h, ps) ← shipped\n  let p ← domainPolicy ps\n  let three := { withFlag with options := withFlag.options ++ [video] }\n  for (order, edit) in [(\"Neither first\", narrow), (\"Time together first\", ranked)] do\n    let t ← revised p h three edit\n    IO.println s!\"{col order 20} {fired t}   {t.result.state} {kept t}\"\nLEAN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "Neither first        feature.dislike → {B,C} · domain.values_connection → {A,C}   conflict {A,B,C}\nTime together first  feature.dislike → {B,C} · domain.values_connection → {A,C}   tie {A,C}\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_1e637ddc",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 14 · What we keep\n\nWith no priority the leading reasons cover all three options. With time together first, A and C both survive. Even the version that matched on two plans cannot explain driving instead of calling.\n\n| Edit | Keep? | Why |\n|---|---|---|\n| Time together flag | Yes | The same route test describes both options. Keep the assumption about B visible. |\n| Narrow holiday default and reason | Provisionally, in a new version | They let the holiday matter. Only one other scored decision uses the cue. Leave the frozen study alone. |\n| Wide default | No | It loses a match and gains none. |\n| Priority for time together | No | The writer never states it. No other scored case tests it. |\n| Earlier date for the later feeling | No | The feeling came after the decision. |\n\n**Case result under policy 2 with the provisional rule · Undecided.** Time together favors A. Avoiding the drive favors B. We still do not know why the writer changed their mind."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_5c003415",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 15 · Repeat the cycle\n\n1. Read the account. Fix the options and set the recorded choice aside.\n2. Reuse the existing codes. For uncoded material, use the `decision-translate` skill at `.claude/skills/decision-translate/SKILL.md` for facts only.\n3. Write the facts with speakers, dates and sources. Mark assumed options. Leave unknowns open.\n4. Run the shipped policies and save the forecasts without the answer.\n5. Compare each forecast with the record. Check the record and the coding first.\n6. List unread facts. Trace each active reason to the options it supports.\n7. Change one fact or one rule. Rerun with everything else fixed.\n8. Check other decisions. Count gains, losses and newly undecided cases. Save the experiment under a new study version."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_0f8efd0c",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "## 16 · Exercise · Invented evidence\n\nKeep the two real plans and the narrow rule. Change one thing. Suppose the writer said **before choosing**, “Time together matters more to me than avoiding the drive.” This sentence is invented.\n\nAdd one comparison to `priorityClaims` with kind `.actorComparison`. Leave the policy alone. **Predict** the survivors and which list of priorities will change, then run the cell."
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_bedc1e0a",
+   "runner": "shell",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "design/context-and-process/lean --book 1216-family-visit-revision RULE <<'LEAN'\n-- Invented statement by the writer, before the choice.\ndef invented : Priority.Claim := {\n  kind := .actorComparison, first := timeReason.name, second := \"feature.dislike\" }\n\n#eval show IO Unit from do\n  let (h, ps) ← shipped\n  let p ← domainPolicy ps\n  let stated := { withFlag with priorityClaims := [invented] }\n  for (name, c) in [(\"Original\", withFlag), (\"Invented\", stated)] do\n    let t ← revised p h c\n    IO.println s!\"{name}   actor {t.actorEdges}   policy {t.policyEdges}   keeps {kept t}\"\nLEAN"
+    }
+   ],
+   "output": [
+    {
+     "mime": "text/plain",
+     "meta": {
+      "stream": "stdout"
+     },
+     "data": "Original   actor []   policy []   keeps {A,B}\nInvented   actor [(domain.values_connection, feature.dislike)]   policy []   keeps A\n"
+    }
+   ],
+   "meta": {
+    "runner_meta": {
+     "runner": "shell",
+     "rel_cwd": "",
+     "outside_root": false,
+     "exit_code": 0,
+     "error": null
+    }
+   }
+  },
+  {
+   "id": "c_35526783",
+   "runner": "note",
+   "input": [
+    {
+     "mime": "text/markdown",
+     "meta": {},
+     "data": "Only the invented statement adds a priority from the writer. It settles the two-plan comparison in favor of A. In step 11 we supplied the priority ourselves.\n\n## 17 · Two questions for Norman\n\n**1 · A shared holiday default**\n\n- **Writer, paraphrased.** Going home for Easter meant seeing family.\n- **Today.** The shipped rules ignore the holiday. The provisional rule lets time together support A.\n- **Proposal.** Carry just the narrow default and its reason into the next version of the shared rules.\n\nShould we move that holiday default into the next version? **Yes / No / Later**\n\n**2 · Evidence for a priority**\n\n- **Writer, paraphrased.** The long drive had put them off. They went anyway.\n- **Today.** The two reasons disagree. Giving time together priority matches the trip, but none of the 360 other choices tests that order.\n- **Proposal.** Look for accounts where the writer compares the two reasons before choosing. Keep the actual choice separate.\n\nShould we search for decisions where the writer says beforehand that time together outweighs the trip? **Yes / No / Later**"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  }
+ ],
+ "id": "nb_6dc9a81d64b0980912a15386",
+ "rev": 379
+}

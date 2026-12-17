@@ -1,0 +1,396 @@
+{
+  "control": {
+    "access": {
+      "forced": 1,
+      "possiblyForced": 1
+    },
+    "after": {
+      "contact": {
+        "changed_vs_contact": 0,
+        "changed_vs_old": 1,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 1,
+        "only_record_with_choice": 0
+      },
+      "distance": {
+        "changed_vs_contact": 0,
+        "changed_vs_old": 1,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 1,
+        "only_record_with_choice": 0
+      },
+      "ease": {
+        "changed_vs_contact": 0,
+        "changed_vs_old": 1,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 1,
+        "only_record_with_choice": 0
+      },
+      "effortFirst": {
+        "changed_vs_contact": 0,
+        "changed_vs_old": 1,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 1,
+        "only_record_with_choice": 0
+      },
+      "presence": {
+        "changed_vs_contact": 1,
+        "changed_vs_old": 2,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 0,
+        "only_record_with_choice": 0
+      },
+      "presenceFirst": {
+        "changed_vs_contact": 1,
+        "changed_vs_old": 2,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 0,
+        "only_record_with_choice": 0
+      },
+      "sharedActivity": {
+        "changed_vs_contact": 1,
+        "changed_vs_old": 2,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 0,
+        "only_record_with_choice": 0
+      }
+    },
+    "applied": 2,
+    "before_multiple": 2,
+    "cases": 2,
+    "changed_if_available": 1,
+    "connection": {
+      "context": 1,
+      "unknown": 1
+    },
+    "ifAvailable": {
+      "contact": {
+        "changed_vs_contact": 0,
+        "changed_vs_old": 1,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 1,
+        "only_record_with_choice": 0
+      },
+      "distance": {
+        "changed_vs_contact": 1,
+        "changed_vs_old": 2,
+        "contrast": 1,
+        "excludes_record": 1,
+        "multiple": 0,
+        "only_record_with_choice": 0
+      },
+      "ease": {
+        "changed_vs_contact": 0,
+        "changed_vs_old": 1,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 1,
+        "only_record_with_choice": 0
+      },
+      "effortFirst": {
+        "changed_vs_contact": 0,
+        "changed_vs_old": 1,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 1,
+        "only_record_with_choice": 0
+      },
+      "presence": {
+        "changed_vs_contact": 1,
+        "changed_vs_old": 2,
+        "contrast": 1,
+        "excludes_record": 0,
+        "multiple": 0,
+        "only_record_with_choice": 1
+      },
+      "presenceFirst": {
+        "changed_vs_contact": 1,
+        "changed_vs_old": 2,
+        "contrast": 1,
+        "excludes_record": 0,
+        "multiple": 0,
+        "only_record_with_choice": 1
+      },
+      "sharedActivity": {
+        "changed_vs_contact": 1,
+        "changed_vs_old": 2,
+        "contrast": 1,
+        "excludes_record": 0,
+        "multiple": 0,
+        "only_record_with_choice": 1
+      }
+    },
+    "skipped": 0
+  },
+  "fresh": {
+    "access": {
+      "possiblyForced": 20
+    },
+    "after": {
+      "contact": {
+        "changed_vs_contact": 0,
+        "changed_vs_old": 2,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 16,
+        "only_record_with_choice": 0
+      },
+      "distance": {
+        "changed_vs_contact": 2,
+        "changed_vs_old": 4,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 14,
+        "only_record_with_choice": 0
+      },
+      "ease": {
+        "changed_vs_contact": 1,
+        "changed_vs_old": 3,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 15,
+        "only_record_with_choice": 0
+      },
+      "effortFirst": {
+        "changed_vs_contact": 9,
+        "changed_vs_old": 7,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 15,
+        "only_record_with_choice": 0
+      },
+      "presence": {
+        "changed_vs_contact": 6,
+        "changed_vs_old": 8,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 10,
+        "only_record_with_choice": 0
+      },
+      "presenceFirst": {
+        "changed_vs_contact": 7,
+        "changed_vs_old": 9,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 9,
+        "only_record_with_choice": 0
+      },
+      "sharedActivity": {
+        "changed_vs_contact": 4,
+        "changed_vs_old": 6,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 12,
+        "only_record_with_choice": 0
+      }
+    },
+    "applied": 20,
+    "before_multiple": 18,
+    "cases": 20,
+    "changed_if_available": 8,
+    "connection": {
+      "context": 1,
+      "stated": 4,
+      "unknown": 15
+    },
+    "ifAvailable": {
+      "contact": {
+        "changed_vs_contact": 0,
+        "changed_vs_old": 2,
+        "contrast": 4,
+        "excludes_record": 0,
+        "multiple": 16,
+        "only_record_with_choice": 4
+      },
+      "distance": {
+        "changed_vs_contact": 8,
+        "changed_vs_old": 10,
+        "contrast": 12,
+        "excludes_record": 6,
+        "multiple": 8,
+        "only_record_with_choice": 6
+      },
+      "ease": {
+        "changed_vs_contact": 3,
+        "changed_vs_old": 5,
+        "contrast": 7,
+        "excludes_record": 2,
+        "multiple": 13,
+        "only_record_with_choice": 5
+      },
+      "effortFirst": {
+        "changed_vs_contact": 11,
+        "changed_vs_old": 9,
+        "contrast": 7,
+        "excludes_record": 2,
+        "multiple": 13,
+        "only_record_with_choice": 5
+      },
+      "presence": {
+        "changed_vs_contact": 8,
+        "changed_vs_old": 10,
+        "contrast": 12,
+        "excludes_record": 2,
+        "multiple": 8,
+        "only_record_with_choice": 10
+      },
+      "presenceFirst": {
+        "changed_vs_contact": 9,
+        "changed_vs_old": 11,
+        "contrast": 13,
+        "excludes_record": 2,
+        "multiple": 7,
+        "only_record_with_choice": 11
+      },
+      "sharedActivity": {
+        "changed_vs_contact": 4,
+        "changed_vs_old": 6,
+        "contrast": 8,
+        "excludes_record": 0,
+        "multiple": 12,
+        "only_record_with_choice": 8
+      }
+    },
+    "skipped": 0
+  },
+  "original": {
+    "access": {
+      "comparable": 1,
+      "possiblyEmpty": 1,
+      "possiblyForced": 5
+    },
+    "after": {
+      "contact": {
+        "changed_vs_contact": 0,
+        "changed_vs_old": 1,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 7,
+        "only_record_with_choice": 0
+      },
+      "distance": {
+        "changed_vs_contact": 0,
+        "changed_vs_old": 1,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 7,
+        "only_record_with_choice": 0
+      },
+      "ease": {
+        "changed_vs_contact": 0,
+        "changed_vs_old": 1,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 7,
+        "only_record_with_choice": 0
+      },
+      "effortFirst": {
+        "changed_vs_contact": 5,
+        "changed_vs_old": 6,
+        "contrast": 0,
+        "excludes_record": 1,
+        "multiple": 7,
+        "only_record_with_choice": 0
+      },
+      "presence": {
+        "changed_vs_contact": 3,
+        "changed_vs_old": 4,
+        "contrast": 1,
+        "excludes_record": 0,
+        "multiple": 4,
+        "only_record_with_choice": 1
+      },
+      "presenceFirst": {
+        "changed_vs_contact": 3,
+        "changed_vs_old": 4,
+        "contrast": 1,
+        "excludes_record": 0,
+        "multiple": 4,
+        "only_record_with_choice": 1
+      },
+      "sharedActivity": {
+        "changed_vs_contact": 1,
+        "changed_vs_old": 2,
+        "contrast": 1,
+        "excludes_record": 0,
+        "multiple": 6,
+        "only_record_with_choice": 1
+      }
+    },
+    "applied": 7,
+    "before_multiple": 7,
+    "cases": 100,
+    "changed_if_available": 5,
+    "connection": {
+      "context": 6,
+      "stated": 1
+    },
+    "ifAvailable": {
+      "contact": {
+        "changed_vs_contact": 0,
+        "changed_vs_old": 0,
+        "contrast": 0,
+        "excludes_record": 0,
+        "multiple": 7,
+        "only_record_with_choice": 0
+      },
+      "distance": {
+        "changed_vs_contact": 3,
+        "changed_vs_old": 3,
+        "contrast": 3,
+        "excludes_record": 3,
+        "multiple": 4,
+        "only_record_with_choice": 0
+      },
+      "ease": {
+        "changed_vs_contact": 1,
+        "changed_vs_old": 1,
+        "contrast": 1,
+        "excludes_record": 1,
+        "multiple": 6,
+        "only_record_with_choice": 0
+      },
+      "effortFirst": {
+        "changed_vs_contact": 3,
+        "changed_vs_old": 3,
+        "contrast": 1,
+        "excludes_record": 1,
+        "multiple": 6,
+        "only_record_with_choice": 0
+      },
+      "presence": {
+        "changed_vs_contact": 3,
+        "changed_vs_old": 3,
+        "contrast": 3,
+        "excludes_record": 0,
+        "multiple": 4,
+        "only_record_with_choice": 3
+      },
+      "presenceFirst": {
+        "changed_vs_contact": 3,
+        "changed_vs_old": 3,
+        "contrast": 3,
+        "excludes_record": 0,
+        "multiple": 4,
+        "only_record_with_choice": 3
+      },
+      "sharedActivity": {
+        "changed_vs_contact": 1,
+        "changed_vs_old": 1,
+        "contrast": 1,
+        "excludes_record": 0,
+        "multiple": 6,
+        "only_record_with_choice": 1
+      }
+    },
+    "skipped": 93
+  }
+}

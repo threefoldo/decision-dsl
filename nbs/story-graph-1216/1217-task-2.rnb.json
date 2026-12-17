@@ -1,0 +1,49 @@
+{
+ "format": "ratchet-notebook/1",
+ "id": "nb_7cfa88df08d8",
+ "rev": 427,
+ "project": "decision-dsl",
+ "machine": "norman-msi49",
+ "dir_path": "story-graph-1216",
+ "title": "1217-solutio-checklist",
+ "settings": {
+  "backend": "claude-code",
+  "mode": "ask",
+  "style": "standard",
+  "model": "",
+  "effort": "",
+  "dialog_tools": true,
+  "rlm": true,
+  "subagent_backend": "",
+  "subagent_model": ""
+ },
+ "updated_at": "2026-12-17T22:18:43.934Z",
+ "cells": [
+  {
+   "id": "c_07cba166",
+   "runner": "llm",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": "How to verify the current design can reliably reconstruct the reasoning process behind a scenario? What was implemented and verified? What not?"
+    }
+   ],
+   "output": [],
+   "meta": {}
+  },
+  {
+   "id": "c_b363f935",
+   "runner": "llm",
+   "input": [
+    {
+     "mime": "text/plain",
+     "meta": {},
+     "data": ""
+    }
+   ],
+   "output": [],
+   "meta": {}
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+  "attribute": {
+    "changed": 11,
+    "gained": 0,
+    "lost": 11,
+    "totals": {
+      "contrary": 27,
+      "open": 182,
+      "single": 151
+    },
+    "uncovered": []
+  },
+  "context": {
+    "changed": 16,
+    "gained": 0,
+    "lost": 16,
+    "totals": {
+      "contrary": 27,
+      "open": 187,
+      "single": 146
+    },
+    "uncovered": []
+  },
+  "event": {
+    "changed": 21,
+    "gained": 0,
+    "lost": 21,
+    "totals": {
+      "contrary": 31,
+      "open": 188,
+      "single": 141
+    },
+    "uncovered": []
+  },
+  "exchange": {
+    "changed": 0,
+    "gained": 0,
+    "lost": 0,
+    "totals": {
+      "contrary": 26,
+      "open": 172,
+      "single": 162
+    },
+    "uncovered": []
+  },
+  "expanded": {
+    "changed": 3,
+    "gained": 0,
+    "lost": 2,
+    "totals": {
+      "contrary": 27,
+      "open": 173,
+      "single": 160
+    },
+    "uncovered": []
+  },
+  "method": {
+    "changed": 3,
+    "gained": 0,
+    "lost": 3,
+    "totals": {
+      "contrary": 27,
+      "open": 174,
+      "single": 159
+    },
+    "uncovered": []
+  },
+  "revision": {
+    "changed": 3,
+    "gained": 1,
+    "lost": 2,
+    "totals": {
+      "contrary": 28,
+      "open": 171,
+      "single": 161
+    },
+    "uncovered": []
+  },
+  "timing": {
+    "changed": 8,
+    "gained": 2,
+    "lost": 6,
+    "totals": {
+      "contrary": 32,
+      "open": 170,
+      "single": 158
+    },
+    "uncovered": []
+  }
+}

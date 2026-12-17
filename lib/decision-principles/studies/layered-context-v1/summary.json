@@ -1,0 +1,925 @@
+{
+  "totalCases": 406,
+  "scoredCases": 360,
+  "unscoredCases": 46,
+  "hierarchyVersion": "layered-corpus-v1.0",
+  "hierarchyRules": 25,
+  "controls": {
+    "casesChecked": 406,
+    "policiesPerCase": 5,
+    "optionReversalFailures": 0,
+    "keyRenameFailures": 0,
+    "postCutoffFailures": 0,
+    "strictHierarchyFailures": 0,
+    "speakerBoundaryFailures": 0
+  },
+  "baselinePropertiesV1Bounded": {
+    "grades": {
+      "open": 172,
+      "contrary": 26,
+      "single": 162,
+      "unscored": 46
+    },
+    "decisive": 188,
+    "precision": 0.8617,
+    "byDataset": {
+      "Amazon": {
+        "single": 15,
+        "open": 4,
+        "unscored": 4
+      },
+      "HappyDB": {
+        "single": 11,
+        "open": 9
+      },
+      "PersuasionForGood": {
+        "open": 153,
+        "contrary": 26,
+        "single": 68
+      },
+      "Reddit SHP": {
+        "unscored": 23,
+        "single": 12,
+        "open": 1
+      },
+      "Scruples": {
+        "single": 45,
+        "open": 2
+      },
+      "Stack Exchange": {
+        "unscored": 19,
+        "single": 11,
+        "open": 3
+      }
+    }
+  },
+  "policies": {
+    "1_strict_observed": {
+      "mode": "strict",
+      "states": {
+        "noReason": 320,
+        "single": 81,
+        "required": 4,
+        "incomplete": 1
+      },
+      "grades": {
+        "open": 282,
+        "single": 74,
+        "contrary": 4,
+        "unscored": 46
+      },
+      "decisive": 78,
+      "precision": 0.9487,
+      "provenanceOnDecisive": {
+        "observed_only": 85
+      },
+      "chatGrades": {
+        "open": 158,
+        "single": 3
+      },
+      "byDataset": {
+        "Amazon": {
+          "single": 16,
+          "open": 3,
+          "unscored": 4
+        },
+        "HappyDB": {
+          "single": 11,
+          "open": 9
+        },
+        "PersuasionForGood": {
+          "open": 241,
+          "single": 6
+        },
+        "Reddit SHP": {
+          "unscored": 23,
+          "single": 9,
+          "open": 4
+        },
+        "Scruples": {
+          "single": 24,
+          "open": 19,
+          "contrary": 4
+        },
+        "Stack Exchange": {
+          "unscored": 19,
+          "open": 6,
+          "single": 8
+        }
+      }
+    },
+    "2_domain_equal": {
+      "mode": "withDomain",
+      "states": {
+        "conflict": 27,
+        "single": 209,
+        "noReason": 165,
+        "required": 4,
+        "incomplete": 1
+      },
+      "grades": {
+        "open": 154,
+        "single": 163,
+        "contrary": 43,
+        "unscored": 46
+      },
+      "decisive": 206,
+      "precision": 0.7913,
+      "provenanceOnDecisive": {
+        "prior_involved": 162,
+        "observed_only": 51
+      },
+      "chatGrades": {
+        "open": 75,
+        "single": 64,
+        "contrary": 22
+      },
+      "byDataset": {
+        "Amazon": {
+          "single": 16,
+          "open": 3,
+          "unscored": 4
+        },
+        "HappyDB": {
+          "single": 11,
+          "open": 9
+        },
+        "PersuasionForGood": {
+          "open": 123,
+          "single": 83,
+          "contrary": 41
+        },
+        "Reddit SHP": {
+          "unscored": 23,
+          "single": 10,
+          "open": 3
+        },
+        "Scruples": {
+          "single": 33,
+          "open": 12,
+          "contrary": 2
+        },
+        "Stack Exchange": {
+          "unscored": 19,
+          "single": 10,
+          "open": 4
+        }
+      }
+    },
+    "3_priors_soft": {
+      "mode": "withPriors",
+      "states": {
+        "conflict": 35,
+        "noReason": 153,
+        "single": 213,
+        "required": 4,
+        "incomplete": 1
+      },
+      "grades": {
+        "open": 153,
+        "single": 159,
+        "contrary": 48,
+        "unscored": 46
+      },
+      "decisive": 207,
+      "precision": 0.7681,
+      "provenanceOnDecisive": {
+        "prior_involved": 167,
+        "observed_only": 50
+      },
+      "chatGrades": {
+        "open": 79,
+        "single": 59,
+        "contrary": 23
+      },
+      "byDataset": {
+        "Amazon": {
+          "single": 15,
+          "open": 4,
+          "unscored": 4
+        },
+        "HappyDB": {
+          "single": 12,
+          "open": 8
+        },
+        "PersuasionForGood": {
+          "open": 125,
+          "single": 79,
+          "contrary": 43
+        },
+        "Reddit SHP": {
+          "unscored": 23,
+          "single": 11,
+          "open": 2
+        },
+        "Scruples": {
+          "single": 32,
+          "open": 11,
+          "contrary": 4
+        },
+        "Stack Exchange": {
+          "unscored": 19,
+          "single": 10,
+          "open": 3,
+          "contrary": 1
+        }
+      }
+    },
+    "4_priors_ordered": {
+      "mode": "withPriors",
+      "states": {
+        "single": 242,
+        "noReason": 153,
+        "conflict": 6,
+        "required": 4,
+        "incomplete": 1
+      },
+      "grades": {
+        "contrary": 59,
+        "open": 124,
+        "single": 177,
+        "unscored": 46
+      },
+      "decisive": 236,
+      "precision": 0.75,
+      "provenanceOnDecisive": {
+        "prior_involved": 196,
+        "observed_only": 50
+      },
+      "chatGrades": {
+        "contrary": 36,
+        "single": 64,
+        "open": 61
+      },
+      "byDataset": {
+        "Amazon": {
+          "single": 15,
+          "open": 4,
+          "unscored": 4
+        },
+        "HappyDB": {
+          "single": 12,
+          "open": 8
+        },
+        "PersuasionForGood": {
+          "contrary": 54,
+          "open": 97,
+          "single": 96
+        },
+        "Reddit SHP": {
+          "unscored": 23,
+          "single": 11,
+          "open": 2
+        },
+        "Scruples": {
+          "single": 33,
+          "open": 10,
+          "contrary": 4
+        },
+        "Stack Exchange": {
+          "unscored": 19,
+          "single": 10,
+          "open": 3,
+          "contrary": 1
+        }
+      }
+    },
+    "5_priors_plus_third_party": {
+      "mode": "withPriors",
+      "states": {
+        "single": 244,
+        "noReason": 145,
+        "conflict": 12,
+        "required": 4,
+        "incomplete": 1
+      },
+      "grades": {
+        "contrary": 58,
+        "open": 127,
+        "single": 175,
+        "unscored": 46
+      },
+      "decisive": 233,
+      "precision": 0.7511,
+      "provenanceOnDecisive": {
+        "prior_involved": 192,
+        "observed_only": 56
+      },
+      "chatGrades": {
+        "contrary": 36,
+        "single": 64,
+        "open": 61
+      },
+      "byDataset": {
+        "Amazon": {
+          "single": 15,
+          "open": 4,
+          "unscored": 4
+        },
+        "HappyDB": {
+          "single": 12,
+          "open": 8
+        },
+        "PersuasionForGood": {
+          "contrary": 53,
+          "open": 98,
+          "single": 96
+        },
+        "Reddit SHP": {
+          "unscored": 23,
+          "open": 3,
+          "single": 10
+        },
+        "Scruples": {
+          "single": 33,
+          "open": 10,
+          "contrary": 4
+        },
+        "Stack Exchange": {
+          "unscored": 19,
+          "single": 9,
+          "open": 4,
+          "contrary": 1
+        }
+      }
+    }
+  },
+  "spotChecks": {
+    "PFG-15830": {
+      "dataset": "PersuasionForGood",
+      "observed": "K",
+      "baselineDefault": "K",
+      "baselineState": "single",
+      "baselineGrade": "single",
+      "layered": [
+        {
+          "actorEdges": [],
+          "kept": [
+            "G",
+            "K"
+          ],
+          "leaders": [],
+          "mode": "strict",
+          "observedVotes": [],
+          "policy": "1_strict_observed",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "noReason"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "G",
+            "K"
+          ],
+          "leaders": [
+            "domain.values_cause",
+            "domain.org_concern"
+          ],
+          "mode": "withDomain",
+          "observedVotes": [],
+          "policy": "2_domain_equal",
+          "policyEdges": [],
+          "priorVotes": [
+            "domain.values_cause",
+            "domain.org_concern"
+          ],
+          "state": "conflict"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "G",
+            "K"
+          ],
+          "leaders": [
+            "domain.values_cause",
+            "domain.org_concern",
+            "prior.review_before_committing"
+          ],
+          "mode": "withPriors",
+          "observedVotes": [],
+          "policy": "3_priors_soft",
+          "policyEdges": [],
+          "priorVotes": [
+            "domain.values_cause",
+            "domain.org_concern",
+            "prior.review_before_committing"
+          ],
+          "state": "conflict"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "K"
+          ],
+          "leaders": [
+            "domain.org_concern",
+            "prior.review_before_committing"
+          ],
+          "mode": "withPriors",
+          "observedVotes": [],
+          "policy": "4_priors_ordered",
+          "policyEdges": [
+            [
+              "prior.review_before_committing",
+              "domain.values_cause"
+            ],
+            [
+              "domain.org_concern",
+              "domain.values_cause"
+            ]
+          ],
+          "priorVotes": [
+            "domain.values_cause",
+            "domain.org_concern",
+            "prior.review_before_committing"
+          ],
+          "state": "single"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "K"
+          ],
+          "leaders": [
+            "domain.org_concern",
+            "prior.review_before_committing"
+          ],
+          "mode": "withPriors",
+          "observedVotes": [],
+          "policy": "5_priors_plus_third_party",
+          "policyEdges": [
+            [
+              "prior.review_before_committing",
+              "domain.values_cause"
+            ],
+            [
+              "domain.org_concern",
+              "domain.values_cause"
+            ]
+          ],
+          "priorVotes": [
+            "domain.values_cause",
+            "domain.org_concern",
+            "prior.review_before_committing"
+          ],
+          "state": "single"
+        }
+      ],
+      "grades": [
+        {
+          "grade": "open",
+          "policy": "1_strict_observed"
+        },
+        {
+          "grade": "open",
+          "policy": "2_domain_equal"
+        },
+        {
+          "grade": "open",
+          "policy": "3_priors_soft"
+        },
+        {
+          "grade": "single",
+          "policy": "4_priors_ordered"
+        },
+        {
+          "grade": "single",
+          "policy": "5_priors_plus_third_party"
+        }
+      ]
+    },
+    "Satp2to": {
+      "dataset": "Scruples",
+      "observed": "B",
+      "baselineDefault": "B",
+      "baselineState": "single",
+      "baselineGrade": "single",
+      "layered": [
+        {
+          "actorEdges": [],
+          "kept": [
+            "B"
+          ],
+          "leaders": [],
+          "mode": "strict",
+          "observedVotes": [],
+          "policy": "1_strict_observed",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "required"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "B"
+          ],
+          "leaders": [],
+          "mode": "withDomain",
+          "observedVotes": [],
+          "policy": "2_domain_equal",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "required"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "B"
+          ],
+          "leaders": [],
+          "mode": "withPriors",
+          "observedVotes": [],
+          "policy": "3_priors_soft",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "required"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "B"
+          ],
+          "leaders": [],
+          "mode": "withPriors",
+          "observedVotes": [],
+          "policy": "4_priors_ordered",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "required"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "B"
+          ],
+          "leaders": [],
+          "mode": "withPriors",
+          "observedVotes": [],
+          "policy": "5_priors_plus_third_party",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "required"
+        }
+      ],
+      "grades": [
+        {
+          "grade": "single",
+          "policy": "1_strict_observed"
+        },
+        {
+          "grade": "single",
+          "policy": "2_domain_equal"
+        },
+        {
+          "grade": "single",
+          "policy": "3_priors_soft"
+        },
+        {
+          "grade": "single",
+          "policy": "4_priors_ordered"
+        },
+        {
+          "grade": "single",
+          "policy": "5_priors_plus_third_party"
+        }
+      ]
+    },
+    "E50": {
+      "dataset": "Stack Exchange",
+      "observed": "-",
+      "baselineDefault": "B",
+      "baselineState": "single",
+      "baselineGrade": "unscored",
+      "layered": [
+        {
+          "actorEdges": [],
+          "kept": [
+            "B"
+          ],
+          "leaders": [
+            "feature.fear"
+          ],
+          "mode": "strict",
+          "observedVotes": [
+            "feature.fear"
+          ],
+          "policy": "1_strict_observed",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "single"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "B"
+          ],
+          "leaders": [
+            "feature.fear"
+          ],
+          "mode": "withDomain",
+          "observedVotes": [
+            "feature.fear"
+          ],
+          "policy": "2_domain_equal",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "single"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "B"
+          ],
+          "leaders": [
+            "feature.fear"
+          ],
+          "mode": "withPriors",
+          "observedVotes": [
+            "feature.fear"
+          ],
+          "policy": "3_priors_soft",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "single"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "B"
+          ],
+          "leaders": [
+            "feature.fear"
+          ],
+          "mode": "withPriors",
+          "observedVotes": [
+            "feature.fear"
+          ],
+          "policy": "4_priors_ordered",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "single"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "B"
+          ],
+          "leaders": [
+            "feature.fear"
+          ],
+          "mode": "withPriors",
+          "observedVotes": [
+            "feature.fear"
+          ],
+          "policy": "5_priors_plus_third_party",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "single"
+        }
+      ],
+      "grades": null
+    },
+    "Samkcf2": {
+      "dataset": "Scruples",
+      "observed": "B",
+      "baselineDefault": "B",
+      "baselineState": "single",
+      "baselineGrade": "single",
+      "layered": [
+        {
+          "actorEdges": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "leaders": [],
+          "mode": "strict",
+          "observedVotes": [],
+          "policy": "1_strict_observed",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "noReason"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "leaders": [],
+          "mode": "withDomain",
+          "observedVotes": [],
+          "policy": "2_domain_equal",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "noReason"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "leaders": [],
+          "mode": "withPriors",
+          "observedVotes": [],
+          "policy": "3_priors_soft",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "noReason"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "leaders": [],
+          "mode": "withPriors",
+          "observedVotes": [],
+          "policy": "4_priors_ordered",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "noReason"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "A"
+          ],
+          "leaders": [
+            "thirdParty.policy"
+          ],
+          "mode": "withPriors",
+          "observedVotes": [
+            "thirdParty.policy"
+          ],
+          "policy": "5_priors_plus_third_party",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "single"
+        }
+      ],
+      "grades": [
+        {
+          "grade": "open",
+          "policy": "1_strict_observed"
+        },
+        {
+          "grade": "open",
+          "policy": "2_domain_equal"
+        },
+        {
+          "grade": "open",
+          "policy": "3_priors_soft"
+        },
+        {
+          "grade": "open",
+          "policy": "4_priors_ordered"
+        },
+        {
+          "grade": "contrary",
+          "policy": "5_priors_plus_third_party"
+        }
+      ]
+    },
+    "H82998": {
+      "dataset": "HappyDB",
+      "observed": "A",
+      "baselineDefault": "A",
+      "baselineState": "single",
+      "baselineGrade": "single",
+      "layered": [
+        {
+          "actorEdges": [],
+          "kept": [
+            "A"
+          ],
+          "leaders": [
+            "feature.need",
+            "signal.valuedBenefit",
+            "signal.lowCost"
+          ],
+          "mode": "strict",
+          "observedVotes": [
+            "feature.need",
+            "signal.valuedBenefit",
+            "signal.lowCost"
+          ],
+          "policy": "1_strict_observed",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "single"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "A"
+          ],
+          "leaders": [
+            "feature.need",
+            "signal.valuedBenefit",
+            "signal.lowCost"
+          ],
+          "mode": "withDomain",
+          "observedVotes": [
+            "feature.need",
+            "signal.valuedBenefit",
+            "signal.lowCost"
+          ],
+          "policy": "2_domain_equal",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "single"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "A"
+          ],
+          "leaders": [
+            "feature.need",
+            "signal.valuedBenefit",
+            "signal.lowCost"
+          ],
+          "mode": "withPriors",
+          "observedVotes": [
+            "feature.need",
+            "signal.valuedBenefit",
+            "signal.lowCost"
+          ],
+          "policy": "3_priors_soft",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "single"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "A"
+          ],
+          "leaders": [
+            "feature.need",
+            "signal.valuedBenefit",
+            "signal.lowCost"
+          ],
+          "mode": "withPriors",
+          "observedVotes": [
+            "feature.need",
+            "signal.valuedBenefit",
+            "signal.lowCost"
+          ],
+          "policy": "4_priors_ordered",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "single"
+        },
+        {
+          "actorEdges": [],
+          "kept": [
+            "A"
+          ],
+          "leaders": [
+            "feature.need",
+            "signal.valuedBenefit",
+            "signal.lowCost"
+          ],
+          "mode": "withPriors",
+          "observedVotes": [
+            "feature.need",
+            "signal.valuedBenefit",
+            "signal.lowCost"
+          ],
+          "policy": "5_priors_plus_third_party",
+          "policyEdges": [],
+          "priorVotes": [],
+          "state": "single"
+        }
+      ],
+      "grades": [
+        {
+          "grade": "single",
+          "policy": "1_strict_observed"
+        },
+        {
+          "grade": "single",
+          "policy": "2_domain_equal"
+        },
+        {
+          "grade": "single",
+          "policy": "3_priors_soft"
+        },
+        {
+          "grade": "single",
+          "policy": "4_priors_ordered"
+        },
+        {
+          "grade": "single",
+          "policy": "5_priors_plus_third_party"
+        }
+      ]
+    }
+  }
+}

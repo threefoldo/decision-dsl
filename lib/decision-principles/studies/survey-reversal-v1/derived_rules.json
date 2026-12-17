@@ -1,0 +1,1107 @@
+[
+  {
+    "rule": {
+      "conclusions": [
+        {
+          "args": [
+            "?p",
+            "?d",
+            "opt_2"
+          ],
+          "pred": "domain_appraisal"
+        }
+      ],
+      "id": "d_compound_balanced_scale3_opt2",
+      "layer": "derived",
+      "premises": [
+        {
+          "args": [
+            "?p"
+          ],
+          "pred": "actor"
+        },
+        {
+          "args": [
+            "?d",
+            "scale3"
+          ],
+          "pred": "item_scale"
+        },
+        {
+          "args": [
+            "?p",
+            "?fp"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?fp",
+            "?d",
+            "?rp"
+          ],
+          "pred": "supports_domain"
+        },
+        {
+          "args": [
+            "?p",
+            "?fn1"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?p",
+            "?fn2"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?fn1",
+            "?fn2",
+            "?d",
+            "?rn"
+          ],
+          "pred": "compound_strain"
+        },
+        {
+          "args": [
+            "?p",
+            "?d",
+            "?rp",
+            "?rn"
+          ],
+          "pred": "balanced_tradeoff"
+        }
+      ],
+      "summary": "Compresses positive support, compound negative strain, tension, balanced tradeoff, and 3-point mixed appraisal into one step yielding opt_2."
+    },
+    "witness": [
+      {
+        "ruleId": "c_kb_pos",
+        "subst": [
+          [
+            "?r",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?f",
+            "?fp"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_compound_strain",
+        "subst": [
+          [
+            "?r",
+            "?rn"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?f2",
+            "?fn2"
+          ],
+          [
+            "?f1",
+            "?fn1"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_tension",
+        "subst": [
+          [
+            "?rn",
+            "?rn"
+          ],
+          [
+            "?rp",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_balanced",
+        "subst": [
+          [
+            "?rn",
+            "?rn"
+          ],
+          [
+            "?rp",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_appraise_3_opt2_mix",
+        "subst": [
+          [
+            "?r",
+            "?rp"
+          ],
+          [
+            "?p",
+            "?p"
+          ],
+          [
+            "?d",
+            "?d"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "rule": {
+      "conclusions": [
+        {
+          "args": [
+            "?p",
+            "?d",
+            "opt_3"
+          ],
+          "pred": "domain_appraisal"
+        }
+      ],
+      "id": "d_kb_outweighs_neg_scale4_opt3",
+      "layer": "derived",
+      "premises": [
+        {
+          "args": [
+            "?p"
+          ],
+          "pred": "actor"
+        },
+        {
+          "args": [
+            "?d",
+            "scale4"
+          ],
+          "pred": "item_scale"
+        },
+        {
+          "args": [
+            "?p",
+            "?fp"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?fp",
+            "?d",
+            "?rp"
+          ],
+          "pred": "supports_domain"
+        },
+        {
+          "args": [
+            "?p",
+            "?fn"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?fn",
+            "?d",
+            "?rn"
+          ],
+          "pred": "strains_domain"
+        },
+        {
+          "args": [
+            "?p",
+            "?rn",
+            "?rp"
+          ],
+          "pred": "outweighs"
+        }
+      ],
+      "summary": "Compresses positive support, negative strain, tension, negative dominance, and 4-point negative appraisal into one step yielding opt_3."
+    },
+    "witness": [
+      {
+        "ruleId": "c_kb_pos",
+        "subst": [
+          [
+            "?r",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?f",
+            "?fp"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_kb_neg",
+        "subst": [
+          [
+            "?r",
+            "?rn"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?f",
+            "?fn"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_tension",
+        "subst": [
+          [
+            "?rn",
+            "?rn"
+          ],
+          [
+            "?rp",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_outweighs_neg",
+        "subst": [
+          [
+            "?rn",
+            "?rn"
+          ],
+          [
+            "?rp",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_appraise_4_opt3_neg",
+        "subst": [
+          [
+            "?r",
+            "?rn"
+          ],
+          [
+            "?p",
+            "?p"
+          ],
+          [
+            "?d",
+            "?d"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "rule": {
+      "conclusions": [
+        {
+          "args": [
+            "?p",
+            "?d",
+            "opt_2"
+          ],
+          "pred": "domain_appraisal"
+        }
+      ],
+      "id": "d_kb_balanced_scale4_opt2",
+      "layer": "derived",
+      "premises": [
+        {
+          "args": [
+            "?p"
+          ],
+          "pred": "actor"
+        },
+        {
+          "args": [
+            "?d",
+            "scale4"
+          ],
+          "pred": "item_scale"
+        },
+        {
+          "args": [
+            "?p",
+            "?fp"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?fp",
+            "?d",
+            "?rp"
+          ],
+          "pred": "supports_domain"
+        },
+        {
+          "args": [
+            "?p",
+            "?fn"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?fn",
+            "?d",
+            "?rn"
+          ],
+          "pred": "strains_domain"
+        },
+        {
+          "args": [
+            "?p",
+            "?d",
+            "?rp",
+            "?rn"
+          ],
+          "pred": "balanced_tradeoff"
+        }
+      ],
+      "summary": "Compresses positive support, negative strain, tension, balanced tradeoff, and 4-point mixed appraisal into one step yielding opt_2."
+    },
+    "witness": [
+      {
+        "ruleId": "c_kb_pos",
+        "subst": [
+          [
+            "?r",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?f",
+            "?fp"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_kb_neg",
+        "subst": [
+          [
+            "?r",
+            "?rn"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?f",
+            "?fn"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_tension",
+        "subst": [
+          [
+            "?rn",
+            "?rn"
+          ],
+          [
+            "?rp",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_balanced",
+        "subst": [
+          [
+            "?rn",
+            "?rn"
+          ],
+          [
+            "?rp",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_appraise_4_opt2_mix",
+        "subst": [
+          [
+            "?r",
+            "?rp"
+          ],
+          [
+            "?p",
+            "?p"
+          ],
+          [
+            "?d",
+            "?d"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "rule": {
+      "conclusions": [
+        {
+          "args": [
+            "?p",
+            "?d",
+            "opt_3"
+          ],
+          "pred": "domain_appraisal"
+        }
+      ],
+      "id": "d_compound_outweighs_neg_scale3_opt3",
+      "layer": "derived",
+      "premises": [
+        {
+          "args": [
+            "?p"
+          ],
+          "pred": "actor"
+        },
+        {
+          "args": [
+            "?d",
+            "scale3"
+          ],
+          "pred": "item_scale"
+        },
+        {
+          "args": [
+            "?p",
+            "?fp"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?fp",
+            "?d",
+            "?rp"
+          ],
+          "pred": "supports_domain"
+        },
+        {
+          "args": [
+            "?p",
+            "?fn1"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?p",
+            "?fn2"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?fn1",
+            "?fn2",
+            "?d",
+            "?rn"
+          ],
+          "pred": "compound_strain"
+        },
+        {
+          "args": [
+            "?p",
+            "?rn",
+            "?rp"
+          ],
+          "pred": "outweighs"
+        }
+      ],
+      "summary": "Compresses positive support, compound negative strain, tension, negative dominance, and 3-point negative appraisal into one step yielding opt_3."
+    },
+    "witness": [
+      {
+        "ruleId": "c_kb_pos",
+        "subst": [
+          [
+            "?r",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?f",
+            "?fp"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_compound_strain",
+        "subst": [
+          [
+            "?r",
+            "?rn"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?f2",
+            "?fn2"
+          ],
+          [
+            "?f1",
+            "?fn1"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_tension",
+        "subst": [
+          [
+            "?rn",
+            "?rn"
+          ],
+          [
+            "?rp",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_outweighs_neg",
+        "subst": [
+          [
+            "?rn",
+            "?rn"
+          ],
+          [
+            "?rp",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_appraise_3_opt3_neg",
+        "subst": [
+          [
+            "?r",
+            "?rn"
+          ],
+          [
+            "?p",
+            "?p"
+          ],
+          [
+            "?d",
+            "?d"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "rule": {
+      "conclusions": [
+        {
+          "args": [
+            "?p",
+            "?d",
+            "opt_2"
+          ],
+          "pred": "domain_appraisal"
+        }
+      ],
+      "id": "d_kb_outweighs_pos_capped_scale4_opt2",
+      "layer": "derived",
+      "premises": [
+        {
+          "args": [
+            "?p"
+          ],
+          "pred": "actor"
+        },
+        {
+          "args": [
+            "?d",
+            "scale4"
+          ],
+          "pred": "item_scale"
+        },
+        {
+          "args": [
+            "?p",
+            "?fp"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?fp",
+            "?d",
+            "?rp"
+          ],
+          "pred": "supports_domain"
+        },
+        {
+          "args": [
+            "?p",
+            "?fn"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?fn",
+            "?d",
+            "?rn"
+          ],
+          "pred": "strains_domain"
+        },
+        {
+          "args": [
+            "?p",
+            "?rp",
+            "?rn"
+          ],
+          "pred": "outweighs"
+        },
+        {
+          "args": [
+            "?p",
+            "?fc"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?fc",
+            "?d",
+            "?rc"
+          ],
+          "pred": "caps_domain"
+        }
+      ],
+      "summary": "Compresses positive support, negative strain, tension, positive dominance, ceiling cap, and 4-point capped appraisal into one step yielding opt_2."
+    },
+    "witness": [
+      {
+        "ruleId": "c_kb_pos",
+        "subst": [
+          [
+            "?r",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?f",
+            "?fp"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_kb_neg",
+        "subst": [
+          [
+            "?r",
+            "?rn"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?f",
+            "?fn"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_cap_top",
+        "subst": [
+          [
+            "?r",
+            "?rc"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?f",
+            "?fc"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_tension",
+        "subst": [
+          [
+            "?rn",
+            "?rn"
+          ],
+          [
+            "?rp",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_outweighs_pos",
+        "subst": [
+          [
+            "?rn",
+            "?rn"
+          ],
+          [
+            "?rp",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_appraise_4_opt2_cap",
+        "subst": [
+          [
+            "?rc",
+            "?rc"
+          ],
+          [
+            "?r",
+            "?rp"
+          ],
+          [
+            "?p",
+            "?p"
+          ],
+          [
+            "?d",
+            "?d"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "rule": {
+      "conclusions": [
+        {
+          "args": [
+            "?p",
+            "?d",
+            "opt_2"
+          ],
+          "pred": "domain_appraisal"
+        }
+      ],
+      "id": "d_kb_balanced_scale3_opt2",
+      "layer": "derived",
+      "premises": [
+        {
+          "args": [
+            "?p"
+          ],
+          "pred": "actor"
+        },
+        {
+          "args": [
+            "?d",
+            "scale3"
+          ],
+          "pred": "item_scale"
+        },
+        {
+          "args": [
+            "?p",
+            "?fp"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?fp",
+            "?d",
+            "?rp"
+          ],
+          "pred": "supports_domain"
+        },
+        {
+          "args": [
+            "?p",
+            "?fn"
+          ],
+          "pred": "holds"
+        },
+        {
+          "args": [
+            "?fn",
+            "?d",
+            "?rn"
+          ],
+          "pred": "strains_domain"
+        },
+        {
+          "args": [
+            "?p",
+            "?d",
+            "?rp",
+            "?rn"
+          ],
+          "pred": "balanced_tradeoff"
+        }
+      ],
+      "summary": "Compresses positive support, negative strain, tension, balanced tradeoff, and 3-point mixed appraisal into one step yielding opt_2."
+    },
+    "witness": [
+      {
+        "ruleId": "c_kb_pos",
+        "subst": [
+          [
+            "?r",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?f",
+            "?fp"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_kb_neg",
+        "subst": [
+          [
+            "?r",
+            "?rn"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?f",
+            "?fn"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_tension",
+        "subst": [
+          [
+            "?rn",
+            "?rn"
+          ],
+          [
+            "?rp",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_balanced",
+        "subst": [
+          [
+            "?rn",
+            "?rn"
+          ],
+          [
+            "?rp",
+            "?rp"
+          ],
+          [
+            "?d",
+            "?d"
+          ],
+          [
+            "?p",
+            "?p"
+          ]
+        ]
+      },
+      {
+        "ruleId": "c_appraise_3_opt2_mix",
+        "subst": [
+          [
+            "?r",
+            "?rp"
+          ],
+          [
+            "?p",
+            "?p"
+          ],
+          [
+            "?d",
+            "?d"
+          ]
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,160 @@
+case|lines|addCues|removeCues|addGoals|signal|routeA|routeB|basis|featureA|featureB|feature|limit
+H86452|1,2|-|-|-|-|-|-|request|present|absent|Playing with this friend|A friend's enthusiasm may not be shared.
+H43810|1|-|-|-|-|-|-|none|absent|present|Food from the store|Hunger was not reported. The offer to pay came afterwards.
+H55685|2,3,4|shortage|-|-|-|-|-|need|present|absent|A chance to win food in the promotion|Hunger gives a reason to seek food. The odds and knowledge of the promotion are unclear.
+H81255|3,4,5,6|-|-|-|contactGap|-|-|regret|absent|present|Time with the grandparent|The earlier wish for independence may still matter.
+H105366|1,2|-|-|-|-|-|-|goal|present|present|At least the hoped-for mileage|Both actions already reach it. No new target is stated.
+H28766|1|-|-|access|-|-|-|goal|present|absent|Obtaining the desired watch in this transaction|The rival is assumed. No independent price comparison is available.
+H77872|1|-|-|-|-|-|-|request|absent|present|Joining the birthday gathering|Reported pleasure comes after the meal.
+H48795|1|-|-|-|-|-|-|none|present|absent|Seeing the parents now|No earlier wish or scheduling constraint is supplied.
+H120051|1|-|-|-|-|-|-|none|absent|present|Watching a comedy|Only enjoyment after viewing is reported.
+H53609|1|-|-|-|-|-|-|none|present|absent|Organizing the garage|New space was reported after the work.
+H60330|1|-|-|-|-|-|-|taste|present|absent|A live performance by the favorite group|Other ways of hearing them are unspecified.
+H39502|1|-|-|-|-|-|-|none|absent|present|Sharing a treat|The occasion alone does not establish a prior aim.
+H36587|2,3|-|-|-|-|-|-|routine|absent|present|Reading a book in the familiar activity|A general reading habit may not extend to this title.
+H116464|1|-|-|-|-|-|-|none|present|absent|Advice on a similar situation|It is unclear when the relevance became apparent.
+H82998|1|newRole|-|-|-|-|-|need|present|absent|Equipment for the new baby|A low price alone cannot establish a need for another table.
+H124475|1|-|-|-|-|-|-|none|present|absent|Acquiring a drill press|The favorable price may be a later assessment.
+H98566|1|-|-|-|-|-|-|none|present|absent|Acquiring the goods on offer|No independent shopping purpose or price target is reported.
+Sajxtba|6,7,8,9,11,13|-|-|-|-|-|-|goal|present|absent|Proximity to the caregivers|The change also affects housing costs and the work commute.
+S9yc2lm|8,10|-|-|-|-|-|-|atAvoid|absent|present|Regular conversations with the parents|The reluctance to talk appears in the account of reduced contact.
+Sb6qtzb|13,15,16|-|-|-|-|-|-|avoid|absent|present|Consent to wearing the costume at a social gathering|The prior agreement covered social occasions. The actual outfit is not guaranteed.
+Sacrq4l|4|-|-|-|-|-|-|atAvoid|present|absent|Consent to including the other guest|The wish to avoid solicitation is expressed with the answer.
+Sb0piss|21,22,23,24,26|-|-|-|-|-|-|harm|unknown|possible|More criticism during the gathering|It is unclear whether an announcement would end the criticism.
+S9y3cyy|63,65,66|-|-|-|-|-|-|routine|present|absent|Waiting for someone else to initiate|Later responses concern a different interaction.
+Sb7j03v|6,9|-|-|-|-|-|-|fear|possible|unknown|A division in the group|Neither response guarantees that the group will stay intact.
+Saj1la2|7,9,10,11|shortage|-|-|-|-|acquire|need|absent|present|Immediate restoration of the missing food|Money could enable a later replacement. No form of compensation is required.
+Sb26p7t|6|-|-|-|-|-|-|dislike|unknown|present|Being asked to act as intermediary on this topic|The writer remains in the shared conversation. Later travel plans are separate.
+Sb3spbj|7,15,16|-|-|-|-|-|-|atFear|absent|present|The writer's presence during the disclosure|The possibility of shifting attention is first given with the decision.
+Saiy2tk|40,43,46|-|-|-|contactGap|-|-|harm|present|absent|A further initiation in a one-sided exchange|Reciprocity after a new message is unknown.
+Satp2to|4|-|-|-|-|-|-|required|absent|present|Finalization before a first date|The stated prerequisite pertains to the initial relationship only.
+Sb3pcb4|3|-|-|-|-|-|-|need|present|absent|Additional money for the group meal|Whether the increase would cover the entire gap is unknown.
+Say47wf|1,5,6|-|-|-|-|-|-|fear|absent|present|Consent to the proposed private meeting|A concern does not establish how the partner will act.
+Sb8x3fb|5,6,9,10|-|-|-|-|-|-|request|present|absent|A transfer to the former partner|The source does not establish an agreed division of prior costs.
+Saugp22|14,16|-|-|-|-|-|-|request|absent|present|A pause in direct contact|There may also be a reason to resolve the dispute.
+Sarz8ak|12|-|-|-|-|-|-|routine|absent|present|Keeping the one-sided pattern|The effect on visibility is a friend's prediction.
+Saweiox|1,2|-|-|-|-|-|-|request|absent|present|Letting the housemate go first|No need for speed is established for either party.
+S9v8uty|3,4|-|-|-|-|-|-|goal|present|unknown|Involving the other parent in preparations|Many forms of involvement would be possible.
+Samkcf2|5,7|-|-|-|-|-|-|policy|present|absent|Approval obtained before building|The scope of the room offer is uncertain.
+Sayovx0|10,11,12,13|-|-|-|-|-|-|atFear|present|absent|Revealing private information to the friend|The forecast of damaged friendships accompanies the decision.
+Sb7brd3|6,7|-|-|-|-|-|-|request|present|absent|A final in-person conversation|Another way to show respect could exist.
+Salw4s1|4,5,6,7,8|-|-|-|-|assistance|-|harm|absent|present|Remaining the primary helper|A referral could also help the friend. Its success is unknown.
+Sapynai|4,5,6|-|-|-|-|-|?|harm|unknown|unknown|Another intrusion into the room|Neither a warning nor silence guarantees protection.
+S9ws2fa|15,17|-|-|-|-|-|-|need|absent|present|Checking the room directly with the hosts|The reply to the earlier message is unknown.
+Sapco5a|1,2,6,8,9|-|-|-|-|-|-|fear|absent|possible|Signaling disapproval of the friend's plans|Raising a concern can be understood in several ways.
+Saesvfr|24,25|-|-|-|-|-|-|routine|absent|present|Another payment in the existing series|Two payments are weak evidence of an enduring practice.
+Sa1m73h|13,14,15,16|-|-|-|-|-|-|atFear|absent|present|Additional delay while the work is public|The risk assessment appears with the decision.
+Sb3yrs9|2,5|-|-|-|-|-|contact|request|present|absent|A full hug immediately|A brief greeting still includes some contact.
+H68896|1|-|-|-|-|-|-|none|present|absent|A request for a professional reference|The need for a reference is not stated separately.
+H46524|1,2|-|-|-|-|-|-|goal|possible|present|Research before the trip while time remains|Postponing might still permit research before departure.
+Sb4ut3x|1,2|-|-|-|-|-|-|advice|absent|present|A date with the new acquaintance|The recommendation came from friends.
+Sazeh7m|5,6,7|-|-|-|-|-|-|none|present|absent|A direct response to the second comment|The first reaction was to a comment taken as a joke.
+Saf2jq7|8,10,11|-|-|-|-|-|-|routine|absent|present|Reimbursing a share of the bill promptly|The previous payee has become less concerned about timing.
+Saj51lf|5|-|-|-|-|-|-|goal|present|present|Picking what appears to be water|There is no earlier preference for a particular quantity.
+Sa6dves|38,39|-|-|-|-|-|-|harm|unknown|unknown|Reduced commitment from the group member|Neither option establishes future effort.
+Sahqd6z|2,3,4,5|-|-|-|-|-|-|harm|present|absent|Continuation of the relationship where the jokes recur|The writer previously tolerated the difference.
+Sac5m0m|7|-|-|-|-|-|-|request|present|absent|Meeting the caller|Safe arrival is a separate effect.
+Sacwgj0|5,6|-|-|-|-|-|-|request|absent|present|Accompanying the parent on the drive|The goal of seeing the partner remains a competing reason.
+Sahq2ns|7,8,9,10|-|-|-|-|-|-|atGoal|absent|present|Manager involvement before payment|The preferred check is explained alongside the request.
+Sb985mb|1,3|-|-|-|-|-|-|prior|absent|present|Keeping the original celebration available|The coworker's request competes with a personal commitment.
+Sabmdwi|1,2,9|-|-|-|-|-|-|goal|unknown|unknown|Meeting new people outside the old circle|The friendship is already established. Dating is a different decision.
+Saw5k19|1,2,4|-|-|-|-|-|-|need|present|absent|Access to the calculator during study time|A competing need comes from a different person.
+Sb5bnpn|7,8,9|-|-|-|-|-|-|goal|present|present|Seeking group enrollment|Both plans aim at enrollment. Recruiting a replacement may fail.
+Sa7kj8e|1,6|-|-|-|-|-|-|goal|unknown|expected|Prompt compliance with the instruction|Success under a gentler request is unknown.
+Sagdkvu|3,4|-|-|-|-|contact|-|need|present|absent|Long uninterrupted blocks for study|A short message may not meet the need for time together.
+Sb2gpgu|4,6,8|-|-|-|-|-|-|harm|present|absent|Ongoing exposure to the dismissive group|Whether the group might change is unknown.
+Saqfvoc|6,7,8|-|-|-|-|-|-|need|absent|present|Providing the ride at lunchtime|Agreement to the change in picnic time is uncertain.
+Sb95acf|4,5,6,8|-|-|-|limitedFunds|-|-|harm|absent|present|A further transfer under the previous repayment pattern|Prior sharing and unpaid loans point to distinct tests.
+H106151|1|-|-|-|limitedFunds|-|-|need|absent|present|An opportunity to earn task income|The value of the time saved is unknown.
+E01|11,12,14,17|-|-|-|-|-|-|goal|unknown|unknown|Recognizing honesty with an appropriate penalty|The amount of any adjustment is unknown.
+E02|7,9,10,11,15|-|-|-|-|-|-|need|possible|unknown|Work that can occupy a longer interval|An unfamiliar environment could take time to learn. Duration is unknown.
+E03|2,3|-|-|-|-|-|-|need|absent|present|Starting scoring after a shared rally|Whether either format reduces the skill gap is unknown.
+E05|9,10,11,12|-|-|-|-|-|-|goal|present|absent|Including all the desired views|Readiness for an immediate start is uncertain.
+E06|2,3,4,10|-|-|-|-|-|?|fear|unknown|unknown|A close encounter while slowing|The passing side alone does not settle relative risk.
+E08|6,29,30|loomingDelay|-|-|-|-|-|need|present|absent|Time for current tasks within the scheduled interval|Longer-term effects of reflection are unknown.
+E09|2,3,4|-|-|-|-|-|-|need|present|absent|Words naming the desired end of play explicitly|The usual refusal can serve that purpose too.
+E10|4,6,7,17|-|-|-|-|-|-|fear|present|absent|Being subject to the attendance obligation|The possible scheduling clash is unconfirmed.
+E11|2,3,4,5,6,10|-|priorAim|-|-|-|-|need|absent|present|Searching for a starting resource|Finding a resource does not guarantee a start. The general aim is not a session goal.
+E14|10,11,19,24|-|-|-|-|-|-|goal|unknown|unknown|Family members feeling comfortable at the event|Either form of contact could fail.
+E15|3,4,6,7|-|-|-|-|-|-|goal|unknown|unknown|An answer about the company culture|Neither channel guarantees a reply.
+E16|2,3,4|-|-|-|-|-|-|routine|present|absent|Maintaining the usual dietary restriction|Avoiding embarrassment is a competing reason given with the act.
+E23|2,4,5,6|-|-|-|-|-|-|goal|unknown|unknown|Identifying local trees without a long search|No comparison of effectiveness is given.
+E24|10,11|-|-|-|-|-|-|harm|present|absent|Repeating the invitation that twice went unanswered|A new invitation might receive a different response.
+R01|1,5,7|-|-|-|-|-|-|dislike|present|absent|Paying the new-device price|The missing phone might not be available.
+R03|8,9,10|-|-|-|-|-|-|request|present|absent|Physical contact after the incident|The other person's offer says little about the writer's wishes.
+R04|7,8|sourceDoubt|-|-|-|-|lowerExposure|fear|present|absent|Sharing details covered by a possible restriction|The agreement's scope is unknown. The existing obligation predates the interview.
+R05|7,8,9,11|-|-|-|-|-|-|none|present|absent|An extra inspection before the transfer|The buyer's insistence is part of the disclosure. The repair outcome is later.
+R06|5,10,11|-|-|-|-|-|-|atGoal|absent|present|The shortest trip to a dealership|Convenience is reported with the appointment.
+R08|5,6,7,8,9,10|-|-|-|-|-|-|harm|absent|present|Another payment request to a household short of funds|The household's difficulty and the owner's costs compete. Collection is uncertain.
+R09|6,7,8|-|-|-|-|-|-|none|present|absent|A phone conversation with the acquaintance|Surprise alone does not establish fear or interest.
+R10|4,5,6,16,17|-|-|-|-|-|-|prior|present|absent|Time away without a standby commitment|The pre-existing plans are reported in the reply. Actual interference is unclear.
+R11|41,43,45|-|-|-|-|-|-|need|unknown|unknown|Resolving the dispute promptly|No duration is known for either approach.
+R13|6,11,12|-|-|-|-|-|-|need|unknown|unknown|Information about policy terms before deciding|The comparison of coverage is incomplete.
+R15|3|-|-|-|-|-|-|dislike|present|absent|Committing to the quoted percentage now|The cost of an alternative provider is unknown.
+R17|18,19,21|-|-|-|-|-|-|fear|unknown|unknown|An early release under the final terms|A request does not fix the actual terms.
+R19|2,3,6|-|-|-|-|-|-|need|present|absent|An extra month to seek housing|The household also needs usable cash.
+R20|9,10|-|-|-|-|-|-|atFear|present|absent|Further exposure at the same workplace|The expectation of meeting again accompanies the decision.
+A02|21,23,24,25|-|-|-|-|-|-|none|absent|present|Paying the listed replacement price immediately|The parts and shipping costs of self-repair are unknown.
+A03|20|-|-|-|-|-|-|none|absent|present|Access to stock on a local shelf|Availability need not imply preference for a sales channel.
+A05|7|-|-|-|-|-|-|goal|present|unknown|Using the manufacturer's deferred billing|Its availability through the other seller is unspecified.
+A06|2,28|-|-|-|-|-|-|atGoal|present|absent|Addressing the specific criticisms|The stated purpose directly describes the review itself.
+A07|4,5,6,7|-|-|-|-|-|-|harm|absent|present|Repeating the difficult fitting method|A different assembly sequence is not guaranteed to work.
+A08|5,6,7|-|-|-|-|-|recreation|harm|present|absent|Paying extra for a service perceived as similar|Access to the included service is separate from the premium plan.
+A10|5,6,10,11|-|-|-|-|-|-|harm|unknown|unknown|Repeating the source of the prior setup delays|The source does not isolate which browser caused earlier delays.
+A12|4,6,9|-|-|-|-|-|-|harm|present|absent|Using the feedback channel already giving trouble|A product review may reach a different audience.
+A13|7,8|-|-|-|-|-|-|none|present|present|Giving a below-average rating|The reviewer supplies no separate mapping of strengths to stars.
+A14|3,4,5|-|-|-|-|-|-|harm|absent|present|Receiving another general assortment|The future mix could differ from past deliveries.
+A15|3,4,10|-|-|-|-|-|-|goal|present|present|Observing whether the changes persist|It is unclear whether renewal is necessary to monitor it.
+A16|5,6|-|-|-|-|-|-|harm|absent|present|Packing the bulky square package as it is|Fit in the other bag is uncertain.
+A19|3,4,7|-|-|-|-|-|-|goal|expected|unknown|Accurate measurements across settings|Performance by touch across settings is unspecified.
+A20|2,3,4|-|-|-|-|-|-|none|unknown|unknown|A more durable product under the guarantee|A seller comparison needs information on both channels.
+A25|2,3|-|-|-|-|-|-|required|unknown|unknown|Price below the local alternative for comparable quantity|The relevant prices are not both reported.
+E36|2,3|-|-|-|-|-|-|goal|unknown|unknown|Completing repeated practice|No comparative outcome is supplied.
+E38|3,5,6,7|-|-|-|-|-|-|none|present|present|Making the speaker's comprehension apparent|The reaction of the group is uncertain.
+E39|5,6|-|-|-|-|-|-|atFear|present|absent|Continuing to receive synchronized messages|The explicit privacy concern accompanies the action.
+E40|2,3|-|-|-|-|-|-|atFear|present|absent|Children hearing more of the argument|The stated reason is attached to a repeated action.
+E42|2,3|-|-|-|-|-|-|goal|unknown|unknown|Maintaining fitness in the available time|No comparative performance is known.
+E44|7,8|-|-|-|-|-|-|goal|unknown|unknown|Regaining the former bond|Neither course ensures a return of trust.
+E45|2,4|-|-|-|-|-|-|none|present|absent|Direct discussion with the grandparents|The expected effect on consistency is not clear.
+E47|2,3,5|-|-|-|-|-|finish|harm|absent|present|A continuous work interval despite difficulty focusing|The effect on subsequent productivity is unknown.
+E50|2,3,5|-|-|-|-|-|-|fear|present|absent|Taking on the item with possible damage|The inspection is inconclusive.
+E60|2,3|-|-|-|-|-|-|routine|present|absent|Keeping the existing mix of activities|Whether the mix meets the current aim is unknown.
+E63|8,9,11|-|-|-|-|-|-|request|absent|present|Keeping the colleague's disclosure unmentioned|The writer had already objected to the breach of privacy.
+E64|8,9|-|-|-|-|-|-|none|unknown|unknown|Receiving compensation|The agency's response to either demand is unclear.
+E68|2,3|-|-|-|-|-|-|goal|unknown|unknown|Enabling regular practice within the available time|Both methods require time.
+E71|8,9,10|-|-|-|-|-|-|atFear|present|absent|Correcting the child in front of a parent who might react badly|The concern is described before withdrawal in the same line.
+E72|1,2|-|-|-|-|-|-|none|unknown|unknown|A more comfortable routine|The writer reports no hunger before the run.
+E75|6,7|-|-|-|-|-|-|harm|possible|absent|An outing expense for the friend between jobs|The actual costs of either gathering are not specified.
+E76|1,2|-|-|-|-|-|-|goal|unknown|unknown|Completing the application easily|The two channels have no confirmed comparison.
+E78|3,4,10,12,14|-|-|-|-|-|-|need|unknown|unknown|Keeping the work within the stated time limit|Neither response ensures that workload will fall.
+E79|1,4|-|-|-|-|-|-|request|present|absent|Extra hours beyond the agreement|The manager's suggestion may not reflect the employee's priorities.
+R31|4,9|-|-|-|-|-|-|none|unknown|unknown|Securing reimbursement|Neither payment path is assured.
+R36|1,2|-|-|-|-|-|-|fear|present|absent|Making the commute in the forecast storm|The employee also faces an obligation to work.
+R39|7,9|-|-|-|-|-|-|goal|unknown|unknown|Reducing direct payment|The final costs are unknown.
+R40|1,2|-|-|-|-|-|-|none|absent|present|Continued use of the current vehicle|The value of the change is not established.
+R43|6,7|-|-|-|-|-|-|prior|absent|possible|Raising the child as originally planned|The change in circumstances may make the original plan unavailable.
+R49|1,2|-|-|-|-|-|-|none|unknown|unknown|Completing the repair|The source describes circumstances without a verified comparative effect.
+R51|2,3|-|-|-|-|-|-|none|present|absent|Sharing the medical circumstances|Neither audience response is known.
+R54|9,10,12,20,30|-|-|-|-|-|-|goal|present|absent|Keeping the full reimbursement claim open|Insistence does not ensure collection.
+R55|9,10,12,13|-|-|-|-|-|-|change|present|absent|Following the earlier understanding to leave the matter private|A report of recurrence changed the employer's understanding. Prevention remains uncertain.
+R56|1,2|-|-|-|-|-|-|none|present|present|Disclosure during the interview process|Timing and likely reactions remain unresolved.
+R57|1,2|-|-|-|-|-|-|none|unknown|unknown|Receiving a favorable value|There are no comparable offers.
+R58|7,13|-|-|-|-|-|-|request|present|absent|Communicating the result to the manager|The request is optional.
+R59|3,4|-|-|-|-|-|-|none|present|present|Attempting to report the incident|Whether either contact channel will work is unknown.
+R60|2,5|-|-|-|-|-|-|goal|absent|possible|Changing the compensation offer|A new request may be unsuccessful.
+R61|5,6|-|-|-|-|-|meetStandard|atGoal|absent|present|Advance notice as a courtesy|The aim appears in the account of the action.
+R65|2,3|-|-|-|-|-|-|dislike|unknown|present|Continued use of the present manual vehicle|The type of replacement is uncertain.
+R66|1,2|-|-|-|-|-|-|prior|absent|present|Honoring the previously accepted offer|The new terms may affect the earlier commitment.
+R67|3,5|-|-|-|-|-|-|none|unknown|unknown|Avoiding a large expense while retaining transport|Costs of the alternatives are unknown.
+R68|10,11|-|-|-|-|-|-|prior|absent|present|Maintaining the agreed payment obligation|Later disagreement may affect the willingness to enforce it.
+R72|3|-|-|-|-|-|-|routine|present|absent|Access to the previously used pool|Only the prior decade of use is relevant. The later fine is excluded.
+R78|8,9,13,14|-|-|-|-|-|-|dispute|present|absent|Funding a claim already disputed in a report|The collector's request is separate from the writer's assessment.
+R79|7,8,10,11|-|-|-|-|-|-|goal|present|absent|Limiting this relationship to work|Past conversation at work does not imply interest in meeting elsewhere.
+A31|2|-|-|-|-|-|-|harm|present|absent|Taking another item of the type that arrived without usable value|One failure does not establish the quality of the replacement.
+A39|5,7,8,9,12,14,15|-|priorTaste|-|-|-|-|harm|absent|present|Continuing with the changed publication|Past enjoyment applied to a different format. Future quality is uncertain.
+A41|8,16,20,21|-|recipientTaste|-|-|-|-|harm|absent|present|Exposing another soft item to the same pet now|The explicit prediction of immediate destruction comes with the decision. The earlier damage is independent.
+A42|2,3,4,5|-|-|-|-|explore|-|prior|absent|present|Adding to the stock of familiar plain shirts|The interest in a new pattern appears with the decision.
+A43|2,3,4,5|-|-|-|-|-|-|none|present|present|Giving a rating below the maximum|There is no mapping from surface defects to points.
+A45|2,3|-|-|-|-|-|-|harm|unknown|unknown|Misunderstanding the feature limitation|No independent rule connects the criticism to a one-point reduction.
+A46|3|-|-|-|-|-|-|none|absent|present|A material upgrade|The quoted surcharge covers a different feature.
+A50|8,12,17,28,30,31|-|-|-|-|-|-|harm|present|present|Accepting a battery type with earlier performance concerns|The existing type failed and the proposed type has its own drawbacks.

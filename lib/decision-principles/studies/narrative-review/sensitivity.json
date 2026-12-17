@@ -1,0 +1,3149 @@
+{
+  "A06": {
+    "narrow": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [],
+        "evidenceRef": "AMZ-ce208f6aed0011d9d4bf00bcb8f6403b6a5d3a3aeff75eea8919fa9b8c385e3c/lines/2,28",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "expression"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "expression"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "AMZ-ce208f6aed0011d9d4bf00bcb8f6403b6a5d3a3aeff75eea8919fa9b8c385e3c",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [],
+          "goals": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "expression",
+              [
+                "relief",
+                "recognition"
+              ]
+            ]
+          ],
+          "source": "AMZ-ce208f6aed0011d9d4bf00bcb8f6403b6a5d3a3aeff75eea8919fa9b8c385e3c",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "A",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "original": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [],
+        "evidenceRef": "AMZ-ce208f6aed0011d9d4bf00bcb8f6403b6a5d3a3aeff75eea8919fa9b8c385e3c/lines/2,28",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "expression",
+              "screenClaims"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "expression"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "AMZ-ce208f6aed0011d9d4bf00bcb8f6403b6a5d3a3aeff75eea8919fa9b8c385e3c",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [],
+          "goals": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "expression",
+              [
+                "relief",
+                "recognition"
+              ]
+            ],
+            [
+              "screenClaims",
+              [
+                "reliability",
+                "duty"
+              ]
+            ]
+          ],
+          "source": "AMZ-ce208f6aed0011d9d4bf00bcb8f6403b6a5d3a3aeff75eea8919fa9b8c385e3c",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "A",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    }
+  },
+  "A08": {
+    "narrow": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [
+          "priceGap"
+        ],
+        "evidenceRef": "AMZ-c62d22d63db471b5415dc5eeb8594934eee580ec161df60baff1000f22991fcb/lines/5,6,7,9",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "recreation"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "lowerCost"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "AMZ-c62d22d63db471b5415dc5eeb8594934eee580ec161df60baff1000f22991fcb",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [
+            [
+              "economy"
+            ]
+          ],
+          "goals": [
+            [
+              "economy",
+              [
+                "B"
+              ]
+            ]
+          ],
+          "kept": [
+            "B"
+          ],
+          "motives": [],
+          "paths": [
+            [
+              "B",
+              {
+                "goal": "economy",
+                "motive": "financialResilience",
+                "route": "lowerCost"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "economy",
+                "motive": "gainIndependence",
+                "route": "lowerCost"
+              }
+            ]
+          ],
+          "routes": [
+            [
+              "recreation",
+              [
+                "pleasure",
+                "connection"
+              ]
+            ],
+            [
+              "lowerCost",
+              [
+                "economy",
+                "access"
+              ]
+            ]
+          ],
+          "source": "AMZ-c62d22d63db471b5415dc5eeb8594934eee580ec161df60baff1000f22991fcb",
+          "state": "single"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "single",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "contrary",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "original": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [
+          "priceGap"
+        ],
+        "evidenceRef": "AMZ-c62d22d63db471b5415dc5eeb8594934eee580ec161df60baff1000f22991fcb/lines/5,6,7,9",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "recreation"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "lowerCost"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "AMZ-c62d22d63db471b5415dc5eeb8594934eee580ec161df60baff1000f22991fcb",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [
+            [
+              "economy"
+            ]
+          ],
+          "goals": [
+            [
+              "economy",
+              [
+                "B"
+              ]
+            ]
+          ],
+          "kept": [
+            "B"
+          ],
+          "motives": [],
+          "paths": [
+            [
+              "B",
+              {
+                "goal": "economy",
+                "motive": "financialResilience",
+                "route": "lowerCost"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "economy",
+                "motive": "gainIndependence",
+                "route": "lowerCost"
+              }
+            ]
+          ],
+          "routes": [
+            [
+              "recreation",
+              [
+                "pleasure",
+                "connection"
+              ]
+            ],
+            [
+              "lowerCost",
+              [
+                "economy",
+                "access"
+              ]
+            ]
+          ],
+          "source": "AMZ-c62d22d63db471b5415dc5eeb8594934eee580ec161df60baff1000f22991fcb",
+          "state": "single"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "single",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "contrary",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "shared": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [
+          "priceGap"
+        ],
+        "evidenceRef": "AMZ-c62d22d63db471b5415dc5eeb8594934eee580ec161df60baff1000f22991fcb/lines/5,6,7,9",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "recreation",
+              "lowerCost"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "lowerCost"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "AMZ-c62d22d63db471b5415dc5eeb8594934eee580ec161df60baff1000f22991fcb",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [
+            [
+              "economy"
+            ]
+          ],
+          "goals": [
+            [
+              "economy",
+              [
+                "A",
+                "B"
+              ]
+            ]
+          ],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [
+            [
+              "A",
+              {
+                "goal": "economy",
+                "motive": "financialResilience",
+                "route": "lowerCost"
+              }
+            ],
+            [
+              "A",
+              {
+                "goal": "economy",
+                "motive": "gainIndependence",
+                "route": "lowerCost"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "economy",
+                "motive": "financialResilience",
+                "route": "lowerCost"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "economy",
+                "motive": "gainIndependence",
+                "route": "lowerCost"
+              }
+            ]
+          ],
+          "routes": [
+            [
+              "recreation",
+              [
+                "pleasure",
+                "connection"
+              ]
+            ],
+            [
+              "lowerCost",
+              [
+                "economy",
+                "access"
+              ]
+            ]
+          ],
+          "source": "AMZ-c62d22d63db471b5415dc5eeb8594934eee580ec161df60baff1000f22991fcb",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    }
+  },
+  "A10": {
+    "narrow": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [
+          "difficultSetting"
+        ],
+        "evidenceRef": "AMZ-cfb84d596e6ac4ff1fa74f58946871cafacad5fcc92f21e277dcee1b2dc970f5/lines/5,6,8,10,11",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": null
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": null
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "AMZ-cfb84d596e6ac4ff1fa74f58946871cafacad5fcc92f21e277dcee1b2dc970f5",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [
+            [
+              "relief"
+            ]
+          ],
+          "goals": [
+            [
+              "relief",
+              [
+                "A",
+                "B"
+              ]
+            ]
+          ],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [],
+          "source": "AMZ-cfb84d596e6ac4ff1fa74f58946871cafacad5fcc92f21e277dcee1b2dc970f5",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "original": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [
+          "difficultSetting"
+        ],
+        "evidenceRef": "AMZ-cfb84d596e6ac4ff1fa74f58946871cafacad5fcc92f21e277dcee1b2dc970f5/lines/5,6,8,10,11",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "timedAccess"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "timedAccess"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "AMZ-cfb84d596e6ac4ff1fa74f58946871cafacad5fcc92f21e277dcee1b2dc970f5",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [
+            [
+              "relief"
+            ]
+          ],
+          "goals": [
+            [
+              "relief",
+              [
+                "A",
+                "B"
+              ]
+            ]
+          ],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "timedAccess",
+              [
+                "access",
+                "discovery"
+              ]
+            ]
+          ],
+          "source": "AMZ-cfb84d596e6ac4ff1fa74f58946871cafacad5fcc92f21e277dcee1b2dc970f5",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    }
+  },
+  "A13": {
+    "narrow": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [],
+        "evidenceRef": "AMZ-9c5f2a7f6f2e3d3bc7bfbba9c89ad2e01ba897b536112b38213a4c32df7d1f34/lines/2,7,8,9",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "expression"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "expression"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "AMZ-9c5f2a7f6f2e3d3bc7bfbba9c89ad2e01ba897b536112b38213a4c32df7d1f34",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [],
+          "goals": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "expression",
+              [
+                "relief",
+                "recognition"
+              ]
+            ]
+          ],
+          "source": "AMZ-9c5f2a7f6f2e3d3bc7bfbba9c89ad2e01ba897b536112b38213a4c32df7d1f34",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "A",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "original": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [],
+        "evidenceRef": "AMZ-9c5f2a7f6f2e3d3bc7bfbba9c89ad2e01ba897b536112b38213a4c32df7d1f34/lines/2,7,8,9",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "expression"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "expression"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "AMZ-9c5f2a7f6f2e3d3bc7bfbba9c89ad2e01ba897b536112b38213a4c32df7d1f34",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [],
+          "goals": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "expression",
+              [
+                "relief",
+                "recognition"
+              ]
+            ]
+          ],
+          "source": "AMZ-9c5f2a7f6f2e3d3bc7bfbba9c89ad2e01ba897b536112b38213a4c32df7d1f34",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "A",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    }
+  },
+  "E06": {
+    "narrow": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [
+          "distress",
+          "difficultSetting"
+        ],
+        "evidenceRef": "SE-bicycles-13095/lines/2,3,4,10,11",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "assistance"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "assistance",
+              "lowerExposure"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SE-bicycles-13095",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [
+            [
+              "relief"
+            ],
+            [
+              "relief"
+            ]
+          ],
+          "goals": [
+            [
+              "relief",
+              [
+                "A",
+                "B"
+              ]
+            ]
+          ],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "assistance",
+              [
+                "care",
+                "duty"
+              ]
+            ],
+            [
+              "lowerExposure",
+              [
+                "health",
+                "security"
+              ]
+            ]
+          ],
+          "source": "SE-bicycles-13095",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "original": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [
+          "distress",
+          "difficultSetting"
+        ],
+        "evidenceRef": "SE-bicycles-13095/lines/2,3,4,10,11",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "assistance"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "assistance",
+              "lowerExposure"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SE-bicycles-13095",
+        "stated": [
+          "security"
+        ]
+      },
+      "forecast": {
+        "goals": {
+          "cues": [
+            [
+              "relief"
+            ],
+            [
+              "relief"
+            ]
+          ],
+          "goals": [
+            [
+              "security",
+              [
+                "B"
+              ]
+            ],
+            [
+              "relief",
+              [
+                "A",
+                "B"
+              ]
+            ]
+          ],
+          "kept": [
+            "B"
+          ],
+          "motives": [],
+          "paths": [
+            [
+              "B",
+              {
+                "goal": "security",
+                "motive": "avoidHarm",
+                "route": "lowerExposure"
+              }
+            ]
+          ],
+          "routes": [
+            [
+              "assistance",
+              [
+                "care",
+                "duty"
+              ]
+            ],
+            [
+              "lowerExposure",
+              [
+                "health",
+                "security"
+              ]
+            ]
+          ],
+          "source": "SE-bicycles-13095",
+          "state": "single"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "single",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "contrary",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "shared": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [
+          "distress",
+          "difficultSetting"
+        ],
+        "evidenceRef": "SE-bicycles-13095/lines/2,3,4,10,11",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "assistance",
+              "lowerExposure"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "assistance",
+              "lowerExposure"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SE-bicycles-13095",
+        "stated": [
+          "security"
+        ]
+      },
+      "forecast": {
+        "goals": {
+          "cues": [
+            [
+              "relief"
+            ],
+            [
+              "relief"
+            ]
+          ],
+          "goals": [
+            [
+              "security",
+              [
+                "A",
+                "B"
+              ]
+            ],
+            [
+              "relief",
+              [
+                "A",
+                "B"
+              ]
+            ]
+          ],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [
+            [
+              "A",
+              {
+                "goal": "security",
+                "motive": "avoidHarm",
+                "route": "lowerExposure"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "security",
+                "motive": "avoidHarm",
+                "route": "lowerExposure"
+              }
+            ]
+          ],
+          "routes": [
+            [
+              "assistance",
+              [
+                "care",
+                "duty"
+              ]
+            ],
+            [
+              "lowerExposure",
+              [
+                "health",
+                "security"
+              ]
+            ]
+          ],
+          "source": "SE-bicycles-13095",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    }
+  },
+  "E08": {
+    "narrow": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [],
+        "evidenceRef": "SE-interpersonal-28144/lines/6,29,30",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "finish"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "organize"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SE-interpersonal-28144",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [],
+          "goals": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "finish",
+              [
+                "progress",
+                "relief",
+                "duty"
+              ]
+            ],
+            [
+              "organize",
+              [
+                "progress",
+                "relief"
+              ]
+            ]
+          ],
+          "source": "SE-interpersonal-28144",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "A",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "original": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [],
+        "evidenceRef": "SE-interpersonal-28144/lines/6,29,30",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "finish"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "organize"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SE-interpersonal-28144",
+        "stated": [
+          "progress"
+        ]
+      },
+      "forecast": {
+        "goals": {
+          "cues": [],
+          "goals": [
+            [
+              "progress",
+              [
+                "A",
+                "B"
+              ]
+            ]
+          ],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [
+            [
+              "A",
+              {
+                "goal": "progress",
+                "motive": "buildCompetence",
+                "route": "finish"
+              }
+            ],
+            [
+              "A",
+              {
+                "goal": "progress",
+                "motive": "honorCommitment",
+                "route": "finish"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "progress",
+                "motive": "honorCommitment",
+                "route": "organize"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "progress",
+                "motive": "pursueInterest",
+                "route": "organize"
+              }
+            ]
+          ],
+          "routes": [
+            [
+              "finish",
+              [
+                "progress",
+                "relief",
+                "duty"
+              ]
+            ],
+            [
+              "organize",
+              [
+                "progress",
+                "relief"
+              ]
+            ]
+          ],
+          "source": "SE-interpersonal-28144",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "A",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    }
+  },
+  "E09": {
+    "narrow": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [],
+        "evidenceRef": "SE-parenting-44342/lines/4",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "expression"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "expression"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SE-parenting-44342",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [],
+          "goals": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "expression",
+              [
+                "relief",
+                "recognition"
+              ]
+            ]
+          ],
+          "source": "SE-parenting-44342",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "A",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "original": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [],
+        "evidenceRef": "SE-parenting-44342/lines/4",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "expression"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "expression"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SE-parenting-44342",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [],
+          "goals": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "expression",
+              [
+                "relief",
+                "recognition"
+              ]
+            ]
+          ],
+          "source": "SE-parenting-44342",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "A",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    }
+  },
+  "E11": {
+    "narrow": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [],
+        "evidenceRef": "SE-academia-89032/lines/2,3,10,20,23",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "train",
+              "explore"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "explore"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SE-academia-89032",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [],
+          "goals": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "train",
+              [
+                "mastery",
+                "progress"
+              ]
+            ],
+            [
+              "explore",
+              [
+                "discovery",
+                "pleasure"
+              ]
+            ]
+          ],
+          "source": "SE-academia-89032",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "original": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [
+          "priorAim"
+        ],
+        "evidenceRef": "SE-academia-89032/lines/2,3,10,20,23",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "train",
+              "explore"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "explore"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SE-academia-89032",
+        "stated": [
+          "discovery"
+        ]
+      },
+      "forecast": {
+        "goals": {
+          "cues": [
+            [
+              "progress"
+            ]
+          ],
+          "goals": [
+            [
+              "discovery",
+              [
+                "A",
+                "B"
+              ]
+            ],
+            [
+              "progress",
+              [
+                "A"
+              ]
+            ]
+          ],
+          "kept": [
+            "A"
+          ],
+          "motives": [],
+          "paths": [
+            [
+              "A",
+              {
+                "goal": "progress",
+                "motive": "buildCompetence",
+                "route": "train"
+              }
+            ],
+            [
+              "A",
+              {
+                "goal": "progress",
+                "motive": "honorCommitment",
+                "route": "train"
+              }
+            ],
+            [
+              "A",
+              {
+                "goal": "discovery",
+                "motive": "pursueInterest",
+                "route": "explore"
+              }
+            ],
+            [
+              "A",
+              {
+                "goal": "discovery",
+                "motive": "buildCompetence",
+                "route": "explore"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "discovery",
+                "motive": "pursueInterest",
+                "route": "explore"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "discovery",
+                "motive": "buildCompetence",
+                "route": "explore"
+              }
+            ]
+          ],
+          "routes": [
+            [
+              "train",
+              [
+                "mastery",
+                "progress"
+              ]
+            ],
+            [
+              "explore",
+              [
+                "discovery",
+                "pleasure"
+              ]
+            ]
+          ],
+          "source": "SE-academia-89032",
+          "state": "single"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "contrary",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "single",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "shared": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [
+          "priorAim"
+        ],
+        "evidenceRef": "SE-academia-89032/lines/2,3,10,20,23",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "train",
+              "explore"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "explore",
+              "train"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SE-academia-89032",
+        "stated": [
+          "discovery"
+        ]
+      },
+      "forecast": {
+        "goals": {
+          "cues": [
+            [
+              "progress"
+            ]
+          ],
+          "goals": [
+            [
+              "discovery",
+              [
+                "A",
+                "B"
+              ]
+            ],
+            [
+              "progress",
+              [
+                "A",
+                "B"
+              ]
+            ]
+          ],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [
+            [
+              "A",
+              {
+                "goal": "progress",
+                "motive": "buildCompetence",
+                "route": "train"
+              }
+            ],
+            [
+              "A",
+              {
+                "goal": "progress",
+                "motive": "honorCommitment",
+                "route": "train"
+              }
+            ],
+            [
+              "A",
+              {
+                "goal": "discovery",
+                "motive": "pursueInterest",
+                "route": "explore"
+              }
+            ],
+            [
+              "A",
+              {
+                "goal": "discovery",
+                "motive": "buildCompetence",
+                "route": "explore"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "discovery",
+                "motive": "pursueInterest",
+                "route": "explore"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "discovery",
+                "motive": "buildCompetence",
+                "route": "explore"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "progress",
+                "motive": "buildCompetence",
+                "route": "train"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "progress",
+                "motive": "honorCommitment",
+                "route": "train"
+              }
+            ]
+          ],
+          "routes": [
+            [
+              "train",
+              [
+                "mastery",
+                "progress"
+              ]
+            ],
+            [
+              "explore",
+              [
+                "discovery",
+                "pleasure"
+              ]
+            ]
+          ],
+          "source": "SE-academia-89032",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    }
+  },
+  "R03": {
+    "narrow": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [],
+        "evidenceRef": "SHP-f7wokj/lines/10",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "contact"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": null
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SHP-f7wokj",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [],
+          "goals": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "contact",
+              [
+                "connection",
+                "care"
+              ]
+            ]
+          ],
+          "source": "SHP-f7wokj",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "original": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [],
+        "evidenceRef": "SHP-f7wokj/lines/10",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "contact"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "withdrawal"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SHP-f7wokj",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [],
+          "goals": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "contact",
+              [
+                "connection",
+                "care"
+              ]
+            ],
+            [
+              "withdrawal",
+              [
+                "relief",
+                "security"
+              ]
+            ]
+          ],
+          "source": "SHP-f7wokj",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    }
+  },
+  "R06": {
+    "narrow": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [
+          "breakdown"
+        ],
+        "evidenceRef": "SHP-kl6kfw/lines/5,10,11",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "delegate"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "delegate",
+              "avoidEffort"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SHP-kl6kfw",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [
+            [
+              "function"
+            ]
+          ],
+          "goals": [
+            [
+              "function",
+              [
+                "A",
+                "B"
+              ]
+            ]
+          ],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [
+            [
+              "A",
+              {
+                "goal": "function",
+                "motive": "avoidHarm",
+                "route": "delegate"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "function",
+                "motive": "avoidHarm",
+                "route": "delegate"
+              }
+            ]
+          ],
+          "routes": [
+            [
+              "delegate",
+              [
+                "function",
+                "relief"
+              ]
+            ],
+            [
+              "avoidEffort",
+              [
+                "simplicity",
+                "relief"
+              ]
+            ]
+          ],
+          "source": "SHP-kl6kfw",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "original": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [
+          "breakdown"
+        ],
+        "evidenceRef": "SHP-kl6kfw/lines/5,10,11",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "delegate"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "delegate",
+              "avoidEffort"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SHP-kl6kfw",
+        "stated": [
+          "simplicity"
+        ]
+      },
+      "forecast": {
+        "goals": {
+          "cues": [
+            [
+              "function"
+            ]
+          ],
+          "goals": [
+            [
+              "simplicity",
+              [
+                "B"
+              ]
+            ],
+            [
+              "function",
+              [
+                "A",
+                "B"
+              ]
+            ]
+          ],
+          "kept": [
+            "B"
+          ],
+          "motives": [],
+          "paths": [
+            [
+              "A",
+              {
+                "goal": "function",
+                "motive": "avoidHarm",
+                "route": "delegate"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "function",
+                "motive": "avoidHarm",
+                "route": "delegate"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "simplicity",
+                "motive": "reduceWaste",
+                "route": "avoidEffort"
+              }
+            ]
+          ],
+          "routes": [
+            [
+              "delegate",
+              [
+                "function",
+                "relief"
+              ]
+            ],
+            [
+              "avoidEffort",
+              [
+                "simplicity",
+                "relief"
+              ]
+            ]
+          ],
+          "source": "SHP-kl6kfw",
+          "state": "single"
+        },
+        "standards": {
+          "directions": [
+            "A",
+            "B"
+          ],
+          "tests": [
+            {
+              "aim": "Maintain consistency",
+              "assumptions": [
+                "The person wants continuity."
+              ],
+              "basis": [
+                "priorAct"
+              ],
+              "implication": "Repeating continues a prior action.",
+              "kept": [
+                "A"
+              ],
+              "rule": "priorCommitment",
+              "status": "conditional"
+            },
+            {
+              "aim": "Limit repeated obligations",
+              "assumptions": [
+                "The earlier action was enough for this period."
+              ],
+              "basis": [
+                "priorAct"
+              ],
+              "implication": "Stopping avoids a second outlay.",
+              "kept": [
+                "B"
+              ],
+              "rule": "priorCommitment",
+              "status": "conditional"
+            }
+          ]
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": [
+            "priorAct"
+          ]
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": true
+          },
+          {
+            "key": "B",
+            "participates": false
+          }
+        ]
+      },
+      "score": {
+        "fit": "single",
+        "grade": "bothSides",
+        "observed": "B",
+        "priority": [
+          "A"
+        ],
+        "reversePriority": [
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "contrary",
+          "grade": "bothSides"
+        },
+        "without": [
+          [
+            "priorAct",
+            []
+          ]
+        ]
+      }
+    },
+    "shared": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [
+          "breakdown"
+        ],
+        "evidenceRef": "SHP-kl6kfw/lines/5,10,11",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "delegate",
+              "avoidEffort"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "delegate",
+              "avoidEffort"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SHP-kl6kfw",
+        "stated": [
+          "simplicity"
+        ]
+      },
+      "forecast": {
+        "goals": {
+          "cues": [
+            [
+              "function"
+            ]
+          ],
+          "goals": [
+            [
+              "simplicity",
+              [
+                "A",
+                "B"
+              ]
+            ],
+            [
+              "function",
+              [
+                "A",
+                "B"
+              ]
+            ]
+          ],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [
+            [
+              "A",
+              {
+                "goal": "function",
+                "motive": "avoidHarm",
+                "route": "delegate"
+              }
+            ],
+            [
+              "A",
+              {
+                "goal": "simplicity",
+                "motive": "reduceWaste",
+                "route": "avoidEffort"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "function",
+                "motive": "avoidHarm",
+                "route": "delegate"
+              }
+            ],
+            [
+              "B",
+              {
+                "goal": "simplicity",
+                "motive": "reduceWaste",
+                "route": "avoidEffort"
+              }
+            ]
+          ],
+          "routes": [
+            [
+              "delegate",
+              [
+                "function",
+                "relief"
+              ]
+            ],
+            [
+              "avoidEffort",
+              [
+                "simplicity",
+                "relief"
+              ]
+            ]
+          ],
+          "source": "SHP-kl6kfw",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [
+            "A",
+            "B"
+          ],
+          "tests": [
+            {
+              "aim": "Maintain consistency",
+              "assumptions": [
+                "The person wants continuity."
+              ],
+              "basis": [
+                "priorAct"
+              ],
+              "implication": "Repeating continues a prior action.",
+              "kept": [
+                "A"
+              ],
+              "rule": "priorCommitment",
+              "status": "conditional"
+            },
+            {
+              "aim": "Limit repeated obligations",
+              "assumptions": [
+                "The earlier action was enough for this period."
+              ],
+              "basis": [
+                "priorAct"
+              ],
+              "implication": "Stopping avoids a second outlay.",
+              "kept": [
+                "B"
+              ],
+              "rule": "priorCommitment",
+              "status": "conditional"
+            }
+          ]
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": [
+            "priorAct"
+          ]
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": true
+          },
+          {
+            "key": "B",
+            "participates": false
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "bothSides",
+        "observed": "B",
+        "priority": [
+          "A"
+        ],
+        "reversePriority": [
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "bothSides"
+        },
+        "without": [
+          [
+            "priorAct",
+            []
+          ]
+        ]
+      }
+    }
+  },
+  "R15": {
+    "narrow": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [],
+        "evidenceRef": "SHP-uw6nu9/lines/3",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "delegate"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "wait",
+              "explore"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SHP-uw6nu9",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [],
+          "goals": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "delegate",
+              [
+                "function",
+                "relief"
+              ]
+            ],
+            [
+              "wait",
+              [
+                "security",
+                "economy"
+              ]
+            ],
+            [
+              "explore",
+              [
+                "discovery",
+                "pleasure"
+              ]
+            ]
+          ],
+          "source": "SHP-uw6nu9",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    },
+    "original": {
+      "factors": {
+        "basis": "assumed",
+        "cues": [],
+        "evidenceRef": "SHP-uw6nu9/lines/3",
+        "options": [
+          {
+            "key": "A",
+            "pressure": null,
+            "routes": [
+              "delegate"
+            ]
+          },
+          {
+            "key": "B",
+            "pressure": null,
+            "routes": [
+              "wait",
+              "explore"
+            ]
+          }
+        ],
+        "pressureRef": "",
+        "signal": null,
+        "signalRef": "",
+        "source": "SHP-uw6nu9",
+        "stated": []
+      },
+      "forecast": {
+        "goals": {
+          "cues": [],
+          "goals": [],
+          "kept": [
+            "A",
+            "B"
+          ],
+          "motives": [],
+          "paths": [],
+          "routes": [
+            [
+              "delegate",
+              [
+                "function",
+                "relief"
+              ]
+            ],
+            [
+              "wait",
+              [
+                "security",
+                "economy"
+              ]
+            ],
+            [
+              "explore",
+              [
+                "discovery",
+                "pleasure"
+              ]
+            ]
+          ],
+          "source": "SHP-uw6nu9",
+          "state": "open"
+        },
+        "standards": {
+          "directions": [],
+          "tests": []
+        }
+      },
+      "problem": {
+        "evidence": {
+          "preferredShare": null,
+          "reportedShare": null,
+          "signals": []
+        },
+        "plans": [
+          {
+            "key": "A",
+            "participates": null
+          },
+          {
+            "key": "B",
+            "participates": null
+          }
+        ]
+      },
+      "score": {
+        "fit": "open",
+        "grade": "noAnchor",
+        "observed": "B",
+        "priority": [
+          "A",
+          "B"
+        ],
+        "reversePriority": [
+          "A",
+          "B"
+        ],
+        "swappedCheck": {
+          "fit": "open",
+          "grade": "noAnchor"
+        },
+        "without": []
+      }
+    }
+  }
+}

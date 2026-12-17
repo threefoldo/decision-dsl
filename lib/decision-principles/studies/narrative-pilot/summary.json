@@ -1,0 +1,811 @@
+{
+  "inventories": {
+    "amazon-reviews-2023": 544,
+    "happydb": 101094,
+    "persuasion": 1017,
+    "reddit-scruples": 32766,
+    "reddit-shp": 4782,
+    "stackexchange": 4997
+  },
+  "readings": {
+    "A": {
+      "agreements": {
+        "sameActions": 0,
+        "sameCompletion": 6,
+        "sameDecisionLine": 4,
+        "samePurpose": 2,
+        "samePurposeLine": 2
+      },
+      "primarySeconds": 289,
+      "secondCalls": 30,
+      "secondSeconds": 19.431,
+      "states": {
+        "both": 9,
+        "neither": 6,
+        "primaryOnly": 1,
+        "secondOnly": 4,
+        "unusable": 10
+      }
+    },
+    "E": {
+      "agreements": {
+        "sameActions": 2,
+        "sameCompletion": 2,
+        "sameDecisionLine": 1,
+        "samePurpose": 4,
+        "samePurposeLine": 2
+      },
+      "primarySeconds": 123,
+      "secondCalls": 30,
+      "secondSeconds": 19.199,
+      "states": {
+        "both": 8,
+        "neither": 2,
+        "primaryOnly": 2,
+        "secondOnly": 11,
+        "unusable": 7
+      }
+    },
+    "R": {
+      "agreements": {
+        "sameActions": 2,
+        "sameCompletion": 9,
+        "sameDecisionLine": 6,
+        "samePurpose": 8,
+        "samePurposeLine": 8
+      },
+      "primarySeconds": 126,
+      "secondCalls": 30,
+      "secondSeconds": 16.243,
+      "states": {
+        "both": 13,
+        "neither": 3,
+        "primaryOnly": 1,
+        "secondOnly": 7,
+        "unusable": 6
+      }
+    }
+  },
+  "splits": {
+    "A": {
+      "added": 11,
+      "additionalGroups": 10,
+      "candidates": {
+        "queued": 23,
+        "sampled": 21
+      },
+      "developmentHits": 33,
+      "family": "amazon-reviews-2023",
+      "groupSplits": {
+        "development": 410,
+        "reserve": 117,
+        "seen": 10
+      },
+      "groups": 537,
+      "hits": 42,
+      "records": 544,
+      "sampledAdditions": [
+        "A25"
+      ],
+      "splits": {
+        "development": 416,
+        "reserve": 118,
+        "seen": 10
+      }
+    },
+    "E": {
+      "added": 445,
+      "additionalGroups": 379,
+      "candidates": {
+        "queued": 666,
+        "sameGroup": 72,
+        "sampleGroup": 10,
+        "sampled": 24
+      },
+      "developmentHits": 327,
+      "family": "stackexchange",
+      "groupSplits": {
+        "development": 2948,
+        "reserve": 737,
+        "seen": 10
+      },
+      "groups": 3695,
+      "hits": 409,
+      "records": 4997,
+      "sampledAdditions": [
+        "E22",
+        "E23",
+        "E24",
+        "E30"
+      ],
+      "splits": {
+        "development": 3889,
+        "reserve": 1044,
+        "seen": 64
+      }
+    },
+    "R": {
+      "added": 316,
+      "additionalGroups": 315,
+      "candidates": {
+        "queued": 639,
+        "sampled": 21
+      },
+      "developmentHits": 344,
+      "family": "reddit-shp",
+      "groupSplits": {
+        "development": 3805,
+        "reserve": 967,
+        "seen": 10
+      },
+      "groups": 4782,
+      "hits": 434,
+      "records": 4782,
+      "sampledAdditions": [
+        "R25"
+      ],
+      "splits": {
+        "development": 3805,
+        "reserve": 967,
+        "seen": 10
+      }
+    }
+  },
+  "study": {
+    "A": {
+      "all": {
+        "comparisons": 15,
+        "completed": {
+          "goals": {
+            "open": 10,
+            "single": 1
+          },
+          "n": 11,
+          "position": {
+            "1": 5,
+            "2": 6
+          },
+          "standards": {
+            "noAnchor": 10,
+            "rivalOnly": 1
+          }
+        },
+        "confirmed": {
+          "goals": {
+            "open": 3
+          },
+          "n": 3,
+          "position": {
+            "2": 3
+          },
+          "standards": {
+            "noAnchor": 3
+          }
+        },
+        "goalStates": {
+          "open": 14,
+          "single": 1
+        },
+        "missingRoutes": 1,
+        "n": 30,
+        "status": {
+          "forced": 2,
+          "noPair": 9,
+          "otherActor": 4,
+          "pending": 4,
+          "reported": 11
+        },
+        "unknown": {
+          "goals": {
+            "open": 7,
+            "single": 1
+          },
+          "n": 8,
+          "position": {
+            "1": 5,
+            "2": 3
+          },
+          "standards": {
+            "noAnchor": 7,
+            "rivalOnly": 1
+          }
+        }
+      },
+      "hit": {
+        "comparisons": 14,
+        "completed": {
+          "goals": {
+            "open": 10,
+            "single": 1
+          },
+          "n": 11,
+          "position": {
+            "1": 5,
+            "2": 6
+          },
+          "standards": {
+            "noAnchor": 10,
+            "rivalOnly": 1
+          }
+        },
+        "confirmed": {
+          "goals": {
+            "open": 3
+          },
+          "n": 3,
+          "position": {
+            "2": 3
+          },
+          "standards": {
+            "noAnchor": 3
+          }
+        },
+        "goalStates": {
+          "open": 13,
+          "single": 1
+        },
+        "missingRoutes": 1,
+        "n": 20,
+        "status": {
+          "forced": 1,
+          "noPair": 2,
+          "otherActor": 3,
+          "pending": 3,
+          "reported": 11
+        },
+        "unknown": {
+          "goals": {
+            "open": 7,
+            "single": 1
+          },
+          "n": 8,
+          "position": {
+            "1": 5,
+            "2": 3
+          },
+          "standards": {
+            "noAnchor": 7,
+            "rivalOnly": 1
+          }
+        }
+      },
+      "miss": {
+        "comparisons": 1,
+        "completed": {
+          "goals": {},
+          "n": 0,
+          "position": {},
+          "standards": {}
+        },
+        "confirmed": {
+          "goals": {},
+          "n": 0,
+          "position": {},
+          "standards": {}
+        },
+        "goalStates": {
+          "open": 1
+        },
+        "missingRoutes": 0,
+        "n": 10,
+        "status": {
+          "forced": 1,
+          "noPair": 7,
+          "otherActor": 1,
+          "pending": 1
+        },
+        "unknown": {
+          "goals": {},
+          "n": 0,
+          "position": {},
+          "standards": {}
+        }
+      }
+    },
+    "E": {
+      "all": {
+        "comparisons": 14,
+        "completed": {
+          "goals": {
+            "contrary": 1,
+            "open": 6,
+            "single": 1
+          },
+          "n": 8,
+          "position": {
+            "1": 3,
+            "2": 5
+          },
+          "standards": {
+            "bothSides": 1,
+            "noAnchor": 6,
+            "rivalOnly": 1
+          }
+        },
+        "confirmed": {
+          "goals": {
+            "open": 2
+          },
+          "n": 2,
+          "position": {
+            "1": 1,
+            "2": 1
+          },
+          "standards": {
+            "noAnchor": 2
+          }
+        },
+        "goalStates": {
+          "open": 12,
+          "single": 2
+        },
+        "missingRoutes": 2,
+        "n": 30,
+        "status": {
+          "forced": 2,
+          "many": 2,
+          "noActor": 4,
+          "noPair": 5,
+          "otherActor": 3,
+          "pending": 6,
+          "reported": 8
+        },
+        "unknown": {
+          "goals": {
+            "contrary": 1,
+            "open": 4,
+            "single": 1
+          },
+          "n": 6,
+          "position": {
+            "1": 2,
+            "2": 4
+          },
+          "standards": {
+            "bothSides": 1,
+            "noAnchor": 4,
+            "rivalOnly": 1
+          }
+        }
+      },
+      "hit": {
+        "comparisons": 12,
+        "completed": {
+          "goals": {
+            "contrary": 1,
+            "open": 5,
+            "single": 1
+          },
+          "n": 7,
+          "position": {
+            "1": 3,
+            "2": 4
+          },
+          "standards": {
+            "noAnchor": 6,
+            "rivalOnly": 1
+          }
+        },
+        "confirmed": {
+          "goals": {
+            "open": 2
+          },
+          "n": 2,
+          "position": {
+            "1": 1,
+            "2": 1
+          },
+          "standards": {
+            "noAnchor": 2
+          }
+        },
+        "goalStates": {
+          "open": 10,
+          "single": 2
+        },
+        "missingRoutes": 2,
+        "n": 20,
+        "status": {
+          "forced": 1,
+          "many": 1,
+          "noPair": 3,
+          "otherActor": 3,
+          "pending": 5,
+          "reported": 7
+        },
+        "unknown": {
+          "goals": {
+            "contrary": 1,
+            "open": 3,
+            "single": 1
+          },
+          "n": 5,
+          "position": {
+            "1": 2,
+            "2": 3
+          },
+          "standards": {
+            "noAnchor": 4,
+            "rivalOnly": 1
+          }
+        }
+      },
+      "miss": {
+        "comparisons": 2,
+        "completed": {
+          "goals": {
+            "open": 1
+          },
+          "n": 1,
+          "position": {
+            "2": 1
+          },
+          "standards": {
+            "bothSides": 1
+          }
+        },
+        "confirmed": {
+          "goals": {},
+          "n": 0,
+          "position": {},
+          "standards": {}
+        },
+        "goalStates": {
+          "open": 2
+        },
+        "missingRoutes": 0,
+        "n": 10,
+        "status": {
+          "forced": 1,
+          "many": 1,
+          "noActor": 4,
+          "noPair": 2,
+          "pending": 1,
+          "reported": 1
+        },
+        "unknown": {
+          "goals": {
+            "open": 1
+          },
+          "n": 1,
+          "position": {
+            "2": 1
+          },
+          "standards": {
+            "bothSides": 1
+          }
+        }
+      }
+    },
+    "R": {
+      "all": {
+        "comparisons": 14,
+        "completed": {
+          "goals": {
+            "open": 6,
+            "single": 1
+          },
+          "n": 7,
+          "position": {
+            "1": 2,
+            "2": 5
+          },
+          "standards": {
+            "bothSides": 2,
+            "noAnchor": 5
+          }
+        },
+        "confirmed": {
+          "goals": {
+            "open": 2
+          },
+          "n": 2,
+          "position": {
+            "2": 2
+          },
+          "standards": {
+            "noAnchor": 2
+          }
+        },
+        "goalStates": {
+          "open": 11,
+          "single": 3
+        },
+        "missingRoutes": 4,
+        "n": 30,
+        "status": {
+          "forced": 2,
+          "many": 2,
+          "noActor": 1,
+          "noPair": 8,
+          "otherActor": 3,
+          "pending": 7,
+          "reported": 7
+        },
+        "unknown": {
+          "goals": {
+            "open": 4,
+            "single": 1
+          },
+          "n": 5,
+          "position": {
+            "1": 2,
+            "2": 3
+          },
+          "standards": {
+            "bothSides": 2,
+            "noAnchor": 3
+          }
+        }
+      },
+      "hit": {
+        "comparisons": 14,
+        "completed": {
+          "goals": {
+            "open": 6,
+            "single": 1
+          },
+          "n": 7,
+          "position": {
+            "1": 2,
+            "2": 5
+          },
+          "standards": {
+            "bothSides": 2,
+            "noAnchor": 5
+          }
+        },
+        "confirmed": {
+          "goals": {
+            "open": 2
+          },
+          "n": 2,
+          "position": {
+            "2": 2
+          },
+          "standards": {
+            "noAnchor": 2
+          }
+        },
+        "goalStates": {
+          "open": 11,
+          "single": 3
+        },
+        "missingRoutes": 4,
+        "n": 20,
+        "status": {
+          "forced": 1,
+          "many": 1,
+          "noPair": 3,
+          "otherActor": 1,
+          "pending": 7,
+          "reported": 7
+        },
+        "unknown": {
+          "goals": {
+            "open": 4,
+            "single": 1
+          },
+          "n": 5,
+          "position": {
+            "1": 2,
+            "2": 3
+          },
+          "standards": {
+            "bothSides": 2,
+            "noAnchor": 3
+          }
+        }
+      },
+      "miss": {
+        "comparisons": 0,
+        "completed": {
+          "goals": {},
+          "n": 0,
+          "position": {},
+          "standards": {}
+        },
+        "confirmed": {
+          "goals": {},
+          "n": 0,
+          "position": {},
+          "standards": {}
+        },
+        "goalStates": {},
+        "missingRoutes": 0,
+        "n": 10,
+        "status": {
+          "forced": 1,
+          "many": 1,
+          "noActor": 1,
+          "noPair": 5,
+          "otherActor": 2
+        },
+        "unknown": {
+          "goals": {},
+          "n": 0,
+          "position": {},
+          "standards": {}
+        }
+      }
+    },
+    "all": {
+      "all": {
+        "comparisons": 43,
+        "completed": {
+          "goals": {
+            "contrary": 1,
+            "open": 22,
+            "single": 3
+          },
+          "n": 26,
+          "position": {
+            "1": 10,
+            "2": 16
+          },
+          "standards": {
+            "bothSides": 3,
+            "noAnchor": 21,
+            "rivalOnly": 2
+          }
+        },
+        "confirmed": {
+          "goals": {
+            "open": 7
+          },
+          "n": 7,
+          "position": {
+            "1": 1,
+            "2": 6
+          },
+          "standards": {
+            "noAnchor": 7
+          }
+        },
+        "goalStates": {
+          "open": 37,
+          "single": 6
+        },
+        "missingRoutes": 7,
+        "n": 90,
+        "status": {
+          "forced": 6,
+          "many": 4,
+          "noActor": 5,
+          "noPair": 22,
+          "otherActor": 10,
+          "pending": 17,
+          "reported": 26
+        },
+        "unknown": {
+          "goals": {
+            "contrary": 1,
+            "open": 15,
+            "single": 3
+          },
+          "n": 19,
+          "position": {
+            "1": 9,
+            "2": 10
+          },
+          "standards": {
+            "bothSides": 3,
+            "noAnchor": 14,
+            "rivalOnly": 2
+          }
+        }
+      },
+      "hit": {
+        "comparisons": 40,
+        "completed": {
+          "goals": {
+            "contrary": 1,
+            "open": 21,
+            "single": 3
+          },
+          "n": 25,
+          "position": {
+            "1": 10,
+            "2": 15
+          },
+          "standards": {
+            "bothSides": 2,
+            "noAnchor": 21,
+            "rivalOnly": 2
+          }
+        },
+        "confirmed": {
+          "goals": {
+            "open": 7
+          },
+          "n": 7,
+          "position": {
+            "1": 1,
+            "2": 6
+          },
+          "standards": {
+            "noAnchor": 7
+          }
+        },
+        "goalStates": {
+          "open": 34,
+          "single": 6
+        },
+        "missingRoutes": 7,
+        "n": 60,
+        "status": {
+          "forced": 3,
+          "many": 2,
+          "noPair": 8,
+          "otherActor": 7,
+          "pending": 15,
+          "reported": 25
+        },
+        "unknown": {
+          "goals": {
+            "contrary": 1,
+            "open": 14,
+            "single": 3
+          },
+          "n": 18,
+          "position": {
+            "1": 9,
+            "2": 9
+          },
+          "standards": {
+            "bothSides": 2,
+            "noAnchor": 14,
+            "rivalOnly": 2
+          }
+        }
+      },
+      "miss": {
+        "comparisons": 3,
+        "completed": {
+          "goals": {
+            "open": 1
+          },
+          "n": 1,
+          "position": {
+            "2": 1
+          },
+          "standards": {
+            "bothSides": 1
+          }
+        },
+        "confirmed": {
+          "goals": {},
+          "n": 0,
+          "position": {},
+          "standards": {}
+        },
+        "goalStates": {
+          "open": 3
+        },
+        "missingRoutes": 0,
+        "n": 30,
+        "status": {
+          "forced": 3,
+          "many": 2,
+          "noActor": 5,
+          "noPair": 14,
+          "otherActor": 3,
+          "pending": 2,
+          "reported": 1
+        },
+        "unknown": {
+          "goals": {
+            "open": 1
+          },
+          "n": 1,
+          "position": {
+            "2": 1
+          },
+          "standards": {
+            "bothSides": 1
+          }
+        }
+      }
+    }
+  }
+}

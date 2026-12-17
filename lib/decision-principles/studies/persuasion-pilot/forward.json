@@ -1,0 +1,1740 @@
+[
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-415/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-415",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-415",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-497/sourceDoubt@508,510",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-497",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-497",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-1939/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-1939",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-1939",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "additional",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-2244/sourceDoubt@2253,2255",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": "limitedFunds",
+      "signalRef": "PFG-2244/limitedFunds@2259",
+      "source": "PFG-2244",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "K"
+      ],
+      "motives": [
+        [
+          "financialResilience",
+          [
+            "K"
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          "K",
+          {
+            "goal": "security",
+            "motive": "financialResilience",
+            "route": "reserve"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-2244",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "additional",
+      "cues": [],
+      "evidenceRef": "PFG-2458/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": "limitedFunds",
+      "signalRef": "PFG-2458/limitedFunds@2475,2477",
+      "source": "PFG-2458",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "K"
+      ],
+      "motives": [
+        [
+          "financialResilience",
+          [
+            "K"
+          ]
+        ]
+      ],
+      "paths": [
+        [
+          "K",
+          {
+            "goal": "security",
+            "motive": "financialResilience",
+            "route": "reserve"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-2458",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-6219/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-6219",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-6219",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-8094/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-8094",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-8094",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-15413/sourceDoubt@15420,15422",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-15413",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-15413",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed"
+      ],
+      "evidenceRef": "PFG-18915/recipientNeed@18918",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-18915",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-18915",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-14230/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-14230",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-14230",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed"
+      ],
+      "evidenceRef": "PFG-10658/recipientNeed@10663,10665",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-10658",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-10658",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed"
+      ],
+      "evidenceRef": "PFG-13782/recipientNeed@13783",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-13782",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-13782",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-5036/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-5036",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-5036",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-15993/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-15993",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-15993",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-2543/sourceDoubt@2548",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-2543",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-2543",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-16017/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-16017",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-16017",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [],
+      "evidenceRef": "PFG-3854/-",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-3854",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G",
+        "K"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "K",
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [],
+      "goals": [],
+      "kept": [
+        "G",
+        "K"
+      ],
+      "motives": [],
+      "paths": [],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-3854",
+      "state": "open"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed",
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-1540/recipientNeed@1553;sourceDoubt@1549,1551",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-1540",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ],
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ],
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-1540",
+      "state": "single"
+    }
+  },
+  {
+    "factors": {
+      "basis": "assumed",
+      "cues": [
+        "recipientNeed",
+        "sourceDoubt"
+      ],
+      "evidenceRef": "PFG-8676/recipientNeed@8685;sourceDoubt@8691,8693",
+      "options": [
+        {
+          "key": "G",
+          "pressure": null,
+          "routes": [
+            "assistance"
+          ]
+        },
+        {
+          "key": "K",
+          "pressure": null,
+          "routes": [
+            "reserve"
+          ]
+        }
+      ],
+      "pressureRef": "",
+      "signal": null,
+      "signalRef": "",
+      "source": "PFG-8676",
+      "stated": []
+    },
+    "tests": {
+      "bothAssist": [
+        "G",
+        "K"
+      ],
+      "bothReserve": [
+        "G"
+      ],
+      "dropAssistance": [
+        "G",
+        "K"
+      ],
+      "noEvidence": [
+        "G",
+        "K"
+      ],
+      "reverse": [
+        "G"
+      ]
+    },
+    "trace": {
+      "cues": [
+        [
+          "care"
+        ],
+        [
+          "reliability"
+        ]
+      ],
+      "goals": [
+        [
+          "care",
+          [
+            "G"
+          ]
+        ],
+        [
+          "reliability",
+          [
+            "G",
+            "K"
+          ]
+        ]
+      ],
+      "kept": [
+        "G"
+      ],
+      "motives": [],
+      "paths": [
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "helpOthers",
+            "route": "assistance"
+          }
+        ],
+        [
+          "G",
+          {
+            "goal": "care",
+            "motive": "sustainBond",
+            "route": "assistance"
+          }
+        ]
+      ],
+      "routes": [
+        [
+          "assistance",
+          [
+            "care",
+            "duty"
+          ]
+        ],
+        [
+          "reserve",
+          [
+            "security",
+            "progress",
+            "autonomy"
+          ]
+        ]
+      ],
+      "source": "PFG-8676",
+      "state": "single"
+    }
+  }
+]

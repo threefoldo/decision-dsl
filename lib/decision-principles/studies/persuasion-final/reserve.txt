@@ -1,0 +1,66 @@
+1 3r2 Opportunity to support refugees
+2 17q11 Allocation and eligibility
+3 1z0 Zero option at the opening
+4 3r0d1 Uncertainty about how much reaches children
+5 1 Opening request for a donation
+6 9r8n7 Children affected by violence
+7 5n3 Other charities addressing the problem
+8 3r2 Request after a greeting
+9 17z16n5b9 Limited fixed income and childhood hardship
+10 17r16n5t9 Limited resources and impact of small gifts
+11 7z6 Previous gifts to the charity
+12 11r8q5 Spending on administration
+13 1r0 Immediate payment request
+14 1r0 Request to donate task money
+15 1 Tentative interest before payment terms
+16 13n11 Children caught in conflict
+17 1r0 Request for part of the reward
+18 3r2 Opening request for bonus money
+19 7n5x Another person’s proposed donation
+20 3x Another charitable commitment
+21 15r14 Education costs and family support
+22 1r0 Immediate request for a share
+23 13r12q9 Program costs and earlier familiarity
+24 11z10q3 Where contributions stay
+25 11n3 Children facing natural disasters
+26 19r18n13 Food needs around the world
+27 13r10n5 Children in difficulty and concerns about online giving
+28 7r6 Minimum donation
+29 3 Early expression of interest
+30 13r12n9 Previous charitable giving
+31 9r8 Program history and volunteering
+32 13r12n9 Children’s dependence on adults
+33 21r16n13b5d13 Cash constraints and doubts about small gifts
+34 21r20n15q3 Transparency and a child’s experience
+35 19r16 Clarifying the study instructions
+36 9z8 Countries served
+37 5 Interest in participating
+38 13r6d7 Concerns about overhead and delivery
+39 13n5t11 Small contributions for vulnerable children
+40 13z12n11q5 Program costs and services
+41 11r10 Fundraiser’s proposed amount
+42 3 Early willingness to give
+43 1r0 Opening appeal and other causes
+44 13z12n9q9 Hunger relief and trust
+45 17r16 Independent check of charity ratings
+46 7q3 Allocation across countries
+47 7 Previous child sponsorship
+48 5x Unclear discussion of giving
+49 9d5 Executive costs and children helped
+50 15r14n13 Children in war zones
+51 17z16n5f15 Belief that money cannot solve the problem
+52 19r18n5 Regular donations and another charity
+53 5 Early interest in helping
+54 9n5 Awareness of children in danger
+55 13q7 Sponsorship and allocation
+56 9r6n5q3 Quality of life and timely delivery
+57 1 Tentative response at the opening
+58 5 Negotiation of an amount
+59 17n7q9 Health projects and operating costs
+60 11n1d5 Nutrition and delivery concerns
+61 1 Early response to an appeal
+62 11q1 Domestic beneficiaries and charitable spending
+63 9q7 Use of donations and domestic reach
+64 3x Considering gifts to various charities
+65 5r4 Suggested matching use of task earnings
+66 13q11 Purpose of the proposed gift
