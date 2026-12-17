@@ -36,6 +36,12 @@ The next goal is to describe what each option lets a person do, what they might 
 
 ## 4 • Combine reasons and test their order
 
+**Reconstruct the whole story.** In [StoryGraph v2](story-graph-v2/DESIGN.md#what-counts-as-an-interpretation), include the recorded choices and behaviors among the events to explain. Seek one consistent interpretation that connects the facts through reusable Lean rules. Keep assumptions visible and record any gaps. A story can support several interpretations even if we never learn the person's actual motives.
+
+**Decide what transfers.** Keep general inferences in the Lean library, shared premises in world and domain knowledge, and the facts of a particular story in its record. In the [Easter visit](story-graph-v2/DESIGN.md#the-easter-visit), the cost of long travel can inform other journeys. The assumption that this writer put family time first stays with this interpretation. Test the shared parts on new stories without carrying over that assumption.
+
+**Run Lean.** Supply the same factors for every option. Use the shared library to check feasibility, derive opportunities, suggest possible motives and compare priority orders. Record the chain from each clue through the rule and intermediate goal to the surviving options. Show rival explanations, ties, forced choices and contradictions. For a separate forward test, withhold the choice, later outcomes and any hypotheses proposed to explain that choice. Only the scorer receives the recorded choice in this test.
+
 **Build.** Connect opportunities to immediate purposes, then to possible deeper motives. Reuse the existing priority comparison to try both orders of conflicting goals. Distinguish a real constraint from a preference. Keep two hypotheses when the evidence cannot rank them.
 
 **Test.** Begin with the 100 recorded decisions as development material. Compare each update against the frozen 1.6 results. Look at changes to individual explanations, especially cases where a previously open choice suddenly looks certain. Track how often an independent clue supports each layer.

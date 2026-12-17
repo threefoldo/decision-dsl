@@ -1,6 +1,28 @@
 # Decision DSL design
 
-The [current workflow](library/catalog.v1.md) translates evidence into structured factors and runs shared Lean rules. The [knowledge library plan](design/knowledge-library-plan.md) covers development and tests.
+## DecisionDSL v2 — Universal StoryGraph (`DecisionPrinciples.V2`, experimental)
+
+The goal is to **turn decision-making into programming**. Start with the whole story, including the choices people made. Reconstruct how the facts fit together. For each decision and behavior, seek one logically coherent explanation that accounts for the surrounding events and makes its assumptions explicit. Several interpretations may work. The person's actual motive can remain unknown.
+
+An LLM can often give a convincing account of a single story. The reasoning behind that account is hard to inspect, verify and reuse at scale. StoryGraph makes the reasoning explicit so that we can run the same program on new cases, change one premise and see which conclusions still follow.
+
+The lasting products are **universal reasoning rules verified in Lean** and **reusable world and domain knowledge**. Each new story supplies the facts on which they operate.
+
+1. [Universal rules](lib/decision-principles/DecisionPrinciples/V2/StoryGraph.lean) express general inferences, such as how a cost gives someone a reason to avoid an action.
+2. [World and domain knowledge](lib/decision-principles/studies/story-graph-v2/world_kb.json) supplies reusable premises, such as the burden of long travel or the expectations associated with a family holiday.
+3. [Story facts](.claude/skills/story-graph-translate/SKILL.md) record what happened before, at and after the decision. The choice is an event to explain. It cannot establish its own motive.
+
+In the [Easter visit](design/story-graph-v2/DESIGN.md#the-easter-visit), the same rules help explain both the plan to stay away and the eventual drive home. The trace shows exactly which assumptions connect the change of mind to the trip.
+
+[Read the v2 design](design/story-graph-v2/DESIGN.md) · [Inspect the 20-case experiment](lib/decision-principles/studies/story-graph-v2/README.md)
+
+## DecisionDSL v1 (`DecisionPrinciples.V1` 1.7.0) and Context + Process proposal
+
+The [v1 workflow](library/catalog.v1.md) translates evidence into structured factors and runs shared Lean rules. The [knowledge library plan](design/knowledge-library-plan.md) covers development and tests.
+
+## Proposed design for the next library
+
+Represent a decision as **context plus a reusable process**. Each domain defines the facts it needs and the routines it can call. For a forward prediction, keep the recorded choice outside both until the results are frozen.
 
 ## Earlier designs
 
